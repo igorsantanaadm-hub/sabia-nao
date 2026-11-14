@@ -1,0 +1,127 @@
+{
+  "id": "S261114-2",
+  "criada_em": "2026-11-14T14:32:26.559Z",
+  "status": "aguardando",
+  "tema": "Polvos e o paladar",
+  "categoria": "animais",
+  "nota": 9,
+  "ideia": {
+    "tema": "Polvos e o paladar",
+    "categoria": "animais",
+    "fato": "Os polvos têm o seu sentido de paladar localizado nos milhares de ventosas em seus tentáculos, permitindo que eles sintam o gosto de algo apenas ao tocá-lo.",
+    "por_que_surpreende": "As pessoas acham que o paladar precisa estar na boca, mas o polvo 'prova' o ambiente inteiro com os braços.",
+    "busca": "octopus taste by touch suckers science",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Os polvos têm o seu sentido de paladar localizado nas ventosas em seus tentáculos, permitindo que eles sintam o gosto de algo apenas ao tocá-lo.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 6,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "Os polvos possuem células sensoriais especializadas em suas ventosas que permitem que eles 'provem' ou detectem substâncias químicas ao tocar em algo com seus tentáculos.",
+    "ressalvas": "Embora a afirmação principal esteja correta, as fontes detalham que esse sentido combina tato e paladar (sentido chemotactile) por meio de receptores específicos que respondem a compostos químicos particulares, como substâncias de defesa e substâncias amargas.",
+    "veredito": "PASSA",
+    "motivo": "O fato central é amplamente confirmado por múltiplas fontes científicas citadas, que demonstram que as ventosas dos polvos contêm células que realizam a função de paladar através do toque.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "How octopuses ‘taste’ things by touching",
+      "url": "https://www.sciencenews.org/article/octopus-taste-touch-arm-suckers",
+      "dominio": "sciencenews.org",
+      "trecho": "Now, researchers have identified specialized cells not seen in other animals that allow octopuses to “taste” with their arms31149-1?utm source=EA). Embedded in the suckers, these cells enable the arms to do double duty of touch and taste by detecting chemicals produced by many aquatic creatures. This may help an arm quickly distinguish food from rocks or poisonous prey, Harvard University molecular biologist Nicholas Bellono and his colleagues report online October 29 in Cell. [...] Bellono and his colleagues weren’t sure what they would find when they took a close look at the arms of a California two-spot octopus (Octopus bimaculoides). Detailed imaging identified what appeared to be sensory cells, some with fine branched endings, at the surface of suckers. The researchers isolated the cells and tested their response to a variety of stimuli, such as fish extract and pressure. One class "
+    },
+    {
+      "n": 2,
+      "titulo": "How Octopuses Taste by Touch - New York Stem Cell Foundation",
+      "url": "https://www.nyscf.org/resources/how-octopus-tentacles-act-like-tongues",
+      "dominio": "nyscf.org",
+      "trecho": "The scientists then examined the suckers lining the octopus’s tentacles and discovered specialized ‘chemosensory’ cells that detect chemicals emitted by whatever they are touching. Additionally, ‘mechanosensory’ cells on the suckers determine whether an object is moving or not. If an object is moving, then that lets the octopus know it could be a suitable meal and not a rock. [...] The Importance: The results shed light on the unique sensory system of the octopus and lay groundwork for future studies on the evolution of sensory systems across different animals. For an octopus, tentacles do more than capture food: they taste it too. Dr. Bellono’s team aimed to find out how octopus arms carry out this special feat. Tasting Prey When an octopus finds a potential meal, it reaches out to touch it. If it approves of what it tastes, it sweeps the prey into its mouth. [...] For example, the team"
+    },
+    {
+      "n": 3,
+      "titulo": "Octopuses Taste by Touch, Using Tentacles to Determine What's Prey - Business Insider",
+      "url": "https://www.businessinsider.com/octopuses-taste-by-touch-using-tentacles-special-receptors-2020-10",
+      "dominio": "businessinsider.com",
+      "trecho": "From there, the researchers peered more closely at the suckers on each tentacle. They found sensory cells — cells that detect light, sound, touch, or taste, then signal their presence to the brain — on the surface of each sucker. The skin on the suckers had two types of detectors: mechanosensory cells (cells found in other animals that help them sense pressure or vibrations) and chemosensory cells, which contain receptors that help octopuses detect chemicals emitted by their underwater prey. [...] The secret is two types of sensory cells — one for touch, one for taste — in the suckers that line their tentacles, according to a Harvard University study published Thursday in the journal Cell. Both taste- and touch-oriented cells are critical to helping octopuses decide when to hunt and when to retreat, the study found. [...] \"This is highly useful for the octopus to detect prey hidden withi"
+    },
+    {
+      "n": 4,
+      "titulo": "Octopuses hunt by ‘tasting’ with their suckers | Nature",
+      "url": "https://www.nature.com/articles/d41586-023-01262-z",
+      "dominio": "nature.com",
+      "trecho": "Researchers have shown that the suckers of octopuses are covered with specialized receptors that allow them to taste by touching things. Similar receptors are also found in squid, but there are differences that mirror differences in the animals’ hunting behaviours; whereas octopuses feel for their prey, squid pull things towards themselves before deciding whether or not to eat it. Research article: Kang et al. Research article: Allard et al. Nature video: How octopuses taste with their arms [...] Corey Allard We describe this as being a chemotactile sense, which basically combines chemosensation, sensation of chemicals, with tactile sensation or touch. The types of chemicals that they're actually able to sense are very hydrophobic molecules, things that you would not expect to find in the water column in a marine environment and things that instead you would expect to find on the surface"
+    },
+    {
+      "n": 5,
+      "titulo": "Touching allows octopuses to pre-taste their food",
+      "url": "https://www.snexplores.org/article/octopus-touch-arms-suckers-taste-food",
+      "dominio": "snexplores.org",
+      "trecho": "Octopus arms attach to the animal’s head. The creature uses these arms to move, hunt and mate. Each arm has 280 suckers. Embedded in each sucker are special cells. Those cells may help an arm quickly tell whether something is a morsel of food, a spiny rock or a poisonous creature. To do this, they not only feel prey, but also taste it. [...] A whopping two-thirds of the nerve cells in an octopus reside in its arms, not its brain. All those cells allow these flexible feelers to operate almost on their own. The Harvard group focused on the arms of the California two-spot octopus (Octopus bimaculoides). They took detailed pictures. These showed what appeared to be sensory cells. Some of those cells on the surface of the suckers had endings that branched out like a tree. [...] Bellono’s group found that the second set of cells contained receptors — proteins that sense specific stimuli. No ot"
+    },
+    {
+      "n": 6,
+      "titulo": "How octopuses taste with their tentacles",
+      "url": "https://cen.acs.org/biological-chemistry/neuroscience/How-octopuses-taste-with-their-tentacles/98/i42",
+      "dominio": "cen.acs.org",
+      "trecho": "The octopus has a signature move: this spineless mastermind sweeps its sucker-studded tentacles along a surface it is exploring, simultaneously probing and grasping it. Researchers have long thought that when the animal performs this action, its suckers act as chemotactile sense organs that combine touch and taste. But there have been few investigations of their molecular mechanisms. [...] Now, researchers studying the two-spot octopus (Octopus bimaculoides) have made this molecular link. They’ve identified receptors in the octopus’s suckers that get activated upon detecting chemicals emitted by its prey (Cell, 2020, DOI: 10.1016/j.cell.2020.09.008). The study is sure to launch a deep exploration of the enigmatic creature, which has a nervous system very different from our own, says Clifton Ragsdale, a neurobiologist studying cephalopods at the University of Chicago who was not [...] A p"
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Polvos provam com o toque?",
+    "gancho_tela": "Polvos provam com o toque!",
+    "cenas": [
+      {
+        "fala": "Você sabia que os polvos conseguem sentir o gosto de algo apenas tocando no objeto?",
+        "tela": "Sentido nas ventosas",
+        "imagem_prompt": "Vertical vivid illustration of an octopus resting on a coral reef, close up on its tentacles and suction cups, cinematic lighting, no text, no people"
+      },
+      {
+        "fala": "Isso acontece porque eles possuem células sensoriais especializadas exatamente em suas ventosas.",
+        "tela": "Células sensoriais",
+        "imagem_prompt": "Vertical vivid illustration of octopus suction cups glowing with chemical sensors, underwater macro view, cinematic lighting, no text, no people"
+      },
+      {
+        "fala": "Assim, eles combinam tato e paladar para detectar substâncias químicas e gostos no ambiente.",
+        "tela": "Tato e paladar",
+        "imagem_prompt": "Vertical vivid illustration of an octopus touching a mysterious glowing shell on the ocean floor, cinematic lighting, no text, no people"
+      }
+    ],
+    "fechamento_fala": "E você, sabia dessa? Conta para mim nos comentários.",
+    "titulo": "O bizarro sentido do paladar dos polvos",
+    "descricao": "Descubra como os polvos conseguem sentir o gosto das coisas apenas usando o tato em suas ventosas.",
+    "hashtags": [
+      "animais",
+      "curiosidades",
+      "polvo",
+      "ciencia"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra como os polvos conseguem sentir o gosto das coisas apenas usando o tato em suas ventosas.\n\nFontes:\n• sciencenews.org — https://www.sciencenews.org/article/octopus-taste-touch-arm-suckers\n• nyscf.org — https://www.nyscf.org/resources/how-octopus-tentacles-act-like-tongues\n• businessinsider.com — https://www.businessinsider.com/octopuses-taste-by-touch-using-tentacles-special-receptors-2020-10\n• nature.com — https://www.nature.com/articles/d41586-023-01262-z\n• snexplores.org — https://www.snexplores.org/article/octopus-touch-arms-suckers-taste-food\n• cen.acs.org — https://cen.acs.org/biological-chemistry/neuroscience/How-octopuses-taste-with-their-tentacles/98/i42\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#animais #curiosidades #polvo #ciencia"
+  },
+  "duracao_estimada": 24,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-14T14:32:26.559Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 7
+}

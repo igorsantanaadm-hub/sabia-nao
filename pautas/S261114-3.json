@@ -1,0 +1,140 @@
+{
+  "id": "S261114-3",
+  "criada_em": "2026-11-14T14:32:26.559Z",
+  "status": "aguardando",
+  "tema": "Tempo em Vênus",
+  "categoria": "espaço",
+  "nota": 9,
+  "ideia": {
+    "tema": "Tempo em Vênus",
+    "categoria": "espaço",
+    "fato": "Um dia em Vênus (o tempo que o planeta leva para girar em torno do próprio eixo) é mais longo do que um ano em Vênus (o tempo que ele leva para dar uma volta completa ao redor do Sol).",
+    "por_que_surpreende": "Desafia a nossa lógica temporal terrestre, onde o ano é sempre muito mais longo que o dia.",
+    "busca": "Venus day longer than year astronomy facts",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Um dia em Vênus é mais longo do que um ano em Vênus.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "O tempo que o planeta leva para girar em torno do próprio eixo é de cerca de 243 dias terrestres.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "O tempo que ele leva para dar uma volta completa ao redor do Sol é de cerca de 224,7 ou 225 dias terrestres.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Um dia em Vênus (rotação em torno do próprio eixo) dura cerca de 243 dias terrestres, o que é mais longo do que o seu ano (translação ao redor do Sol), que dura cerca de 224,7 a 225 dias terrestres.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "O fato central é amplamente confirmado por múltiplas fontes confiáveis, que apontam claramente que a rotação de Vênus (dia) demora mais do que a sua translação (ano).",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Interesting facts about Venus | Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/stories/space-astronomy/interesting-facts-about-venus",
+      "dominio": "rmg.co.uk",
+      "trecho": "Interesting facts about Venus Did you know that Venus is upside down? Visit the Royal Observatory Expand your mind with these top eight facts about the planet Venus. 1. A day on Venus is longer than a year It takes Venus longer to rotate once on its axis than to complete one orbit of the Sun. That’s 243 Earth days to rotate once – the longest rotation of any planet in the Solar System – and only 224.7 Earth days to complete an orbit of the Sun. [...] 4. Venus is the second brightest natural object in the night sky after the Moon The clouds of sulphuric acid in Venus’ atmosphere make it reflective and shiny, obscuring our view of its surface. Its brightness makes it visible even during the day – if it’s clear and you know where to look. Heavenly Neighbours © Saber Karimi, shortlisted for Insight Astronomy Photographer of the Year 2017 Heavenly Neighbours © Saber Karimi, Insight Astronomy "
+    },
+    {
+      "n": 2,
+      "titulo": "Venus: Facts - NASA Science",
+      "url": "https://science.nasa.gov/venus/venus-facts",
+      "dominio": "science.nasa.gov",
+      "trecho": "Spending a day on Venus would be quite a disorienting experience — that is, if your spacecraft or spacesuit could protect you from the extreme heat and crushing air pressure. For one thing, your “day” would be 243 Earth days long — longer even than a Venus year (one trip around the Sun), which takes only 225 Earth days. For another, because of the planet's extremely slow rotation, sunrise to sunset would take 117 Earth days. And by the way, the Sun would rise in the west and set in the east, [...] One more trick of perspective: how Venus looks through binoculars or a telescope. Keep watch over many months, and you’ll notice that Venus has phases, just like our Moon — full, half, quarter, etc. The complete cycle, however, new to full, takes 584 days, while our Moon takes just a month. And it was this perspective, the phases of Venus first observed by Galileo through his telescope, that pr"
+    },
+    {
+      "n": 3,
+      "titulo": "The length of a day on Venus keeps changing | Astronomy.com",
+      "url": "https://www.astronomy.com/science/the-length-of-a-day-on-venus-keeps-changing",
+      "dominio": "astronomy.com",
+      "trecho": "On Earth, it’s easy to measure how long a day lasts. You simply pick a feature and track how long it takes for the Sun to return to the same position. Venus isn’t so simple. On Venus, a day lasts about 243 Earth-days. That’s longer than it takes the planet to complete an orbit around the Sun. So, a Venusian year actually spans just 225 Earth-days. The clouds make things even more challenging. They cover the surface and make it difficult to locate features. [...] So what’s changing the planet’s rotation rate? Previous studies have shown that the heavy atmosphere, far thicker than Earth’s, can affect the planet’s spin. Gravitational tugs from Earth and the Sun may also play a role in changing the length of the day. That means any given day on Venus (which, again, lasts 243 Earth days) might be slightly longer or shorter than the one before, depending on the weather. Venus won’t stop spinni"
+    },
+    {
+      "n": 4,
+      "titulo": "Why is a day on Venus is longer than a year? The atmosphere may be to blame. | Space",
+      "url": "https://www.space.com/venus-atomphere-slows-down-rotation",
+      "dominio": "space.com",
+      "trecho": "sun in 225 Earth days, it takes 243 Earth days for the planet to spin around its axis. That means that a year on Venus is shorter than a day! [...] A new study by University of California astrophysicist Stephen Kane now suggests that the thick and stormy Venus atmosphere might be the cause. \"We think of the atmosphere as a thin, almost separate layer on top of a planet that has minimal interaction with the solid planet,\" Kane said in a statement. \"Venus' powerful atmosphere teaches us that it’s a much more integrated part of the planet that affects absolutely everything, even how fast the planet rotates.\" [...] Tidal locking happens over long periods of time. It may take millions of years for the year to fall in sync with the day. To investigate why Venus' rotation is so slow, Kane first calculated how long it would take for a planet like Venus to get tidally locked. The calculation fact"
+    },
+    {
+      "n": 5,
+      "titulo": "Astronomy Photographer of the Year - Business Insider",
+      "url": "https://www.businessinsider.com/astronomy-photographer-of-the-year-2013-9",
+      "dominio": "businessinsider.com",
+      "trecho": "\"For those lucky enough to see it, the transit of Venus was one of the astronomical highlights of 2012. As the Planet took just six hours to cross the face of the Sun, cloudy weather was a potential disaster for observers — the next transit will not take place until 2117. Here, the final moments of the transit are revealed by a chance gap in the clouds, allowing the photographer to capture the picture of a lifetime. Extreme care should always be taken when photographing the Sun as its heat and [...] \"At a glance, this image may seem like a post-processed montage of objects from three separate images. However the truth is that they were all captured together providing the viewer with an amazing view of the Solar System, galaxy and Universe. Comet Lemmon only comes into our neighborhood every 11,000 years, racing around our Sun and back out to the far reaches of the Solar System. The light"
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Já pensou um dia durar mais que um ano?",
+    "gancho_tela": "Dia maior que o ano?",
+    "cenas": [
+      {
+        "fala": "No planeta Vênus, a rotação em torno do próprio eixo é extremamente lenta.",
+        "tela": "Rotação muito lenta",
+        "imagem_prompt": "Vertical vivid illustration of the planet Venus in deep space with cinematic lighting, no text, no logos"
+      },
+      {
+        "fala": "Um dia inteiro por lá dura cerca de duzentos e quarenta e três dias terrestres.",
+        "tela": "243 dias terrestres",
+        "imagem_prompt": "Vertical vivid illustration of a desolate rocky landscape on Venus under a glowing toxic yellow sky, cinematic lighting, no text"
+      },
+      {
+        "fala": "Enquanto isso, o ano venusiano, que é a volta ao redor do Sol, leva cerca de duzentos e vinte e quatro vírgula sete dias.",
+        "tela": "224,7 dias terrestres o ano",
+        "imagem_prompt": "Vertical vivid illustration of Venus orbiting the bright Sun in the distance, cinematic lighting, no text"
+      }
+    ],
+    "fechamento_fala": "E você, sabia dessa?",
+    "titulo": "O planeta onde o dia é mais longo que o ano",
+    "descricao": "Descubra como em Vênus o tempo de rotação é maior do que o tempo de translação ao redor do Sol.",
+    "hashtags": [
+      "venus",
+      "espaco",
+      "astronomia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra como em Vênus o tempo de rotação é maior do que o tempo de translação ao redor do Sol.\n\nFontes:\n• rmg.co.uk — https://www.rmg.co.uk/stories/space-astronomy/interesting-facts-about-venus\n• astronomy.com — https://www.astronomy.com/science/the-length-of-a-day-on-venus-keeps-changing\n• space.com — https://www.space.com/venus-atomphere-slows-down-rotation\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#venus #espaco #astronomia #curiosidades"
+  },
+  "duracao_estimada": 28,
+  "alertas": [
+    "gancho longo (9 palavras; o ideal é até 2 s, umas 5 palavras)"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-14T14:32:26.559Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 8
+}

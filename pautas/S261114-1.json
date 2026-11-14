@@ -1,0 +1,103 @@
+{
+  "id": "S261114-1",
+  "criada_em": "2026-11-14T14:32:26.559Z",
+  "status": "aguardando",
+  "tema": "Água na Terra e no Espaço",
+  "categoria": "ciência do cotidiano",
+  "nota": 9.7,
+  "ideia": {
+    "tema": "Água na Terra e no Espaço",
+    "categoria": "ciência do cotidiano",
+    "fato": "Existe uma nuvem de vapor d'água no espaço profundo que contém 140 trilhões de vezes mais água do que todos os oceanos da Terra combinados.",
+    "por_que_surpreende": "Revela que a água não é exclusiva ou escassa no universo, existindo em escalas astronômicas absurdas.",
+    "busca": "largest water reservoir in universe space cloud",
+    "nota_surpresa": 10,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Existe uma nuvem de vapor d'água no espaço profundo que contém 140 trilhões de vezes mais água do que todos os oceanos da Terra combinados.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "Existe uma nuvem de vapor d'água no espaço profundo (ao redor do quasar APM 08279+5255) que contém 140 trilhões de vezes mais água do que todos os oceanos da Terra combinados.",
+    "ressalvas": "A água está sob a forma de vapor em uma região ao redor de um quasar a mais de 12 bilhões de anos-luz da Terra.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente respaldado pelas fontes científicas apresentadas, incluindo dados oficiais da NASA.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Deep-space water reservoir contains trillions of times more water than all Earth’s oceans combined - The Brighter Side of News",
+      "url": "https://www.thebrighterside.news/post/deep-space-water-reservoir-contains-trillions-of-times-more-water-than-all-earths-oceans-combined",
+      "dominio": "thebrighterside.news",
+      "trecho": "A cloud of water larger than anything ever seen in space has turned up around one of the brightest objects in the early universe. The reservoir surrounds the quasar APM 08279+5255, a blazing source powered by a supermassive black hole more than 12 billion light-years from Earth. [...] Joshua Shavit Joseph Shavit Add as a preferred source in Google Astronomers found the largest known water reservoir around a distant quasar, revealing extreme conditions in the early universe. Astronomers found the largest known water reservoir around a distant quasar, revealing extreme conditions in the early universe. (CREDIT: CC BY-SA 4.0) [...] One well-known interstellar cloud where scientists have found water is the Orion Nebula (Messier 42 or M42). The Orion Nebula is a massive star-forming region located about 1,344 light-years away from Earth. Observations using various telescopes, including the He"
+    },
+    {
+      "n": 2,
+      "titulo": "A colossal water reservoir—140,000 trillion times Earth's supply—at ...",
+      "url": "https://www.futura-sciences.com/en/a-colossal-water-reservoir-140000-trillion-times-earths-supply-at-the-heart-of-the-universe_21025",
+      "dominio": "futura-sciences.com",
+      "trecho": "Astronomers have discovered the largest reservoir of water in the known universe — holding an astonishing 140 trillion times more water than all"
+    },
+    {
+      "n": 3,
+      "titulo": "Astronomers Find Largest, Most Distant Reservoir of Water | NASA Jet Propulsion Laboratory (JPL)",
+      "url": "https://www.jpl.nasa.gov/news/astronomers-find-largest-most-distant-reservoir-of-water",
+      "dominio": "jpl.nasa.gov",
+      "trecho": "JPL Logo JPL Logo Stars and Galaxies .3 min read Astronomers Find Largest, Most Distant Reservoir of Water Jet Propulsion Laboratory July 22, 2011 [...] and Eric Murphy of the Carnegie Institute of Science, Pasadena. [...] Bradford's team made their observations starting in 2008, using an instrument called \"Z-Spec\" at the California Institute of Technology's Submillimeter Observatory, a 33-foot (10-meter) telescope near the summit of Mauna Kea in Hawaii. Follow-up observations were made with the Combined Array for Research in Millimeter-Wave Astronomy (CARMA), an array of radio dishes in the Inyo Mountains of Southern California."
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Água infinita no espaço?",
+    "gancho_tela": "Água infinita no espaço!",
+    "cenas": [
+      {
+        "fala": "Cientistas descobriram uma enorme nuvem de vapor d'água no espaço profundo.",
+        "tela": "Vapor d'água no espaço",
+        "imagem_prompt": "vivid illustration of a massive cosmic water vapor cloud in deep space, cinematic lighting, vertical"
+      },
+      {
+        "fala": "Essa nuvem fica ao redor de um quasar a mais de doze bilhões de anos-luz da Terra.",
+        "tela": "Quasar distante",
+        "imagem_prompt": "vivid illustration of a glowing quasar in the distant universe, cinematic lighting, vertical"
+      },
+      {
+        "fala": "Ela contém cento e quarenta trilhões de vezes mais água do que todos os oceanos da Terra combinados.",
+        "tela": "140 trilhões de vezes mais água",
+        "imagem_prompt": "vivid illustration comparing ocean water volume to a massive space cloud, cinematic lighting, vertical"
+      }
+    ],
+    "fechamento_fala": "E você, sabia dessa?",
+    "titulo": "A maior reserva de água do universo",
+    "descricao": "Descubra a colossal nuvem de vapor d'água localizada a mais de doze bilhões de anos-luz da Terra.",
+    "hashtags": [
+      "ciencia",
+      "espacio",
+      "curiosidades",
+      "universo"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra a colossal nuvem de vapor d'água localizada a mais de doze bilhões de anos-luz da Terra.\n\nFontes:\n• thebrighterside.news — https://www.thebrighterside.news/post/deep-space-water-reservoir-contains-trillions-of-times-more-water-than-all-earths-oceans-combined\n• futura-sciences.com — https://www.futura-sciences.com/en/a-colossal-water-reservoir-140000-trillion-times-earths-supply-at-the-heart-of-the-universe_21025\n• jpl.nasa.gov — https://www.jpl.nasa.gov/news/astronomers-find-largest-most-distant-reservoir-of-water\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#ciencia #espacio #curiosidades #universo"
+  },
+  "duracao_estimada": 23,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-14T14:32:26.559Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 6
+}
