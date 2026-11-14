@@ -205,4 +205,67 @@ t('Telegram: mensagem da pauta mostra fato, fontes, roteiro e alertas', () => {
   for (const x of b) assert.ok(Buffer.byteLength(x) <= 64, 'botão passa de 64 bytes (limite do Telegram)');
 });
 
+// ================================================================== Etapa 3: cliques
+const k = require('./cliques');
+const pautaTeste = () => ({
+  id: 'S261114-1', status: 'aguardando', tema: 'Corações do polvo', categoria: 'animais', criada_em: '2026-11-14T09:10:00Z',
+  checagem: r.aplicarRegras(copia({ veredito: 'PASSA', fato_corrigido: 'O polvo tem três corações.', ressalvas: '',
+    afirmacoes: [{ texto: 'polvo tem três corações', status: 'CONFIRMADO', fontes: [1, 4] }] }), fontesTeste),
+  fontes: fontesTeste.map(f => Object.assign({ url: 'https://' + f.dominio + '/x' }, f)),
+  roteiro: Object.assign({ hashtags: ['polvo'] }, copia(roteiroBom)), alertas: [], historico: [], telegram_msg: 50, mensagens: [48, 50],
+});
+
+t('cliques: só aceita botões no formato certo', () => {
+  assert.deepStrictEqual(k.lerCallback('ap|S261114-1'), { acao: 'ap', id: 'S261114-1' });
+  assert.strictEqual(k.lerCallback('ap|../../segredo'), null);
+  assert.strictEqual(k.lerCallback('xx|S261114-1'), null);
+});
+
+t('cliques: aprovar grava o fato no banco (com fontes) e fecha a pauta', () => {
+  const p = pautaTeste();
+  const res = k.aplicarAcao(p, 'ap', '08h33', '2026-11-14T11:33:00Z');
+  assert.strictEqual(p.status, 'aprovada');
+  assert.strictEqual(res.botoes, 'nenhum');
+  const fato = res.registros.find(x => x.arquivo === 'fatos').dados;
+  assert.strictEqual(fato.fato, 'O polvo tem três corações.');
+  assert.deepStrictEqual(fato.fontes.map(f => f.site), ['g1.globo.com', 'nationalgeographic.com']);
+  assert.strictEqual(res.registros.find(x => x.arquivo === 'temas').dados.status, 'aprovada');
+  // clicar de novo não faz nada
+  const de = k.aplicarAcao(p, 'de', '09h00');
+  assert.strictEqual(p.status, 'aprovada');
+  assert.ok(!de.salvar);
+});
+
+t('cliques: guardar mantém os botões; depois dá para aprovar', () => {
+  const p = pautaTeste();
+  assert.strictEqual(k.aplicarAcao(p, 'gu', '08h33').botoes, 'principal');
+  assert.strictEqual(p.status, 'guardada');
+  k.aplicarAcao(p, 'ap', '10h33');
+  assert.strictEqual(p.status, 'aprovada');
+});
+
+t('cliques: descartar registra o motivo; ajustar abre o submenu e pede reescrita', () => {
+  const p = pautaTeste();
+  assert.strictEqual(k.aplicarAcao(pautaTeste(), 'aj', '08h33').botoes, 'submenu');
+  assert.ok(k.aplicarAcao(pautaTeste(), 'gc', '08h33').reescrever.includes('gancho'));
+  assert.ok(k.aplicarAcao(pautaTeste(), 'en', '08h33').reescrever.includes('curto'));
+  const res = k.aplicarAcao(p, 'de', '08h33');
+  assert.strictEqual(p.status, 'descartada');
+  assert.strictEqual(res.registros[0].dados.motivo, 'você descartou');
+});
+
+t('cliques: pauta que não existe dá aviso, sem quebrar', () => {
+  assert.ok(k.aplicarAcao(null, 'ap', '08h33').aviso.includes('não encontrada'));
+});
+
+t('comandos: /tema, /fila e resposta a mensagem da pauta', () => {
+  assert.deepStrictEqual(k.lerComando('/tema por que o mar é salgado'), { comando: 'tema', resto: 'por que o mar é salgado' });
+  assert.deepStrictEqual(k.lerComando('/fila@RoboSabiaBot'), { comando: 'fila', resto: '' });
+  assert.strictEqual(k.lerComando('mais engraçado'), null);
+  const ps = [pautaTeste()];
+  assert.strictEqual(k.pautaDaMensagem(ps, 48).id, 'S261114-1');
+  assert.strictEqual(k.pautaDaMensagem(ps, 999), null);
+  assert.ok(k.resumoFila(ps).includes('1 esperando'));
+});
+
 console.log('\n' + n + ' testes passaram.');

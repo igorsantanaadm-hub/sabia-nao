@@ -1,0 +1,208 @@
+// 👆 Robô Sabia Não? — CLIQUES DO TELEGRAM (Etapa 3)
+// Acorda de 2 em 2 horas (7h–23h), lê os botões e mensagens pendentes e atualiza as pautas.
+// Botões: ✅ Aprovar · ✏️ Ajustar (novo gancho, mais curto, instrução livre) · 💾 Guardar · 🗑 Descartar
+// Comandos: /tema <assunto> · /guardadas · /fila · /ajuda
+// Responder a mensagem de uma pauta com um texto = pedir um ajuste livre no roteiro.
+const fs = require('fs');
+const path = require('path');
+const c = require('./comum');
+const r = require('./regras');
+
+// ------------------------------------------------------------------ pautas no disco
+function lerPauta(id) {
+  if (!c.ID_VALIDO.test(id)) return null;   // id fora do padrão: nem tenta abrir arquivo
+  return c.lerJson(path.join(c.ARQ.pautas, id + '.json'), null);
+}
+const salvarPauta = p => c.salvarJson(path.join(c.ARQ.pautas, p.id + '.json'), p);
+function todasPautas() {
+  if (!fs.existsSync(c.ARQ.pautas)) return [];
+  return fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json')).map(a => lerPauta(a.slice(0, -5))).filter(Boolean);
+}
+// Qual pauta é dona desta mensagem do Telegram? (para quando você responde a mensagem com um pedido)
+function pautaDaMensagem(pautas, msgId) {
+  return pautas.find(p => p.telegram_msg === msgId || (p.mensagens || []).includes(msgId)) || null;
+}
+
+// ------------------------------------------------------------------ botões
+const BOTOES = id => ({ inline_keyboard: [
+  [{ text: '✅ Aprovar', callback_data: 'ap|' + id }, { text: '✏️ Ajustar', callback_data: 'aj|' + id }],
+  [{ text: '💾 Guardar', callback_data: 'gu|' + id }, { text: '🗑 Descartar', callback_data: 'de|' + id }],
+] });
+const SUBMENU = id => ({ inline_keyboard: [
+  [{ text: '🪝 Novo gancho', callback_data: 'gc|' + id }, { text: '✂️ Mais curto', callback_data: 'en|' + id }],
+  [{ text: '💬 Instrução livre', callback_data: 'li|' + id }, { text: '↩️ Voltar', callback_data: 'vo|' + id }],
+] });
+const SEM_BOTOES = { inline_keyboard: [] };
+
+// ------------------------------------------------------------------ regras puras (testáveis sem internet)
+function lerCallback(data) {
+  const m = String(data || '').match(/^(ap|aj|gu|de|gc|en|li|vo)\|(S\d{6}-\d+)$/);
+  return m ? { acao: m[1], id: m[2] } : null;
+}
+const fechada = p => p.status === 'aprovada' || p.status === 'descartada';
+
+function lerComando(texto) {
+  const m = String(texto || '').trim().match(/^\/(\w+)(?:@\w+)?\s*([\s\S]*)$/);
+  return m ? { comando: m[1].toLowerCase(), resto: m[2].trim() } : null;
+}
+
+// Aplica um clique à pauta e diz o que fazer no Telegram (aqui dentro não tem internet):
+// { salvar, botoes: 'principal'|'submenu'|'nenhum'|null, aviso (balãozinho), mensagem (mensagem nova), reescrever, registros }
+function aplicarAcao(pauta, acao, hora, agora = new Date().toISOString()) {
+  if (!pauta) return { aviso: 'pauta não encontrada no repositório' };
+  if (fechada(pauta) && acao !== 'vo') return { aviso: 'já ' + pauta.status + ': clique sem efeito', botoes: 'nenhum' };
+  const marca = a => (pauta.historico = pauta.historico || []).push({ ts: agora, acao: a });
+  const tema = { data: agora, id: pauta.id, tema: pauta.tema, categoria: pauta.categoria, fato: pauta.checagem.fato_corrigido };
+
+  if (acao === 'ap') {
+    pauta.status = 'aprovada'; pauta.aprovada_em = agora; marca('aprovada');
+    const alertas = (pauta.alertas || []).length;
+    return { salvar: true, botoes: 'nenhum',
+      mensagem: '✅ ' + pauta.id + ' aprovada às ' + hora + (alertas ? ' (tinha ' + alertas + ' alerta' + (alertas > 1 ? 's' : '') + ')' : '') +
+        '. Entrou na fila de produção do vídeo.',
+      registros: [{ arquivo: 'temas', dados: Object.assign(tema, { status: 'aprovada' }) }, { arquivo: 'fatos', dados: registroFato(pauta, agora) }] };
+  }
+  if (acao === 'de') {
+    pauta.status = 'descartada'; marca('descartada');
+    return { salvar: true, botoes: 'nenhum', mensagem: '🗑 ' + pauta.id + ' descartada às ' + hora + '. O assunto não volta tão cedo.',
+      registros: [{ arquivo: 'temas', dados: Object.assign(tema, { status: 'descartada', motivo: 'você descartou' }) }] };
+  }
+  if (acao === 'gu') {
+    if (pauta.status === 'guardada') return { aviso: 'já está guardada' };
+    pauta.status = 'guardada'; marca('guardada');
+    return { salvar: true, botoes: 'principal', mensagem: '💾 ' + pauta.id + ' guardada. Os botões continuam valendo; /guardadas mostra a lista.',
+      registros: [{ arquivo: 'temas', dados: Object.assign(tema, { status: 'guardada' }) }] };
+  }
+  if (acao === 'aj') return { botoes: 'submenu', aviso: 'escolha o ajuste' };
+  if (acao === 'vo') return { botoes: fechada(pauta) ? 'nenhum' : 'principal', aviso: 'ok' };
+  if (acao === 'gc') return { reescrever: 'Troque SÓ o gancho (gancho_fala e gancho_tela) por um bem mais forte, de até 5 palavras. Mantenha o resto igual.', aviso: 'gerando novo gancho…' };
+  if (acao === 'en') return { reescrever: 'Deixe o roteiro uns 30% mais curto, mantendo o gancho e o fato central. Corte o que for menos surpreendente.', aviso: 'encurtando…' };
+  if (acao === 'li') return { aviso: 'Responda a mensagem da pauta com o que quer mudar',
+    mensagem: '💬 Para um ajuste livre em ' + pauta.id + ': toque e segure a mensagem da pauta, escolha "Responder" e escreva o que quer mudar (ex.: "fale do cobre no sangue" ou "tom mais engraçado"). O robô refaz o roteiro na próxima leitura.' };
+  return { aviso: 'botão desconhecido' };
+}
+
+// O que vai para o banco de fatos (matéria-prima do livro no futuro)
+function registroFato(pauta, agora) {
+  return {
+    id: pauta.id, aprovado_em: agora, data_checagem: pauta.criada_em,
+    fato: pauta.checagem.fato_corrigido, explicacao: pauta.roteiro.descricao, ressalvas: pauta.checagem.ressalvas || '',
+    categoria: pauta.categoria, tags: pauta.roteiro.hashtags || [],
+    fontes: r.fontesUsadas(pauta.checagem, pauta.fontes).map(f => ({ site: f.dominio, url: f.url, titulo: f.titulo })),
+    video_id: pauta.id,
+  };
+}
+
+// Resumo da fila (comando /fila e mensagem depois de aprovar)
+function resumoFila(pautas) {
+  const conta = s => pautas.filter(p => p.status === s).length;
+  return '📦 Fila: ' + conta('aprovada') + ' aprovada(s) esperando vídeo · ' + conta('guardada') + ' guardada(s) · ' + conta('aguardando') + ' esperando sua decisão.';
+}
+
+const AJUDA = ['🤖 Comandos do Robô Sabia Não?',
+  '/tema <assunto> — sugere um tema para as próximas pautas (ex.: /tema por que o mar é salgado)',
+  '/guardadas — mostra as pautas guardadas, com os botões de novo',
+  '/fila — quantas pautas estão aprovadas, guardadas e esperando',
+  '/ajuda — esta lista',
+  '',
+  'Para ajustar um roteiro com suas palavras: responda a mensagem da pauta.',
+  'O robô lê o Telegram de 2 em 2 horas (7h às 23h).'].join('\n');
+
+// ------------------------------------------------------------------ Telegram
+async function botoesNaMensagem(msgId, botoes) {
+  if (!msgId) return;
+  try { await c.chamarTelegram('editMessageReplyMarkup', { chat_id: c.segredo('TELEGRAM_CHAT_ID'), message_id: msgId, reply_markup: botoes }); }
+  catch (e) { if (!/not modified/i.test(e.message)) c.log('não consegui trocar os botões:', e.message); }
+}
+async function responderClique(cbId, texto) {
+  // clique antigo (mais de algumas horas) não aceita resposta: tudo bem, a mensagem nova avisa
+  try { await c.chamarTelegram('answerCallbackQuery', { callback_query_id: cbId, text: String(texto || '').slice(0, 190) }); } catch (e) { /* ignora */ }
+}
+
+// Reescreve o roteiro (novo gancho, mais curto ou instrução livre) e manda a versão nova
+async function reescrever(cfg, pauta, instrucao) {
+  const { escrever, formatarPauta } = require('./pautas');
+  const novo = await escrever(cfg, pauta.ideia, pauta.checagem,
+    'ROTEIRO ATUAL (JSON):\n' + JSON.stringify(pauta.roteiro) + '\n\nPEDIDO DE AJUSTE DO DONO DO CANAL: ' + instrucao +
+    '\nMantenha todas as regras (só o fato checado, números por extenso na fala).');
+  novo.descricao_final = r.montarDescricao(novo.descricao, r.fontesUsadas(pauta.checagem, pauta.fontes), novo.hashtags);
+  pauta.roteiro = novo;
+  pauta.versao = (pauta.versao || 1) + 1;
+  pauta.duracao_estimada = r.estimarDuracao(novo);
+  pauta.alertas = r.travas(novo, pauta.fontes, cfg);
+  (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'ajuste: ' + instrucao.slice(0, 120) });
+  await botoesNaMensagem(pauta.telegram_msg, SEM_BOTOES);   // a versão antiga perde os botões
+  const ids = await c.telegram('✏️ VERSÃO ' + pauta.versao + '\n' + formatarPauta(pauta, 1, 1), BOTOES(pauta.id));
+  pauta.mensagens = (pauta.mensagens || []).concat(pauta.telegram_msg ? [pauta.telegram_msg] : [], ids);
+  pauta.telegram_msg = ids[ids.length - 1];
+  salvarPauta(pauta);
+}
+
+// ------------------------------------------------------------------ principal
+async function principal() {
+  const cfg = c.lerConfig();
+  const meuChat = String(c.segredo('TELEGRAM_CHAT_ID'));
+  const offset = (c.lerJson(c.ARQ.offset, {}) || {}).offset || 0;
+  const updates = await c.chamarTelegram('getUpdates', { offset, timeout: 0, allowed_updates: ['callback_query', 'message'] }) || [];
+  c.log(updates.length + ' novidade(s) no Telegram');
+  let ultimo = offset - 1;
+
+  for (const u of updates) {
+    ultimo = Math.max(ultimo, u.update_id);
+    try {
+      // --- clique em botão
+      if (u.callback_query) {
+        const q = u.callback_query;
+        if (String(q.from && q.from.id) !== meuChat && String(q.message && q.message.chat.id) !== meuChat) continue;  // só você manda no robô
+        const cb = lerCallback(q.data);
+        if (!cb) { await responderClique(q.id, 'botão antigo ou inválido'); continue; }
+        const pauta = lerPauta(cb.id);
+        const res = aplicarAcao(pauta, cb.acao, c.horaBR());
+        await responderClique(q.id, res.aviso || 'ok');
+        if (res.salvar) salvarPauta(pauta);
+        for (const reg of res.registros || []) c.acrescentarJsonl(c.ARQ[reg.arquivo], reg.dados);
+        const alvo = q.message && q.message.message_id;
+        if (res.botoes === 'principal') await botoesNaMensagem(alvo, BOTOES(cb.id));
+        if (res.botoes === 'submenu') await botoesNaMensagem(alvo, SUBMENU(cb.id));
+        if (res.botoes === 'nenhum') await botoesNaMensagem(alvo, SEM_BOTOES);
+        if (res.mensagem) await c.telegram(res.mensagem + (cb.acao === 'ap' ? '\n' + resumoFila(todasPautas()) : ''));
+        if (res.reescrever) await reescrever(cfg, pauta, res.reescrever);
+        continue;
+      }
+      // --- mensagem de texto
+      const m = u.message;
+      if (!m || String(m.chat && m.chat.id) !== meuChat || !m.text) continue;
+      const cmd = lerComando(m.text);
+      if (cmd && cmd.comando === 'tema') {
+        if (!cmd.resto) { await c.telegram('Escreva o assunto depois do comando. Ex.: /tema por que o mar é salgado'); continue; }
+        c.acrescentarJsonl(c.ARQ.temas, { data: new Date().toISOString(), tema: cmd.resto.slice(0, 200), origem: 'você', status: 'sugerida' });
+        await c.telegram('📝 Anotado: "' + cmd.resto.slice(0, 200) + '". Entra nas ideias da próxima rodada de pautas (6h07).');
+      } else if (cmd && cmd.comando === 'guardadas') {
+        const g = todasPautas().filter(p => p.status === 'guardada');
+        if (!g.length) await c.telegram('💾 Nenhuma pauta guardada.');
+        for (const p of g) {
+          const ids = await c.telegram('💾 ' + p.id + ' · ' + p.categoria + '\n' + p.checagem.fato_corrigido + '\n(~' + p.duracao_estimada + ' s · título: ' + p.roteiro.titulo + ')', BOTOES(p.id));
+          p.mensagens = (p.mensagens || []).concat(ids); salvarPauta(p);
+        }
+      } else if (cmd && cmd.comando === 'fila') {
+        await c.telegram(resumoFila(todasPautas()));
+      } else if (m.reply_to_message) {
+        const pauta = pautaDaMensagem(todasPautas(), m.reply_to_message.message_id);
+        if (!pauta) await c.telegram('Não achei a pauta dessa mensagem. Responda a mensagem que tem os botões.');
+        else if (fechada(pauta)) await c.telegram('A pauta ' + pauta.id + ' já está ' + pauta.status + '; não dá mais para ajustar.');
+        else await reescrever(cfg, pauta, m.text.slice(0, 500));
+      } else {
+        await c.telegram(AJUDA);
+      }
+    } catch (e) {
+      // um erro numa novidade não trava as outras
+      await c.avisarErro('cliques — novidade ' + u.update_id, e);
+      process.exitCode = 1;
+    }
+  }
+  // confirma para o Telegram que as novidades foram lidas (senão voltariam na próxima leitura)
+  if (updates.length) c.salvarJson(c.ARQ.offset, { offset: ultimo + 1, atualizado: new Date().toISOString() });
+}
+
+if (require.main === module) principal().catch(async e => { await c.avisarErro('cliques', e); process.exit(1); });
+module.exports = { lerCallback, lerComando, aplicarAcao, registroFato, resumoFila, pautaDaMensagem, BOTOES, SUBMENU };

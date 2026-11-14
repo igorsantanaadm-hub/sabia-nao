@@ -21,6 +21,13 @@ function assuntosUsados(cfg, agora = Date.now()) {
   return usados;
 }
 
+// Temas sugeridos por você com /tema que ainda não entraram numa rodada
+function sugestoesPendentes() {
+  const temas = c.lerJsonl(c.ARQ.temas);
+  const usadas = new Set(temas.filter(t => t.status === 'sugestao_usada').map(t => t.tema));
+  return [...new Set(temas.filter(t => t.status === 'sugerida' && !usadas.has(t.tema)).map(t => t.tema))];
+}
+
 // Próximo número de pauta do dia (se o robô rodar duas vezes no mesmo dia, não repete ID)
 function proximoNumero(agora = new Date()) {
   const prefixo = c.novoId(0, agora).replace(/-0$/, '-');
@@ -32,15 +39,17 @@ function proximoNumero(agora = new Date()) {
 }
 
 // ------------------------------------------------------------------ 1. ideias
-async function ideias(cfg, usados) {
+async function ideias(cfg, usados, sugestoes = []) {
   const schema = { type: 'OBJECT', properties: { ideias: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
     tema: { type: 'STRING' }, categoria: { type: 'STRING', enum: cfg.categorias }, fato: { type: 'STRING' },
-    por_que_surpreende: { type: 'STRING' }, busca: { type: 'STRING' },
+    por_que_surpreende: { type: 'STRING' }, busca: { type: 'STRING' }, sugestao_do_dono: { type: 'BOOLEAN' },
     nota_surpresa: { type: 'INTEGER' }, nota_visual: { type: 'INTEGER' }, nota_checavel: { type: 'INTEGER' },
   }, required: ['tema', 'categoria', 'fato', 'por_que_surpreende', 'busca', 'nota_surpresa', 'nota_visual', 'nota_checavel'] } } },
   required: ['ideias'] };
   const pedido = 'Proponha ' + (cfg.ideias_por_dia || 10) + ' ideias.\nCATEGORIAS: ' + cfg.categorias.join(', ') +
-    '\nASSUNTOS JÁ USADOS (não repita):\n' + (usados.slice(-150).map(u => '- ' + u.slice(0, 120)).join('\n') || '(nenhum ainda)');
+    '\nASSUNTOS JÁ USADOS (não repita):\n' + (usados.slice(-150).map(u => '- ' + u.slice(0, 120)).join('\n') || '(nenhum ainda)') +
+    (sugestoes.length ? '\nSUGESTÕES DO DONO DO CANAL (transforme cada uma em uma ideia com fato checável e marque sugestao_do_dono = true):\n' +
+      sugestoes.map(t => '- ' + t).join('\n') : '');
   const resp = await s.gemini(cfg, P.IDEIAS, pedido, schema, 0.9, 'Ideias');
   return resp.ideias || [];
 }
@@ -75,7 +84,7 @@ async function checar(cfg, ideia, fontes) {
 }
 
 // ------------------------------------------------------------------ 4. roteiro
-async function escrever(cfg, ideia, checagem) {
+async function escrever(cfg, ideia, checagem, extra) {
   const schema = { type: 'OBJECT', properties: {
     gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' },
     cenas: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
@@ -86,7 +95,8 @@ async function escrever(cfg, ideia, checagem) {
   }, required: ['gancho_fala', 'gancho_tela', 'cenas', 'fechamento_fala', 'titulo', 'descricao', 'hashtags', 'produto'] };
   const confirmadas = checagem.afirmacoes.filter(a => a.status === 'CONFIRMADO').map(a => '- ' + a.texto).join('\n');
   const pedido = 'FATO CHECADO: ' + checagem.fato_corrigido + '\nAFIRMAÇÕES CONFIRMADAS:\n' + confirmadas +
-    (checagem.ressalvas ? '\nRESSALVAS (não afirme o contrário disso): ' + checagem.ressalvas : '') + '\nCATEGORIA: ' + ideia.categoria;
+    (checagem.ressalvas ? '\nRESSALVAS (não afirme o contrário disso): ' + checagem.ressalvas : '') + '\nCATEGORIA: ' + ideia.categoria +
+    (extra ? '\n\n' + extra : '');
   const sistema = P.ROTEIRO.replace('{MIN}', cfg.duracao_min_seg).replace('{MAX}', cfg.duracao_max_seg);
   return s.gemini(cfg, sistema, pedido, schema, 0.7, 'Roteiro');
 }
@@ -118,10 +128,7 @@ function formatarPauta(p, ordem, total) {
   if (p.alertas.length) { l.push(''); l.push('⚠️ Alertas:'); for (const a of p.alertas) l.push('• ' + a); }
   return l.join('\n');
 }
-const BOTOES = id => ({ inline_keyboard: [
-  [{ text: '✅ Aprovar', callback_data: 'ap|' + id }, { text: '✏️ Ajustar', callback_data: 'aj|' + id }],
-  [{ text: '💾 Guardar', callback_data: 'gu|' + id }, { text: '🗑 Descartar', callback_data: 'de|' + id }],
-] });
+const { BOTOES } = require('./cliques');
 
 // ------------------------------------------------------------------ principal
 async function principal() {
@@ -132,16 +139,19 @@ async function principal() {
   try {
     // 1. ideias e triagem
     const usados = assuntosUsados(cfg);
-    const lista = await ideias(cfg, usados);
+    const sugestoes = sugestoesPendentes();
+    const lista = await ideias(cfg, usados, sugestoes);
+    for (const ideia of lista) if (ideia.sugestao_do_dono) { ideia.nota_surpresa = (+ideia.nota_surpresa || 0) + 3; ideia.origem = 'você'; }
+    for (const t of sugestoes) c.acrescentarJsonl(c.ARQ.temas, { data: hoje, tema: t, origem: 'você', status: 'sugestao_usada' });
     const { escolhidas, descartadas } = r.escolherCandidatas(lista, usados, cfg.categorias, 5);
     c.log(lista.length + ' ideias; ' + escolhidas.length + ' candidatas');
-    for (const d of descartadas) c.acrescentarJsonl(c.ARQ.temas, { data: hoje, tema: d.tema, categoria: d.categoria, fato: d.fato, nota: d.nota, origem: 'ia', status: 'descartada', motivo: d.motivo });
+    for (const d of descartadas) c.acrescentarJsonl(c.ARQ.temas, { data: hoje, tema: d.tema, categoria: d.categoria, fato: d.fato, nota: d.nota, origem: d.origem || 'ia', status: 'descartada', motivo: d.motivo });
 
     // 2 a 4. para cada candidata: pesquisa, checagem e roteiro, até juntar as pautas do dia
     const prontas = [];
     let numero = proximoNumero(agora);
     for (const ideia of escolhidas) {
-      const registro = { data: hoje, tema: ideia.tema, categoria: ideia.categoria, fato: ideia.fato, nota: ideia.nota, origem: 'ia' };
+      const registro = { data: hoje, tema: ideia.tema, categoria: ideia.categoria, fato: ideia.fato, nota: ideia.nota, origem: ideia.origem || 'ia' };
       if (prontas.length >= cfg.pautas_por_dia) { c.acrescentarJsonl(c.ARQ.temas, Object.assign(registro, { status: 'reserva', motivo: 'sobrou (já tinha as pautas do dia)' })); continue; }
       c.log('→ ' + ideia.tema + ' (nota ' + ideia.nota + ')');
       passo = 'pesquisa';
@@ -179,6 +189,7 @@ async function principal() {
     for (const [i, p] of prontas.entries()) {
       const ids = await c.telegram(formatarPauta(p, i + 1, prontas.length), BOTOES(p.id));
       p.telegram_msg = ids[ids.length - 1];
+      p.mensagens = ids;
       c.salvarJson(path.join(c.ARQ.pautas, p.id + '.json'), p);
       await c.dormir(1200);
     }
@@ -191,4 +202,4 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { formatarPauta, BOTOES, assuntosUsados, proximoNumero };
+module.exports = { formatarPauta, BOTOES, escrever, assuntosUsados, sugestoesPendentes, proximoNumero };

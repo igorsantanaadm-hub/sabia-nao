@@ -5,4 +5,4 @@
 | Telegram (bot) | grátis | sem limite prático para 1 chat | 14/11/2026 |
 | Gemini (Google AI Studio) | grátis | cota por minuto e por dia do modelo; robô usa ~15–20 chamadas/dia | 14/11/2026 |
 | Tavily | Researcher (grátis) | 1.000 créditos/mês; robô usa ~5–10/dia (busca básica = 1) | 14/11/2026 |
-| GitHub Actions | grátis (repo privado) | 2.000 min/mês; pautas ~5 min/dia | 14/11/2026 |
+| GitHub Actions | grátis (repo privado) | 2.000 min/mês POR CONTA (soma com o Jararaca; acima disso os robôs param, sem cobrança). Pautas ~5 min/dia, cliques 9×~1 min/dia | 14/11/2026 |

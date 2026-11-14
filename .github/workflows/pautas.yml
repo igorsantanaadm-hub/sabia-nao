@@ -9,7 +9,7 @@ permissions:
   contents: write         # para salvar as pautas e a memória no repositório
 
 concurrency:
-  group: sabia-pautas
+  group: sabia-dados
   cancel-in-progress: false
 
 jobs:
