@@ -113,7 +113,12 @@ async function chamarTelegram(metodo, corpo) {
       const j = await r.json();
       if (j.ok) return j.result;
       // erro "de verdade" do Telegram (ex.: chat errado): não adianta tentar de novo
-      if (r.status >= 400 && r.status < 500 && r.status !== 429) throw Object.assign(new Error('Telegram: ' + j.description), { definitivo: true });
+      if (r.status >= 400 && r.status < 500 && r.status !== 429) {
+        let dica = '';
+        if (/chat not found/i.test(j.description)) dica = ' → confira o TELEGRAM_CHAT_ID e mande /start para o seu bot no Telegram';
+        if (r.status === 401) dica = ' → o TELEGRAM_TOKEN está errado (copie de novo do @BotFather)';
+        throw Object.assign(new Error('Telegram: ' + j.description + dica), { definitivo: true });
+      }
       throw new Error('Telegram: ' + (j.description || r.status));
     } catch (e) {
       if (e.definitivo || t === 3) throw e;
