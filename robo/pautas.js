@@ -1,0 +1,194 @@
+// 🤔 Robô Sabia Não? — PAUTAS DO DIA (Etapa 2)
+// Todo dia de manhã: ideias → triagem → pesquisa → checagem → roteiro → travas → Telegram.
+// Nada é publicado: as pautas só chegam para você aprovar.
+const fs = require('fs');
+const path = require('path');
+const c = require('./comum');
+const r = require('./regras');
+const s = require('./servicos');
+const P = require('./prompts');
+
+const ICONE = { 'CONFIRMADO': '✅', 'FONTE ÚNICA': '🟡', 'DIVERGENTE': '⚠️', 'NÃO ENCONTRADO': '❔' };
+
+// ------------------------------------------------------------------ memória: assuntos já usados
+// Vêm do temas.jsonl (pautas enviadas, aprovadas ou guardadas nos últimos X dias) e de todos os fatos aprovados.
+function assuntosUsados(cfg, agora = Date.now()) {
+  const limite = agora - (cfg.memoria_dias || 60) * 86400000;
+  const usados = c.lerJsonl(c.ARQ.temas)
+    .filter(t => ['enviada', 'aprovada', 'guardada', 'produzida', 'publicada'].includes(t.status) && Date.parse(t.data) >= limite)
+    .map(t => t.tema + ' ' + (t.fato || ''));
+  for (const f of c.lerJsonl(c.ARQ.fatos)) usados.push(f.fato);
+  return usados;
+}
+
+// Próximo número de pauta do dia (se o robô rodar duas vezes no mesmo dia, não repete ID)
+function proximoNumero(agora = new Date()) {
+  const prefixo = c.novoId(0, agora).replace(/-0$/, '-');
+  let maior = 0;
+  if (fs.existsSync(c.ARQ.pautas)) for (const a of fs.readdirSync(c.ARQ.pautas)) {
+    if (a.startsWith(prefixo)) maior = Math.max(maior, parseInt(a.slice(prefixo.length), 10) || 0);
+  }
+  return maior + 1;
+}
+
+// ------------------------------------------------------------------ 1. ideias
+async function ideias(cfg, usados) {
+  const schema = { type: 'OBJECT', properties: { ideias: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
+    tema: { type: 'STRING' }, categoria: { type: 'STRING', enum: cfg.categorias }, fato: { type: 'STRING' },
+    por_que_surpreende: { type: 'STRING' }, busca: { type: 'STRING' },
+    nota_surpresa: { type: 'INTEGER' }, nota_visual: { type: 'INTEGER' }, nota_checavel: { type: 'INTEGER' },
+  }, required: ['tema', 'categoria', 'fato', 'por_que_surpreende', 'busca', 'nota_surpresa', 'nota_visual', 'nota_checavel'] } } },
+  required: ['ideias'] };
+  const pedido = 'Proponha ' + (cfg.ideias_por_dia || 10) + ' ideias.\nCATEGORIAS: ' + cfg.categorias.join(', ') +
+    '\nASSUNTOS JÁ USADOS (não repita):\n' + (usados.slice(-150).map(u => '- ' + u.slice(0, 120)).join('\n') || '(nenhum ainda)');
+  const resp = await s.gemini(cfg, P.IDEIAS, pedido, schema, 0.9, 'Ideias');
+  return resp.ideias || [];
+}
+
+// ------------------------------------------------------------------ 2. pesquisa
+// Uma busca com a consulta da IA; se vierem menos de 2 sites que contam, mais uma com o próprio fato.
+async function pesquisarFontes(ideia) {
+  const validas = lista => lista.filter(f => !r.naoConta(f.dominio));
+  let lista = validas(await s.pesquisar(ideia.busca || ideia.fato));
+  if (new Set(lista.map(f => r.grupoSite(f.dominio))).size < 2) {
+    c.log('  poucas fontes (' + lista.length + '), buscando de novo com o fato');
+    const urls = new Set(lista.map(f => f.url));
+    lista = lista.concat(validas(await s.pesquisar(ideia.fato).catch(() => [])).filter(f => !urls.has(f.url)));
+  }
+  // as 3 primeiras com texto completo, as outras só com o trecho (economiza IA)
+  return lista.slice(0, 7).map((f, i) => Object.assign(f, { n: i + 1, completo: i < 3 ? f.completo : '' }));
+}
+
+// ------------------------------------------------------------------ 3. checagem
+async function checar(cfg, ideia, fontes) {
+  const texto = fontes.map(f => '[' + f.n + '] ' + f.dominio + (r.ehPrimaria(f.dominio) ? ' (FONTE PRIMÁRIA)' : '') +
+    ' — ' + f.titulo + '\n' + (f.completo || f.trecho)).join('\n\n');
+  const schema = { type: 'OBJECT', properties: {
+    afirmacoes: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
+      texto: { type: 'STRING' }, status: { type: 'STRING', enum: r.STATUS }, fontes: { type: 'ARRAY', items: { type: 'INTEGER' } },
+    }, required: ['texto', 'status', 'fontes'] } },
+    fato_corrigido: { type: 'STRING' }, ressalvas: { type: 'STRING' },
+    veredito: { type: 'STRING', enum: ['PASSA', 'NÃO PUBLICAR'] }, motivo: { type: 'STRING' },
+  }, required: ['afirmacoes', 'fato_corrigido', 'ressalvas', 'veredito', 'motivo'] };
+  const resp = await s.gemini(cfg, P.CHECAGEM, 'FATO PROPOSTO: ' + ideia.fato + '\n\nFONTES ENCONTRADAS:\n' + texto, schema, 0.1, 'Checagem');
+  return r.aplicarRegras(resp, fontes);
+}
+
+// ------------------------------------------------------------------ 4. roteiro
+async function escrever(cfg, ideia, checagem) {
+  const schema = { type: 'OBJECT', properties: {
+    gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' },
+    cenas: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
+      fala: { type: 'STRING' }, tela: { type: 'STRING' }, imagem_prompt: { type: 'STRING' },
+    }, required: ['fala', 'tela', 'imagem_prompt'] } },
+    fechamento_fala: { type: 'STRING' }, titulo: { type: 'STRING' }, descricao: { type: 'STRING' },
+    hashtags: { type: 'ARRAY', items: { type: 'STRING' } }, produto: { type: 'STRING' },
+  }, required: ['gancho_fala', 'gancho_tela', 'cenas', 'fechamento_fala', 'titulo', 'descricao', 'hashtags', 'produto'] };
+  const confirmadas = checagem.afirmacoes.filter(a => a.status === 'CONFIRMADO').map(a => '- ' + a.texto).join('\n');
+  const pedido = 'FATO CHECADO: ' + checagem.fato_corrigido + '\nAFIRMAÇÕES CONFIRMADAS:\n' + confirmadas +
+    (checagem.ressalvas ? '\nRESSALVAS (não afirme o contrário disso): ' + checagem.ressalvas : '') + '\nCATEGORIA: ' + ideia.categoria;
+  const sistema = P.ROTEIRO.replace('{MIN}', cfg.duracao_min_seg).replace('{MAX}', cfg.duracao_max_seg);
+  return s.gemini(cfg, sistema, pedido, schema, 0.7, 'Roteiro');
+}
+
+// ------------------------------------------------------------------ mensagem do Telegram
+function formatarPauta(p, ordem, total) {
+  const k = p.roteiro;
+  const l = [];
+  l.push('🤔 PAUTA ' + ordem + '/' + total + ' — ' + p.id + ' · ' + p.categoria);
+  l.push('');
+  l.push('📌 ' + p.checagem.fato_corrigido);
+  l.push('');
+  l.push('🔎 Checagem:');
+  for (const a of p.checagem.afirmacoes) {
+    l.push(ICONE[a.status] + ' ' + a.texto + (a.fontes.length ? ' [' + a.fontes.join(', ') + ']' : ''));
+  }
+  if (p.checagem.ressalvas) l.push('⚖️ Ressalvas: ' + p.checagem.ressalvas);
+  l.push('');
+  l.push('📚 Fontes:');
+  for (const f of p.fontes) l.push('[' + f.n + '] ' + f.dominio + (r.ehPrimaria(f.dominio) ? ' (primária)' : '') + ' — ' + f.url);
+  l.push('');
+  l.push('🎬 Roteiro (~' + p.duracao_estimada + ' s):');
+  l.push('GANCHO: ' + k.gancho_fala + '  |  tela: ' + k.gancho_tela);
+  k.cenas.forEach((cena, i) => l.push('CENA ' + (i + 1) + ': ' + cena.fala + '  |  tela: ' + cena.tela));
+  l.push('FIM: ' + k.fechamento_fala);
+  l.push('');
+  l.push('📝 Título: ' + k.titulo);
+  if (k.produto) l.push('🛒 Produto sugerido: ' + k.produto);
+  if (p.alertas.length) { l.push(''); l.push('⚠️ Alertas:'); for (const a of p.alertas) l.push('• ' + a); }
+  return l.join('\n');
+}
+const BOTOES = id => ({ inline_keyboard: [
+  [{ text: '✅ Aprovar', callback_data: 'ap|' + id }, { text: '✏️ Ajustar', callback_data: 'aj|' + id }],
+  [{ text: '💾 Guardar', callback_data: 'gu|' + id }, { text: '🗑 Descartar', callback_data: 'de|' + id }],
+] });
+
+// ------------------------------------------------------------------ principal
+async function principal() {
+  const cfg = c.lerConfig();
+  const agora = new Date();
+  const hoje = agora.toISOString();
+  let passo = 'ideias';
+  try {
+    // 1. ideias e triagem
+    const usados = assuntosUsados(cfg);
+    const lista = await ideias(cfg, usados);
+    const { escolhidas, descartadas } = r.escolherCandidatas(lista, usados, cfg.categorias, 5);
+    c.log(lista.length + ' ideias; ' + escolhidas.length + ' candidatas');
+    for (const d of descartadas) c.acrescentarJsonl(c.ARQ.temas, { data: hoje, tema: d.tema, categoria: d.categoria, fato: d.fato, nota: d.nota, origem: 'ia', status: 'descartada', motivo: d.motivo });
+
+    // 2 a 4. para cada candidata: pesquisa, checagem e roteiro, até juntar as pautas do dia
+    const prontas = [];
+    let numero = proximoNumero(agora);
+    for (const ideia of escolhidas) {
+      const registro = { data: hoje, tema: ideia.tema, categoria: ideia.categoria, fato: ideia.fato, nota: ideia.nota, origem: 'ia' };
+      if (prontas.length >= cfg.pautas_por_dia) { c.acrescentarJsonl(c.ARQ.temas, Object.assign(registro, { status: 'reserva', motivo: 'sobrou (já tinha as pautas do dia)' })); continue; }
+      c.log('→ ' + ideia.tema + ' (nota ' + ideia.nota + ')');
+      passo = 'pesquisa';
+      const fontes = await pesquisarFontes(ideia);
+      if (!fontes.length) { c.acrescentarJsonl(c.ARQ.temas, Object.assign(registro, { status: 'descartada', motivo: 'sem fonte' })); continue; }
+      passo = 'checagem';
+      const checagem = await checar(cfg, ideia, fontes);
+      if (checagem.veredito !== 'PASSA') {
+        c.log('  barrada: ' + checagem.motivo);
+        c.acrescentarJsonl(c.ARQ.temas, Object.assign(registro, { status: 'descartada', motivo: 'checagem: ' + checagem.motivo.slice(0, 200) }));
+        continue;
+      }
+      passo = 'roteiro';
+      const roteiro = await escrever(cfg, ideia, checagem);
+      const usadas = r.fontesUsadas(checagem, fontes);
+      roteiro.descricao_final = r.montarDescricao(roteiro.descricao, usadas, roteiro.hashtags);
+      const id = c.novoId(numero++, agora);
+      const pauta = {
+        id, criada_em: hoje, status: 'aguardando', tema: ideia.tema, categoria: ideia.categoria, nota: ideia.nota,
+        ideia, checagem, fontes: fontes.map(({ n, titulo, url, dominio, trecho }) => ({ n, titulo, url, dominio, trecho })),
+        roteiro, duracao_estimada: r.estimarDuracao(roteiro), alertas: r.travas(roteiro, fontes, cfg),
+        historico: [{ ts: hoje, acao: 'criada' }],
+      };
+      c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
+      prontas.push(pauta);
+      c.acrescentarJsonl(c.ARQ.temas, Object.assign(registro, { id, fato: checagem.fato_corrigido, status: 'enviada' }));
+    }
+
+    // 5. Telegram
+    passo = 'Telegram';
+    if (!prontas.length) {
+      await c.telegram('🤔 Sabia Não? — ' + c.dataBR() + '\nHoje nenhuma ideia passou na checagem (todas sem fonte suficiente). ' +
+        'Nada foi perdido: os motivos ficaram em dados/temas.jsonl. Amanhã o robô tenta de novo.');
+    }
+    for (const [i, p] of prontas.entries()) {
+      const ids = await c.telegram(formatarPauta(p, i + 1, prontas.length), BOTOES(p.id));
+      p.telegram_msg = ids[ids.length - 1];
+      c.salvarJson(path.join(c.ARQ.pautas, p.id + '.json'), p);
+      await c.dormir(1200);
+    }
+    await c.telegram('📊 Uso de hoje: ' + s.USO.gemini + ' chamadas à IA · ' + s.USO.tavily + ' créditos da Tavily (de 1.000 por mês).');
+    c.log('fim: ' + prontas.length + ' pautas enviadas');
+  } catch (e) {
+    await c.avisarErro('pautas — ' + passo, e);
+    process.exitCode = 1;
+  }
+}
+
+if (require.main === module) principal();
+module.exports = { formatarPauta, BOTOES, assuntosUsados, proximoNumero };

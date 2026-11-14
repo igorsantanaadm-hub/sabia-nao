@@ -69,4 +69,140 @@ t('segredo: falta de segredo dá erro claro (sem mostrar valor nenhum)', () => {
   assert.throws(() => c.segredo('SEGREDO_QUE_NAO_EXISTE'), /falta o segredo SEGREDO_QUE_NAO_EXISTE/);
 });
 
+// ================================================================== Etapa 2: regras das pautas
+const r = require('./regras');
+
+t('sites: Wikipedia e redes sociais não contam como fonte', () => {
+  assert.ok(r.naoConta('pt.wikipedia.org'));
+  assert.ok(r.naoConta('youtube.com'));
+  assert.ok(!r.naoConta('nationalgeographic.com'));
+});
+
+t('sites: fonte primária (universidade, órgão oficial, revista científica)', () => {
+  for (const d of ['nasa.gov', 'science.nasa.gov', 'harvard.edu', 'jornal.usp.br', 'ox.ac.uk', 'nature.com', 'embrapa.br', 'ibge.gov.br'])
+    assert.ok(r.ehPrimaria(d), d + ' deveria ser primária');
+  for (const d of ['g1.globo.com', 'superinteressante.com.br', 'nationalgeographic.com'])
+    assert.ok(!r.ehPrimaria(d), d + ' não é primária');
+});
+
+t('sites: subdomínios do mesmo grupo contam como 1', () => {
+  assert.strictEqual(r.grupoSite('g1.globo.com'), r.grupoSite('oglobo.globo.com'));
+  assert.strictEqual(r.grupoSite('www.bbc.co.uk'), 'bbc.co.uk');
+  assert.notStrictEqual(r.grupoSite('bbc.com'), r.grupoSite('cnn.com'));
+});
+
+const fontesTeste = [
+  { n: 1, dominio: 'g1.globo.com', titulo: 'Polvo tem três corações', trecho: 'O polvo tem 3 corações e sangue azul.' },
+  { n: 2, dominio: 'oglobo.globo.com', titulo: 'Os três corações do polvo', trecho: 'São 3 corações.' },
+  { n: 3, dominio: 'pt.wikipedia.org', titulo: 'Polvo', trecho: '3 corações' },
+  { n: 4, dominio: 'nationalgeographic.com', titulo: 'Octopus hearts', trecho: 'Octopuses have three hearts and 9 brains.' },
+  { n: 5, dominio: 'si.edu', titulo: 'Octopus facts', trecho: 'Three hearts, blue blood.' },
+];
+const copia = o => JSON.parse(JSON.stringify(o));
+
+t('checagem: mesmo grupo + Wikipedia = 1 fonte só → fato central cai', () => {
+  const ch = r.aplicarRegras(copia({ veredito: 'PASSA', afirmacoes: [{ texto: 'polvo tem três corações', status: 'CONFIRMADO', fontes: [1, 2, 3] }] }), fontesTeste);
+  assert.strictEqual(ch.afirmacoes[0].status, 'FONTE ÚNICA');
+  assert.strictEqual(ch.veredito, 'NÃO PUBLICAR');
+});
+
+t('checagem: 2 sites independentes confirmam', () => {
+  const ch = r.aplicarRegras(copia({ veredito: 'PASSA', afirmacoes: [{ texto: 'polvo tem três corações', status: 'CONFIRMADO', fontes: [1, 4] }] }), fontesTeste);
+  assert.strictEqual(ch.afirmacoes[0].status, 'CONFIRMADO');
+  assert.strictEqual(ch.veredito, 'PASSA');
+});
+
+t('checagem: 1 fonte primária confirma sozinha; veto da IA é respeitado', () => {
+  const ok = r.aplicarRegras(copia({ veredito: 'PASSA', afirmacoes: [{ texto: 'sangue azul', status: 'CONFIRMADO', fontes: [5] }] }), fontesTeste);
+  assert.strictEqual(ok.veredito, 'PASSA');
+  const veto = r.aplicarRegras(copia({ veredito: 'NÃO PUBLICAR', afirmacoes: [{ texto: 'sangue azul', status: 'CONFIRMADO', fontes: [5, 4] }] }), fontesTeste);
+  assert.strictEqual(veto.veredito, 'NÃO PUBLICAR');
+});
+
+t('checagem: fonte que não existe na lista é ignorada', () => {
+  const ch = r.aplicarRegras(copia({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1, 99] }] }), fontesTeste);
+  assert.deepStrictEqual(ch.afirmacoes[0].fontes, [1]);
+  assert.strictEqual(ch.veredito, 'NÃO PUBLICAR');
+});
+
+t('assunto repetido: mesmo fato com outras palavras é barrado; outro fato não', () => {
+  assert.ok(r.mesmoAssunto('Polvo tem três corações e sangue azul', 'Os três corações do polvo'));
+  assert.ok(!r.mesmoAssunto('Polvo tem três corações', 'Por que o céu é azul'));
+});
+
+t('triagem: ordena pela nota, tira repetido e categoria inventada', () => {
+  const ideias = [
+    { tema: 'Céu azul', categoria: 'ciência do cotidiano', fato: 'o céu é azul pelo espalhamento da luz', nota_surpresa: 6, nota_visual: 8, nota_checavel: 10 },
+    { tema: 'Corações do polvo', categoria: 'animais', fato: 'polvo tem três corações', nota_surpresa: 9, nota_visual: 9, nota_checavel: 9 },
+    { tema: 'Mel', categoria: 'culinária', fato: 'mel não estraga', nota_surpresa: 8, nota_visual: 8, nota_checavel: 8 },
+    { tema: 'Lua', categoria: 'espaço', fato: 'a Lua se afasta da Terra', nota_surpresa: 7, nota_visual: 7, nota_checavel: 7 },
+  ];
+  const { escolhidas, descartadas } = r.escolherCandidatas(ideias, ['Os três corações do polvo'], cfg.categorias, 5);
+  assert.deepStrictEqual(escolhidas.map(i => i.tema), ['Céu azul', 'Lua']);
+  assert.ok(descartadas.find(d => d.tema === 'Mel').motivo.includes('categoria'));
+  assert.ok(descartadas.find(d => d.tema === 'Corações do polvo').motivo.includes('já usado'));
+});
+
+const roteiroBom = {
+  gancho_fala: 'Polvo tem três corações?', gancho_tela: 'TRÊS corações',
+  cenas: [
+    { fala: 'Sim, e não é exagero. Dois corações bombeiam sangue para as brânquias.', tela: '3 corações', imagem_prompt: 'octopus underwater' },
+    { fala: 'O terceiro manda o sangue para o resto do corpo.', tela: 'um para o corpo', imagem_prompt: 'octopus heart diagram' },
+    { fala: 'E esse sangue é azul, por causa do cobre.', tela: 'sangue azul', imagem_prompt: 'blue liquid cinematic' },
+  ],
+  fechamento_fala: 'E você, sabia?', titulo: 'O polvo tem três corações', descricao: 'O polvo tem três corações e sangue azul.',
+};
+
+t('roteiro: duração estimada pela quantidade de palavras', () => {
+  const d = r.estimarDuracao(roteiroBom);
+  assert.ok(d >= 10 && d <= 25, 'estimou ' + d + ' s');
+});
+
+t('travas: roteiro certo passa sem alerta de número ou palavra', () => {
+  const longo = copia(roteiroBom);
+  longo.cenas.push({ fala: 'Cada braço do polvo também tem muitos neurônios e pode reagir sozinho ao que toca, sem esperar o cérebro central decidir.', tela: 'braços espertos', imagem_prompt: 'octopus arm' });
+  const alertas = r.travas(longo, fontesTeste, cfg);
+  assert.deepStrictEqual(alertas, [], alertas.join(' | '));
+});
+
+t('travas: algarismo na fala, número inventado na tela e palavra proibida dão alerta', () => {
+  const ruim = copia(roteiroBom);
+  ruim.cenas[0].fala = 'Ele tem 3 corações e isso é garantido.';
+  ruim.cenas[1].tela = '12 tentáculos';
+  const alertas = r.travas(ruim, fontesTeste, cfg).join(' | ');
+  assert.ok(alertas.includes('algarismo na fala'), alertas);
+  assert.ok(alertas.includes('número 12'), alertas);
+  assert.ok(alertas.includes('garantido'), alertas);
+  assert.ok(alertas.includes('duração'), alertas);   // roteiro curto demais para o mínimo de 20 s
+});
+
+t('números: formatos brasileiro e inglês são entendidos', () => {
+  assert.ok(r.numeros('1.000 metros').has(1000));
+  assert.ok(r.numeros('1,000 meters').has(1000));
+  assert.ok(r.numeros('3,5 bilhões').has(3.5));
+  assert.ok(r.numeros('70% da Terra').has(70));
+});
+
+t('descrição: o código sempre põe as fontes e o aviso de IA', () => {
+  const d = r.montarDescricao('O polvo tem três corações.', [fontesTeste[3], fontesTeste[4]].map(f => Object.assign({ url: 'https://' + f.dominio + '/x' }, f)), ['curiosidades', '#polvo']);
+  assert.ok(d.includes('Fontes:'));
+  assert.ok(d.includes('https://si.edu/x'));
+  assert.ok(d.includes('Vídeo feito com IA'));
+  assert.ok(d.includes('#curiosidades #polvo'));
+});
+
+t('Telegram: mensagem da pauta mostra fato, fontes, roteiro e alertas', () => {
+  const { formatarPauta, BOTOES } = require('./pautas');
+  const ch = r.aplicarRegras(copia({ veredito: 'PASSA', fato_corrigido: 'O polvo tem três corações.', ressalvas: '',
+    afirmacoes: [{ texto: 'polvo tem três corações', status: 'CONFIRMADO', fontes: [1, 4] }] }), fontesTeste);
+  const p = { id: 'S261114-1', categoria: 'animais', checagem: ch, fontes: fontesTeste.map(f => Object.assign({ url: 'https://' + f.dominio }, f)),
+    roteiro: Object.assign({ produto: '' }, roteiroBom), duracao_estimada: 18, alertas: ['teste de alerta'] };
+  const msg = formatarPauta(p, 1, 3);
+  for (const trecho of ['PAUTA 1/3', 'S261114-1', 'O polvo tem três corações.', '✅ polvo tem três corações [1, 4]', 'https://si.edu', 'GANCHO:', 'CENA 3:', '⚠️ Alertas:'])
+    assert.ok(msg.includes(trecho), 'faltou: ' + trecho);
+  const b = BOTOES('S261114-1').inline_keyboard.flat().map(x => x.callback_data);
+  assert.deepStrictEqual(b, ['ap|S261114-1', 'aj|S261114-1', 'gu|S261114-1', 'de|S261114-1']);
+  for (const x of b) assert.ok(Buffer.byteLength(x) <= 64, 'botão passa de 64 bytes (limite do Telegram)');
+});
+
 console.log('\n' + n + ' testes passaram.');

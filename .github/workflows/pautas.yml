@@ -1,0 +1,48 @@
+name: Pautas do dia
+
+on:
+  schedule:
+    - cron: '7 9 * * *'   # todo dia às 6h07 de Brasília (9h07 UTC; fora da hora cheia o GitHub atrasa menos)
+  workflow_dispatch:      # botão "Run workflow" para rodar na hora
+
+permissions:
+  contents: write         # para salvar as pautas e a memória no repositório
+
+concurrency:
+  group: sabia-pautas
+  cancel-in-progress: false
+
+jobs:
+  pautas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v4
+
+      - name: Preparar o Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Instalar dependências
+        run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+
+      - name: Testar as regras (se falhar, o robô não roda)
+        run: npm test
+
+      - name: Gerar as pautas
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node robo/pautas.js
+
+      - name: Salvar pautas e memória
+        if: always()
+        run: |
+          git config user.name "robo-sabia-nao"
+          git config user.email "robo-sabia-nao@users.noreply.github.com"
+          git add pautas dados 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "pautas: rodada de $(TZ=America/Sao_Paulo date +%d/%m)" && git pull --rebase --autostash && git push)

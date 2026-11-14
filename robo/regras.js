@@ -1,0 +1,171 @@
+// 📏 Regras do Robô Sabia Não? — tudo aqui é código puro: não usa internet nem IA, por isso dá para testar.
+// A IA propõe, checa e escreve; estas regras conferem o trabalho dela e SÓ endurecem, nunca afrouxam.
+
+// ------------------------------------------------------------------ texto
+const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
+  .replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
+const palavras = s => String(s || '').trim().split(/\s+/).filter(Boolean).length;
+const host = u => { try { return new URL(u).hostname.replace(/^www\d*\./, '').toLowerCase(); } catch (e) { return ''; } };
+
+// ------------------------------------------------------------------ sites
+// Não contam como fonte: redes sociais, vídeos, fóruns, agregadores e a Wikipedia (serve de pista, não de fonte).
+const NAO_CONTA = ['wikipedia.org', 'wikimedia.org', 'wikiwand.com', 'instagram.com', 'facebook.com', 'fb.com', 'reddit.com',
+  'x.com', 'twitter.com', 'tiktok.com', 'youtube.com', 'youtu.be', 'threads.net', 'threads.com', 'linkedin.com', 'kwai.com',
+  'pinterest.com', 'quora.com', 'medium.com', 'blogspot.com', 'wordpress.com', 't.me', 'telegram.me', 'whatsapp.com',
+  'news.google.com', 'msn.com', 'yahoo.com', 'brainly.com.br', 'brainly.com', 'answers.com'];
+const ehDe = (dominio, lista) => lista.some(d => dominio === d || dominio.endsWith('.' + d));
+const naoConta = dominio => ehDe(dominio, NAO_CONTA);
+
+// Fonte primária: universidade, órgão oficial, revista científica, museu, agência espacial.
+// Uma fonte primária confirma o fato sozinha.
+const PRIMARIAS = ['nasa.gov', 'esa.int', 'noaa.gov', 'nih.gov', 'cdc.gov', 'who.int', 'un.org', 'unesco.org', 'si.edu',
+  'nhm.ac.uk', 'amnh.org', 'nature.com', 'science.org', 'sciencedirect.com', 'springer.com', 'wiley.com', 'cell.com',
+  'pnas.org', 'plos.org', 'scielo.br', 'scielo.org', 'arxiv.org', 'royalsocietypublishing.org', 'fapesp.br',
+  'embrapa.br', 'fiocruz.br', 'ibge.gov.br', 'inpe.br', 'butantan.gov.br', 'museunacional.ufrj.br', 'britishmuseum.org',
+  'loc.gov', 'archives.gov', 'cern.ch', 'iau.org', 'icmbio.gov.br', 'nps.gov', 'usgs.gov', 'metmuseum.org'];
+function ehPrimaria(dominio) {
+  const d = String(dominio || '').toLowerCase();
+  if (ehDe(d, PRIMARIAS)) return true;
+  // terminações de universidades e governos (ex.: usp.br não tem, mas .edu, .gov, .ac.uk, .edu.br, .gov.br, .museum têm)
+  return /\.(edu|gov|mil|museum)$/.test(d) || /\.(edu|gov|ac|mil)\.[a-z]{2}$/.test(d) ||
+    /(^|\.)(usp|unicamp|unesp|ufrj|ufmg|ufrgs|ufsc|unb|ufpr|ufba|ufpe|ufc|ufg)\.br$/.test(d);
+}
+
+// Grupo do site: g1.globo.com e oglobo.globo.com são o mesmo grupo (contam como 1 fonte)
+function grupoSite(dominio) {
+  const p = String(dominio || '').toLowerCase().split('.');
+  if (p.length >= 3 && p[p.length - 1].length === 2 &&
+    /^(com|org|net|gov|jus|leg|edu|mil|art|blog|tv|ac|co)$/.test(p[p.length - 2])) return p.slice(-3).join('.');
+  return p.slice(-2).join('.');
+}
+
+// ------------------------------------------------------------------ assunto repetido
+const VAZIAS = new Set(('para pela pelo pelos pelas com sem sobre entre como mais menos muito pode podem esta este essa esse isso ' +
+  'que qual quais quando onde porque uma umas uns dos das nos nas aos por ate nao sim seu sua seus suas ele ela eles elas ' +
+  'ser sao tem ter foi era voce sabia verdade mundo coisa coisas tipo vez vezes existe existem fato curiosidade curiosidades').split(' '));
+const chaves = t => new Set(norm(t).split(' ').filter(w => w.length >= 3 && !/^\d+$/.test(w) && !VAZIAS.has(w)).map(w => w.slice(0, 5)));
+// Dois temas são o mesmo assunto? (radicais de 5 letras em comum)
+function mesmoAssunto(a, b) {
+  const ka = chaves(a), kb = chaves(b);
+  let n = 0; for (const w of ka) if (kb.has(w)) n++;
+  const menor = Math.min(ka.size, kb.size) || 1;
+  return n >= 3 || (n >= 2 && n / menor >= 0.6);
+}
+
+// ------------------------------------------------------------------ escolha das ideias
+// Nota final = média de surpresa, imagem e facilidade de checar. Tira assunto repetido e categoria fora da lista.
+function escolherCandidatas(ideias, usados, categorias, quantas) {
+  const cats = new Set((categorias || []).map(norm));
+  const escolhidas = [], descartadas = [];
+  const ordenadas = (ideias || []).map(i => Object.assign({}, i, {
+    nota: Math.round(((+i.nota_surpresa || 0) + (+i.nota_visual || 0) + (+i.nota_checavel || 0)) / 3 * 10) / 10
+  })).sort((a, b) => b.nota - a.nota);
+  for (const i of ordenadas) {
+    const texto = i.tema + ' ' + i.fato;
+    let motivo = '';
+    if (!cats.has(norm(i.categoria))) motivo = 'categoria fora da lista';
+    else if ((usados || []).some(u => mesmoAssunto(texto, u))) motivo = 'assunto já usado';
+    else if (escolhidas.some(e => mesmoAssunto(texto, e.tema + ' ' + e.fato))) motivo = 'parecida com outra ideia de hoje';
+    else if (escolhidas.length >= quantas) motivo = 'nota menor (ficou de fora)';
+    if (motivo) descartadas.push(Object.assign(i, { motivo })); else escolhidas.push(i);
+  }
+  return { escolhidas, descartadas };
+}
+
+// ------------------------------------------------------------------ checagem
+const STATUS = ['CONFIRMADO', 'FONTE ÚNICA', 'DIVERGENTE', 'NÃO ENCONTRADO'];
+// Confere a resposta da IA: CONFIRMADO só com 2 grupos de sites independentes OU 1 fonte primária.
+// O fato central (o primeiro) precisa estar CONFIRMADO, senão a pauta cai.
+function aplicarRegras(c, fontes) {
+  const porN = new Map(fontes.map(f => [f.n, f]));
+  const ajustes = [];
+  c.afirmacoes = c.afirmacoes || [];
+  for (const a of c.afirmacoes) {
+    a.fontes = [...new Set((a.fontes || []).filter(n => porN.has(n) && !naoConta(porN.get(n).dominio)))];
+    const grupos = new Set(a.fontes.map(n => grupoSite(porN.get(n).dominio)));
+    const primaria = a.fontes.some(n => ehPrimaria(porN.get(n).dominio));
+    a.independentes = grupos.size;
+    a.primaria = primaria;
+    if (a.status === 'CONFIRMADO' && grupos.size < 2 && !primaria) {
+      a.status = grupos.size === 1 ? 'FONTE ÚNICA' : 'NÃO ENCONTRADO';
+      ajustes.push('rebaixei "' + String(a.texto).slice(0, 50) + '…" (só ' + grupos.size + ' site independente, sem fonte primária)');
+    }
+    if (a.status === 'FONTE ÚNICA' && grupos.size === 0) a.status = 'NÃO ENCONTRADO';
+  }
+  const central = c.afirmacoes[0];
+  if (c.veredito === 'PASSA' && (!central || central.status !== 'CONFIRMADO')) {
+    c.veredito = 'NÃO PUBLICAR';
+    c.motivo = 'O fato central não foi confirmado (2 sites independentes ou 1 fonte primária). ' + (c.motivo || '');
+    ajustes.push('veredito trocado para NÃO PUBLICAR');
+  }
+  // o veto da IA (NÃO PUBLICAR) é sempre respeitado
+  c.ajustes = ajustes;
+  return c;
+}
+
+// ------------------------------------------------------------------ roteiro
+// Fala em português: uns 2,5 palavras por segundo (150 por minuto). Mais 1,5 s de respiro no fim.
+const PALAVRAS_POR_SEG = 2.5;
+const falas = r => [r.gancho_fala].concat((r.cenas || []).map(c => c.fala), [r.fechamento_fala]).filter(Boolean);
+const telas = r => [r.gancho_tela, r.titulo].concat((r.cenas || []).map(c => c.tela)).filter(Boolean);
+function estimarDuracao(roteiro) {
+  return Math.round(palavras(falas(roteiro).join(' ')) / PALAVRAS_POR_SEG + 1.5);
+}
+
+// Números de um texto, normalizados: "1.000" e "1,000" viram 1000; "3,5" vira 3.5; "70%" vira 70.
+function numeros(texto) {
+  const saida = new Set();
+  for (const m of String(texto || '').matchAll(/\d+(?:[.,]\d+)*/g)) {
+    let s = m[0];
+    if (/^\d{1,3}([.,]\d{3})+$/.test(s)) s = s.replace(/[.,]/g, '');   // separador de milhar
+    else s = s.replace(',', '.');                                       // vírgula decimal
+    const v = parseFloat(s);
+    if (!isNaN(v)) saida.add(v);
+  }
+  return saida;
+}
+
+// Travas: devolvem a lista de alertas (⚠️) que aparecem no Telegram. Não bloqueiam: quem decide é você.
+function travas(roteiro, fontes, cfg) {
+  const alertas = [];
+  const dur = estimarDuracao(roteiro);
+  if (dur < cfg.duracao_min_seg || dur > cfg.duracao_max_seg)
+    alertas.push('duração estimada de ' + dur + ' s, fora da faixa de ' + cfg.duracao_min_seg + ' a ' + cfg.duracao_max_seg + ' s');
+  if (palavras(roteiro.gancho_fala) > 7) alertas.push('gancho longo (' + palavras(roteiro.gancho_fala) + ' palavras; o ideal é até 2 s, umas 5 palavras)');
+  const comDigito = falas(roteiro).filter(f => /\d/.test(f));
+  if (comDigito.length) alertas.push('número em algarismo na fala (a voz precisa de número por extenso): "' + comDigito[0].slice(0, 60) + '"');
+  // número na tela tem que aparecer nas fontes
+  const nasFontes = numeros(fontes.map(f => f.titulo + ' ' + f.trecho + ' ' + (f.completo || '')).join(' '));
+  for (const t of telas(roteiro)) for (const v of numeros(t))
+    if (!nasFontes.has(v)) alertas.push('o número ' + v + ' da tela não aparece nas fontes: confira');
+  // palavras proibidas
+  const tudo = norm(falas(roteiro).concat(telas(roteiro), [roteiro.descricao]).join(' '));
+  for (const p of cfg.palavras_proibidas || []) {
+    if ((' ' + tudo + ' ').includes(' ' + norm(p) + ' ')) alertas.push('palavra proibida: "' + p + '"');
+  }
+  if (!(roteiro.cenas || []).length) alertas.push('roteiro sem cenas');
+  for (const [i, c] of (roteiro.cenas || []).entries()) if (!String(c.imagem_prompt || '').trim()) alertas.push('cena ' + (i + 1) + ' sem descrição de imagem');
+  return [...new Set(alertas)];
+}
+
+// Descrição final: o código sempre acrescenta as fontes e o aviso de IA (não depende da IA lembrar).
+function montarDescricao(texto, fontesUsadas, hashtags) {
+  const linhas = [String(texto || '').trim(), '', 'Fontes:'];
+  for (const f of fontesUsadas) linhas.push('• ' + f.dominio + ' — ' + f.url);
+  linhas.push('', 'Vídeo feito com IA. Fatos checados antes da publicação.');
+  const tags = (hashtags || []).map(h => '#' + String(h).replace(/^#/, '').replace(/\s+/g, '')).filter(h => h.length > 1);
+  if (tags.length) linhas.push('', tags.join(' '));
+  return linhas.join('\n');
+}
+
+// Fontes que sustentam as afirmações confirmadas (as que vão na descrição)
+function fontesUsadas(checagem, fontes) {
+  const ns = new Set();
+  for (const a of checagem.afirmacoes || []) if (a.status === 'CONFIRMADO') for (const n of a.fontes) ns.add(n);
+  return fontes.filter(f => ns.has(f.n));
+}
+
+module.exports = {
+  norm, palavras, host, naoConta, ehPrimaria, grupoSite, chaves, mesmoAssunto, escolherCandidatas,
+  STATUS, aplicarRegras, PALAVRAS_POR_SEG, estimarDuracao, numeros, travas, montarDescricao, fontesUsadas,
+};
