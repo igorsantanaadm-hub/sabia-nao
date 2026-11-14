@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sabia Não? — links</title>
+<meta name="description" content="Curiosidades com fonte. Produtos citados nos vídeos, canal no Telegram e apoio ao projeto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* ===== Cores da marca: troque aqui pelas do kit visual do Sabia Não? ===== */
+  :root{
+    --fundo:#FFF7E8;      /* papel claro */
+    --tinta:#1D1A16;      /* texto */
+    --destaque:#FF5A36;   /* cor principal */
+    --apoio:#2F6BFF;      /* cor secundária */
+    --cartao:#FFFFFF;
+    --borda:#1D1A16;
+    --suave:#6B645A;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--fundo);color:var(--tinta);font:16px/1.5 Inter,system-ui,sans-serif;
+       min-height:100vh;display:flex;justify-content:center;padding:28px 16px 48px}
+  main{width:100%;max-width:440px}
+  header{text-align:center;margin-bottom:24px}
+  .selo{width:84px;height:84px;margin:0 auto 12px;border-radius:50%;background:var(--destaque);
+        border:3px solid var(--borda);display:grid;place-items:center;box-shadow:4px 4px 0 var(--borda);
+        font:900 44px/1 Fraunces,serif;color:#fff;transform:rotate(-6deg)}
+  h1{font:900 34px/1.05 Fraunces,serif;letter-spacing:-.5px}
+  .sub{color:var(--suave);margin-top:6px}
+  h2{font:700 13px/1 Inter,sans-serif;text-transform:uppercase;letter-spacing:1.2px;color:var(--suave);
+     margin:28px 0 10px}
+  .botao{display:flex;align-items:center;gap:12px;width:100%;padding:14px 16px;margin-bottom:10px;
+         background:var(--cartao);color:var(--tinta);text-decoration:none;border:2px solid var(--borda);
+         border-radius:14px;box-shadow:3px 3px 0 var(--borda);font-weight:600;cursor:pointer;
+         transition:transform .08s, box-shadow .08s;font-family:inherit;font-size:16px;text-align:left}
+  .botao:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 var(--borda)}
+  .botao:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--borda)}
+  .botao.forte{background:var(--destaque);color:#fff}
+  .botao.azul{background:var(--apoio);color:#fff}
+  .ico{width:34px;height:34px;flex:none;border-radius:10px;display:grid;place-items:center;
+       background:rgba(0,0,0,.06);font-size:18px}
+  .forte .ico,.azul .ico{background:rgba(255,255,255,.2)}
+  .txt{flex:1;min-width:0}
+  .txt small{display:block;font-weight:400;font-size:13px;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .vazio{color:var(--suave);font-size:14px;padding:4px 2px}
+  .pix{background:var(--cartao);border:2px dashed var(--borda);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+  .pix code{display:block;font:500 13px/1.4 ui-monospace,monospace;word-break:break-all;margin:6px 0 10px;
+            background:var(--fundo);padding:8px;border-radius:8px}
+  .pix button{font:600 14px Inter,sans-serif;padding:8px 14px;border-radius:10px;border:2px solid var(--borda);
+              background:var(--tinta);color:#fff;cursor:pointer}
+  .aviso{margin-top:28px;font-size:12px;color:var(--suave);text-align:center;line-height:1.5}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="selo">?</div>
+    <h1>Sabia Não?</h1>
+    <p class="sub" id="bio"></p>
+  </header>
+
+  <h2>Produtos dos vídeos</h2>
+  <div id="produtos"></div>
+
+  <h2>Mais curiosidades</h2>
+  <div id="canais"></div>
+
+  <h2>Apoie o projeto</h2>
+  <div id="apoio"></div>
+
+  <p class="aviso" id="aviso"></p>
+</main>
+
+<!--
+  ===== DADOS DA PÁGINA =====
+  O robô reescreve SÓ este bloco quando um vídeo com produto é aprovado.
+  Para editar à mão: mude os textos entre aspas e salve. Mantenha vírgulas e chaves.
+  "video" = nome curto do vídeo onde o produto aparece (ajuda a pessoa a achar).
+-->
+<script id="dados" type="application/json">
+{
+  "bio": "Curiosidades com fonte, todo dia. Vídeos feitos com IA e checados por gente.",
+  "produtos": [
+    { "nome": "Exemplo: luminária de lava", "video": "Por que a lâmpada de lava sobe e desce?", "url": "https://shopee.com.br/" }
+  ],
+  "canais": [
+    { "nome": "YouTube", "detalhe": "Shorts todo dia", "url": "https://www.youtube.com/", "icone": "▶" },
+    { "nome": "Instagram", "detalhe": "@canal.sabia.nao", "url": "https://www.instagram.com/canal.sabia.nao/", "icone": "◎" },
+    { "nome": "Telegram", "detalhe": "Uma curiosidade por dia", "url": "https://t.me/", "icone": "✈" }
+  ],
+  "apoio": {
+    "apoiase": "https://apoia.se/",
+    "pix_chave": "COLOQUE-AQUI-A-CHAVE-ALEATORIA-DO-PIX",
+    "pix_nome": "Sabia Não?"
+  },
+  "aviso": "Alguns links são de afiliado: se você comprar por eles, o canal recebe uma pequena comissão e você não paga nada a mais."
+}
+</script>
+
+<script>
+  const d = JSON.parse(document.getElementById('dados').textContent);
+  const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const link = (url, cls, icone, titulo, detalhe) => {
+    const a = el('a', 'botao ' + (cls || ''));
+    a.href = url; a.target = '_blank'; a.rel = 'noopener sponsored';
+    a.innerHTML = `<span class="ico">${esc(icone)}</span><span class="txt">${esc(titulo)}${detalhe ? `<small>${esc(detalhe)}</small>` : ''}</span><span>→</span>`;
+    return a;
+  };
+
+  document.getElementById('bio').textContent = d.bio;
+  document.getElementById('aviso').textContent = d.aviso;
+
+  const prod = document.getElementById('produtos');
+  if (!d.produtos || !d.produtos.length) prod.append(el('p', 'vazio', 'Nenhum produto por enquanto.'));
+  (d.produtos || []).forEach((p, i) => prod.append(link(p.url, i === 0 ? 'forte' : '', '🛒', p.nome, p.video ? 'Do vídeo: ' + p.video : '')));
+
+  const can = document.getElementById('canais');
+  (d.canais || []).forEach(c => can.append(link(c.url, '', c.icone, c.nome, c.detalhe)));
+
+  const ap = document.getElementById('apoio');
+  if (d.apoio?.apoiase) ap.append(link(d.apoio.apoiase, 'azul', '♥', 'Apoiar todo mês', 'APOIA.se'));
+  if (d.apoio?.pix_chave) {
+    const box = el('div', 'pix');
+    box.innerHTML = `<strong>Pix (qualquer valor)</strong><code id="chave">${esc(d.apoio.pix_chave)}</code><button type="button" id="copiar">Copiar chave</button>`;
+    ap.append(box);
+    document.getElementById('copiar').addEventListener('click', async e => {
+      try { await navigator.clipboard.writeText(d.apoio.pix_chave); e.target.textContent = 'Copiada ✓'; }
+      catch { const r = document.createRange(); r.selectNodeContents(document.getElementById('chave'));
+              const s = getSelection(); s.removeAllRanges(); s.addRange(r); e.target.textContent = 'Selecionada: copie'; }
+      setTimeout(() => e.target.textContent = 'Copiar chave', 2500);
+    });
+  }
+</script>
+</body>
+</html>

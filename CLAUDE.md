@@ -1,0 +1,53 @@
+# CLAUDE.md — Robô Sabia Não?
+
+## O que é este repositório
+Robô que produz 1 Short de curiosidades por dia para o canal **Sabia Não?** (YouTube, Instagram, Facebook).
+Feito 100% com IA: sem rosto, sem voz humana, sem edição manual. O Igor só aprova pelo Telegram.
+Fase atual: **validação de um canal só**. Não adicione multi-canal nem recursos "para o futuro".
+
+Documento de referência: `docs/roteiro.md` (etapas de construção) e `docs/fluxo.md` (fluxo completo).
+
+## Quem é o dono
+Igor: pouca experiência com programação, constrói com IA. Portanto:
+- Explique em português simples o que você vai fazer **antes** de fazer, e o que ele precisa clicar, passo a passo.
+- Código simples, com comentários em português. Prefira 1 arquivo claro a 5 abstrações.
+- Antes de adicionar **qualquer serviço, conta ou dependência nova**, pergunte e diga se tem custo ou limite grátis.
+
+## Regras que não se quebram
+1. **Custo zero.** Nada que exija cartão de crédito. Cotas grátis anotadas em `docs/custos.md`.
+2. **Só APIs oficiais** para publicar e para ler dados. Nada de robô que imita gente, nada de baixar vídeo de outras redes.
+3. **A operação não usa a API da Anthropic.** IA da operação: Gemini (reserva: Groq).
+4. **Segredos só no GitHub Secrets.** Nunca escreva uma chave em arquivo, log ou commit. Nunca imprima variáveis de ambiente.
+5. **Testes rodam sem chaves nem internet** (`npm test`). Todo workflow roda os testes antes; se falhar, o robô não roda.
+6. **Nada é publicado sem aprovação humana** no Telegram.
+7. **Originalidade:** nunca copiar roteiro de outro criador. O termômetro de tendências só inspira tema.
+
+## Regras de conteúdo (checadas por código, não só por prompt)
+- Todo fato tem fonte: 2 fontes independentes **ou** 1 fonte primária (artigo científico, órgão oficial, museu, universidade). Wikipedia não conta como fonte. Post de rede social nunca conta.
+- Números: por extenso na fala, em algarismos na tela.
+- Duração variável, de 20 a 60 s. Gancho de até 2 s.
+- Imagens sem marcas registradas, logotipos, pessoas reais ou personagens conhecidos.
+- Trilha só sem direitos autorais (pasta `assets/trilhas/` com a licença anotada).
+- Descrição sempre com as fontes e a frase "Vídeo feito com IA".
+
+## Arquitetura (padrão do Robô Jararaca)
+- **GitHub Actions** faz tudo: `pautas.yml`, `cliques.yml`, `producao.yml`, `publicar.yml`, `lote.yml`, `rotina.yml`.
+- **Telegram** é a interface: botões lidos por `getUpdates` com offset (sem webhook, sem servidor).
+- **Estado em arquivos no repo**, gravados pelo próprio workflow (commit automático):
+  - `dados/temas.jsonl`, `dados/fatos.jsonl`, `dados/videos.jsonl`, `dados/metricas.jsonl` (uma linha JSON por registro, só acrescentar)
+  - `dados/memoria.json` (anti-repetição), `pautas/<id>.json`, `telegram_offset.json`
+- **MP4 nunca no repo.** Fica no Telegram (`file_id`) e, no lote semanal, como artefato do Actions.
+- Node 22. Dependências mínimas. FFmpeg pela linha de comando. Playwright para cenas (e para gerar PDF no futuro).
+- `config.yml` editável pelo site do GitHub: categorias, nº de pautas, horários, palavras proibidas, modelo da IA.
+
+## Convenções
+- Fuso: `America/Sao_Paulo`. Cron em UTC e **fora da hora cheia** (ex.: `7 9 * * *` = 6h07).
+- IDs: pauta `S<AAMMDD>-<n>` (ex.: `S261120-2`); vídeo = mesmo id da pauta.
+- Horários de publicação: 12h e 19h alternando dia a dia (seg 12h, ter 19h…).
+- Erros: avisar no Telegram com o nome do passo que falhou. Nunca falhar em silêncio.
+- **Quem guarda é o código, não a IA:** registros são escritos por código; a IA só propõe, checa e escreve.
+
+## Diário de bordo (obrigatório)
+Ao terminar cada tarefa: acrescente em `docs/diario.md` uma entrada com data, o que foi feito,
+decisões e problemas (máximo 5 linhas). Mensagens de commit em português, explicando o porquê.
+Se usou um serviço novo, anote em `docs/custos.md` (serviço, plano, limite grátis).
