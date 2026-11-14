@@ -1,0 +1,55 @@
+# ⚙️ CONFIGURAÇÃO DO ROBÔ SABIA NÃO?
+# Pode editar pelo próprio site do GitHub: clique no lápis ✏️ e depois em "Commit changes".
+# Cuidado: mantenha os espaços do começo das linhas e os ":" como estão.
+
+# ---------------------------------------------------------------- IA
+modelo: gemini-3.5-flash-lite     # modelo do Google AI Studio
+pausa_ia_seg: 4                   # pausa entre chamadas à IA (evita o limite por minuto da cota grátis)
+
+# ---------------------------------------------------------------- pautas
+pautas_por_dia: 3                 # quantas pautas checadas chegam no Telegram de manhã
+ideias_por_dia: 10                # quantas ideias a IA propõe antes da triagem
+memoria_dias: 60                  # não repete assunto já usado nos últimos X dias
+
+# Categorias fixas (organizam o banco de fatos e, no futuro, os livros)
+categorias:
+  - animais
+  - corpo humano
+  - espaço
+  - história
+  - objetos do dia a dia
+  - comida
+  - Brasil
+  - ciência do cotidiano
+
+# ---------------------------------------------------------------- vídeo
+duracao_min_seg: 20
+duracao_max_seg: 60
+voz: pf_dora                      # voz do Kokoro
+
+# ---------------------------------------------------------------- publicação
+# Horário de cada dia da semana (teste A/B: alternando 12h e 19h)
+horarios:
+  segunda: "12:00"
+  terca: "19:00"
+  quarta: "12:00"
+  quinta: "19:00"
+  sexta: "12:00"
+  sabado: "19:00"
+  domingo: "12:00"
+
+fila_alvo: 9                      # 7 para o lote semanal + 2 de segurança
+
+# ---------------------------------------------------------------- travas
+# Palavras que geram ALERTA no roteiro (promessa exagerada, saúde, apostas)
+palavras_proibidas:
+  - cura
+  - milagre
+  - milagroso
+  - garantido
+  - comprovado cientificamente
+  - aposta
+  - apostas
+  - bet
+  - emagrece
+  - remédio caseiro

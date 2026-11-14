@@ -1,0 +1,14 @@
+{
+  "name": "robo-sabia-nao",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Robô do canal Sabia Não?: pautas checadas, vídeo montado por IA e aprovação no Telegram",
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "js-yaml": "4.1.0"
+  },
+  "scripts": {
+    "test": "node robo/teste.js",
+    "ola": "node robo/ola.js"
+  }
+}
