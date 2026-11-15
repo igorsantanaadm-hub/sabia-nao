@@ -27,6 +27,7 @@ categorias:
 duracao_min_seg: 20
 duracao_max_seg: 60
 voz: pf_dora                      # voz do Kokoro
+passos_imagem: 4                  # qualidade/custo das imagens (4 = padrão do modelo; 8 = máximo, gasta o dobro)
 
 # ---------------------------------------------------------------- publicação
 # Horário de cada dia da semana (teste A/B: alternando 12h e 19h)

@@ -10,7 +10,8 @@ const ESTILO = ', vibrant colorful digital illustration, soft lighting, clean si
 
 const USO = { imagens: 0 };
 
-async function gerarImagem(prompt, destino, { seed, passos = 6 } = {}) {
+async function gerarImagem(prompt, destino, { seed, passos } = {}) {
+  passos = passos || c.lerConfig().passos_imagem || 4;
   const url = 'https://api.cloudflare.com/client/v4/accounts/' + c.segredo('CF_ACCOUNT_ID') + '/ai/run/' + MODELO;
   const corpo = { prompt: String(prompt).slice(0, 1700) + ESTILO, steps: passos };
   if (seed) corpo.seed = seed;
