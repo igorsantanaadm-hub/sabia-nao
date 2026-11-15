@@ -268,4 +268,18 @@ t('comandos: /tema, /fila e resposta a mensagem da pauta', () => {
   assert.ok(k.resumoFila(ps).includes('1 esperando'));
 });
 
+// ================================================================== Etapa 4: visual
+const v = require('./visual');
+t('visual: telas têm o texto, a imagem e o polvo certo; texto perigoso é neutralizado', () => {
+  const g = v.htmlTela('gancho', { tela: 'Polvo tem 3 corações', legenda: 'tem <script>', imagem: '/tmp/x.jpg' });
+  assert.ok(g.includes('polvo-surpreso.png') && g.includes('/tmp/x.jpg'));
+  assert.ok(g.includes('<b class="am">3 </b>') || g.includes('<b class="am">3</b>'), 'número deveria ficar em amarelo');
+  assert.ok(!g.includes('<script>tem') && g.includes('&lt;script&gt;'));
+  assert.ok(v.htmlTela('cena', { tela: 'x', imagem: '/tmp/x.jpg' }).includes('polvo-curioso.png'));
+  assert.ok(v.htmlTela('fechamento', {}).includes('polvo-rindo.png'));
+  const fs2 = require('fs');
+  for (const a of ['marca/polvo-surpreso.png', 'marca/polvo-curioso.png', 'marca/polvo-rindo.png', 'marca/logo-texto.png', 'fontes/fredoka-latin-700-normal.woff2'])
+    assert.ok(fs2.existsSync(path.join(__dirname, '..', 'assets', a)), 'falta assets/' + a);
+});
+
 console.log('\n' + n + ' testes passaram.');

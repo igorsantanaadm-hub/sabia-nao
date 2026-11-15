@@ -141,6 +141,23 @@ async function telegram(texto, botoes) {
   return ids;
 }
 
+// Manda fotos (álbum de até 10) ou um vídeo, enviando o arquivo do disco. Devolve o resultado do Telegram.
+async function telegramArquivo(metodo, campos, arquivos) {
+  const form = new FormData();
+  form.append('chat_id', segredo('TELEGRAM_CHAT_ID'));
+  for (const [k, v] of Object.entries(campos || {})) form.append(k, typeof v === 'string' ? v : JSON.stringify(v));
+  for (const [nome, caminho] of Object.entries(arquivos)) form.append(nome, new Blob([fs.readFileSync(caminho)]), path.basename(caminho));
+  const r = await buscar('https://api.telegram.org/bot' + segredo('TELEGRAM_TOKEN') + '/' + metodo, { method: 'POST', body: form }, 180000);
+  const j = await r.json();
+  if (!j.ok) throw new Error('Telegram (' + metodo + '): ' + j.description);
+  return j.result;
+}
+async function telegramFotos(caminhos, legenda) {
+  const midia = caminhos.map((c, i) => Object.assign({ type: 'photo', media: 'attach://f' + i }, i === 0 && legenda ? { caption: legenda.slice(0, 1000) } : {}));
+  const arquivos = {}; caminhos.forEach((c, i) => { arquivos['f' + i] = c; });
+  return telegramArquivo('sendMediaGroup', { media: midia }, arquivos);
+}
+
 // Aviso de erro no Telegram. Se nem o aviso conseguir sair, pelo menos fica no log do Actions.
 async function avisarErro(passo, erro) {
   const msg = '⚠️ Robô Sabia Não? — erro no passo "' + passo + '"\n' + (erro && erro.message || erro) +
@@ -154,5 +171,5 @@ module.exports = {
   log, dormir, segredo, buscar, lerConfig,
   partesBR, dataBR, horaBR, novoId, horarioDoDia,
   acrescentarJsonl, lerJsonl, lerJson, salvarJson,
-  dividirMensagem, chamarTelegram, telegram, avisarErro,
+  dividirMensagem, chamarTelegram, telegram, telegramArquivo, telegramFotos, avisarErro,
 };
