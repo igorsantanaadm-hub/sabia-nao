@@ -1,0 +1,129 @@
+// 📦 Robô Sabia Não? — LOTE SEMANAL DO YOUTUBE (Etapa 5)
+// Sábado de manhã: junta os vídeos aprovados da semana (segunda a domingo), monta um zip
+// e manda no Telegram uma mensagem por vídeo com data, hora, título, descrição e hashtags.
+// Você sobe os 7 no YouTube Studio e agenda cada um. O robô não publica nada sozinho.
+const fs = require('fs');
+const path = require('path');
+const { execFileSync } = require('child_process');
+const c = require('./comum');
+
+const DIAS_CURTOS = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sab'];
+const PASTA_SAIDA = path.join(c.RAIZ, 'saida');
+
+// ------------------------------------------------------------------ datas da semana que vem
+// A partir de hoje (sábado), devolve as datas de segunda a domingo seguintes.
+function semanaSeguinte(agora = new Date()) {
+  const p = c.partesBR(agora);
+  const base = new Date(Date.UTC(p.ano, p.mes - 1, p.dia));
+  const ateSegunda = (8 - p.semana) % 7 || 7;    // próxima segunda-feira
+  return Array.from({ length: 7 }, (_, i) => {
+    const d = new Date(base.getTime() + (ateSegunda + i) * 86400000);
+    return { ano: d.getUTCFullYear(), mes: d.getUTCMonth() + 1, dia: d.getUTCDate(), semana: d.getUTCDay() };
+  });
+}
+const doisDig = n => String(n).padStart(2, '0');
+const dataBr = d => doisDig(d.dia) + '/' + doisDig(d.mes) + '/' + d.ano;
+const nomeDia = d => c.DIAS[d.semana];
+
+// Nome de arquivo seguro: sem acento, sem espaço, sem caractere estranho
+function nomeArquivo(posicao, data, hora, titulo) {
+  const limpo = String(titulo).normalize('NFD').replace(/[̀-ͯ]/g, '')
+    .replace(/[^a-zA-Z0-9]+/g, '-').replace(/^-|-$/g, '').toLowerCase().slice(0, 40);
+  return posicao + '-' + DIAS_CURTOS[data.semana] + '-' + hora.replace(':', 'h') + '-' + limpo + '.mp4';
+}
+
+// ------------------------------------------------------------------ monta a fila da semana
+// Pega os vídeos aprovados, na ordem em que foram aprovados, e casa com os dias da semana.
+function montarFila(pautas, cfg, agora = new Date()) {
+  const prontos = pautas.filter(p => p.status === 'video_aprovado' && p.video)
+    .sort((a, b) => String(a.video.aprovado_em || a.id).localeCompare(String(b.video.aprovado_em || b.id)));
+  const dias = semanaSeguinte(agora);
+  return prontos.slice(0, 7).map((p, i) => ({
+    pauta: p, posicao: i + 1, data: dias[i],
+    hora: String(cfg.horarios[nomeDia(dias[i])]),
+    arquivo: nomeArquivo(i + 1, dias[i], String(cfg.horarios[nomeDia(dias[i])]), p.roteiro.titulo),
+  }));
+}
+
+// ------------------------------------------------------------------ busca o MP4 guardado na produção
+// Cada produção guarda o vídeo como "artefato" da execução no GitHub (sem perda de qualidade).
+async function baixarArtefato(nome, destino) {
+  const repo = process.env.GITHUB_REPOSITORY, token = process.env.GITHUB_TOKEN;
+  if (!repo || !token) throw new Error('sem GITHUB_TOKEN para buscar o vídeo guardado');
+  const cab = { authorization: 'Bearer ' + token, accept: 'application/vnd.github+json' };
+  const lista = await (await c.buscar('https://api.github.com/repos/' + repo + '/actions/artifacts?name=' + nome + '&per_page=1', { headers: cab })).json();
+  const art = (lista.artifacts || [])[0];
+  if (!art) throw new Error('não achei o vídeo guardado "' + nome + '" (pode ter passado dos 30 dias)');
+  if (art.expired) throw new Error('o vídeo guardado "' + nome + '" expirou');
+  const r = await c.buscar('https://api.github.com/repos/' + repo + '/actions/artifacts/' + art.id + '/zip', { headers: cab }, 300000);
+  if (!r.ok) throw new Error('não consegui baixar "' + nome + '": HTTP ' + r.status);
+  const zip = destino + '.zip';
+  fs.writeFileSync(zip, Buffer.from(await r.arrayBuffer()));
+  execFileSync('unzip', ['-o', '-j', zip, '-d', path.dirname(destino)], { stdio: 'ignore' });
+  fs.unlinkSync(zip);
+  // o zip tem um mp4 só, com o nome da pauta: renomeia para o nome do lote
+  const mp4 = fs.readdirSync(path.dirname(destino)).find(a => a.endsWith('.mp4') && path.join(path.dirname(destino), a) !== destino);
+  if (mp4) fs.renameSync(path.join(path.dirname(destino), mp4), destino);
+  return destino;
+}
+
+// ------------------------------------------------------------------ mensagens do Telegram
+function mensagemDoVideo(item) {
+  const p = item.pauta, k = p.roteiro;
+  return ['📅 ' + item.posicao + '/7 — ' + nomeDia(item.data).toUpperCase() + ' ' + dataBr(item.data) + ' às ' + item.hora,
+    '🎬 Arquivo: ' + item.arquivo,
+    '', '📝 TÍTULO (copie):', k.titulo,
+    '', '📄 DESCRIÇÃO (copie):', k.descricao_final || k.descricao,
+    '', '🏷️ ' + (k.hashtags || []).map(h => '#' + String(h).replace(/^#/, '')).join(' '),
+    '', '⚙️ No Studio: marque "Shorts", público, e em "Conteúdo alterado ou sintético" responda SIM (o vídeo é feito com IA).',
+  ].join('\n');
+}
+const BOTAO_LOTE = id => ({ inline_keyboard: [[{ text: '✅ Lote agendado', callback_data: 'lt|' + id }]] });
+
+// ------------------------------------------------------------------ principal
+async function principal() {
+  try {
+    const cfg = c.lerConfig();
+    const agora = new Date();
+    const pautas = fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json'))
+      .map(a => c.lerJson(path.join(c.ARQ.pautas, a), null)).filter(Boolean);
+    const fila = montarFila(pautas, cfg, agora);
+
+    if (!fila.length) {
+      await c.telegram('📦 Lote da semana — ' + c.dataBR() + '\nNenhum vídeo aprovado na fila. ' +
+        'Aprove os vídeos no Telegram durante a semana para o lote de sábado sair cheio.');
+      return;
+    }
+
+    fs.mkdirSync(PASTA_SAIDA, { recursive: true });
+    const faltando = [];
+    for (const item of fila) {
+      try { await baixarArtefato('video-' + item.pauta.id, path.join(PASTA_SAIDA, item.arquivo)); }
+      catch (e) { faltando.push(item.pauta.id + ': ' + e.message); c.log('⚠️ ' + e.message); }
+    }
+
+    const semana = dataBr(fila[0].data) + ' a ' + dataBr(fila[6] ? fila[6].data : fila[fila.length - 1].data);
+    await c.telegram('📦 LOTE DA SEMANA (' + semana + ')\n' + fila.length + ' de 7 vídeos prontos.' +
+      (faltando.length ? '\n⚠️ Sem arquivo: ' + faltando.join(' · ') : '') +
+      '\n\nBaixe o zip na aba Actions do GitHub (execução "Lote semanal", em "Artifacts") e suba os vídeos no YouTube Studio, ' +
+      'agendando cada um na data e hora abaixo. Os textos de cada vídeo vêm nas próximas mensagens.');
+
+    for (const item of fila) {
+      const ids = await c.telegram(mensagemDoVideo(item));
+      item.pauta.publicacao = { lote: semana, posicao: item.posicao, arquivo: item.arquivo,
+        data: dataBr(item.data), hora: item.hora, montado_em: agora.toISOString() };
+      item.pauta.status = 'no_lote';
+      (item.pauta.mensagens = item.pauta.mensagens || []).push(...ids);
+      c.salvarJson(path.join(c.ARQ.pautas, item.pauta.id + '.json'), item.pauta);
+      await c.dormir(1200);
+    }
+    await c.telegram('👆 Depois de agendar os ' + fila.length + ' no YouTube Studio, toque no botão abaixo.', BOTAO_LOTE(fila[0].pauta.id));
+    c.log('lote de ' + fila.length + ' vídeos montado');
+  } catch (e) {
+    await c.avisarErro('lote semanal', e);
+    process.exit(1);
+  }
+}
+
+if (require.main === module) principal();
+module.exports = { semanaSeguinte, montarFila, nomeArquivo, mensagemDoVideo, BOTAO_LOTE, dataBr, nomeDia, PASTA_SAIDA };

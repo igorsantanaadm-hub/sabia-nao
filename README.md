@@ -22,6 +22,8 @@ Robô que produz 1 Short de curiosidades por dia (YouTube, Instagram, Facebook),
 | `robo/visual.js` | Telas do vídeo (HTML → PNG) | Com cuidado |
 | `robo/imagens.js` | Imagens pela IA da Cloudflare | ❌ Não |
 | `robo/video.js` | Montagem com FFmpeg e checagem técnica | ❌ Não |
+| `robo/lote.js` | Lote semanal do YouTube (Etapa 5) | ❌ Não |
+| `robo/rotina.js` | Resumo diário no Telegram | ❌ Não |
 | `robo/regras.js` | Regras de fonte, triagem e travas | ❌ Não |
 | `assets/marca/` | Kit visual (polvo, logo) | ✅ Trocar mantendo os nomes |
 | `assets/trilhas/` | Trilha de fundo opcional (ver o LEIA-ME de lá) | ✅ Sim |
@@ -38,6 +40,15 @@ Robô que produz 1 Short de curiosidades por dia (YouTube, Instagram, Facebook),
 - `TAVILY_API_KEY`: chave da Tavily (começa com `tvly-`)
 - `CF_ACCOUNT_ID` e `CF_API_TOKEN`: Cloudflare Workers AI (imagens)
 
+## Como é a semana
+
+| Quando | O quê | Seu tempo |
+|---|---|---|
+| todo dia 6h07 | 3 pautas checadas chegam no Telegram | ~3 min para aprovar 1 |
+| até 2 h depois | o vídeo da pauta aprovada chega para você aprovar | ~2 min |
+| todo dia 21h37 | resumo da fila ("fila: X de 7") | — |
+| sábado 9h07 | lote da semana: zip + textos de cada vídeo | ~15 min para agendar no Studio |
+
 ## Uso
 
 - **Pautas:** chegam todo dia às 6h07. Para rodar na hora: **Actions → Pautas do dia → Run workflow**.
@@ -45,5 +56,7 @@ Robô que produz 1 Short de curiosidades por dia (YouTube, Instagram, Facebook),
 - **Comandos no Telegram:** /tema <assunto>, /guardadas, /fila, /ajuda. Responder a mensagem de uma pauta = ajuste livre do roteiro.
 - **Vídeo:** aprovar uma pauta já dispara a produção. Para rodar na mão: **Actions → Produzir vídeo → Run workflow**.
 - **Trocar uma imagem do vídeo:** responda a mensagem do vídeo com `cena 2: o que você quer ver` (ou `gancho: ...`).
+- **Lote do YouTube:** sai no sábado às 9h07. Baixe o zip em **Actions → Lote semanal → Artifacts → lote-da-semana**.
+- **Resumo diário:** chega às 21h37 com o tamanho da fila.
 - **Testar o Telegram:** aba **Actions** → **Teste do Telegram** → **Run workflow**.
 - **Deu erro:** chega um aviso no Telegram. Abra a aba Actions, clique na execução com ❌ e veja o passo que falhou.

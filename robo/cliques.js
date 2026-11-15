@@ -36,10 +36,10 @@ const SEM_BOTOES = { inline_keyboard: [] };
 
 // ------------------------------------------------------------------ regras puras (testáveis sem internet)
 function lerCallback(data) {
-  const m = String(data || '').match(/^(ap|aj|gu|de|gc|en|li|vo|va|vr|vd)\|(S\d{6}-\d+)$/);
+  const m = String(data || '').match(/^(ap|aj|gu|de|gc|en|li|vo|va|vr|vd|lt)\|(S\d{6}-\d+)$/);
   return m ? { acao: m[1], id: m[2] } : null;
 }
-const fechada = p => p.status === 'descartada' || p.status === 'publicado' ||
+const fechada = p => p.status === 'descartada' || p.status === 'publicado' || p.status === 'agendada' || p.status === 'no_lote' ||
   (p.status === 'aprovada' && !p.video) || p.status === 'video_aprovado';
 
 function lerComando(texto) {
@@ -51,9 +51,15 @@ function lerComando(texto) {
 // { salvar, botoes: 'principal'|'submenu'|'nenhum'|null, aviso (balãozinho), mensagem (mensagem nova), reescrever, registros }
 function aplicarAcao(pauta, acao, hora, agora = new Date().toISOString()) {
   if (!pauta) return { aviso: 'pauta não encontrada no repositório' };
-  if (fechada(pauta) && acao !== 'vo') return { aviso: 'já ' + pauta.status + ': clique sem efeito', botoes: 'nenhum' };
+  if (fechada(pauta) && acao !== 'vo' && !(acao === 'lt' && pauta.status === 'no_lote')) return { aviso: 'já ' + pauta.status + ': clique sem efeito', botoes: 'nenhum' };
   const marca = a => (pauta.historico = pauta.historico || []).push({ ts: agora, acao: a });
   const tema = { data: agora, id: pauta.id, tema: pauta.tema, categoria: pauta.categoria, fato: pauta.checagem.fato_corrigido };
+
+  // --- botão do lote semanal: marca TODAS as pautas daquele lote como agendadas
+  if (acao === 'lt') {
+    if (!pauta.publicacao) return { aviso: 'esta pauta não está num lote' };
+    return { botoes: 'nenhum', lote: pauta.publicacao.lote, mensagem: '📦 Lote de ' + pauta.publicacao.lote + ' marcado como agendado no YouTube.' };
+  }
 
   // --- botões do vídeo
   if (acao === 'va' || acao === 'vr' || acao === 'vd') {
@@ -202,6 +208,18 @@ async function principal() {
         if (res.botoes === 'nenhum') await botoesNaMensagem(alvo, SEM_BOTOES);
         if (res.mensagem) await c.telegram(res.mensagem + (cb.acao === 'ap' ? '\n' + resumoFila(todasPautas()) : ''));
         if (res.produzir) await c.dispararWorkflow('producao.yml', { pauta: cb.id });
+        if (res.lote) {
+          for (const p2 of todasPautas()) {
+            if (p2.publicacao && p2.publicacao.lote === res.lote && p2.status === 'no_lote') {
+              p2.status = 'agendada';
+              p2.publicacao.agendado_em = new Date().toISOString();
+              (p2.historico = p2.historico || []).push({ ts: p2.publicacao.agendado_em, acao: 'agendada no YouTube' });
+              salvarPauta(p2);
+              c.acrescentarJsonl(c.ARQ.videos, { video_id: p2.id, data: p2.publicacao.agendado_em, status: 'agendado',
+                rede: 'youtube', publica_em: p2.publicacao.data + ' ' + p2.publicacao.hora, titulo: p2.roteiro.titulo });
+            }
+          }
+        }
         if (res.reescrever) await reescrever(cfg, pauta, res.reescrever);
         continue;
       }

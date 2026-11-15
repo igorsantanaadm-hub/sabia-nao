@@ -348,4 +348,62 @@ t('cliques: aprovar a pauta dispara a produção; "cena 2: ..." troca só aquela
   assert.strictEqual(k.trocarImagem(p5, 'deixa mais engraçado'), null);
 });
 
+// ================================================================== Etapa 5: fila e lote semanal
+const lt = require('./lote');
+const rt = require('./rotina');
+
+t('lote: a semana começa na segunda seguinte, mesmo rodando no sábado', () => {
+  const dias = lt.semanaSeguinte(new Date('2026-11-21T12:07:00Z'));   // sábado 21/11, 9h07 de Brasília
+  assert.strictEqual(dias.length, 7);
+  assert.strictEqual(lt.dataBr(dias[0]), '23/11/2026');
+  assert.strictEqual(lt.dataBr(dias[6]), '29/11/2026');
+  assert.strictEqual(lt.nomeDia(dias[0]), 'segunda');
+  assert.strictEqual(lt.nomeDia(dias[6]), 'domingo');
+});
+
+t('lote: casa os vídeos aprovados com dia e horário (12h e 19h alternando)', () => {
+  const pautas = [1, 2, 3].map(i => {
+    const p2 = pautaTeste();
+    p2.id = 'S26111' + i + '-1'; p2.status = 'video_aprovado';
+    p2.video = { aprovado_em: '2026-11-1' + i + 'T10:00:00Z', duracao: 24 };
+    p2.roteiro.titulo = 'Título número ' + i;
+    return p2;
+  });
+  pautas.push(Object.assign(pautaTeste(), { id: 'S261119-9', status: 'aguardando' }));   // não entra
+  const fila = lt.montarFila(pautas, cfg, new Date('2026-11-21T12:07:00Z'));
+  assert.strictEqual(fila.length, 3);
+  assert.deepStrictEqual(fila.map(f => f.hora), ['12:00', '19:00', '12:00']);
+  assert.deepStrictEqual(fila.map(f => f.posicao), [1, 2, 3]);
+  assert.strictEqual(fila[0].arquivo, '1-seg-12h00-titulo-numero-1.mp4');
+  const msg = lt.mensagemDoVideo(fila[0]);
+  assert.ok(msg.includes('23/11/2026') && msg.includes('12:00') && msg.includes('TÍTULO') && msg.includes('sintético'));
+});
+
+t('lote: nome de arquivo sem acento nem espaço', () => {
+  const nome = lt.nomeArquivo(1, { semana: 1 }, '12:00', 'Você sabia? O polvo é incrível!');
+  assert.match(nome, /^1-seg-12h00-[a-z0-9-]+\.mp4$/);
+});
+
+t('resumo diário: conta a fila e diz quantos faltam por dia', () => {
+  const pautas = [];
+  for (let i = 0; i < 3; i++) pautas.push(Object.assign(pautaTeste(), { id: 'S2611' + (10 + i) + '-1', status: 'video_aprovado', video: {} }));
+  pautas.push(Object.assign(pautaTeste(), { id: 'S261120-2', status: 'com_video', video: {} }));
+  const texto = rt.resumo(pautas, cfg, new Date('2026-11-18T23:00:00Z'));   // quarta
+  assert.ok(texto.includes('3 de 7'), texto);
+  assert.ok(texto.includes('vídeo esperando sua aprovação'));
+  assert.ok(/aprovar cerca de \d+ v/.test(texto), texto);
+  assert.strictEqual(rt.diasAteSabado(new Date('2026-11-18T23:00:00Z')), 3);
+  const cheio = [];
+  for (let i = 0; i < 7; i++) cheio.push(Object.assign(pautaTeste(), { id: 'S2611' + (10 + i) + '-1', status: 'video_aprovado', video: {} }));
+  assert.ok(rt.resumo(cheio, cfg, new Date('2026-11-18T23:00:00Z')).includes('Fila completa'));
+});
+
+t('cliques: botão do lote marca todas as pautas daquele lote', () => {
+  assert.deepStrictEqual(k.lerCallback('lt|S261114-1'), { acao: 'lt', id: 'S261114-1' });
+  const p6 = pautaTeste(); p6.status = 'no_lote'; p6.publicacao = { lote: '23/11/2026 a 29/11/2026' };
+  const res = k.aplicarAcao(p6, 'lt', '10h00');
+  assert.strictEqual(res.lote, '23/11/2026 a 29/11/2026');
+  assert.ok(k.aplicarAcao(pautaTeste(), 'lt', '10h00').aviso.includes('não está num lote'));
+});
+
 console.log('\n' + n + ' testes passaram.');

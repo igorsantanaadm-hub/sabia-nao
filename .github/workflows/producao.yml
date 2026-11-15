@@ -60,6 +60,15 @@ jobs:
           PAUTA: ${{ inputs.pauta }}
         run: node robo/producao.js
 
+      - name: Guardar o vídeo original (para o lote do YouTube)
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ env.VIDEO_ID }}
+          path: ${{ env.VIDEO_MP4 }}
+          retention-days: 30
+          if-no-files-found: warn
+
       - name: Salvar a pauta e o registro do vídeo
         if: always()
         run: |

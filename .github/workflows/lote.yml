@@ -1,0 +1,49 @@
+name: Lote semanal
+
+on:
+  schedule:
+    - cron: '7 12 * * 6'   # sábado, 9h07 de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read            # para buscar os vídeos guardados nas produções
+
+concurrency:
+  group: sabia-dados
+  cancel-in-progress: false
+
+jobs:
+  lote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+      - run: npm test
+
+      - name: Montar o lote da semana
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node robo/lote.js
+
+      - name: Deixar o zip pronto para baixar
+        uses: actions/upload-artifact@v4
+        with:
+          name: lote-da-semana
+          path: saida/*.mp4
+          retention-days: 14
+          if-no-files-found: warn
+
+      - name: Salvar as pautas
+        if: always()
+        run: |
+          git config user.name "robo-sabia-nao"
+          git config user.email "robo-sabia-nao@users.noreply.github.com"
+          git add pautas dados 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "lote: $(TZ=America/Sao_Paulo date +%d/%m)" && git pull --rebase --autostash && git push)
