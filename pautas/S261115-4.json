@@ -1,0 +1,139 @@
+{
+  "id": "S261115-4",
+  "criada_em": "2026-11-15T15:25:37.111Z",
+  "status": "aguardando",
+  "tema": "Chuvas de diamantes em Júpiter e Saturno",
+  "categoria": "espaço",
+  "nota": 9.7,
+  "ideia": {
+    "tema": "Chuvas de diamantes em Júpiter e Saturno",
+    "categoria": "espaço",
+    "fato": "Em planetas gasosos gigantes como Saturno e Júpiter, a atmosfera rica em metano transforma tempestades de raios em chuvas de diamantes sólidos.",
+    "por_que_surpreende": "Transforma um fenômeno meteorológico comum na Terra em algo extremamente valioso e exótico no espaço.",
+    "busca": "diamond rain saturn jupiter nasa",
+    "nota_surpresa": 9,
+    "nota_visual": 10,
+    "nota_checavel": 10,
+    "nota": 9.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Em planetas gasosos gigantes como Saturno e Júpiter, a atmosfera rica em metano transforma tempestades de raios em chuvas de diamantes sólidos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Em planetas gasosos gigantes como Saturno e Júpiter, cientistas calcularam que tempestades de raios transformam metano em fuligem (carbono), que ao cair se endurece em grafite e depois em diamantes sólidos, antes de derreterem nas camadas mais profundas e quentes.",
+    "ressalvas": "As descobertas baseiam-se em modelos de temperatura e pressão e ainda aguardam revisão por pares, havendo também ressalvas de especialistas sobre o comportamento do carbono misturado a hidrogênio e hélio.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente sustentado pelas fontes informadas, que detalham o processo físico-químico do metano transformando-se em fuligem, grafite e diamante nas atmosferas de Júpiter e Saturno.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "'Diamond rain' falls on Saturn and Jupiter - BBC News",
+      "url": "https://www.bbc.com/news/science-environment-24477667",
+      "dominio": "bbc.com",
+      "trecho": "Lightning storms turn methane into soot (carbon) which as it falls hardens into chunks of graphite and then diamond. These diamond \"hail stones\" eventually melt into a liquid sea in the planets' hot cores, they told a conference, external. The biggest diamonds would likely be about a centimetre in diameter - \"big enough to put on a ring, although of course they would be uncut,\" says Dr Kevin Baines, of the University of Wisconsin-Madison and Nasa's Jet Propulsion Laboratory. [...] A study in 2010 suggested it was a rocky world with a surface of graphite surrounding a thick layer of diamond, instead of water and granite like Earth. But new research, external to be published in the Astrophysical Journal, calls this conclusion in question, making it unlikely any space probe sent to sample the planet's innards would dig up anything sparkling. [...] Baines and Delitsky analysed the latest tem"
+    },
+    {
+      "n": 2,
+      "titulo": "It Rains Diamonds on Saturn and Jupiter - Business Insider",
+      "url": "http://www.businessinsider.com/diamond-rain-saturn-jupiter-2016-4",
+      "dominio": "businessinsider.com",
+      "trecho": "Diamonds seem especially likely to form in huge, storm-ravaged regions of Saturn, and in enormous quantities — Kevin Baines, a researcher at University of Madison-Wisconsin and NASA JPL, told BBC News it may rain as much as 2.2 million pounds of diamonds there every year. The diamonds start out as methane gas. Powerful lightning storms on the two huge gas giants then zap it into carbon soot. [...] Scientists have speculated for years that diamonds are abundant in the cores of the smaller, cooler gas giants, Neptune and Uranus. They believed that the larger gaseous planets, Jupiter and Saturn, didn't have suitable atmospheres to forge diamonds. But when researchers recently analyzed the pressures and temperatures for Jupiter's and Saturn's atmospheres, then modeled how carbon would behave, they determined that diamond rain is very likely. [...] On Earth, diamonds form about 100 miles unde"
+    },
+    {
+      "n": 3,
+      "titulo": "It Rains Diamonds on Saturn and Jupiter - Business Insider",
+      "url": "https://www.businessinsider.com/diamond-rain-saturn-jupiter-2016-4",
+      "dominio": "businessinsider.com",
+      "trecho": "Diamonds seem especially likely to form in huge, storm-ravaged regions of Saturn, and in enormous quantities — Kevin Baines, a researcher at University of Madison-Wisconsin and NASA JPL, told BBC News it may rain as much as 2.2 million pounds of diamonds there every year. The diamonds start out as methane gas. Powerful lightning storms on the two huge gas giants then zap it into carbon soot. [...] Scientists have speculated for years that diamonds are abundant in the cores of the smaller, cooler gas giants, Neptune and Uranus. They believed that the larger gaseous planets, Jupiter and Saturn, didn't have suitable atmospheres to forge diamonds. But when researchers recently analyzed the pressures and temperatures for Jupiter's and Saturn's atmospheres, then modeled how carbon would behave, they determined that diamond rain is very likely. [...] On Earth, diamonds form about 100 miles unde"
+    },
+    {
+      "n": 4,
+      "titulo": "Gravity Assist: It’s Raining Diamonds on These Planets - NASA",
+      "url": "https://www.nasa.gov/podcasts/gravity-assist/gravity-assist-its-raining-diamonds-on-these-planets",
+      "dominio": "nasa.gov",
+      "trecho": "and sprites and things are also things that we’re trying to look for, on, on other planets like Jupiter, Saturn, Uranus, and Neptune. [...] Naomi Rowe-Gurney:It really takes a mission, a proper mission with like an orbiter to look at the gravity of a planet to be able to figure out what’s happening on the inside. Jim Green:Now the composition of the atmosphere has kind of given us that clue that they’re different than Jupiter and Saturn. And that’s because it’s got a variety of ices. Naomi Rowe-Gurney:Mhm. [...] Naomi Rowe-Gurney:Yeah, so Hubble looks at the near-infrared and the visible wavelengths and in visible we can look at what’s happening in every color that we can see with our eyes. So these spots on Uranus and Neptune appear as like these blue dark spots, just like the “great dark spot” that we saw with Voyager on Neptune. And we are trying to observe as many of these as possibl"
+    },
+    {
+      "n": 5,
+      "titulo": "Diamond drizzle forecast for Saturn and Jupiter | Nature",
+      "url": "https://www.nature.com/articles/nature.2013.13925",
+      "dominio": "nature.com",
+      "trecho": "Distant planets could be made of diamond 2005-Apr-15 The ice layer in Uranus and Neptune—diamonds in the sky? 1981-Jul-30 Related external links David Stevenson Luca Ghiringhelli Rights and permissions Reprints and permissions About this article Cite this article McKee, M. Diamond drizzle forecast for Saturn and Jupiter. Nature (2013). Download citation Published: 09 October 2013 DOI: Share this article [...] References Delitsky, M. L. & Baines, K. H. Bull. Am. Astron. Soc. 49, No. 9, abstract 512.09 (2013). Google Scholar Ross, M. Nature 292, 435-436 (1981). Article ADS CAS Google Scholar Baines, K. H. et al. Planet. Space Sci. 57, 1650–1658 (2009). Article ADS CAS Google Scholar Baines, K. H. & Delitsky, M. L. in Alien Seas: Oceans in Space (eds Carroll, M. & Lopes, R.) 16–17 (2013). Google Scholar Knudson, M. D., Desjarlais, M. P. & Dolan, D. H. Science 322, 1822-1825 (2008). [...] Ar"
+    },
+    {
+      "n": 6,
+      "titulo": "Blame it on the Rain (from Saturn's Rings) - NASA Science",
+      "url": "https://science.nasa.gov/missions/cassini/blame-it-on-the-rain-from-saturns-rings",
+      "dominio": "science.nasa.gov",
+      "trecho": "A new study tracks the \"rain\" of charged water particles into the atmosphere of Saturn and finds there is more of it and it falls across larger areas of the planet than previously thought. The study, whose observations were funded by NASA and whose analysis was led by the University of Leicester, England, reveals that the rain influences the composition and temperature structure of parts of Saturn's upper atmosphere. The paper appears in this week's issue of the journal Nature. [...] \"Where Jupiter is glowing evenly across its equatorial regions, Saturn has dark bands where the water is falling in, darkening the ionosphere,\" said Tom Stallard, a paper co-author at Leicester. \"We're now also trying to investigate these features with an instrument on NASA's Cassini spacecraft. If we're successful, Cassini may allow us to view in more detail the way that water is removing ionized particles,"
+    },
+    {
+      "n": 7,
+      "titulo": "New NASA Video of Saturn With Stunning Real Images From Cassini - Business Insider",
+      "url": "https://www.businessinsider.com/new-nasa-video-cassini-saturn-stunning-real-images-2017-8",
+      "dominio": "businessinsider.com",
+      "trecho": "NASA's Cassini spacecraft first began orbiting Saturn in 2004. For the last 13 years, it has seen sights on Saturn that no other spacecraft has shown us. Here are some of the best images from Cassini's mission, so far. Video courtesy of NASA. Follow Tech Insider: On Facebook NASA's Cassini spacecraft first began orbiting Saturn in 2004. For the last 13 years, it has seen sights on Saturn that no other spacecraft has shown us. Here are some of the best images from Cassini's mission, so far. [...] Video courtesy of NASA. Follow Tech Insider: On Facebook Show more"
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Chove diamante em Saturno?",
+    "gancho_tela": "Chove diamante!",
+    "assunto_visual": "the planet Saturn",
+    "gancho_imagem_prompt": "The planet Saturn with its rings, glowing brightly in deep space",
+    "cenas": [
+      {
+        "fala": "Em planetas gasosos gigantes como Saturno e Júpiter, a atmosfera é muito rica em metano.",
+        "tela": "Planetas gasosos gigantes",
+        "imagem_prompt": "The giant planet Jupiter showing its swirling gas storms"
+      },
+      {
+        "fala": "Lá, tempestades de raios transformam esse gás em fuligem de carbono.",
+        "tela": "Tempestades de raios",
+        "imagem_prompt": "Lightning storms flashing inside a thick alien gas atmosphere"
+      },
+      {
+        "fala": "Essa fuligem cai e se endurece, virando grafite e depois diamantes sólidos.",
+        "tela": "Chuva de diamantes",
+        "imagem_prompt": "Solid shiny diamonds falling through clouds on the planet Saturn"
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "Chove diamante em Saturno?",
+    "descricao": "Descubra como tempestades em gigantes gasosos transformam metano em diamantes sólidos.",
+    "hashtags": [
+      "espacho",
+      "ciencia",
+      "saturno",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra como tempestades em gigantes gasosos transformam metano em diamantes sólidos.\n\nFontes:\n• bbc.com — https://www.bbc.com/news/science-environment-24477667\n• businessinsider.com — http://www.businessinsider.com/diamond-rain-saturn-jupiter-2016-4\n• businessinsider.com — https://www.businessinsider.com/diamond-rain-saturn-jupiter-2016-4\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#espacho #ciencia #saturno #curiosidades"
+  },
+  "duracao_estimada": 20,
+  "alertas": [
+    "detalhe sem fonte: fuligem de carbono",
+    "detalhe sem fonte: grafite"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-15T15:25:37.111Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 39,
+  "mensagens": [
+    39
+  ]
+}

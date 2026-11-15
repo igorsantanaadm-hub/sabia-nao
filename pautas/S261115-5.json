@@ -1,0 +1,140 @@
+{
+  "id": "S261115-5",
+  "criada_em": "2026-11-15T15:25:37.111Z",
+  "status": "aguardando",
+  "tema": "Árvores e comunicação subterrânea",
+  "categoria": "ciência do cotidiano",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "Árvores e comunicação subterrânea",
+    "categoria": "ciência do cotidiano",
+    "fato": "As árvores de uma floresta se comunicam e compartilham nutrientes por meio de uma rede subterrânea de fungos conhecida como micorriza.",
+    "por_que_surpreende": "Revela que a floresta funciona como um superorganismo interconectado, e não apenas árvores isoladas.",
+    "busca": "mycorrhizal network wood wide web trees",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "As árvores de uma floresta se comunicam e compartilham nutrientes por meio de uma rede subterrânea de fungos conhecida como micorriza.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "independentes": 5,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "As árvores de uma floresta se comunicam e compartilham recursos por meio de uma rede subterrânea de fungos conhecida como rede micorrízica comum (ou Wood Wide Web).",
+    "ressalvas": "Embora a ideia de que árvores compartilham nutrientes e se comunicam por redes de fungos seja amplamente difundida e apoiada por vários estudos, existem revisões e debates científicos recentes apontando limitações na evidência de transferência direta de nutrientes entre árvores adultas e que a narrativa popular pode conter exageros.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente respaldado pelas fontes fornecidas, que descrevem a rede subterrânea de fungos (micorriza) conectando árvores para troca de recursos e sinais.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "The Wood Wide Web: How trees secretly talk to and share with each other | The Kid Should See This",
+      "url": "https://thekidshouldseethis.com/post/the-wood-wide-web-how-trees-secretly-talk-to-and-share-with-each-other",
+      "dominio": "thekidshouldseethis.com",
+      "trecho": "Trees secretly talk to each other underground. They’re passing information and resources to and from each other through a network of mycorrhizal fungi—mykós means fungus and riza means root in Greek—a mat of long, thin filaments that connect an estimated 90% of land plants. Scientists call the fungi the Wood Wide Web because ‘adult’ trees can share sugars to younger trees, sick trees can send their remaining resources back into the network for others, and they can communicate with each other [...] In the case of the mycorrhizae, the fungi siphon off food from the trees, taking some of the carbon-rich sugar that they produce during photosynthesis. The plants, in turn, obtain nutrients such as phosphorus and nitrogen that the fungi have acquired from the soil, by means of enzymes that the trees do not possess… providing resources siphoning resources [...] This BBC News video by 2D animator"
+    },
+    {
+      "n": 2,
+      "titulo": "The Hidden Wood Wide Web of the Forests – GoldBio",
+      "url": "https://www.goldbio.com/blogs/articles/the-hidden-wood-wide-web-of-the-forests",
+      "dominio": "goldbio.com",
+      "trecho": "Trees in the forest share resources by using an underground network. A scientist from the University of British Columbia, Dr. Suzanne Simard, revealed this network and called it the wood wide web (Simard et al., 1997; Beiler et al., 2009). In the wood wide web, mycorrhizal fungi colonize the plant roots and their tiny fungal filaments, or mycelia, connect hairy root tips of different trees together. [...] The wood wide web works by offering a win-win situation for all parties: mycorrhizal fungi and trees. The fungal filaments transport nitrogen, phosphorous, water, and other hard to-capture nutrients from the soil to the trees, in exchange for carbon-rich sugars made by the plants. [...] By using the underground mycorrhizal networks, a tree can send stress signals, including defense enzyme activities, to healthy neighbors (Song et al., 2015). After receiving these signals, the neighborin"
+    },
+    {
+      "n": 3,
+      "titulo": "Understanding the Wood Wide Web - EcoMatcher",
+      "url": "https://www.ecomatcher.com/understanding-the-wood-wide-web",
+      "dominio": "ecomatcher.com",
+      "trecho": "At the heart of the Wood Wide Web are so-called mycorrhizal fungi, which form symbiotic relationships with tree roots. These fungi extend their thread-like hyphae, feathery filaments making up fungi, far into the soil, connecting different trees and creating a vast underground network. Dr. Suzanne Simard, a pioneer in this field, has extensively studied these networks in North American forests. Two main types of mycorrhizal fungi are involved. [...] For centuries, forests were viewed as collections of individual trees competing for resources. However, groundbreaking research over the past few decades has revealed a complex network of communication and resource sharing among trees, dubbed the “Wood Wide Web.” This underground network, facilitated by mycorrhizal fungi, allows trees to exchange information and resources, fundamentally changing our understanding of forest ecosystems. The Myc"
+    },
+    {
+      "n": 4,
+      "titulo": "Wood Wide Web: communication through the mycorrhizal network",
+      "url": "http://www.scielo.sa.cr/scielo.php?script=sci_arttext&pid=S0379-39822020000400114",
+      "dominio": "scielo.sa.cr",
+      "trecho": "from a nutrient supply perspective, but until recent years research has focused on how these underground roads formed by large amounts of mycorrhizal fungal hyphae are able to transfer considerable quantities ( 1 g) of mobile carbon compounds between networks established between trees (35). According to (36) up to 20% of the carbon fixed by the plant is transferred to the mycorrhizae. [...] These nuclei or mother trees have a greater connection with those of the same species, send larger amounts of carbon to the seedlings that are their relatives, even colonize them with larger mycorrhizal networks and reduce the competition of their own roots by creating their children a “protection” framework (44). When the mother trees are wounded or dying they send wisdom signals to their seedlings, increasing the carbon transferred and the defense signals, teaching the future generations to [...] To"
+    },
+    {
+      "n": 5,
+      "titulo": "Wood Wide Web - The underground communication network | Kent Wildlife Trust",
+      "url": "https://www.kentwildlifetrust.org.uk/blog/wood-wide-web-underground-communication-network",
+      "dominio": "kentwildlifetrust.org.uk",
+      "trecho": "A second advantage of the mycorrhizal network is the sharing of resources, including water, carbon, nitrogen and phosphorus, as well as other minerals. The larger, healthier trees are able to send these important resources from themselves, through the web and to younger, more in need individuals, promoting healthy growth forest wide. Very interestingly, whilst trees will generally share with every other tree in their area, studies have found that they have also shown to favour individuals [...] I am certainly no biologist and will keep this simple, but first – the science! This Wood Wide Web was first theorised way back in the 1800s and in the intervening years a large amount of research has been dedicated to discovering more about this incredible adaptation. These hidden threads of communication are formed by a network of mycorrhizal fungi, which spread through the woods and forests onl"
+    },
+    {
+      "n": 6,
+      "titulo": "Where the ‘Wood-Wide Web’ Narrative Went Wrong",
+      "url": "https://undark.org/2023/05/25/where-the-wood-wide-web-narrative-went-wrong",
+      "dominio": "undark.org",
+      "trecho": "As fungal filaments spread out through forest soil, they will often, at least temporarily, physically connect the roots of two neighboring trees. The resulting system of interconnected tree roots is called a common mycorrhizal network, or CMN. Years ago, when the early experiments were being done on forest fungi, some of us — the authors of this essay included — simply got caught up in the excitement of a new idea. [...] could be considered accurate. A 2009 study that used genetic techniques to map the distribution of mycorrhizal fungi, for instance, is now frequently cited as evidence that trees transfer nutrients to one another through CMNs — even though that study did not actually investigate nutrient transfer. In addition, alternative hypotheses provided by the original authors were typically not mentioned in the newer studies. [...] First, let’s be clear: Fungi do grow inside and on"
+    },
+    {
+      "n": 7,
+      "titulo": "Underground Networking: The Amazing Connections Beneath Your Feet — National Forest Foundation",
+      "url": "https://www.nationalforests.org/article/underground-mycorrhizal-network",
+      "dominio": "nationalforests.org",
+      "trecho": "to transfer water, nitrogen, carbon and other minerals. German forester Peter Wohlleben dubbed this network the “woodwide web,” as it is through the mycelium that trees “communicate.” [...] Ecologist Suzanne Simard hypothesizes that the fungus linking the trees is motivated by the need to secure its own source of carbon. The mycorrhizal network plays a distribution role to keep the mycelium-connected trees alive and healthy and the fungi’s supply of carbon consistent.( As a sort of payment for their services, the mycorrhizal network retains about 30% of the sugar that the connected trees generate through photosynthesis. The sugar fuels the fungi, which in turn collects phosphorus [...] In healthy forests, each tree is connected to others via this network, enabling trees to share water and nutrients. For saplings growing in particularly shady areas, there is not enough sunlight reaching t"
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Árvores conversam debaixo da terra?",
+    "gancho_tela": "Árvores conversam?",
+    "assunto_visual": "a forest underground",
+    "gancho_imagem_prompt": "A dense green forest with glowing lines underground connecting the tree roots",
+    "cenas": [
+      {
+        "fala": "As árvores de uma floresta se comunicam e compartilham nutrientes.",
+        "tela": "Árvores se comunicam",
+        "imagem_prompt": "Two tall trees in a forest with visible roots growing deep into the soil"
+      },
+      {
+        "fala": "Essa troca acontece por meio de uma rede subterrânea de fungos.",
+        "tela": "Rede subterrânea de fungos",
+        "imagem_prompt": "Microscopic view of underground fungi threads wrapping around tree roots in the dirt"
+      },
+      {
+        "fala": "Essa conexão é conhecida como micorriza.",
+        "tela": "Conhecida como micorriza",
+        "imagem_prompt": "A close-up of mushrooms growing near the base of a tree in the forest soil"
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "A rede secreta das árvores",
+    "descricao": "Descubra como as árvores usam uma rede subterrânea de fungos para se comunicar e compartilhar nutrientes.",
+    "hashtags": [
+      "ciencia",
+      "natureza",
+      "floresta",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra como as árvores usam uma rede subterrânea de fungos para se comunicar e compartilhar nutrientes.\n\nFontes:\n• thekidshouldseethis.com — https://thekidshouldseethis.com/post/the-wood-wide-web-how-trees-secretly-talk-to-and-share-with-each-other\n• goldbio.com — https://www.goldbio.com/blogs/articles/the-hidden-wood-wide-web-of-the-forests\n• ecomatcher.com — https://www.ecomatcher.com/understanding-the-wood-wide-web\n• kentwildlifetrust.org.uk — https://www.kentwildlifetrust.org.uk/blog/wood-wide-web-underground-communication-network\n• nationalforests.org — https://www.nationalforests.org/article/underground-mycorrhizal-network\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#ciencia #natureza #floresta #curiosidades"
+  },
+  "duracao_estimada": 16,
+  "alertas": [
+    "duração estimada de 16 s, fora da faixa de 20 a 60 s"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-15T15:25:37.111Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 40,
+  "mensagens": [
+    40
+  ]
+}

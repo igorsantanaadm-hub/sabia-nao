@@ -1,0 +1,109 @@
+{
+  "id": "S261115-6",
+  "criada_em": "2026-11-15T15:25:37.111Z",
+  "status": "aguardando",
+  "tema": "A origem do salto alto",
+  "categoria": "história",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "A origem do salto alto",
+    "categoria": "história",
+    "fato": "Os sapatos de salto alto foram originalmente inventados na Pérsia no século X por cavaleiros para fixar melhor os pés nos estribos.",
+    "por_que_surpreende": "Associa um símbolo atual de moda feminina a uma ferramenta militar masculina da antiguidade.",
+    "busca": "high heels origin persian cavalry stirrups",
+    "nota_surpresa": 10,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Os sapatos de salto alto foram originalmente inventados na Pérsia no século X por cavaleiros para fixar melhor os pés nos estribos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Os sapatos de salto alto foram originalmente usados na Pérsia no século X por cavaleiros para fixar melhor os pés nos estribos.",
+    "ressalvas": "A palavra inventados pode gerar debate sobre a autoria exata, sendo mais seguro afirmar que foram usados ou documentados pela primeira vez.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente respaldado pelas fontes fornecidas, que confirmam o uso no século X na Pérsia por cavaleiros para melhor fixação nos estribos.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "High heels: from the battlefield to the height of fashion",
+      "url": "https://blog.nationalmuseum.ch/en/2025/08/high-heels-from-the-battlefield-to-the-height-of-fashion",
+      "dominio": "blog.nationalmuseum.ch",
+      "trecho": "The Persian cavalry used to hook them into their stirrups while riding to maintain stability during battle. From the 10th century, heeled shoes"
+    },
+    {
+      "n": 2,
+      "titulo": "The History of High Heels – Heelho",
+      "url": "https://www.heelho.com/blogs/the-heelho-strut/the-history-of-high-heels",
+      "dominio": "heelho.com",
+      "trecho": "The first known evidence of high heels dates to 10th century Persia (current day Iran). These heels did not resemble the footwear we recognize today, instead resembling a boot with small heels no larger than one inch. These heels were not a fashion statement either - they were used by the Persian cavalry. That’s right, the first documented use of high heels was male calvary in the Persian army! [...] The heels help to keep the horse rider’s feet in the stirrup as they galloped, allowing calvary archers to maintain their position on the horse as they fired at their enemy. Persian riders were also wealthy and affluent, causing the footwear to become a status of wealth in subsequent centuries. Heels Spread to Europe in the 16th Century [...] As Persia shared strong trade links with Europe, high heels began to become popular in the region by the 16th century. By this time, the heels were les"
+    },
+    {
+      "n": 3,
+      "titulo": "History – Heels – Shoegazing.com",
+      "url": "https://shoegazing.com/2020/03/29/history-heels",
+      "dominio": "shoegazing.com",
+      "trecho": "Abbas the Great ruled Persia around the turn of the 1600s, in charge og the world’s largest cavalry. He sent diplomatic missions to Europe, and a wave of interest in all sorts of Persian things spread here. Among other things, European aristocrats embraced the high heels worn by the Persian horse-borne military, which they thought gave a virile, masculine expression. [...] Persian shoe from the 17th century, worn by cavalry riders. They are made of shagreen, a kind of horse leather coloured with crushed mustard seeds. [...] It feels like I’m starting all these history articles by stating that the reason why the subject in question came to be from the beginning was for practical reasons. So also with heels. Exactly how and when heels were invented one don’t know, there are Mongolian paintings from the 8th century showing horsemen with what looks like shoes with heels, but we do know that "
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Salto alto para cavaleiros?",
+    "gancho_tela": "Salto alto na Pérsia",
+    "assunto_visual": "high heel shoes",
+    "gancho_imagem_prompt": "Ancient Persian high heel shoes displayed on a wooden table",
+    "cenas": [
+      {
+        "fala": "Os sapatos de salto alto foram originalmente usados na Pérsia no século dez.",
+        "tela": "Pérsia século X",
+        "imagem_prompt": "A pair of ancient Persian high heel shoes next to a leather horse stirrup"
+      },
+      {
+        "fala": "Eles foram usados por cavaleiros.",
+        "tela": "Uso por cavaleiros",
+        "imagem_prompt": "A Persian horse rider wearing high heel shoes while riding a horse"
+      },
+      {
+        "fala": "O objetivo era fixar melhor os pés nos estribos.",
+        "tela": "Fixar nos estribos",
+        "imagem_prompt": "Close up of a boot heel locked securely into a metal horse stirrup"
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "A verdadeira origem do salto alto",
+    "descricao": "Descubra para que serviam os primeiros sapatos de salto alto na Pérsia.",
+    "hashtags": [
+      "historia",
+      "curiosidades",
+      "sabianao"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra para que serviam os primeiros sapatos de salto alto na Pérsia.\n\nFontes:\n• blog.nationalmuseum.ch — https://blog.nationalmuseum.ch/en/2025/08/high-heels-from-the-battlefield-to-the-height-of-fashion\n• heelho.com — https://www.heelho.com/blogs/the-heelho-strut/the-history-of-high-heels\n• shoegazing.com — https://shoegazing.com/2020/03/29/history-heels\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#historia #curiosidades #sabianao"
+  },
+  "duracao_estimada": 15,
+  "alertas": [
+    "duração estimada de 15 s, fora da faixa de 20 a 60 s"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-15T15:25:37.111Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 41,
+  "mensagens": [
+    41
+  ]
+}
