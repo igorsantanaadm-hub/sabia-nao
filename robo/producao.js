@@ -1,0 +1,148 @@
+// 🎬 Robô Sabia Não? — PRODUÇÃO DO VÍDEO (Etapa 4)
+// Pauta aprovada → narração (Kokoro) + imagens (FLUX) + telas (HTML) + montagem (FFmpeg) → Telegram.
+// Nada é publicado: o vídeo chega para você aprovar.
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+const c = require('./comum');
+const r = require('./regras');
+const im = require('./imagens');
+const v = require('./visual');
+const voz = require('./voz');
+const video = require('./video');
+
+const BOTOES_VIDEO = id => ({ inline_keyboard: [
+  [{ text: '✅ Aprovar vídeo', callback_data: 'va|' + id }],
+  [{ text: '🔁 Refazer', callback_data: 'vr|' + id }, { text: '🗑 Descartar', callback_data: 'vd|' + id }],
+] });
+
+// ------------------------------------------------------------------ roteiro → frases e segmentos
+// FRASE = um pedaço de narração (áudio). SEGMENTO = uma legenda na tela.
+// Uma frase longa vira 2 ou 3 segmentos, repartindo a duração do áudio dela.
+function montarFrases(roteiro) {
+  const lista = [];
+  const add = (tipo, cena, tela, texto) => voz.frases(texto).forEach(f => lista.push({ tipo, cena, tela, texto: f }));
+  add('gancho', -1, roteiro.gancho_tela, roteiro.gancho_fala);
+  (roteiro.cenas || []).forEach((cena, i) => add('cena', i, cena.tela, cena.fala));
+  add('fechamento', -2, roteiro.fechamento_tela || 'E você, *sabia*?', roteiro.fechamento_fala);
+  return lista;
+}
+
+// Depois que as frases ganham duração, viram os segmentos (legendas) do vídeo
+function montarSegmentos(frases) {
+  const segs = [];
+  for (const f of frases) {
+    const pedacos = voz.dividirLegenda(f.texto);
+    const durs = voz.repartirDuracao(pedacos, f.duracao);
+    pedacos.forEach((legenda, i) => segs.push({ tipo: f.tipo, cena: f.cena, tela: f.tela, legenda, duracao: durs[i] }));
+  }
+  return segs;
+}
+
+// Zoom contínuo dentro de cada cena (e alternando o sentido, para variar)
+function calcularZoom(segs) {
+  const porCena = new Map();
+  for (const s of segs) porCena.set(s.cena, (porCena.get(s.cena) || 0) + s.duracao);
+  const andado = new Map();
+  segs.forEach(s => {
+    const total = porCena.get(s.cena) || s.duracao;
+    const antes = andado.get(s.cena) || 0;
+    andado.set(s.cena, antes + s.duracao);
+    const paraFora = s.cena % 2 === 1;   // cenas ímpares afastam, pares aproximam
+    const a = antes / total, b = (antes + s.duracao) / total;
+    s.zoomInicio = paraFora ? 1 - a : a;
+    s.zoomFim = paraFora ? 1 - b : b;
+  });
+  return segs;
+}
+
+// ------------------------------------------------------------------ principal
+async function produzir(pauta, pasta, opcoes = {}) {
+  const k = pauta.roteiro;
+  const frases = montarFrases(k);
+
+  // 1. narração: uma gravação por frase (o que demora mais; define a duração de tudo)
+  c.log('1/4 narração: ' + frases.length + ' frases');
+  const audios = await voz.gerar(frases.map((f, i) => ({ texto: f.texto, destino: path.join(pasta, 'voz' + String(i).padStart(2, '0') + '.wav') })),
+    c.lerConfig(), pasta);
+  frases.forEach((f, i) => { f.audio = audios[i].destino; f.duracao = audios[i].duracao; });
+  const segs = calcularZoom(montarSegmentos(frases));
+
+  // 2. imagens: uma para o gancho e uma por cena (reaproveitadas se já existirem)
+  const prompts = [r.promptGancho(k)].concat((k.cenas || []).map(x => x.imagem_prompt));
+  const imagens = [];
+  for (const [i, p] of prompts.entries()) {
+    const destino = path.join(pasta, 'img' + i + '.jpg');
+    const pronta = (opcoes.imagensProntas || {})[i];
+    if (pronta && fs.existsSync(pronta)) { fs.copyFileSync(pronta, destino); imagens.push(destino); continue; }
+    c.log('2/4 imagem ' + (i + 1) + '/' + prompts.length);
+    imagens.push(await im.gerarImagem(p, destino));
+  }
+  const imagemDoSegmento = s => s.tipo === 'gancho' ? imagens[0] : imagens[Math.min(s.cena + 1, imagens.length - 1)];
+
+  // 3. telas (uma por legenda)
+  c.log('3/4 telas: ' + segs.length);
+  await v.renderizar(segs.map((s, i) => ({
+    html: v.htmlTela(s.tipo, { tela: s.tela, legenda: s.legenda, imagem: s.tipo === 'fechamento' ? null : imagemDoSegmento(s) }),
+    destino: (s.tela_png = path.join(pasta, 'tela' + String(i).padStart(2, '0') + '.png')),
+  })));
+  segs.forEach(s => { s.tela = s.tela_png; });
+
+  // 4. montagem
+  c.log('4/4 montagem');
+  const mp4 = video.montar(segs, frases.map(f => f.audio), pasta, path.join(pasta, pauta.id + '.mp4'));
+  return { mp4, segs, frases, prompts, imagens, checagem: video.conferir(mp4, c.lerConfig()) };
+}
+
+function escolherPauta() {
+  const pedida = (process.env.PAUTA || '').trim();
+  const todas = fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json')).sort()
+    .map(a => c.lerJson(path.join(c.ARQ.pautas, a), null)).filter(Boolean);
+  if (pedida) { const p = todas.find(x => x.id === pedida); if (!p) throw new Error('pauta ' + pedida + ' não existe'); return p; }
+  const fila = todas.filter(p => p.status === 'aprovada' && !p.video);
+  if (!fila.length) throw new Error('nenhuma pauta aprovada esperando vídeo');
+  return fila[0];
+}
+
+async function principal() {
+  let pauta;
+  try {
+    pauta = escolherPauta();
+    const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'video-'));
+    c.log('produzindo ' + pauta.id + ' — ' + pauta.tema);
+    const inicio = Date.now();
+    const res = await produzir(pauta, pasta);
+    const minutos = ((Date.now() - inicio) / 60000).toFixed(1);
+
+    const legenda = ['🎬 ' + pauta.id + ' · ' + pauta.categoria,
+      '📌 ' + pauta.roteiro.titulo,
+      '⏱️ ' + res.checagem.duracao.toFixed(1) + ' s · ' + res.checagem.tamanho_mb + ' MB · feito em ' + minutos + ' min',
+      res.checagem.problemas.length ? '⚠️ ' + res.checagem.problemas.join(' · ') : '✅ Checagem técnica: tudo certo',
+      (pauta.alertas || []).length ? '⚠️ Da pauta: ' + pauta.alertas.join(' · ') : '',
+      '', 'Para trocar uma imagem, responda esta mensagem: "cena 2: um micro-ondas antigo"'].filter(Boolean).join('\n');
+    const msg = await c.telegramArquivo('sendVideo', { caption: legenda.slice(0, 1000), supports_streaming: true, width: v.LARGURA, height: v.ALTURA,
+      duration: Math.round(res.checagem.duracao), reply_markup: BOTOES_VIDEO(pauta.id) }, { video: res.mp4 });
+
+    pauta.status = 'com_video';
+    pauta.video = {
+      produzido_em: new Date().toISOString(), duracao: res.checagem.duracao, tamanho_mb: res.checagem.tamanho_mb,
+      file_id: msg.video && msg.video.file_id, telegram_msg: msg.message_id, prompts: res.prompts,
+      minutos_producao: Number(minutos), problemas: res.checagem.problemas, versao: (pauta.video ? pauta.video.versao : 0) + 1,
+    };
+    (pauta.mensagens = pauta.mensagens || []).push(msg.message_id);
+    (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'vídeo produzido' });
+    c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
+    c.acrescentarJsonl(c.ARQ.videos, {
+      video_id: pauta.id, data: new Date().toISOString(), status: 'aguardando_aprovacao', categoria: pauta.categoria,
+      duracao: res.checagem.duracao, gancho: pauta.roteiro.gancho_fala, titulo: pauta.roteiro.titulo,
+      cenas: (pauta.roteiro.cenas || []).length, imagens: res.imagens.length, minutos_producao: Number(minutos),
+    });
+    c.log('pronto: ' + res.checagem.duracao.toFixed(1) + ' s, ' + res.checagem.tamanho_mb + ' MB, ' + im.USO.imagens + ' imagens');
+  } catch (e) {
+    await c.avisarErro('produção do vídeo' + (pauta ? ' (' + pauta.id + ')' : ''), e);
+    process.exit(1);
+  }
+}
+
+if (require.main === module) principal();
+module.exports = { montarFrases, montarSegmentos, calcularZoom, produzir, BOTOES_VIDEO };

@@ -1,0 +1,96 @@
+// 🎬 Montagem do vídeo com FFmpeg: telas (PNG) + narração (WAV) + trilha opcional → MP4 vertical.
+// Cada segmento é uma legenda na tela. O zoom é lento e contínuo dentro da mesma cena.
+const fs = require('fs');
+const path = require('path');
+const { execFileSync } = require('child_process');
+const c = require('./comum');
+const v = require('./visual');
+
+const FPS = 30;
+const ZOOM = 0.07;          // 7% de aproximação ao longo da cena
+const FADE = 0.25;          // fade de entrada e saída, em segundos
+const VOLUME_TRILHA = 0.07; // trilha bem baixa, só de cama
+
+const ff = (args, rotulo) => {
+  try { return execFileSync('ffmpeg', ['-y', '-v', 'error'].concat(args), { encoding: 'utf8', maxBuffer: 1e8 }); }
+  catch (e) { throw new Error('FFmpeg (' + rotulo + '): ' + String(e.stderr || e.message).slice(0, 400)); }
+};
+const sonda = (arquivo, campo = 'format=duration') => Number(execFileSync('ffprobe',
+  ['-v', 'error', '-show_entries', campo, '-of', 'csv=p=0', arquivo], { encoding: 'utf8' }).trim().split(',')[0]);
+
+// Lista de arquivos para o FFmpeg juntar (formato "concat")
+function listaConcat(arquivos, destino) {
+  fs.writeFileSync(destino, arquivos.map(a => "file '" + path.resolve(a).replace(/'/g, "'\\''") + "'").join('\n') + '\n');
+  return destino;
+}
+
+// Trilha livre de direitos: o primeiro arquivo que o usuário colocar em assets/trilhas/
+function acharTrilha() {
+  const pasta = path.join(c.RAIZ, 'assets', 'trilhas');
+  if (!fs.existsSync(pasta)) return null;
+  const a = fs.readdirSync(pasta).filter(x => /\.(mp3|m4a|ogg|wav)$/i.test(x)).sort()[0];
+  return a ? path.join(pasta, a) : null;
+}
+
+// ------------------------------------------------------------------ 1. cada segmento vira um clipe com zoom
+function clipeDoSegmento(seg, destino) {
+  const quadros = Math.max(2, Math.round(seg.duracao * FPS));
+  // zoom contínuo: o segmento começa onde o anterior da mesma cena parou
+  const z0 = 1 + ZOOM * seg.zoomInicio, z1 = 1 + ZOOM * seg.zoomFim;
+  const z = z0 === z1 ? z0.toFixed(4) : z0.toFixed(4) + '+' + (z1 - z0).toFixed(4) + '*on/' + (quadros - 1);
+  ff(['-loop', '1', '-i', seg.tela, '-t', seg.duracao.toFixed(3),
+    '-filter_complex', 'scale=' + (v.LARGURA * 2) + ':' + (v.ALTURA * 2) + ':flags=lanczos,' +
+      "zoompan=z='" + z + "':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=" + quadros + ':s=' + v.LARGURA + 'x' + v.ALTURA + ':fps=' + FPS,
+    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-pix_fmt', 'yuv420p', destino], 'clipe ' + path.basename(seg.tela));
+  return destino;
+}
+
+// ------------------------------------------------------------------ 2. monta o vídeo completo
+// segmentos: [{ tela, duracao, zoomInicio, zoomFim }] (legendas) · audios: WAVs da narração, na ordem
+function montar(segmentos, audios, pasta, destino) {
+  const clipes = segmentos.map((s, i) => clipeDoSegmento(s, path.join(pasta, 'clipe' + String(i).padStart(2, '0') + '.mp4')));
+  const semSom = path.join(pasta, 'sem-som.mp4');
+  ff(['-f', 'concat', '-safe', '0', '-i', listaConcat(clipes, path.join(pasta, 'clipes.txt')), '-c', 'copy', semSom], 'juntar clipes');
+
+  const narracao = path.join(pasta, 'narracao.wav');
+  ff(['-f', 'concat', '-safe', '0', '-i', listaConcat(audios, path.join(pasta, 'audios.txt')),
+    '-c', 'copy', narracao], 'juntar narração');
+
+  const total = sonda(semSom);
+  const trilha = acharTrilha();
+  const args = ['-i', semSom, '-i', narracao];
+  let filtro = '[1:a]volume=1.0[voz];';
+  if (trilha) {
+    args.push('-stream_loop', '-1', '-i', trilha);
+    filtro += '[2:a]volume=' + VOLUME_TRILHA + ',afade=t=out:st=' + Math.max(0, total - 1.2).toFixed(2) + ':d=1.2[cama];' +
+      '[voz][cama]amix=inputs=2:duration=first:dropout_transition=0[mix];';
+  } else filtro += '[voz]anull[mix];';
+  // volume parelho entre os vídeos (padrão de streaming) e fade no fim
+  filtro += '[mix]loudnorm=I=-14:TP=-1.5:LRA=11,afade=t=out:st=' + Math.max(0, total - 0.4).toFixed(2) + ':d=0.4[audio];' +
+    '[0:v]fade=t=in:st=0:d=' + FADE + ',fade=t=out:st=' + Math.max(0, total - FADE).toFixed(2) + ':d=' + FADE + '[video]';
+  ff(args.concat(['-filter_complex', filtro, '-map', '[video]', '-map', '[audio]',
+    '-c:v', 'libx264', '-preset', 'medium', '-crf', '23', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-level', '4.1',
+    '-c:a', 'aac', '-b:a', '160k', '-ar', '44100', '-ac', '2', '-movflags', '+faststart', '-shortest', destino]), 'montagem final');
+  return destino;
+}
+
+// ------------------------------------------------------------------ 3. checagem técnica
+// Confere o que as redes exigem. Devolve a lista de problemas (vazia = tudo certo).
+function conferir(arquivo, cfg) {
+  const problemas = [];
+  const dados = execFileSync('ffprobe', ['-v', 'error', '-show_entries',
+    'stream=width,height,codec_type,codec_name,r_frame_rate:format=duration,size', '-of', 'json', arquivo], { encoding: 'utf8' });
+  const j = JSON.parse(dados);
+  const video = (j.streams || []).find(s => s.codec_type === 'video');
+  const audio = (j.streams || []).find(s => s.codec_type === 'audio');
+  const dur = Number(j.format.duration), mb = Number(j.format.size) / 1048576;
+  if (!video) problemas.push('vídeo sem imagem');
+  else if (video.width !== v.LARGURA || video.height !== v.ALTURA) problemas.push('tamanho ' + video.width + 'x' + video.height + ' (deveria ser ' + v.LARGURA + 'x' + v.ALTURA + ')');
+  if (!audio) problemas.push('vídeo sem áudio');
+  if (dur < cfg.duracao_min_seg) problemas.push('curto demais: ' + dur.toFixed(1) + ' s');
+  if (dur > cfg.duracao_max_seg + 5) problemas.push('longo demais: ' + dur.toFixed(1) + ' s');
+  if (mb > 45) problemas.push('arquivo grande: ' + mb.toFixed(1) + ' MB (o bot do Telegram envia até 50 MB)');
+  return { problemas, duracao: dur, tamanho_mb: Number(mb.toFixed(1)) };
+}
+
+module.exports = { montar, conferir, acharTrilha, sonda, FPS };

@@ -289,4 +289,63 @@ t('visual: telas têm o texto, a imagem e o polvo certo; texto perigoso é neutr
     assert.ok(fs2.existsSync(path.join(__dirname, '..', 'assets', a)), 'falta assets/' + a);
 });
 
+// ================================================================== Etapa 4: voz, segmentos e vídeo
+const vz = require('./voz');
+const pr = require('./producao');
+
+t('voz: separa frases e corta a legenda em lugar natural (nunca termina em "de", "que"…)', () => {
+  assert.deepStrictEqual(vz.frases('Primeira frase. Segunda frase! Terceira?'), ['Primeira frase.', 'Segunda frase!', 'Terceira?']);
+  const pedacos = vz.dividirLegenda('Ele percebeu de repente que uma barra de chocolate em seu bolso havia derretido por completo.');
+  assert.ok(pedacos.length >= 3);
+  assert.strictEqual(pedacos.join(' ').replace(/\s+/g, ' '), 'Ele percebeu de repente que uma barra de chocolate em seu bolso havia derretido por completo.');
+  for (const p2 of pedacos.slice(0, -1)) {
+    const ultima = p2.split(' ').pop().toLowerCase().normalize('NFD').replace(/[^a-z]/g, '');
+    assert.ok(!['de', 'da', 'do', 'que', 'em', 'por', 'com', 'a', 'o', 'e'].includes(ultima), 'legenda termina em "' + ultima + '": ' + p2);
+  }
+  assert.deepStrictEqual(vz.dividirLegenda('Frase curta.'), ['Frase curta.']);
+});
+
+t('voz: a soma das legendas dá exatamente a duração da frase', () => {
+  const d = vz.repartirDuracao(['abc', 'defghij', 'kl'], 5);
+  assert.strictEqual(Math.round(d.reduce((a, b) => a + b, 0) * 1000) / 1000, 5);
+  assert.ok(d[1] > d[0] && d[0] > d[2]);
+});
+
+t('produção: roteiro vira frases (áudio) e segmentos (legendas) com zoom contínuo', () => {
+  const frases = pr.montarFrases(roteiroBom);
+  assert.strictEqual(frases[0].tipo, 'gancho');
+  assert.strictEqual(frases[frases.length - 1].tipo, 'fechamento');
+  assert.ok(frases.filter(f => f.tipo === 'cena').length >= 3);
+  frases.forEach(f => { f.duracao = 2; });
+  const segs = pr.calcularZoom(pr.montarSegmentos(frases));
+  assert.ok(segs.length >= frases.length);
+  // dentro da mesma cena o zoom é contínuo: onde um termina, o outro começa
+  for (let i = 1; i < segs.length; i++) if (segs[i].cena === segs[i - 1].cena)
+    assert.ok(Math.abs(segs[i].zoomInicio - segs[i - 1].zoomFim) < 0.001, 'zoom pula entre segmentos');
+  for (const s2 of segs) { assert.ok(s2.zoomInicio >= 0 && s2.zoomInicio <= 1 && s2.zoomFim >= 0 && s2.zoomFim <= 1); }
+});
+
+t('cliques: botões do vídeo (aprovar, refazer, descartar)', () => {
+  assert.deepStrictEqual(k.lerCallback('va|S261114-1'), { acao: 'va', id: 'S261114-1' });
+  const p3 = pautaTeste(); p3.status = 'com_video'; p3.video = { duracao: 24 };
+  const ap = k.aplicarAcao(p3, 'va', '09h00');
+  assert.strictEqual(p3.status, 'video_aprovado');
+  assert.strictEqual(ap.registros[0].arquivo, 'videos');
+  const p4 = pautaTeste(); p4.status = 'com_video'; p4.video = { duracao: 24 };
+  assert.ok(k.aplicarAcao(p4, 'vr', '09h00').produzir, 'refazer deveria disparar a produção');
+  assert.ok(k.aplicarAcao(pautaTeste(), 'va', '09h00').aviso.includes('ainda não tem vídeo'));
+});
+
+t('cliques: aprovar a pauta dispara a produção; "cena 2: ..." troca só aquela imagem', () => {
+  assert.ok(k.aplicarAcao(pautaTeste(), 'ap', '09h00').produzir);
+  const p5 = pautaTeste();
+  p5.roteiro.cenas = [{ imagem_prompt: 'a' }, { imagem_prompt: 'b' }];
+  assert.ok(k.trocarImagem(p5, 'cena 2: um micro-ondas antigo').includes('cena 2'));
+  assert.strictEqual(p5.roteiro.cenas[1].imagem_prompt, 'um micro-ondas antigo');
+  assert.strictEqual(p5.roteiro.cenas[0].imagem_prompt, 'a');
+  assert.ok(k.trocarImagem(p5, 'gancho: um polvo').includes('gancho'));
+  assert.ok(k.trocarImagem(p5, 'cena 9: x').includes('não achei'));
+  assert.strictEqual(k.trocarImagem(p5, 'deixa mais engraçado'), null);
+});
+
 console.log('\n' + n + ' testes passaram.');

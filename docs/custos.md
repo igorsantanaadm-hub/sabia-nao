@@ -7,3 +7,4 @@
 | Tavily | Researcher (grátis) | 1.000 créditos/mês; robô usa ~5–10/dia (busca básica = 1) | 14/11/2026 |
 | GitHub Actions | grátis (repo privado) | 2.000 min/mês POR CONTA (soma com o Jararaca; acima disso os robôs param, sem cobrança). Pautas ~5 min/dia, cliques 9×~1 min/dia | 14/11/2026 |
 | Cloudflare Workers AI (FLUX.1-schnell) | grátis | cota diária de neurons; 1 imagem 1024×1024 por cena (medir) | 15/11/2026 |
+| Kokoro-82M (voz) | grátis | roda no servidor do Actions; modelo int8 de 88 MB guardado em cache | 15/11/2026 |

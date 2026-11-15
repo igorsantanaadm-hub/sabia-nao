@@ -13,6 +13,7 @@
   "scripts": {
     "test": "node robo/teste.js",
     "ola": "node robo/ola.js",
-    "pautas": "node robo/pautas.js"
+    "pautas": "node robo/pautas.js",
+    "video": "node robo/producao.js"
   }
 }

@@ -36,10 +36,11 @@ const SEM_BOTOES = { inline_keyboard: [] };
 
 // ------------------------------------------------------------------ regras puras (testáveis sem internet)
 function lerCallback(data) {
-  const m = String(data || '').match(/^(ap|aj|gu|de|gc|en|li|vo)\|(S\d{6}-\d+)$/);
+  const m = String(data || '').match(/^(ap|aj|gu|de|gc|en|li|vo|va|vr|vd)\|(S\d{6}-\d+)$/);
   return m ? { acao: m[1], id: m[2] } : null;
 }
-const fechada = p => p.status === 'aprovada' || p.status === 'descartada';
+const fechada = p => p.status === 'descartada' || p.status === 'publicado' ||
+  (p.status === 'aprovada' && !p.video) || p.status === 'video_aprovado';
 
 function lerComando(texto) {
   const m = String(texto || '').trim().match(/^\/(\w+)(?:@\w+)?\s*([\s\S]*)$/);
@@ -54,12 +55,32 @@ function aplicarAcao(pauta, acao, hora, agora = new Date().toISOString()) {
   const marca = a => (pauta.historico = pauta.historico || []).push({ ts: agora, acao: a });
   const tema = { data: agora, id: pauta.id, tema: pauta.tema, categoria: pauta.categoria, fato: pauta.checagem.fato_corrigido };
 
+  // --- botões do vídeo
+  if (acao === 'va' || acao === 'vr' || acao === 'vd') {
+    if (!pauta.video) return { aviso: 'esta pauta ainda não tem vídeo' };
+    if (acao === 'va') {
+      pauta.status = 'video_aprovado'; pauta.video.aprovado_em = agora; marca('vídeo aprovado');
+      return { salvar: true, botoes: 'nenhum', mensagem: '✅ Vídeo de ' + pauta.id + ' aprovado às ' + hora + '. Entrou na fila da semana.',
+        registros: [{ arquivo: 'videos', dados: { video_id: pauta.id, data: agora, status: 'aprovado', titulo: pauta.roteiro.titulo,
+          duracao: pauta.video.duracao, categoria: pauta.categoria } }] };
+    }
+    if (acao === 'vd') {
+      pauta.status = 'descartada'; marca('vídeo descartado');
+      return { salvar: true, botoes: 'nenhum', mensagem: '🗑 Vídeo de ' + pauta.id + ' descartado.',
+        registros: [{ arquivo: 'videos', dados: { video_id: pauta.id, data: agora, status: 'descartado' } }] };
+    }
+    marca('refazer vídeo');
+    return { salvar: true, botoes: 'nenhum', produzir: true,
+      mensagem: '🔁 Refazendo o vídeo de ' + pauta.id + ' com imagens novas. Chega em alguns minutos.\n' +
+        'Dica: para trocar só uma imagem, responda a mensagem do vídeo com "cena 2: o que você quer ver".' };
+  }
+
   if (acao === 'ap') {
     pauta.status = 'aprovada'; pauta.aprovada_em = agora; marca('aprovada');
     const alertas = (pauta.alertas || []).length;
-    return { salvar: true, botoes: 'nenhum',
+    return { salvar: true, botoes: 'nenhum', produzir: true,
       mensagem: '✅ ' + pauta.id + ' aprovada às ' + hora + (alertas ? ' (tinha ' + alertas + ' alerta' + (alertas > 1 ? 's' : '') + ')' : '') +
-        '. Entrou na fila de produção do vídeo.',
+        '. Começando a produção do vídeo — chega em alguns minutos.',
       registros: [{ arquivo: 'temas', dados: Object.assign(tema, { status: 'aprovada' }) }, { arquivo: 'fatos', dados: registroFato(pauta, agora) }] };
   }
   if (acao === 'de') {
@@ -91,6 +112,20 @@ function registroFato(pauta, agora) {
     fontes: r.fontesUsadas(pauta.checagem, pauta.fontes).map(f => ({ site: f.dominio, url: f.url, titulo: f.titulo })),
     video_id: pauta.id,
   };
+}
+
+// "cena 2: um micro-ondas antigo" → troca a descrição da imagem daquela cena (1 = primeira cena).
+// Devolve o aviso para o Telegram, ou null se o texto não for um pedido de imagem.
+function trocarImagem(pauta, texto) {
+  const m = String(texto || '').match(/^\s*(gancho|cena\s*(\d+))\s*[:\-–]\s*(.+)$/is);
+  if (!m) return null;
+  const desc = m[3].trim().slice(0, 400);
+  if (m[1].toLowerCase().startsWith('gancho')) { pauta.roteiro.gancho_imagem_prompt = desc; return 'Imagem do gancho trocada.'; }
+  const i = Number(m[2]) - 1;
+  const cenas = pauta.roteiro.cenas || [];
+  if (!(i >= 0 && i < cenas.length)) return 'A pauta tem ' + cenas.length + ' cenas; não achei a cena ' + m[2] + '.';
+  cenas[i].imagem_prompt = desc;
+  return 'Imagem da cena ' + (i + 1) + ' trocada.';
 }
 
 // Resumo da fila (comando /fila e mensagem depois de aprovar)
@@ -166,6 +201,7 @@ async function principal() {
         if (res.botoes === 'submenu') await botoesNaMensagem(alvo, SUBMENU(cb.id));
         if (res.botoes === 'nenhum') await botoesNaMensagem(alvo, SEM_BOTOES);
         if (res.mensagem) await c.telegram(res.mensagem + (cb.acao === 'ap' ? '\n' + resumoFila(todasPautas()) : ''));
+        if (res.produzir) await c.dispararWorkflow('producao.yml', { pauta: cb.id });
         if (res.reescrever) await reescrever(cfg, pauta, res.reescrever);
         continue;
       }
@@ -190,7 +226,17 @@ async function principal() {
         const pauta = pautaDaMensagem(todasPautas(), m.reply_to_message.message_id);
         if (!pauta) await c.telegram('Não achei a pauta dessa mensagem. Responda a mensagem que tem os botões.');
         else if (fechada(pauta)) await c.telegram('A pauta ' + pauta.id + ' já está ' + pauta.status + '; não dá mais para ajustar.');
-        else await reescrever(cfg, pauta, m.text.slice(0, 500));
+        else {
+          const img = trocarImagem(pauta, m.text);
+          if (img) {
+            salvarPauta(pauta);
+            await c.telegram('🖼️ ' + img + ' Refazendo o vídeo de ' + pauta.id + '.');
+            await c.dispararWorkflow('producao.yml', { pauta: pauta.id });
+          } else if (pauta.video) {
+            await c.telegram('Para trocar uma imagem, escreva assim: "cena 2: um micro-ondas antigo numa bancada".\n' +
+              'Para mudar o texto do roteiro, responda a mensagem da PAUTA (não a do vídeo).');
+          } else await reescrever(cfg, pauta, m.text.slice(0, 500));
+        }
       } else {
         await c.telegram(AJUDA);
       }
@@ -205,4 +251,4 @@ async function principal() {
 }
 
 if (require.main === module) principal().catch(async e => { await c.avisarErro('cliques', e); process.exit(1); });
-module.exports = { lerCallback, lerComando, aplicarAcao, registroFato, resumoFila, pautaDaMensagem, BOTOES, SUBMENU };
+module.exports = { lerCallback, lerComando, aplicarAcao, trocarImagem, registroFato, resumoFila, pautaDaMensagem, BOTOES, SUBMENU };

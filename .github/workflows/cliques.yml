@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write                 # para salvar as pautas e o offset
+  actions: write                  # para disparar a produção do vídeo quando você aprova a pauta
 
 # Mesmo grupo das pautas: os dois nunca rodam ao mesmo tempo (os dois gravam em dados/)
 concurrency:
@@ -39,6 +40,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node robo/cliques.js
 
       - name: Salvar pautas e offset

@@ -158,6 +158,20 @@ async function telegramFotos(caminhos, legenda) {
   return telegramArquivo('sendMediaGroup', { media: midia }, arquivos);
 }
 
+// Pede ao GitHub para rodar um workflow agora (ex.: produzir o vídeo logo depois de aprovar a pauta).
+// Só funciona dentro do GitHub Actions, com permissão actions: write.
+async function dispararWorkflow(arquivo, entradas) {
+  const repo = process.env.GITHUB_REPOSITORY, token = process.env.GITHUB_TOKEN;
+  if (!repo || !token) { log('sem GITHUB_TOKEN: não dá para disparar ' + arquivo); return false; }
+  const r = await buscar('https://api.github.com/repos/' + repo + '/actions/workflows/' + arquivo + '/dispatches', {
+    method: 'POST',
+    headers: { authorization: 'Bearer ' + token, accept: 'application/vnd.github+json', 'content-type': 'application/json' },
+    body: JSON.stringify({ ref: process.env.GITHUB_REF_NAME || 'main', inputs: entradas || {} }),
+  }, 30000);
+  if (!r.ok) { log('não consegui disparar ' + arquivo + ': HTTP ' + r.status + ' ' + (await r.text()).slice(0, 150)); return false; }
+  return true;
+}
+
 // Aviso de erro no Telegram. Se nem o aviso conseguir sair, pelo menos fica no log do Actions.
 async function avisarErro(passo, erro) {
   const msg = '⚠️ Robô Sabia Não? — erro no passo "' + passo + '"\n' + (erro && erro.message || erro) +
@@ -171,5 +185,5 @@ module.exports = {
   log, dormir, segredo, buscar, lerConfig,
   partesBR, dataBR, horaBR, novoId, horarioDoDia,
   acrescentarJsonl, lerJsonl, lerJson, salvarJson,
-  dividirMensagem, chamarTelegram, telegram, telegramArquivo, telegramFotos, avisarErro,
+  dividirMensagem, chamarTelegram, telegram, telegramArquivo, telegramFotos, dispararWorkflow, avisarErro,
 };
