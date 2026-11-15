@@ -1,7 +1,7 @@
 {
   "id": "S261115-3",
   "criada_em": "2026-11-15T14:09:09.893Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "O micro-ondas e o chocolate",
   "categoria": "ciência do cotidiano",
   "nota": 9,
@@ -144,6 +144,10 @@
     {
       "ts": "2026-11-15T15:02:21.703Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-15T15:11:10.672Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 16,
@@ -165,6 +169,7 @@
     ],
     "minutos_producao": 2.5,
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-15T15:11:10.672Z"
   }
 }
