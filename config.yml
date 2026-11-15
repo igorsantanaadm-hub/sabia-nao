@@ -3,7 +3,8 @@
 # Cuidado: mantenha os espaços do começo das linhas e os ":" como estão.
 
 # ---------------------------------------------------------------- IA
-modelo: gemini-3.5-flash-lite     # modelo do Google AI Studio
+modelo: gemini-3.5-flash-lite     # modelo principal do Google AI Studio
+modelo_reserva: gemini-3.6-flash  # usado quando o principal está sobrecarregado (deixe vazio para não usar)
 pausa_ia_seg: 4                   # pausa entre chamadas à IA (evita o limite por minuto da cota grátis)
 
 # ---------------------------------------------------------------- pautas

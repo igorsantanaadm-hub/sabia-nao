@@ -135,6 +135,9 @@ async function principal() {
   const cfg = c.lerConfig();
   const agora = new Date();
   const hoje = agora.toISOString();
+  // As rodadas de 7h37 e 9h37 são "repescagem": só trabalham se a das 6h07 não entregou pautas.
+  // Rodando pelo botão (Run workflow), FORCAR=true e sempre gera.
+  if (process.env.FORCAR !== 'true' && proximoNumero(agora) > 1) { c.log('já tem pautas de hoje; nada a fazer'); return; }
   let passo = 'ideias';
   try {
     // 1. ideias e triagem
@@ -193,10 +196,12 @@ async function principal() {
       c.salvarJson(path.join(c.ARQ.pautas, p.id + '.json'), p);
       await c.dormir(1200);
     }
-    await c.telegram('📊 Uso de hoje: ' + s.USO.gemini + ' chamadas à IA · ' + s.USO.tavily + ' créditos da Tavily (de 1.000 por mês).');
+    await c.telegram('📊 Uso desta rodada: ' + s.USO.gemini + ' chamadas à IA' + (s.USO.reserva ? ' (' + s.USO.reserva + ' no modelo reserva)' : '') +
+      ' · ' + s.USO.tavily + ' créditos da Tavily (de 1.000 por mês).');
     c.log('fim: ' + prontas.length + ' pautas enviadas');
   } catch (e) {
-    await c.avisarErro('pautas — ' + passo, e);
+    const repescagem = c.partesBR().hora < 9 ? '\n🔁 Repescagem automática às 7h37 e 9h37 (se ainda não tiver pautas).' : '';
+    await c.avisarErro('pautas — ' + passo, new Error(e.message + repescagem));
     process.exitCode = 1;
   }
 }

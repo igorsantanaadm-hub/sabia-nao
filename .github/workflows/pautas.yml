@@ -2,7 +2,9 @@ name: Pautas do dia
 
 on:
   schedule:
-    - cron: '7 9 * * *'   # todo dia às 6h07 de Brasília (9h07 UTC; fora da hora cheia o GitHub atrasa menos)
+    - cron: '7 9 * * *'    # todo dia às 6h07 de Brasília (9h07 UTC; fora da hora cheia o GitHub atrasa menos)
+    - cron: '37 10 * * *'  # 7h37: repescagem (só trabalha se a das 6h07 falhou)
+    - cron: '37 12 * * *'  # 9h37: segunda repescagem
   workflow_dispatch:      # botão "Run workflow" para rodar na hora
 
 permissions:
@@ -37,6 +39,7 @@ jobs:
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FORCAR: ${{ github.event_name == 'workflow_dispatch' }}
         run: node robo/pautas.js
 
       - name: Salvar pautas e memória

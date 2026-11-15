@@ -6,41 +6,51 @@ const r = require('./regras');
 const USO = { gemini: 0, tavily: 0 };
 
 // ------------------------------------------------------------------ Gemini
-// Pede uma resposta em JSON seguindo o "schema" (formato) informado. Tenta até 5 vezes se o Google estiver ocupado.
-async function gemini(cfg, sistema, pedido, schema, temperatura, rotulo) {
+// Pede uma resposta em JSON seguindo o "schema" (formato) informado.
+// Se o Google estiver sobrecarregado (503) ou no limite (429), tenta 3 vezes e depois passa para o modelo reserva do config.yml.
+// Obs.: a partir do Gemini 3.5 Flash-Lite o Google descontinuou o ajuste de "temperatura"; por isso ele não é mais enviado.
+async function gemini(cfg, sistema, pedido, schema, _temperatura, rotulo) {
   const body = {
     systemInstruction: { parts: [{ text: sistema }] },
     contents: [{ role: 'user', parts: [{ text: pedido }] }],
-    generationConfig: { temperature: temperatura, responseMimeType: 'application/json', responseSchema: schema },
+    generationConfig: { responseMimeType: 'application/json', responseSchema: schema },
   };
+  const modelos = [cfg.modelo, cfg.modelo_reserva].filter(Boolean);
   let ultimo = '';
-  for (let t = 1; t <= 5; t++) {
-    await c.dormir((cfg.pausa_ia_seg || 4) * 1000);   // respeita o limite por minuto da cota grátis
-    USO.gemini++;
-    let resp;
-    try {
-      resp = await c.buscar('https://generativelanguage.googleapis.com/v1beta/models/' + cfg.modelo + ':generateContent', {
-        method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': c.segredo('GEMINI_API_KEY') },
-        body: JSON.stringify(body),
-      }, 240000);
-    } catch (e) { ultimo = 'sem conexão ou tempo esgotado (' + e.message + ')'; await c.dormir(20000 * t); continue; }
-    if (resp.ok) {
-      const j = await resp.json();
-      const cand = (j.candidates || [])[0];
-      const texto = cand && cand.content ? (cand.content.parts || []).map(p => p.text || '').join('') : '';
-      if (!texto) throw new Error(rotulo + ': resposta vazia (' + ((cand && cand.finishReason) || '?') + ')');
-      try { return JSON.parse(texto); } catch (e) {
-        const m = texto.match(/\{[\s\S]*\}/); if (m) return JSON.parse(m[0]);
-        throw new Error(rotulo + ': a resposta da IA não veio em JSON');
+  for (const modelo of modelos) {
+    for (let t = 1; t <= 3; t++) {
+      await c.dormir((cfg.pausa_ia_seg || 4) * 1000);   // respeita o limite por minuto da cota grátis
+      USO.gemini++;
+      let resp;
+      try {
+        resp = await c.buscar('https://generativelanguage.googleapis.com/v1beta/models/' + modelo + ':generateContent', {
+          method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': c.segredo('GEMINI_API_KEY') },
+          body: JSON.stringify(body),
+        }, 240000);
+      } catch (e) { ultimo = modelo + ': sem conexão ou tempo esgotado (' + e.message + ')'; await c.dormir(20000 * t); continue; }
+      if (resp.ok) {
+        const j = await resp.json();
+        const cand = (j.candidates || [])[0];
+        const texto = cand && cand.content ? (cand.content.parts || []).map(p => p.text || '').join('') : '';
+        if (!texto) throw new Error(rotulo + ': resposta vazia (' + ((cand && cand.finishReason) || '?') + ')');
+        if (modelo !== cfg.modelo) USO.reserva = (USO.reserva || 0) + 1;
+        try { return JSON.parse(texto); } catch (e) {
+          const m = texto.match(/\{[\s\S]*\}/); if (m) return JSON.parse(m[0]);
+          throw new Error(rotulo + ': a resposta da IA não veio em JSON');
+        }
       }
+      ultimo = modelo + ': HTTP ' + resp.status + ' ' + (await resp.text()).slice(0, 300);
+      if (resp.status === 400 || resp.status === 403) {
+        if (/API key|API_KEY|PERMISSION_DENIED/i.test(ultimo)) throw new Error(rotulo + ': ' + ultimo + ' → confira o segredo GEMINI_API_KEY');
+        break;   // pedido recusado por este modelo: tenta o reserva
+      }
+      if (resp.status === 404) { ultimo += ' → o modelo "' + modelo + '" do config.yml não existe mais; troque por um atual'; break; }
+      if ([429, 500, 502, 503, 504].includes(resp.status) && t < 3) { c.log(rotulo, modelo, 'tentativa', t, 'falhou (' + resp.status + '), esperando'); await c.dormir(30000 * t); continue; }
+      break;
     }
-    ultimo = 'HTTP ' + resp.status + ' ' + (await resp.text()).slice(0, 300);
-    if (resp.status === 400 || resp.status === 403) break;   // chave ou modelo errado: não adianta repetir
-    if ([429, 500, 502, 503, 504].includes(resp.status) && t < 5) { c.log(rotulo, 'tentativa', t, 'falhou (' + resp.status + '), esperando'); await c.dormir(30000 * t); continue; }
-    break;
+    if (modelos.length > 1 && modelo === cfg.modelo) c.log(rotulo + ': passando para o modelo reserva ' + cfg.modelo_reserva);
   }
-  if (/API key|API_KEY|PERMISSION_DENIED/i.test(ultimo)) ultimo += ' → confira o segredo GEMINI_API_KEY';
-  if (/not found|NOT_FOUND/i.test(ultimo)) ultimo += ' → o modelo "' + cfg.modelo + '" do config.yml não existe mais; troque por um atual';
+  if (/\b(503|429)\b/.test(ultimo)) ultimo += ' → o Google está sobrecarregado agora; o robô tenta de novo sozinho mais tarde';
   throw new Error(rotulo + ': ' + ultimo);
 }
 
