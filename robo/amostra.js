@@ -17,10 +17,17 @@ function escolherPauta() {
 
 async function principal() {
   const p = escolherPauta();
+  // pauta antiga, de antes do campo "imagem do gancho": refaz só o roteiro (em memória, não salva)
+  if (!p.roteiro.gancho_imagem_prompt && process.env.GEMINI_API_KEY) {
+    c.log('pauta sem imagem de gancho: refazendo o roteiro com as regras novas');
+    p.roteiro = await require('./pautas').escrever(c.lerConfig(), p.ideia, p.checagem);
+  }
   const k = p.roteiro;
   const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'amostra-'));
   c.log('pauta ' + p.id + ': gerando imagens');
-  const img1 = await im.gerarImagem(k.cenas[0].imagem_prompt, path.join(pasta, 'img1.jpg'));
+  const promptG = require('./regras').promptGancho(k);
+  c.log('imagem do gancho: ' + promptG);
+  const img1 = await im.gerarImagem(promptG, path.join(pasta, 'img1.jpg'));
   const img2 = await im.gerarImagem((k.cenas[1] || k.cenas[0]).imagem_prompt, path.join(pasta, 'img2.jpg'));
   const primeiraFrase = t => String(t || '').split(/(?<=[.!?])\s/)[0];
   const telas = await v.renderizar([

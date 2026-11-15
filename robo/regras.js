@@ -144,6 +144,7 @@ function travas(roteiro, fontes, cfg) {
     if ((' ' + tudo + ' ').includes(' ' + norm(p) + ' ')) alertas.push('palavra proibida: "' + p + '"');
   }
   if (!(roteiro.cenas || []).length) alertas.push('roteiro sem cenas');
+  if (!String(roteiro.gancho_imagem_prompt || '').trim()) alertas.push('gancho sem descrição de imagem');
   for (const [i, c] of (roteiro.cenas || []).entries()) if (!String(c.imagem_prompt || '').trim()) alertas.push('cena ' + (i + 1) + ' sem descrição de imagem');
   return [...new Set(alertas)];
 }
@@ -165,7 +166,16 @@ function fontesUsadas(checagem, fontes) {
   return fontes.filter(f => ns.has(f.n));
 }
 
+// A imagem do gancho tem que mostrar o assunto: se a descrição esqueceu, o código põe o assunto na frente.
+function promptGancho(roteiro) {
+  const assunto = String(roteiro.assunto_visual || '').trim();
+  const base = String(roteiro.gancho_imagem_prompt || (roteiro.cenas && roteiro.cenas[0] && roteiro.cenas[0].imagem_prompt) || '').trim();
+  const chave = norm(assunto).split(' ').filter(w => w.length > 3).pop();   // ex.: "microwave"
+  if (assunto && (!chave || !norm(base).includes(chave))) return 'Close-up of ' + assunto + ' as the clear main subject, ' + base;
+  return base;
+}
+
 module.exports = {
   norm, palavras, host, naoConta, ehPrimaria, grupoSite, chaves, mesmoAssunto, escolherCandidatas,
-  STATUS, aplicarRegras, PALAVRAS_POR_SEG, estimarDuracao, numeros, travas, montarDescricao, fontesUsadas,
+  STATUS, aplicarRegras, promptGancho, PALAVRAS_POR_SEG, estimarDuracao, numeros, travas, montarDescricao, fontesUsadas,
 };

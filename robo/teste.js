@@ -145,6 +145,7 @@ t('triagem: ordena pela nota, tira repetido e categoria inventada', () => {
 
 const roteiroBom = {
   gancho_fala: 'Polvo tem três corações?', gancho_tela: 'TRÊS corações',
+  assunto_visual: 'an octopus', gancho_imagem_prompt: 'a cute octopus close-up underwater',
   cenas: [
     { fala: 'Sim, e não é exagero. Dois corações bombeiam sangue para as brânquias.', tela: '3 corações', imagem_prompt: 'octopus underwater' },
     { fala: 'O terceiro manda o sangue para o resto do corpo.', tela: 'um para o corpo', imagem_prompt: 'octopus heart diagram' },
@@ -266,6 +267,12 @@ t('comandos: /tema, /fila e resposta a mensagem da pauta', () => {
   assert.strictEqual(k.pautaDaMensagem(ps, 48).id, 'S261114-1');
   assert.strictEqual(k.pautaDaMensagem(ps, 999), null);
   assert.ok(k.resumoFila(ps).includes('1 esperando'));
+});
+
+t('imagem do gancho: se a descrição esquecer o assunto, o código põe na frente', () => {
+  assert.ok(r.promptGancho({ assunto_visual: 'a microwave oven', gancho_imagem_prompt: 'a vintage lab in 1945' }).startsWith('Close-up of a microwave oven'));
+  assert.strictEqual(r.promptGancho({ assunto_visual: 'a microwave oven', gancho_imagem_prompt: 'a shiny microwave oven glowing' }), 'a shiny microwave oven glowing');
+  assert.ok(r.promptGancho({ cenas: [{ imagem_prompt: 'an octopus' }] }).includes('octopus'));   // pauta antiga
 });
 
 // ================================================================== Etapa 4: visual

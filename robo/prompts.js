@@ -31,10 +31,16 @@ Use SOMENTE o fato checado e as afirmações confirmadas que vierem no pedido. N
 Estrutura:
 - gancho_fala: a primeira frase, até 5 palavras, que prende nos 2 primeiros segundos (pergunta ou afirmação surpreendente).
 - gancho_tela: texto curto na tela junto do gancho (até 6 palavras).
+- assunto_visual: o assunto principal do vídeo como objeto concreto, EM INGLÊS, em poucas palavras (ex.: "a microwave oven", "an octopus", "the planet Venus").
+- gancho_imagem_prompt: descrição EM INGLÊS da imagem do gancho. Ela precisa mostrar o assunto_visual em destaque, grande e
+  reconhecível na hora (é a primeira coisa que a pessoa vê).
 - cenas: de 3 a 6 cenas. Cada uma com:
   fala (1 ou 2 frases curtas), tela (até 6 palavras de destaque; números em ALGARISMOS aqui),
-  imagem_prompt (descrição da imagem EM INGLÊS para um gerador de imagens: vertical, sem texto, sem logotipos,
-  sem pessoas reais ou famosas, sem personagens conhecidos; estilo consistente: vivid illustration, cinematic lighting).
+  imagem_prompt (descrição da imagem EM INGLÊS para um gerador de imagens). Regras das imagens:
+  sempre algo CONCRETO e reconhecível (objeto, animal, lugar), nunca conceito abstrato ("energia invisível" vira
+  "a microwave oven with glowing waves inside"); quando fizer sentido, inclua o assunto_visual na cena;
+  sem pessoas reais ou famosas, sem personagens conhecidos, sem marcas. Não escreva estilo, formato nem "no text":
+  o sistema acrescenta isso sozinho.
 - fechamento_fala: frase final curta que convida a comentar ou seguir (ex.: "E você, sabia?").
 Regras da FALA: todo número POR EXTENSO (ex.: "três corações", "mil e quinhentos metros"). Nenhum algarismo na fala.
 Duração: a fala inteira deve caber entre {MIN} e {MAX} segundos (cerca de 2,5 palavras por segundo). Use o tempo que o fato pede.

@@ -87,12 +87,13 @@ async function checar(cfg, ideia, fontes) {
 async function escrever(cfg, ideia, checagem, extra) {
   const schema = { type: 'OBJECT', properties: {
     gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' },
+    assunto_visual: { type: 'STRING' }, gancho_imagem_prompt: { type: 'STRING' },
     cenas: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
       fala: { type: 'STRING' }, tela: { type: 'STRING' }, imagem_prompt: { type: 'STRING' },
     }, required: ['fala', 'tela', 'imagem_prompt'] } },
     fechamento_fala: { type: 'STRING' }, titulo: { type: 'STRING' }, descricao: { type: 'STRING' },
     hashtags: { type: 'ARRAY', items: { type: 'STRING' } }, produto: { type: 'STRING' },
-  }, required: ['gancho_fala', 'gancho_tela', 'cenas', 'fechamento_fala', 'titulo', 'descricao', 'hashtags', 'produto'] };
+  }, required: ['gancho_fala', 'gancho_tela', 'assunto_visual', 'gancho_imagem_prompt', 'cenas', 'fechamento_fala', 'titulo', 'descricao', 'hashtags', 'produto'] };
   const confirmadas = checagem.afirmacoes.filter(a => a.status === 'CONFIRMADO').map(a => '- ' + a.texto).join('\n');
   const pedido = 'FATO CHECADO: ' + checagem.fato_corrigido + '\nAFIRMAÇÕES CONFIRMADAS:\n' + confirmadas +
     (checagem.ressalvas ? '\nRESSALVAS (não afirme o contrário disso): ' + checagem.ressalvas : '') + '\nCATEGORIA: ' + ideia.categoria +
