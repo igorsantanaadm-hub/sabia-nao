@@ -67,6 +67,26 @@ async function baixarArtefato(nome, destino) {
   return destino;
 }
 
+// Plano B: baixar o vídeo do próprio Telegram (o bot guarda o arquivo pelo file_id).
+// Serve quando o artefato do GitHub já expirou (passou dos 30 dias).
+async function baixarDoTelegram(fileId, destino) {
+  if (!fileId) throw new Error('sem cópia no Telegram');
+  const info = await c.chamarTelegram('getFile', { file_id: fileId });
+  const r = await c.buscar('https://api.telegram.org/file/bot' + c.segredo('TELEGRAM_TOKEN') + '/' + info.file_path, {}, 300000);
+  if (!r.ok) throw new Error('download do Telegram: HTTP ' + r.status);
+  fs.writeFileSync(destino, Buffer.from(await r.arrayBuffer()));
+  return destino;
+}
+
+// Busca o vídeo: primeiro o original guardado no GitHub, senão a cópia do Telegram.
+async function buscarVideo(pauta, destino) {
+  try { return { arquivo: await baixarArtefato('video-' + pauta.id, destino), origem: 'original' }; }
+  catch (e) {
+    c.log('artefato indisponível (' + e.message + '); tentando o Telegram');
+    return { arquivo: await baixarDoTelegram(pauta.video && pauta.video.file_id, destino), origem: 'cópia do Telegram' };
+  }
+}
+
 // ------------------------------------------------------------------ mensagens do Telegram
 function mensagemDoVideo(item) {
   const p = item.pauta, k = p.roteiro;
@@ -96,15 +116,18 @@ async function principal() {
     }
 
     fs.mkdirSync(PASTA_SAIDA, { recursive: true });
-    const faltando = [];
+    const faltando = [], copias = [];
     for (const item of fila) {
-      try { await baixarArtefato('video-' + item.pauta.id, path.join(PASTA_SAIDA, item.arquivo)); }
-      catch (e) { faltando.push(item.pauta.id + ': ' + e.message); c.log('⚠️ ' + e.message); }
+      try {
+        const res = await buscarVideo(item.pauta, path.join(PASTA_SAIDA, item.arquivo));
+        if (res.origem !== 'original') copias.push(item.pauta.id);
+      } catch (e) { faltando.push(item.pauta.id + ': ' + e.message); c.log('⚠️ ' + e.message); }
     }
 
     const semana = dataBr(fila[0].data) + ' a ' + dataBr(fila[6] ? fila[6].data : fila[fila.length - 1].data);
     await c.telegram('📦 LOTE DA SEMANA (' + semana + ')\n' + fila.length + ' de 7 vídeos prontos.' +
       (faltando.length ? '\n⚠️ Sem arquivo: ' + faltando.join(' · ') : '') +
+      (copias.length ? '\nℹ️ ' + copias.join(', ') + ': usei a cópia do Telegram (o original guardado expirou).' : '') +
       '\n\nBaixe o zip na aba Actions do GitHub (execução "Lote semanal", em "Artifacts") e suba os vídeos no YouTube Studio, ' +
       'agendando cada um na data e hora abaixo. Os textos de cada vídeo vêm nas próximas mensagens.');
 
@@ -126,4 +149,4 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { semanaSeguinte, montarFila, nomeArquivo, mensagemDoVideo, BOTAO_LOTE, dataBr, nomeDia, PASTA_SAIDA };
+module.exports = { semanaSeguinte, montarFila, buscarVideo, nomeArquivo, mensagemDoVideo, BOTAO_LOTE, dataBr, nomeDia, PASTA_SAIDA };

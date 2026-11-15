@@ -1,7 +1,7 @@
 {
   "id": "S261115-3",
   "criada_em": "2026-11-15T14:09:09.893Z",
-  "status": "no_lote",
+  "status": "video_aprovado",
   "tema": "O micro-ondas e o chocolate",
   "categoria": "ciência do cotidiano",
   "nota": 9,
@@ -172,13 +172,5 @@
     "problemas": [],
     "versao": 1,
     "aprovado_em": "2026-11-15T15:11:10.672Z"
-  },
-  "publicacao": {
-    "lote": "16/11/2026 a 16/11/2026",
-    "posicao": 1,
-    "arquivo": "1-seg-12h00-como-o-micro-ondas-foi-descoberto.mp4",
-    "data": "16/11/2026",
-    "hora": "12:00",
-    "montado_em": "2026-11-15T15:13:42.078Z"
   }
 }
