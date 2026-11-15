@@ -1,7 +1,7 @@
 {
   "id": "S261115-3",
   "criada_em": "2026-11-15T14:09:09.893Z",
-  "status": "aguardando",
+  "status": "com_video",
   "tema": "O micro-ondas e o chocolate",
   "categoria": "ciência do cotidiano",
   "nota": 9,
@@ -140,10 +140,31 @@
     {
       "ts": "2026-11-15T14:09:09.893Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-15T15:02:21.703Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 16,
   "mensagens": [
-    16
-  ]
+    16,
+    29
+  ],
+  "video": {
+    "produzido_em": "2026-11-15T15:02:21.703Z",
+    "duracao": 23.633333,
+    "tamanho_mb": 5,
+    "file_id": "BAACAgEAAxkDAAMdavnJfFP0rwRgAgrPEXjFW178Se8AAv0IAAKvqtFHAAE1PJ1Z3QhGPQQ",
+    "telegram_msg": 29,
+    "prompts": [
+      "Vertical vivid illustration of a vintage laboratory in 1945 with glowing radar equipment, cinematic lighting, no text, no people",
+      "Vertical vivid illustration of a vintage laboratory in 1945 with glowing radar equipment, cinematic lighting, no text, no people",
+      "Vertical vivid illustration of a melted chocolate bar in a pocket, cinematic lighting, no text, no people",
+      "Vertical vivid illustration of invisible energy waves glowing around a modern kitchen appliance, cinematic lighting, no text"
+    ],
+    "minutos_producao": 2.5,
+    "problemas": [],
+    "versao": 1
+  }
 }
