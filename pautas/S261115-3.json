@@ -1,0 +1,149 @@
+{
+  "id": "S261115-3",
+  "criada_em": "2026-11-15T14:09:09.893Z",
+  "status": "aguardando",
+  "tema": "O micro-ondas e o chocolate",
+  "categoria": "ciência do cotidiano",
+  "nota": 9,
+  "ideia": {
+    "tema": "O micro-ondas e o chocolate",
+    "categoria": "ciência do cotidiano",
+    "fato": "A tecnologia do forno de micro-ondas foi descoberta acidentalmente em 1945 quando o engenheiro Percy Spencer percebeu que uma barra de chocolate em seu bolso havia derretido na frente de um tubo de radar ligado.",
+    "por_que_surpreende": "Um eletrodoméstico presente em quase todas as cozinhas foi descoberto por causa de um lanche derretido.",
+    "busca": "Percy Spencer microwave invention chocolate radar",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A tecnologia do forno de micro-ondas foi descoberta acidentalmente em 1945 quando o engenheiro Percy Spencer percebeu que um doce ou barra de chocolate em seu bolso havia derretido perto de um tubo de radar ou magnetron ligado.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "independentes": 4,
+        "primaria": true
+      },
+      {
+        "texto": "O engenheiro Percy Spencer era descrito como autodidata ou com educação básica (grade-school-educated).",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "O doce específico no bolso de Spencer era um chocolate com amendoim/pasta de amendoim (tipo Payday).",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          3,
+          6
+        ],
+        "independentes": 2,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "A tecnologia do forno de micro-ondas foi descoberta acidentalmente em 1945 quando o engenheiro Percy Spencer percebeu que uma barra de chocolate em seu bolso havia derretido enquanto ele trabalhava próximo a um tubo magnetron de radar ligado.",
+    "ressalvas": "As fontes divergem ligeiramente sobre o tipo exato de doce de chocolate (algumas dizem apenas barra de chocolate, outras especificam chocolate com amendoim ou barra de pasta de amendoim).",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a descoberta acidental do micro-ondas em 1945 por Percy Spencer com uma barra de chocolate derretida no bolso devido a um magnetron está plenamente confirmado pelas fontes.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Melted Chocolate to Microwave | MIT Technology Review",
+      "url": "https://www.technologyreview.com/1999/01/01/236818/melted-chocolate-to-microwave",
+      "dominio": "technologyreview.com",
+      "trecho": "Raytheon credits the discovery of microwave cooking to a grade-school-educated engineer named Percy L. Spencer. One day in 1945, Spencer was walking through a radar test room with a chocolate bar in his pocket; he came too close to a running magnetron tube and the candy began to melt. [...] Spencer was already known at the company for his curiosity and ingenuity, and he reacted true to form-he pointed the magnetron at kernels of corn and watched them pop, aimed for an egg and saw it cook so quickly it exploded. Soon, Raytheon officers were sampling microwaved meals in the executive dining room and within a few years the company was marketing the Radarange for $2,000 to $3,000. [...] Today, 90 percent of American homes have microwave ovens. And though Spencer never profited from his patent on the device, his early snack experiments were prophetic; many of us use our microwaves most often "
+    },
+    {
+      "n": 2,
+      "titulo": "What Groundbreaking Inventions Looked Like When They First Came Out - Business Insider",
+      "url": "https://www.businessinsider.com/inventions-technology-first-came-out-2019-7",
+      "dominio": "businessinsider.com",
+      "trecho": "Magnetrons are \"vacuum tubes that produce microwave radiation and are used in radar systems,\" according to LiveScience. Spencer noticed that a chocolate bar in his pocket melted while he was testing them. He invented the microwave by building a metal box around them since microwaves can't pass through metal, and found that the result could heat food faster than ovens. He filed for a patent in 1945. [...] In just a few short years, cell phones have gone from bricks that take 10 hours to charge to an all-encompassing phone, camera, credit card, computer, gaming console, and more. Computers themselves have gone from taking up entire rooms to sitting on our laps or in our palms. Household items like vacuum cleaners and washing machines have also seen their own transformations and technological advances. Here's what early versions of these 15 groundbreaking inventions looked like. [...] Bell "
+    },
+    {
+      "n": 3,
+      "titulo": "How the Microwave Oven Was Invented by Accident - Business Insider",
+      "url": "https://www.businessinsider.com/how-the-microwave-oven-was-invented-by-accident-2015-4?r=US&IR=T",
+      "dominio": "businessinsider.com",
+      "trecho": "The microwave has evolved into one of the most popular household appliances in the world, but few people know that it was invented entirely by accident. In 1945, Percy Spencer, an American self-taught engineer, was working in a lab testing magnetrons, the high-powered vacuum tubes inside radars. One day while working near the magnetrons that produced microwaves, Spencer noticed a peanut butter candy bar in his pocket had begun to melt — shortly after, the microwave oven was born. [...] With his newfound knowledge on how to cook food in mere seconds, Spencer and his employer, Raytheon, patented the invention, which they called the \"RadaRange.\" Two years later, Raytheon launched the RadaRange as the first commercial microwave oven, which cost $5,000 at the time ($52,628 in 2015 dollars), weighed 750 pounds, and stood just shy of six feet tall. [...] Police are also known to use radar guns "
+    },
+    {
+      "n": 4,
+      "titulo": "How the Microwave Oven Was Invented by Accident - Business Insider",
+      "url": "https://www.businessinsider.com/how-the-microwave-oven-was-invented-by-accident-2015-4",
+      "dominio": "businessinsider.com",
+      "trecho": "The microwave has evolved into one of the most popular household appliances in the world, but few people know that it was invented entirely by accident. In 1945, Percy Spencer, an American self-taught engineer, was working in a lab testing magnetrons, the high-powered vacuum tubes inside radars. One day while working near the magnetrons that produced microwaves, Spencer noticed a peanut butter candy bar in his pocket had begun to melt — shortly after, the microwave oven was born. [...] With his newfound knowledge on how to cook food in mere seconds, Spencer and his employer, Raytheon, patented the invention, which they called the \"RadaRange.\" Two years later, Raytheon launched the RadaRange as the first commercial microwave oven, which cost $5,000 at the time ($52,628 in 2015 dollars), weighed 750 pounds, and stood just shy of six feet tall. [...] Police are also known to use radar guns "
+    },
+    {
+      "n": 5,
+      "titulo": "Percy Spencer | Lemelson",
+      "url": "https://lemelson.mit.edu/resources/percy-spencer",
+      "dominio": "lemelson.mit.edu",
+      "trecho": "Following the war, Spencer was in one of the Raytheon laboratories when he approached a magnetron and noticed that the chocolate bar in his pocket had started to melt, which he didn’t notice at the time was due to the radar’s microwaves. He decided to experiment with un-popped popcorn. He held the bag next to the magnetron and watched as the kernels turned into hardened, miniature white clouds. [...] Spencer and Raytheon put much effort into developing the microwave oven to be used for cooking purposes and filed for a patent on October 8, 1945. He was later awarded the patent on January 24, 1950. The first commercial microwave oven was called “Radarange,” marketed in 1947. It was a different sight from today’s microwaves, costing $3,000, weighing about 750 pounds and standing 6 feet tall. It took about 20 years before a more convenient-looking microwave was ready for home-use. [...] Afte"
+    },
+    {
+      "n": 6,
+      "titulo": "Home - Percy Spencer, Maine Native and Microwave Pioneer - Subject Guides at University of Maine",
+      "url": "https://libguides.library.umaine.edu/percyspencer",
+      "dominio": "libguides.library.umaine.edu",
+      "trecho": "One day in 1945, Percy Spencer was at work at Raytheon Corporation, where he had been employed for 20 years. He was working with magnetrons as usual, doing experiments with microwave radiation. But on that day, he noticed that the chocolate bar in his pocket had melted. Another person might have just thrown it in the trash and gone on with their day. But Percy wanted to know why it had melted. [...] If he had brought carrot sticks or a bag of pretzels? He wouldn’t have noticed the effect of microwaves quite so quickly. But he always brought a Payday candy bar to work, which is chocolate with peanuts. His specialty for many years had been magnetrons. [...] Specific experiments followed. It turned out that microwaves could pass through some materials and not others. Not only could they could pass through clothes and melt candy... They could pass through glass and boil water astonishingly f"
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "O micro-ondas nasceu por acidente!",
+    "gancho_tela": "Micro-ondas por acidente!",
+    "cenas": [
+      {
+        "fala": "Em mil novecentos e quarenta e cinco, o engenheiro autodidata Percy Spencer trabalhava perto de um tubo magnetron de radar ligado.",
+        "tela": "Ano de 1945",
+        "imagem_prompt": "Vertical vivid illustration of a vintage laboratory in 1945 with glowing radar equipment, cinematic lighting, no text, no people"
+      },
+      {
+        "fala": "Ele percebeu de repente que uma barra de chocolate em seu bolso havia derretido por completo.",
+        "tela": "Chocolate derretido no bolso",
+        "imagem_prompt": "Vertical vivid illustration of a melted chocolate bar in a pocket, cinematic lighting, no text, no people"
+      },
+      {
+        "fala": "A energia das micro-ondas do aparelho foi a responsável por aquecer o doce e criar essa tecnologia.",
+        "tela": "Energia invisível",
+        "imagem_prompt": "Vertical vivid illustration of invisible energy waves glowing around a modern kitchen appliance, cinematic lighting, no text"
+      }
+    ],
+    "fechamento_fala": "E você, sabia dessa?",
+    "titulo": "Como o micro-ondas foi descoberto",
+    "descricao": "Descubra como uma barra de chocolate derretida no bolso de um engenheiro deu origem ao forno de micro-ondas em mil novecentos e quarenta e cinco.",
+    "hashtags": [
+      "ciencia",
+      "curiosidades",
+      "tecnologia",
+      "historia"
+    ],
+    "produto": "forno de micro-ondas",
+    "descricao_final": "Descubra como uma barra de chocolate derretida no bolso de um engenheiro deu origem ao forno de micro-ondas em mil novecentos e quarenta e cinco.\n\nFontes:\n• technologyreview.com — https://www.technologyreview.com/1999/01/01/236818/melted-chocolate-to-microwave\n• businessinsider.com — https://www.businessinsider.com/inventions-technology-first-came-out-2019-7\n• businessinsider.com — https://www.businessinsider.com/how-the-microwave-oven-was-invented-by-accident-2015-4?r=US&IR=T\n• lemelson.mit.edu — https://lemelson.mit.edu/resources/percy-spencer\n• libguides.library.umaine.edu — https://libguides.library.umaine.edu/percyspencer\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#ciencia #curiosidades #tecnologia #historia"
+  },
+  "duracao_estimada": 27,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-15T14:09:09.893Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 16,
+  "mensagens": [
+    16
+  ]
+}

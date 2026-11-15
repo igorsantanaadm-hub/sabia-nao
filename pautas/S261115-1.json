@@ -1,0 +1,141 @@
+{
+  "id": "S261115-1",
+  "criada_em": "2026-11-15T14:09:09.893Z",
+  "status": "aguardando",
+  "tema": "O Rio Amazonas e o deserto do Saara",
+  "categoria": "Brasil",
+  "nota": 9.7,
+  "ideia": {
+    "tema": "O Rio Amazonas e o deserto do Saara",
+    "categoria": "Brasil",
+    "fato": "Uma quantidade massiva de nutrientes que fertiliza a Floresta Amazônica anualmente vem de poeira mineral soprada pelo vento diretamente do Deserto do Saara, na África.",
+    "por_que_surpreende": "Conecta dois extremos opostos do planeta (um deserto árido e a maior floresta tropical) por meio de um fenômeno atmosférico.",
+    "busca": "Sahara dust fertilizes Amazon rainforest NASA study",
+    "nota_surpresa": 10,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Uma quantidade massiva de nutrientes que fertiliza a Floresta Amazônica anualmente vem de poeira mineral soprada pelo vento diretamente do Deserto do Saara, na África.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          5
+        ],
+        "independentes": 3,
+        "primaria": true
+      },
+      {
+        "texto": "Estudos recentes apontam que outras fontes, como o sul da África e loess argentino, podem ser mais dominantes em porções continentais mais internas da bacia amazônica.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          4
+        ],
+        "independentes": 1,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "Uma quantidade massiva de nutrientes que ajuda a fertilizar a Floresta Amazônica anualmente vem de poeira mineral transportada pelo vento do Deserto do Saara, na África, embora pesquisas indiquem que outras fontes de poeira também contribuem para diferentes porções da bacia.",
+    "ressalvas": "Apesar do forte consenso sobre o papel da poeira do Saara no fornecimento de fósforo e nutrientes, estudos recentes ponderam que a relação pode não valer para toda a bacia amazônica de forma homogênea, havendo contribuições de outras origens em áreas continentais internas.",
+    "veredito": "PASSA",
+    "motivo": "O fato principal está amplamente confirmado pelas fontes da NASA e da National Geographic, com ressalvas adicionadas por estudos complementares sobre a bacia.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "NASA SVS | Satellite Tracks Saharan Dust To Amazon In 3-D",
+      "url": "https://svs.gsfc.nasa.gov/11775",
+      "dominio": "svs.gsfc.nasa.gov",
+      "trecho": "View full credits For the first time, a NASA satellite has quantified in three dimensions how much dust makes the trans-Atlantic journey from the Sahara Desert to the Amazon rainforest. Among this dust is phosphorus, an essential nutrient that acts like a fertilizer, which the Amazon depends on in order to flourish. [...] LEAD: NASA scientists have made the first multi-year satellite-based estimate of how much Saharan dust in Africa floats all the way to South America’s Amazon rainforest.1. An estimated 28 million tons of African dust falls on the Amazon rainforest – more than 100,000 semi-truck loads.2. A small but very important ingredient in the dust is the phosphorus from an ancient dusty lake bed in Chad.3. The African phosphorus plays a critical role as a natural fertilizer for the Amazon rainforest [...] Research: The fertilizing role of African dust in the Amazon rainforest: A fi"
+    },
+    {
+      "n": 2,
+      "titulo": "Desert Dust Feeds Amazon Forests - NASA Science",
+      "url": "https://science.nasa.gov/science-research/earth-science/29apr_amazondust",
+      "dominio": "science.nasa.gov",
+      "trecho": "Every year, intense Saharan winds send enormous clouds of dust on a trans-Atlantic journey to the Amazon basin. This dust, much of it originating in an ancient lakebed in Chad, is rich in phosphorus. When it reaches the rainforest, the remains of long-dead organisms of the Sahara provide crucial nutrients to the rainforest’s living flora. Phosphorus, which is essential to plant growth, is in short supply in the Amazon. Desert dust dumped into the forest every year helps to diminish this [...] NASA researchers are studying this dusty link between Amazon and Sahara, to understand how it operates and how it might be affected by climate change. \"We know that dust is very important in many complex ways,” says Hongbin Yu, an atmospheric scientist at the University of Maryland who works at NASA's Goddard Space Flight Center in Greenbelt, Maryland. “Dust affects climate and, at the same time, cl"
+    },
+    {
+      "n": 3,
+      "titulo": "Watch the Sahara Fertilize the Amazon – National Geographic Education Blog",
+      "url": "https://blog.education.nationalgeographic.org/2015/02/26/watch-the-sahara-fertilize-the-amazon",
+      "dominio": "blog.education.nationalgeographic.org",
+      "trecho": "+ Flooding. The Amazon and its tributaries wash away thousands of tons of nutrient-rich topsoil every year. According to NASA, “[t]he phosphorus that reaches Amazon soils from Saharan dust, an estimated 22,000 tons per year, is about the same amount as that lost from rain and flooding.” [...] How did NASA collect data on the Sahara dust layer? Its CALIPSO satellite sends out pulses of light that bounce off particles in the atmosphere and back to the satellite. Instruments on the satellite can distinguish dust from other particles based on optical properties. These dust particles—what NASA calls dusty curtains—are being swept across the Atlantic. Photograph by NASA Goddard’s Scientific Visualization Studio TEACHERS’ TOOLKIT [...] Dusty Curtains! How did NASA collect data on the Sahara dust layer? Its CALIPSO satellite sends out pulses of light that bounce off particles in the atmosphere a"
+    },
+    {
+      "n": 4,
+      "titulo": "Dust arriving in the Amazon basin over the past 7,500 years came from diverse sources | Communications Earth & Environment",
+      "url": "https://www.nature.com/articles/s43247-020-00071-w",
+      "dominio": "nature.com",
+      "trecho": "In this work, we do not rule out the Sahara dust as an important player in the fertilization of the Amazon rainforest. However, in our study, we show that this relationship is probably not valid for the entire hydrological basin, since, although there is a residual fingerprint of Sahara dust, other sources, such as southern African and Argentine loess, seem to be more dominant for more continental inland portions of the Amazon basin. Previous works address the fertilization issue only on the [...] Many authors suggest that Saharan dust contributes considerably to fertilizing the Amazon rainforest through nutrient exportation10.\"),16.\"),17.\"). Nevertheless, due to uncertainties from limited existing geochemical databases of Fe (II), Fe (III), and P, and precise estimates of atmospheric fluxes, causal relationship is not fully supported10.\"),11.\"),17.\"),18.\"),19.\"). Some authors claim that"
+    },
+    {
+      "n": 5,
+      "titulo": "Sahara Dust Cloud Reaches the US, Lowering Air Quality - Business Insider",
+      "url": "https://www.businessinsider.com/sahara-dust-cloud-reaches-us-dangerous-air-quality-2020-6",
+      "dominio": "businessinsider.com",
+      "trecho": "When it crosses the Atlantic, some of the SAL dust can also blow south into the Amazon River Basin, where the minerals in the dust replenish nutrients in rainforest soil. [...] When it escapes the Sahara, the SAL settles into a 2-mile-thick layer that bottoms out one mile above the ground. This layer of dry, warm air, propelled by strong winds, can suppress hurricane and tropical storm development in the Atlantic. Hurricanes form when warm moisture rises and creates thunderstorms. But the SAL prevents that moisture from reaching the atmosphere. According to NOAA, the plume also benefits South American rainforests. [...] This isn't the first time the SAL has crossed the Atlantic. The mass of warm, dusty air forms annually and sits over the Sahara from late spring to early fall. Every three to five days between late June and mid-August, part of the air mass breaks away, shoved west by stro"
+    },
+    {
+      "n": 6,
+      "titulo": "Amazon rainforest now releasing more carbon than it absorbs: study",
+      "url": "https://www.cnbc.com/2021/07/15/amazon-rainforest-now-releasing-more-carbon-than-it-absorbs-study.html",
+      "dominio": "cnbc.com",
+      "trecho": "The nine-year research project, published Wednesday, was led by Brazil's National Institute for Space Research in partnership with scientists from several countries, including the U.S., the Netherlands and New Zealand. Drones collected samples to measure carbon levels in four locations across the Amazon, with the study's long timeframe allowing the researchers to account for year-to-year variations in the forest's carbon levels."
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "O Saara fertiliza a Amazônia!",
+    "gancho_tela": "Saara fertiliza a Amazônia!",
+    "cenas": [
+      {
+        "fala": "Uma quantidade massiva de nutrientes viaja anualmente pelo vento para fertilizar a Floresta Amazônica.",
+        "tela": "Nutrientes pelo vento",
+        "imagem_prompt": "Vertical vivid illustration of mineral dust storm blowing across the ocean, cinematic lighting, no text"
+      },
+      {
+        "fala": "Essa poeira mineral vem diretamente do Deserto do Saara, localizado lá na África.",
+        "tela": "Poeira do Saara",
+        "imagem_prompt": "Vertical vivid illustration of Sahara desert landscape with wind blowing sand into the sky, cinematic lighting, no text"
+      },
+      {
+        "fala": "Mas estudos recentes mostram que outras fontes, como o sul da África e loess argentino, também contribuem.",
+        "tela": "Outras fontes de poeira",
+        "imagem_prompt": "Vertical vivid illustration of the Amazon rainforest canopy viewed from above, sunlight rays, cinematic lighting, no text"
+      },
+      {
+        "fala": "Essas outras origens podem ser mais dominantes em porções continentais mais internas da bacia amazônica.",
+        "tela": "Interior da bacia",
+        "imagem_prompt": "Vertical vivid illustration of deep Amazon river winding through dense green jungle, cinematic lighting, no text"
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "O Deserto do Saara fertiliza a Amazônia?",
+    "descricao": "Descubra como a poeira mineral do Deserto do Saara atravessa o oceano para ajudar a fertilizar a Floresta Amazônica.",
+    "hashtags": [
+      "amazonia",
+      "saara",
+      "ciencia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra como a poeira mineral do Deserto do Saara atravessa o oceano para ajudar a fertilizar a Floresta Amazônica.\n\nFontes:\n• svs.gsfc.nasa.gov — https://svs.gsfc.nasa.gov/11775\n• blog.education.nationalgeographic.org — https://blog.education.nationalgeographic.org/2015/02/26/watch-the-sahara-fertilize-the-amazon\n• nature.com — https://www.nature.com/articles/s43247-020-00071-w\n• businessinsider.com — https://www.businessinsider.com/sahara-dust-cloud-reaches-us-dangerous-air-quality-2020-6\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#amazonia #saara #ciencia #curiosidades"
+  },
+  "duracao_estimada": 28,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-15T14:09:09.893Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 14,
+  "mensagens": [
+    14
+  ]
+}

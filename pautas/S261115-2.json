@@ -1,0 +1,132 @@
+{
+  "id": "S261115-2",
+  "criada_em": "2026-11-15T14:09:09.893Z",
+  "status": "aguardando",
+  "tema": "A validade do mel",
+  "categoria": "comida",
+  "nota": 9,
+  "ideia": {
+    "tema": "A validade do mel",
+    "categoria": "comida",
+    "fato": "O mel puro é um dos poucos alimentos na Terra que nunca estraga, tendo arqueólogos encontrado potes de mel comestíveis com mais de 3.000 anos em tumbas egípcias.",
+    "por_que_surpreende": "A ideia de um alimento que dura milênios sem conservantes químicos choca a maioria das pessoas.",
+    "busca": "does honey expire archaeological finds ancient Egypt",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Arqueólogos encontraram potes de mel comestíveis com mais de 3.000 anos em tumbas egípcias.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "O mel puro é um dos poucos alimentos na Terra que nunca estraga.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O mel puro é um dos poucos alimentos que pode durar indefinidamente e não estraga, tendo arqueólogos descoberto potes de mel com mais de 3.000 anos em tumbas egípcias que ainda estavam preservados e comestíveis.",
+    "ressalvas": "A preservação de longo prazo depende de o mel ser mantido em condições adequadas, especialmente em recipientes bem vedados que impeçam a absorção de umidade.",
+    "veredito": "PASSA",
+    "motivo": "O fato central e os detalhes secundários foram plenamente corroborados por múltiplas fontes confiáveis.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "The Science Behind Honey Never Becoming Spoiled",
+      "url": "https://mymodernmet.com/honey-never-spoils-science",
+      "dominio": "mymodernmet.com",
+      "trecho": "Nearly everything in the supermarket today either comes with an expiration date or isn’t considered fresh for very long. That’s why it may be hard to believe but there is one natural product that, with the right conditions, can last hundreds, or even thousands of years—honey. Over the years, archeologists have come across pots of unspoiled, perfectly safe to eat honey in ancient Egyptian tombs. While hard to believe, this is the result of a very precise chemical balance that no other food item [...] Home / History Honey Found in 3,000-Year-Old Ancient Egyptian Tombs Is Still Safe To Eat By Regina Sienra on May 12, 2026 \" alt=\"Honeybee\" Photo: Shaiith79/Depositphotos [...] closed properly, and who knows? It may become an archeological treasure to be excavated by future civilizations in a few thousand years."
+    },
+    {
+      "n": 2,
+      "titulo": "The Science Behind Honey’s Eternal Shelf Life",
+      "url": "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690",
+      "dominio": "smithsonianmag.com",
+      "trecho": "What is it that makes honey such a special food? What is it that makes honey such a special food? Photo via Flickr user Flood G Modern archeologists, excavating ancient Egyptian tombs, have often found something unexpected amongst the tombs’ artifacts: pots of honey, thousands of years old, and yet still preserved. Through millennia, the archeologists discover, the food remains unspoiled, an unmistakable testament to the eternal shelf-life of honey. [...] A jar of honey’s seal, it turns out, is the final factor that’s key to honey’s long shelf life, as exemplified by the storied millennia-old Egyptian specimens. While honey is certainly a super-food, it isn’t supernatural–if you leave it out, unsealed in a humid environment, it will spoil. As Harris explains, ” As long as the lid stays on it and no water is added to it, honey will not go bad. As soon as you add water to it, it may go bad"
+    },
+    {
+      "n": 3,
+      "titulo": "3000 Year Old Honey Still Edible?! * Drinking Horn Meadery",
+      "url": "https://drinkinghornmeadery.com/discover-the-best-na-drinks-in-flagstaff-your-guide-to-craft-non-alcoholic-beverages-copy",
+      "dominio": "drinkinghornmeadery.com",
+      "trecho": "Ancient Egyptian royals were often buried with objects they believed were needed for a harmonious transition to the afterlife. Items such as jewelry and games were common inclusions in their tombs, as were everyday staples such as clothing and food. And while we might expect any ancient food to decompose past the point of recognition, archaeologists have actually uncovered 3,000-year-old pots of honey that were, remarkably, intact — and still edible. [...] 3. Sealed for Eternity: The preservation of honey in Egyptian tombs was partly due to the use of tightly sealed clay or stone jars. These containers, combined with honey’s natural properties, created an airtight environment that protected it for millennia. 4. Honey Beyond Egypt: While the Egyptians were pioneers in organized beekeeping, other ancient cultures also valued honey. The Greeks and Romans used it for sweetening foods, as a c"
+    },
+    {
+      "n": 4,
+      "titulo": "Edible 3,000-Year-Old Honey",
+      "url": "https://historyfacts.com/world-history/fact/archaeologists-have-found-3000-year-old-pots-of-honey-that-are-still-edible",
+      "dominio": "historyfacts.com",
+      "trecho": "November 21, 2023 Love it?75 Ancient Egyptian royals were often buried with objects they believed were needed for a harmonious transition to the afterlife. Items such as jewelry and games were common inclusions in their tombs, as were everyday staples such as clothing and food. And while we might expect any ancient food to decompose past the point of recognition, archaeologists have actually uncovered 3,000-year-old pots of honey that were, remarkably, intact — and still edible. [...] Advertisement Advertisement By the Numbers Earliest evidence of honey being gathered by humans 7000 BCE Approximate number of ancient Egyptian remedies that used honey 900 Approximate age (in years) of the oldest mummy found in Egypt 4,300 Approximate number of known bee species worldwide 2,000 Advertisement Did you know? The bear that inspired Winnie-the-Pooh preferred condensed milk. [...] water, and an e"
+    },
+    {
+      "n": 5,
+      "titulo": "10 Amazing Archaeological Discoveries: Swords, Skulls and Mysterious Mummies - Business Insider",
+      "url": "https://www.businessinsider.com/10-best-archaeological-discoveries-swords-skulls-and-mysterious-mummies-2022-1",
+      "dominio": "businessinsider.com",
+      "trecho": "In 2021 archaeologists discovered an array of lost treasures of the ancient world. Insider's coverage of the archaeological breakthroughs included Egyptian mummies with tongues of gold, sunken Crusader trove, and 2000-year-old Roman slave quarters perfectly preserved by a volcanic eruption. In August 2021, Insider's Alia Shoaib reported that 2,400-year-old baskets of fruit were discovered in an ancient Egyptian under-sea city Thonis-Heracleion. [...] Egyptian and Dominican archaeologists found 16 burial shafts at the Taposiris Magna Temple near Alexandria. When searching the places of rest, they found one mummy who was given a golden amulet in the shape of a tongue placed in its mouth. The amulet is a great honor, thought to give the dead the ability to speak to gods."
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "O mel nunca estraga?",
+    "gancho_tela": "Mel dura para sempre?",
+    "cenas": [
+      {
+        "fala": "O mel puro é um dos poucos alimentos na Terra que nunca estraga.",
+        "tela": "Alimento eterno",
+        "imagem_prompt": "A golden jar of pure honey with wooden dipper, vertical, vivid illustration, cinematic lighting, no text"
+      },
+      {
+        "fala": "Arqueólogos encontraram potes de mel comestíveis com mais de três mil anos em tumbas egípcias.",
+        "tela": "Mais de 3000 anos",
+        "imagem_prompt": "Ancient Egyptian tomb interior with old pottery jars, mystical lighting, vertical, vivid illustration, no text"
+      },
+      {
+        "fala": "Mas lembre-se: para durar tanto, ele precisa ficar bem vedado para não absorver umidade.",
+        "tela": "Recipiente bem vedado",
+        "imagem_prompt": "A sealed glass jar of honey on a stone table, vertical, vivid illustration, cinematic lighting, no text"
+      }
+    ],
+    "fechamento_fala": "E você, sabia disso?",
+    "titulo": "O alimento que nunca estraga",
+    "descricao": "Descubra como o mel puro pode durar milhares de anos sem estragar, segundo descobertas em tumbas egípcias.",
+    "hashtags": [
+      "curiosidades",
+      "ciencia",
+      "historia",
+      "comida"
+    ],
+    "produto": "pote de mel puro",
+    "descricao_final": "Descubra como o mel puro pode durar milhares de anos sem estragar, segundo descobertas em tumbas egípcias.\n\nFontes:\n• mymodernmet.com — https://mymodernmet.com/honey-never-spoils-science\n• smithsonianmag.com — https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690\n• drinkinghornmeadery.com — https://drinkinghornmeadery.com/discover-the-best-na-drinks-in-flagstaff-your-guide-to-craft-non-alcoholic-beverages-copy\n• historyfacts.com — https://historyfacts.com/world-history/fact/archaeologists-have-found-3000-year-old-pots-of-honey-that-are-still-edible\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#curiosidades #ciencia #historia #comida"
+  },
+  "duracao_estimada": 22,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-15T14:09:09.893Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 15,
+  "mensagens": [
+    15
+  ]
+}
