@@ -21,6 +21,7 @@ async function principal() {
   if (!p.roteiro.gancho_imagem_prompt && process.env.GEMINI_API_KEY) {
     c.log('pauta sem imagem de gancho: refazendo o roteiro com as regras novas');
     p.roteiro = await require('./pautas').escrever(c.lerConfig(), p.ideia, p.checagem);
+    p.alertas = await require('./pautas').revisar(c.lerConfig(), p.roteiro, p.checagem);
   }
   const k = p.roteiro;
   const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'amostra-'));
@@ -36,7 +37,9 @@ async function principal() {
     { html: v.htmlTela('fechamento', {}), destino: path.join(pasta, '3-fechamento.png') },
   ]);
   await c.telegramFotos(telas, '🎨 Quadro de exemplo — pauta ' + p.id + '\n1) gancho · 2) cena · 3) fechamento\n' +
-    'No vídeo, a legenda aparece aos poucos, sincronizada com a voz. Me diga o que mudar no visual.');
+    'No vídeo, a legenda aparece aos poucos, sincronizada com a voz. Me diga o que mudar no visual.' +
+    '\n\nRoteiro usado:\nGANCHO: ' + k.gancho_fala + '\n' + k.cenas.map((x, i) => 'CENA ' + (i + 1) + ': ' + x.fala).join('\n') +
+    ((p.alertas || []).length ? '\n\n⚠️ ' + p.alertas.join('\n⚠️ ') : '\n\n✅ Revisão: nenhum detalhe sem fonte.'));
   c.log('enviado; imagens usadas: ' + im.USO.imagens);
 }
 principal().catch(async e => { await c.avisarErro('quadro de exemplo', e); process.exit(1); });

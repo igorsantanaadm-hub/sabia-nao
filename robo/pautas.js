@@ -102,6 +102,28 @@ async function escrever(cfg, ideia, checagem, extra) {
   return s.gemini(cfg, sistema, pedido, schema, 0.7, 'Roteiro');
 }
 
+// ------------------------------------------------------------------ 5. revisão do roteiro
+// Uma IA confere se o roteiro inventou detalhe que as fontes não dizem e se as imagens batem com a fala.
+// O resultado vira alerta ⚠️ na mensagem (quem decide é você).
+async function revisar(cfg, roteiro, checagem) {
+  const schema = { type: 'OBJECT', properties: {
+    detalhes_sem_fonte: { type: 'ARRAY', items: { type: 'STRING' } },
+    imagem_diferente: { type: 'ARRAY', items: { type: 'STRING' } },
+  }, required: ['detalhes_sem_fonte', 'imagem_diferente'] };
+  const confirmadas = checagem.afirmacoes.filter(a => a.status === 'CONFIRMADO').map(a => '- ' + a.texto).join('\n');
+  const k = roteiro;
+  const texto = ['GANCHO: fala "' + k.gancho_fala + '" | tela "' + k.gancho_tela + '" | imagem: ' + k.gancho_imagem_prompt]
+    .concat((k.cenas || []).map((c2, i) => 'CENA ' + (i + 1) + ': fala "' + c2.fala + '" | tela "' + c2.tela + '" | imagem: ' + c2.imagem_prompt))
+    .concat(['FIM: "' + k.fechamento_fala + '"', 'TÍTULO: ' + k.titulo]).join('\n');
+  try {
+    const r2 = await s.gemini(cfg, P.REVISAO, 'AFIRMAÇÕES CONFIRMADAS:\n' + confirmadas + '\n\nROTEIRO:\n' + texto, schema, 0, 'Revisão');
+    return (r2.detalhes_sem_fonte || []).map(d => 'detalhe sem fonte: ' + d)
+      .concat((r2.imagem_diferente || []).map(d => 'imagem não bate com a fala: ' + d));
+  } catch (e) {
+    return ['revisão automática não rodou (' + e.message.slice(0, 80) + '): confira o roteiro com atenção'];
+  }
+}
+
 // ------------------------------------------------------------------ mensagem do Telegram
 function formatarPauta(p, ordem, total) {
   const k = p.roteiro;
@@ -176,7 +198,7 @@ async function principal() {
       const pauta = {
         id, criada_em: hoje, status: 'aguardando', tema: ideia.tema, categoria: ideia.categoria, nota: ideia.nota,
         ideia, checagem, fontes: fontes.map(({ n, titulo, url, dominio, trecho }) => ({ n, titulo, url, dominio, trecho })),
-        roteiro, duracao_estimada: r.estimarDuracao(roteiro), alertas: r.travas(roteiro, fontes, cfg),
+        roteiro, duracao_estimada: r.estimarDuracao(roteiro), alertas: r.travas(roteiro, fontes, cfg).concat(await revisar(cfg, roteiro, checagem)),
         historico: [{ ts: hoje, acao: 'criada' }],
       };
       c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
@@ -208,4 +230,4 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { formatarPauta, BOTOES, escrever, assuntosUsados, sugestoesPendentes, proximoNumero };
+module.exports = { formatarPauta, BOTOES, escrever, revisar, assuntosUsados, sugestoesPendentes, proximoNumero };

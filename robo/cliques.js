@@ -121,7 +121,7 @@ async function responderClique(cbId, texto) {
 
 // Reescreve o roteiro (novo gancho, mais curto ou instrução livre) e manda a versão nova
 async function reescrever(cfg, pauta, instrucao) {
-  const { escrever, formatarPauta } = require('./pautas');
+  const { escrever, revisar, formatarPauta } = require('./pautas');
   const novo = await escrever(cfg, pauta.ideia, pauta.checagem,
     'ROTEIRO ATUAL (JSON):\n' + JSON.stringify(pauta.roteiro) + '\n\nPEDIDO DE AJUSTE DO DONO DO CANAL: ' + instrucao +
     '\nMantenha todas as regras (só o fato checado, números por extenso na fala).');
@@ -129,7 +129,7 @@ async function reescrever(cfg, pauta, instrucao) {
   pauta.roteiro = novo;
   pauta.versao = (pauta.versao || 1) + 1;
   pauta.duracao_estimada = r.estimarDuracao(novo);
-  pauta.alertas = r.travas(novo, pauta.fontes, cfg);
+  pauta.alertas = r.travas(novo, pauta.fontes, cfg).concat(await revisar(cfg, novo, pauta.checagem));
   (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'ajuste: ' + instrucao.slice(0, 120) });
   await botoesNaMensagem(pauta.telegram_msg, SEM_BOTOES);   // a versão antiga perde os botões
   const ids = await c.telegram('✏️ VERSÃO ' + pauta.versao + '\n' + formatarPauta(pauta, 1, 1), BOTOES(pauta.id));
