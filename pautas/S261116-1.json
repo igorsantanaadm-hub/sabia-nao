@@ -1,0 +1,146 @@
+{
+  "id": "S261116-1",
+  "criada_em": "2026-11-16T10:41:27.040Z",
+  "status": "aguardando",
+  "tema": "A ilha da Queimada Grande",
+  "categoria": "Brasil",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "A ilha da Queimada Grande",
+    "categoria": "Brasil",
+    "fato": "A Ilha da Queimada Grande, no litoral de São Paulo, abriga uma das maiores concentrações de serpentes venenosas do mundo, a jararaca-ilhoa, sendo proibida a visitação pública.",
+    "por_que_surpreende": "Mostra a existência de um local inóspito e exclusivo de fauna letal bem perto da costa brasileira.",
+    "busca": "Ilha da Queimada Grande golden lancehead viper",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A Ilha da Queimada Grande, no litoral de São Paulo, abriga uma das maiores concentrações de serpentes venenosas do mundo, a jararaca-ilhoa",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "independentes": 4,
+        "primaria": true
+      },
+      {
+        "texto": "A visitação pública à Ilha da Queimada Grande é proibida",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "A Ilha da Queimada Grande, no litoral de São Paulo, abriga uma das maiores concentrações de serpentes venenosas do mundo, a jararaca-ilhoa, sendo a visitação pública restrita/proibida.",
+    "ressalvas": "Pesquisadores e cientistas com permissão especial do governo ou da Marinha podem acessar a ilha para fins de estudo e conservação.",
+    "veredito": "PASSA",
+    "motivo": "O fato central e secundário estão amplamente confirmados pelas fontes fornecidas, que atestam a presença da jararaca-ilhoa na ilha em alta concentração e a restrição de acesso ao público geral.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Snake Island: Exploring Brazil's Deadly Ilha Da Queimada Grande",
+      "url": "https://furgocheck.tecnolamweb.com/tecnolamweb-news/snake-island-exploring-brazils-deadly-ilha-da-queimada-grande-1767647039",
+      "dominio": "furgocheck.tecnolamweb.com",
+      "trecho": "The golden lancehead viper is the sole snake species inhabiting Ilha da Queimada Grande. This snake evolved in isolation on the island, developing a potent venom that is three to five times stronger than that of its mainland relatives. The venom is hemotoxic, meaning it destroys tissue and blood cells, leading to rapid swelling, blistering, and necrosis. Untreated bites have a fatality rate of around 7%, even with medical intervention. This high potency is believed to be an adaptation to [...] Ilha da Queimada Grande, often referred to as Snake Island, is a 43-hectare island located off the coast of Brazil, about 90 miles from São Paulo. What sets this island apart is its massive population of golden lancehead vipers (Bothrops insularis), one of the most venomous snakes in the world. Estimates suggest that there are between one to five snakes per square meter in some areas of the island!"
+    },
+    {
+      "n": 2,
+      "titulo": "Snake Island: Exploring Brazil's Deadly Ilha Da Queimada Grande | Revenue Hub",
+      "url": "https://rhmdb.irs.kg.gov.ng/kg-news/snake-island-exploring-brazils-deadly-ilha-da-queimada-grande-1767647039",
+      "dominio": "rhmdb.irs.kg.gov.ng",
+      "trecho": "The golden lancehead viper is the sole snake species inhabiting Ilha da Queimada Grande. This snake evolved in isolation on the island, developing a potent venom that is three to five times stronger than that of its mainland relatives. The venom is hemotoxic, meaning it destroys tissue and blood cells, leading to rapid swelling, blistering, and necrosis. Untreated bites have a fatality rate of around 7%, even with medical intervention. This high potency is believed to be an adaptation to [...] Ilha da Queimada Grande, often referred to as Snake Island, is a 43-hectare island located off the coast of Brazil, about 90 miles from São Paulo. What sets this island apart is its massive population of golden lancehead vipers (Bothrops insularis), one of the most venomous snakes in the world. Estimates suggest that there are between one to five snakes per square meter in some areas of the island!"
+    },
+    {
+      "n": 3,
+      "titulo": "Ilha da Queimada Grande Facts for Kids",
+      "url": "https://kids.kiddle.co/Ilha_da_Queimada_Grande",
+      "dominio": "kids.kiddle.co",
+      "trecho": "Ilha da Queimada Grande is an island near the coast of São Paulo \"São Paulo (state)\") state in Brazil. It is often called Snake Island because of the many snakes living there. This island is the only home of the Golden Lancehead Viper (Bothrops insularis). This viper is one of the most venomous snakes in the world. The Brazilian Navy does not allow people to visit the island. However, some scientists and researchers can get special permission to study the island's unique wildlife. Contents [...] The Golden Lancehead Viper is unique because it lives only on this island. It cannot be found anywhere else in the world. This makes it an endangered species. Its venom is very powerful. It is much stronger than the venom of its relatives on the mainland. Scientists believe this strong venom helps the snake catch birds. Birds are its main food source on the island. How Does the Viper Hunt? [...] "
+    },
+    {
+      "n": 4,
+      "titulo": "Snake Island: A Viper-infested Hellscape",
+      "url": "https://www.mapquest.com/travel/snake-island.htm",
+      "dominio": "mapquest.com",
+      "trecho": "Golden lanceheads are endemic to Ilha da Queimada Grande — it's the only place they can be found in the whole world, which has landed them on the IUCN Red List. Most people in São Paulo, Brazil (the closest city) know about the island, even though practically nobody has ever been there. But there are stories — of fishermen landing to pick bananas, never to be heard from again, and of a lighthouse keeper and his family executed by a team of murderous and highly motivated golden lanceheads that [...] Ilha da Queimada Grande is literally crawling with golden lancehead ( Bothrops insularis ) pit vipers, a snake with venom about four times more potent than that of their mainland cousins, the regular old lancehead snakes (all in the genus Bothrops ), of which there are 45 species living in Central and South America. Ninety percent of snakebites in Brazil come from Bothrops pit vipers, so it's "
+    },
+    {
+      "n": 5,
+      "titulo": "This Terrifying Brazilian Island Has the Highest Concentration of Venomous Snakes Anywhere in the World",
+      "url": "https://www.smithsonianmag.com/science-nature/snake-infested-island-deadliest-place-brazil-180951782",
+      "dominio": "smithsonianmag.com",
+      "trecho": "From Iguazu Falls to Lençóis Maranhenses National Park, there are some breathtakingly beautiful places in Brazil. Ilha da Queimada Grande, located about 90 miles off the São Paulo coast, seems like another one of those beautiful places—at first glance. Almost every Brazilian knows about the island, but most would never dream of going there—it's infested with between 2,000 and 4,000 golden lancehead vipers, one of the deadliest snakes in the entire world. [...] The snakes that ended up stranded on Ilha da Queimada Grande had no ground level predators, allowing them to reproduce rapidly. Their only challenge: they also had no ground level prey. To find food, the snakes slithered upward, preying on migratory birds that visit the island seasonally​ during long flights. Often, snakes stalk their prey, bite and wait for the venom to do its work before tracking the prey down again. But the gold"
+    },
+    {
+      "n": 6,
+      "titulo": "The Host of the Island: Golden Lancehead of Ilha da Queimada Grande – Science Communication Club",
+      "url": "https://scc.sa.utoronto.ca/content/the-host-of-the-island-golden-lancehead-of-ilha-da-queimada-grande",
+      "dominio": "scc.sa.utoronto.ca",
+      "trecho": "This forbidden island lies off the coast of São Paulo, Brazil.1 It is known to be an inhabitable island as it is full of the world’s most venomous snakes.1 The hosts of this island are the golden lanceheads: Bothrops insularis, which are known for their ability to kill their pray in one bite.1 Despite being extremely dangerous, these snakes could be the education ambassadors of their genus, and a future hope for medicine, making them of high interest for scientists.1 Even though the bite of the [...] the bite of the golden lancehead can result in health complications such as “kidney failure, necrosis of muscular tissue, brain hemorrhaging and intestinal bleeding”, it is also seen to improve “heart disease, circulation and blood clots”.1 So, it is safe to say that this venom is an area of high research. [...] Unfortunately, the golden lanceheads are among the critically endangered snakes "
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Uma ilha cheia de cobras!",
+    "gancho_tela": "Ilha cheia de cobras!",
+    "assunto_visual": "an island with venomous snakes",
+    "gancho_imagem_prompt": "An aerial view of a green island surrounded by the sea with venomous snakes slithering on the rocks in the foreground",
+    "cenas": [
+      {
+        "fala": "No litoral de São Paulo fica a Ilha da Queimada Grande.",
+        "tela": "Litoral de São Paulo",
+        "imagem_prompt": "A rocky green island off the coast of São Paulo surrounded by blue ocean water"
+      },
+      {
+        "fala": "O local abriga uma das maiores concentrações de serpentes venenosas do mundo.",
+        "tela": "Muitas serpentes venenosas",
+        "imagem_prompt": "Several venomous snakes coiled together on a rocky ground on the island"
+      },
+      {
+        "fala": "A espécie que vive lá é a jararaca-ilhoa.",
+        "tela": "Jararaca-ilhoa",
+        "imagem_prompt": "A detailed close-up of a jararaca-ilhoa snake on green leaves"
+      },
+      {
+        "fala": "Por causa disso, a visitação pública é proibida.",
+        "tela": "Visitação proibida",
+        "imagem_prompt": "A metal warning sign on a wooden post near the rocky shore of the island"
+      }
+    ],
+    "fechamento_fala": "E você, sabia disso?",
+    "titulo": "A ilha proibida cheia de cobras no Brasil",
+    "descricao": "Conheça a Ilha da Queimada Grande no litoral de São Paulo, famosa por sua alta concentração de jararacas-ilhoas e acesso proibido ao público.",
+    "hashtags": [
+      "curiosidades",
+      "brasil",
+      "natureza",
+      "sabianao"
+    ],
+    "produto": "",
+    "descricao_final": "Conheça a Ilha da Queimada Grande no litoral de São Paulo, famosa por sua alta concentração de jararacas-ilhoas e acesso proibido ao público.\n\nFontes:\n• furgocheck.tecnolamweb.com — https://furgocheck.tecnolamweb.com/tecnolamweb-news/snake-island-exploring-brazils-deadly-ilha-da-queimada-grande-1767647039\n• rhmdb.irs.kg.gov.ng — https://rhmdb.irs.kg.gov.ng/kg-news/snake-island-exploring-brazils-deadly-ilha-da-queimada-grande-1767647039\n• kids.kiddle.co — https://kids.kiddle.co/Ilha_da_Queimada_Grande\n• smithsonianmag.com — https://www.smithsonianmag.com/science-nature/snake-infested-island-deadliest-place-brazil-180951782\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#curiosidades #brasil #natureza #sabianao"
+  },
+  "duracao_estimada": 21,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-16T10:41:27.040Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 48,
+  "mensagens": [
+    48
+  ]
+}

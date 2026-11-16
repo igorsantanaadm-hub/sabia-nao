@@ -1,0 +1,147 @@
+{
+  "id": "S261116-2",
+  "criada_em": "2026-11-16T10:41:27.040Z",
+  "status": "aguardando",
+  "tema": "O sono dos golfinhos",
+  "categoria": "animais",
+  "nota": 9,
+  "ideia": {
+    "tema": "O sono dos golfinhos",
+    "categoria": "animais",
+    "fato": "Os golfinhos dormem com apenas metade do cérebro de cada vez e mantêm um olho aberto para monitorar predadores e continuar nadando.",
+    "por_que_surpreende": "Mostra como animais marinhos conseguem respirar conscientemente sem se afogar durante o descanso.",
+    "busca": "dolphin unihemispheric slow wave sleep",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Os golfinhos dormem com apenas metade do cérebro de cada vez.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "independentes": 4,
+        "primaria": true
+      },
+      {
+        "texto": "Eles mantêm um olho aberto para monitorar predadores.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "Eles continuam nadando enquanto dormem.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Os golfinhos dormem com apenas metade do cérebro de cada vez (sono unihemisférico), mantendo um olho aberto para monitorar o ambiente e continuar nadando ou respirando perto da superfície.",
+    "ressalvas": "O olho aberto geralmente corresponde ao lado oposto do hemisfério cerebral que está desperto.",
+    "veredito": "PASSA",
+    "motivo": "Todas as afirmações centrais sobre o sono unihemisférico dos golfinhos, o monitoramento visual e a continuidade do nado/respiração estão amplamente sustentadas pelas fontes fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Dolphins don’t sleep – Dolphin Communication Project",
+      "url": "https://www.dolphincommunicationproject.org/blog-and-field-reports-305",
+      "dominio": "dolphincommunicationproject.org",
+      "trecho": "unihemispheric slow-wave sleep. This allows for one half of their brain to go offline while the other stays awake, so dolphins can continue swimming, watch for predators, and return to the surface to breathe with the awake part of their brain. [...] sure their newborns stay afloat and don’t get too tuckered out, dolphin mothers need to keep swimming at all times in order to create this protective swim-bubble for their calves. Spend too much time logging near the surface, and their little ones might sink. So dolphin moms just keep swimming without a break for days/weeks/months until their calf is strong enough to handle the world on its own. They likely engage in unihemispheric slow-wave sleep at some point, but to the casual observer it [...] Luckily, dolphins have evolved a workaround. All animal brains must enter periods of sleep or restfulness in order to survive. Nobody is really sur"
+    },
+    {
+      "n": 2,
+      "titulo": "P025 If a human falls asleep in water do they sleep with half their brain like a dolphin?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11646071",
+      "dominio": "pmc.ncbi.nlm.nih.gov",
+      "trecho": "Aims Dolphins sleep one half of their brain at a time presumably to avoid drowning – called unihemispheric slow wave sleep. The Northern Fur Seal has been reported to do this whilst in the water but sleep bihemispherically when it is terrestrial. These observations made us wonder whether unihemispheric slow wave might be an evolutionarily conserved ability in humans that might be revealed if we simply slept in water. Methods [...] Results We captured scorable EEG and detected stage 2 sleep characteristic K complexes and sleep spindles. At no point did we detect slow wave sleep or uni-hemispheric sleep. Slow waves around sleep onset are artifactual slow rolling eye movements being detected in these frontal channels. Discussion [...] We built a waterproof and temperature regulated housing to protect an EEG recorder (Alice PDX, Respironics) from being near a float tank (AKA floatation REST "
+    },
+    {
+      "n": 3,
+      "titulo": "How do dolphins sleep? - Whale & Dolphin Conservation USA",
+      "url": "https://us.whales.org/whales-dolphins/how-do-dolphins-sleep",
+      "dominio": "us.whales.org",
+      "trecho": "To get around this, dolphins only allow one half of their brains to sleep at a time; the other half stays alert to enable the dolphin to continue breathing and look out for dangers in the environment. Dolphins only close one eye when they sleep; the left eye will be closed when the right half of the brain sleeps, and vice versa. This type of sleep is known as unihemispheric sleep as only one brain hemisphere sleeps at a time. Dolphins alternate which half of the brain is sleeping periodically [...] When sleeping, dolphins often rest motionless at the surface of the water, breathing regularly or they may swim very slowly and steadily, close to the surface. In shallow water, dolphins sometimes sleep on the seabed rising regularly to the surface to breath. Pod of Port River dolphins Amazing facts about whales and dolphins Dive deeper into the world of whales and dolphins and learn more abou"
+    },
+    {
+      "n": 4,
+      "titulo": "Dolphins Sleep With Only Half Their Brain at a Time",
+      "url": "https://www.smithsonianmag.com/smart-news/dolphins-sleep-with-only-half-their-brain-at-a-time-81426439",
+      "dominio": "smithsonianmag.com",
+      "trecho": "The researchers call the dolphins’ trick for staying alert unihemispheric sleep, or just shutting half of the brain down at a time. They think this technique evolved to allow dolphins to breathe at the surface of water, even when snoozing. [...] Jacqueline Moen Dolphins sleep with only half of their brains at a time, bestowing them with the uncanny ability to stay constantly alert for at least 15 days in a row. Even in this seemingly sleep-deprived condition, the aquatic mammals can perform with near-perfect accuracy when using echolocation to identify targets and monitor their environment, according to new research from the journal PLoS One. [...] Smithsonian Magazine white logo Search Shop Newsletters Renew Give a Gift Subscribe Membership Subscribe to Smithsonian magazine and get a FREE tote. Dolphins Sleep With Only Half Their Brain at a Time Dolphins sleep with only half of their br"
+    },
+    {
+      "n": 5,
+      "titulo": "Unihemispheric Sleep: An Enigma for Current Models of Sleep-Wake Regulation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4763353",
+      "dominio": "pmc.ncbi.nlm.nih.gov",
+      "trecho": "Unihemispheric Sleep: An Enigma for Current Models of Sleep-Wake Regulation Roda Rani Konadhode, Dheeraj Pelluru, Priyattam J. Shiromani Sleep · 2016-03-01 · 39(3):491-494 · DOI: 10.5665/sleep.5508 · PMID: 26856898 · PMCID: PMC4763353"
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Golfinhos dormem com os olhos abertos?",
+    "gancho_tela": "Golfinhos dormem de olho aberto?",
+    "assunto_visual": "a dolphin",
+    "gancho_imagem_prompt": "A close-up of a dolphin swimming in clear blue ocean water with one eye clearly open and alert.",
+    "cenas": [
+      {
+        "fala": "Os golfinhos dormem com apenas metade do cérebro de cada vez.",
+        "tela": "Metade do cérebro dorme",
+        "imagem_prompt": "A dolphin swimming underwater with a glowing graphic effect over half of its head representing brain activity."
+      },
+      {
+        "fala": "Eles mantêm um olho aberto para monitorar predadores.",
+        "tela": "Um olho aberto",
+        "imagem_prompt": "A close-up of a dolphin's head showing one open eye watching the surrounding water."
+      },
+      {
+        "fala": "Eles também continuam nadando enquanto dormem.",
+        "tela": "Continuam nadando",
+        "imagem_prompt": "A dolphin smoothly gliding forward through the ocean waves while resting."
+      }
+    ],
+    "fechamento_fala": "E você, sabia dessa?",
+    "titulo": "Como os golfinhos dormem?",
+    "descricao": "Descubra como os golfinhos conseguem dormir com apenas metade do cérebro e um olho aberto.",
+    "hashtags": [
+      "golfinhos",
+      "animais",
+      "curiosidades",
+      "biologia"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra como os golfinhos conseguem dormir com apenas metade do cérebro e um olho aberto.\n\nFontes:\n• dolphincommunicationproject.org — https://www.dolphincommunicationproject.org/blog-and-field-reports-305\n• pmc.ncbi.nlm.nih.gov — https://pmc.ncbi.nlm.nih.gov/articles/PMC11646071\n• us.whales.org — https://us.whales.org/whales-dolphins/how-do-dolphins-sleep\n• smithsonianmag.com — https://www.smithsonianmag.com/smart-news/dolphins-sleep-with-only-half-their-brain-at-a-time-81426439\n• pmc.ncbi.nlm.nih.gov — https://pmc.ncbi.nlm.nih.gov/articles/PMC4763353\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#golfinhos #animais #curiosidades #biologia"
+  },
+  "duracao_estimada": 16,
+  "alertas": [
+    "duração estimada de 16 s, fora da faixa de 20 a 60 s",
+    "detalhe sem fonte: também"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-16T10:41:27.040Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 49,
+  "mensagens": [
+    49
+  ]
+}
