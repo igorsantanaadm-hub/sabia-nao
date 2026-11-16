@@ -1,7 +1,7 @@
 {
   "id": "S261116-2",
   "criada_em": "2026-11-16T10:41:27.040Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "O sono dos golfinhos",
   "categoria": "animais",
   "nota": 9,
@@ -138,10 +138,15 @@
     {
       "ts": "2026-11-16T10:41:27.040Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-16T17:54:49.713Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 49,
   "mensagens": [
     49
-  ]
+  ],
+  "aprovada_em": "2026-11-16T17:54:49.713Z"
 }
