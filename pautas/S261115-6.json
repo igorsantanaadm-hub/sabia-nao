@@ -1,7 +1,7 @@
 {
   "id": "S261115-6",
   "criada_em": "2026-11-15T15:25:37.111Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A origem do salto alto",
   "categoria": "história",
   "nota": 9.3,
@@ -100,10 +100,15 @@
     {
       "ts": "2026-11-15T15:25:37.111Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-16T01:59:18.560Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 41,
   "mensagens": [
     41
-  ]
+  ],
+  "aprovada_em": "2026-11-16T01:59:18.560Z"
 }

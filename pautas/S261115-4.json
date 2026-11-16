@@ -1,7 +1,7 @@
 {
   "id": "S261115-4",
   "criada_em": "2026-11-15T15:25:37.111Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "Chuvas de diamantes em Júpiter e Saturno",
   "categoria": "espaço",
   "nota": 9.7,
@@ -130,10 +130,15 @@
     {
       "ts": "2026-11-15T15:25:37.111Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-16T01:59:23.086Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 39,
   "mensagens": [
     39
-  ]
+  ],
+  "aprovada_em": "2026-11-16T01:59:23.086Z"
 }

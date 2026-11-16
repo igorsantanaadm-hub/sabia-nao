@@ -1,7 +1,7 @@
 {
   "id": "S261115-5",
   "criada_em": "2026-11-15T15:25:37.111Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "Árvores e comunicação subterrânea",
   "categoria": "ciência do cotidiano",
   "nota": 9.3,
@@ -131,10 +131,15 @@
     {
       "ts": "2026-11-15T15:25:37.111Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-16T01:59:20.910Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 40,
   "mensagens": [
     40
-  ]
+  ],
+  "aprovada_em": "2026-11-16T01:59:20.910Z"
 }
