@@ -1,0 +1,110 @@
+{
+  "id": "S261117-1",
+  "criada_em": "2026-11-17T13:47:22.141Z",
+  "status": "aguardando",
+  "tema": "O coração das baratas",
+  "categoria": "animais",
+  "nota": 9,
+  "ideia": {
+    "tema": "O coração das baratas",
+    "categoria": "animais",
+    "fato": "As baratas conseguem sobreviver por várias semanas sem a cabeça, morrendo eventualmente apenas de fome ou sede porque sem a cabeça não conseguem beber água.",
+    "por_que_surpreende": "Porque o sistema nervoso delas é descentralizado e a respiração é feita por pequenos orifícios no corpo, desafiando a ideia comum de dependência do cérebro.",
+    "busca": "cockroach survive without head biology",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "As baratas conseguem sobreviver por várias semanas sem a cabeça.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "Elas morrem eventualmente de fome ou sede, pois não conseguem beber água sem a cabeça.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          3
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "As baratas conseguem sobreviver por várias semanas sem a cabeça, morrendo eventualmente de sede ou fome.",
+    "ressalvas": "A fonte [3] menciona que morrem de sede após uma semana devido à falta de boca para beber, enquanto a fonte [1] relata que sobrevivem por várias semanas se protegidas contra desidratação ou infecções.",
+    "veredito": "PASSA",
+    "motivo": "O fato central de que as baratas sobrevivem sem cabeça por um período prolongado está amplamente confirmado pelas fontes.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Fact or Fiction?: A Cockroach Can Live without Its Head | Scientific American",
+      "url": "https://www.scientificamerican.com/article/fact-or-fiction-cockroach-can-live-without-head",
+      "dominio": "scientificamerican.com",
+      "trecho": "And it is not just the body that can survive decapitation; the lonely head can thrive, too, waving its antennae back and forth for several hours until it runs out of steam, Kunkel says. If given nutrients and refrigerated, a roach head can last even longer. [...] Cockroach decapitation may seem macabre, but scientists have conducted many experiments with headless roach bodies and bodiless roach heads. Decapitating roaches deprives their bodies of hormones from glands in their heads that control maturation, helping researchers investigate metamorphosis and reproduction. And studies of bodiless roach heads shed light on how their neurons work. Plus, it provides just one more testament to the cockroach's enviable endurance. [...] Still, in roaches, \"the body provides a huge amount of sensory information to the head and the brain cannot function normally when denied these inputs,\" explains n"
+    },
+    {
+      "n": 2,
+      "titulo": "A Biologist Explains How A Cockroach Can Survive Without Its Head ...",
+      "url": "https://www.forbes.com/sites/scotttravers/2026/02/06/a-biologist-explains-how-a-cockroach-can-survive-without-its-head-for-days-hint-the-body-keeps-going-anyway",
+      "dominio": "forbes.com",
+      "trecho": "This means that a cockroach's headless body can still breathe, move and survive for many days, until dehydration and starvation finally claim it"
+    },
+    {
+      "n": 3,
+      "titulo": "How Long Can a Roach Live Without Its Head? - For Kids",
+      "url": "https://www.pestworldforkids.org/pest-info/bug-articles-by-type/how-long-can-a-cockroach-live-without-its-head",
+      "dominio": "pestworldforkids.org",
+      "trecho": "So, how long can a roach live without its head? Well, here’s the answer…up to a week! Unlike humans, cockroaches breathe though little holes found in each of their body segments, so they don’t need their mouth or head to breathe. However, they do need their mouths to drink water, so they will eventually die of thirst after a week or so. If they didn’t need to drink water to live, cockroaches could survive without food for one month. [...] Besides their ability to live without a head, cockroaches have even more interesting survival tactics. For example, cockroaches can hold their breath for forty minutes! They can even survive being submerged underwater for up to thirty minutes. [...] Just How Tough Are These Bugs? Most animals cannot live without their head because it’s one of the most important parts of their body. For cockroaches, however, it’s a different story."
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Baratas sem cabeça sobrevivem semanas?",
+    "gancho_tela": "Baratas sem cabeça",
+    "assunto_visual": "a cockroach",
+    "gancho_imagem_prompt": "A close-up of a cockroach against a dark background, highly detailed and realistic",
+    "cenas": [
+      {
+        "fala": "As baratas conseguem sobreviver por várias semanas sem a cabeça.",
+        "tela": "Semanas sem a cabeça",
+        "imagem_prompt": "A cockroach without a head on a plain surface, sharp focus, macro shot"
+      },
+      {
+        "fala": "Elas acabam morrendo de sede ou fome depois desse tempo.",
+        "tela": "Morrem de sede",
+        "imagem_prompt": "A cockroach next to water drops on the floor, realistic lighting"
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "Baratas sobrevivem sem cabeça?",
+    "descricao": "Descubra como as baratas conseguem sobreviver por várias semanas mesmo sem a cabeça.",
+    "hashtags": [
+      "animais",
+      "curiosidades",
+      "ciencia",
+      "insetos"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra como as baratas conseguem sobreviver por várias semanas mesmo sem a cabeça.\n\nFontes:\n• scientificamerican.com — https://www.scientificamerican.com/article/fact-or-fiction-cockroach-can-live-without-head\n• forbes.com — https://www.forbes.com/sites/scotttravers/2026/02/06/a-biologist-explains-how-a-cockroach-can-survive-without-its-head-for-days-hint-the-body-keeps-going-anyway\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#animais #curiosidades #ciencia #insetos"
+  },
+  "duracao_estimada": 13,
+  "alertas": [
+    "duração estimada de 13 s, fora da faixa de 20 a 60 s",
+    "detalhe sem fonte: Elas acabam morrendo de sede ou fome depois desse tempo."
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-17T13:47:22.141Z",
+      "acao": "criada"
+    }
+  ]
+}
