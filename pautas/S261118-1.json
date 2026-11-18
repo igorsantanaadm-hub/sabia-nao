@@ -1,0 +1,116 @@
+{
+  "id": "S261118-1",
+  "criada_em": "2026-11-18T10:03:55.151Z",
+  "status": "aguardando",
+  "tema": "O sono das lontras marinhas",
+  "categoria": "animais",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "O sono das lontras marinhas",
+    "categoria": "animais",
+    "fato": "As lontras marinhas dão as mãos enquanto dormem para evitar que sejam separadas pelas correntes de água e acabem à deriva.",
+    "por_que_surpreende": "Mostra um comportamento social e de sobrevivência extremamente fofo e curioso na natureza.",
+    "busca": "sea otters holding hands while sleeping behavior",
+    "nota_surpresa": 9,
+    "nota_visual": 10,
+    "nota_checavel": 9,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "As lontras marinhas dão as mãos enquanto dormem para evitar que sejam separadas pelas correntes de água e acabem à deriva.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "As lontras marinhas seguram as patas umas das outras ou dormem próximas para evitar a deriva causada pelas correntes e manterem-se juntas em grupos chamados 'rafts', embora cientistas apontem que segurar as patas ativamente seja um fenômeno relativamente raro na natureza.",
+    "ressalvas": "O comportamento de dar as mãos (segurar as patas) é considerado por cientistas como um fenômeno relativamente raro na natureza, ocorrendo mais comumente o uso de algas marinhas para se prenderem ou o contato físico regular em grupos chamados 'rafts'.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente confirmado pelas fontes, que corroboram o comportamento das lontras de segurarem as patas ou se manterem juntas para evitar a deriva.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Sea Otters Hold Hands While Sleeping To Avoid Drifting Apart",
+      "url": "https://mymodernmet.com/sea-otters-hold-hands",
+      "dominio": "mymodernmet.com",
+      "trecho": "Holding hands is just one of the many ways sea otters stay close to their group, which is known as a raft. These rafts can feature hundreds of individual otters, with some maybe grabbing a foot or holding onto a belly, or simply swimming to stay up close. This method of linking up keeps them safe from predators and conserves energy—which would otherwise be burned by trying to stay warm, as they can eat up to 25% of their weight every day to maintain their temperature. Rafts are also usually [...] Sticking together and standing their (watery) ground is key for sea otters. These creatures spend most of their time in the water—from hunting and eating to giving birth. When not holding onto each other, they also rely on tying up their babies with seaweed or entangling themselves on kelp forests. This also allows them to keep cozy since, as opposed to other sea animals, they don’t have a layer"
+    },
+    {
+      "n": 2,
+      "titulo": "Sea Otters Hold Hands While Sleeping - Animal Facts",
+      "url": "https://animalfacts.com/sea-otters-hold-hands-while-sleeping",
+      "dominio": "animalfacts.com",
+      "trecho": "When sea otters sleep, water currents may sweep them in any number of directions. By holding onto each other’s paws, they form what’s called a “raft,” which may contain as little as two or as many as several dozen otters. This keeps the group together, lessening the risk of drifting apart while they snooze. And the bigger the raft, the more imposing the group of otters appears, thus making predators less likely to strike than if they were to come upon just a single otter or two. Advertisement [...] As heartwarming as it is to imagine sea otters in love, their hand-holding isn’t a sign of affection. It’s actually a vital mechanism they rely on while they sleep, and the reason they do it is twofold: It helps prevent sea otters from losing track of each other, and it deters potential predators. [...] Skip to content Animal Facts Sign Up Your email has been confirmed, welcome to Animal Facts"
+    },
+    {
+      "n": 3,
+      "titulo": "Sea Otters Hold Hands While Sleeping and They Even Cuddle | Discover Magazine",
+      "url": "https://www.discovermagazine.com/sea-otters-hold-hands-while-sleeping-and-they-even-cuddle-46115",
+      "dominio": "discovermagazine.com",
+      "trecho": "However, otters are known to cuddle while sleeping, or at least to sleep close to each other, to prevent themselves from drifting apart in the open ocean. These distinctive social patterns — and the ways in which they impact kelp forests in sea otters’ natural range — are a key part of what makes them so important to ecosystems in the northern Pacific. Sea Otters Sleep in Large Groups Called 'Rafts' A sea otter raft off the coast of California. (Credit: Neil Aronson/Shutterstock) [...] Newsletter Sign up for our email newsletter for the latest science news Sign Up You may have seen it on social media, or even at an aquarium — sea otters cuddling and even holding hands (or rather, paws) while sleeping. [...] Neil Aronson/Shutterstock In the wild, sea otters typically travel and sleep in large groups known as ‘rafts’. Rafts are typically segregated by gender, and otters stay connected to o"
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Lontras marinhas dão as mãos?",
+    "gancho_tela": "Lontras dão as mãos!",
+    "assunto_visual": "sea otters",
+    "gancho_imagem_prompt": "Two cute sea otters floating in the water holding hands",
+    "cenas": [
+      {
+        "fala": "As lontras marinhas dão as mãos enquanto dormem na água.",
+        "tela": "Dormem de mãos dadas",
+        "imagem_prompt": "Sea otters floating on their backs holding paws together in the ocean"
+      },
+      {
+        "fala": "Elas fazem isso para evitar que sejam separadas pelas correntes de água e acabem à deriva.",
+        "tela": "Evitam a deriva",
+        "imagem_prompt": "Sea otters staying close together in the water to avoid water currents"
+      },
+      {
+        "fala": "Cientistas apontam que segurar as patas ativamente é um fenômeno relativamente raro na natureza.",
+        "tela": "Fenômeno raro",
+        "imagem_prompt": "Scientists observing sea otters floating in groups called rafts"
+      },
+      {
+        "fala": "Elas também costumam usar algas marinhas para se prenderem ou manterem contato físico em grupos chamados de rafts.",
+        "tela": "Grupos chamados rafts",
+        "imagem_prompt": "Sea otters tangled in giant kelp seaweed resting together in the ocean"
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "Por que as lontras marinhas dão as mãos?",
+    "descricao": "Descubra por que as lontras marinhas dão as mãos enquanto dormem e como elas evitam a deriva nas correntes.",
+    "hashtags": [
+      "lontras",
+      "animais",
+      "curiosidades",
+      "natureza"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra por que as lontras marinhas dão as mãos enquanto dormem e como elas evitam a deriva nas correntes.\n\nFontes:\n• mymodernmet.com — https://mymodernmet.com/sea-otters-hold-hands\n• animalfacts.com — https://animalfacts.com/sea-otters-hold-hands-while-sleeping\n• discovermagazine.com — https://www.discovermagazine.com/sea-otters-hold-hands-while-sleeping-and-they-even-cuddle-46115\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#lontras #animais #curiosidades #natureza"
+  },
+  "duracao_estimada": 28,
+  "alertas": [
+    "detalhe sem fonte: Cientistas apontam que segurar as patas ativamente é um fenômeno relativamente raro na natureza.",
+    "detalhe sem fonte: Elas também costumam usar algas marinhas para se prenderem ou manterem contato físico em grupos chamados de rafts."
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-18T10:03:55.151Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 60,
+  "mensagens": [
+    60
+  ]
+}

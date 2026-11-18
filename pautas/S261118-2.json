@@ -1,0 +1,125 @@
+{
+  "id": "S261118-2",
+  "criada_em": "2026-11-18T10:03:55.151Z",
+  "status": "aguardando",
+  "tema": "A origem da borracha de apagar",
+  "categoria": "objetos do dia a dia",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "A origem da borracha de apagar",
+    "categoria": "objetos do dia a dia",
+    "fato": "Antes da invenção da borracha de apagar em 1770, as pessoas usavam miolo de pão fresco para apagar marcas de lápis no papel.",
+    "por_que_surpreende": "Parece desperdício ou invenção moderna de internet, mas era o método oficial usado por escritores e cientistas.",
+    "busca": "bread used to erase pencil marks history",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Antes da invenção da borracha de apagar em 1770, as pessoas usavam miolo de pão para apagar marcas de lápis no papel.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "O pão fresco era preferido em relação ao pão dormido por causa de suas qualidades absorventes.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          1
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Antes da invenção da borracha de apagar em 1770, as pessoas usavam miolo de pão para apagar marcas de lápis no papel.",
+    "ressalvas": "A fonte [1] menciona especificamente que o pão fresco era o preferido em relação ao dormido, enquanto a fonte [3] menciona o uso de pão macio especificamente no Japão, além do contexto geral ocidental nas fontes [1] e [2].",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente confirmado pelas fontes apresentadas, que atestam o uso de pão para apagar marcas de lápis antes de 1770.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Before Erasers, People Used Bread to Rub Out Pencil Marks – historyandmystery.org",
+      "url": "https://historyandmystery.org/interesting-history/before-erasers-people-used-bread-to-rub-out-pencil-marks",
+      "dominio": "historyandmystery.org",
+      "trecho": "[]( Key Takeaways Bread served as the primary eraser for removing pencil marks before the 1770s. Fresh bread was preferred over stale due to its superior absorbent qualities for erasing. The starch content in bread made it effective at lifting graphite marks from paper. Fine wheat loaves were favored by upper-class writers for erasing purposes. The Age of Edible Erasers erasers made for eating [...] []( Year Material Characteristics --- Pre-1770 Bread Absorbent qualities 1770 Rubber Cleaner, efficient 1858 Rubber Widely accepted 1860s Rubber Integrated in pencils Modern Vinyl/Plastic Improved durability [...] Absorbent qualities, particularly starch content Ability to lift graphite marks efficiently Softness that didn't damage paper Readily available in most households For over 150 years, students and scribes relied on bread to correct their writing. You'd knead the bread to the right te"
+    },
+    {
+      "n": 2,
+      "titulo": "Was Bread Once Used To Erase Pencil Marks?",
+      "url": "https://www.snopes.com/fact-check/bread-erase-pencil-marks",
+      "dominio": "snopes.com",
+      "trecho": "People initially used bread to erase pencil marks until 1770, when Edward Nairne accidentally picked up a piece of rubber instead of bread"
+    },
+    {
+      "n": 3,
+      "titulo": "History of Eraser – Facts, Types and Invention",
+      "url": "https://www.historyofpencils.com/writing-instruments-history/history-of-eraser",
+      "dominio": "historyofpencils.com",
+      "trecho": "People tried to correct mistakes they made while writing even before the eraser was invented. To erase marks from the paper, they used tablets of rubber or wax. They used rough stone bits like sandstone or pumice to remove ink from parchment or papyrus. In Japan, they used soft bread. It was not until 1770 that we discovered a natural plant rubber could be used as an eraser. That year, an English engineer, Edward Nairne, picked up a piece of rubber instead of breadcrumbs and discovered that [...] Invention and History of Eraser – Facts and Types An eraser is an object used to remove pencil markings. It is known as an “eraser” in the United States and Canada and as “rubber” in the UK, India, Ireland, South Africa, Australia, and New Zealand. Erasers are made in different shapes, sizes, and colors and from various materials. Cheaper ones are made of synthetic soy-based gum or synthetic rub"
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Apagavam lápis com pão?",
+    "gancho_tela": "Apagavam lápis com pão?",
+    "assunto_visual": "a piece of bread",
+    "gancho_imagem_prompt": "A close up of a piece of bread next to a pencil on paper",
+    "cenas": [
+      {
+        "fala": "Antes de mil setecentos e setenta, a borracha de apagar ainda não existia.",
+        "tela": "Antes de 1770",
+        "imagem_prompt": "An old paper with pencil marks and a piece of bread"
+      },
+      {
+        "fala": "Para apagar marcas de lápis no papel, as pessoas usavam miolo de pão.",
+        "tela": "Miolo de pão",
+        "imagem_prompt": "A soft piece of bread being used to erase pencil marks on paper"
+      },
+      {
+        "fala": "O pão fresco era o preferido em relação ao pão dormido.",
+        "tela": "Pão fresco",
+        "imagem_prompt": "A fresh soft loaf of bread on a wooden table"
+      },
+      {
+        "fala": "Esse pão macio também foi usado no Japão para a mesma finalidade.",
+        "tela": "Usado no Japão",
+        "imagem_prompt": "A soft piece of bread on a desk with a traditional Japanese brush and paper"
+      }
+    ],
+    "fechamento_fala": "E você, sabia dessa?",
+    "titulo": "Como apagavam lápis antes da borracha?",
+    "descricao": "Descubra o que as pessoas usavam para apagar marcas de lápis antes da invenção da borracha.",
+    "hashtags": [
+      "curiosidades",
+      "historia",
+      "fatos",
+      "sabianao"
+    ],
+    "produto": "um pão",
+    "descricao_final": "Descubra o que as pessoas usavam para apagar marcas de lápis antes da invenção da borracha.\n\nFontes:\n• historyandmystery.org — https://historyandmystery.org/interesting-history/before-erasers-people-used-bread-to-rub-out-pencil-marks\n• snopes.com — https://www.snopes.com/fact-check/bread-erase-pencil-marks\n• historyofpencils.com — https://www.historyofpencils.com/writing-instruments-history/history-of-eraser\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#curiosidades #historia #fatos #sabianao"
+  },
+  "duracao_estimada": 24,
+  "alertas": [
+    "detalhe sem fonte: O pão fresco era o preferido em relação ao pão dormido.",
+    "detalhe sem fonte: Esse pão macio também foi usado no Japão para a mesma finalidade."
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-18T10:03:55.151Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 61,
+  "mensagens": [
+    61
+  ]
+}
