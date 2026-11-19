@@ -1,0 +1,141 @@
+{
+  "id": "S261119-1",
+  "criada_em": "2026-11-19T10:08:31.175Z",
+  "status": "aguardando",
+  "tema": "A fruta que não é baga",
+  "categoria": "comida",
+  "nota": 9,
+  "ideia": {
+    "tema": "A fruta que não é baga",
+    "categoria": "comida",
+    "fato": "Do ponto de vista botânico, o morango não é considerado uma fruta verdadeira nem uma baga, mas sim um receptáculo floral, enquanto a banana e a melancia são botaneamente bagas.",
+    "por_que_surpreende": "Quebra completamente o senso comum de o que chamamos de fruta e baga no dia a dia.",
+    "busca": "botanical classification of strawberry and banana berry",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Do ponto de vista botânico, o morango não é considerado uma fruta verdadeira nem uma baga, mas sim um receptáculo floral (fruto acessório/agregado).",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3
+        ],
+        "independentes": 2,
+        "primaria": true
+      },
+      {
+        "texto": "A banana é considerada uma baga do ponto de vista botânico.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "independentes": 4,
+        "primaria": true
+      },
+      {
+        "texto": "A melancia é considerada uma baga do ponto de vista botânico (especificamente do tipo pepo).",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          4
+        ],
+        "independentes": 2,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "Do ponto de vista botânico, o morango não é considerado uma verdadeira baga, sendo classificado como um fruto acessório e agregado, enquanto a banana e a melancia são botaneamente bagas.",
+    "ressalvas": "A palavra 'fruta verdadeira' no senso comum pode gerar confusão, mas botanicamente o morango é classificado como fruto acessório/agregado.",
+    "veredito": "PASSA",
+    "motivo": "Todas as afirmações principais do fato proposto sobre o morango, a banana e a melancia encontram respaldo direto e inequívoco nas fontes botânicas fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Is a banana a berry, and what about strawberries? | Live Science",
+      "url": "https://www.livescience.com/57477-why-are-bananas-considered-berries.html",
+      "dominio": "livescience.com",
+      "trecho": "Each drupe contains a seed; that's why wild raspberries and blackberries are so crunchy, according to Jernstedt. Because these types of fruit consist of so many drupes, they're called aggregate fruit, Jernstedt said. A strawberry is also an aggregate fruit, but instead of having multiple drupes, it has multiple achenes, the little yellow ovals on the fruit's surface, which each contain a seed. a tree of bananas [...] Despite its name, the strawberry isn't a true berry. Neither is the raspberry or the blackberry. But the banana is a berry, scientifically speaking, as are eggplants, grapes and oranges. So what's the deal? Why are berries so very hard to define? [...] In order to be considered a berry, a fruit must develop from a flower that has one ovary. (Image credit: udaix via Shutterstock) The same layered structure appears in other berries, including the banana and watermelon, althoug"
+    },
+    {
+      "n": 2,
+      "titulo": "What makes a berry a berry? | Napa Master Gardener Column",
+      "url": "https://ucanr.edu/blog/napa-master-gardener-column/article/what-makes-berry-berry",
+      "dominio": "ucanr.edu",
+      "trecho": "How do these criteria apply to strawberries, raspberries and all the other fruits we consider part of the berry kingdom? Raspberries, blackberries, and strawberries are not from a single ovary, so they don't fit the botanical definition of a berry. Their flowers have more than one ovary. Raspberries and blackberries are made up of multiple drupes, each drupe developing from an ovary and containing a seed. A strawberry is also an aggregate, but in its case the individual parts are called achenes [...] Which fruits, then, are berries? Of the familiar fruits that have “berry” in their names, blueberries, cranberries, huckleberries, and gooseberries are berries in the botanical sense. Bananas, tomatoes, kiwis, and eggplants are also botanically berries. Now, when I blend a berry smoothie, I know that the only true berry I'm adding is the banana, not the raspberries. Berries or no berries if "
+    },
+    {
+      "n": 3,
+      "titulo": "Bananas are Berries. Raspberries are Not. | Office for Science and Society - McGill University",
+      "url": "https://www.mcgill.ca/oss/article/did-you-know/bananas-are-berries-raspberries-are-not",
+      "dominio": "mcgill.ca",
+      "trecho": "is not derived from the ovary, but some other part of the developing plant. This is where the “not-a-berry\" strawberry falls. [...] Did You Know? Add to calendar Facebook LinkedIn Tweet Widget It turns out berry is actually a botanical term), not a common English one. Blackberries, mulberries, and raspberries are not berries at all, but bananas, pumpkins, avocados and cucumbers are. So what makes a berry? [...] Well, a berry Botanical berries) has seeds and pulp (properly called “pericarp”) that develop from the ovary of a flower. The pericarp of all fruit is actually subdivided into 3 layers. The exocarp is the skin of the fruit, and in berries it’s often eaten (like in grapes) but not always (like in bananas). The mesocarp is the part of the fruit we usually eat, like the white yummy part of an apple, or the bulk of a plum, though in citrus fruits the mesocarp is actually the white, so"
+    },
+    {
+      "n": 4,
+      "titulo": "Berry | Definition, Fruit, Types, & Examples | Britannica",
+      "url": "https://www.britannica.com/science/berry-plant-reproductive-body",
+      "dominio": "britannica.com",
+      "trecho": "Any small fleshy fruit is popularly called a berry, especially if it is edible. Raspberries, blackberries, and strawberries, for example, are not true berries but are aggregate fruits—fruits that consist of a number of smaller fruits. Cranberries and blueberries, however, are true botanical berries. watermelon watermelonRipening watermelon (Citrullus lanatus). The fruit is a type of berry known as a pepo. [...] berry, in botany, a simple fleshy fruit that usually has many seeds, such as the banana, grape, melon, orange, and tomato. As a simple fruit, a berry is derived from a single ovary of an individual flower. The middle and inner layers of the fruit wall often are not distinct from each other. Together with drupes (e.g., cherry, mango, and olive) and pomes (e.g., apple, pear, and loquat), berries are one of the main types of fleshy fruits. [...] There are two specific types of berrie"
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "O morango não é baga!",
+    "gancho_tela": "Morango não é baga?",
+    "assunto_visual": "a fresh red strawberry",
+    "gancho_imagem_prompt": "A fresh red strawberry on a clean white background, close up shot, vibrant colors",
+    "cenas": [
+      {
+        "fala": "Do ponto de vista botânico, o morango não é uma baga e nem uma fruta verdadeira.",
+        "tela": "Não é baga",
+        "imagem_prompt": "A fresh red strawberry cut in half showing the inside details on a wooden table"
+      },
+      {
+        "fala": "Ele é classificado como um receptáculo floral, sendo um fruto acessório e agregado.",
+        "tela": "Receptáculo floral",
+        "imagem_prompt": "A close up of a fresh red strawberry showing the tiny seeds on its surface"
+      },
+      {
+        "fala": "Por outro lado, a banana é considerada uma baga pela botânica.",
+        "tela": "Banana é baga",
+        "imagem_prompt": "A yellow banana peeled on a plain background"
+      },
+      {
+        "fala": "E a melancia também é classificada botanicamente como uma baga.",
+        "tela": "Melancia é baga",
+        "imagem_prompt": "A juicy watermelon slice with black seeds on a white plate"
+      }
+    ],
+    "fechamento_fala": "E você, sabia disso?",
+    "titulo": "O morango não é uma baga!",
+    "descricao": "Descubra por que botanicamente o morango não é uma baga, enquanto a banana e a melancia são.",
+    "hashtags": [
+      "curiosidades",
+      "ciencia",
+      "frutas",
+      "fatos"
+    ],
+    "produto": "livro de botanica",
+    "descricao_final": "Descubra por que botanicamente o morango não é uma baga, enquanto a banana e a melancia são.\n\nFontes:\n• livescience.com — https://www.livescience.com/57477-why-are-bananas-considered-berries.html\n• ucanr.edu — https://ucanr.edu/blog/napa-master-gardener-column/article/what-makes-berry-berry\n• mcgill.ca — https://www.mcgill.ca/oss/article/did-you-know/bananas-are-berries-raspberries-are-not\n• britannica.com — https://www.britannica.com/science/berry-plant-reproductive-body\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#curiosidades #ciencia #frutas #fatos"
+  },
+  "duracao_estimada": 25,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-19T10:08:31.175Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 66,
+  "mensagens": [
+    66
+  ]
+}

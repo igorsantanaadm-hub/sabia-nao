@@ -1,0 +1,145 @@
+{
+  "id": "S261119-2",
+  "criada_em": "2026-11-19T10:08:31.175Z",
+  "status": "aguardando",
+  "tema": "A força da mordida dos crocodilos",
+  "categoria": "animais",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "A força da mordida dos crocodilos",
+    "categoria": "animais",
+    "fato": "Um crocodilo-de-água-salgada tem uma força de mordida de mais de 16.000 newtons, uma das maiores pressões exercidas por um animal na Terra.",
+    "por_que_surpreende": "Ilustra o poder destrutivo impressionante da mandíbula desses réptil pré-históricos.",
+    "busca": "saltwater crocodile bite force newtons",
+    "nota_surpresa": 8,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Um crocodilo-de-água-salgada tem uma força de mordida de mais de 16.000 newtons",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Essa é uma das maiores pressões exercidas por um animal na Terra",
+        "status": "DIVERGENTE",
+        "fontes": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "independentes": 4,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Um crocodilo-de-água-salgada possui a maior força de mordida já medida em laboratório para um animal vivo, atingindo 16.414 newtons (cerca de 3.689 libras-força).",
+    "ressalvas": "A literatura científica diferencia força de mordida (medida em newtons ou libras-força) de pressão (medida em PSI ou megapascals). O valor de 16.414 N refere-se a força, e confundir essa unidade com PSI é um erro comum apontado em análises do estudo original.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a força de mordida superior a 16.000 newtons em um crocodilo-de-água-salgada está plenamente confirmado pelas fontes científicas e registros oficiais citados.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "A saltwater crocodile has the most powerful bite ever recorded in a living animal, strong enough to crush bone and hold prey with terrifying force — yet the muscles that open the same jaws are so weak a person can hold them shut with their hands",
+      "url": "https://spacedaily.com/a-saltwater-crocodile-has-the-most-powerful-bite-ever-recorded-in-a-living-animal-strong-enough-to-crush-bone-and-hold-prey-with-terrifying-force-yet-the-muscles-that-open-the-same-jaws-are",
+      "dominio": "spacedaily.com",
+      "trecho": "The top figure came from a saltwater crocodile: 16,414 newtons, or roughly 3,700 pounds of force. Guinness World Records recognises it as the hardest laboratory-measured bite from any living animal. The specimen was 4.59 metres long, and it knocked off the previous record holder, a 3.9-metre American alligator measured at 13,300 newtons. Some comparisons help. A bite into a steak, per the same report, lands around 890 newtons. Hyenas, lions and tigers manage somewhere near 4,450. [...] How handlers use the imbalance So how do you get a health check done on something that bites at 16,000 newtons? Field biology has quietly built its handling protocols around the imbalance, and nobody has needed to invent a gadget for keeping a crocodilian’s mouth closed, because tape and rope do that job for a fraction of the cost. Holding one open is the hard problem. [...] In the Wildlife Society Bulleti"
+    },
+    {
+      "n": 2,
+      "titulo": "Crocodile’s Superbite Stuns Scientists—It Can Snap Bone Like a Toothpick",
+      "url": "https://indiandefencereview.com/crocodiles-superbite-stuns-scientists",
+      "dominio": "indiandefencereview.com",
+      "trecho": "In the controlled tests described by Erickson et al., the highest value ever measured was that of a saltwater crocodile, whose molariform bite reached a staggering 16,414 Newtons (3,689 pounds of force). These tests were carried out using sandwich transducers placed in precise jaw positions, mimicking natural feeding behavior. The crocodile’s bite power eclipsed that of all other crocodilians tested, including the American alligator and the Orinoco crocodile, and dwarfed measurements taken from [...] The saltwater crocodile has officially claimed the title of the animal with the strongest bite measured in the animal kingdom, with a force that tops out at 16,414 Newtons. This number, recorded during a 2012 scientific study, places the reptile far ahead of other living predators when it comes to raw jaw power. The Saltwater Crocodile © Shutterstock Share on X Send through Whatsapp Copy the"
+    },
+    {
+      "n": 3,
+      "titulo": "Crocodile Bite Force: The Real 3,689-Pound Number",
+      "url": "https://blogspherehq.com/crocodile-bite-force",
+      "dominio": "blogspherehq.com",
+      "trecho": "Saltwater crocodile on a riverbank with jaws wide open, showing the teeth and jaw muscles behind crocodile bite force The strongest crocodile bite force ever measured is 16,414 newtons — about 3,689 pounds of force — recorded from a saltwater crocodile by Gregory Erickson’s team in 2012. That figure is force, not PSI. Bite force scales with body mass, so larger wild crocodiles are estimated, never measured, to bite harder still. [...] The number comes from Gregory M. Erickson and colleagues, published in PLOS ONE on 14 March 2012. A saltwater crocodile, Crocodylus porosus, a bit down on a transducer at 16,414 N — 3,689 pounds of force. It is still the highest bite force ever directly measured in a living animal. No published study since has beaten it, so treat any “new record” headline as a claim to check against that 2012 paper. [...] Depends entirely on which record you mean. Force and"
+    },
+    {
+      "n": 4,
+      "titulo": "World Records Held by Animals - Business Insider",
+      "url": "https://www.businessinsider.com/world-records-held-by-animals-2020-4",
+      "dominio": "businessinsider.com",
+      "trecho": "According to National Geographic, the saltwater crocodile has 3,700 pounds per square inch, or 16,460 newtons, of bite force. In comparison, humans have a bite force of 890 newtons, with 150 to 200 pounds per square inch. In the study, the bite force of 23 crocodile species were examined by getting them to bite a metal sandwich on a pole. [...] Though they vary in size, shape, and species, the animals on this list all have one thing in common: They're all world record holders. From a squid with eyes the size of soccer balls to a crocodile with the world's most powerful bite, creatures across the world continue to defy expectations with their natural traits or incredible skills. Here are 21 mind-boggling world records held by animals across the world."
+    },
+    {
+      "n": 5,
+      "titulo": "World Records Held by Animals - Business Insider",
+      "url": "https://www.businessinsider.com/world-records-held-by-animals-2020-4?op=1",
+      "dominio": "businessinsider.com",
+      "trecho": "According to National Geographic, the saltwater crocodile has 3,700 pounds per square inch, or 16,460 newtons, of bite force. In comparison, humans have a bite force of 890 newtons, with 150 to 200 pounds per square inch. In the study, the bite force of 23 crocodile species were examined by getting them to bite a metal sandwich on a pole. [...] Though they vary in size, shape, and species, the animals on this list all have one thing in common: They're all world record holders. From a squid with eyes the size of soccer balls to a crocodile with the world's most powerful bite, creatures across the world continue to defy expectations with their natural traits or incredible skills. Here are 21 mind-boggling world records held by animals across the world."
+    },
+    {
+      "n": 6,
+      "titulo": "T. Rex Had Stiff Jaws That Bit Down With More Than 7 Tons of Pressure - Business Insider",
+      "url": "https://www.businessinsider.com/t-rex-stiff-jaws-bite-force-crush-car-2019-9?r=US&IR=T",
+      "dominio": "businessinsider.com",
+      "trecho": "\"The highest forces we estimated in T. rex were just shy of 64,000 Newtons, which is about 6.5 metric tons (7.1 tons) of force,\" Ian Cost, the lead author of the new study, told Business Insider. Modern-day saltwater crocodiles, which hold the chomping record for any living animal, clamp down with a force of 16,460 newtons — only about 25% as strong as a T. rex's bite. [...] Paleontologists first hypothesized that T. rex might also have benefitted from mobile joints, moving its skull bones around to help bite with full force. But Cost said that thinking didn't align with what scientists observed in modern-day predators like crocodiles and hyenas, which leverage the greatest bite forces of any animals alive today. Crocs' skulls are very rigid, with little to no cranial kinesis. [...] He added that funneling the T rex's 7.1 tons of bite force \"through a tooth or two at impact results in in"
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "A mordida mais forte do mundo!",
+    "gancho_tela": "Mordida mais forte!",
+    "assunto_visual": "a saltwater crocodile",
+    "gancho_imagem_prompt": "A close up of a large saltwater crocodile with its massive jaws wide open, showing sharp teeth",
+    "cenas": [
+      {
+        "fala": "Um crocodilo-de-água-salgada possui a maior força de mordida já medida em laboratório para um animal vivo.",
+        "tela": "Maior força medida em laboratório",
+        "imagem_prompt": "A saltwater crocodile resting near a riverbank in a swampy environment"
+      },
+      {
+        "fala": "Essa mordida impressionante atinge dezesseis mil quatrocentos e quatorze newtons.",
+        "tela": "16.414 newtons",
+        "imagem_prompt": "A powerful saltwater crocodile biting down with immense force on a wooden log in the water"
+      },
+      {
+        "fala": "Isso equivale a cerca de três mil seiscentos e oitenta e nove libras-força.",
+        "tela": "3.689 libras-força",
+        "imagem_prompt": "A large saltwater crocodile showing its muscular body and powerful jaws"
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "A mordida mais forte de um animal vivo!",
+    "descricao": "Descubra o animal vivo que possui a maior força de mordida já medida em laboratório, alcançando mais de dezesseis mil newtons.",
+    "hashtags": [
+      "animais",
+      "curiosidades",
+      "natureza",
+      "selvagem"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra o animal vivo que possui a maior força de mordida já medida em laboratório, alcançando mais de dezesseis mil newtons.\n\nFontes:\n• spacedaily.com — https://spacedaily.com/a-saltwater-crocodile-has-the-most-powerful-bite-ever-recorded-in-a-living-animal-strong-enough-to-crush-bone-and-hold-prey-with-terrifying-force-yet-the-muscles-that-open-the-same-jaws-are\n• indiandefencereview.com — https://indiandefencereview.com/crocodiles-superbite-stuns-scientists\n• blogspherehq.com — https://blogspherehq.com/crocodile-bite-force\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#animais #curiosidades #natureza #selvagem"
+  },
+  "duracao_estimada": 21,
+  "alertas": [
+    "detalhe sem fonte: já medida em laboratório para um animal vivo",
+    "detalhe sem fonte: dezesseis mil quatrocentos e quatorze newtons",
+    "detalhe sem fonte: Isso equivale a cerca de três mil seiscentos e oitenta e nove libras-força"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-19T10:08:31.175Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 67,
+  "mensagens": [
+    67
+  ]
+}
