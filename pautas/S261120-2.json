@@ -1,7 +1,7 @@
 {
   "id": "S261120-2",
   "criada_em": "2026-11-20T10:03:44.485Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A digestão do estômago",
   "categoria": "corpo humano",
   "nota": 8.3,
@@ -132,6 +132,10 @@
     {
       "ts": "2026-11-20T15:00:25.335Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-20T15:10:40.542Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 76,
@@ -157,6 +161,7 @@
     "problemas": [
       "curto demais: 15.6 s"
     ],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-20T15:10:40.542Z"
   }
 }
