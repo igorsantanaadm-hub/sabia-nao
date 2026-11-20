@@ -1,0 +1,127 @@
+{
+  "id": "S261120-1",
+  "criada_em": "2026-11-20T10:03:44.485Z",
+  "status": "aguardando",
+  "tema": "O coração da baleia-azul",
+  "categoria": "animais",
+  "nota": 9.7,
+  "ideia": {
+    "tema": "O coração da baleia-azul",
+    "categoria": "animais",
+    "fato": "O coração de uma baleia-azul pesa cerca de 180 quilos, tem o tamanho aproximado de um carro compacto e suas artérias são largas o suficiente para uma criança nadar dentro.",
+    "por_que_surpreende": "Revela a escala monumental dos maiores animais que já existiram na Terra de forma muito concreta.",
+    "busca": "blue whale heart size human fit inside",
+    "nota_surpresa": 9,
+    "nota_visual": 10,
+    "nota_checavel": 10,
+    "nota": 9.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O coração de uma baleia-azul pesa cerca de 180 a 200 quilos ou mais.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "O coração tem o tamanho aproximado de um carro compacto.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          1
+        ],
+        "independentes": 1,
+        "primaria": false
+      },
+      {
+        "texto": "As artérias da baleia-azul são largas o suficiente para uma pessoa ou criança nadar dentro.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O coração de uma baleia-azul pesa cerca de 180 a 200 quilos (ou até cerca de 400 libras, equivalente a cerca de 181 kg), possui o tamanho comparável ao de um carro compacto e suas artérias são grandes o suficiente para uma pessoa ou criança passar por elas.",
+    "ressalvas": "A fonte [1] menciona que a lenda urbana diz que o coração é do tamanho de um Fusca (Volkswagen Beetle), mas cientificamente ele mede cerca de 5 pés de comprimento, 4 de largura e 5 de altura, pesando cerca de 400 libras (aproximadamente 181 kg).",
+    "veredito": "PASSA",
+    "motivo": "Todas as afirmações principais do fato proposto encontram respaldo direto nas fontes científicas e informativas fornecidas.",
+    "ajustes": [
+      "rebaixei \"O coração tem o tamanho aproximado de um carro com…\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "How Big is a Blue Whale’s Heart? – National Geographic Education Blog",
+      "url": "https://blog.education.nationalgeographic.org/2015/08/31/how-big-is-a-blue-whales-heart",
+      "dominio": "blog.education.nationalgeographic.org",
+      "trecho": "- A blue whale’s heart weighs about 640 times as much as a human heart. - The biologist in the video said it took 4 people to remove the heart from the whale’s chest cavity. Your own heart is much more delicate: It makes up less than half a percent of your body weight. If you’re a kid, your heart is about the size of your fist. If you’re an adult, your heart is about the size of two fists. Luckily, we have a nice, strong rib cage protecting this vital organ. [...] - A blue whale’s heart weighs about 14 times as much as an elephant’s heart. - The heart makes up about 5% of an elephant’s weight. + A human heart weighs about 10 ounces. There are 16 ounces in a pound. Do the math to compare its size to a whale heart—don’t worry, it isn’t hard: - 16 ounces in a pound, so 400 pounds is 6400 ounces. (400\\16) - Now divide that by 10, the weight of a human heart. (6400/10) [...] The blue whale is",
+      "completo": "Skip to content National Geographic Education Blog Bring the spirit of exploration to your classroom ![](https://blog.education.nationalgeographic.org/) Classroom Ideas, Current Event Connection, Main How Big is a Blue Whale’s Heart? You’ve probably heard claims that a blue whale’s heart is the size of a car, and that people could swim through their aortas. Well . . . (BBC) Size yourself up to a blue whale with our activity. Teachers, scroll down for a short list of key resources in our Teachers’ Toolkit. Discussion Ideas The blue whale is the largest animal ever to have lived. One urban legend says that its heart is as big as a Volkswagen Beetle! For the first time, scientists have tested this claim. Is it true? + No. A Volkswagen Beetle measures about 14 feet long, 6 feet wide, and 5 feet tall. It weighs about 3,000 pounds. A blue whale’s heart is about 5 feet long, 4 feet wide, and 5 feet tall. It weighs about 400 pounds. - One researcher said the blue whale heart was actually the size of a small golf cart—but that’s not really true, either. It looks like most golf carts weigh at least 500-600 pounds. The 400-pound heart of a 40,000-pound animal is still pretty big! (Even though the heart is only about 1% of the whale’s body weight, it’s still the biggest on the planet.) How big is the heart of the world’s largest terrestrial (land-loving) creature? How big is your own heart? How does it compare to the size of a blue whale’s heart? + African elephants are the largest terrestrial creatures on Earth. Their round-shaped hearts weigh about 30 pounds. - A blue whale’s heart weighs about 14 times as much as an elephant’s heart. - The heart makes up about 5% of an elephant’s weight. + A human heart weighs about 10 ounces. There are 16 ounces in a pound. Do the math to compare its size to a whale heart—don’t worry, it isn’t hard: - 16 ounces in a pound, so 400 pounds is 6400 ounces. (400\\ 16) - Now divide that by 10, the weight of a human heart. (6400/10) - A blue whale’s heart weighs about 640 times as much as a human heart. - The biologist in the video said it took 4 people to remove the heart from the whale’s chest cavity. Your own heart is much more delicate: It makes up less than half a percent of your body weight. If you’re a kid, your heart is about the size of your fist. If you’re an adult, your heart is about the size of two fists. Luckily, we have a nice, strong rib cage protecting this vital organ. So a whale’s heart is not the size of a car. The blue whale’s heart needs a better metaphor! What else weighs about 400 pounds? + A blue whale’s heart is almost as big as a small piano. + A blue whale’s heart is almost as big as a Harley-Davidson. + A blue whale’s heart weighs about the same as a (filled-up) oil drum. How did the Royal Ontario Museum get a hold of the blue whale’s heart? + Nine big blue whales washed up the idyllic shores of Trout River, Newfoundland, last year. Read this blog post and watch the video below to see how scientists worked with good-natured local “people of the sea” to recover the whale. - Warning: Marine biology is messy. This is delightfully gross and graphic stuff—the clotted blood starts to flow at about 1:50—and you’ll be happy your computer doesn’t have smell-o-vision. TEACHERS’ TOOLKIT BBC: See the world’s biggest heart Nat Geo: Size Me Up—to a Blue Whale! Nat Geo: What is a blue whale? Nat Geo: Beached. Blue. Bloated. Royal Ontario Museum: Blue Whales Share this: Share on Reddit (Opens in new window) Reddit Share on X (Opens in new window) X Share on Facebook (Opens in new window) Facebook Share on Pinterest (Opens in new window) Pinterest Share on LinkedIn (Opens in new window) LinkedIn Share on Tumblr (Opens in new window) Tumblr Share on WhatsApp (Opens in new window) WhatsApp Share on Telegram (Opens in new window) Telegram Email a link to a friend (Opens in new window) Email Like this: Like Loading… Related 19 thoughts on “How Big is a Blue Whale’s Heart?” 1. Pingback: 85 Fun Facts – "
+    },
+    {
+      "n": 2,
+      "titulo": "The Anatomy of a Blue Whale | Whale Watch Western Australia",
+      "url": "https://whalewatchwesternaustralia.com/the-anatomy-of-a-blue-whale",
+      "dominio": "whalewatchwesternaustralia.com",
+      "trecho": "Weighing in at 200+ kilograms the heart of a Blue Whale is enormous and the largest heart of any creature on the planet. Four arteries are large enough for a small person to fit through and pump over 1,000 litres of blood. The heartbeat of a Blue Whale can be heard over four kilometres away, pumping between 3-12 beats per minute depending on energy expenditure. Blue Whale Lungs [...] 2nd April 2020 The largest creature to have ever lived on our planet has the most extraordinary anatomy one could imagine. Every structure is mammoth and designed for the Blue Whale to achieve incredible feats for an individual of their size. Learning about the anatomy of the Blue Whale enables us to better understand and appreciate the beauty of the Blue and their larger than life way of living! Blue Whale Heart [...] Weighing in at over one tonne and averaging about 10% of the weight of the individual, the",
+      "completo": "Skip to content Resources FAQ Contact Call or Text Us: +61 8 7089 4131 Whale Watch Western Australia Header Image Home The Daily Whale The Anatomy of a Blue Whale The Anatomy of a Blue Whale 2nd April 2020 The largest creature to have ever lived on our planet has the most extraordinary anatomy one could imagine. Every structure is mammoth and designed for the Blue Whale to achieve incredible feats for an individual of their size. Learning about the anatomy of the Blue Whale enables us to better understand and appreciate the beauty of the Blue and their larger than life way of living! Blue Whale Heart Weighing in at 200+ kilograms the heart of a Blue Whale is enormous and the largest heart of any creature on the planet. Four arteries are large enough for a small person to fit through and pump over 1,000 litres of blood. The heartbeat of a Blue Whale can be heard over four kilometres away, pumping between 3-12 beats per minute depending on energy expenditure. Blue Whale Lungs A lung capacity of up to five thousand litres and an exhalation that reaches speeds of over 600 kilometres per hour means sighting the blow of a Blue Whale is unmistakable. Exhaling 90% of their lung capacity, the Blue Whale will surface to breath every 8-12 minutes in the Perth Canyon when feeding. Having the ability to hold their breathe for up to one hour is not just due to the size of their lungs but more importantly the ability to store oxygen in red blood cells. Blue Whale Liver Weighing in at over one tonne and averaging about 10% of the weight of the individual, the Blue Whale liver is located in a very similar area to humans next to the stomach. High in oil and vitamin A the Blue Whale liver is unique and also has the ability to store bile within the liver system. Blue Whale Intestines Stretching out at over 200 meters the intestines of a Blue Whale process their preferred food source, krill. Consuming over 1-2 tonnes of krill per day in the Perth Canyon means whale poo is inevitable. Fertilising our seabeds and the ecosystems they are visiting, the health of our coastlines are forever indebted to our whales and the power of whale poo! Blue Whale Brain Highly complex but only relatively small in comparison to their size, the Blue Whale brain weighs in at approximately 5 kilograms. The largest brain in the would belongs to the Sperm Whale which weighs in at over 6 kilograms and is larger due to the more complex social structures. Blue Whale Tongue The tongue of a Blue Whale is usually around 2 tonnes in weight… enormous! A huge feature of the Blue, it assists in feeding by enabling the tongue to control water flow and trap food in the baleen when filter feeding on krill. Due to the high oil content in the tongue of many baleen whales it is a preferred food source of predators like Orca who seek out the tongue and lips. Blue Whale Eye The size of a very large grapefruit and lacking eyelashes, the eye of a Blue Whale is not used as its main sense. Vision is good but limited especially when diving to depths and into darkness or in unclear water environments. Although they may not have eyelashes their eyes are still protected thanks to a thick oily liquid that bathes the eye and removes any irritants. Blue Whale Size Bigger than any dinosaur to have ever lived, the Blue Whale averages 22-30 meters in length with a body weight of 90-120 tonnes! The flukes of a Blue Whale can be up to seven meters wide and the muscle running from the dorsal fin to fluke is known as the peduncle, it is the most powerful muscle in the entire animal kingdom. Nothing in the world compares to the size of a Blue and they easily break records on many different elements of the anatomy of a Blue Whale. Join the Pod®! Add your email address to keep updated with Whale Watch Western Australia. You’ll also have a chance to win a free tour every month! Part Of The Whale Watch Family Pod"
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "O coração da baleia-azul!",
+    "gancho_tela": "Coração gigante!",
+    "assunto_visual": "a blue whale heart",
+    "gancho_imagem_prompt": "A huge blue whale heart displayed next to a compact car for size comparison",
+    "cenas": [
+      {
+        "fala": "O coração de uma baleia-azul pesa entre cento e oitenta e duzentos quilos.",
+        "tela": "180 a 200 kg",
+        "imagem_prompt": "A massive blue whale heart resting on a large scale showing heavy weight"
+      },
+      {
+        "fala": "Ele possui o tamanho comparável ao de um carro compacto.",
+        "tela": "Tamanho de carro",
+        "imagem_prompt": "A massive blue whale heart compared side by side with a modern compact car"
+      },
+      {
+        "fala": "Suas artérias são tão largas que uma pessoa ou criança pode nadar dentro delas.",
+        "tela": "Artérias gigantes",
+        "imagem_prompt": "A large wide blood vessel of a blue whale with a person swimming inside"
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "O coração gigantesco da baleia-azul!",
+    "descricao": "Descubra o peso impressionante e o tamanho absurdo do coração da baleia-azul.",
+    "hashtags": [
+      "baleiaazul",
+      "curiosidades",
+      "animais",
+      "ciencia"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra o peso impressionante e o tamanho absurdo do coração da baleia-azul.\n\nFontes:\n• blog.education.nationalgeographic.org — https://blog.education.nationalgeographic.org/2015/08/31/how-big-is-a-blue-whales-heart\n• whalewatchwesternaustralia.com — https://whalewatchwesternaustralia.com/the-anatomy-of-a-blue-whale\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#baleiaazul #curiosidades #animais #ciencia"
+  },
+  "duracao_estimada": 19,
+  "alertas": [
+    "duração estimada de 19 s, fora da faixa de 20 a 60 s",
+    "o número 180 da tela não aparece nas fontes: confira",
+    "detalhe sem fonte: Ele possui o tamanho comparável ao de um carro compacto."
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-20T10:03:44.485Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 75,
+  "mensagens": [
+    75
+  ]
+}

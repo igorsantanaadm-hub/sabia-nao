@@ -1,0 +1,133 @@
+{
+  "id": "S261120-2",
+  "criada_em": "2026-11-20T10:03:44.485Z",
+  "status": "aguardando",
+  "tema": "A digestão do estômago",
+  "categoria": "corpo humano",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "A digestão do estômago",
+    "categoria": "corpo humano",
+    "fato": "O revestimento do estômago humano se renova a cada três a quatro dias para evitar que o próprio ácido gástrico o digira.",
+    "por_que_surpreende": "Mostra como o corpo humano precisa se autodestruir e se reconstruir constantemente para realizar funções básicas.",
+    "busca": "stomach lining replaces itself every few days",
+    "nota_surpresa": 8,
+    "nota_visual": 8,
+    "nota_checavel": 9,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O revestimento do estômago humano se renova a cada três a quatro dias.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "A renovação ocorre para evitar que o próprio ácido gástrico digira o estômago.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O revestimento do estômago humano se renova a cada três a quatro dias, o que ajuda a protegê-lo contra a ação do ácido gástrico.",
+    "ressalvas": "A fonte [5] e [3] falam especificamente do epitélio intestinal (intestino) se renovando a cada 3 a 4 dias ou 5 a 7 dias, mas as fontes [1] e [2] tratam explicitamente do estômago (stomach lining) a cada 3 a 4 dias.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre o revestimento do estômago se renovar a cada 3 a 4 dias para evitar a autodigestão por ácido gástrico está explicitamente confirmado pelas fontes [1] e [2].",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Interesting fact about stomach lining! - General - MedBound Hub",
+      "url": "https://www.medboundhub.com/t/interesting-fact-about-stomach-lining/1865",
+      "dominio": "medboundhub.com",
+      "trecho": "Interesting fact about stomach lining! Your stomach gets a new lining every few days: To prevent it from digesting itself, your stomach regenerates its lining every 3 to 4 days. Indeed true. The stomach lining regenerates itself approximately every 3-4 days. This rapid turnover helps protect the stomach from the acidic digestive enzymes it produces. This process involves the shedding and replacement of epithelial cells lining the stomach mucosa. [...] Refer to picture below for lining of stomach. 1000089789 10000897891080×666 131 KB 1000089789 The stomach lining is incredibly resilient! Did you know that it’s replaced every few days? The stomach lining regenerates itself constantly to protect against the harsh acidic environment needed for digestion. This process helps prevent damage and maintains the integrity of the stomach lining. Pretty cool, right? Stomach has layers of protection:-",
+      "completo": "Interesting fact about stomach lining! Your stomach gets a new lining every few days: To prevent it from digesting itself, your stomach regenerates its lining every 3 to 4 days. Indeed true. The stomach lining regenerates itself approximately every 3-4 days. This rapid turnover helps protect the stomach from the acidic digestive enzymes it produces. This process involves the shedding and replacement of epithelial cells lining the stomach mucosa. Refer to picture below for lining of stomach. ![1000089789 10000897891080×666 131 KB](https://canada1.discourse-cdn.com/flex033/uploads/medbound/original/1X/324e14e59f085dab7ea2e075fc0395a03c5f2505.jpeg \"1000089789\") 1000089789 The stomach lining is incredibly resilient! Did you know that it’s replaced every few days? The stomach lining regenerates itself constantly to protect against the harsh acidic environment needed for digestion. This process helps prevent damage and maintains the integrity of the stomach lining. Pretty cool, right? Stomach has layers of protection:- Mucosal Barrier, Mucus layer, tight junction and rapid cell turnover :- This mucus forms a physical barrier, and its bicarbonate ions neutralize acid and This mucus forms a physical barrier, and its bicarbonate ions neutralize acid. It also has regenerating stem cells that can help regenerate stomach epithelial lining. Well that’s true, I did hear it from my anatomy professor regarding this. She also showed us a video which makes us understand more effectively. I find it fascinating that our stomach protects itself by renewing its lining every few days. It’s like the body’s own defense mechanism quietly working behind the scenes to keep digestion safe and smooth. Yes, that’s true. To prevent self-digestion by the hydrochloric acid and stomach enzymes, it is lined by a mucosal layer which acts as a protective barrier. This barrier gets eroded due to the said enzymes and is regenerated from time to time. If this regeneration of the mucosal lining fails, it can lead to gastritis, peptic ulcers or even perforation in severe cases. A 2025 study published in Nature revealed that normal stomach glands accumulate approximately 28 mutations annually. In individuals with stomach cancer, the mutation rate is more than double, particularly in metaplastic glands. Notably, some patients’ stomach cells exhibited chromosomal abnormalities, such as trisomy, acquired early in life (ages 12–25), suggesting early exposure to mutagens like infectious pathogens. Related topics Topic Replies Views Activity --- --- --- --- --- The Stomach’s Secret Shield: How It Protects Itself from Digestion General explore 17 175 August 22, 2025 PPeptic Ulcer Disease: When Stomach Defense Fails Pharmacy 5 52 April 18, 2026 PPeptic Ulcer Disease: When Stomach Defense Fails Pharmacy 0 13 April 8, 2026 LIVER : DIGESTIVE GLAND General 5 106 November 12, 2025 🤔 Ever wondered Why Does Your Stomach Make Grumbling Sounds? General explore , general , sciencefacts 8 77 January 11, 2026 Powered by Discourse, best viewed with JavaScript enabled"
+    },
+    {
+      "n": 2,
+      "titulo": "Medical Trivia: The Amazing Regenerating Body - UHSA School of Medicine",
+      "url": "https://www.uhsa.ag/medical-trivia-the-amazing-regenerating-body",
+      "dominio": "uhsa.ag",
+      "trecho": "What about your stomach with all of that exposure to gastric acid? Well, you will be pleased to know that every 3-4 days the entire lining of the stomach is replaced. Frankly, if it didn’t do this, it would digest itself from all of the gastric acid it produces to begin the process of digestion of the foods we eat, as well as protect us from outside invaders like bacteria. In fact, stomach acid (hydrochloric acid) is so strong that it can dissolve metal and cement. No wonder gastric ulcers hurt [...] Your skin completely renews itself every 35 days. With exposure to the sun, chemicals, and other toxins in our environment, this is an important process since an in-tact epidermis is the first line of defense in the immune system. When this natural process of replacing skin cells happens too quickly, this is called psoriasis, which is generally thought to be an immune disease. Stomach Lining",
+      "completo": "Skip to content Apply Now Request Information ![](https://www.uhsa.ag) ![](https://www.uhsa.ag) apply now Request Information blogs Medical Trivia: The Amazing Regenerating Body October 27, 2020 Constantly Generating New Cells The human body has amazing restorative properties in response to injury, or just the constant turning over of cells through the process of apoptosis. While we cannot grow a new arm if one is cut off in an accident, or a new pancreas if we destroy our beta cells by consuming too much sugar and becoming diabetic, we are essentially replacing ourselves all the time. Shiny New Liver Cells For example, your liver turns over to all new cells every six weeks. This is a good thing, since the liver is essentially a giant filter for the body. The liver filters blood coming from the digestive tract, detoxifies chemicals (such as alcohol), and metabolizes drugs (illegal and legal). It also secretes bile to help in digestion, and makes proteins used for blood clotting. With so many jobs, the liver needs new cells frequently. The many jobs of the liver can lead to overuse and disease. For example, consuming too much alcohol over a long period of time can cause the liver to become scarred (cirrhosis) and no longer able to breakdown the alcohol into a safe form that can be excreted in the urine. Sparkling Brand New Skin Cells Your skin completely renews itself every 35 days. With exposure to the sun, chemicals, and other toxins in our environment, this is an important process since an in-tact epidermis is the first line of defense in the immune system. When this natural process of replacing skin cells happens too quickly, this is called psoriasis, which is generally thought to be an immune disease. Stomach Lining Makeover What about your stomach with all of that exposure to gastric acid? Well, you will be pleased to know that every 3-4 days the entire lining of the stomach is replaced. Frankly, if it didn’t do this, it would digest itself from all of the gastric acid it produces to begin the process of digestion of the foods we eat, as well as protect us from outside invaders like bacteria. In fact, stomach acid (hydrochloric acid) is so strong that it can dissolve metal and cement. No wonder gastric ulcers hurt so much! A Normal Process You’ve probably notices that those areas of the body that are most metabolically active are the areas where cells are dying and being replaced at the fastest pace. This is because metabolically active cells wear out the quickest, reaching the end of their working life sooner than less active cells, and thus need to be replaced more often. In fact, some scientists estimate that the entire body is replaced every seven years because of the constant turnover of cells. Too bad I can’t replace it with a skinnier version of me. Keep in mind that because cells are dying and being replaced all the time, it’s not like you are constantly getting a brand-new kidney or liver. Rather, the cells themselves are being replaced a few at a time. When Cells Don’t Die I mentioned apoptosis earlier. Apoptosis is programmed cell death. Like I said, when cells get old, they need to retire and die. It’s part of the normal process of making sure that the body is composed of healthy, new cells. However, sometimes the process of apoptosis doesn’t work, and cells no longer die according to programming. These are not normal cells, and this is what we call cancer. When cells are exposed to chemicals, radiation, or even genetic factors, their pre-programmed cell death mechanism may be turned off. These cells continue to divide, and make new cells, which in turn make more cells. As these cells continue to pile on top of each other, a tumor forms. The tumor is simply an outgrowth of too many cells in one area. Microscopically we call this pleomorophism, or many cells. Fascinated by How the Human Body Works? If you are, then you should be a physician. Physicians not only understand how the body should work, but they unde"
+    },
+    {
+      "n": 3,
+      "titulo": "Understanding how the intestine replaces and repairs itself | Harvard Stem Cell Institute (HSCI)",
+      "url": "https://www.hsci.harvard.edu/news/understanding-how-intestine-replaces-and-repairs-itself",
+      "dominio": "hsci.harvard.edu",
+      "trecho": "Harvard University Harvard Stem Cell Institute (HSCI) Harvard Stem Cell Institute (HSCI) Harvard Stem Cell Institute (HSCI) Harvard Stem Cell Institute (HSCI) Understanding how the intestine replaces and repairs itself The inner lining of the gut consists of a single cell layer of intestinal epithelium that forms millions of crypts and villi. Stem cells (shown in green) reside at the bottom of the crypts and replicate daily, generating new cells to maintain the tissue. [...] Researchers at Harvard Stem Cell Institute, the Dana-Farber Cancer Institute, and Harvard Medical School have identified a previously unknown mechanism that plays an important role in the regeneration of the inner intestinal lining. Their findings provide new insights on how this tissue, which undergoes change on a daily basis, maintains itself. [...] The inner lining of the gut consists of a single cell layer of int",
+      "completo": "![Harvard University](https://www.harvard.edu/) ![Harvard Stem Cell Institute (HSCI) Harvard Stem Cell Institute (HSCI)](/) ![Harvard Stem Cell Institute (HSCI) Harvard Stem Cell Institute (HSCI)](/) Understanding how the intestine replaces and repairs itself The inner lining of the gut consists of a single cell layer of intestinal epithelium that forms millions of crypts and villi. Stem cells (shown in green) reside at the bottom of the crypts and replicate daily, generating new cells to maintain the tissue. The inner lining of the gut consists of a single cell layer of intestinal epithelium that form millions of crypts and villi. Stem cells – shown in green – reside at the bottom of the crypts and replicate daily, generating new cells to maintain the tissue. (Image courtesy of Unmesh Jadhav/HMS, DFCI) Harvard researchers find mature cells revert back to stem cells to boost tissue regeneration and repair in mouse intestines. By Javier Barbuzano Researchers at Harvard Stem Cell Institute, the Dana-Farber Cancer Institute, and Harvard Medical School have identified a previously unknown mechanism that plays an important role in the regeneration of the inner intestinal lining. Their findings provide new insights on how this tissue, which undergoes change on a daily basis, maintains itself. The intestine is the most highly regenerative organ in the human body, regenerating its lining, called the epithelium, every five to seven days. Continual cell renewal allows the epithelium to withstand the constant wear and tear it suffers while breaking down food, absorbing nutrients, and eliminating waste. In a Cell Stem Cell30166-2? returnURL=http://linkinghub.elsevier.com/retrieve/pii/S1934590917301662?showall=true) study, the researchers found that mature cells, instead of other stem cells, were responsible for replenishing the stem cell population in the intestinal crypts — cavities at the bottom of hair-like structures in the intestine — of mice. “This is a very basic discovery that allows us to deeply understand how a tissue is organized,” said Ramesh Shivdasani, MD, PhD, Principal Faculty at the Harvard Stem Cell Institute, Professor of Medicine at the Dana-Farber Cancer Institute and at Harvard Medical School, and senior author of the study. Over the last ten years, scientists have thought that the extent to which the intestinal epithelium could regenerate relied on the presence of a second population of stem cells that remained dormant until needed. Instead, when working stem cells are depleted some types of mature cells can transform themselves into stem cells after undergoing a process called dedifferentiation, according to the new study. “This process is possible because all the cells in our body have the same genetic code,” said Shivdasani, “but what makes each cell different is the parts of that genetic code that are actually active.” For dedifferentiation to take place, a cell needs to rearrange the way its DNA is folded into chromatin within the nucleus. This would change which genes are active, something that is generally considered unlikely to happen. However, after depleting the original stem cell population in mouse intestinal crypts, Shivdasani and his colleagues analyzed molecular markers and chromatin signatures unique to each cell type in order to determine which types of cells were present and in what quantities. The researchers found that two different types of cell populations changed as new stem cells appeared, indicating that these cells were dedifferentiating and becoming stem cells. All evidence suggests that the same mechanism likely occurs in humans. “The intestine appears to have enormous plasticity,” said Shivdasani, “and in thousands of intestinal crypts we could watch the chromatin unfolding.” This research sheds light on basic processes that occur deep in our tissues, allowing our bodies to deal with injury, and it may provide a foundation for identifying therapeutic targets in the future. Though, Shivda"
+    },
+    {
+      "n": 4,
+      "titulo": "The Rockefeller University » How the intestine replaces and repairs itself",
+      "url": "https://www.rockefeller.edu/news/32474-how-the-intestine-replaces-and-repairs-itself-2",
+      "dominio": "rockefeller.edu",
+      "trecho": "To act as a robust barrier against pathogens while also absorbing needed nutrients, the lining of the intestines must regenerate on a daily basis to remain equal to the task. The intestine’s resident stem cells are responsible for meeting this need for constant repair and replenishment, but each stem cell faces decisions that depend on the overall conditions of the intestine and the needs of the moment. Bad decisions and poor coordination could result in intestinal diseases or cancer. [...] The intestinal stem cells reside in so-called crypts, found at the base of densely packed indentations in the intestinal lining. The stem cells may renew and stay in the crypt, or differentiate into specialized cells, which then migrate out of the crypt to replenish the gut lining. “To understand how stem cells balance self-renewal with differentiation, we needed a more complete picture of crypt niche",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Regenerative Intestinal Stem Cells Induced by Acute and Chronic Injury: The Saving Grace of the Epithelium?",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7688923",
+      "dominio": "pmc.ncbi.nlm.nih.gov",
+      "trecho": "The intestinal epithelium is replenished every 3–4 days through an orderly process that maintains important secretory and absorptive functions while preserving a continuous mucosal barrier. Intestinal epithelial cells (IECs) derive from a stable population of intestinal stem cells (ISCs) that reside in the basal crypts. When intestinal injury reaches the crypts and damages IECs, a mechanism to replace them is needed. Recent research has highlighted the existence of distinct populations of acute [...] FIGURE 1 · Structure of the intestinal epithelium. The intestinal epithelium is replenished every 3–4 days by rapidly dividing Lgr5+ intestinal stem cells (ISCs) in the crypt base that differentiate as they move up the crypt villus axis, until they eventually slough into the lumen. Situated between the small intestinal ISCs are Paneth cells, which are important for providing signaling molecu",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Seu estômago se renova!",
+    "gancho_tela": "Estômago se renova!",
+    "assunto_visual": "a human stomach",
+    "gancho_imagem_prompt": "An anatomical illustration of a human stomach glowing softly on a dark background",
+    "cenas": [
+      {
+        "fala": "O revestimento do estômago humano se renova a cada três a quatro dias.",
+        "tela": "A cada 3 a 4 dias",
+        "imagem_prompt": "A close-up view of the inner lining of a human stomach showing healthy tissue regeneration"
+      },
+      {
+        "fala": "Essa rápida renovação acontece para evitar que o próprio ácido gástrico digira o estômago.",
+        "tela": "Proteção contra o ácido",
+        "imagem_prompt": "A transparent glass container representing a human stomach filled with glowing acidic liquid and protected by a thick inner layer"
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "Como seu estômago se protege do ácido",
+    "descricao": "Descubra como o revestimento do estômago humano se renova rapidamente para evitar ser digerido pelo próprio ácido gástrico.",
+    "hashtags": [
+      "corpo",
+      "curiosidades",
+      "saude",
+      "biologia"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra como o revestimento do estômago humano se renova rapidamente para evitar ser digerido pelo próprio ácido gástrico.\n\nFontes:\n• medboundhub.com — https://www.medboundhub.com/t/interesting-fact-about-stomach-lining/1865\n• uhsa.ag — https://www.uhsa.ag/medical-trivia-the-amazing-regenerating-body\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#corpo #curiosidades #saude #biologia"
+  },
+  "duracao_estimada": 15,
+  "alertas": [
+    "duração estimada de 15 s, fora da faixa de 20 a 60 s"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-20T10:03:44.485Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 76,
+  "mensagens": [
+    76
+  ]
+}
