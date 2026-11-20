@@ -68,10 +68,10 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node robo/aviso.js "salvar no repositório (cliques)" "O robô trabalhou, mas não conseguiu gravar o resultado no GitHub (git push). Abra a aba Actions e veja o passo 'Salvar'."
 
-      # Só depois de salvar: confirmar apaga os cliques da fila da Cloudflare. Se algo acima falhou,
+      # Só depois de salvar: confirmar apaga os cliques já lidos (do Telegram ou da fila da Cloudflare). Se algo acima falhou,
       # eles voltam na próxima rodada (e um post que já saiu é reconhecido pela legenda, sem publicar de novo).
-      - name: Confirmar os cliques na recepção
-        if: success()
+      - name: Confirmar os cliques (Telegram ou recepção)
+        if: always() && steps.salvar.outcome == 'success'
         env:
           SABIA_WORKER_SECRET: ${{ secrets.SABIA_WORKER_SECRET }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
