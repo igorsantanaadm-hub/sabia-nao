@@ -406,4 +406,30 @@ t('cliques: botão do lote marca todas as pautas daquele lote', () => {
   assert.ok(k.aplicarAcao(pautaTeste(), 'lt', '10h00').aviso.includes('não está num lote'));
 });
 
+// ================================================================== fila de produção (correção de 20/11)
+t('produção: fila pega aprovadas sem vídeo e pedidos de refazer; nada se perde', () => {
+  const pr = require('./producao');
+  const ap = Object.assign(pautaTeste(), { id: 'S261115-4', status: 'aprovada', aprovada_em: '2026-11-16T01:59:00Z' });
+  const ag = Object.assign(pautaTeste(), { id: 'S261119-1', status: 'aguardando' });
+  const ok = Object.assign(pautaTeste(), { id: 'S261115-3', status: 'com_video', video: { produzido_em: '2026-11-15T15:02:00Z' } });
+  const refazer = Object.assign(pautaTeste(), { id: 'S261116-1', status: 'com_video', aprovada_em: '2026-11-16T10:00:00Z',
+    video: { produzido_em: '2026-11-16T12:00:00Z' }, producao_pedida: '2026-11-16T13:00:00Z' });
+  const desc = Object.assign(pautaTeste(), { id: 'S261116-2', status: 'descartada', producao_pedida: '2026-11-16T13:00:00Z' });
+  assert.deepStrictEqual(pr.filaDeProducao([refazer, ag, ok, ap, desc]).map(p => p.id), ['S261115-4', 'S261116-1']);
+  // clicar em aprovar e em refazer grava o pedido na própria pauta
+  const p1 = pautaTeste(); k.aplicarAcao(p1, 'ap', '09h00', '2026-11-20T12:00:00Z');
+  assert.ok(pr.precisaVideo(p1));
+  const p2 = Object.assign(pautaTeste(), { status: 'com_video', video: { produzido_em: '2026-11-20T10:00:00Z' } });
+  assert.ok(!pr.precisaVideo(p2));
+  k.aplicarAcao(p2, 'vr', '09h00', '2026-11-20T12:00:00Z');
+  assert.ok(pr.precisaVideo(p2), 'refazer deveria pôr a pauta de volta na fila');
+});
+
+t('resumo diário: avisa quando uma pauta aprovada ficou sem vídeo', () => {
+  const travada = Object.assign(pautaTeste(), { id: 'S261115-4', status: 'aprovada', aprovada_em: '2026-11-18T10:00:00Z' });
+  assert.ok(rt.resumo([travada], cfg, new Date('2026-11-18T23:00:00Z')).includes('S261115-4'));
+  const recente = Object.assign(pautaTeste(), { id: 'S261118-1', status: 'aprovada', aprovada_em: '2026-11-18T22:00:00Z' });
+  assert.ok(!rt.resumo([recente], cfg, new Date('2026-11-18T23:00:00Z')).includes('sem vídeo'));
+});
+
 console.log('\n' + n + ' testes passaram.');

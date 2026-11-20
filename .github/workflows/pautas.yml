@@ -19,13 +19,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - name: Baixar o código
+      - name: Baixar o código (sempre a versão mais nova, com os últimos cliques salvos)
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - name: Preparar o Node
         uses: actions/setup-node@v4
         with:
           node-version: '22'
+          cache: npm                # guarda as dependências entre execuções (economiza minutos)
 
       - name: Instalar dependências
         run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
@@ -43,9 +46,17 @@ jobs:
         run: node robo/pautas.js
 
       - name: Salvar pautas e memória
+        id: salvar
         if: always()
         run: |
           git config user.name "robo-sabia-nao"
           git config user.email "robo-sabia-nao@users.noreply.github.com"
           git add pautas dados 2>/dev/null || true
           git diff --cached --quiet || (git commit -m "pautas: rodada de $(TZ=America/Sao_Paulo date +%d/%m)" && git pull --rebase --autostash && git push)
+
+      - name: Avisar no Telegram se não conseguiu salvar
+        if: failure() && steps.salvar.outcome == 'failure'
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node robo/aviso.js "salvar no repositório (pautas)" "O robô trabalhou, mas não conseguiu gravar o resultado no GitHub (git push). Abra a aba Actions e veja o passo 'Salvar'."

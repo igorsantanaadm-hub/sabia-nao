@@ -33,6 +33,11 @@ function resumo(pautas, cfg, agora = new Date()) {
       ? '👉 Nenhum vídeo pronto ainda. Aprove as pautas da manhã para a produção começar.'
       : '👉 Para fechar o lote: aprovar cerca de ' + porDia + ' vídeo(s) por dia até sábado.');
   } else l.push('🎉 Fila completa para o lote de sábado.');
+  // pauta aprovada há mais de 3 horas sem vídeo = a produção travou ou foi cancelada pelo GitHub
+  const travadas = pautas.filter(p => p.status === 'aprovada' && !p.video && p.aprovada_em &&
+    agora - Date.parse(p.aprovada_em) > 3 * 3600000).map(p => p.id);
+  if (travadas.length) l.push('⚠️ Aprovadas há mais de 3 h e ainda sem vídeo: ' + travadas.join(', ') +
+    '. Abra a aba Actions → "Produzir vídeo" → "Run workflow" (deixe o campo vazio: ele faz a fila toda, um por vez).');
   const paradas = pautas.filter(p => p.status === 'aguardando').length;
   if (paradas >= 6) l.push('⚠️ ' + paradas + ' pautas esperando decisão: use 🗑 nas que não quer, para o robô não repetir o assunto.');
   return l.join('\n');
