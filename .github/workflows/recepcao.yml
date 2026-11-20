@@ -1,0 +1,101 @@
+name: Instalar a recepção (Cloudflare)
+
+# Publica o Worker da Cloudflare que recebe os cliques do Telegram na hora e guarda a agenda.
+# Só roda quando você clica em "Run workflow". Passo a passo em docs/meta.md (parte 2).
+on:
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: 'instalar (publica o Worker e liga o webhook) ou desinstalar (volta ao jeito antigo)'
+        type: choice
+        options: [instalar, desinstalar]
+        default: instalar
+
+permissions:
+  contents: write          # para gravar o endereço do Worker em cloudflare/endereco.txt
+
+concurrency:
+  group: sabia-dados
+  cancel-in-progress: false
+
+jobs:
+  recepcao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CF_WORKERS_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      ROBO_SECRET: ${{ secrets.SABIA_WORKER_SECRET }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      SABIA_PAT: ${{ secrets.SABIA_PAT }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+
+      - name: Conferir os segredos
+        run: |
+          falta=""
+          for s in CLOUDFLARE_API_TOKEN CLOUDFLARE_ACCOUNT_ID ROBO_SECRET TELEGRAM_TOKEN TELEGRAM_CHAT_ID SABIA_PAT; do
+            [ -n "${!s}" ] || falta="$falta $s"
+          done
+          if [ -n "$falta" ]; then
+            echo "::error::faltam segredos:$falta (CLOUDFLARE_API_TOKEN = CF_WORKERS_TOKEN, ROBO_SECRET = SABIA_WORKER_SECRET). Veja docs/meta.md"
+            exit 1
+          fi
+          [ ${#ROBO_SECRET} -ge 20 ] || { echo "::error::o SABIA_WORKER_SECRET precisa ter pelo menos 20 caracteres"; exit 1; }
+
+      - name: Publicar o Worker e gravar os segredos dele
+        if: inputs.acao == 'instalar'
+        working-directory: cloudflare
+        run: |
+          # senha do webhook derivada da senha do robô (assim você só cria uma)
+          WEBHOOK_SECRET=$(printf '%s' "$ROBO_SECRET-webhook" | sha256sum | cut -c1-48)
+          echo "::add-mask::$WEBHOOK_SECRET"
+          npx --yes wrangler@4.20.0 deploy | tee deploy.log
+          URL=$(grep -oE 'https://[a-zA-Z0-9.-]+\.workers\.dev' deploy.log | head -1)
+          [ -n "$URL" ] || { echo "::error::não achei o endereço do Worker na saída do deploy (abra Workers & Pages uma vez no painel da Cloudflare)"; exit 1; }
+          printf '%s' "$TELEGRAM_TOKEN"   | npx --yes wrangler@4.20.0 secret put TELEGRAM_TOKEN
+          printf '%s' "$TELEGRAM_CHAT_ID" | npx --yes wrangler@4.20.0 secret put TELEGRAM_CHAT_ID
+          printf '%s' "$SABIA_PAT"        | npx --yes wrangler@4.20.0 secret put GITHUB_TOKEN
+          printf '%s' "$ROBO_SECRET"      | npx --yes wrangler@4.20.0 secret put ROBO_SECRET
+          printf '%s' "$WEBHOOK_SECRET"   | npx --yes wrangler@4.20.0 secret put WEBHOOK_SECRET
+          echo "$URL" > endereco.txt
+          rm -f deploy.log
+          sleep 5
+          echo "--- ligando o webhook do Telegram"
+          RESP=$(curl -s --max-time 30 "$URL/instalar?chave=$ROBO_SECRET")
+          echo "$RESP"
+          echo "$RESP" | grep -q "webhook ligado" || { echo "::error::o webhook não ligou"; exit 1; }
+
+      - name: Desligar o webhook
+        if: inputs.acao == 'desinstalar'
+        run: |
+          URL=$(cat cloudflare/endereco.txt 2>/dev/null || true)
+          [ -n "$URL" ] && curl -s --max-time 30 "$URL/desinstalar?chave=$ROBO_SECRET" || true
+          rm -f cloudflare/endereco.txt
+          curl -s --max-time 30 -X POST "https://api.telegram.org/bot$TELEGRAM_TOKEN/deleteWebhook" -d drop_pending_updates=false > /dev/null
+
+      - name: Salvar o endereço
+        id: salvar
+        run: |
+          git config user.name "robo-sabia-nao"
+          git config user.email "robo-sabia-nao@users.noreply.github.com"
+          git add -A cloudflare/endereco.txt 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "recepção: ${{ inputs.acao }}" && git pull --rebase --autostash && git push)
+
+      - name: Avisar no Telegram
+        if: always()
+        run: |
+          if [ "${{ job.status }}" = "success" ]; then
+            [ "${{ inputs.acao }}" = "instalar" ] && T="✅ Recepção instalada: os cliques agora chegam na hora e o agendamento está ligado. Toque em qualquer botão para testar." || T="✅ Recepção desligada: o robô volta a ler o Telegram de 2 em 2 horas."
+          else
+            T="⚠️ Robô Sabia Não? — erro ao ${{ inputs.acao }} a recepção da Cloudflare. Abra a aba Actions e veja o passo com ❌."
+          fi
+          curl -s --max-time 30 -X POST "https://api.telegram.org/bot$TELEGRAM_TOKEN/sendMessage" --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" --data-urlencode "text=$T" > /dev/null || true

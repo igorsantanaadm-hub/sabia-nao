@@ -38,6 +38,10 @@ function resumo(pautas, cfg, agora = new Date()) {
     agora - Date.parse(p.aprovada_em) > 3 * 3600000).map(p => p.id);
   if (travadas.length) l.push('⚠️ Aprovadas há mais de 3 h e ainda sem vídeo: ' + travadas.join(', ') +
     '. Abra a aba Actions → "Produzir vídeo" → "Run workflow" (deixe o campo vazio: ele faz a fila toda, um por vez).');
+  // Instagram e Facebook: o que está agendado
+  const agendados = pautas.filter(p => p.agendado).sort((a, b) => String(a.agendado).localeCompare(String(b.agendado)));
+  if (agendados.length) l.push('📲 ' + agendados.length + ' agendado(s) no Instagram/Facebook · próximo: ' +
+    agendados[0].id + ' em ' + require('./agenda').diaHoraBR(agendados[0].agendado));
   const paradas = pautas.filter(p => p.status === 'aguardando').length;
   if (paradas >= 6) l.push('⚠️ ' + paradas + ' pautas esperando decisão: use 🗑 nas que não quer, para o robô não repetir o assunto.');
   return l.join('\n');

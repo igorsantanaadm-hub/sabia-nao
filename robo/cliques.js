@@ -3,10 +3,43 @@
 // Botões: ✅ Aprovar · ✏️ Ajustar (novo gancho, mais curto, instrução livre) · 💾 Guardar · 🗑 Descartar
 // Comandos: /tema <assunto> · /guardadas · /fila · /ajuda
 // Responder a mensagem de uma pauta com um texto = pedir um ajuste livre no roteiro.
+// Vídeo aprovado → 📤 Publicar agora · 🕗 Agendar (Instagram e Facebook, pela API oficial da Meta).
+// Com a recepção da Cloudflare instalada (cloudflare/endereco.txt), roda na hora do clique e lê a fila de lá.
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const c = require('./comum');
 const r = require('./regras');
+const ag = require('./agenda');
+
+// ------------------------------------------------------------------ recepção da Cloudflare (igual ao Jararaca)
+// Endereço gravado pelo workflow "Instalar a recepção". Sem ele, o robô lê o Telegram direto (getUpdates).
+const WORKER = String(process.env.SABIA_WORKER_URL ||
+  (fs.existsSync(path.join(c.RAIZ, 'cloudflare', 'endereco.txt')) ? fs.readFileSync(path.join(c.RAIZ, 'cloudflare', 'endereco.txt'), 'utf8') : ''))
+  .trim().replace(/\/+$/, '');
+const ARQ_CONFIRMAR = path.join(c.RAIZ, '.confirmar.json');   // só existe durante a rodada (não vai para o repositório)
+async function worker(caminho, corpo) {
+  for (let t = 1; t <= 3; t++) {
+    try {
+      const resp = await c.buscar(WORKER + '/robo' + caminho, {
+        method: corpo ? 'POST' : 'GET',
+        headers: { authorization: 'Bearer ' + c.segredo('SABIA_WORKER_SECRET').trim(), 'content-type': 'application/json' },
+        body: corpo ? JSON.stringify(corpo) : undefined }, 30000);
+      const j = await resp.json();
+      if (j.ok) return j;
+      throw new Error(j.erro || ('HTTP ' + resp.status));
+    } catch (e) {
+      if (t === 3) throw new Error('recepção da Cloudflare (' + caminho + '): ' + e.message);
+      await c.dormir(2000 * t);
+    }
+  }
+}
+// o despertador do Worker publica no minuto marcado; sem Worker, quem cuida é a próxima rodada do cron
+async function avisarAgenda(id, quando) {
+  if (!WORKER) return;
+  try { await worker('/agenda', { id, quando }); }
+  catch (e) { c.log('⚠️ o Worker não guardou o horário de ' + id + ' (' + e.message + '): fica para a rodada de segurança'); }
+}
 
 // ------------------------------------------------------------------ pautas no disco
 function lerPauta(id) {
@@ -33,10 +66,59 @@ const SUBMENU = id => ({ inline_keyboard: [
   [{ text: '💬 Instrução livre', callback_data: 'li|' + id }, { text: '↩️ Voltar', callback_data: 'vo|' + id }],
 ] });
 const SEM_BOTOES = { inline_keyboard: [] };
+// vídeo aprovado: publicar no Instagram e no Facebook
+const PRONTA = id => ({ inline_keyboard: [
+  [{ text: '📤 Publicar agora', callback_data: 'pb|' + id }, { text: '🕗 Agendar', callback_data: 'ag|' + id }]] });
+// rotuloLivre: o próximo horário do canal ainda livre (ex.: "qui., 26/11, 19:00")
+const AGENDA = (id, rotuloLivre) => ({ inline_keyboard: [
+  [{ text: '📅 ' + (rotuloLivre || 'próximo horário do canal'), callback_data: 'a3|' + id }],
+  [{ text: '🕛 12h', callback_data: 'a1|' + id }, { text: '🕖 19h', callback_data: 'a2|' + id }, { text: '⌨️ Outro', callback_data: 'ah|' + id }],
+  [{ text: '✖️ Cancelar agendamento', callback_data: 'a0|' + id }, { text: '↩️ Voltar', callback_data: 'pv|' + id }]] });
+
+// ------------------------------------------------------------------ publicação: quando pode
+const PODE_PUBLICAR = ['video_aprovado', 'no_lote', 'agendada'];   // vídeo aprovado (o YouTube segue no lote de sábado)
+const publicadaTudo = p => !!(p.redes && p.redes.instagram && p.redes.facebook);
+function motivoNaoPublica(p) {
+  if (!p.video || !PODE_PUBLICAR.includes(p.status)) return 'aprove o vídeo primeiro';
+  if (publicadaTudo(p)) return 'já está no Instagram e no Facebook';
+  return null;
+}
+// horários já agendados por outras pautas (para o "próximo horário do canal" não repetir)
+const ocupados = (pautas, menos) => pautas.filter(p => p.agendado && p.id !== menos).map(p => p.agendado);
+function agendar(pauta, iso, agora) {
+  pauta.agendado = iso;
+  (pauta.historico = pauta.historico || []).push({ ts: agora, acao: 'agendado para ' + iso });
+  return { salvar: true, botoes: 'pronta', agenda: iso,
+    mensagem: '🕗 ' + pauta.id + ' agendada para ' + ag.diaHoraBR(iso) + ' no Instagram e no Facebook. Publica sozinha nesse horário.\n' +
+      'Para mudar ou desistir: 🕗 Agendar de novo.' };
+}
+// botões de publicação (contexto: { cfg, ocupados })
+function acaoPublicar(pauta, acao, agora, ctx = {}) {
+  const motivo = motivoNaoPublica(pauta);
+  if (motivo) return { aviso: motivo };
+  const quando = new Date(agora);
+  if (acao === 'pb') return { publicar: true, botoes: 'nenhum', aviso: 'publicando…' };
+  if (acao === 'ag') return { botoes: 'agenda', aviso: 'escolha o horário' };
+  if (acao === 'pv') return { botoes: 'pronta', aviso: 'ok' };
+  if (acao === 'ah') return { pedirHorario: true, aviso: 'responda a mensagem com o dia e a hora' };
+  if (acao === 'a0') {
+    if (!pauta.agendado) return { botoes: 'pronta', aviso: 'não havia agendamento' };
+    delete pauta.agendado; (pauta.historico = pauta.historico || []).push({ ts: agora, acao: 'agendamento cancelado' });
+    return { salvar: true, botoes: 'pronta', agenda: null, mensagem: '✖️ Agendamento de ' + pauta.id + ' cancelado.' };
+  }
+  if (acao === 'a1') return agendar(pauta, ag.quandoHora(12, quando), agora);
+  if (acao === 'a2') return agendar(pauta, ag.quandoHora(19, quando), agora);
+  if (acao === 'a3') {
+    const iso = ag.proximoLivre(ctx.cfg || {}, ctx.ocupados || [], quando);
+    return iso ? agendar(pauta, iso, agora) : { aviso: 'não achei horário livre nos próximos 60 dias' };
+  }
+  return { aviso: 'botão desconhecido' };
+}
+
 
 // ------------------------------------------------------------------ regras puras (testáveis sem internet)
 function lerCallback(data) {
-  const m = String(data || '').match(/^(ap|aj|gu|de|gc|en|li|vo|va|vr|vd|lt)\|(S\d{6}-\d+)$/);
+  const m = String(data || '').match(/^(ap|aj|gu|de|gc|en|li|vo|va|vr|vd|lt|pb|ag|pv|ah|a0|a1|a2|a3)\|(S\d{6}-\d+)$/);
   return m ? { acao: m[1], id: m[2] } : null;
 }
 const fechada = p => p.status === 'descartada' || p.status === 'publicado' || p.status === 'agendada' || p.status === 'no_lote' ||
@@ -49,8 +131,9 @@ function lerComando(texto) {
 
 // Aplica um clique à pauta e diz o que fazer no Telegram (aqui dentro não tem internet):
 // { salvar, botoes: 'principal'|'submenu'|'nenhum'|null, aviso (balãozinho), mensagem (mensagem nova), reescrever, registros }
-function aplicarAcao(pauta, acao, hora, agora = new Date().toISOString()) {
+function aplicarAcao(pauta, acao, hora, agora = new Date().toISOString(), ctx = {}) {
   if (!pauta) return { aviso: 'pauta não encontrada no repositório' };
+  if (['pb', 'ag', 'pv', 'ah', 'a0', 'a1', 'a2', 'a3'].includes(acao)) return acaoPublicar(pauta, acao, agora, ctx);
   if (fechada(pauta) && acao !== 'vo' && !(acao === 'lt' && pauta.status === 'no_lote')) return { aviso: 'já ' + pauta.status + ': clique sem efeito', botoes: 'nenhum' };
   const marca = a => (pauta.historico = pauta.historico || []).push({ ts: agora, acao: a });
   const tema = { data: agora, id: pauta.id, tema: pauta.tema, categoria: pauta.categoria, fato: pauta.checagem.fato_corrigido };
@@ -66,7 +149,9 @@ function aplicarAcao(pauta, acao, hora, agora = new Date().toISOString()) {
     if (!pauta.video) return { aviso: 'esta pauta ainda não tem vídeo' };
     if (acao === 'va') {
       pauta.status = 'video_aprovado'; pauta.video.aprovado_em = agora; marca('vídeo aprovado');
-      return { salvar: true, botoes: 'nenhum', mensagem: '✅ Vídeo de ' + pauta.id + ' aprovado às ' + hora + '. Entrou na fila da semana.',
+      return { salvar: true, botoes: 'nenhum', botoesMensagem: 'pronta',
+        mensagem: '✅ Vídeo de ' + pauta.id + ' aprovado às ' + hora + '. Entrou na fila do YouTube (lote de sábado).\n\n' +
+          '📲 Instagram e Facebook: publicar agora ou agendar?\n\n✍️ LEGENDA (vai assim):\n' + require('./meta').legendaDaPauta(pauta),
         registros: [{ arquivo: 'videos', dados: { video_id: pauta.id, data: agora, status: 'aprovado', titulo: pauta.roteiro.titulo,
           duracao: pauta.video.duracao, categoria: pauta.categoria } }] };
     }
@@ -179,20 +264,104 @@ async function reescrever(cfg, pauta, instrucao) {
   salvarPauta(pauta);
 }
 
+// ------------------------------------------------------------------ publicar (Instagram + Facebook)
+// Baixa o MP4 guardado (artefato do GitHub, ou a cópia do Telegram) e publica nas duas redes.
+// Uma falha no Facebook nunca desfaz o Instagram; cada rede que deu certo fica gravada na pauta e não repete.
+async function publicarPauta(pauta, agendada) {
+  const meta = require('./meta');
+  const { buscarVideo } = require('./lote');
+  pauta.redes = pauta.redes || {};
+  const erros = [];
+  const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'publicar-'));
+  try {
+    const arquivo = (await buscarVideo(pauta, path.join(pasta, pauta.id + '.mp4'))).arquivo;
+    const legenda = meta.legendaDaPauta(pauta);
+    for (const [rede, publicar] of [['instagram', meta.publicarInstagram], ['facebook', meta.publicarFacebook]]) {
+      if (pauta.redes[rede]) continue;
+      try {
+        pauta.redes[rede] = await publicar(arquivo, legenda);
+        (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'publicado no ' + rede });
+        salvarPauta(pauta);
+        c.acrescentarJsonl(c.ARQ.videos, { video_id: pauta.id, data: new Date().toISOString(), status: 'publicado', rede,
+          url: pauta.redes[rede].permalink || '', agendada: !!agendada, titulo: pauta.roteiro.titulo });
+      } catch (e) { erros.push(rede + ': ' + e.message.slice(0, 300)); }
+    }
+  } catch (e) { erros.push('vídeo: ' + e.message.slice(0, 300)); }
+  finally { fs.rmSync(pasta, { recursive: true, force: true }); }
+
+  const links = ['instagram', 'facebook'].filter(x => pauta.redes[x]).map(x => (x === 'instagram' ? '📸 ' : '📘 ') + (pauta.redes[x].permalink || 'publicado'));
+  if (!erros.length) {
+    delete pauta.agendado; delete pauta.falhas_publicacao;
+    salvarPauta(pauta);
+    await c.telegram('🚀 ' + pauta.id + ' no ar' + (agendada ? ' (agendada)' : '') + '!\n' + links.join('\n'));
+    return;
+  }
+  // deu erro: agendada tenta de novo em 20 min (até 3 vezes); "publicar agora" devolve os botões
+  const falhas = (pauta.falhas_publicacao || 0) + 1;
+  const desiste = !agendada || falhas >= 3;
+  if (agendada && !desiste) pauta.agendado = new Date(Date.now() + 20 * 60000).toISOString();
+  else delete pauta.agendado;
+  pauta.falhas_publicacao = desiste ? 0 : falhas;
+  salvarPauta(pauta);
+  if (agendada) await avisarAgenda(pauta.id, pauta.agendado || null);
+  await c.telegram('⚠️ ' + pauta.id + ': a publicação não completou.\n' + erros.join('\n') + (links.length ? '\nJá no ar: ' + links.join(' · ') : '') +
+    (agendada && !desiste ? '\n\n🔁 Tento de novo em 20 minutos (tentativa ' + falhas + ' de 3).' : '\n\nA pauta continua pronta: toque em 📤 para tentar de novo.'),
+  PRONTA(pauta.id));
+}
+
+// agendadas cujo horário chegou (roda em toda rodada; o despertador do Worker chama na hora certa)
+async function agendadasVencidas() {
+  const agora = Date.now();
+  for (const p of todasPautas()) {
+    if (p.agendado && Date.parse(p.agendado) <= agora + 60000 && !motivoNaoPublica(p)) {
+      c.log('agendamento vencido: ' + p.id + ' (' + p.agendado + ') — publicando');
+      try { await publicarPauta(p, true); } catch (e) { await c.avisarErro('publicar ' + p.id, e); process.exitCode = 1; }
+    }
+  }
+}
+
+// a produção está rodando ou na fila do GitHub? (para não pedir de novo à toa)
+async function producaoRodando() {
+  const repo = process.env.GITHUB_REPOSITORY, token = process.env.GITHUB_TOKEN;
+  if (!repo || !token) return false;
+  try {
+    const resp = await c.buscar('https://api.github.com/repos/' + repo + '/actions/workflows/producao.yml/runs?per_page=5',
+      { headers: { authorization: 'Bearer ' + token, accept: 'application/vnd.github+json' } }, 30000);
+    const j = await resp.json();
+    return (j.workflow_runs || []).some(x => x.status !== 'completed');
+  } catch (e) { return false; }
+}
+
+// "🕗 horário para S…": resposta escrita com o dia e a hora
+function lerHorarioEscrito(m) {
+  const alvo = m && m.reply_to_message;
+  if (!alvo || !/🕗 horário para/.test(String(alvo.text || ''))) return null;
+  const id = (String(alvo.text).match(/S\d{6}-\d+/) || [])[0];
+  const texto = String(m.text || '').trim();
+  return id && texto ? { id, texto: texto.slice(0, 80) } : null;
+}
+const pedirHorario = (id, erro) => c.telegram('🕗 horário para ' + id + '\n\n' + (erro ? '⚠️ ' + erro + '\n\n' : '') +
+  'Responda ESTA mensagem com o dia e a hora. Exemplos: "19h", "amanhã 12h", "sex 18h30", "22/11 9h".',
+{ force_reply: true, input_field_placeholder: 'quando publicar ' + id });
+
 // ------------------------------------------------------------------ principal
 async function principal() {
   const cfg = c.lerConfig();
   const meuChat = String(c.segredo('TELEGRAM_CHAT_ID'));
+  // Com a recepção da Cloudflare: lê a fila guardada lá; só confirma (apaga) DEPOIS de salvar no repositório.
+  // Sem ela: lê o Telegram direto, a partir do offset salvo.
   const offset = (c.lerJson(c.ARQ.offset, {}) || {}).offset || 0;
-  const updates = await c.chamarTelegram('getUpdates', { offset, timeout: 0, allowed_updates: ['callback_query', 'message'] }) || [];
-  c.log(updates.length + ' novidade(s) no Telegram');
+  const updates = WORKER ? (await worker('/fila')).result || []
+    : await c.chamarTelegram('getUpdates', { offset, timeout: 0, allowed_updates: ['callback_query', 'message'] }) || [];
+  c.log(updates.length + ' novidade(s) ' + (WORKER ? 'na recepção da Cloudflare' : 'no Telegram'));
   let ultimo = offset - 1;
   let produzir = false;   // a produção é chamada UMA vez no fim (várias chamadas seguidas o GitHub cancela)
 
   for (const u of updates) {
     ultimo = Math.max(ultimo, u.update_id);
     // marca como lida já agora: se o robô travar no meio, a mesma novidade não é processada duas vezes
-    c.salvarJson(c.ARQ.offset, { offset: ultimo + 1, atualizado: new Date().toISOString() });
+    if (WORKER) c.salvarJson(ARQ_CONFIRMAR, { ate: ultimo });
+    else c.salvarJson(c.ARQ.offset, { offset: ultimo + 1, atualizado: new Date().toISOString() });
     try {
       // --- clique em botão
       if (u.callback_query) {
@@ -201,16 +370,25 @@ async function principal() {
         const cb = lerCallback(q.data);
         if (!cb) { await responderClique(q.id, 'botão antigo ou inválido'); continue; }
         const pauta = lerPauta(cb.id);
-        const res = aplicarAcao(pauta, cb.acao, c.horaBR());
+        const todas = todasPautas();
+        const res = aplicarAcao(pauta, cb.acao, c.horaBR(), new Date().toISOString(), { cfg, ocupados: ocupados(todas, cb.id) });
         await responderClique(q.id, res.aviso || 'ok');
+        // com a recepção, o balãozinho já foi o "⏳ recebido": um aviso sem mais nada vira mensagem
+        if (WORKER && res.aviso && !res.botoes && !res.mensagem && !res.publicar && !res.pedirHorario && !res.reescrever)
+          await c.telegram('ℹ️ ' + cb.id + ': ' + res.aviso);
         if (res.salvar) salvarPauta(pauta);
         for (const reg of res.registros || []) c.acrescentarJsonl(c.ARQ[reg.arquivo], reg.dados);
+        if ('agenda' in res) await avisarAgenda(cb.id, res.agenda);
         const alvo = q.message && q.message.message_id;
-        if (res.botoes === 'principal') await botoesNaMensagem(alvo, BOTOES(cb.id));
-        if (res.botoes === 'submenu') await botoesNaMensagem(alvo, SUBMENU(cb.id));
-        if (res.botoes === 'nenhum') await botoesNaMensagem(alvo, SEM_BOTOES);
-        if (res.mensagem) await c.telegram(res.mensagem + (cb.acao === 'ap' ? '\n' + resumoFila(todasPautas()) : ''));
+        const livre = ag.proximoLivre(cfg, ocupados(todas, cb.id));
+        const teclado = tipo => tipo === 'principal' ? BOTOES(cb.id) : tipo === 'submenu' ? SUBMENU(cb.id) : tipo === 'pronta' ? PRONTA(cb.id)
+          : tipo === 'agenda' ? AGENDA(cb.id, livre && ag.diaHoraBR(livre) + ' (horário do canal)') : SEM_BOTOES;
+        if (res.botoes) await botoesNaMensagem(alvo, teclado(res.botoes));
+        if (res.mensagem) await c.telegram(res.mensagem + (cb.acao === 'ap' ? '\n' + resumoFila(todasPautas()) : ''),
+          res.botoesMensagem ? teclado(res.botoesMensagem) : undefined);
         if (res.produzir) produzir = true;
+        if (res.pedirHorario) await pedirHorario(cb.id);
+        if (res.publicar) await publicarPauta(pauta, false);
         if (res.lote) {
           for (const p2 of todasPautas()) {
             if (p2.publicacao && p2.publicacao.lote === res.lote && p2.status === 'no_lote') {
@@ -229,8 +407,19 @@ async function principal() {
       // --- mensagem de texto
       const m = u.message;
       if (!m || String(m.chat && m.chat.id) !== meuChat || !m.text) continue;
+      const hor = lerHorarioEscrito(m);
       const cmd = lerComando(m.text);
-      if (cmd && cmd.comando === 'tema') {
+      if (hor) {
+        const pauta = lerPauta(hor.id);
+        const motivo = pauta ? motivoNaoPublica(pauta) : 'não achei a pauta';
+        if (motivo) { await c.telegram('⚠️ ' + hor.id + ': ' + motivo + '.'); continue; }
+        const h = ag.interpretarHorario(hor.texto);
+        if (h.erro) { await pedirHorario(hor.id, '"' + hor.texto + '": ' + h.erro); continue; }
+        const res = agendar(pauta, h.iso, new Date().toISOString());
+        salvarPauta(pauta);
+        await avisarAgenda(pauta.id, pauta.agendado);
+        await c.telegram(res.mensagem, PRONTA(pauta.id));
+      } else if (cmd && cmd.comando === 'tema') {
         if (!cmd.resto) { await c.telegram('Escreva o assunto depois do comando. Ex.: /tema por que o mar é salgado'); continue; }
         c.acrescentarJsonl(c.ARQ.temas, { data: new Date().toISOString(), tema: cmd.resto.slice(0, 200), origem: 'você', status: 'sugerida' });
         await c.telegram('📝 Anotado: "' + cmd.resto.slice(0, 200) + '". Entra nas ideias da próxima rodada de pautas (6h07).');
@@ -275,11 +464,35 @@ async function principal() {
       process.exitCode = 1;
     }
   }
-  // pede a produção dos vídeos (ela começa depois que esta leitura salvar tudo no repositório)
-  if (produzir && !(await c.dispararWorkflow('producao.yml', {})))
-    await c.avisarErro('cliques — chamar a produção', 'não consegui começar a produção do vídeo. Abra a aba Actions, ' +
-      'escolha "Produzir vídeo" e clique em "Run workflow" (ele pega todas as pautas aprovadas sem vídeo).');
+
+  // publicações agendadas cujo horário chegou
+  await agendadasVencidas();
+
+  // pede a produção dos vídeos (ela começa depois que esta leitura salvar tudo no repositório).
+  // Rede de segurança: se há pauta esperando vídeo e nenhuma produção rodando (o GitHub cancelou), pede de novo.
+  const fila = require('./producao').filaDeProducao(todasPautas());
+  if (produzir || (fila.length && !(await producaoRodando()))) {
+    if (!produzir) c.log('há ' + fila.length + ' pauta(s) esperando vídeo e nenhuma produção rodando: chamando');
+    if (!(await c.dispararWorkflow('producao.yml', {})))
+      await c.avisarErro('cliques — chamar a produção', 'não consegui começar a produção do vídeo. Abra a aba Actions, ' +
+        'escolha "Produzir vídeo" e clique em "Run workflow" (ele pega todas as pautas aprovadas sem vídeo).');
+  }
 }
 
-if (require.main === module) principal().catch(async e => { await c.avisarErro('cliques', e); process.exit(1); });
-module.exports = { lerCallback, lerComando, aplicarAcao, trocarImagem, registroFato, resumoFila, pautaDaMensagem, BOTOES, SUBMENU };
+// Passo final do workflow (node robo/cliques.js --confirmar), só DEPOIS de salvar no repositório:
+// apaga da fila da Cloudflare os cliques já processados. Se o salvamento falhou, eles voltam na próxima rodada.
+async function confirmar() {
+  if (!WORKER) return;
+  const { ate } = c.lerJson(ARQ_CONFIRMAR, {}) || {};
+  if (!Number.isFinite(ate)) { c.log('nada a confirmar'); return; }
+  await worker('/fila/confirmar', { ate });
+  fs.unlinkSync(ARQ_CONFIRMAR);
+  c.log('cliques confirmados até ' + ate);
+}
+
+if (require.main === module) {
+  (process.argv.includes('--confirmar') ? confirmar() : principal())
+    .catch(async e => { await c.avisarErro('cliques', e); process.exit(1); });
+}
+module.exports = { lerCallback, lerComando, aplicarAcao, trocarImagem, registroFato, resumoFila, pautaDaMensagem, lerHorarioEscrito,
+  motivoNaoPublica, principal, confirmar, BOTOES, SUBMENU, PRONTA, AGENDA };
