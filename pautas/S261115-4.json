@@ -1,7 +1,7 @@
 {
   "id": "S261115-4",
   "criada_em": "2026-11-15T15:25:37.111Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "Chuvas de diamantes em Júpiter e Saturno",
   "categoria": "espaço",
   "nota": 9.7,
@@ -134,11 +134,34 @@
     {
       "ts": "2026-11-16T01:59:23.086Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-20T02:04:22.709Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 39,
   "mensagens": [
-    39
+    39,
+    72
   ],
-  "aprovada_em": "2026-11-16T01:59:23.086Z"
+  "aprovada_em": "2026-11-16T01:59:23.086Z",
+  "video": {
+    "produzido_em": "2026-11-20T02:04:22.709Z",
+    "duracao": 18.1,
+    "tamanho_mb": 3.6,
+    "file_id": "BAACAgEAAxkDAANIav-qplaeaOc2Xl1jT0VnSQzcBpcAAugIAAIvMAABRDUMYpdAxBfjPQQ",
+    "telegram_msg": 72,
+    "prompts": [
+      "The planet Saturn with its rings, glowing brightly in deep space",
+      "The giant planet Jupiter showing its swirling gas storms",
+      "Lightning storms flashing inside a thick alien gas atmosphere",
+      "Solid shiny diamonds falling through clouds on the planet Saturn"
+    ],
+    "minutos_producao": 0.8,
+    "problemas": [
+      "curto demais: 18.1 s"
+    ],
+    "versao": 1
+  }
 }
