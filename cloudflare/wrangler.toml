@@ -1,0 +1,19 @@
+# Recepção do Robô Sabia Não? na Cloudflare (plano grátis). Quem publica é o workflow "Instalar a recepção (Cloudflare)".
+name = "sabia-nao"
+main = "worker.js"
+compatibility_date = "2025-09-01"
+
+[vars]
+GITHUB_REPO = "igorsantanaadm-hub/sabia-nao"
+
+# a "central": fila de cliques + agenda, num objeto durável com SQLite (incluído no plano grátis)
+[[durable_objects.bindings]]
+name = "SABIA"
+class_name = "Central"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Central"]
+
+[observability]
+enabled = true

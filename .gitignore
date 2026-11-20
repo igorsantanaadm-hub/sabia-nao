@@ -4,3 +4,4 @@ saida/
 .env
 .kokoro/
 saida/
+.confirmar.json

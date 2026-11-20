@@ -1,0 +1,82 @@
+# Publicar e agendar no Instagram e no Facebook (passo a passo)
+
+Tudo grátis, sem cartão. São duas partes, e cada uma você faz uma vez só:
+1. **Token da Meta**: deixa o robô publicar na Página e no Instagram do Sabia Não? (~10 min).
+2. **Recepção na Cloudflare**: os cliques chegam na hora e o agendamento publica no minuto marcado (~10 min).
+
+Depois disso, todo vídeo aprovado traz os botões **📤 Publicar agora** e **🕗 Agendar**.
+O YouTube continua igual: lote de sábado, agendado à mão no Studio.
+
+---
+
+## Parte 1 — Token da Meta (mesmo app do Jararaca)
+
+> ⚠️ **Cuidado com o Jararaca:** quando a Meta perguntar quais Páginas e contas do Instagram o app pode usar,
+> deixe marcadas as **duas**: a do Jararaca **e** a do Sabia Não?. Se desmarcar a do Jararaca, ele para de publicar.
+
+1. Abra <https://developers.facebook.com/tools/explorer> (Explorador da Graph API).
+2. À direita, em **Aplicativo da Meta**, escolha o app do Jararaca. Em **Usuário ou Página**, deixe **Token do usuário**.
+3. Em **Permissões**, adicione: `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`,
+   `instagram_basic`, `instagram_content_publish`, `business_management`.
+4. Clique em **Generate Access Token**. Na janela da Meta, clique em **Editar acesso** e marque as Páginas
+   **Sabia Não?** e **Jararaca** e as contas do Instagram das duas. Conclua.
+5. Clique no **ⓘ** ao lado do token → **Abrir na ferramenta de token de acesso** → botão **Estender token de acesso**
+   (no fim da página). Copie o token longo que aparece.
+6. Volte ao Explorador, cole o token longo no campo **Token de acesso**, escreva no campo de consulta
+   `me/accounts?fields=name,access_token,instagram_business_account` e clique em **Enviar**.
+7. Na resposta, ache o bloco com `"name": "Sabia Não?"` e copie o valor de **`access_token`** dele
+   (é o token de Página: começa com `EAA` e não vence).
+8. No GitHub: repositório **sabia-nao** → **Settings** → **Secrets and variables** → **Actions** →
+   **New repository secret**. Nome: `META_TOKEN`. Valor: o token do passo 7. **Add secret**.
+9. Aba **Actions** → **Teste da Meta (Instagram e Facebook)** → **Run workflow**. Chega no Telegram
+   "✅ Meta conectada" com o nome da Página e o @ do Instagram. Nada é publicado nesse teste.
+
+Se o teste disser que o token "não é um token de Página com Instagram ligado": o Instagram @canal.sabia.nao
+precisa ser conta **profissional** (Criador de conteúdo ou Empresa) e estar ligado à Página no Facebook
+(Configurações da Página → Contas vinculadas → Instagram).
+
+---
+
+## Parte 2 — Recepção na Cloudflare (igual à do Jararaca, mas instalada por um botão)
+
+São três segredos no GitHub e um clique. Todos em **sabia-nao → Settings → Secrets and variables → Actions → New repository secret**.
+
+**1. `CF_WORKERS_TOKEN`: licença para o GitHub publicar o Worker**
+- Abra <https://dash.cloudflare.com/profile/api-tokens> → **Create Token**.
+- Ao lado de **Edit Cloudflare Workers**, clique em **Use template**.
+- Em **Account Resources**, escolha a sua conta. Em **Zone Resources**, deixe **All zones**.
+- **Continue to summary** → **Create Token** → copie e grave no GitHub como `CF_WORKERS_TOKEN`.
+
+**2. `SABIA_PAT`: licença para o Worker chamar o robô**
+- GitHub → sua foto → **Settings** → **Developer settings** → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**.
+- Nome: `sabia-nao-worker`. Expiração: a maior que aceitar (**anote a data**: quando vencer, os cliques voltam a esperar a rodada de 2 em 2 horas).
+- **Repository access** → **Only select repositories** → **sabia-nao**.
+- **Permissions** → **Repository permissions** → **Contents: Read and write**.
+- **Generate token** → copie e grave como `SABIA_PAT`.
+
+**3. `SABIA_WORKER_SECRET`: senha entre o robô e o Worker**
+- Invente um texto longo, só com letras e números, **sem espaços**, com pelo menos 30 caracteres
+  (ex.: misture letras e números à vontade). Grave como `SABIA_WORKER_SECRET`. Não precisa anotar.
+
+**4. Instalar**
+- Aba **Actions** → **Instalar a recepção (Cloudflare)** → **Run workflow** (deixe "instalar") → **Run workflow**.
+- Em 1 a 2 minutos chega no Telegram: "✅ Recepção instalada".
+- Teste: toque em qualquer botão de uma pauta. Aparece "⏳ recebido" na hora, e a resposta chega em 1 a 2 min.
+
+Se der erro "não achei o endereço do Worker": abra **Workers & Pages** uma vez no painel da Cloudflare
+(ela cria o seu endereço `…workers.dev`) e rode o passo 4 de novo.
+
+**Desligar** (voltar ao jeito antigo): mesmo workflow, escolhendo **desinstalar**.
+
+---
+
+## Como fica no dia a dia
+- Vídeo chega → **✅ Aprovar vídeo** → vem a legenda exata e os botões **📤 Publicar agora** · **🕗 Agendar**.
+- **🕗 Agendar**: 📅 próximo horário do canal (segue o 12h/19h do `config.yml` e não repete horário já agendado),
+  🕛 12h, 🕖 19h, ⌨️ outro ("amanhã 12h", "sex 18h30", "22/11 9h") ou ✖️ cancelar.
+- No minuto marcado, a Cloudflare acorda o robô e ele publica nas duas redes. Chega "🚀 no ar" com os links.
+- Se a publicação falhar, ele tenta de novo em 20 min (até 3 vezes) e avisa.
+- O resumo das 21h37 mostra quantos estão agendados.
+- Se o robô estiver produzindo um vídeo na hora marcada, a publicação espera ele terminar (alguns minutos).
+- A legenda leva as fontes e "Vídeo feito com IA". Na primeira publicação, confira no app se a Meta mostrou o
+  rótulo "Informações de IA"; se não, dá para marcar à mão no post.

@@ -452,4 +452,63 @@ t('voz do Gemini: o áudio único é cortado nos silêncios mais perto de cada d
   assert.deepStrictEqual(v2.escolherCortes([], 10, [50, 50]), [5]);
 });
 
+// ================================================================== agenda e publicação (Instagram + Facebook)
+const agd = require('./agenda');
+t('agenda: entende horário escrito no fuso de Brasília', () => {
+  const agora = new Date('2026-11-20T15:00:00Z');   // sexta 20/11, 12h00 de Brasília
+  assert.strictEqual(agd.interpretarHorario('19h', agora).iso, '2026-11-20T22:00:00.000Z');
+  assert.strictEqual(agd.interpretarHorario('9h', agora).iso, '2026-11-21T12:00:00.000Z');          // já passou: amanhã
+  assert.strictEqual(agd.interpretarHorario('amanhã 8h30', agora).iso, '2026-11-21T11:30:00.000Z');
+  assert.strictEqual(agd.interpretarHorario('seg 12h', agora).iso, '2026-11-23T15:00:00.000Z');
+  assert.strictEqual(agd.interpretarHorario('25/12 9:15', agora).iso, '2026-12-25T12:15:00.000Z');
+  assert.ok(agd.interpretarHorario('qualquer hora', agora).erro);
+  assert.ok(agd.interpretarHorario('31/02 9h', agora).erro);
+  assert.ok(agd.interpretarHorario('20/11/2026 10h', agora).erro, 'horário no passado');
+});
+
+t('agenda: "próximo horário do canal" segue o 12h/19h do config e pula o que já está agendado', () => {
+  const agora = new Date('2026-11-20T15:30:00Z');   // sexta 12h30: o 12h de sexta já passou
+  const sab = agd.proximoLivre(cfg, [], agora);
+  assert.strictEqual(sab, '2026-11-21T22:00:00.000Z');                 // sábado 19h
+  assert.strictEqual(agd.proximoLivre(cfg, [sab], agora), '2026-11-22T15:00:00.000Z');   // domingo 12h
+  assert.strictEqual(agd.quandoHora(12, agora), '2026-11-21T15:00:00.000Z');
+  assert.strictEqual(agd.quandoHora(19, agora), '2026-11-20T22:00:00.000Z');
+});
+
+t('publicação: só depois do vídeo aprovado; publicar, agendar e cancelar', () => {
+  assert.deepStrictEqual(k.lerCallback('a3|S261120-1'), { acao: 'a3', id: 'S261120-1' });
+  const semVideo = Object.assign(pautaTeste(), { status: 'com_video', video: { duracao: 24 } });
+  assert.ok(k.aplicarAcao(semVideo, 'pb', '12h00').aviso.includes('aprove o vídeo'));
+  const va = k.aplicarAcao(semVideo, 'va', '12h00');
+  assert.strictEqual(va.botoesMensagem, 'pronta');
+  assert.ok(va.mensagem.includes('LEGENDA'));
+  assert.ok(k.aplicarAcao(semVideo, 'pb', '12h00').publicar);
+  const agora = '2026-11-20T15:30:00.000Z';
+  const r3 = k.aplicarAcao(semVideo, 'a3', '12h30', agora, { cfg, ocupados: [] });
+  assert.strictEqual(semVideo.agendado, '2026-11-21T22:00:00.000Z');
+  assert.strictEqual(r3.agenda, semVideo.agendado);
+  assert.ok(r3.mensagem.includes('agendada'));
+  const r0 = k.aplicarAcao(semVideo, 'a0', '12h30', agora);
+  assert.strictEqual(semVideo.agendado, undefined);
+  assert.strictEqual(r0.agenda, null);
+  // no lote do YouTube ainda pode ir para o Instagram; já publicada nas duas, não
+  const noLote = Object.assign(pautaTeste(), { status: 'no_lote', video: {} });
+  assert.ok(k.aplicarAcao(noLote, 'pb', '12h00').publicar);
+  noLote.redes = { instagram: { id: 1 }, facebook: { id: 2 } };
+  assert.ok(k.aplicarAcao(noLote, 'pb', '12h00').aviso.includes('já está'));
+  assert.ok(k.aplicarAcao(Object.assign(pautaTeste(), { status: 'descartada', video: {} }), 'pb', '12h00').aviso.includes('aprove'));
+});
+
+t('publicação: resposta "🕗 horário para S…" e legenda com o aviso de IA', () => {
+  const m = { text: 'amanhã 12h', reply_to_message: { text: '🕗 horário para S261120-1\n\nResponda ESTA mensagem…' } };
+  assert.deepStrictEqual(k.lerHorarioEscrito(m), { id: 'S261120-1', texto: 'amanhã 12h' });
+  assert.strictEqual(k.lerHorarioEscrito({ text: 'oi', reply_to_message: { text: 'outra coisa' } }), null);
+  const meta = require('./meta');
+  const p = pautaTeste();
+  p.roteiro.descricao_final = r.montarDescricao('O polvo tem três corações.', [{ dominio: 'nhm.ac.uk', url: 'https://nhm.ac.uk/x' }], ['polvo']);
+  const leg = meta.legendaDaPauta(p);
+  assert.ok(leg.startsWith(p.roteiro.titulo) && leg.includes('Vídeo feito com IA') && leg.includes('nhm.ac.uk') && leg.length <= 2200);
+  assert.ok(meta.mesmaLegenda('a  b\nc', 'a b c') && !meta.mesmaLegenda('', ''));
+});
+
 console.log('\n' + n + ' testes passaram.');

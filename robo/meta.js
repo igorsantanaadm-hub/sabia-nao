@@ -1,0 +1,134 @@
+// 📲 Publicação de Reels no Instagram e na Página do Facebook (API oficial da Meta).
+// Nada aqui publica sozinho: quem chama é o seu clique no Telegram (📤 Publicar agora ou 🕗 Agendar).
+// Token: o "token de Página" do Sabia Não? (começa com EAA, não expira e serve para as duas redes).
+// Segredos: META_TOKEN (obrigatório) · IG_USER_ID e FB_PAGE_ID (opcionais, são descobertos pelo token).
+//
+// Uso manual: node robo/meta.js teste → diz se o token vale e que contas ele enxerga (NÃO publica nada).
+const fs = require('fs');
+const c = require('./comum');
+
+const VERSAO = 'v23.0';
+const HOST = 'https://graph.facebook.com/' + VERSAO;
+const token = () => c.segredo('META_TOKEN').trim();
+
+// chamada à API Graph. Erro da Meta vira mensagem em português com o código (190 = token vencido/revogado).
+async function api(caminho, params, metodo = 'GET', tk = token()) {
+  const corpo = new URLSearchParams(Object.assign({ access_token: tk }, params || {}));
+  const r = await c.buscar(metodo === 'POST' ? HOST + caminho : HOST + caminho + '?' + corpo,
+    metodo === 'POST' ? { method: 'POST', body: corpo } : {}, 60000);
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || j.error) {
+    const e = j.error || {};
+    throw Object.assign(new Error('Meta: ' + (e.message || 'HTTP ' + r.status) + (e.code ? ' (código ' + e.code + ')' : '') +
+      (e.code === 190 ? ' → o META_TOKEN venceu ou foi revogado; gere outro (docs/meta.md)' : '')), { codigo: e.code });
+  }
+  return j;
+}
+
+// envia o MP4 inteiro para o endereço de upload da Meta (rupload.facebook.com)
+async function enviarArquivo(url, arquivo, tk) {
+  const dados = fs.readFileSync(arquivo);
+  const r = await c.buscar(url, { method: 'POST', body: dados,
+    headers: { authorization: 'OAuth ' + tk, offset: '0', file_size: String(dados.length), 'content-type': 'application/octet-stream' } }, 300000);
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok || j.error) throw new Error('Meta (envio do vídeo): ' + ((j.error && j.error.message) || j.debug_info && j.debug_info.message || 'HTTP ' + r.status));
+  return j;
+}
+
+// ------------------------------------------------------------------ contas
+let memoria = null;
+// Com token de Página, /me já é a Página, e a conta do Instagram vem pendurada nela.
+async function contas() {
+  if (memoria) return memoria;
+  const eu = await api('/me', { fields: 'id,name,instagram_business_account{id,username}' });
+  if (!eu.instagram_business_account && !process.env.IG_USER_ID)
+    throw new Error('o META_TOKEN não é um token de Página com Instagram ligado (veja docs/meta.md, passo 4)');
+  if (process.env.FB_PAGE_ID && String(eu.id) !== String(process.env.FB_PAGE_ID).trim())
+    throw new Error('o token é da Página ' + eu.id + ', diferente do FB_PAGE_ID cadastrado');
+  const ig = eu.instagram_business_account || {};
+  return (memoria = { pagina: String(eu.id), nomePagina: eu.name || '', ig: String(process.env.IG_USER_ID || ig.id).trim(), usuarioIg: ig.username || '' });
+}
+
+// ------------------------------------------------------------------ Instagram Reels
+const normalizar = t => String(t || '').replace(/\s+/g, ' ').trim();
+const mesmaLegenda = (a, b) => !!normalizar(a) && normalizar(a).slice(0, 300) === normalizar(b).slice(0, 300);
+
+// já está no ar? (resposta da Meta perdida ou pauta não salva). Compara a legenda com os 25 posts recentes.
+async function jaNoInstagram(legenda) {
+  const { ig } = await contas();
+  const r = await api('/' + ig + '/media', { fields: 'id,caption,permalink,timestamp', limit: '25' });
+  const achado = (r.data || []).find(m => mesmaLegenda(m.caption, legenda));
+  return achado ? { id: achado.id, permalink: achado.permalink || '', quando: achado.timestamp || '' } : null;
+}
+
+async function publicarInstagram(arquivo, legenda) {
+  const { ig } = await contas();
+  const ja = await jaNoInstagram(legenda);
+  if (ja) { c.log('Instagram: já estava no ar (' + ja.permalink + ')'); return Object.assign(ja, { repetido: true }); }
+  const cont = await api('/' + ig + '/media', { media_type: 'REELS', upload_type: 'resumable', caption: legenda, share_to_feed: 'true' }, 'POST');
+  await enviarArquivo(cont.uri || 'https://rupload.facebook.com/ig-api-upload/' + VERSAO + '/' + cont.id, arquivo, token());
+  // a Meta processa o vídeo: pode levar 1 a 3 minutos
+  for (let i = 1; ; i++) {
+    const s = await api('/' + cont.id, { fields: 'status_code,status' });
+    if (s.status_code === 'FINISHED') break;
+    if (s.status_code === 'ERROR' || s.status_code === 'EXPIRED') throw new Error('o Instagram recusou o vídeo: ' + (s.status || s.status_code));
+    if (i >= 60) throw new Error('o Instagram não terminou de processar o vídeo em 5 minutos');
+    await c.dormir(5000);
+  }
+  const pub = await api('/' + ig + '/media_publish', { creation_id: cont.id }, 'POST');
+  const d = await api('/' + pub.id, { fields: 'permalink,timestamp' }).catch(() => ({}));
+  c.log('Instagram publicado: ' + pub.id + ' ' + (d.permalink || ''));
+  return { id: pub.id, permalink: d.permalink || '', quando: d.timestamp || new Date().toISOString() };
+}
+
+// ------------------------------------------------------------------ Facebook Reels
+// já está na Página? (mesma ideia do Instagram: compara a descrição dos Reels recentes)
+async function jaNoFacebook(legenda) {
+  const { pagina } = await contas();
+  try {
+    const r = await api('/' + pagina + '/video_reels', { fields: 'id,description,permalink_url', limit: '15' });
+    const achado = (r.data || []).find(v => mesmaLegenda(v.description, legenda));
+    return achado ? { id: achado.id, permalink: achado.permalink_url || '' } : null;
+  } catch (e) { return null; }   // sem a lista, segue (a pauta já guarda o que foi publicado)
+}
+
+async function publicarFacebook(arquivo, legenda) {
+  const { pagina } = await contas();
+  const ja = await jaNoFacebook(legenda);
+  if (ja) { c.log('Facebook: já estava no ar'); return Object.assign(ja, { repetido: true }); }
+  const inicio = await api('/' + pagina + '/video_reels', { upload_phase: 'start' }, 'POST');
+  await enviarArquivo(inicio.upload_url || 'https://rupload.facebook.com/video-upload/' + VERSAO + '/' + inicio.video_id, arquivo, token());
+  await api('/' + pagina + '/video_reels', { upload_phase: 'finish', video_id: inicio.video_id, video_state: 'PUBLISHED', description: legenda }, 'POST');
+  let link = '';
+  try { link = (await api('/' + inicio.video_id, { fields: 'permalink_url' })).permalink_url || ''; } catch (e) { /* o link é só conforto */ }
+  if (link && !/^https?:/.test(link)) link = 'https://www.facebook.com' + link;
+  c.log('Facebook publicado: ' + inicio.video_id + ' ' + link);
+  return { id: inicio.video_id, permalink: link, quando: new Date().toISOString() };
+}
+
+// ------------------------------------------------------------------ legenda
+// A mesma nas duas redes: título, descrição com as fontes, "Vídeo feito com IA" e hashtags (montadas pelo código).
+function legendaDaPauta(pauta) {
+  const k = pauta.roteiro || {};
+  return (String(k.titulo || '').trim() + '\n\n' + String(k.descricao_final || k.descricao || '').trim()).slice(0, 2200);
+}
+
+// ------------------------------------------------------------------ teste de conexão
+async function teste() {
+  const k = await contas();
+  const conta = await api('/' + k.ig, { fields: 'username,followers_count,media_count' }).catch(() => ({}));
+  const limite = await api('/' + k.ig + '/content_publishing_limit', { fields: 'config,quota_usage' }).catch(() => null);
+  const q = limite && (limite.data || [])[0];
+  const msg = ['✅ Meta conectada (nada foi publicado)',
+    'Facebook: Página "' + k.nomePagina + '" (id ' + k.pagina + ')',
+    'Instagram: @' + (conta.username || k.usuarioIg || '?') + ' (id ' + k.ig + ')' + (conta.followers_count != null ? ' · ' + conta.followers_count + ' seguidores' : ''),
+    q ? 'Cota do Instagram: ' + q.quota_usage + ' de ' + ((q.config || {}).quota_total || '?') + ' publicações nas últimas 24 h' : ''].filter(Boolean).join('\n');
+  console.log(msg);
+  await c.telegram(msg);
+}
+
+if (require.main === module) {
+  if (process.argv[2] !== 'teste') { console.error('uso: node robo/meta.js teste'); process.exit(1); }
+  teste().catch(async e => { await c.avisarErro('teste da Meta', e); process.exit(1); });
+}
+module.exports = { publicarInstagram, publicarFacebook, jaNoInstagram, legendaDaPauta, mesmaLegenda, contas };

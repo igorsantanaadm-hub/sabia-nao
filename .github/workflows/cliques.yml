@@ -1,6 +1,8 @@
 name: Cliques do Telegram
 
 on:
+  repository_dispatch:            # a recepção da Cloudflare chama na hora do clique ou do horário agendado
+    types: [telegram, agendada]
   schedule:
     # De 2 em 2 horas, das 7h33 às 23h33 de Brasília (UTC = Brasília + 3)
     - cron: '33 10-22/2 * * *'   # 7h33, 9h33, 11h33, 13h33, 15h33, 17h33, 19h33
@@ -9,7 +11,7 @@ on:
 
 permissions:
   contents: write                 # para salvar as pautas e o offset
-  actions: write                  # para disparar a produção do vídeo quando você aprova a pauta
+  actions: write                  # para disparar a produção do vídeo e baixar o MP4 guardado (publicação)
 
 # Mesmo grupo das pautas: os dois nunca rodam ao mesmo tempo (os dois gravam em dados/)
 concurrency:
@@ -19,7 +21,7 @@ concurrency:
 jobs:
   cliques:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - name: Baixar o código (sempre a versão mais nova, com os últimos cliques salvos)
         uses: actions/checkout@v4
@@ -44,6 +46,10 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          META_TOKEN: ${{ secrets.META_TOKEN }}                  # publicação no Instagram e no Facebook
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          SABIA_WORKER_SECRET: ${{ secrets.SABIA_WORKER_SECRET }}  # recepção da Cloudflare
         run: node robo/cliques.js
 
       - name: Salvar pautas e offset
@@ -61,3 +67,13 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node robo/aviso.js "salvar no repositório (cliques)" "O robô trabalhou, mas não conseguiu gravar o resultado no GitHub (git push). Abra a aba Actions e veja o passo 'Salvar'."
+
+      # Só depois de salvar: confirmar apaga os cliques da fila da Cloudflare. Se algo acima falhou,
+      # eles voltam na próxima rodada (e um post que já saiu é reconhecido pela legenda, sem publicar de novo).
+      - name: Confirmar os cliques na recepção
+        if: success()
+        env:
+          SABIA_WORKER_SECRET: ${{ secrets.SABIA_WORKER_SECRET }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node robo/cliques.js --confirmar
