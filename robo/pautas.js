@@ -197,7 +197,8 @@ async function principal() {
       const id = c.novoId(numero++, agora);
       const pauta = {
         id, criada_em: hoje, status: 'aguardando', tema: ideia.tema, categoria: ideia.categoria, nota: ideia.nota,
-        ideia, checagem, fontes: fontes.map(({ n, titulo, url, dominio, trecho }) => ({ n, titulo, url, dominio, trecho })),
+        ideia, checagem, // "completo" fica guardado: a trava de números confere nele de novo quando você pede um ajuste
+        fontes: fontes.map(({ n, titulo, url, dominio, trecho, completo }) => ({ n, titulo, url, dominio, trecho, completo })),
         roteiro, duracao_estimada: r.estimarDuracao(roteiro), alertas: r.travas(roteiro, fontes, cfg).concat(await revisar(cfg, roteiro, checagem)),
         historico: [{ ts: hoje, acao: 'criada' }],
       };

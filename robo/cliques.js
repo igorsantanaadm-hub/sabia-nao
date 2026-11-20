@@ -75,14 +75,14 @@ function aplicarAcao(pauta, acao, hora, agora = new Date().toISOString()) {
       return { salvar: true, botoes: 'nenhum', mensagem: '🗑 Vídeo de ' + pauta.id + ' descartado.',
         registros: [{ arquivo: 'videos', dados: { video_id: pauta.id, data: agora, status: 'descartado' } }] };
     }
-    marca('refazer vídeo');
+    marca('refazer vídeo'); pauta.producao_pedida = agora;
     return { salvar: true, botoes: 'nenhum', produzir: true,
       mensagem: '🔁 Refazendo o vídeo de ' + pauta.id + ' com imagens novas. Chega em alguns minutos.\n' +
         'Dica: para trocar só uma imagem, responda a mensagem do vídeo com "cena 2: o que você quer ver".' };
   }
 
   if (acao === 'ap') {
-    pauta.status = 'aprovada'; pauta.aprovada_em = agora; marca('aprovada');
+    pauta.status = 'aprovada'; pauta.aprovada_em = agora; pauta.producao_pedida = agora; marca('aprovada');
     const alertas = (pauta.alertas || []).length;
     return { salvar: true, botoes: 'nenhum', produzir: true,
       mensagem: '✅ ' + pauta.id + ' aprovada às ' + hora + (alertas ? ' (tinha ' + alertas + ' alerta' + (alertas > 1 ? 's' : '') + ')' : '') +
@@ -187,9 +187,12 @@ async function principal() {
   const updates = await c.chamarTelegram('getUpdates', { offset, timeout: 0, allowed_updates: ['callback_query', 'message'] }) || [];
   c.log(updates.length + ' novidade(s) no Telegram');
   let ultimo = offset - 1;
+  let produzir = false;   // a produção é chamada UMA vez no fim (várias chamadas seguidas o GitHub cancela)
 
   for (const u of updates) {
     ultimo = Math.max(ultimo, u.update_id);
+    // marca como lida já agora: se o robô travar no meio, a mesma novidade não é processada duas vezes
+    c.salvarJson(c.ARQ.offset, { offset: ultimo + 1, atualizado: new Date().toISOString() });
     try {
       // --- clique em botão
       if (u.callback_query) {
@@ -207,7 +210,7 @@ async function principal() {
         if (res.botoes === 'submenu') await botoesNaMensagem(alvo, SUBMENU(cb.id));
         if (res.botoes === 'nenhum') await botoesNaMensagem(alvo, SEM_BOTOES);
         if (res.mensagem) await c.telegram(res.mensagem + (cb.acao === 'ap' ? '\n' + resumoFila(todasPautas()) : ''));
-        if (res.produzir) await c.dispararWorkflow('producao.yml', { pauta: cb.id });
+        if (res.produzir) produzir = true;
         if (res.lote) {
           for (const p2 of todasPautas()) {
             if (p2.publicacao && p2.publicacao.lote === res.lote && p2.status === 'no_lote') {
@@ -246,10 +249,18 @@ async function principal() {
         else if (fechada(pauta)) await c.telegram('A pauta ' + pauta.id + ' já está ' + pauta.status + '; não dá mais para ajustar.');
         else {
           const img = trocarImagem(pauta, m.text);
-          if (img) {
+          if (img && /trocada/.test(img) && ['aprovada', 'com_video'].includes(pauta.status)) {
+            pauta.producao_pedida = new Date().toISOString();
+            (pauta.historico = pauta.historico || []).push({ ts: pauta.producao_pedida, acao: 'imagem trocada: ' + img });
             salvarPauta(pauta);
             await c.telegram('🖼️ ' + img + ' Refazendo o vídeo de ' + pauta.id + '.');
-            await c.dispararWorkflow('producao.yml', { pauta: pauta.id });
+            produzir = true;
+          } else if (img && /trocada/.test(img)) {
+            // pauta ainda não aprovada: só guarda a imagem nova, sem gastar produção
+            salvarPauta(pauta);
+            await c.telegram('🖼️ ' + img + ' Ela vale quando você aprovar a pauta ' + pauta.id + '.');
+          } else if (img) {
+            await c.telegram('🖼️ ' + img);
           } else if (pauta.video) {
             await c.telegram('Para trocar uma imagem, escreva assim: "cena 2: um micro-ondas antigo numa bancada".\n' +
               'Para mudar o texto do roteiro, responda a mensagem da PAUTA (não a do vídeo).');
@@ -264,8 +275,10 @@ async function principal() {
       process.exitCode = 1;
     }
   }
-  // confirma para o Telegram que as novidades foram lidas (senão voltariam na próxima leitura)
-  if (updates.length) c.salvarJson(c.ARQ.offset, { offset: ultimo + 1, atualizado: new Date().toISOString() });
+  // pede a produção dos vídeos (ela começa depois que esta leitura salvar tudo no repositório)
+  if (produzir && !(await c.dispararWorkflow('producao.yml', {})))
+    await c.avisarErro('cliques — chamar a produção', 'não consegui começar a produção do vídeo. Abra a aba Actions, ' +
+      'escolha "Produzir vídeo" e clique em "Run workflow" (ele pega todas as pautas aprovadas sem vídeo).');
 }
 
 if (require.main === module) principal().catch(async e => { await c.avisarErro('cliques', e); process.exit(1); });

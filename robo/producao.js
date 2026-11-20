@@ -94,17 +94,41 @@ async function produzir(pauta, pasta, opcoes = {}) {
   return { mp4, segs, frases, prompts, imagens, checagem: video.conferir(mp4, c.lerConfig()) };
 }
 
+// ------------------------------------------------------------------ fila de produção
+// Uma pauta precisa de vídeo quando foi aprovada e ainda não tem vídeo, ou quando você pediu para
+// refazer (🔁 ou "cena 2: ...") depois do último vídeo. O pedido fica gravado na pauta (producao_pedida),
+// então nenhum clique se perde mesmo que o GitHub cancele uma execução.
+function precisaVideo(p) {
+  if (!p || !['aprovada', 'com_video'].includes(p.status)) return false;
+  if (p.status === 'aprovada' && !p.video) return true;
+  return !!p.producao_pedida && (!p.video || String(p.video.produzido_em || '') < String(p.producao_pedida));
+}
+function filaDeProducao(pautas) {
+  return pautas.filter(precisaVideo).sort((a, b) => String(a.producao_pedida || a.aprovada_em || a.id)
+    .localeCompare(String(b.producao_pedida || b.aprovada_em || b.id)));
+}
+function lerPautas() {
+  if (!fs.existsSync(c.ARQ.pautas)) return [];
+  return fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json')).sort()
+    .map(a => c.lerJson(path.join(c.ARQ.pautas, a), null)).filter(Boolean);
+}
 function escolherPauta() {
   const pedida = (process.env.PAUTA || '').trim();
-  const todas = fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json')).sort()
-    .map(a => c.lerJson(path.join(c.ARQ.pautas, a), null)).filter(Boolean);
+  const todas = lerPautas();
   if (pedida) { const p = todas.find(x => x.id === pedida); if (!p) throw new Error('pauta ' + pedida + ' não existe'); return p; }
-  const fila = todas.filter(p => p.status === 'aprovada' && !p.video);
+  const fila = filaDeProducao(todas);
   if (!fila.length) throw new Error('nenhuma pauta aprovada esperando vídeo');
   return fila[0];
 }
 
 async function principal() {
+  // Modo "só olhar a fila": o workflow usa para não instalar FFmpeg/Python à toa quando não há nada a fazer.
+  if (process.argv.includes('--tem-fila')) {
+    const tem = (process.env.PAUTA || '').trim() || filaDeProducao(lerPautas()).length ? 'sim' : 'nao';
+    c.log('fila de produção: ' + tem);
+    if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'tem=' + tem + '\n');
+    return;
+  }
   let pauta;
   try {
     pauta = escolherPauta();
@@ -140,6 +164,13 @@ async function principal() {
     // conta ao workflow onde está o arquivo, para ele guardar como artefato
     if (process.env.GITHUB_ENV) fs.appendFileSync(process.env.GITHUB_ENV, 'VIDEO_ID=' + pauta.id + '\nVIDEO_MP4=' + res.mp4 + '\n');
     c.log('pronto: ' + res.checagem.duracao.toFixed(1) + ' s, ' + res.checagem.tamanho_mb + ' MB, ' + im.USO.imagens + ' imagens');
+    // Ainda tem pauta esperando vídeo? Pede a próxima produção (ela começa quando esta terminar de salvar).
+    // Um vídeo por execução: assim cada vídeo fica guardado com o próprio nome para o lote de sábado.
+    const resto = filaDeProducao(lerPautas());
+    if (resto.length) {
+      c.log('ainda há ' + resto.length + ' na fila de produção: chamando a próxima');
+      await c.dispararWorkflow('producao.yml', {});
+    }
   } catch (e) {
     await c.avisarErro('produção do vídeo' + (pauta ? ' (' + pauta.id + ')' : ''), e);
     process.exit(1);
@@ -147,4 +178,4 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { montarFrases, montarSegmentos, calcularZoom, produzir, BOTOES_VIDEO };
+module.exports = { montarFrases, montarSegmentos, calcularZoom, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO };

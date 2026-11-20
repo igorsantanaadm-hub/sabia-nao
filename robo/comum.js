@@ -112,6 +112,8 @@ async function chamarTelegram(metodo, corpo) {
       }, 30000);
       const j = await r.json();
       if (j.ok) return j.result;
+      // "muitas mensagens": o Telegram diz quantos segundos esperar
+      if (r.status === 429 && t < 3) { await dormir(((j.parameters && j.parameters.retry_after) || 5) * 1000 + 500); continue; }
       // erro "de verdade" do Telegram (ex.: chat errado): não adianta tentar de novo
       if (r.status >= 400 && r.status < 500 && r.status !== 429) {
         let dica = '';
@@ -142,15 +144,28 @@ async function telegram(texto, botoes) {
 }
 
 // Manda fotos (álbum de até 10) ou um vídeo, enviando o arquivo do disco. Devolve o resultado do Telegram.
+// 3 tentativas: o vídeo levou minutos para ficar pronto, não pode se perder por uma falha de rede.
 async function telegramArquivo(metodo, campos, arquivos) {
-  const form = new FormData();
-  form.append('chat_id', segredo('TELEGRAM_CHAT_ID'));
-  for (const [k, v] of Object.entries(campos || {})) form.append(k, typeof v === 'string' ? v : JSON.stringify(v));
-  for (const [nome, caminho] of Object.entries(arquivos)) form.append(nome, new Blob([fs.readFileSync(caminho)]), path.basename(caminho));
-  const r = await buscar('https://api.telegram.org/bot' + segredo('TELEGRAM_TOKEN') + '/' + metodo, { method: 'POST', body: form }, 180000);
-  const j = await r.json();
-  if (!j.ok) throw new Error('Telegram (' + metodo + '): ' + j.description);
-  return j.result;
+  let ultimo;
+  for (let t = 1; t <= 3; t++) {
+    const form = new FormData();
+    form.append('chat_id', segredo('TELEGRAM_CHAT_ID'));
+    for (const [k, v] of Object.entries(campos || {})) form.append(k, typeof v === 'string' ? v : JSON.stringify(v));
+    for (const [nome, caminho] of Object.entries(arquivos)) form.append(nome, new Blob([fs.readFileSync(caminho)]), path.basename(caminho));
+    let r, j;
+    try {
+      r = await buscar('https://api.telegram.org/bot' + segredo('TELEGRAM_TOKEN') + '/' + metodo, { method: 'POST', body: form }, 180000);
+      j = await r.json().catch(() => ({ description: 'HTTP ' + r.status }));
+    } catch (e) { ultimo = new Error('Telegram (' + metodo + '): sem conexão (' + e.message + ')'); }
+    if (j && j.ok) return j.result;
+    if (j) {
+      ultimo = new Error('Telegram (' + metodo + '): ' + j.description);
+      // erro "de verdade" (ex.: arquivo grande demais): não adianta repetir
+      if (r.status >= 400 && r.status < 500 && r.status !== 429) throw ultimo;
+    }
+    if (t < 3) await dormir(10000 * t);
+  }
+  throw ultimo;
 }
 async function telegramFotos(caminhos, legenda) {
   const midia = caminhos.map((c, i) => Object.assign({ type: 'photo', media: 'attach://f' + i }, i === 0 && legenda ? { caption: legenda.slice(0, 1000) } : {}));

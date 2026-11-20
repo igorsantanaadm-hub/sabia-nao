@@ -3,6 +3,7 @@
 // e manda no Telegram uma mensagem por vídeo com data, hora, título, descrição e hashtags.
 // Você sobe os 7 no YouTube Studio e agenda cada um. O robô não publica nada sozinho.
 const fs = require('fs');
+const os = require('os');
 const path = require('path');
 const { execFileSync } = require('child_process');
 const c = require('./comum');
@@ -57,13 +58,15 @@ async function baixarArtefato(nome, destino) {
   if (art.expired) throw new Error('o vídeo guardado "' + nome + '" expirou');
   const r = await c.buscar('https://api.github.com/repos/' + repo + '/actions/artifacts/' + art.id + '/zip', { headers: cab }, 300000);
   if (!r.ok) throw new Error('não consegui baixar "' + nome + '": HTTP ' + r.status);
-  const zip = destino + '.zip';
+  // descompacta numa pasta só deste vídeo (na pasta do lote já tem os vídeos anteriores, que não podem ser trocados)
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'artefato-'));
+  const zip = path.join(tmp, 'video.zip');
   fs.writeFileSync(zip, Buffer.from(await r.arrayBuffer()));
-  execFileSync('unzip', ['-o', '-j', zip, '-d', path.dirname(destino)], { stdio: 'ignore' });
-  fs.unlinkSync(zip);
-  // o zip tem um mp4 só, com o nome da pauta: renomeia para o nome do lote
-  const mp4 = fs.readdirSync(path.dirname(destino)).find(a => a.endsWith('.mp4') && path.join(path.dirname(destino), a) !== destino);
-  if (mp4) fs.renameSync(path.join(path.dirname(destino), mp4), destino);
+  execFileSync('unzip', ['-o', '-j', zip, '-d', tmp], { stdio: 'ignore' });
+  const mp4 = fs.readdirSync(tmp).find(a => a.endsWith('.mp4'));
+  if (!mp4) throw new Error('o vídeo guardado "' + nome + '" veio sem MP4');
+  fs.copyFileSync(path.join(tmp, mp4), destino);
+  fs.rmSync(tmp, { recursive: true, force: true });
   return destino;
 }
 
