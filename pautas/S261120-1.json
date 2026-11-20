@@ -1,7 +1,7 @@
 {
   "id": "S261120-1",
   "criada_em": "2026-11-20T10:03:44.485Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "O coração da baleia-azul",
   "categoria": "animais",
   "nota": 9.7,
@@ -118,10 +118,16 @@
     {
       "ts": "2026-11-20T10:03:44.485Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-20T14:58:35.140Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 75,
   "mensagens": [
     75
-  ]
+  ],
+  "aprovada_em": "2026-11-20T14:58:35.140Z",
+  "producao_pedida": "2026-11-20T14:58:35.140Z"
 }
