@@ -348,20 +348,22 @@ const pedirHorario = (id, erro) => c.telegram('🕗 horário para ' + id + '\n\n
 async function principal() {
   const cfg = c.lerConfig();
   const meuChat = String(c.segredo('TELEGRAM_CHAT_ID'));
-  // Com a recepção da Cloudflare: lê a fila guardada lá; só confirma (apaga) DEPOIS de salvar no repositório.
-  // Sem ela: lê o Telegram direto, a partir do offset salvo.
-  const offset = (c.lerJson(c.ARQ.offset, {}) || {}).offset || 0;
+  // Lê TUDO o que ainda não foi confirmado e só confirma (apaga) DEPOIS de salvar no repositório (passo --confirmar).
+  // Com a recepção da Cloudflare, a fila fica lá; sem ela, no próprio Telegram.
+  // Antes o robô pedia "a partir do offset X": quando o Telegram recomeçou a numeração abaixo de X (20/11/2026,
+  // como no Jararaca em 16/11), cada leitura apagava os cliques novos sem ler. Por isso: sem offset na leitura.
   const updates = WORKER ? (await worker('/fila')).result || []
-    : await c.chamarTelegram('getUpdates', { offset, timeout: 0, allowed_updates: ['callback_query', 'message'] }) || [];
+    : await c.chamarTelegram('getUpdates', { timeout: 0, allowed_updates: ['callback_query', 'message'] }) || [];
   c.log(updates.length + ' novidade(s) ' + (WORKER ? 'na recepção da Cloudflare' : 'no Telegram'));
-  let ultimo = offset - 1;
+  if (!updates.length) await diagnosticoFilaVazia();
+  let ultimo = -1;
   let produzir = false;   // a produção é chamada UMA vez no fim (várias chamadas seguidas o GitHub cancela)
 
   for (const u of updates) {
     ultimo = Math.max(ultimo, u.update_id);
-    // marca como lida já agora: se o robô travar no meio, a mesma novidade não é processada duas vezes
-    if (WORKER) c.salvarJson(ARQ_CONFIRMAR, { ate: ultimo });
-    else c.salvarJson(c.ARQ.offset, { offset: ultimo + 1, atualizado: new Date().toISOString() });
+    // anota até onde já leu (a confirmação de verdade só acontece depois de salvar no repositório)
+    c.salvarJson(ARQ_CONFIRMAR, { ate: ultimo });
+    c.salvarJson(c.ARQ.offset, { ultimo_lido: ultimo, atualizado: new Date().toISOString() });   // só registro
     try {
       // --- clique em botão
       if (u.callback_query) {
@@ -479,13 +481,26 @@ async function principal() {
   }
 }
 
+// fila vazia: confere com o Telegram se há cliques parados que a leitura não pegou (e avisa, em vez de calar)
+async function diagnosticoFilaVazia() {
+  let info = {};
+  try { info = await c.chamarTelegram('getWebhookInfo', {}) || {}; } catch (e) { return; }
+  let problema = '';
+  if (WORKER && !info.url) problema = 'o webhook do Telegram está desligado: os cliques ficam presos. Rode "Instalar a recepção (Cloudflare)" de novo.';
+  else if (WORKER && info.url.indexOf(WORKER) !== 0) problema = 'o webhook do Telegram aponta para ' + info.url + ', não para a recepção do Sabia.';
+  else if (!WORKER && info.url) problema = 'há um webhook ligado neste bot (' + info.url + '): os cliques vão para lá, não para o robô.';
+  else if (!WORKER && info.pending_update_count > 0) problema = 'o Telegram diz ter ' + info.pending_update_count + ' clique(s) parado(s), mas a leitura voltou vazia.';
+  c.log('webhook: ' + (info.url || 'nenhum') + ' · pendentes no Telegram: ' + (info.pending_update_count || 0));
+  if (problema) { await c.avisarErro('cliques — leitura do Telegram', problema); process.exitCode = 1; }
+}
+
 // Passo final do workflow (node robo/cliques.js --confirmar), só DEPOIS de salvar no repositório:
-// apaga da fila da Cloudflare os cliques já processados. Se o salvamento falhou, eles voltam na próxima rodada.
+// apaga da fila (Cloudflare ou Telegram) os cliques já processados. Se o salvamento falhou, eles voltam na próxima rodada.
 async function confirmar() {
-  if (!WORKER) return;
   const { ate } = c.lerJson(ARQ_CONFIRMAR, {}) || {};
-  if (!Number.isFinite(ate)) { c.log('nada a confirmar'); return; }
-  await worker('/fila/confirmar', { ate });
+  if (!Number.isFinite(ate) || ate < 0) { c.log('nada a confirmar'); return; }
+  if (WORKER) await worker('/fila/confirmar', { ate });
+  else await c.chamarTelegram('getUpdates', { offset: ate + 1, limit: 1, timeout: 0, allowed_updates: ['callback_query', 'message'] });
   fs.unlinkSync(ARQ_CONFIRMAR);
   c.log('cliques confirmados até ' + ate);
 }
