@@ -28,6 +28,18 @@ function montarFrases(roteiro) {
   return lista;
 }
 
+// BLOCO = um trecho de narração gravado de uma vez (gancho, cada cena, fechamento): a fala sai corrida.
+// Cada bloco guarda as frases dele, que depois ganham a duração repartida pelo tamanho.
+function montarBlocos(roteiro) {
+  const blocos = [];
+  for (const f of montarFrases(roteiro)) {
+    const ultimo = blocos[blocos.length - 1];
+    if (ultimo && ultimo.tipo === f.tipo && ultimo.cena === f.cena) { ultimo.frases.push(f); ultimo.texto += ' ' + f.texto; }
+    else blocos.push({ tipo: f.tipo, cena: f.cena, texto: f.texto, frases: [f] });
+  }
+  return blocos;
+}
+
 // Depois que as frases ganham duração, viram os segmentos (legendas) do vídeo
 function montarSegmentos(frases) {
   const segs = [];
@@ -59,13 +71,16 @@ function calcularZoom(segs) {
 // ------------------------------------------------------------------ principal
 async function produzir(pauta, pasta, opcoes = {}) {
   const k = pauta.roteiro;
-  const frases = montarFrases(k);
+  const blocos = montarBlocos(k);
 
-  // 1. narração: uma gravação por frase (o que demora mais; define a duração de tudo)
-  c.log('1/4 narração: ' + frases.length + ' frases');
-  const audios = await voz.gerar(frases.map((f, i) => ({ texto: f.texto, destino: path.join(pasta, 'voz' + String(i).padStart(2, '0') + '.wav') })),
-    c.lerConfig(), pasta);
-  frases.forEach((f, i) => { f.audio = audios[i].destino; f.duracao = audios[i].duracao; });
+  // 1. narração: uma gravação por bloco (define a duração de tudo)
+  c.log('1/4 narração: ' + blocos.length + ' blocos');
+  const narr = await voz.gerar(blocos, c.lerConfig(), pasta);
+  const frases = [];
+  blocos.forEach((b, i) => {
+    const durs = voz.repartirDuracao(b.frases.map(f => f.texto), narr.audios[i].duracao);
+    b.frases.forEach((f, j) => { f.duracao = durs[j]; frases.push(f); });
+  });
   const segs = calcularZoom(montarSegmentos(frases));
 
   // 2. imagens: uma para o gancho e uma por cena (reaproveitadas se já existirem)
@@ -90,8 +105,8 @@ async function produzir(pauta, pasta, opcoes = {}) {
 
   // 4. montagem
   c.log('4/4 montagem');
-  const mp4 = video.montar(segs, frases.map(f => f.audio), pasta, path.join(pasta, pauta.id + '.mp4'));
-  return { mp4, segs, frases, prompts, imagens, checagem: video.conferir(mp4, c.lerConfig()) };
+  const mp4 = video.montar(segs, narr.audios.map(a => a.destino), pasta, path.join(pasta, pauta.id + '.mp4'));
+  return { mp4, segs, frases, prompts, imagens, voz: narr.motor, checagem: video.conferir(mp4, c.lerConfig()) };
 }
 
 // ------------------------------------------------------------------ fila de produção
@@ -141,6 +156,7 @@ async function principal() {
     const legenda = ['🎬 ' + pauta.id + ' · ' + pauta.categoria,
       '📌 ' + pauta.roteiro.titulo,
       '⏱️ ' + res.checagem.duracao.toFixed(1) + ' s · ' + res.checagem.tamanho_mb + ' MB · feito em ' + minutos + ' min',
+      '🎙️ Voz: ' + res.voz,
       res.checagem.problemas.length ? '⚠️ ' + res.checagem.problemas.join(' · ') : '✅ Checagem técnica: tudo certo',
       (pauta.alertas || []).length ? '⚠️ Da pauta: ' + pauta.alertas.join(' · ') : '',
       '', 'Para trocar uma imagem, responda esta mensagem: "cena 2: um micro-ondas antigo"'].filter(Boolean).join('\n');
@@ -151,7 +167,7 @@ async function principal() {
     pauta.video = {
       produzido_em: new Date().toISOString(), duracao: res.checagem.duracao, tamanho_mb: res.checagem.tamanho_mb,
       file_id: msg.video && msg.video.file_id, telegram_msg: msg.message_id, prompts: res.prompts,
-      minutos_producao: Number(minutos), problemas: res.checagem.problemas, versao: (pauta.video ? pauta.video.versao : 0) + 1,
+      minutos_producao: Number(minutos), voz: res.voz, problemas: res.checagem.problemas, versao: (pauta.video ? pauta.video.versao : 0) + 1,
     };
     (pauta.mensagens = pauta.mensagens || []).push(msg.message_id);
     (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'vídeo produzido' });
@@ -178,4 +194,4 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { montarFrases, montarSegmentos, calcularZoom, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO };
+module.exports = { montarFrases, montarBlocos, montarSegmentos, calcularZoom, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO };

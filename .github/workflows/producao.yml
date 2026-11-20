@@ -55,7 +55,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: .kokoro
-          key: kokoro-v1.0-int8
+          key: kokoro-v1.0-fp32
 
       - name: Instalar o FFmpeg (montagem do vídeo)
         if: steps.fila.outputs.tem == 'sim'

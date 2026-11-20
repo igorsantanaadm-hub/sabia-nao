@@ -26,7 +26,14 @@ categorias:
 # ---------------------------------------------------------------- vídeo
 duracao_min_seg: 20
 duracao_max_seg: 60
-voz: pf_dora                      # voz do Kokoro
+# Voz da narração: "gemini" (mais natural; 1 pedido por vídeo na cota grátis) ou "kokoro" (roda no servidor).
+# Se o Gemini falhar ou a cota acabar, o vídeo sai com o Kokoro mesmo (avisa no Telegram).
+voz_motor: gemini
+voz_gemini_modelo: gemini-3.1-flash-tts-preview
+voz_gemini: Kore                  # outras: Puck, Aoede, Leda, Charon... (rode "Amostras de voz" para ouvir)
+voz_gemini_estilo: "Narre em português do Brasil, com voz animada e natural, ritmo de vídeo curto de curiosidades, como quem conta uma novidade surpreendente para um amigo. Faça uma pausa curta entre os parágrafos."
+voz: pf_dora                      # voz do Kokoro (reserva). Outras em português: pm_alex, pm_santa
+velocidade_voz: 1.05              # velocidade do Kokoro (1.0 = normal)
 passos_imagem: 4                  # qualidade/custo das imagens (4 = padrão do modelo; 8 = máximo, gasta o dobro)
 
 # ---------------------------------------------------------------- publicação
