@@ -1,7 +1,7 @@
 {
   "id": "S261115-5",
   "criada_em": "2026-11-15T15:25:37.111Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "Árvores e comunicação subterrânea",
   "categoria": "ciência do cotidiano",
   "nota": 9.3,
@@ -135,11 +135,34 @@
     {
       "ts": "2026-11-16T01:59:20.910Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-20T02:02:53.436Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 40,
   "mensagens": [
-    40
+    40,
+    71
   ],
-  "aprovada_em": "2026-11-16T01:59:20.910Z"
+  "aprovada_em": "2026-11-16T01:59:20.910Z",
+  "video": {
+    "produzido_em": "2026-11-20T02:02:53.435Z",
+    "duracao": 14.666667,
+    "tamanho_mb": 3.4,
+    "file_id": "BAACAgEAAxkDAANHav-qTRhL12I3Q-5o4uIuX6Pf5TEAAucIAAIvMAABRORhHQUn7mLdPQQ",
+    "telegram_msg": 71,
+    "prompts": [
+      "A dense green forest with glowing lines underground connecting the tree roots",
+      "Two tall trees in a forest with visible roots growing deep into the soil",
+      "Microscopic view of underground fungi threads wrapping around tree roots in the dirt",
+      "A close-up of mushrooms growing near the base of a tree in the forest soil"
+    ],
+    "minutos_producao": 2.3,
+    "problemas": [
+      "curto demais: 14.7 s"
+    ],
+    "versao": 1
+  }
 }
