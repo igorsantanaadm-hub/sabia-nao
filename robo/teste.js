@@ -432,4 +432,24 @@ t('resumo diário: avisa quando uma pauta aprovada ficou sem vídeo', () => {
   assert.ok(!rt.resumo([recente], cfg, new Date('2026-11-18T23:00:00Z')).includes('sem vídeo'));
 });
 
+// ================================================================== voz em blocos (20/11)
+t('voz: roteiro vira blocos (gancho, cada cena, fechamento) gravados de uma vez', () => {
+  const pr2 = require('./producao');
+  const bl = pr2.montarBlocos({ gancho_fala: 'Sabia disso?', cenas: [{ fala: 'Primeira frase. Segunda frase.', tela: 'x' }, { fala: 'Outra.', tela: 'y' }], fechamento_fala: 'E você?' });
+  assert.deepStrictEqual(bl.map(b => b.tipo + b.cena), ['gancho-1', 'cena0', 'cena1', 'fechamento-2']);
+  assert.strictEqual(bl[1].texto, 'Primeira frase. Segunda frase.');
+  assert.strictEqual(bl[1].frases.length, 2);
+});
+
+t('voz do Gemini: o áudio único é cortado nos silêncios mais perto de cada divisa', () => {
+  const v2 = require('./voz');
+  const sil = v2.lerSilencios('[silencedetect] silence_start: 2.1\n[silencedetect] silence_end: 2.5 | silence_duration: 0.4\n' +
+    'silence_start: 5.0\nsilence_end: 5.2\nsilence_start: 9.8\nsilence_end: 10.2\n');
+  assert.deepStrictEqual(sil, [{ inicio: 2.1, fim: 2.5 }, { inicio: 5, fim: 5.2 }, { inicio: 9.8, fim: 10.2 }]);
+  // 3 blocos de tamanhos 20, 60, 20 num áudio de 12 s: divisas esperadas em 2,4 s e 9,6 s
+  assert.deepStrictEqual(v2.escolherCortes(sil, 12, [20, 60, 20]), [2.3, 10]);
+  // sem silêncio nenhum: corta pela proporção do texto
+  assert.deepStrictEqual(v2.escolherCortes([], 10, [50, 50]), [5]);
+});
+
 console.log('\n' + n + ' testes passaram.');

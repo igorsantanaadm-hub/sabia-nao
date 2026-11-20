@@ -1,14 +1,17 @@
-// 🎙️ Narração com Kokoro-82M. O modelo roda no próprio servidor (CPU), sem custo e sem API.
-// Este arquivo só prepara os trechos e chama o script Python ferramentas/voz.py.
+// 🎙️ Narração do vídeo. Duas vozes, sem custo:
+//   1. Gemini (Google AI Studio, mesma chave GEMINI_API_KEY): a mais natural. UM pedido por vídeo (a cota grátis é pequena).
+//   2. Kokoro-82M (roda no próprio servidor, sem internet): reserva, usada se o Gemini falhar ou acabar a cota.
+// A narração é gravada por BLOCO (gancho, cada cena, fechamento) — não frase por frase — para a fala sair corrida.
 const fs = require('fs');
 const path = require('path');
-const { execFileSync } = require('child_process');
+const { execFileSync, spawnSync } = require('child_process');
 const c = require('./comum');
 
-// Arquivos do modelo (baixados do GitHub oficial do kokoro-onnx; ficam em cache no servidor)
+// Arquivos do Kokoro (baixados do GitHub oficial do kokoro-onnx; ficam em cache no servidor).
+// Modelo completo (fp32, ~310 MB): soa melhor que o compactado (int8) que usávamos antes.
 const PASTA_MODELO = process.env.KOKORO_DIR || path.join(c.RAIZ, '.kokoro');
 const ARQUIVOS = {
-  modelo: { nome: 'kokoro-v1.0.int8.onnx', url: 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx' },
+  modelo: { nome: 'kokoro-v1.0.onnx', url: 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx' },
   vozes: { nome: 'voices-v1.0.bin', url: 'https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin' },
 };
 
@@ -28,14 +31,13 @@ async function baixarModelo() {
 }
 
 // ------------------------------------------------------------------ divisão do texto
-// A NARRAÇÃO é gerada por frase (assim a entonação fica natural).
 // A LEGENDA é dividida em pedaços curtos, fáceis de ler, e a duração de cada pedaço
-// é proporcional ao tamanho dele dentro da frase.
+// é proporcional ao tamanho dele dentro do trecho de áudio.
 const PALAVRAS_MAX = 7;
 // Palavras que não podem ficar sozinhas no fim de uma linha de legenda
 const FRACAS = new Set(('de da do das dos em no na nos nas por pelo pela para pra com sem sob sobre entre ate ' +
   'que quem qual e ou mas nem se a o as os um uma uns umas ao aos à às seu sua seus suas').split(' '));
-const semAcento = w => w.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const semAcento = w => w.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
 function frases(texto) {
   return String(texto || '').trim().split(/(?<=[.!?…])\s+/).map(f => f.trim()).filter(Boolean);
@@ -65,26 +67,127 @@ function dividirLegenda(frase) {
   return saida;
 }
 
-// Reparte a duração de uma frase entre os pedaços de legenda, pelo tamanho de cada um
+// Reparte uma duração entre pedaços de texto, pelo tamanho de cada um (a soma bate exatamente)
 function repartirDuracao(pedacos, duracao) {
-  const pesos = pedacos.map(p => Math.max(4, p.length));
+  const pesos = pedacos.map(p => Math.max(4, String(p).length));
   const total = pesos.reduce((a, b) => a + b, 0);
   const durs = pesos.map(p => (p / total) * duracao);
-  // acerta o arredondamento no último pedaço, para a soma bater exatamente
   const somaMenosUm = durs.slice(0, -1).reduce((a, b) => a + b, 0);
   durs[durs.length - 1] = duracao - somaMenosUm;
   return durs;
 }
 
-// ------------------------------------------------------------------ geração
-// trechos = [{ texto, destino }] → devolve [{ destino, duracao }]
-async function gerar(trechos, cfg, pasta) {
+// ------------------------------------------------------------------ cortes do áudio do Gemini
+// O Gemini devolve o vídeo inteiro num áudio só. Para sincronizar as legendas, cortamos nos silêncios
+// entre os blocos: para cada divisa esperada (pelo tamanho do texto), pega o silêncio mais perto.
+// silencios = [{ inicio, fim }] (segundos) · pesos = tamanho do texto de cada bloco → devolve os pontos de corte
+function escolherCortes(silencios, total, pesos) {
+  const soma = pesos.reduce((a, b) => a + b, 0) || 1;
+  const cortes = [];
+  let acumulado = 0, anterior = 0;
+  for (let i = 0; i < pesos.length - 1; i++) {
+    acumulado += pesos[i];
+    const esperado = total * acumulado / soma;
+    const folga = Math.max(1.5, total * 0.12);   // até onde aceitamos procurar um silêncio
+    let melhor = null;
+    for (const s of silencios) {
+      const meio = (s.inicio + s.fim) / 2;
+      if (meio <= anterior + 0.3 || Math.abs(meio - esperado) > folga) continue;
+      if (!melhor || Math.abs(meio - esperado) < Math.abs(melhor - esperado)) melhor = meio;
+    }
+    const corte = melhor != null ? melhor : Math.max(esperado, anterior + 0.3);
+    cortes.push(Number(corte.toFixed(3)));
+    anterior = corte;
+  }
+  return cortes;
+}
+// Lê a saída do filtro "silencedetect" do FFmpeg
+function lerSilencios(texto) {
+  const lista = [];
+  let inicio = null;
+  for (const l of String(texto || '').split('\n')) {
+    const a = l.match(/silence_start:\s*(-?[\d.]+)/); if (a) inicio = Math.max(0, Number(a[1]));
+    const b = l.match(/silence_end:\s*([\d.]+)/); if (b && inicio != null) { lista.push({ inicio, fim: Number(b[1]) }); inicio = null; }
+  }
+  return lista;
+}
+
+// ------------------------------------------------------------------ voz 1: Gemini
+const ESTILO_PADRAO = 'Narre em português do Brasil, com voz animada e natural, ritmo de vídeo curto de curiosidades, ' +
+  'como quem conta uma novidade surpreendente para um amigo. Faça uma pausa curta entre os parágrafos.';
+async function gerarGemini(blocos, cfg, pasta, voz) {
+  const modelo = cfg.voz_gemini_modelo || 'gemini-3.1-flash-tts-preview';
+  const texto = (cfg.voz_gemini_estilo || ESTILO_PADRAO) + ' Leia exatamente o texto abaixo, sem acrescentar nem tirar palavras:\n\n' +
+    blocos.map(b => b.texto).join('\n\n');
+  const corpo = {
+    contents: [{ parts: [{ text: texto }] }],
+    generationConfig: { responseModalities: ['AUDIO'],
+      speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voz || cfg.voz_gemini || 'Kore' } } } },
+  };
+  let j, ultimo = '';
+  for (let t = 1; t <= 2 && !j; t++) {
+    const r = await c.buscar('https://generativelanguage.googleapis.com/v1beta/models/' + modelo + ':generateContent', {
+      method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': c.segredo('GEMINI_API_KEY') },
+      body: JSON.stringify(corpo),
+    }, 240000);
+    if (r.ok) { j = await r.json(); break; }
+    ultimo = 'HTTP ' + r.status + ' ' + (await r.text()).slice(0, 200);
+    if (r.status === 429) throw new Error('acabou a cota grátis de voz do Gemini de hoje (' + ultimo + ')');
+    if (r.status === 404) throw new Error('o modelo de voz "' + modelo + '" do config.yml não existe mais (' + ultimo + ')');
+    if (t < 2 && r.status >= 500) await c.dormir(20000); else if (r.status < 500) break;
+  }
+  if (!j) throw new Error('Gemini (voz): ' + ultimo);
+  const parte = ((((j.candidates || [])[0] || {}).content || {}).parts || []).find(p => p.inlineData && p.inlineData.data);
+  if (!parte) throw new Error('Gemini (voz): resposta sem áudio');
+  // PCM puro, 24 kHz, mono, 16 bits → WAV
+  const taxa = Number((String(parte.inlineData.mimeType || '').match(/rate=(\d+)/) || [])[1]) || 24000;
+  const pcm = path.join(pasta, 'gemini.pcm'), inteiro = path.join(pasta, 'gemini.wav');
+  fs.writeFileSync(pcm, Buffer.from(parte.inlineData.data, 'base64'));
+  execFileSync('ffmpeg', ['-y', '-v', 'error', '-f', 's16le', '-ar', String(taxa), '-ac', '1', '-i', pcm, inteiro]);
+  return cortarBlocos(inteiro, blocos, pasta);
+}
+
+// Corta o áudio inteiro em um arquivo por bloco, nos silêncios entre eles
+function cortarBlocos(inteiro, blocos, pasta) {
+  const total = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', inteiro], { encoding: 'utf8' }).trim());
+  const det = spawnSync('ffmpeg', ['-v', 'info', '-i', inteiro, '-af', 'silencedetect=noise=-35dB:d=0.15', '-f', 'null', '-'], { encoding: 'utf8' });
+  const cortes = escolherCortes(lerSilencios(det.stderr), total, blocos.map(b => b.texto.length));
+  const limites = [0].concat(cortes, [total]);
+  return blocos.map((b, i) => {
+    const destino = path.join(pasta, 'voz' + String(i).padStart(2, '0') + '.wav');
+    execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', inteiro, '-ss', limites[i].toFixed(3), '-to', limites[i + 1].toFixed(3),
+      '-c:a', 'pcm_s16le', '-ar', '24000', '-ac', '1', destino]);
+    return { destino, duracao: limites[i + 1] - limites[i] };
+  });
+}
+
+// ------------------------------------------------------------------ voz 2: Kokoro (reserva)
+async function gerarKokoro(blocos, cfg, pasta, voz) {
   await baixarModelo();
+  const trechos = blocos.map((b, i) => ({ texto: b.texto, destino: path.join(pasta, 'voz' + String(i).padStart(2, '0') + '.wav') }));
   const pedido = path.join(pasta, 'pedido-voz.json');
-  c.salvarJson(pedido, Object.assign(caminhos(), { voz: cfg.voz || 'pf_dora', velocidade: cfg.velocidade_voz || 1.0, trechos }));
+  c.salvarJson(pedido, Object.assign(caminhos(), { voz: voz || cfg.voz || 'pf_dora', velocidade: cfg.velocidade_voz || 1.0, trechos }));
   const saida = execFileSync('python3', [path.join(c.RAIZ, 'ferramentas', 'voz.py'), pedido],
     { encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'], maxBuffer: 10 * 1024 * 1024 });
   return JSON.parse(saida.trim().split('\n').pop());
 }
 
-module.exports = { gerar, frases, dividirLegenda, repartirDuracao, baixarModelo, caminhos, PASTA_MODELO, PALAVRAS_MAX };
+// ------------------------------------------------------------------ escolha da voz
+// blocos = [{ texto }] → { audios: [{ destino, duracao }], motor: 'texto para mostrar no Telegram' }
+// Se o Gemini falhar, usa o Kokoro e conta o motivo (o vídeo nunca deixa de sair por causa da voz).
+async function gerar(blocos, cfg, pasta) {
+  if ((cfg.voz_motor || 'gemini') === 'gemini') {
+    try {
+      const audios = await gerarGemini(blocos, cfg, pasta);
+      return { audios, motor: 'Gemini (' + (cfg.voz_gemini || 'Kore') + ')' };
+    } catch (e) {
+      c.log('voz do Gemini falhou, usando o Kokoro: ' + e.message);
+      const audios = await gerarKokoro(blocos, cfg, pasta);
+      return { audios, motor: 'Kokoro (reserva: ' + e.message.slice(0, 120) + ')' };
+    }
+  }
+  return { audios: await gerarKokoro(blocos, cfg, pasta), motor: 'Kokoro (' + (cfg.voz || 'pf_dora') + ')' };
+}
+
+module.exports = { gerar, gerarGemini, gerarKokoro, cortarBlocos, escolherCortes, lerSilencios, frases, dividirLegenda,
+  repartirDuracao, baixarModelo, caminhos, PASTA_MODELO, PALAVRAS_MAX };

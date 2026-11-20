@@ -12,7 +12,7 @@ import numpy as np
 import soundfile as sf
 from kokoro_onnx import Kokoro
 
-PAUSA_FIM = 0.18   # respiro curto no fim de cada trecho, para a fala não ficar "colada"
+PAUSA_FIM = 0.3    # respiro no fim de cada bloco (gancho, cena), como a pausa natural entre parágrafos
 
 
 def main(caminho_pedido):

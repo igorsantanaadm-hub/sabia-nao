@@ -1,0 +1,60 @@
+name: Amostras de voz
+
+# Só roda quando você clica em "Run workflow". Manda no Telegram o mesmo texto em várias vozes.
+on:
+  workflow_dispatch:
+    inputs:
+      pauta:
+        description: 'ID da pauta (ex.: S261115-3). Vazio = a última com vídeo'
+        required: false
+        default: ''
+      vozes_gemini:
+        description: 'Vozes do Gemini, separadas por vírgula (cada uma gasta 1 pedido da cota do dia)'
+        required: false
+        default: 'Kore, Puck, Aoede'
+
+permissions:
+  contents: read
+
+jobs:
+  amostras:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v4
+
+      - name: Preparar o Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Preparar o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Guardar o modelo de voz entre as execuções
+        uses: actions/cache@v4
+        with:
+          path: .kokoro
+          key: kokoro-v1.0-fp32
+
+      - name: Instalar FFmpeg, dependências e a voz (Kokoro)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+          pip install --quiet kokoro-onnx soundfile
+
+      - name: Testar as regras (se falhar, o robô não roda)
+        run: npm test
+
+      - name: Gerar e mandar as amostras
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PAUTA: ${{ inputs.pauta }}
+          VOZES_GEMINI: ${{ inputs.vozes_gemini }}
+        run: node robo/amostra_voz.js
