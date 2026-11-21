@@ -1,7 +1,7 @@
 {
   "id": "S261121-5",
   "criada_em": "2026-11-21T23:38:32.818Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A quantidade de bactérias no corpo",
   "categoria": "corpo humano",
   "nota": 9,
@@ -158,6 +158,10 @@
     {
       "ts": "2026-11-21T23:47:41.899Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-21T23:48:09.710Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 102,
@@ -184,6 +188,7 @@
     "minutos_producao": 2.1,
     "voz": "Gemini (Kore)",
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-21T23:48:09.710Z"
   }
 }

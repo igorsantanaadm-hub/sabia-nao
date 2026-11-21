@@ -1,7 +1,7 @@
 {
   "id": "S261121-4",
   "criada_em": "2026-11-21T23:38:32.818Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A cor original dos flamingos",
   "categoria": "animais",
   "nota": 9.3,
@@ -152,6 +152,10 @@
     {
       "ts": "2026-11-21T23:44:17.602Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-21T23:48:08.367Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 101,
@@ -177,6 +181,7 @@
     "problemas": [
       "curto demais: 15.5 s"
     ],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-21T23:48:08.367Z"
   }
 }
