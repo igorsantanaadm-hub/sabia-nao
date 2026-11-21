@@ -4,9 +4,10 @@ on:
   repository_dispatch:            # a recepção da Cloudflare chama na hora do clique ou do horário agendado
     types: [telegram, agendada]
   schedule:
-    # De 2 em 2 horas, das 7h33 às 23h33 de Brasília (UTC = Brasília + 3)
-    - cron: '33 10-22/2 * * *'   # 7h33, 9h33, 11h33, 13h33, 15h33, 17h33, 19h33
-    - cron: '33 0,2 * * *'       # 21h33, 23h33
+    # Rede de segurança a cada 3 h (desde 21/11/2026): quem chama o robô na hora do clique é a recepção da
+    # Cloudflare. Esta rodada só pega o que escapou (disparo que o GitHub não atendeu, agendada perdida).
+    # SE DESINSTALAR A RECEPÇÃO, volte para '33 10-22/2 * * *' e '33 0,2 * * *' (de 2 em 2 h, 7h33 às 23h33).
+    - cron: '33 */3 * * *'       # UTC 0h33, 3h33… = Brasília 21h33, 0h33, 3h33, 6h33, 9h33, 12h33, 15h33, 18h33
   workflow_dispatch:              # botão "Run workflow" para ler os cliques na hora
 
 permissions:
