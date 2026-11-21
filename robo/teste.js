@@ -376,7 +376,7 @@ t('lote: casa os vídeos aprovados com dia e horário (12h e 19h alternando)', (
   assert.deepStrictEqual(fila.map(f => f.posicao), [1, 2, 3]);
   assert.strictEqual(fila[0].arquivo, '1-seg-12h00-titulo-numero-1.mp4');
   const msg = lt.mensagemDoVideo(fila[0]);
-  assert.ok(msg.includes('23/11/2026') && msg.includes('12:00') && msg.includes('TÍTULO') && msg.includes('sintético'));
+  assert.ok(msg.includes('23/11/2026') && msg.includes('12:00') && msg.includes('TÍTULO DO YOUTUBE') && msg.includes('Buffer') && msg.includes('TikTok'));
 });
 
 t('lote: nome de arquivo sem acento nem espaço', () => {
