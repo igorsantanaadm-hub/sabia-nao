@@ -1,0 +1,153 @@
+{
+  "id": "S261121-4",
+  "criada_em": "2026-11-21T23:38:32.818Z",
+  "status": "aguardando",
+  "tema": "A cor original dos flamingos",
+  "categoria": "animais",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "A cor original dos flamingos",
+    "categoria": "animais",
+    "fato": "Os flamingos nascem com penas cinzentas ou brancas, adquirindo sua famosa coloração rosa devido aos pigmentos carotenoides presentes nos alimentos que consomem.",
+    "por_que_surpreende": "Revela que a cor icônica do animal não é genética, mas totalmente derivada da dieta.",
+    "busca": "flamingo pink color diet carotenoids science",
+    "nota_surpresa": 8,
+    "nota_visual": 10,
+    "nota_checavel": 10,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Os flamingos nascem com penas cinzentas ou brancas",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "Eles adquirem sua coloração rosa devido aos pigmentos carotenoides presentes nos alimentos que consomem",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 6,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "Os flamingos nascem com penas cinzentas ou esbranquiçadas e adquirem sua coloração rosa devido aos pigmentos carotenoides presentes nos alimentos que consomem.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente respaldado pelas fontes científicas fornecidas, que confirmam a cor original dos filhotes e a origem dietética da coloração rosa por meio dos carotenoides.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Why are Flamingos Pink? | Color & Characteristics - Lesson | Study.com",
+      "url": "https://study.com/academy/lesson/why-are-flamingos-pink.html",
+      "dominio": "study.com",
+      "trecho": "When the flamingo's carotenoid-rich food is digested, digestive enzymes detach the carotenoid from the proteins. The pigments are eventually transferred to the bird's growing feathers. Over time, as the flamingo's feathers continue to grow, they get their familiar pink shade. The more a flamingo eats a diet rich in carotenoid, the pinker their feathers get. Remove carotenoid from their diet, and a flamingo's feathers would slowly return to a pale gray color. [...] Flamingos Foraging for Food Flamingos Foraging for Food Much of flamingo’s diet consists of algae, small crustaceans (mollusks and shrimp), insect larvae, and small fish. Both shrimp and blue-green algae are high in carotenoids. Enzymes in the flamingo’s body break down the red-orange carotenoid pigments in these foods. The pigments are then absorbed by fats in the liver and deposited to different areas of the flamingo’s body. ",
+      "completo": "Why are Flamingos Pink? Color & Characteristics What causes a flamingo to turn pink? Carotenoids are pigments that are red-orange in color. When flamingos eat foods containing carotenoids, the pigment is transferred to their body and broken down causing the flamingo to be pink. Are flamingos pink because they eat shrimp? Flamingos are pink because they eat foods high in carotenoids. Carotenoids are pigments that are orange-red in color. Shrimp contain carotenoids. What is the original color of a flamingo? When flamingos are born, they are not pink. Instead they are grey in color. They can also be white in color. Recommended lessons and courses for you Nature provides us with an amazing variety of plants and animals that come in all different shapes and sizes. Flamingos are no exception to the diversity we see in nature. The pink color and thin, long legs of flamingos provide the distinct characteristics we see in these birds. Notice the grey baby chick in the middle being cared for by its parents. The baby chick is a flamingo. Why isn’t it pink? Baby Flamingo --- Baby Flamingo It may be surprising to learn; flamingos are not born pink. Instead, their color change is a result of environmental factors. This is similar to how skin can darken after exposure to sunlight. Flamingos belong to the family Phoenicopteridae. They have long legs, webbed feet, short tails, long, thin, flexible necks, and pink to reddish plumage (feathers). They can range from 80 to 160 centimeters in height and 2.5 to 3.5 kilograms in weight. Look closely at their beak, and you will find the tip is curved downward. This helps them filter out small organisms in water as they feed. Flamingos are considered to be the most specialized filter-feeding birds. Filter feeders are organisms that feed by filtering food and nutrients from the water. Flamingo Beak --- Flamingo Beak Habitat Flamingos can usually be found in wading (walking) through fresh or brackish shallow waters. They are nomads since they do not generally have permeant homes. Although they are not considered migratory birds, flamingo colonies will move when water levels and/or unfavorable climate changes occur. The colonies will seek other areas that are more suitable for feeding and breeding. Some species of flamingos migrate short distances to ensure adequate food for survival in different seasons. These flamingo species will generally return to their native colony for breeding. Social Characteristics Flamingoes are considered social birds and can be found in flocks of a few pairs, increasing to tens of thousands. Colony of Flamingos --- Colony of Flamingos Unlike many birds, flamingos need to run and gain speed before taking flight. Once in flight, they stick together and fly in different formations to help them take advantage of wind currents. Different Species There are six species of flamingos. Species Location Population Size --- --- --- Lesser flamingo Parts of Africa and India 1.5 to 2.5 million Greater flamingo Most Widespread- Southern Europe, Africa, South-East Asia, parts of America and Caribbean 500,000 to 600,000 Chilean flamingo South America 200,000 James’ flamingo South America 64,000 Andean flamingo High Andes of South America 33,900 and decreasing in population size Caribbean/American flamingo Caribbean Islands, Central/South America 850,000 to 880,000 Source: Avian Report Evolutionary History Early evolutionary studies showed genetic similarities between flamingos, storks, herons, ibices, and spoonbills. As genetic studies advanced, it was determined the closest relatives of flamingos are grebes. Grebe --- Grebe Flamingoes and grebes share a similar square bone structure that connects the jaw and skull. A square bone fossil was located in Asia and has been dated to be over 55 million years ago. This does not mean flamingoes existed 55 million years ago, rather ancestors of modern flamingos first appeared in Asia. Molecular and DNA evidence also supports the evidence there is an e"
+    },
+    {
+      "n": 2,
+      "titulo": "Why Are Flamingos Pink? | Britannica",
+      "url": "https://www.britannica.com/story/why-are-flamingos-pink",
+      "dominio": "britannica.com",
+      "trecho": "For flamingos, the phrase “You are what you eat” holds more truth than it might for humans. The bright pink color of flamingos comes from beta-carotene, a red-orange pigment that’s found in high amounts within the algae, brine fly larvae, and brine shrimp that flamingos eat in their wetland environment. In the digestive system, enzymes break down carotenoids into pigments that are absorbed by fats in the liver and deposited, for flamingos, in the feathers and skin. To actually color those [...] color those external attributes, carotenoids must be ingested in very large amounts. Because the flamingo diet is nearly exclusively carotenoid-filled delicacies, the birds have no problem coloring themselves. Humans, on the other hand, would need to eat quite a lot of carrots (a food so rich in carotenoids that it gave the pigments their name) to turn their skin a shade of orange. [...] Flamingos",
+      "completo": "Related Topics: Flamingo Carotenoid Preferred Source tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews. verified Cite Why Are Flamingos Pink? Flamingos are long-legged wading birds that are usually covered in bright pink feathers. With a name that derives from the Spanish or Portuguese word meaning “flame-colored,” the birds are known for their vibrant appearance. The pink of their feathers, though it is their most famous quality, is not a hereditary trait. Flamingos are in fact born a dull gray. So, if it’s not part of their DNA, why do these birds take on shades of pink? For flamingos, the phrase “You are what you eat” holds more truth than it might for humans. The bright pink color of flamingos comes from beta-carotene, a red-orange pigment that’s found in high amounts within the algae, brine fly larvae, and brine shrimp that flamingos eat in their wetland environment. In the digestive system, enzymes break down carotenoids into pigments that are absorbed by fats in the liver and deposited, for flamingos, in the feathers and skin. To actually color those external attributes, carotenoids must be ingested in very large amounts. Because the flamingo diet is nearly exclusively carotenoid-filled delicacies, the birds have no problem coloring themselves. Humans, on the other hand, would need to eat quite a lot of carrots (a food so rich in carotenoids that it gave the pigments their name) to turn their skin a shade of orange. There are six different species of flamingos, which are found in various places around the world. Because habitat and food sources vary from place to place and season to season, the birds’ colors also vary. Some flamingos are darker or brighter shades of pink, others are more orange or red, and still others are pure white."
+    },
+    {
+      "n": 3,
+      "titulo": "Why Flamingo Feathers Turn Pink From Their Diet - Animals Around The Globe",
+      "url": "https://www.animalsaroundtheglobe.com?p=353968",
+      "dominio": "animalsaroundtheglobe.com",
+      "trecho": "What makes carotenoids special is that animals generally cannot produce these compounds on their own—they must obtain them through their diet. When flamingos consume food rich in these pigments, their digestive system breaks down the food, and the carotenoids are absorbed into the bloodstream. The bird’s liver then processes these compounds, and they eventually make their way to developing feathers during molt periods. This process of pigment deposition in feathers is called “pigmentation,” and [...] From the liver, these processed carotenoids travel through the bloodstream to various tissues, including developing feathers. During feather growth, specialized cells called chromatophores can incorporate the pigments into the keratin structure of the feather. This incorporation happens during the molt cycle when old feathers are shed and new ones grow in. The concentration of carotenoids in",
+      "completo": "Animals Around The Globe Why Flamingo Feathers Turn Pink From Their Diet Published: July 22, 2026 Author: Author Muhammad Sadiq Home » Wildlife » Why Flamingo Feathers Turn Pink From Their Diet Flamingos stand as one of nature’s most recognizable birds, their vibrant pink feathers making them instant icons in the animal kingdom. These elegant wading birds, found across the Americas, Caribbean, Africa, Asia, and Europe, captivate our imagination with their distinctive coloration. However, what many people don’t realize is that flamingos aren’t born with their signature pink plumage. Instead, their feathers naturally range from grayish-white to pale ivory when they first hatch. The transformation to their famous pink hue comes through one of the most fascinating dietary color adaptations in the animal world. The process by which flamingos obtain their color represents a perfect example of how diet can directly influence physical appearance in the animal kingdom. Unlike many other colorful birds that produce pigments internally through genetic processes, flamingos actually acquire their coloration from external sources—specifically, the foods they consume. This phenomenon, where an animal’s diet directly influences its appearance, offers a remarkable window into the interconnection between ecosystem, diet, and physical characteristics in nature. The Science of Carotenoid Pigments At the heart of the flamingo’s pink coloration are compounds called carotenoids—natural pigments found in many plants, algae, and some bacteria. Carotenoids are responsible for the red, orange, and yellow colors in many fruits and vegetables that humans consume, such as carrots, tomatoes, and bell peppers. These pigments serve as antioxidants and play crucial roles in photosynthesis in plants. In the case of flamingos, specific carotenoids called canthaxanthin and astaxanthin are particularly important. These red-orange carotenoid pigments are abundant in the flamingo’s diet and ultimately make their way into the bird’s feathers, skin, and even legs. What makes carotenoids special is that animals generally cannot produce these compounds on their own—they must obtain them through their diet. When flamingos consume food rich in these pigments, their digestive system breaks down the food, and the carotenoids are absorbed into the bloodstream. The bird’s liver then processes these compounds, and they eventually make their way to developing feathers during molt periods. This process of pigment deposition in feathers is called “pigmentation,” and it’s particularly efficient in flamingos compared to many other bird species. The Flamingo’s Specialized Diet pink flamingos on water during daytime pink flamingos on water during daytime Flamingos feed primarily by wading in shallow waters where they engage in a unique feeding behavior. They turn their heads upside down and use their specialized beaks as filtering devices. Their distinctive bill structure contains lamellae—comb-like structures that allow them to filter out small organisms from the water. As they sweep their bills through the water or mud, they trap tiny aquatic invertebrates, algae, and other microorganisms. The main sources of carotenoids in a flamingo’s diet include blue-green algae, diatoms, small crustaceans (particularly brine shrimp), mollusks, and insect larvae. Particularly important in their diet are brine shrimp and blue-green algae (cyanobacteria), both rich in carotenoids. These organisms thrive in the saline and alkaline lakes where many flamingo species prefer to feed. The algae themselves contain carotenoids for their own biological processes, while the small crustaceans accumulate these pigments by feeding on the algae. When flamingos consume these organisms, they’re essentially harvesting concentrated packages of carotenoids that have already been collected from the environment and processed by other creatures—a form of pigment bioaccumulation. From Digestion to Deposition: How Carot"
+    },
+    {
+      "n": 4,
+      "titulo": "For Some Species, You Really Are What You Eat",
+      "url": "https://www.smithsonianmag.com/science-nature/for-some-species-you-really-are-what-you-eat-40747423",
+      "dominio": "smithsonianmag.com",
+      "trecho": "Flamingos are born with gray plumage. They get their rosy hue pink by ingesting a type of organic pigment called a carotenoid. They obtain this through their main food source, brine shrimp, which feast on microscopic algae that naturally produce carotenoids. Enzymes in the flamingos’ liver break down the compounds into pink and orange pigment molecules, which are then deposited into the birds’ feathers, legs and beaks. If flamingos didn’t feed on brine shrimp, their blushing plumage would [...] Flamingos depend on plant-derived chemical compounds to color their feathers, legs and beaks. Flamingos depend on plant-derived chemical compounds to color their feathers, legs and beaks. Flickr user longhorndave Pop quiz: Why are flamingos pink? If you answered that it’s because of what they eat—namely shrimp—you’re right. But there’s more to the story than you might think. [...] In captivity, th",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "THE COLORFUL DIET - by Rida Fatima - Jose Feneque, DVM",
+      "url": "https://josefenequedvm.substack.com/p/the-colorful-diet",
+      "dominio": "josefenequedvm.substack.com",
+      "trecho": "Leave a comment THE BIOCHEMICAL TRANSFORMATION The transformation of carotenoids into pink feathers involves a complex biochemical process. When flamingos consume carotenoid-rich food, the pigments are absorbed in the digestive system and transported to the liver. In the liver, enzymes convert these pigments into more colorful molecules and then distribute them throughout the body. The flamingo eventually deposits the pigments in its growing feathers. [...] Flamingos' captivating pink hue is a direct result of their carotenoid-rich diet. The pigments that give flamingos their distinctive pink plumage are digested and deposited in their feathers from the algae, crabs, and invertebrates they ingest. Despite their aesthetic value, carotenoids are essential for flamingos' immune systems and general health. Knowing the connection between flamingos, food, and color highlights the significance ",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Why Are Flamingos Pink? And Other Flamingo Facts | Smithsonian's National Zoo and Conservation Biology Institute",
+      "url": "https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts",
+      "dominio": "nationalzoo.si.edu",
+      "trecho": "Flamingos really are what they eat. Many plants produce natural red, yellow or orange pigments, called carotenoids. Carotenoids give carrots their orange color or turn ripe tomatoes red. They are also found in the microscopic algae that brine shrimp eat. As a flamingo dines on algae and brine shrimp, its body metabolizes the pigments — turning its feathers pink. 3. Flamingos are filter feeders and turn their heads “upside down” to eat. [...] The term filter feeder may conjure images of baleen whales or oyster reefs, but flamingos are filter feeders too. They eat algae, small seeds, tiny crustaceans (like brine shrimp), fly larvae, and other plants and animals that live in shallow waters. [...] The Smithsonian’s National Zoo has been home to flamingos since around its founding more than 130 years ago. Bird House keepers have worked to breed flamingos since the early ‘90s and have welcomed",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Science says flamingos don't start out pink: Here's how their food changes ...",
+      "url": "https://m.economictimes.com/news/international/us/science-says-flamingos-dont-start-out-pink-heres-how-their-food-changes-the-color-of-their-feathers/articleshow/133886903.cms",
+      "dominio": "m.economictimes.com",
+      "trecho": "Canthaxanthin is one of the major carotenoids associated with flamingo coloration. Astaxanthin and other carotenoid derivatives can also",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Flamingos nascem cinzas!",
+    "gancho_tela": "Flamingos nascem cinzas!",
+    "assunto_visual": "a pink flamingo",
+    "gancho_imagem_prompt": "A close-up of a fluffy gray baby flamingo standing near a lake",
+    "cenas": [
+      {
+        "fala": "Os flamingos nascem com penas cinzentas ou brancas.",
+        "tela": "Nascem cinzentos ou brancos",
+        "imagem_prompt": "A fluffy newborn flamingo with gray and white feathers standing in a nest"
+      },
+      {
+        "fala": "Eles adquirem sua coloração rosa devido aos pigmentos carotenoides presentes nos alimentos que consomem.",
+        "tela": "Alimentação define a cor",
+        "imagem_prompt": "A pink flamingo eating algae and small crustaceans in shallow water"
+      }
+    ],
+    "fechamento_fala": "E você, sabia disso?",
+    "titulo": "Por que o flamingo é rosa?",
+    "descricao": "Descubra como os flamingos mudam de cor ao longo da vida devido à sua alimentação.",
+    "hashtags": [
+      "animais",
+      "flamingos",
+      "curiosidades",
+      "natureza"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra como os flamingos mudam de cor ao longo da vida devido à sua alimentação.\n\nFontes:\n• study.com — https://study.com/academy/lesson/why-are-flamingos-pink.html\n• britannica.com — https://www.britannica.com/story/why-are-flamingos-pink\n• animalsaroundtheglobe.com — https://www.animalsaroundtheglobe.com?p=353968\n• smithsonianmag.com — https://www.smithsonianmag.com/science-nature/for-some-species-you-really-are-what-you-eat-40747423\n• josefenequedvm.substack.com — https://josefenequedvm.substack.com/p/the-colorful-diet\n• nationalzoo.si.edu — https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#animais #flamingos #curiosidades #natureza"
+  },
+  "duracao_estimada": 13,
+  "alertas": [
+    "duração estimada de 13 s, fora da faixa de 20 a 60 s"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-21T23:38:32.818Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 101,
+  "mensagens": [
+    101
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "S261121-6",
+  "criada_em": "2026-11-21T23:38:32.818Z",
+  "status": "aguardando",
+  "tema": "Pegadas na Lua",
+  "categoria": "espaço",
+  "nota": 9,
+  "ideia": {
+    "tema": "Pegadas na Lua",
+    "categoria": "espaço",
+    "fato": "As pegadas deixadas pelos astronautas da Apollo na Lua vão durar milhões de anos porque não há atmosfera, vento ou erosão da água no satélite.",
+    "por_que_surpreende": "Demonstra a permanência absoluta de marcas humanas em outro corpo celeste devido à ausência de clima.",
+    "busca": "apollo astronaut footprints moon how long last",
+    "nota_surpresa": 8,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "As pegadas deixadas pelos astronautas da Apollo na Lua vão durar milhões de anos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "A Lua não tem atmosfera, vento ou erosão da água.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "As pegadas deixadas pelos astronautas da Apollo na Lua vão durar milhões de anos porque o satélite não tem atmosfera, vento ou erosão da água, embora sofram degradação lenta por micrometeoritos e variação térmica.",
+    "ressalvas": "Apesar de durarem milhões de anos e não sofrerem erosão por vento ou água, as pegadas não duram para sempre e vão desaparecendo gradualmente devido ao bombardeio contínuo de micrometeoritos e estresse térmico.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente respaldado pelas fontes, que confirmam a durabilidade das pegadas na casa dos milhões de anos e a ausência de atmosfera, vento e água na Lua.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Footprints on the Moon Will Remain for 100 Million Years: How and Why They Endure - wondereo.com",
+      "url": "https://wondereo.com/moon-footprints-how-long",
+      "dominio": "wondereo.com",
+      "trecho": "When Apollo astronauts walked on the Moon in the 1960s and 1970s, they left behind something unexpected: permanent marks in the lunar dust. The footprints from the Apollo missions will remain visible on the Moon’s surface for at least 100 million years. Unlike footprints on Earth that disappear within hours or days, these lunar impressions face almost no natural forces that could erase them. [...] The process of micrometeorite impacts creates what scientists call “impact gardening.” Each collision kicks up lunar dust and slowly mixes the top layer of soil. This surface turnover happens very slowly by human standards. Scientists estimate that Apollo-era footprints could last 10 to 100 million years before being worn away by this process. [...] Footprints left by Apollo astronauts in the 1960s and ’70s look nearly identical today as they did decades ago. The stable surface means your footp",
+      "completo": "When Apollo astronauts walked on the Moon in the 1960s and 1970s, they left behind something unexpected: permanent marks in the lunar dust. The footprints from the Apollo missions will remain visible on the Moon’s surface for at least 100 million years. Unlike footprints on Earth that disappear within hours or days, these lunar impressions face almost no natural forces that could erase them. You might wonder why these footprints last so much longer than anything we see on Earth. The Moon has no atmosphere, which means no wind or rain to wear away the surface. The lunar soil holds its shape extremely well once compressed by an astronaut’s boot. While the footprints won’t last forever, they face only one real threat: tiny space dust particles that bombard the Moon constantly. This slow process takes millions of years to make any noticeable change. Your understanding of how these footprints survive will reveal something remarkable about the Moon’s environment and the lasting mark humans have made on another world. Why Footprints on the Moon Are So Long-Lasting The moon has no atmosphere to create weather patterns, and its surface remains geologically dead. These two factors work together to preserve every mark made in the lunar regolith. Lack of Atmosphere and Weather on the Moon The moon exists in a complete vacuum with no protective atmospheric layer surrounding it. Without an atmosphere, you won’t find any of the natural forces that constantly reshape Earth’s surface. Wind cannot exist where there’s no air to move. Rain requires water vapor and atmospheric pressure that the moon simply doesn’t have. This means footprints on the moon remain perfectly preserved without any weathering processes to wear them away. The lunar surface stays frozen in time because erosion cannot occur. Each boot print pressed into the fine lunar dust maintains its exact shape and depth. The particles in the regolith stick together through weak electrostatic forces, which helps the prints hold their form once created. Geological Inactivity and Surface Stability The moon stopped being geologically active billions of years ago. You won’t find volcanic eruptions, earthquakes, or plate movements that would disturb the lunar surface. The regolith sits undisturbed except for occasional meteorite impacts. These impacts happen slowly over millions of years and affect only small areas at a time. The moon’s interior has cooled completely, so no internal heat drives surface changes. Footprints left by Apollo astronauts in the 1960s and ’70s look nearly identical today as they did decades ago. The stable surface means your footprints would remain visible for tens of millions of years unless a meteorite directly strikes that specific spot. How Lunar Regolith Preserves Human Footprints The Moon’s surface material acts as a perfect recording medium for human activity because it lacks the erosion processes found on Earth. Lunar regolith has unique physical properties that allow astronaut footprints to remain undisturbed for millions of years. Composition and Texture of Lunar Regolith When you examine lunar regolith, you find a layer of fragmented, sharp rock material covering the Moon’s surface. This material forms when meteoroids strike the lunar surface and charged particles from the Sun and stars break down rocks over time. Unlike Earth’s soil, which contains organic materials, regolith results from meteor impacts and space weathering. The particles remain extremely sharp with fresh fractured surfaces because the Moon has no wind or water to smooth their edges. The regolith typically consists of grains ranging from fine dust to pieces about 1 cm in diameter. This unconsolidated material creates a layer that compresses easily under pressure but holds its shape once the force is removed. The fine texture and loose structure make it ideal for capturing and preserving impressions from boots or equipment. Effects of Surface Compression by Astronauts When you step onto t"
+    },
+    {
+      "n": 2,
+      "titulo": "Apollo astronauts’ footprints may stay on the Moon almost unchanged, since there is no wind to erase them – Morning Overview",
+      "url": "https://morningoverview.com/apollo-astronauts-footprints-may-stay-on-the-moon-almost-unchanged-since-there-is-no-wind-to-erase-them",
+      "dominio": "morningoverview.com",
+      "trecho": "More than five decades after the last Apollo crew left the lunar surface, the boot prints they pressed into the regolith remain visible from orbit. NASA’s Lunar Reconnaissance Orbiter Camera has captured the Apollo 11 descent stage and the trails astronauts walked, confirming that surface disturbances persist with almost no detectable change. A peer-reviewed comparison of photographs taken 31 months apart at the Apollo 12 site found only one small alteration in disturbed soil: a single 2 mm [...] The practical consequence is that Artemis mission planners cannot yet assign a robust “expiration date” to heritage features. They can say with confidence that Apollo-era disturbances will outlast any near-term exploration campaign by many orders of magnitude. They cannot, however, state whether a given set of prints will be clearly visible from orbit in ten million years or a hundred million. T",
+      "completo": "Morning Overview ![](https://morningoverview.com/) LI X ![](https://morningoverview.com/) Global Font Astronomy Apollo astronauts’ footprints may stay on the Moon almost unchanged, since there is no wind to erase them By BeckhamLangford Published historyhd/Unsplash More than five decades after the last Apollo crew left the lunar surface, the boot prints they pressed into the regolith remain visible from orbit. NASA’s Lunar Reconnaissance Orbiter Camera has captured the Apollo 11 descent stage and the trails astronauts walked, confirming that surface disturbances persist with almost no detectable change. A peer-reviewed comparison of photographs taken 31 months apart at the Apollo 12 site found only one small alteration in disturbed soil: a single 2 mm particle that had shifted inside a footpad imprint. Without wind, rain, or any atmosphere to redistribute dust, those marks face only the slow grind of micrometeorite impacts and thermal stress. The question scientists are now working to answer is how long, exactly, before that grinding erases the prints entirely. Why decades-old lunar footprints still look fresh On Earth, a footprint in sand or soil rarely survives a single storm. On the Moon, the absence of an atmosphere removes the two forces that destroy surface features fastest: wind and liquid water. That basic fact explains why trails of Apollo-era boot prints are still visible in orbital imagery taken decades after the Apollo 11 landing. The descent stage hardware sits in the same spot, and the dark paths where astronauts walked stand out against undisturbed regolith. The strongest early evidence for this durability came from a direct before-and-after test. When Apollo 12 astronauts visited the Surveyor 3 lander in 1969, they photographed the same patches of soil that Surveyor’s camera had recorded 31 months earlier. A peer-reviewed analysis compared those two sets of images and found only one small change in disturbed areas: a 2 mm particle had appeared inside a footpad imprint. Undisturbed terrain showed no measurable difference at all. That 31-month window provided the first quantitative confirmation that the lunar surface changes at a pace almost too slow to detect at human timescales. At the microscopic level, lunar soil behaves very differently from terrestrial sand. Lunar grains are sharp-edged, glassy fragments created by countless impact events, not rounded by water or wind. When an astronaut’s boot compressed that material, the grains locked together in a way that resists later disturbance. With no air to lift dust and no flowing water to carve channels, the imprint effectively “freezes” in place. This is why the trails around the early landing sites look almost freshly stamped when viewed from orbit, even though they are more than half a century old. Micrometeorites, thermal cycling, and the slow clock of erosion The Moon is not entirely static. Three processes work to degrade surface features over geological time. Micrometeorite bombardment chips away at raised edges and fills depressions with fine ejecta. Seismic shaking from distant impacts can resettle loose grains. And repeated thermal cycling, with surface temperatures swinging hundreds of degrees between lunar day and night, causes mechanical stress that breaks down exposed particles. A 2021 study in Geophysical Research Letters examined how these processes smooth small craters and referenced the foundational diffusion model that Soderblom introduced in 1970 to describe topographic degradation as a diffusion-like process driven by small impacts. Separate research in the Chang’E-4 landing area has documented active regolith “gardening” by small craters, showing that ejecta mixing is an ongoing process across the Moon, not limited to Apollo sites. These findings confirm that while no wind blows across the surface, the lunar environment is not frozen in time. The rate of change, however, is extraordinarily slow compared to anything familiar on Earth. A foot"
+    },
+    {
+      "n": 3,
+      "titulo": "Footprints and flags on moon won't last forever",
+      "url": "https://www.nbcnews.com/id/wbna44429642",
+      "dominio": "nbcnews.com",
+      "trecho": "\"In human terms, it may seem like forever, but in geologic terms, probably there will be no traces of the Apollo exploration in, let's say, 10 to 100 million years,\" Robinson said. The eventual disappearance of human traces on the moon could be incentive to somehow protect the sites where the Apollo astronauts landed and explored. [...] But, while the artifacts seem well preserved on the lunar surface, scientists don't expect that to be the case in the long run. NASA's Lunar Reconnaissance Orbiter (LRO) snapped the high-resolution images of the Apollo landing sites from above that are the sharpest views yet of where the Apollo 12, Apollo 14 and Apollo 17 astronauts touched down on the moon. The space agency released the new photos Tuesday. [...] \"Slowly over time, first the tracks will disappear — they will all be ground into and mixed into the soil,\" Robinson said. \"And then, the smalle",
+      "completo": "BREAKING: Chase says bank transactions are back to normal after outage online and at some branches IE 11 is not supported. For an optimal experience visit our site on another browser. Footprints and flags on moon won't last forever When a NASA probe in orbit around the moon captured close-up photographs of several Apollo landing sites, relics of the lunar visits — like human tracks and discarded hardware — could clearly be seen on the dusty surface. Astronaut Buzz Aldrin stands on the lunar surface after planting an American flag during the first moon landing in 1969.Apollo 11 / NASA Add NBC News to Google / Source: Space.com By By Denise Chow When a NASA probe in orbit around the moon captured close-up photographs of several Apollo landing sites, relics of the lunar visits — like human tracks and discarded hardware — could clearly be seen on the dusty surface. But, while the artifacts seem well preserved on the lunar surface, scientists don't expect that to be the case in the long run. NASA's Lunar Reconnaissance Orbiter (LRO) snapped the high-resolution images of the Apollo landing sites from above that are the sharpest views yet of where the Apollo 12, Apollo 14 and Apollo 17 astronauts touched down on the moon. The space agency released the new photos Tuesday. The Apollo landing site photos zero in on the paths made by the visiting astronauts and their lunar rovers. They also show where the explorers left experiments and discarded unnecessary hardware before returning to Earth. \"They won't be there forever,\" Mark Robinson, an Arizona State University scientist and the principal investigator of LRO's camera, said in a news briefing today. \"The moon is constantly bombarded with micrometeorites. These are very, very small particles that impact at very high velocities.\" Erosion on the moon Robinson estimates that these impacts occur at more than 33,000 mph. These collisions will eventually wear down the tracks and objects left at the landing sites, he explained. \"Slowly over time, first the tracks will disappear — they will all be ground into and mixed into the soil,\" Robinson said. \"And then, the smaller pieces of equipment will disappear, and eventually the descent stages will get probably blasted with a larger asteroid.\" From past studies of moon rocks collected by astronauts during the Apollo missions, researchers have learned that the rocks erode at a rate of about 0.04 inches every 1 million years. \"In human terms, it may seem like forever, but in geologic terms, probably there will be no traces of the Apollo exploration in, let's say, 10 to 100 million years,\" Robinson said. The eventual disappearance of human traces on the moon could be incentive to somehow protect the sites where the Apollo astronauts landed and explored. \"The moon doesn't have an atmosphere, so that makes it such that features seem more permanent because you don't have erosion, either by wind or water, to make those features disappear as quickly as they would on Earth,\" said Robert Pearlman, an expert on space history and collectibles, and editor of collectSpace.com, a Space.com partner site. \"But it's a dynamic environment, so nothing is forever. So, unless we take action to protect those sites, then natural forces will have their way.\" American flags still standing? In 2009, LRO previously took photographs of the Apollo landing sites from a higher altitude, and curiosity arose about whether the American flags that were planted in the ground during the missions were still standing. Based on the new images, that mystery may remain unsolved, but Robinson is skeptical that the flags are intact, if they are still there. The moon's extreme heat and ultraviolet conditions would probably destroy the nylon flags over time, he explained. \"Personally, I would be surprised if there's anything left on them,\" Robinson said. \"You know how (if) you leave a flag out over summer, how it starts to fade. Now, imagine the extreme UV environment on the moon, and the hot"
+    },
+    {
+      "n": 4,
+      "titulo": "Are astronaut footprints disappearing from the Moon? - Big Think",
+      "url": "https://bigthink.com/starts-with-a-bang/astronaut-footprints-disappearing-moon",
+      "dominio": "bigthink.com",
+      "trecho": "During its ~8 year lifetime, the Apollo seismic network saw 28 of these high-magnitude, shallow moonquake events. Recent studies indicate that the Moon itself is quite active, perhaps even with active faults. Over the past few hundred million years, the Moon has shrunk by about 50 meters (160 feet) as its interior cools, breaking, faulting, and rearranging the lunar crust. [...] It’s the most dominant effects that will determine how long these surface features on the Moon persist for, and if the impacts that truly dominate — as the present evidence indicates — then these footprints really will persist for millions of years. Send in your Ask Ethan questions to startswithabang at gmail dot com! [...] “Many people believe those footprints will exist for millions of years. My personal take is that they will degrade relatively quickly. Let me offer several causes for those footprints degradin",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Apollo 16 Hidden Family Portrait on the Moon - Business Insider",
+      "url": "https://www.businessinsider.com/apollo-16-hidden-family-portrait-on-the-moon-2015-10",
+      "dominio": "businessinsider.com",
+      "trecho": "More than 43 years have passed since Duke walked on the moon. And while the footprints that he made in the lunar soil are relatively unchanged, Duke suspects the photo is not in very good shape at this point. [...] \"After 43 years, the temperature of the moon every month goes up to 400 degrees [Fahrenheit] in our landing area and at night it drops almost absolute zero,\" Duke said. \"Shrink wrap doesn't turn out too well in those temperatures. It looked OK when I dropped it, but I never looked at it again and I would imagine it's all faded out by now.\" Unfortunately, there is no way to determine just how faded the photo is because it's too small for lunar satellites to spot. [...] On April 20, 1972, Apollo 16 astronaut Charles Duke took his first steps on the moon. He was 36 at the time and is the youngest human in history to ever walk on the lunar surface. But that's not the only achievem",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Pegadas na Lua duram milhões!",
+    "gancho_tela": "Pegadas duram milhões de anos",
+    "assunto_visual": "an astronaut footprint on the Moon",
+    "gancho_imagem_prompt": "An astronaut footprint on the dusty gray surface of the Moon, brightly lit, close-up shot",
+    "cenas": [
+      {
+        "fala": "As pegadas deixadas pelos astronautas da Apollo na Lua vão durar milhões de anos.",
+        "tela": "Duram milhões de anos",
+        "imagem_prompt": "An astronaut footprint on the lunar surface with Earth visible in the dark sky"
+      },
+      {
+        "fala": "Isso acontece porque o satélite não tem atmosfera, vento ou erosão da água.",
+        "tela": "Sem atmosfera, vento ou água",
+        "imagem_prompt": "A desolate gray lunar landscape under a black starless sky showing an astronaut footprint"
+      },
+      {
+        "fala": "Mas elas não duram para sempre e sofrem degradação lenta por micrometeoritos e variação térmica.",
+        "tela": "Micrometeoritos e variação térmica",
+        "imagem_prompt": "Tiny meteoroid impact craters near an astronaut footprint on the Moon surface"
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "Quanto tempo duram as pegadas na Lua?",
+    "descricao": "Descubra por que as pegadas dos astronautas da Apollo na Lua podem durar milhões de anos.",
+    "hashtags": [
+      "espacio",
+      "lua",
+      "apollo",
+      "ciencia"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra por que as pegadas dos astronautas da Apollo na Lua podem durar milhões de anos.\n\nFontes:\n• wondereo.com — https://wondereo.com/moon-footprints-how-long\n• morningoverview.com — https://morningoverview.com/apollo-astronauts-footprints-may-stay-on-the-moon-almost-unchanged-since-there-is-no-wind-to-erase-them\n• nbcnews.com — https://www.nbcnews.com/id/wbna44429642\n• bigthink.com — https://bigthink.com/starts-with-a-bang/astronaut-footprints-disappearing-moon\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#espacio #lua #apollo #ciencia"
+  },
+  "duracao_estimada": 22,
+  "alertas": [
+    "detalhe sem fonte: CENA 3: fala 'Mas elas não duram para sempre e sofrem degradação lenta por micrometeoritos e variação térmica.'"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-21T23:38:32.818Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 103,
+  "mensagens": [
+    103
+  ]
+}

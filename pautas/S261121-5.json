@@ -1,0 +1,159 @@
+{
+  "id": "S261121-5",
+  "criada_em": "2026-11-21T23:38:32.818Z",
+  "status": "aguardando",
+  "tema": "A quantidade de bactérias no corpo",
+  "categoria": "corpo humano",
+  "nota": 9,
+  "ideia": {
+    "tema": "A quantidade de bactérias no corpo",
+    "categoria": "corpo humano",
+    "fato": "O corpo humano adulto abriga trilhões de microrganismos, havendo em média tantas células bacterianas quanto células humanas no nosso organismo.",
+    "por_que_surpreende": "Mostra que somos, literalmente, metade bactérias em termos de contagem de células.",
+    "busca": "human body bacteria vs human cells ratio",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O corpo humano adulto abriga trilhões de microrganismos, havendo em média tantas células bacterianas quanto células humanas no nosso organismo.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "independentes": 5,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O corpo humano adulto abriga trilhões de microrganismos, havendo em média uma proporção muito próxima (cerca de 1:1, ou aproximadamente 1,3 para 1) entre células bacterianas e células humanas, substituindo o antigo mito da proporção de 10 para 1.",
+    "ressalvas": "A proporção pode variar de pessoa para pessoa e oscilar com a defecação, podendo temporariamente fazer com que as células humanas superem as bacterianas.",
+    "veredito": "PASSA",
+    "motivo": "O fato central de que o corpo humano possui uma quantidade de bactérias da mesma ordem de grandeza (cerca de 1 para 1) que as células humanas foi amplamente confirmado por estudos recentes e pelas fontes fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "How many bacteria vs human cells are in the body? — The American Microbiome Institute",
+      "url": "http://www.microbiomeinstitute.org/blog/2016/1/20/how-many-bacterial-vs-human-cells-are-in-the-body",
+      "dominio": "microbiomeinstitute.org",
+      "trecho": "The authors of the study found that the 10:1 ratio of bacterial to human cells goes back to a 1977 study by Dwayne Savage and an earlier 1972 paper estimating the number of bacterial cells in the human body. The Weizmann scientists redid the estimate and found that there were about 39 trillion bacterial cells in the body. They also estimated the number of human cells in the body, about 84% of which are red blood cells, finding there to be about 30 trillion human cells in the body. [...] While this results in about 1.3 bacterial cell per human cell, the numbers may vary significantly from person to person and could change significantly with each defecation. They estimate that the range of bacterial cells goes from about 30 to 50 trillion in each individual. Women may also have a higher ratio of bacterial cells than human cells because they have fewer human cells, specifically red blood ce",
+      "completo": "David McKeon How many bacteria vs human cells are in the body? David McKeon When people ask me what the microbiome is, part of my answer usually includes the fact that there are 10 times as many bacteria in the body as human cells in the body. Unfortunately, I may no longer be able to use that statistic. A recent study out of the Weizmann Institute in Israel states that the number of bacteria may actually be very similar to the number of human cells in the body. The authors of the study found that the 10:1 ratio of bacterial to human cells goes back to a 1977 study by Dwayne Savage and an earlier 1972 paper estimating the number of bacterial cells in the human body. The Weizmann scientists redid the estimate and found that there were about 39 trillion bacterial cells in the body. They also estimated the number of human cells in the body, about 84% of which are red blood cells, finding there to be about 30 trillion human cells in the body. While this results in about 1.3 bacterial cell per human cell, the numbers may vary significantly from person to person and could change significantly with each defecation. They estimate that the range of bacterial cells goes from about 30 to 50 trillion in each individual. Women may also have a higher ratio of bacterial cells than human cells because they have fewer human cells, specifically red blood cells. While this study does not take into account fungi, viruses, and archaea which all make up the human microbiome and would increase the ratio of microbes to human cells, the often stated ratio of 10:1 for bacterial cells to human cells is most likely not accurate. While I will no longer be able to use this fun fact in my description of the microbiome, it does not take away from the importance of bacterial cells in human health. Follow @MicrobiomeInst Please email blog@MicrobiomeInstitute.org for any comments, news, or ideas for new blog posts. The views expressed in the blog are solely those of the author of the blog and not necessarily the American Microbiome Institute or any of our scientists, sponsors, donors, or affiliates."
+    },
+    {
+      "n": 2,
+      "titulo": "Is it true that there are more microbes than cells in the human body? | Sorbonne Université| Sorbonne université",
+      "url": "https://www.sorbonne-universite.fr/en/news/it-true-there-are-more-microbes-cells-human-body",
+      "dominio": "sorbonne-universite.fr",
+      "trecho": "In 1972, biochemist Thomas Luckey estimated that each gram of human feces contained 100 billion bacteria and that the digestive system held about one kilogram. Based on these calculations—and considering that most bacteria reside in feces—it was estimated that the human body hosts 100 trillion bacteria. In 1977, Professor Savage’s team compared this number to the estimated 10 trillion human cells, leading to the widely cited 1:10 ratio. This proportion quickly gained traction in the scientific [...] This approach increased the estimated number of human cells threefold to 30 trillion. The revised bacteria-to-cell ratio was refined to 1.3:1. Although lower than 10:1, bacteria still outnumber human cells. However, every time you go to the bathroom, this balance shifts, temporarily making human cells more numerous! Viruses, bacteria, and protozoa inhabit our bodies [...] advances have made s",
+      "completo": "fr en University Arts and Humanities Health sciences Science and Engineering ![](/en) fr en instagram linkedin youtube facebook Future international student International student Doctoral Candidate Company Alumni Press and Media Is it true that there are more microbes than cells in the human body? It’s hard to go shopping these days without encountering products claiming to protect our microbiota! It’s often said that our bodies host ten times more bacteria than human cells. But is that really true? bluesky facebook linkedin mail print Published on 14/11/2024 - Updated on 15/11/2024 Reading time 3 min. The microbiota, or microflora, refers to the microorganisms that naturally reside in our bodies. Its secrets were popularized by Dr. Giulia Enders in her book Gut: The Inside Story of Our Body’s Most Underrated Organ. This bestseller greatly contributed to the fascination with the subject! However, the discovery of the intestinal microbiota dates back more than a century, thanks to microbiologist Élie Metchnikoff, who won the Nobel Prize in Medicine in 1908. Over time, technological advances have made studying the microbiota easier. In 1977, American microbiologist Dwayne Savage introduced the famous ratio of one human cell to ten bacteria. Quantities of microbes and cells: hard to measure In 1972, biochemist Thomas Luckey estimated that each gram of human feces contained 100 billion bacteria and that the digestive system held about one kilogram. Based on these calculations—and considering that most bacteria reside in feces—it was estimated that the human body hosts 100 trillion bacteria. In 1977, Professor Savage’s team compared this number to the estimated 10 trillion human cells, leading to the widely cited 1:10 ratio. This proportion quickly gained traction in the scientific community due to its simplicity and ability to illustrate the concept of intestinal microflora. It is still taught in biology classes and popular science discussions today. Nearly forty years later, in 2014, microbiologist Judah Rosner published a letter in the now-defunct scientific journal Microbe, challenging the 1:10 ratio. His introduction highlighted a paradox: “Science is governed by critical reanalysis of facts. [...] But once a fact becomes entrenched in scientific literature, it eventually becomes difficult to erase.” Rosner noted that the 10 trillion-cell estimate first appeared in a book in 1970 but was not properly cited. He also pointed out that estimating the number of human cells is itself a significant challenge. He concluded that even if the ratio were disproven, it wouldn’t undermine the microbiota’s importance to human health. A matter of method Two years after Rosner’s letter, Israeli researchers debunked the longstanding ratio. Professor Ron Milo’s team selected the organ whose bacterial population best represented the body’s bacteria. The microflora of the mouth, lungs, or skin wasn’t included, as these contain far fewer bacteria than the large intestine. They also noted that the colon contains about 400 grams, not one kilogram, of fresh feces. The team drew on an Italian study that calculated the number of human cells organ by organ, considering the significant variation in cell size and mass across the body. This approach increased the estimated number of human cells threefold to 30 trillion. The revised bacteria-to-cell ratio was refined to 1.3:1. Although lower than 10:1, bacteria still outnumber human cells. However, every time you go to the bathroom, this balance shifts, temporarily making human cells more numerous! Viruses, bacteria, and protozoa inhabit our bodies While bacteria are the most studied component of the intestinal microbiota, they don’t represent the full complexity of the microflora. Bacteria, yeasts, protozoa (single-celled microscopic animals), and viruses all inhabit our bodies. Our “virobiota” was once thought to vastly outnumber all other components. However, studies in 2021 revised this assumption, sugge"
+    },
+    {
+      "n": 3,
+      "titulo": "Am I more bacteria than human? - BBC Science Focus Magazine",
+      "url": "https://www.sciencefocus.com/the-human-body/am-i-more-bacteria-than-human",
+      "dominio": "sciencefocus.com",
+      "trecho": "Luis Villazon There are more bacterial cells in your body than human cells, but the ratio isn’t as extreme as once thought. A 2016 study at the Weizmann Institute of Science in Israel found that our total cell count is 56 per cent bacteria (compared with earlier estimates of 90 per cent). And because bacteria are much smaller, their total mass is only about 200g.Soby weight, we are more than 99.7 per cent human. [...] Am I more bacteria than human? We’ve all heard the comments that we have more bacterial cells than human cells, but how true is this? Luis Villazon [...] Even so, we shouldn’t underestimate the contribution bacteria make to our body, nor feel threatened by it. Most of our ‘human’ cells contain structures called mitochondria, which we rely on to convert glucose into compounds we can use for energy.",
+      "completo": "Am I more bacteria than human? We’ve all heard the comments that we have more bacterial cells than human cells, but how true is this? Luis Villazon There are more bacterial cells in your body than human cells, but the ratio isn’t as extreme as once thought. A 2016 study at the Weizmann Institute of Science in Israel found that our total cell count is 56 per cent bacteria (compared with earlier estimates of 90 per cent). And because bacteria are much smaller, their total mass is only about 200g.Soby weight, we are more than 99.7 per cent human. Even so, we shouldn’t underestimate the contribution bacteria make to our body, nor feel threatened by it. Most of our ‘human’ cells contain structures called mitochondria, which we rely on to convert glucose into compounds we can use for energy. These mitochondria probably began as free-living bacteria before they embarked on a symbiotic relationship with us. The only reason that we don’t include them in our tally of bacteria is that they never leave the confines of human cell membranes, though they are, in many respects, independent organisms with their own DNA. Like all multicellular animals, we can’t easily point to individual components and say “This is part of me, and this is not”. Your body is like a city – it has a collective identity that goes beyond its individual inhabitants. The pigeons and squirrels that call London home are just as much a part of it as the humans who live there. Read more: Does washing your hands get rid of bacteria? Could we survive in a world without microbes? Are any bacteria visible to the naked eye? How long can bacteria live on a doorknob? ![Author avatar Luis Villazon Q&A expert Luis trained as a zoologist, but now works as a science and technology educator. In his spare time he builds 3D-printed robots, in the hope that he will be spared when the revolution inevitably comes.](/author/luis-villazon) © Getty Images This website is owned and published by Our Media Ltd. www.ourmedia.co.uk © Our Media 2026"
+    },
+    {
+      "n": 4,
+      "titulo": "1:1 is new estimated ratio of bacterial to human cells - Gut Microbiota for Health",
+      "url": "https://www.gutmicrobiotaforhealth.com/11-is-new-estimated-ratio-of-bacterial-to-human-cells",
+      "dominio": "gutmicrobiotaforhealth.com",
+      "trecho": "The estimation that bacterial cells in and on the body outnumber human cells by a ratio of ten to one has been widely cited in both popular media articles and scientific literature. Recently, three scientists from Israel and Canada took it upon themselves to critically examine where this estimate came from and whether it holds true. [...] 1:1 is new estimated ratio of bacterial to human cells The estimation that bacterial cells in and on the body outnumber human cells by a ratio of ten to one has been widely cited in both popular media articles and scientific literature. Recently, three scientists from Israel and Canada took it upon themselves to critically examine where this estimate came from and whether it holds true. FacebookTwitterLinkedInWhatsAppEmail [...] Authors used their revised estimates in a calculation that divided the number of bacterial cells by human cells; the new figur",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Revised estimates for the number of human and bacteria cells in the body",
+      "url": "https://www.biorxiv.org/content/10.1101/036103v1.full.pdf",
+      "dominio": "biorxiv.org",
+      "trecho": "CV. Our analysis updates the widely-cited 10:1 ratio, showing that the number of bacteria in our bodies is actually of the same order as the number of human cells. Indeed, the numbers are similar enough that each defecation event may flip the ratio to favor human cells over bacteria. [...] More recently, a report from the NIH stated a value of 1-3% of the body mass is composed of bacteria (Macdougall, 2012). This value, quoted on Wikipedia (Wikipedia, 2015) among many other online resources, coupled with a rule of thumb for bacterial cell volume of 1 µm³ leads to an estimate of 10<sup 15</sup bacteria in the human body, which led to claims of 100:1 bacterial to human cells. After showing the dominance of gut bacteria we will revisit estimates of the number of bacteria in the [...] human cells by a ratio of at least 10:1 in the human body. We found the total number of bacteria in the \"ref",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Revised Estimates for the Number of Human and Bacteria Cells in ...",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4991899",
+      "dominio": "pmc.ncbi.nlm.nih.gov",
+      "trecho": "Our analysis also updates the widely-cited 10:1 ratio, showing that the number of bacteria in the body is actually of the same order as the",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Scientists bust myth that our bodies have more bacteria than human cells | Nature",
+      "url": "https://www.nature.com/articles/nature.2016.19136",
+      "dominio": "nature.com",
+      "trecho": "Abbott, A. Scientists bust myth that our bodies have more bacteria than human cells. Nature (2016). - Published: - DOI: [...] Decades-old assumption about microbiota revisited. This is a preview of subscription content, access via your institution Access options Subscribe to this journal Receive 51 print issues and online access Buy this article - Purchase on SpringerLink - Instant access to the full article PDF. 39,95 € Prices may be subject to local taxes which are calculated during checkout References 1. Sender, R., Fuchs, S. & Milo, R. Preprint on bioRxiv (2015). Additional information [...] Related links Related links Related links in Nature Research My digital toolbox: back-of-the-envelope biology 2015-Mar-20 Microbiome science threatened by contamination 2014-Nov-12 Sugar substitutes linked to obesity 2014-Sep-17 Vaginal microbe yields novel antibiotic 2014-Sep-11 Microbiome thera",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Você sabia sobre suas bactérias?",
+    "gancho_tela": "Bactérias no corpo humano",
+    "assunto_visual": "the human body",
+    "gancho_imagem_prompt": "An anatomical silhouette of a human body filled with glowing microscopic bacteria and human cells side by side",
+    "cenas": [
+      {
+        "fala": "O corpo humano adulto abriga trilhões de microrganismos todos os dias.",
+        "tela": "Trilhões de microrganismos",
+        "imagem_prompt": "A close-up of the human body showing trillions of tiny glowing microorganisms covering the skin and organs"
+      },
+      {
+        "fala": "Existe uma proporção muito próxima entre células bacterianas e células humanas no nosso organismo.",
+        "tela": "Proporção de um para um",
+        "imagem_prompt": "A balanced scale showing human cells on one side and bacterial cells on the other side in equal proportion"
+      },
+      {
+        "fala": "Essa proporção média derrubou o antigo mito de que haveria dez bactérias para cada célula.",
+        "tela": "Fim do antigo mito",
+        "imagem_prompt": "A large number ten crossed out next to a single bacterial cell and a human cell"
+      },
+      {
+        "fala": "A proporção pode variar de pessoa para pessoa e oscilar com a defecação.",
+        "tela": "Variação e oscilação",
+        "imagem_prompt": "An abstract medical diagram of the human digestive system with fluctuating bacterial populations"
+      },
+      {
+        "fala": "Com isso, as células humanas podem temporariamente superar as bacterianas.",
+        "tela": "Células humanas superam",
+        "imagem_prompt": "Human cells glowing brightly and outnumbering bacterial cells in the human body"
+      }
+    ],
+    "fechamento_fala": "E você, sabia disso?",
+    "titulo": "Quantas bactérias existem no corpo humano?",
+    "descricao": "Descubra a verdadeira proporção entre células bacterianas e células humanas no corpo humano adulto.",
+    "hashtags": [
+      "corpo",
+      "humano",
+      "ciencia",
+      "biologia"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra a verdadeira proporção entre células bacterianas e células humanas no corpo humano adulto.\n\nFontes:\n• microbiomeinstitute.org — http://www.microbiomeinstitute.org/blog/2016/1/20/how-many-bacterial-vs-human-cells-are-in-the-body\n• sorbonne-universite.fr — https://www.sorbonne-universite.fr/en/news/it-true-there-are-more-microbes-cells-human-body\n• sciencefocus.com — https://www.sciencefocus.com/the-human-body/am-i-more-bacteria-than-human\n• gutmicrobiotaforhealth.com — https://www.gutmicrobiotaforhealth.com/11-is-new-estimated-ratio-of-bacterial-to-human-cells\n• biorxiv.org — https://www.biorxiv.org/content/10.1101/036103v1.full.pdf\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#corpo #humano #ciencia #biologia"
+  },
+  "duracao_estimada": 30,
+  "alertas": [
+    "detalhe sem fonte: todos os dias",
+    "detalhe sem fonte: A proporção pode variar de pessoa para pessoa e oscilar com a defecação",
+    "detalhe sem fonte: Com isso, as células humanas podem temporariamente superar as bacterianas"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-21T23:38:32.818Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 102,
+  "mensagens": [
+    102
+  ]
+}
