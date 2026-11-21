@@ -1,7 +1,7 @@
 {
   "id": "S261120-2",
   "criada_em": "2026-11-20T10:03:44.485Z",
-  "status": "video_aprovado",
+  "status": "no_lote",
   "tema": "A digestão do estômago",
   "categoria": "corpo humano",
   "nota": 8.3,
@@ -141,7 +141,8 @@
   "telegram_msg": 76,
   "mensagens": [
     76,
-    80
+    80,
+    90
   ],
   "aprovada_em": "2026-11-20T14:58:34.262Z",
   "producao_pedida": "2026-11-20T14:58:34.262Z",
@@ -163,5 +164,13 @@
     ],
     "versao": 1,
     "aprovado_em": "2026-11-20T15:10:40.542Z"
+  },
+  "publicacao": {
+    "lote": "23/11/2026 a 24/11/2026",
+    "posicao": 1,
+    "arquivo": "1-seg-12h00-como-seu-estomago-se-protege-do-acido.mp4",
+    "data": "23/11/2026",
+    "hora": "12:00",
+    "montado_em": "2026-11-21T12:57:05.853Z"
   }
 }

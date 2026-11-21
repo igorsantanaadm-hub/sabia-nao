@@ -1,7 +1,7 @@
 {
   "id": "S261120-1",
   "criada_em": "2026-11-20T10:03:44.485Z",
-  "status": "video_aprovado",
+  "status": "no_lote",
   "tema": "O coração da baleia-azul",
   "categoria": "animais",
   "nota": 9.7,
@@ -135,7 +135,8 @@
   "telegram_msg": 75,
   "mensagens": [
     75,
-    81
+    81,
+    91
   ],
   "aprovada_em": "2026-11-20T14:58:35.140Z",
   "producao_pedida": "2026-11-20T14:58:35.140Z",
@@ -156,5 +157,13 @@
     "problemas": [],
     "versao": 1,
     "aprovado_em": "2026-11-20T15:10:41.792Z"
+  },
+  "publicacao": {
+    "lote": "23/11/2026 a 24/11/2026",
+    "posicao": 2,
+    "arquivo": "2-ter-19h00-o-coracao-gigantesco-da-baleia-azul.mp4",
+    "data": "24/11/2026",
+    "hora": "19:00",
+    "montado_em": "2026-11-21T12:57:05.853Z"
   }
 }
