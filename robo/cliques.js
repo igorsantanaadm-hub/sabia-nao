@@ -141,7 +141,7 @@ function aplicarAcao(pauta, acao, hora, agora = new Date().toISOString(), ctx = 
   // --- botão do lote semanal: marca TODAS as pautas daquele lote como agendadas
   if (acao === 'lt') {
     if (!pauta.publicacao) return { aviso: 'esta pauta não está num lote' };
-    return { botoes: 'nenhum', lote: pauta.publicacao.lote, mensagem: '📦 Lote de ' + pauta.publicacao.lote + ' marcado como agendado no YouTube.' };
+    return { botoes: 'nenhum', lote: pauta.publicacao.lote, mensagem: '📦 Lote de ' + pauta.publicacao.lote + ' marcado como agendado no Buffer (YouTube e TikTok).' };
   }
 
   // --- botões do vídeo
@@ -396,10 +396,11 @@ async function principal() {
             if (p2.publicacao && p2.publicacao.lote === res.lote && p2.status === 'no_lote') {
               p2.status = 'agendada';
               p2.publicacao.agendado_em = new Date().toISOString();
-              (p2.historico = p2.historico || []).push({ ts: p2.publicacao.agendado_em, acao: 'agendada no YouTube' });
+              (p2.historico = p2.historico || []).push({ ts: p2.publicacao.agendado_em, acao: 'agendada no Buffer (YouTube e TikTok)' });
               salvarPauta(p2);
-              c.acrescentarJsonl(c.ARQ.videos, { video_id: p2.id, data: p2.publicacao.agendado_em, status: 'agendado',
-                rede: 'youtube', publica_em: p2.publicacao.data + ' ' + p2.publicacao.hora, titulo: p2.roteiro.titulo });
+              for (const rede of ['youtube', 'tiktok'])
+                c.acrescentarJsonl(c.ARQ.videos, { video_id: p2.id, data: p2.publicacao.agendado_em, status: 'agendado', via: 'buffer',
+                  rede, publica_em: p2.publicacao.data + ' ' + p2.publicacao.hora, titulo: p2.roteiro.titulo });
             }
           }
         }

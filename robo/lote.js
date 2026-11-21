@@ -1,7 +1,7 @@
 // 📦 Robô Sabia Não? — LOTE SEMANAL DO YOUTUBE (Etapa 5)
 // Sábado de manhã: junta os vídeos aprovados da semana (segunda a domingo), monta um zip
 // e manda no Telegram uma mensagem por vídeo com data, hora, título, descrição e hashtags.
-// Você sobe os 7 no YouTube Studio e agenda cada um. O robô não publica nada sozinho.
+// Você agenda os 7 no Buffer (YouTube e TikTok), que publica pelas APIs oficiais. O robô não publica nada sozinho.
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
@@ -95,13 +95,13 @@ function mensagemDoVideo(item) {
   const p = item.pauta, k = p.roteiro;
   return ['📅 ' + item.posicao + '/7 — ' + nomeDia(item.data).toUpperCase() + ' ' + dataBr(item.data) + ' às ' + item.hora,
     '🎬 Arquivo: ' + item.arquivo,
-    '', '📝 TÍTULO (copie):', k.titulo,
-    '', '📄 DESCRIÇÃO (copie):', k.descricao_final || k.descricao,
-    '', '🏷️ ' + (k.hashtags || []).map(h => '#' + String(h).replace(/^#/, '')).join(' '),
-    '', '⚙️ No Studio: marque "Shorts", público, e em "Conteúdo alterado ou sintético" responda SIM (o vídeo é feito com IA).',
+    '', '📝 TÍTULO DO YOUTUBE (copie):', k.titulo,
+    '', '📄 LEGENDA — YouTube e TikTok (copie; já tem as fontes, o aviso de IA e as hashtags):', k.descricao_final || k.descricao,
+    '', '⚙️ No Buffer: suba o arquivo que vem logo abaixo, marque YouTube e TikTok e agende para o dia e a hora acima.',
+    'YouTube: tipo Short, público. TikTok: ligue "Conteúdo gerado por IA" se o Buffer mostrar a opção.',
   ].join('\n');
 }
-const BOTAO_LOTE = id => ({ inline_keyboard: [[{ text: '✅ Lote agendado', callback_data: 'lt|' + id }]] });
+const BOTAO_LOTE = id => ({ inline_keyboard: [[{ text: '✅ Lote agendado no Buffer', callback_data: 'lt|' + id }]] });
 
 // ------------------------------------------------------------------ principal
 async function principal() {
@@ -131,11 +131,17 @@ async function principal() {
     await c.telegram('📦 LOTE DA SEMANA (' + semana + ')\n' + fila.length + ' de 7 vídeos prontos.' +
       (faltando.length ? '\n⚠️ Sem arquivo: ' + faltando.join(' · ') : '') +
       (copias.length ? '\nℹ️ ' + copias.join(', ') + ': usei a cópia do Telegram (o original guardado expirou).' : '') +
-      '\n\nBaixe o zip na aba Actions do GitHub (execução "Lote semanal", em "Artifacts") e suba os vídeos no YouTube Studio, ' +
-      'agendando cada um na data e hora abaixo. Os textos de cada vídeo vêm nas próximas mensagens.');
+      '\n\nCada vídeo vem a seguir: o texto e, logo abaixo, o arquivo original (salve e suba no Buffer, para YouTube e TikTok). ' +
+      'Se preferir o computador, o zip com todos está na aba Actions (execução "Lote semanal", em "Artifacts").');
 
     for (const item of fila) {
       const ids = await c.telegram(mensagemDoVideo(item));
+      // o arquivo original vai como documento (o Telegram não recomprime), para salvar no celular e subir no Buffer
+      const mp4 = path.join(PASTA_SAIDA, item.arquivo);
+      if (fs.existsSync(mp4)) {
+        try { const m = await c.telegramArquivo('sendDocument', { caption: '🎬 ' + item.arquivo }, { document: mp4 }); ids.push(m.message_id); }
+        catch (e) { c.log('⚠️ não consegui mandar ' + item.arquivo + ': ' + e.message); }
+      }
       item.pauta.publicacao = { lote: semana, posicao: item.posicao, arquivo: item.arquivo,
         data: dataBr(item.data), hora: item.hora, montado_em: agora.toISOString() };
       item.pauta.status = 'no_lote';
@@ -143,7 +149,7 @@ async function principal() {
       c.salvarJson(path.join(c.ARQ.pautas, item.pauta.id + '.json'), item.pauta);
       await c.dormir(1200);
     }
-    await c.telegram('👆 Depois de agendar os ' + fila.length + ' no YouTube Studio, toque no botão abaixo.', BOTAO_LOTE(fila[0].pauta.id));
+    await c.telegram('👆 Depois de agendar os ' + fila.length + ' no Buffer (YouTube e TikTok), toque no botão abaixo.', BOTAO_LOTE(fila[0].pauta.id));
     c.log('lote de ' + fila.length + ' vídeos montado');
   } catch (e) {
     await c.avisarErro('lote semanal', e);
