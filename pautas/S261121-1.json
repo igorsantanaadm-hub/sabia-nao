@@ -1,0 +1,127 @@
+{
+  "id": "S261121-1",
+  "criada_em": "2026-11-21T09:49:37.844Z",
+  "status": "aguardando",
+  "tema": "A temperatura interna da Terra",
+  "categoria": "ciência do cotidiano",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "A temperatura interna da Terra",
+    "categoria": "ciência do cotidiano",
+    "fato": "O núcleo interno da Terra atinge temperaturas estimadas em cerca de 5.400 graus Celsius, o que é praticamente equivalente à temperatura na superfície visível do Sol.",
+    "por_que_surpreende": "Revela que bem embaixo dos nossos pés, no centro exato do planeta, existe um caldeirão de metal fundido tão quente quanto a estrela do nosso sistema solar.",
+    "busca": "inner core earth temperature surface of the sun comparison",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O núcleo interno da Terra atinge temperaturas estimadas em cerca de 5.400 graus Celsius, o que é equivalente à temperatura na superfície do Sol.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "independentes": 5,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O núcleo interno da Terra atinge temperaturas estimadas entre cerca de 5.200 e 6.000 graus Celsius, o que é equivalente à temperatura na superfície visível do Sol.",
+    "ressalvas": "As estimativas exatas variam de 5.200°C a 6.000°C dependendo da fonte e do método de medição.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente respaldado pelas fontes fornecidas, que confirmam a faixa de temperatura do núcleo da Terra e a comparação com a superfície solar.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Is Earth's Core Hotter Than the Sun? (The Surprising Truth) - Sensazioni.org",
+      "url": "https://sensazioni.org/earth-core-vs-sun-temperature",
+      "dominio": "sensazioni.org",
+      "trecho": "Index No, the Earth's core is not hotter than the Sun as a whole, but it is remarkably similar in temperature to the Sun's surface. While the Earth's inner core reaches approximately 5,200 to 6,000 degrees Celsius, the Sun's core reaches an unfathomable 15 million degrees Celsius. To understand why these two environments are often compared, we must look at the specific heat measurements of each layer. How big is the Sun compared to the Earth? [...] Breaking Down the Numbers To understand the \"surprising truth\" of these temperatures, we must look at the empirical data. Below is a comparative breakdown of the thermal states of the Earth and the Sun in Celsius and Fahrenheit. Recommended Reading Nutritional Value of Seagull: Is It Safe to Eat? (Guide) Layer Temperature (Celsius) Temperature (Fahrenheit) --- Earth Inner Core 6000 10800 Sun Photosphere (Surface) 5500 9932 Sun Core 15000000 27",
+      "completo": "The Daily Publication Sensazioni.org The Exact Science of Getting Things Done Published Online Is Earth's Core Hotter Than the Sun? (The Surprising Truth) By The Editors Information Advertisement Index No, the Earth's core is not hotter than the Sun as a whole, but it is remarkably similar in temperature to the Sun's surface . While the Earth's inner core reaches approximately 5,200 to 6,000 degrees Celsius , the Sun's core reaches an unfathomable 15 million degrees Celsius. To understand why these two environments are often compared, we must look at the specific heat measurements of each layer. How big is the Sun compared to the Earth? Image taken from the YouTube channel Science Explained , from the video titled How big is the Sun compared to the Earth? . Temperature Face-Off: Earth’s Core vs. Solar Surface Key Takeaway: The Earth's inner core is roughly the same temperature as the Sun's surface, but the Sun's core is thousands of times hotter. When analyzing the thermodynamics of celestial bodies, the comparison of Earth's core temperature vs sun surface reveals a startling proximity in heat intensity. While the Earth is a rocky planet and the Sun is a G-type main-sequence star, the thermal energy trapped within our planet's inner core is sufficient to rival the visible outer layer of the Sun. Understanding this relationship requires a look at the specific thermal gradients that define these two vastly different environments. Breaking Down the Numbers To understand the \"surprising truth\" of these temperatures, we must look at the empirical data. Below is a comparative breakdown of the thermal states of the Earth and the Sun in Celsius and Fahrenheit. Recommended Reading Nutritional Value of Seagull: Is It Safe to Eat? (Guide) Layer Temperature (Celsius) Temperature (Fahrenheit) --- --- --- Earth Inner Core 6000 10800 Sun Photosphere (Surface) 5500 9932 Sun Core 15000000 27000000 As the data suggests, the inner core of the Earth—at approximately 6,000 degrees Celsius (6,273 Kelvin )—is actually hotter than the solar photosphere . The photosphere is the layer of the Sun that emits the light we see, and it remains consistently cooler than the Earth's center by about 500 degrees Celsius. However, it is vital to note that the Sun's internal thermodynamics operate on an entirely different scale; the solar core is nearly 2,500 times hotter than the center of the Earth due to the continuous process of nuclear fusion. Now that we have established the raw numbers, let's explore what actually generates such immense heat inside a rocky planet like Earth. Why is the Earth’s Core So Hot? Key Takeaway: Earth's heat is a combination of leftover energy from its violent formation and the ongoing decay of radioactive elements. The Earth's core maintains temperatures estimated at approximately 6,000 degrees Celsius, nearly matching the surface of the Sun. This intense thermal energy is the product of specific geological mechanisms that have functioned since the planet's inception. Primordial Heat and Radioactive Decay A significant portion of the Earth's internal temperature is primordial heat . This is the thermal energy retained from the planet's initial accretion and formation. During planetary differentiation , heavier elements like iron and nickel sank toward the center, converting gravitational potential energy into massive amounts of heat that remain trapped today. The core is also sustained by radioactive decay in earth's core and the surrounding mantle. Natural isotopes —specifically potassium-40 and thorium-232 , along with uranium—constantly break down. This process releases subatomic particles that collide with surrounding matter, generating a steady supply of heat that prevents the core from cooling rapidly. While Earth relies on geological decay, the Sun's heat comes from a much more powerful atomic process. Recommended Reading The Nutcracker Rat King: Iconic Villain Origins (Explained) The Sun’s Core: A Different Realm of Heat K"
+    },
+    {
+      "n": 2,
+      "titulo": "Is the Core of the Earth Hotter Than the Sun? (Full Guide) - ArhFoundation.org",
+      "url": "https://www.arhfoundation.org/earth-core-vs-sun-temperature",
+      "dominio": "arhfoundation.org",
+      "trecho": "When people suggest that the Earth’s core is as hot as the Sun, they are specifically referring to the solar atmosphere, not its interior. The sun's surface temperature in celsius is approximately 5,500°C. By comparison, the Earth’s inner core is estimated to be between 5,200°C and 6,000°C. You might also like Wolves: Top Predator in the Boreal Forest? (Expert Analysis) [...] Still have questions about the extreme heat at the center of our world? Here are the top queries regarding planetary and solar temperatures. Frequently Asked Questions How hot is the Earth's core in Celsius? The Earth's inner core is estimated to have a temperature of approximately 5,200 to 6,000 degrees Celsius. This range is remarkably similar to the temperature of the Sun's surface, though the core remains solid due to the immense pressure exerted by the rest of the planet. [...] While the Earth is not in thermal",
+      "completo": "ARH Foundation.org A ARH Foundation.org Toggle sidebar Information Is the Core of the Earth Hotter Than the Sun? (Full Guide) · 8 minutes read Table of Contents Yes, the center of the Earth is roughly the same temperature as the surface of the Sun, both reaching approximately 10,000 degrees Fahrenheit (5,500 degrees Celsius). However, while the Earth's core rivals the Sun's outer layer, it is significantly cooler than the Sun's internal core. To understand how a planet's heart can burn as bright as a star's surface, we must look at the physics of heat, pressure, and planetary formation. Why the Earth's Core Is Hotter Than the Sun Image taken from the YouTube channel Midnight Questions , from the video titled Why the Earth's Core Is Hotter Than the Sun . Key Takeaway: The Earth's inner core and the Sun's photosphere share a nearly identical temperature range of roughly 5,500 degrees Celsius. Earth's Core vs. Sun's Surface: The Direct Comparison When people imagine the Sun, they often visualize an object of infinite, incomparable heat. However, a direct comparison of earth's core temperature vs sun surface reveals a surprising scientific symmetry. While the center of the Sun reaches millions of degrees, its outer visible layer is remarkably similar in temperature to the center of our own planet. The Photosphere and the Inner Core The inner core of the Earth is a solid ball of iron and nickel located approximately 5,150 kilometers (3,200 miles) beneath the surface. Despite the staggering heat, the immense pressure at the center of the planet prevents these metals from melting, keeping the core in a solid state. Conversely, the photosphere represents the \"surface\" of the Sun—the layer from which light is emitted. Unlike the metallic inner core , the photosphere is composed of plasma . While these two environments are separated by 150 million kilometers of space, they exist in a similar thermal range, highlighting the incredible energy stored within the Earth’s depths. Comparing Temperature Scales To understand how these two celestial features stack up, we must look at the specific data. Although the Sun’s surface is often cited as the benchmark for extreme heat, the Earth’s core consistently matches or occasionally exceeds the photosphere temperature depending on the specific depth and pressure calculations used by geophysicists. While the Earth is not in thermal equilibrium with the vacuum of space or the Sun itself, it has retained a massive amount of primordial heat since its formation. The following table provides a breakdown of the physical characteristics and thermal data for both regions: Feature Earth Inner Core Sun Photosphere --- --- --- Temperature (Celsius) ~5200-6000 5500 Temperature (Fahrenheit) ~9300-10800 10000 State of Matter Solid (Iron/Nickel) Plasma Next, we investigate the specific geological engines keeping our planet's heart beating. Key Takeaway: Earth’s internal heat is sustained by radioactive decay and the leftover energy from the planet’s violent formation 4.5 billion years ago. Why Is the Earth's Core So Hot? To understand why is the earth's core hot , one must look back at the chaotic origins of our solar system. The center of our planet maintains a temperature estimated between 5,200°C and 6,000°C (roughly 9,300°F to 10,800°F). This intense thermal energy is not generated by a single event but is the result of a complex interplay between ancient mechanical energy and ongoing nuclear processes. The core functions as a massive thermal reservoir, insulating heat that has been trapped for billions of years while simultaneously generating new heat through atomic instability. Residual Heat from Planetary Accretion A significant portion of the Earth's internal temperature is classified as primordial heat . This is the thermal energy leftover from the very birth of the planet. During the process of planetary accretion , Earth was formed by the violent collisions of countless planetesimals and debris. Each im"
+    },
+    {
+      "n": 3,
+      "titulo": "Earth's core far hotter than thought - BBC News",
+      "url": "https://www.bbc.com/news/science-environment-22297915",
+      "dominio": "bbc.com",
+      "trecho": "Earth's core far hotter than thought Earth layers graphic The Earth's solid inner core is surrounded by a fast-moving liquid core, giving rise to the planet's magnetic field New measurements suggest the Earth's inner core is far hotter than prior experiments suggested, putting it at 6,000C - as hot as the Sun's surface. The solid iron core is actually crystalline, surrounded by liquid. But the temperature at which that crystal can form had been a subject of long-running debate. [...] They suggest a core temperature of about 6,000C, give or take 500C - roughly that of the Sun's surface. But importantly, Dr Dewaele said, \"now everything agrees\". More on this story 'New metal type' at Earth's core X-rays journey to centre of Earth Related internet links ESRF CEA The video playlist Watch our pick of standout clips from across the BBC [...] X-ray vision Measurements in the early 1990s of iron",
+      "completo": "Earth's core far hotter than thought Earth layers graphic The Earth's solid inner core is surrounded by a fast-moving liquid core, giving rise to the planet's magnetic field New measurements suggest the Earth's inner core is far hotter than prior experiments suggested, putting it at 6,000C - as hot as the Sun's surface. The solid iron core is actually crystalline, surrounded by liquid. But the temperature at which that crystal can form had been a subject of long-running debate. Experiments outlined in Science, external used X-rays to probe tiny samples of iron at extraordinary pressures to examine how the iron crystals form and melt. Seismic waves captured after earthquakes around the globe can give a great deal of information as to the thickness and density of layers in the Earth, but they give no indication of temperature. That has to be worked out either in computer models that simulate the Earth's insides, or in the laboratory. X-ray vision Measurements in the early 1990s of iron's \"melting curves\" - from which the core's temperature can be deduced - suggested a core temperature of about 5,000C. \"It was just the beginning of these kinds of measurements so they made a first estimate... to constrain the temperature inside the Earth,\" said Agnes Dewaele of the French research agency CEA and a co-author of the new research. X-ray diffraction setup at ESRF Iron samples were subjected to enormous pressures before being probed with a spray of intense X-rays \"Other people made other measurements and calculations with computers and nothing was in agreement. It was not good for our field that we didn't agree with each other,\" she told BBC News. The core temperature is crucial to a number of disciplines that study regions of our planet's interior that will never be accessed directly - guiding our understanding of everything from earthquakes to the Earth's magnetic field. \"We have to give answers to geophysicists, seismologists, geodynamicists - they need some data to feed their computer models,\" Dr Dewaele said. The team has now revisited those 20-year-old measurements, making use of the European Synchrotron Radiation Facility - one of the world's most intense sources of X-rays. To replicate the enormous pressures at the core boundary - more than a million times the pressure at sea level - they used a device called a diamond anvil cell - essentially a tiny sample held between the points of two precision-machined synthetic diamonds. Once the team's iron samples were subjected to the high pressures and high temperatures using a laser, the scientists used X-ray beams to carry out \"diffraction\" - bouncing X-rays off the nuclei of the iron atoms and watching how the pattern changed as the iron changed from solid to liquid. Those diffraction patterns give more insight into partially molten states of iron, which the team believes were what the researchers were measuring in the first experiments. They suggest a core temperature of about 6,000C, give or take 500C - roughly that of the Sun's surface. But importantly, Dr Dewaele said, \"now everything agrees\". More on this story 'New metal type' at Earth's core X-rays journey to centre of Earth Related internet links ESRF CEA The video playlist Watch our pick of standout clips from across the BBC Man sits in front of a microphone with headphones on and a black and white top. Billie Eilish wears a navy blue cap and a blue jersey, holding a microphone during performance. Michael Vaughan says the sandpaper scandal isn't going anywhere after new Bancroft statment A woman staring straight into the camera Jeff Bezos wearing a tight black shirt looking past the camera. A large number of red crabs seen together on a path through the forest. A BBC correspondent standing in a river and collecting water William and Kate smile into camera stood next to eachother on red carpet. Louise Gough, a woman with dark hair, stands in a zip-up top and jeans holding a champagne glass next to a dark curtain with gold he"
+    },
+    {
+      "n": 4,
+      "titulo": "How has Earth's core stayed as hot as the Sun's surface for billions of years?",
+      "url": "https://www.astronomy.com/science/how-has-earths-core-stayed-as-hot-as-the-suns-surface-for-billions-of-years",
+      "dominio": "astronomy.com",
+      "trecho": "Then, at the boundary between outer and inner cores, the temperature doubles, to nearly 10,800 F (over 6,000 C). That’s the part that’s as hot as the surface of the Sun. At that temperature, virtually everything – metals, diamonds, human beings – vaporizes into gas. But because the core is at such high pressure deep within the planet, the iron it’s made up of remains liquid or solid. Without plate tectonics, human beings probably would not exist. Collisions in outer space [...] Starting from the top down, there’s the crust, which includes the surface you walk on; then farther down, the mantle, mostly solid rock; then even deeper, the outer core, made of liquid iron; and finally, the inner core, made of solid iron, and with a radius that’s 70 percent the size of the Moon’s. The deeper you dive, the hotter it gets — parts of the core are as hot as the surface of the Sun. Earthslayers [...]",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Core",
+      "url": "https://education.nationalgeographic.org/resource/core",
+      "dominio": "education.nationalgeographic.org",
+      "trecho": "The liquid metal of the outer core has very low viscosity, meaning it is easily deformed and malleable. It is the site of violent convection. The churning metal of the outer core creates and sustains Earth’s magnetic field. The hottest part of the core is actually the Bullen discontinuity, where temperatures reach 6,000° Celsius (10,800° Fahrenheit)—as hot as the surface of the sun. Inner Core [...] Inner Core The inner core is a hot, dense ball of (mostly) iron. It has a radius of about 1,220 kilometers (758 miles). Temperature in the inner core is about 5,200° Celsius (9,392° Fahrenheit). The pressure is nearly 3.6 million atmospheres (atm). [...] The temperature of the inner core is far above the melting point of iron. However, unlike the outer core, the inner core is not liquid or even molten. The inner core’s intense pressure—the entire rest of the planet and its atmosphere—prevents",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "O centro da Terra é quente!",
+    "gancho_tela": "Calor extremo no centro",
+    "assunto_visual": "the inner core of the Earth",
+    "gancho_imagem_prompt": "A glowing sphere representing the inner core of the Earth with intense orange and yellow light",
+    "cenas": [
+      {
+        "fala": "O núcleo interno da Terra chega a cerca de cinco mil e quatrocentos graus Celsius.",
+        "tela": "5400 graus Celsius",
+        "imagem_prompt": "A cross section of the Earth showing the glowing inner core at the center"
+      },
+      {
+        "fala": "Essa temperatura é equivalente à temperatura na superfície do Sol.",
+        "tela": "Igual ao Sol",
+        "imagem_prompt": "The glowing surface of the Sun with bright solar flares and intense light"
+      }
+    ],
+    "fechamento_fala": "E você, sabia dessa?",
+    "titulo": "O centro da Terra é quente como o Sol",
+    "descricao": "Descubra como o núcleo interno da Terra atinge temperaturas impressionantes equivalentes à superfície do Sol.",
+    "hashtags": [
+      "ciencia",
+      "terra",
+      "astronomia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra como o núcleo interno da Terra atinge temperaturas impressionantes equivalentes à superfície do Sol.\n\nFontes:\n• sensazioni.org — https://sensazioni.org/earth-core-vs-sun-temperature\n• arhfoundation.org — https://www.arhfoundation.org/earth-core-vs-sun-temperature\n• bbc.com — https://www.bbc.com/news/science-environment-22297915\n• astronomy.com — https://www.astronomy.com/science/how-has-earths-core-stayed-as-hot-as-the-suns-surface-for-billions-of-years\n• education.nationalgeographic.org — https://education.nationalgeographic.org/resource/core\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#ciencia #terra #astronomia #curiosidades"
+  },
+  "duracao_estimada": 16,
+  "alertas": [
+    "duração estimada de 16 s, fora da faixa de 20 a 60 s",
+    "o número 5400 da tela não aparece nas fontes: confira"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-21T09:49:37.844Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 85,
+  "mensagens": [
+    85
+  ]
+}

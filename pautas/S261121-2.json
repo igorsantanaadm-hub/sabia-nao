@@ -1,0 +1,154 @@
+{
+  "id": "S261121-2",
+  "criada_em": "2026-11-21T09:49:37.844Z",
+  "status": "aguardando",
+  "tema": "A menor distância entre os EUA e a Rússia",
+  "categoria": "história",
+  "nota": 9,
+  "ideia": {
+    "tema": "A menor distância entre os EUA e a Rússia",
+    "categoria": "história",
+    "fato": "As Ilhas Diomedes, situadas no Estreito de Bering entre o Alasca e a Sibéria, estão separadas por apenas 3,8 quilômetros de distância, mas há uma diferença de tempo de 21 horas entre elas devido à Linha Internacional de Mudança de Data.",
+    "por_que_surpreende": "Mostra que os territórios dos Estados Unidos e da Rússia são vizinhos tão próximos que é possível ver de um país para o outro, mas com quase um dia inteiro de diferença no relógio.",
+    "busca": "Diomede Islands time zone distance USA Russia",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "As Ilhas Diomedes estão situadas no Estreito de Bering entre o Alasca e a Sibéria e separadas por cerca de 3,8 quilômetros de distância.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Há uma diferença de tempo de 21 horas entre elas devido à Linha Internacional de Mudança de Data.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "independentes": 4,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "As Ilhas Diomedes, situadas no Estreito de Bering entre o Alasca e a Sibéria, estão separadas por cerca de 3,8 quilômetros (2,4 milhas) de distância, e há uma diferença de tempo de 21 horas entre elas durante o horário padrão devido à Linha Internacional de Mudança de Data.",
+    "ressalvas": "A diferença de 21 horas ocorre especificamente durante o horário padrão, conforme explicado nos fusos horários aplicados.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a localização, a distância de 3,8 quilômetros e a diferença de 21 horas entre as ilhas está amplamente confirmado pelas fontes fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Diomede Islands: Only 3.8 Kilometers Separate the USA and Russia | Polar Journal",
+      "url": "https://polarjournal.net/diomede-islands-only-3-8-kilometers-separate-the-usa-and-russia",
+      "dominio": "polarjournal.net",
+      "trecho": "Only about 3.8 kilometers separate the two islands—the shortest distance between Russia and the United States. Yet this narrow stretch of water marks not only an international border, but also one of the most symbolically charged lines in the world: the International Date Line. Roughly following the 180th meridian, it creates a time difference of up to 24 hours between the islands. [...] Nestled in the harsh expanse of the Bering Strait, between Alaska and the Russian Chukotka Peninsula, lie the Diomede Islands—a place where geography, timekeeping, and global politics converge in the smallest of spaces. The island group consists of two barren rocks in the sea: Big Diomede, also known as the “Island of Tomorrow,” and Little Diomede, known as the “Island of Yesterday.” Only about 3.8 kilometers separate the two islands. (Photo: NASA) [...] While it is still “today” on Little Diomede, it is",
+      "completo": "Polar Journal Polar Voyages ![Polar Journal - Home](https://polarjournal.net) Newsletter Menu toggle ![Polar Journal](https://polarjournal.net) Polar Journal Polar Voyages Arctic Svalbard Greenland Canadian Arctic Russian Arctic Alaska North Pole Antarctic Falkland Islands South Georgia Antarctic Peninsula West Antarctica East Antarctica South Pole Science Politics Economy Society Tourism Culture History Follow us ![Icon Linkedin](https://www.linkedin.com/company/polar-journal-net/)![Icon facebook](https://www.facebook.com/polarjournal)![Icon Instagram](https://www.instagram.com/polar journal/)![Icon X](https://x.com/JournalPolar)![](https://bsky.app/profile/polarjournal.bsky.social) ![Ad](https://www.svalbard-photography.no//) News Alaska Diomede Islands: Only 3.8 Kilometers Separate the USA and Russia Heiner Kubny 3. January 2026 Alaska, Arctic, Politics, Russian Arctic The International Date Line runs between the Diomede Islands. While the day is coming to an end in Alaska (right), the new day is already beginning in Chukotka (left). (Photo: NASA) Nestled in the harsh expanse of the Bering Strait, between Alaska and the Russian Chukotka Peninsula, lie the Diomede Islands—a place where geography, timekeeping, and global politics converge in the smallest of spaces. The island group consists of two barren rocks in the sea: Big Diomede, also known as the “Island of Tomorrow,” and Little Diomede, known as the “Island of Yesterday.” Only about 3.8 kilometers separate the two islands. (Photo: NASA) Only about 3.8 kilometers separate the two islands—the shortest distance between Russia and the United States. Yet this narrow stretch of water marks not only an international border, but also one of the most symbolically charged lines in the world: the International Date Line. Roughly following the 180th meridian, it creates a time difference of up to 24 hours between the islands. Big Diomede belongs to Russia, is uninhabited, and is a restricted military area. (Photo: Wikimedia, Ansgar Walk) While it is still “today” on Little Diomede, it is already “tomorrow” on Big Diomede. This curious temporal divide has given the islands their poetic nicknames, but it also reflects a deeper political reality. Big Diomede belongs to Russia and is a restricted military zone, uninhabited since the relocation of its Indigenous population during the Soviet era. Little Diomede, by contrast, is part of the United States and is home to a small Iñupiat village that continues to face extreme climatic and infrastructural challenges. Iñupiat settlement of Iŋaliq on Little Diomede Island. (Photo: GetArchive) Especially during the Cold War, the Diomede Islands became a symbol of the ideological confrontation between East and West. Despite the minimal distance, direct contact between the islands was impossible for decades. The strait between them was tellingly referred to as the “Ice Curtain,” an allusion to the Iron Curtain that divided Europe. Today, amid renewed geopolitical tensions between Washington and Moscow, the Diomede Islands have lost none of their symbolic power. They demonstrate how geographically close nations can be—and how politically distant. Between yesterday and tomorrow, there lies not only a date line here, but also a reflection of global power relations. Heiner Kubny, PolarJournal ![linkedin](https://www.linkedin.com/sharing/share-offsite/?url=https://polarjournal.net/diomede-islands-only-3-8-kilometers-separate-the-usa-and-russia/)![facebook](https://www.facebook.com/sharer/sharer.php?u=https://polarjournal.net/diomede-islands-only-3-8-kilometers-separate-the-usa-and-russia/)![x](https://x.com/intent/tweet?url=https://polarjournal.net/diomede-islands-only-3-8-kilometers-separate-the-usa-and-russia/&text=Diomede%20Islands:%20Only%203.8%20Kilometers%20Separate%20the%20USA%20and%20Russia) ![Ad](https://svalbard-photography.no//) Compass rose polar journal Join the Polar Community! Discover our polar newsletter featuring more articles from e"
+    },
+    {
+      "n": 2,
+      "titulo": "These Two Islands Just Two Miles Apart Have A 21-Hour Time Difference (& It's Illegal To Travel Between Them)",
+      "url": "https://www.thetravel.com/diomede-islands-are-two-miles-and-one-day-apart",
+      "dominio": "thetravel.com",
+      "trecho": "Little Diomede Island Village Credit: Unites States Coast Guard, Petty Officer Richard Brahm, Public domain, via Wikimedia Commons Big Diomede Island, Bering Strait, Russia Big Diomede Island, Bering Strait, Russia Credit: Ansgar Walk, CC BY-SA 3.0, via Wikimedia Commons The roughly four-mile distance between the United States and Russia—two countries that are normally on opposite ends of the Earth on most maps—is certainly a unique characteristic of the Diomede Islands. [...] --- Little Diomede Island Big Diomede Island Size 2.9 square miles 11 square miles Population 82 0 Country United States Russia As Close As They Are, The Diomede Islands Are Separated By 21 Hours This quirk of timekeeping comes courtesy of the International Date Line Little Diomede Island Little Diomede Island Credit: Walter Holt Rose, CC BY-SA 4.0, via Wikimedia Commons Little Diomede Island Village [...] Big Diom",
+      "completo": "![TheTravel logo](/) Add Follow Sign in now These Two Islands Just Two Miles Apart Have A 21-Hour Time Difference (& It's Illegal To Travel Between Them) These Two Islands Just Two Miles Apart Have A 21-Hour Time Difference (& It's Illegal To Travel Between Them) These Two Islands Just Two Miles Apart Have A 21-Hour Time Difference (& It's Illegal To Travel Between Them) Credit: Unknown author, via Wikimedia Commons Add TheTravel on Google Add as Preferred Source Follow on Google Discover ![4](/author/stephen-hanson/) By Stephen Hanson Stephen is a travel writer/ who specializes in national parks, hikes, historical sites, and cultural attractions. His passion for the outdoors developed on memorable trips to iconic destinations like Rocky Mountain National Park, Joshua Tree, and the Great Smoky Mountains. Since then, he has explored parks, historic sites, and unique destinations across the U.S. and the world, offering readers both broader pictures and practical tips. In addition to contributing to TheTravel, Steve has published travel content, as well as fiction and poetry, on both online and print media.. When he is not writing, he can often be found hiking, kayaking, attempting to be a photographer, or just chilling in a cafe with a good book. Sign in to your TheTravel account With thousands of miles of Atlantic and Pacific (and some Arctic!) coastlines, plus five Great Lakes, the United States has plenty of unique and interesting islands. There's the underrated Massachusetts island with better beaches than Florida, the Florida island that acts as a \"mini Alcatraz\" for monkeys, the gorgeous California island you're not allowed to visit, and so on. Add TheTravel on Google Add as Preferred Source Follow on Google Discover However, one of the most notable islands in the U.S. may not look particularly interesting at all at first glance. Located in the cold and remote waters of Alaska's Bering Strait is the tiny Little Diomede Island, a wayward hunk of rock in the middle of the ocean sitting next to a slightly larger wayward hunk of rock a short distance away. But Little Diomede Island and the neighboring Big Diomede Island—collectively known as the Diomede Islands—are two of the most fascinating islands in the world. Not only are these two adjacent islands separated by the complex world of geopolitics (it's actually illegal to travel between them), but thanks to the complexities of the world's time zones and the human-imposed International Date Line, these two islands only a few miles apart have a 21-hour time difference! The Diomede Islands Sit Together In The Bering Strait But Occupy Two Different Worlds Little and Big Diomede Islands are the closest thing there is to a \"border\" between the United States and Russia Little Diomede Island Credit: Photo by Ansgar Walk under CC BY-SA 3.0 license Map of the Bering Strait Credit: NASA/GSFC/JPL/MISR-Team, Public domain, via Wikimedia Commons Little Diomede Island Little Diomede Island Credit: Photo by Ansgar Walk under CC BY-SA 3.0 license Map of the Bering Strait Map of the Bering Strait Credit: NASA/GSFC/JPL/MISR-Team, Public domain, via Wikimedia Commons The Diomede Islands are two adjacent islands in a body of water known as the \"Bering Strait.\" The Bering Strait is a particularly remote waterway between the far North Pacific Ocean and the Arctic Ocean. As a \"strait,\" the waterway serves as a narrow gap between two peninsulas, in this case Alaska's Seward Peninsula on one side and Russia's Chukchi Peninsula on the other. At first glance, two small islands in a remote stretch of ocean near the Arctic don't seem like much. However, these two islands have a rather important role in geopolitics, at least theoretically. The border between the United States and Russia runs through the 3.8-mile gap between the two islands. The smaller Little Diomede Island falls on the American side of the border, while the larger Big Diomede Island falls on the Russian side. This geographic arrangement "
+    },
+    {
+      "n": 3,
+      "titulo": "These Two Countries are Separated by 2.4 Miles and 21 Hours - Geography Realm",
+      "url": "https://www.geographyrealm.com/separated-by-2-4-miles-and-21-hours",
+      "dominio": "geographyrealm.com",
+      "trecho": "Satellite image from the NASA-NOAA Suomi NPP satellite showing the location of the Diomedes Islands. Image: June 2, 2017, NASA. The International Date Line (IDL) runs between these islands, marking an international boundary. Big Diomede, the larger island, is the easternmost point of Russia, located 1.3 kilometers (0.81 miles) west of the IDL. Little Diomede, the smaller island, is within the United States’ border, situated 0.6 kilometers (0.4 miles) from the IDL. [...] What is the shortest distance from the United States to Russia? Little Diomede belongs to the United States, and Big Diomede is part of Russia, separated by a mere 2.4 miles (3.8 kilometers). This area is the closest country to the United States without sharing a border. Big Diomedes in Russia is only 40 kilometers (25 miles) from mainland Alaska. Satellite image from the NASA-NOAA Suomi NPP satellite showing the location",
+      "completo": "Skip to content ![Geography Realm](https://www.geographyrealm.com/) These Two Countries are Separated by 2.4 Miles and 21 Hours Caitlin Dempsey Major content update: Minor update: Political Geography There exists a geographic point where two of the largest countries in the world are separated by less than three miles. Russia (ranked as the largest country in the world at 6,601,670 square miles) and the United States (ranked as the fourth largest country in the world at 3,677,649 square miles) are only separated by a short distance but time wise are 21 hours apart. How close is the United States to Russia? How far apart the United States is to Russia varies depending on whether you look at the distance between the mainlands or look at the distance between ocean islands belonging to either country. Alaska is the U.S. state that is closest to Russia. Distance between mainland Alaska and mainland Russia The closest distance between mainland Alaska and mainland Russia is approximately 53 miles (85 kilometers) across the Bering Strait. This narrow body of water separates peninsulas of the two countries, connecting the Bering Sea to the Arctic Ocean. The westerly tip of Russia’s Chukchi Peninsula and the easterly tip of Alaska’s Seward Peninsula are the geographic parts of both countries’ mainlands that are closest. --- --- Natural coloring shaded relief map showing the area of Russia and Alaska that is closest. Map showing the areas where the mainland of Russia and Alaska are the closest. Map: Caitlin Dempsey. Where is Alaska closest to Russia? The closest geographic midpoint between the borders of the United States and Russia is in the Bering Strait, located in the northern part of the Pacific Ocean, just south of the Chukchi Sea. The Diomedes Islands mark the closest point between Russia and the United States. The Diomedes Islands mark the closest point between Russia and the United States. This geographic point lies between the two islands that are the closest lands between the United States and Russia. Known as the Diomede Islands, this pair of islands is located between the coast of Alaska, United States, and midland Siberia which is part of Russia. What is the shortest distance from the United States to Russia? Little Diomede belongs to the United States, and Big Diomede is part of Russia, separated by a mere 2.4 miles (3.8 kilometers). This area is the closest country to the United States without sharing a border. Big Diomedes in Russia is only 40 kilometers (25 miles) from mainland Alaska. Satellite image from the NASA-NOAA Suomi NPP satellite showing the location of the Diomedes Islands. Image: June 2, 2017, NASA. Satellite image from the NASA-NOAA Suomi NPP satellite showing the location of the Diomedes Islands. Image: June 2, 2017, NASA. The International Date Line (IDL) runs between these islands, marking an international boundary. Big Diomede, the larger island, is the easternmost point of Russia, located 1.3 kilometers (0.81 miles) west of the IDL. Little Diomede, the smaller island, is within the United States’ border, situated 0.6 kilometers (0.4 miles) from the IDL. Separated by 21 Hours During Standard Time Since the IDL separates the two islands, they are also referred to as Tomorrow Island and Yesterday Isle. Tomorrow Island (Big Diomedes) is 21 hours ahead of Yesterday Isle (Little Diomedes) during standard time although some people erroneously think these two islands are separated by 23 hours. The reason for the 21-hour time difference is because Little Diomede is in the same timezone as mainland Alaska which is UTC (coordinated universal time) minus 9 hrs (although during daylight saving time the time offset of Alaska is eight hours). Big Diomede is in the Kamchatka time zone which is UTC+12. So, during standard time, this would be -9 – 12 which equals to a 21-hour difference. A NASA-NOAA Suomi NPP satellite image acquired on June 2, 2017 showing the Big and Little Diomedes islands. ImageL: NASA, public domain"
+    },
+    {
+      "n": 4,
+      "titulo": "Meet the 83 Americans Who Live on US Soil and Look at Russia All Day, Every Day - Business Insider",
+      "url": "https://www.businessinsider.com/alaska-little-diomede-island-russia-ukraine-military-2022-3",
+      "dominio": "businessinsider.com",
+      "trecho": "Big Diomede Island features a similarly barren landscape to Little Diomede Island but also a small Russian military base and a crashed Soviet Lisunov Li-2 aircraft from 1972. Big Diomede is in a timezone 21 hours ahead of Little Diomede, but both islands have clear views of each other, and the Alaskan city faces directly across toward the cliffs of the bigger island. Little Diomede remains unknown to most Americans. But that's changed a bit in the past several weeks. [...] \"We're the back door of the country — or the front door, rather,\" Edward Soolook, a 55-year-old lifelong resident of Diomede, told Insider in a phone interview. Russian troops stationed on Big Diomede Island, situated 2.4 miles away, will yell in English at any boats venturing too close to their shoreline. They've even been known to fire off the occasional warning shot, Soolook said — adding he's never personally heard",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Diomede School, 7099 School Blvd, Diomede, AK, AK 99762, US - MapQuest",
+      "url": "https://www.mapquest.com/us/alaska/diomede-school-470882732",
+      "dominio": "mapquest.com",
+      "trecho": "Located on an island positioned between Alaska and Russia, Diomede School is notable for its unique geography and access challenges. The school offers accommodations for visitors, allowing them to experience life on the island, which is accessible mainly by helicopter or seasonal boat. Generated from the website Advertisement Yes, MapQuest has an app No printouts. Just live voice directions. Get the free app Advertisement Advertisement Own this business? See a problem? [...] Diomede School Advertisement Advertisement Diomede School serves the educational needs of students on Little Diomede Island, Alaska. The school provides a range of academic programs and extracurricular activities, supporting the small community of approximately 80 residents. [...] See a problem? United States›Alaska›Nome Census Area›Nome›99762›Diomede School",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Russia Finds New Arctic Islands Amid Great Power Competition With US - Business Insider",
+      "url": "https://www.businessinsider.com/russia-finds-new-arctic-islands-amid-great-power-competition-2019-10",
+      "dominio": "businessinsider.com",
+      "trecho": "Russia, already the owner of the world's longest Arctic coastline, has spent the past few years bolstering its presence there. Now changes wrought by climate change are giving Moscow more territory to work with in the Arctic as the US is still looking for ways to get into the high north. Russian sailors and researchers explored five new islands around the Novaya Zemlya archipelago in the Arctic Ocean off Russia's northern coast during an expedition in August and September. [...] The discoveries come as Moscow has boosted its military presence in the region, refurbishing Cold War-era bases, setting up new units, opening ports and runways, and deploying radar and air-defense systems. In all, Russia has built 475 military facilities in the Arctic over the past six years and deployed personnel, special weapons, and equipment to them, Defense Minister Sergei Shoigu said in March. [...] The is",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Ilhas separadas por vinte e uma horas?",
+    "gancho_tela": "Ilhas com 21 horas de diferença",
+    "assunto_visual": "the Diomede Islands",
+    "gancho_imagem_prompt": "Two rocky islands separated by a narrow ocean channel in the Bering Strait",
+    "cenas": [
+      {
+        "fala": "As Ilhas Diomedes ficam no Estreito de Bering, entre o Alasca e a Sibéria.",
+        "tela": "Entre o Alasca e a Sibéria",
+        "imagem_prompt": "A map showing the Bering Strait between Alaska and Siberia with the Diomede Islands highlighted"
+      },
+      {
+        "fala": "Elas estão separadas por cerca de três vírgula oito quilômetros de distância.",
+        "tela": "3,8 quilômetros de distância",
+        "imagem_prompt": "Two rocky islands close to each other in the ocean representing the Diomede Islands"
+      },
+      {
+        "fala": "Mesmo tão perto, existe uma diferença de tempo de vinte e uma horas entre elas.",
+        "tela": "Diferença de 21 horas",
+        "imagem_prompt": "Two island landmasses with different clock symbols floating above them"
+      },
+      {
+        "fala": "Essa diferença ocorre devido à Linha Internacional de Mudança de Data durante o horário padrão.",
+        "tela": "Linha Internacional de Mudança de Data",
+        "imagem_prompt": "A dotted international date line running through the ocean water between two rocky islands"
+      }
+    ],
+    "fechamento_fala": "E você, sabia disso?",
+    "titulo": "As ilhas vizinhas com vinte e uma horas de diferença",
+    "descricao": "Descubra como as Ilhas Diomedes, separadas por poucos quilômetros, têm uma enorme diferença de tempo.",
+    "hashtags": [
+      "curiosidades",
+      "geografia",
+      "sabianao",
+      "ciencia"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra como as Ilhas Diomedes, separadas por poucos quilômetros, têm uma enorme diferença de tempo.\n\nFontes:\n• polarjournal.net — https://polarjournal.net/diomede-islands-only-3-8-kilometers-separate-the-usa-and-russia\n• thetravel.com — https://www.thetravel.com/diomede-islands-are-two-miles-and-one-day-apart\n• geographyrealm.com — https://www.geographyrealm.com/separated-by-2-4-miles-and-21-hours\n• businessinsider.com — https://www.businessinsider.com/alaska-little-diomede-island-russia-ukraine-military-2022-3\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#curiosidades #geografia #sabianao #ciencia"
+  },
+  "duracao_estimada": 28,
+  "alertas": [
+    "detalhe sem fonte: durante o horário padrão"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-21T09:49:37.844Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 86,
+  "mensagens": [
+    86
+  ]
+}

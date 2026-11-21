@@ -1,0 +1,157 @@
+{
+  "id": "S261121-3",
+  "criada_em": "2026-11-21T09:49:37.844Z",
+  "status": "aguardando",
+  "tema": "O cheiro da chuva na terra",
+  "categoria": "ciência do cotidiano",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "O cheiro da chuva na terra",
+    "categoria": "ciência do cotidiano",
+    "fato": "O aroma característico que surge quando a chuva cai sobre a terra seca chama-se 'petricor', causado pela liberação de óleos vegetais absorvidos pelo solo e por compostos orgânicos produzidos por bactérias do solo chamadas actinobactérias.",
+    "por_que_surpreende": "Dá nome científico e explicação biológica exata para um cheiro universal que todo mundo conhece e adora, mas poucos sabem de onde vem.",
+    "busca": "petrichor scientific cause geosmin actinobacteria",
+    "nota_surpresa": 8,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O aroma característico que surge quando a chuva cai sobre a terra seca chama-se 'petricor'.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "O petricor é causado pela liberação de óleos vegetais absorvidos pelo solo.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "O petricor é causado por compostos orgânicos produzidos por bactérias do solo chamadas actinobactérias.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "independentes": 4,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O aroma característico que surge quando a chuva cai sobre a terra seca chama-se 'petricor', causado pela liberação de óleos vegetais e de compostos orgânicos (como a geosmina) produzidos por bactérias do solo, como as actinobactérias.",
+    "ressalvas": "As fontes também mencionam a participação do ozônio e o mecanismo de aerossolização provocado pelo impacto das gotas de chuva no solo.",
+    "veredito": "PASSA",
+    "motivo": "Todas as afirmações principais do fato proposto estão explicitamente confirmadas pelas fontes fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Why you can smell rain",
+      "url": "https://theconversation.com/why-you-can-smell-rain-101507",
+      "dominio": "theconversation.com",
+      "trecho": "Petrichor is a combination of fragrant chemical compounds. Some are from oils made by plants. The main contributor to petrichor are actinobacteria. These tiny microorganisms can be found in rural and urban areas as well as in marine environments. They decompose dead or decaying organic matter into simple chemical compounds which can then become nutrients for developing plants and other organisms. [...] A byproduct of their activity is an organic compound called geosmin which contributes to the petrichor scent. Geosmin is a type of alcohol, like rubbing alcohol. Alcohol molecules tend to have a strong scent, but the complex chemical structure of geosmin makes it especially noticeable to people even at extremely low levels. Our noses can detect just a few parts of geosmin per trillion of air molecules. [...] This smell actually comes from the moistening of the ground. Australian scientists",
+      "completo": "When those first fat drops of summer rain fall to the hot, dry ground, have you ever noticed a distinctive odor? I have childhood memories of family members who were farmers describing how they could always “smell rain” right before a storm. Of course rain itself has no scent. But moments before a rain event, an “earthy” smell known as petrichor does permeate the air. People call it musky, fresh – generally pleasant. This smell actually comes from the moistening of the ground. Australian scientists first documented the process of petrichor formation in 1964 and scientists from the Massachusetts Institute of Technology further studied the mechanics of the process in the 2010s. Petrichor is a combination of fragrant chemical compounds. Some are from oils made by plants. The main contributor to petrichor are actinobacteria. These tiny microorganisms can be found in rural and urban areas as well as in marine environments. They decompose dead or decaying organic matter into simple chemical compounds which can then become nutrients for developing plants and other organisms. A byproduct of their activity is an organic compound called geosmin which contributes to the petrichor scent. Geosmin is a type of alcohol, like rubbing alcohol. Alcohol molecules tend to have a strong scent, but the complex chemical structure of geosmin makes it especially noticeable to people even at extremely low levels. Our noses can detect just a few parts of geosmin per trillion of air molecules. During a prolonged period of dryness when it has not rained for several days, the decomposition activity rate of the actinobacteria slows down. Just before a rain event, the air becomes more humid and the ground begins to moisten. This process helps to speed up the activity of the actinobacteria and more geosmin is formed. When raindrops fall on the ground, especially porous surfaces such as loose soil or rough concrete, they will splatter and eject tiny particles called aerosols. The geosmin and other petrichor compounds that may be present on the ground or dissolved within the raindrop are released in aerosol form and carried by the wind to surrounding areas. If the rainfall is heavy enough, the petrichor scent can travel rapidly downwind and alert people that rain is soon on the way. The scent eventually goes away after the storm has passed and the ground begins to dry. This leaves the actinobacteria lying in wait – ready to help us know when it might rain again."
+    },
+    {
+      "n": 2,
+      "titulo": "Petrichor Accord in Perfumery | PREMIEREPEAU",
+      "url": "https://premierepeau.com/pages/glossary-terms/petrichor",
+      "dominio": "premierepeau.com",
+      "trecho": "The word geosmin was coined in 1965 by the American biochemist Nancy Gerber (1929-1985) and the French-American biologist Hubert Lechevalier (1926-2015). That year they isolated the substance from actinomycetes: 1 mg per litre of whole broth was obtained from Streptomyces griseus LP-16, and it proved to be a neutral oil that contains carbon and hydrogen but no nitrogen. With acid it gives odourless argosmin. Its structure was reported in 1965 and its synthesis in 1968. [...] Geosmin is a secondary metabolite of blue-green algae (cyanobacteria), of filamentous bacteria known as actinomycetes (actinobacteria), above all the genus Streptomyces, of other prokaryotes and of various eukaryotes. In beetroots geosmin is produced by the plant itself and not by environmental or endophytic microbes. Some vascular plants, such as cactus flowers and red beet, are also producers of geosmin. Geosmin ha",
+      "completo": "Petrichor Keywords: earthy · mineral · ozonic Petrichor is the earthy scent often associated with rain falling on dry soil or rock. Geosmin, a chemical with a distinct earthy or musty odor, contributes to it. Olfactive family Earthy · 51 entries of the glossary in this family Subfamily: Herbal aromatics · 175 entries in this subfamily Cluster: Petrichor-rain notes · 9 entries in this cluster Material Fantasy/Concept Rock or soil materials after dry conditions, when they are exposed to moisture Pyramid Heart Note Strength Medium Step 3 of 5 · shared by 1,380 of 1,990 graded entries Graded entries at each step, from 1 to 5: 4, 66, 1,380, 473, 42. 25 more sit between two steps. Producing countries N/A — natural phenomenon Also called Argillaceous odour Petrichor · Facets Entries of the glossary that carry each facet, of 2,509: - green 1,050 - earthy 581 - sweet 1,563 - herbal 479 - fresh 1,286 - dry 162 - mineral 74 - musty 67 - loamy 1 Petrichor · Scent Even a brief rain shower fills the air with a rich, earthy scent. The smell of mitti attar resembles petrichor, the loamy smell of a first rain. Geosmin, a contributor to the scent, has a distinct earthy or musty odor. It is responsible for the characteristic odor of moist soil. Geosmin is the molecule released by moist soil and by freshly ploughed soil, and it has been called the smell of the countryside. Geosmin and the related molecule dehydrogeosmin are responsible for the musty smell of some plants, especially certain cacti. The human orthonasal odour detection threshold of geosmin in water has been determined between 4 and 10 ng/L. The (-) enantiomer, the one found in nature, is much more odoriferous than the (+) form: its threshold is quoted as 0.0082 to 0.018 ppb in water, and is given as 11 times lower than that of the (+) isomer. Evolution over time Petrichor: scent over time. 1. Immediately Fresh earth and grass. Scent words: fresh · earthy 2. After a few hours Earthy, musty. Scent words: earthy 3. After a few days Damp, musty, like a forest floor. Petrichor · In Perfumery Mitti attar is a perfume recreating the loamy smell of rain. Mitti attar is the monsoon variety of Kannauj perfume, a traditional Indian perfume made in the city of Kannauj in Uttar Pradesh. At low concentrations the earthy note of geosmin may add a fresh scent to perfumes and fragrances. In food and drink the concern is to prevent or reduce it, as a quality control measure for food products and drinking water. Geosmin is responsible for the muddy smell of many commercially important freshwater fish, and earthy, musty odours are highly detrimental to the aromatic quality of wines. Because geosmin levels in beetroot vary between cultivars, selective breeding can produce varieties with a bland taste designed to appeal to mass markets. Pyramid Petrichor: Heart. Entries of the glossary stored at each place of the pyramid, of 2,530 (10 store no place): 1. Top 423 2. Top · Heart 263 3. Heart 1,145 4. Heart · Base 212 5. Base 477 Role in the formula Petrichor: roles in the formula. Entries of the glossary that share each role, of 2,530: - Modifier 1,492 - Blender 1,361 - Freshness 971 Petrichor · Extraction & Chemistry Soil is the material used for mitti attar, the monsoon variety of Kannauj perfume. Available as Petrichor: available as. - synthetic accord - fantasy note Appearance Colourless liquid (geosmin, a neutral oil) Petrichor · Did You Know? The geosmin receptor of the desert-dwelling kangaroo rat showed a more than 100-fold higher sensitivity than its human ortholog. In popular reporting, speculation has been offered that camels in the desert may rely on the petrichor scent to locate sources of water, such as oases. One researcher has suggested that camels can detect geosmin released by Streptomyces in wet ground from miles away and track it to an oasis, and that in return the camel could carry the bacterium's spores away and disperse them. A raindrop striking a porous surface can produce hundreds "
+    },
+    {
+      "n": 3,
+      "titulo": "Petrichor - The Smell of Rain",
+      "url": "https://www.acs.org/content/dam/acsorg/education/students/highschool/chemistryclubs/infographics/petrichor-the-smell-of-rain.pdf",
+      "dominio": "acs.org",
+      "trecho": "Actinomycetes, a type of bacteria found in soil, secrete a compound called geosmin , which is released from soil into the air by raindrops. Geosmin in the air can be detected by the human nose at less than 5 parts per trillion When lightning strikes, diatomic molecules of oxygen and nitrogen (containing 2 atoms) are split, and rearrange to create nitric oxide (NO) and ozone, or O3. Ozone molecules are carried down by droplets of rain to contribute to the scent. [...] Oxygen (O2) Ozone (O3) PETRICHOR The Smell of Rain Geosmin (C12H22O) Source: Petrichor is the term coined by Australian scientists in 1964 to describe the unique, earthy smell associated with rain. It is caused by the water from the rain, along with certain compounds like ozone, geosmin, and plant oils. [...] Palmitic Acid (C16H32O2) Stearic Acid (C18H36O2) and Stearic acid and palmitic acid are common plant oils. They are f",
+      "completo": "Ozone and Lightning Geosmin Volatile Plant Oils What is Petrichor? Actinomycetes, a type of bacteria found in soil, secrete a compound called geosmin , which is released from soil into the air by raindrops. Geosmin in the air can be detected by the human nose at less than 5 parts per trillion When lightning strikes, diatomic molecules of oxygen and nitrogen (containing 2 atoms) are split, and rearrange to create nitric oxide (NO) and ozone, or O3. Ozone molecules are carried down by droplets of rain to contribute to the scent. Oxygen (O2) Ozone (O3) PETRICHOR The Smell of Rain Geosmin (C12H22O) Source: http://bit.ly/1SuALTT Petrichor is the term coined by Australian scientists in 1964 to describe the unique, earthy smell associated with rain. It is caused by the water from the rain, along with certain compounds like ozone, geosmin, and plant oils. Sources: During dry weather, plants produce compounds that accumulate in between rocks and in soil. When it rains, these compounds are released into the air to add to the earthy smell of petrichor. Palmitic Acid (C16H32O2) Stearic Acid (C18H36O2) http://1.usa.gov/1rWDogS http://bit.ly/1nOBMcK and http://bit.ly/1L1RBl1 http://bbc.in/1ICzmT8 http://bit.ly/1PXRdv9 http://bit.ly/1klGFph http://1.usa.gov/20d92WN Stearic acid and palmitic acid are common plant oils. They are fatty acids, long hydrocarbon chains with a carboxyl group on one end and a methyl group on the other. Methyl Group Percent Composition of Geosmin Hydrogen 12.17% Oxygen 8.77% Carbon 79.06% Carboxyl Group http://bit.ly/1rAJanV http://bit.ly/1SwmdmB http://bit.ly/1nKLMD2 By M. Prunier"
+    },
+    {
+      "n": 4,
+      "titulo": "Petrichor and Actinomycetes: The Smell of Rain Explained | BioPathogenix Learning Center",
+      "url": "https://www.biopathogenix.com/resources/blog-learning-center/petrichor-and-actinomycetes-the-smell-of-rain-explained",
+      "dominio": "biopathogenix.com",
+      "trecho": "Geosmin is biosynthesized by a class of soil-dwelling Gram-positive bacteria called Actinomycetes, particularly within the Streptomyces genus. These filamentous bacteria undergo a complex life cycle involving vegetative growth, aerial mycelium formation, and sporulation. During dry periods, they produce desiccation-resistant spores. When rainfall arrives, the mechanical action of raindrops disrupts the soil matrix, aerosolizing these spores and their volatile organic byproducts—including [...] Water Quality & Bioremediation: Geosmin and methylisoborneol (MIB) are common causes of off-flavors in drinking water and aquaculture. Their presence is often an indicator of cyanobacterial or Actinomycete blooms and can be used as a molecular proxy for environmental monitoring. [...] At the molecular level, this scent is primarily driven by geosmin, a bicyclic alcohol (C₁₂H₂₂O) belonging to the cl",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Why Does Geosmin Smell?",
+      "url": "https://www.the-scientist.com/why-does-geosmin-smell-70231",
+      "dominio": "the-scientist.com",
+      "trecho": "FAQ What is the smell of rain called? Petrichor is the earthy aroma that follows rain. It comes primarily from chemical compounds called terpenes. What is the difference between geosmin and petrichor? Geosmin is a terpene produced by bacteria (mainly Streptomyces ) and fungi found in soils and bodies of fresh water. Geosmin and other terpenes, such as 2-methyl-isoborneol (2-MIB), are soluble and volatile odorants that contribute to petrichor, the smell of rain. [...] After months spent reviewing the literature and testing hypothesis after hypothesis, she and Findlay considered whether geosmin and another terpene that contributes to petrichor, 2-methyl-isoborneol (2-MIB), might indirectly deter predators. Although these chemicals aren’t themselves toxic to animals, other compounds the bacteria make are, so geosmin and 2-MIB could be an aposematic signal, like the coloration of many poison",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Geosmin: the smell of soil and rain - Joyful Microbe",
+      "url": "https://joyfulmicrobe.com/geosmin",
+      "dominio": "joyfulmicrobe.com",
+      "trecho": "Listen to my episode about geosmin: Powered by RedCircle Or listen on Apple Podcasts, Google Podcasts, or Spotify What is geosmin? Geosmin is the pleasant smell of soil and dirt — that earthy scent you notice after rain. It is one of the chemicals that makes the smell of petrichor. Out of the petrichor chemicals, I choose to highlight geosmin, though, because microbes produce it. Here’s a great infographic from the American Chemical Society that explains petrichor. [...] Now we know that microbes produce this delightful smell, but which ones do it? Geosmin is often associated with a group of soil bacteria called Actinomycetes, including Streptomyces spp. and Nocardia spp. However, other bacteria and microbes, in general, make it, too. Here are a few of the others: myxobacteria Myxococcus xanthus and Stigmatella aurantica, cyanobacteria (aka blue-green algae), fungi (mushrooms and Penicil",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Sabe aquele cheiro de chuva?",
+    "gancho_tela": "Cheiro de chuva na terra",
+    "assunto_visual": "dry earth and rain",
+    "gancho_imagem_prompt": "dry earth receiving raindrops with a visible scent wave rising up",
+    "cenas": [
+      {
+        "fala": "O aroma que surge quando a chuva cai sobre a terra seca chama-se petricor.",
+        "tela": "Nome disso é petricor",
+        "imagem_prompt": "dry earth and rain with a label showing the word petricor"
+      },
+      {
+        "fala": "Ele é causado pela liberação de óleos vegetais absorvidos pelo solo.",
+        "tela": "Óleos vegetais no solo",
+        "imagem_prompt": "dry earth containing vegetable oils being hit by raindrops"
+      },
+      {
+        "fala": "Também é provocado por compostos orgânicos produzidos por bactérias do solo chamadas actinobactérias.",
+        "tela": "Bactérias do solo",
+        "imagem_prompt": "microscopic view of soil bacteria next to dry earth particles"
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "Sabe aquele cheiro de chuva?",
+    "descricao": "Descubra o nome e a causa científica do aroma característico que surge quando a chuva cai sobre a terra seca.",
+    "hashtags": [
+      "ciencia",
+      "curiosidades",
+      "chuva",
+      "natureza"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra o nome e a causa científica do aroma característico que surge quando a chuva cai sobre a terra seca.\n\nFontes:\n• theconversation.com — https://theconversation.com/why-you-can-smell-rain-101507\n• premierepeau.com — https://premierepeau.com/pages/glossary-terms/petrichor\n• acs.org — https://www.acs.org/content/dam/acsorg/education/students/highschool/chemistryclubs/infographics/petrichor-the-smell-of-rain.pdf\n• biopathogenix.com — https://www.biopathogenix.com/resources/blog-learning-center/petrichor-and-actinomycetes-the-smell-of-rain-explained\n• joyfulmicrobe.com — https://joyfulmicrobe.com/geosmin\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#ciencia #curiosidades #chuva #natureza"
+  },
+  "duracao_estimada": 20,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-21T09:49:37.844Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 87,
+  "mensagens": [
+    87
+  ]
+}
