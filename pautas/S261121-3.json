@@ -160,6 +160,14 @@
     {
       "ts": "2026-11-21T22:16:13.560Z",
       "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-11-21T23:38:03.095Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-11-21T23:38:14.930Z",
+      "acao": "publicado no facebook"
     }
   ],
   "telegram_msg": 87,
@@ -187,6 +195,16 @@
     "versao": 1,
     "aprovado_em": "2026-11-21T22:16:13.560Z"
   },
-  "redes": {},
-  "falhas_publicacao": 0
+  "redes": {
+    "instagram": {
+      "id": "17917384209507352",
+      "permalink": "https://www.instagram.com/reel/DgBbV6gCpTn/",
+      "quando": "2026-11-21T23:37:56+0000"
+    },
+    "facebook": {
+      "id": "2120347895283618",
+      "permalink": "https://www.facebook.com/reel/2120347895283618/",
+      "quando": "2026-11-21T23:38:14.930Z"
+    }
+  }
 }
