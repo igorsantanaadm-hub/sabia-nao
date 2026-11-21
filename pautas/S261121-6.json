@@ -1,7 +1,7 @@
 {
   "id": "S261121-6",
   "criada_em": "2026-11-21T23:38:32.818Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "Pegadas na Lua",
   "categoria": "espaço",
   "nota": 9,
@@ -135,12 +135,34 @@
     {
       "ts": "2026-11-21T23:39:55.327Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-21T23:41:54.552Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 103,
   "mensagens": [
-    103
+    103,
+    106
   ],
   "aprovada_em": "2026-11-21T23:39:55.327Z",
-  "producao_pedida": "2026-11-21T23:39:55.327Z"
+  "producao_pedida": "2026-11-21T23:39:55.327Z",
+  "video": {
+    "produzido_em": "2026-11-21T23:41:54.552Z",
+    "duracao": 23.033333,
+    "tamanho_mb": 5.1,
+    "file_id": "BAACAgEAAxkDAANqawIsQfbDf6dXJdmET1iEcciLtRIAAv4JAAJPQRFERcpkhyXgnm09BA",
+    "telegram_msg": 106,
+    "prompts": [
+      "An astronaut footprint on the dusty gray surface of the Moon, brightly lit, close-up shot",
+      "An astronaut footprint on the lunar surface with Earth visible in the dark sky",
+      "A desolate gray lunar landscape under a black starless sky showing an astronaut footprint",
+      "Tiny meteoroid impact craters near an astronaut footprint on the Moon surface"
+    ],
+    "minutos_producao": 1.1,
+    "voz": "Gemini (Kore)",
+    "problemas": [],
+    "versao": 1
+  }
 }
