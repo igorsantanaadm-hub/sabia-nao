@@ -1,7 +1,7 @@
 {
   "id": "S261121-6",
   "criada_em": "2026-11-21T23:38:32.818Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "Pegadas na Lua",
   "categoria": "espaço",
   "nota": 9,
@@ -131,10 +131,16 @@
     {
       "ts": "2026-11-21T23:38:32.818Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-21T23:39:55.327Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 103,
   "mensagens": [
     103
-  ]
+  ],
+  "aprovada_em": "2026-11-21T23:39:55.327Z",
+  "producao_pedida": "2026-11-21T23:39:55.327Z"
 }
