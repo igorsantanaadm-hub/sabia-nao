@@ -511,4 +511,22 @@ t('publicação: resposta "🕗 horário para S…" e legenda com o aviso de IA'
   assert.ok(meta.mesmaLegenda('a  b\nc', 'a b c') && !meta.mesmaLegenda('', ''));
 });
 
+t('Buffer: pacote com horário, título e legenda; "Agendado no Buffer" tira o vídeo do lote de sábado', () => {
+  const p = Object.assign(pautaTeste(), { id: 'S261120-1', status: 'video_aprovado', video: {}, agendado: '2026-11-21T22:00:00.000Z' });
+  const txt = k.textoBuffer(p, p.agendado);
+  assert.ok(txt.includes('19:00') && txt.includes('TÍTULO DO YOUTUBE') && txt.includes(p.roteiro.titulo));
+  assert.ok(k.textoBuffer(p, null).includes('agora'));
+  assert.deepStrictEqual(k.lerCallback('bf|S261120-1'), { acao: 'bf', id: 'S261120-1' });
+  const r1 = k.aplicarAcao(p, 'bf', '10h00', '2026-11-21T13:00:00.000Z');
+  assert.strictEqual(p.buffer.publica_em, '2026-11-21T22:00:00.000Z');
+  assert.deepStrictEqual(r1.registros.map(x => x.dados.rede), ['youtube', 'tiktok']);
+  assert.ok(k.aplicarAcao(p, 'bf', '10h00').aviso.includes('já estava'));
+  // mesmo com IG e FB publicados, dá para marcar o Buffer
+  const p2 = Object.assign(pautaTeste(), { id: 'S261120-2', status: 'video_aprovado', video: {}, redes: { instagram: {}, facebook: {} } });
+  assert.ok(k.aplicarAcao(p2, 'bf', '10h00').salvar);
+  const outro = Object.assign(pautaTeste(), { id: 'S261119-1', status: 'video_aprovado', video: { aprovado_em: '2026-11-19T10:00:00Z' } });
+  const fila = lt.montarFila([p, p2, outro], cfg, new Date('2026-11-21T12:07:00Z'));
+  assert.deepStrictEqual(fila.map(f => f.pauta.id), ['S261119-1']);
+});
+
 console.log('\n' + n + ' testes passaram.');

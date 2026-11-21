@@ -36,7 +36,8 @@ function nomeArquivo(posicao, data, hora, titulo) {
 // ------------------------------------------------------------------ monta a fila da semana
 // Pega os vídeos aprovados, na ordem em que foram aprovados, e casa com os dias da semana.
 function montarFila(pautas, cfg, agora = new Date()) {
-  const prontos = pautas.filter(p => p.status === 'video_aprovado' && p.video)
+  // rede de segurança: só o que você NÃO agendou no Buffer durante a semana
+  const prontos = pautas.filter(p => p.status === 'video_aprovado' && p.video && !p.buffer)
     .sort((a, b) => String(a.video.aprovado_em || a.id).localeCompare(String(b.video.aprovado_em || b.id)));
   const dias = semanaSeguinte(agora);
   return prontos.slice(0, 7).map((p, i) => ({
@@ -113,8 +114,8 @@ async function principal() {
     const fila = montarFila(pautas, cfg, agora);
 
     if (!fila.length) {
-      await c.telegram('📦 Lote da semana — ' + c.dataBR() + '\nNenhum vídeo aprovado na fila. ' +
-        'Aprove os vídeos no Telegram durante a semana para o lote de sábado sair cheio.');
+      await c.telegram('📦 Lote da semana — ' + c.dataBR() + '\nNada pendente para o YouTube e o TikTok: ' +
+        'os vídeos aprovados já foram agendados no Buffer durante a semana (ou não há vídeo aprovado).');
       return;
     }
 
