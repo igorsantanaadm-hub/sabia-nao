@@ -1,7 +1,7 @@
 {
   "id": "S261121-3",
   "criada_em": "2026-11-21T09:49:37.844Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "O cheiro da chuva na terra",
   "categoria": "ciência do cotidiano",
   "nota": 8.7,
@@ -156,6 +156,10 @@
     {
       "ts": "2026-11-21T22:14:48.549Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-21T22:16:13.560Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 87,
@@ -180,6 +184,7 @@
     "minutos_producao": 1.5,
     "voz": "Gemini (Kore)",
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-21T22:16:13.560Z"
   }
 }
