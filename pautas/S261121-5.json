@@ -1,7 +1,7 @@
 {
   "id": "S261121-5",
   "criada_em": "2026-11-21T23:38:32.818Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A quantidade de bactérias no corpo",
   "categoria": "corpo humano",
   "nota": 9,
@@ -154,12 +154,36 @@
     {
       "ts": "2026-11-21T23:42:21.835Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-21T23:47:41.899Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 102,
   "mensagens": [
-    102
+    102,
+    110
   ],
   "aprovada_em": "2026-11-21T23:42:21.835Z",
-  "producao_pedida": "2026-11-21T23:42:21.835Z"
+  "producao_pedida": "2026-11-21T23:42:21.835Z",
+  "video": {
+    "produzido_em": "2026-11-21T23:47:41.899Z",
+    "duracao": 35.866667,
+    "tamanho_mb": 7.2,
+    "file_id": "BAACAgEAAxkDAANuawItnW1LeHdh_xQEU-m5is2KoowAAgQKAAJPQRFELuTFpxSM8eg9BA",
+    "telegram_msg": 110,
+    "prompts": [
+      "An anatomical silhouette of a human body filled with glowing microscopic bacteria and human cells side by side",
+      "A close-up of the human body showing trillions of tiny glowing microorganisms covering the skin and organs",
+      "A balanced scale showing human cells on one side and bacterial cells on the other side in equal proportion",
+      "A large number ten crossed out next to a single bacterial cell and a human cell",
+      "An abstract medical diagram of the human digestive system with fluctuating bacterial populations",
+      "Human cells glowing brightly and outnumbering bacterial cells in the human body"
+    ],
+    "minutos_producao": 2.1,
+    "voz": "Gemini (Kore)",
+    "problemas": [],
+    "versao": 1
+  }
 }
