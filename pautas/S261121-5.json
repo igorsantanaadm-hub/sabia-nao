@@ -1,7 +1,7 @@
 {
   "id": "S261121-5",
   "criada_em": "2026-11-21T23:38:32.818Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A quantidade de bactérias no corpo",
   "categoria": "corpo humano",
   "nota": 9,
@@ -150,10 +150,16 @@
     {
       "ts": "2026-11-21T23:38:32.818Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-21T23:42:21.835Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 102,
   "mensagens": [
     102
-  ]
+  ],
+  "aprovada_em": "2026-11-21T23:42:21.835Z",
+  "producao_pedida": "2026-11-21T23:42:21.835Z"
 }
