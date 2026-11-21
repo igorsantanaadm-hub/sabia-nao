@@ -1,7 +1,7 @@
 {
   "id": "S261121-3",
   "criada_em": "2026-11-21T09:49:37.844Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "O cheiro da chuva na terra",
   "categoria": "ciência do cotidiano",
   "nota": 8.7,
@@ -152,12 +152,34 @@
     {
       "ts": "2026-11-21T22:12:36.594Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-21T22:14:48.549Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 87,
   "mensagens": [
-    87
+    87,
+    94
   ],
   "aprovada_em": "2026-11-21T22:12:36.594Z",
-  "producao_pedida": "2026-11-21T22:12:36.594Z"
+  "producao_pedida": "2026-11-21T22:12:36.594Z",
+  "video": {
+    "produzido_em": "2026-11-21T22:14:48.549Z",
+    "duracao": 23.666667,
+    "tamanho_mb": 4.9,
+    "file_id": "BAACAgEAAxkDAANeawIX2DhVQwSxjwABpRccnTcspg8bAALKCQACT0ERRJFfajvj36eGPQQ",
+    "telegram_msg": 94,
+    "prompts": [
+      "dry earth receiving raindrops with a visible scent wave rising up",
+      "dry earth and rain with a label showing the word petricor",
+      "dry earth containing vegetable oils being hit by raindrops",
+      "microscopic view of soil bacteria next to dry earth particles"
+    ],
+    "minutos_producao": 1.5,
+    "voz": "Gemini (Kore)",
+    "problemas": [],
+    "versao": 1
+  }
 }
