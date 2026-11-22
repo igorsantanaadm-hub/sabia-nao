@@ -1,18 +1,24 @@
-# Trilhas de fundo (automáticas)
+# Trilhas de fundo
 
-Desde 22/11/2026 o robô busca as músicas sozinho (decisão do Igor: sem aprovação música a música).
+**Desde 22/11/2026:** 5 trilhas **próprias**, compostas por código (`ferramentas/compor.py`), no mesmo esquema do
+Robô Jararaca, mas no clima do Sabia (tom maior, leve e curioso):
 
-- **Fonte:** Openverse (api.openverse.org), acervo aberto do WordPress, API oficial e sem chave.
-- **Licença:** só **CC0** e **domínio público** (`pdm`): uso comercial liberado e **sem crédito**.
-  Nada que exija atribuição, "não comercial" ou "sem derivações".
-- **Quando:** workflow "Trilhas sonoras (busca semanal)", toda segunda às 4h13, 3 músicas novas por vez
-  (biblioteca de até 25; as mais antigas saem).
-- **Registro:** `catalogo.json` guarda, para cada arquivo, título, autor, licença, link da licença e a página de
-  origem. É a "licença anotada" que o CLAUDE.md pede.
-- **Uso:** a produção sorteia uma por vídeo, sem repetir as 3 últimas, e a música abaixa sozinha enquanto a voz
-  fala. A mensagem do vídeo no Telegram mostra qual trilha entrou (🎵).
+| Arquivo | Clima |
+|---|---|
+| `propria-curioso.mp3` | pizzicato "na ponta dos pés" + marimba (104 bpm) |
+| `propria-alegre.mp3` | ukulele com palmas (116 bpm) |
+| `propria-descoberta.mp3` | sininhos em arpejo sobre cordas macias (92 bpm) |
+| `propria-espaco.mp3` | flutuante e brilhante, para espaço e natureza (78 bpm) |
+| `propria-saltitante.mp3` | baixo pulando + marimba, mais energia (122 bpm) |
 
-**Se uma música der problema** (reclamação de direitos no YouTube, som tirado no Instagram, ou você não gostou):
-apague o `.mp3` dela nesta pasta pelo site do GitHub (lixeira 🗑) e a linha dela no `catalogo.json`.
-Também dá para colocar à mão um `.mp3` de outra fonte livre: acrescente a linha dele no `catalogo.json`
-(campos `arquivo`, `titulo`, `licenca`, `fonte`).
+- **Sem direito autoral de terceiros:** nada é baixado; os instrumentos são sintetizados pelo próprio robô.
+- **Uso:** a produção sorteia uma por vídeo, sem repetir as 3 últimas, e a música abaixa sozinha quando a voz fala.
+  A mensagem do vídeo no Telegram mostra qual entrou (🎵).
+- **Registro:** `catalogo.json` (licença `propria`).
+- **Refazer ou criar outra:** `python3 ferramentas/compor.py <pasta> <estilo>` (precisa de numpy e soundfile) e
+  converter para MP3 com o FFmpeg. Estilos novos se escrevem no próprio `compor.py`.
+- **Não gostou de uma?** Apague o `.mp3` dela pelo site do GitHub (lixeira 🗑) e a linha dela no `catalogo.json`.
+
+## Busca no Openverse (pausada)
+`robo/trilhas.js` busca música CC0/domínio público no Openverse, mas em 22/11 não havia música CC0 lá (só efeitos
+sonoros, que chegaram a entrar e foram apagados). O workflow "Trilhas sonoras" só roda pelo botão.
