@@ -1,7 +1,7 @@
 {
   "id": "S261122-1",
   "criada_em": "2026-11-22T09:49:21.212Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A cor dos ossos dos tubarões",
   "categoria": "animais",
   "nota": 8.7,
@@ -175,6 +175,10 @@
     {
       "ts": "2026-11-22T10:05:57.395Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-22T10:08:06.289Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 124,
@@ -201,6 +205,7 @@
     "problemas": [
       "curto demais: 20.0 s"
     ],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-22T10:08:06.289Z"
   }
 }
