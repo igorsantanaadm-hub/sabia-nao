@@ -538,8 +538,10 @@ t('trilhas: só domínio público, sem voz cantada, duração certa; sorteio nã
     Object.assign({}, base, { id: 'c', license: 'pdm', title: 'Song with vocals' }),   // voz cantada: fora
     Object.assign({}, base, { id: 'd', license: 'cc0', duration: 10000 }),     // curta demais: fora
     Object.assign({}, base, { id: 'e', license: 'cc0' }),                      // já está na biblioteca: fora
+    Object.assign({}, base, { id: 'f', license: 'cc0', duration: null }),      // sem duração: confere depois de baixar
   ], new Set(['e']));
-  assert.deepStrictEqual(res.map(r => r.id), ['a']);
+  assert.deepStrictEqual(res.map(r => r.id), ['a', 'f']);
+  assert.strictEqual(tr.motivoRecusa(Object.assign({}, base, { id: 'g', license: 'by' })), 'licença by');
   const fs2 = require('fs');
   const pasta = fs2.mkdtempSync(path.join(os.tmpdir(), 'trilhas-'));
   const orig = tr.PASTA;
