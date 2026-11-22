@@ -63,9 +63,10 @@ Crie e guarde num bloco de notas (depois tudo vai para GitHub → Settings → S
 ## 🚀 Estreia
 Junte o **primeiro lote completo (7 vídeos)** e estreie numa segunda-feira. Nas primeiras semanas, Instagram e Facebook podem ser postados à mão com o mesmo pacote, até a Etapa 7.
 
-## Etapa 6 — Métricas e relatórios · 1 sessão
-- Rotina diária: lê os uploads do canal (YouTube Data API, só leitura), acha as URLs, grava `dados/metricas.jsonl`.
-- Relatório de domingo 20h07: melhores ganchos e temas, 12h vs 19h, faixa de duração vs retenção.
+## Etapa 6 — Métricas e relatórios · 1 sessão (feita em 23/11/2026 para Instagram e Facebook)
+- Rotina diária (21h37): lê pela API da Meta os números de cada Reel publicado e os seguidores, grava `dados/metricas.jsonl`.
+- Relatório de domingo 20h07: melhores vídeos e ganchos, formato, 12h vs 19h, faixa de duração, categoria.
+- Falta: YouTube e TikTok (quando o YouTube existir e a auditoria da API sair; o TikTok pelo Buffer, se a API dele der números).
 
 ✅ **Pronto quando:** o primeiro relatório semanal chega com números reais.
 
