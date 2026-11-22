@@ -107,7 +107,11 @@ function aplicarRegras(c, fontes) {
 // Fala em português: uns 2,5 palavras por segundo (150 por minuto). Mais 1,5 s de respiro no fim.
 const PALAVRAS_POR_SEG = 2.5;
 const falas = r => [r.gancho_fala].concat((r.cenas || []).map(c => c.fala), [r.fechamento_fala]).filter(Boolean);
-const telas = r => [r.gancho_tela, r.titulo].concat((r.cenas || []).map(c => c.tela)).filter(Boolean);
+// textos que aparecem NA TELA (os números deles têm de estar nas fontes). Do quiz, só a alternativa certa:
+// as erradas são de propósito.
+const telas = r => [r.gancho_tela, r.titulo].concat((r.cenas || []).map(c => c.tela),
+  r.formato === 'numero' ? [r.numero_valor] : [],
+  r.formato === 'quiz' ? [(r.quiz_alternativas || [])[['A', 'B', 'C'].indexOf(r.quiz_correta)]] : []).filter(Boolean);
 function estimarDuracao(roteiro) {
   return Math.round(palavras(falas(roteiro).join(' ')) / PALAVRAS_POR_SEG + 1.5);
 }

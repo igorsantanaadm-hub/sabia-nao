@@ -23,6 +23,18 @@ categorias:
   - Brasil
   - ciência do cotidiano
 
+# ---------------------------------------------------------------- formatos
+# Meta da SEMANA (segunda a domingo): quantos vídeos aprovados de cada formato. O robô dá preferência ao que mais
+# falta, mas só oferece um formato quando ele combina com o fato. As 3 pautas do dia tentam vir em formatos diferentes.
+# Para desligar um formato, ponha 0. Na pauta, ✏️ Ajustar → 🔄 Trocar formato muda na hora.
+formatos:
+  fato: 3        # 🤔 Fato surpreendente: gancho → explicação (o formato de sempre)
+  mito: 1        # ❓ Mito ou Verdade?: crença popular → contagem → carimbo MITO ou VERDADE → explicação
+  quiz: 1        # 🧠 Quiz A, B ou C: pergunta → 3 alternativas → contagem → resposta → explicação
+  top3: 1        # 🏆 Top 3: três coisas sobre o assunto, contadas 3, 2, 1 (precisa de 3 afirmações checadas)
+  numero: 1      # 🔢 Número absurdo: um número gigante na tela (precisa de um número checado)
+formato_max_seguido: 3            # nunca mais que 3 vídeos aprovados seguidos no mesmo formato
+
 # ---------------------------------------------------------------- vídeo
 duracao_min_seg: 14                # decisão do Igor (22/11): Shorts curtos retêm bem
 duracao_max_seg: 60

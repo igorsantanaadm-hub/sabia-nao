@@ -7,6 +7,7 @@ const c = require('./comum');
 const r = require('./regras');
 const s = require('./servicos');
 const P = require('./prompts');
+const F = require('./formatos');
 
 const ICONE = { 'CONFIRMADO': '✅', 'FONTE ÚNICA': '🟡', 'DIVERGENTE': '⚠️', 'NÃO ENCONTRADO': '❔' };
 
@@ -26,6 +27,11 @@ function sugestoesPendentes() {
   const temas = c.lerJsonl(c.ARQ.temas);
   const usadas = new Set(temas.filter(t => t.status === 'sugestao_usada').map(t => t.tema));
   return [...new Set(temas.filter(t => t.status === 'sugerida' && !usadas.has(t.tema)).map(t => t.tema))];
+}
+
+function lerTodasPautas() {
+  if (!fs.existsSync(c.ARQ.pautas)) return [];
+  return fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json')).map(a => c.lerJson(path.join(c.ARQ.pautas, a), null)).filter(Boolean);
 }
 
 // Próximo número de pauta do dia (se o robô rodar duas vezes no mesmo dia, não repete ID)
@@ -84,22 +90,38 @@ async function checar(cfg, ideia, fontes) {
 }
 
 // ------------------------------------------------------------------ 4. roteiro
-async function escrever(cfg, ideia, checagem, extra) {
+// formatos = lista de formatos permitidos, na ordem de preferência (robo/formatos.js). Sem lista: "fato".
+// Devolve o roteiro já conferido pelo código; os alertas do formato ficam em roteiro._alertas_formato.
+async function escrever(cfg, ideia, checagem, extra, formatos) {
+  formatos = (formatos && formatos.length ? formatos : ['fato']).filter(f => F.FORMATOS[f]);
   const schema = { type: 'OBJECT', properties: {
+    formato: { type: 'STRING', enum: formatos },
     gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' },
     assunto_visual: { type: 'STRING' }, gancho_imagem_prompt: { type: 'STRING' },
     cenas: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
-      fala: { type: 'STRING' }, tela: { type: 'STRING' }, imagem_prompt: { type: 'STRING' },
-    }, required: ['fala', 'tela', 'imagem_prompt'] } },
+      papel: { type: 'STRING', enum: F.PAPEIS },
+      fala: { type: 'STRING' }, tela: { type: 'STRING' }, imagem_prompt: { type: 'STRING' }, imagem_prompt_2: { type: 'STRING' },
+    }, required: ['papel', 'fala', 'tela', 'imagem_prompt'] } },
+    quiz_alternativas: { type: 'ARRAY', items: { type: 'STRING' } }, quiz_correta: { type: 'STRING' },
+    veredito: { type: 'STRING' }, numero_valor: { type: 'STRING' }, numero_rotulo: { type: 'STRING' },
     fechamento_fala: { type: 'STRING' }, titulo: { type: 'STRING' }, descricao: { type: 'STRING' },
     hashtags: { type: 'ARRAY', items: { type: 'STRING' } }, produto: { type: 'STRING' },
-  }, required: ['gancho_fala', 'gancho_tela', 'assunto_visual', 'gancho_imagem_prompt', 'cenas', 'fechamento_fala', 'titulo', 'descricao', 'hashtags', 'produto'] };
+  }, required: ['formato', 'gancho_fala', 'gancho_tela', 'assunto_visual', 'gancho_imagem_prompt', 'cenas', 'fechamento_fala', 'titulo', 'descricao', 'hashtags', 'produto'] };
   const confirmadas = checagem.afirmacoes.filter(a => a.status === 'CONFIRMADO').map(a => '- ' + a.texto).join('\n');
   const pedido = 'FATO CHECADO: ' + checagem.fato_corrigido + '\nAFIRMAÇÕES CONFIRMADAS:\n' + confirmadas +
     (checagem.ressalvas ? '\nRESSALVAS (não afirme o contrário disso): ' + checagem.ressalvas : '') + '\nCATEGORIA: ' + ideia.categoria +
+    '\nFORMATOS PERMITIDOS (em ordem de preferência): ' + formatos.join(', ') +
     (extra ? '\n\n' + extra : '');
   const sistema = P.ROTEIRO.replace('{MIN}', cfg.duracao_min_seg).replace('{MAX}', cfg.duracao_max_seg);
-  return s.gemini(cfg, sistema, pedido, schema, 0.7, 'Roteiro');
+  const roteiro = await s.gemini(cfg, sistema, pedido, schema, 0.7, 'Roteiro');
+  roteiro._alertas_formato = F.validar(roteiro, formatos);
+  return roteiro;
+}
+// alertas do formato (guardados pelo escrever) + travas do código: a lista que vai para o Telegram
+function alertasDoRoteiro(roteiro, fontes, cfg) {
+  const extra = roteiro._alertas_formato || [];
+  delete roteiro._alertas_formato;
+  return extra.concat(r.travas(roteiro, fontes, cfg));
 }
 
 // ------------------------------------------------------------------ 5. revisão do roteiro
@@ -112,8 +134,11 @@ async function revisar(cfg, roteiro, checagem) {
   }, required: ['detalhes_sem_fonte', 'imagem_diferente'] };
   const confirmadas = checagem.afirmacoes.filter(a => a.status === 'CONFIRMADO').map(a => '- ' + a.texto).join('\n');
   const k = roteiro;
-  const texto = ['GANCHO: fala "' + k.gancho_fala + '" | tela "' + k.gancho_tela + '" | imagem: ' + k.gancho_imagem_prompt]
-    .concat((k.cenas || []).map((c2, i) => 'CENA ' + (i + 1) + ': fala "' + c2.fala + '" | tela "' + c2.tela + '" | imagem: ' + c2.imagem_prompt))
+  const texto = ['FORMATO: ' + (k.formato || 'fato') + (k.formato === 'quiz' ? ' | alternativas: ' + (k.quiz_alternativas || []).join(' / ') + ' | certa: ' + k.quiz_correta : '') +
+      (k.formato === 'mito' ? ' | veredito: ' + k.veredito : '') + (k.formato === 'numero' ? ' | número: ' + k.numero_valor + ' ' + (k.numero_rotulo || '') : ''),
+    'GANCHO: fala "' + k.gancho_fala + '" | tela "' + k.gancho_tela + '" | imagem: ' + k.gancho_imagem_prompt]
+    .concat((k.cenas || []).map((c2, i) => 'CENA ' + (i + 1) + ': fala "' + c2.fala + '" | tela "' + c2.tela + '" | imagem: ' + c2.imagem_prompt +
+      (c2.imagem_prompt_2 ? ' | imagem 2: ' + c2.imagem_prompt_2 : '')))
     .concat(['FIM: "' + k.fechamento_fala + '"', 'TÍTULO: ' + k.titulo]).join('\n');
   try {
     const r2 = await s.gemini(cfg, P.REVISAO, 'AFIRMAÇÕES CONFIRMADAS:\n' + confirmadas + '\n\nROTEIRO:\n' + texto, schema, 0, 'Revisão');
@@ -141,9 +166,10 @@ function formatarPauta(p, ordem, total) {
   l.push('📚 Fontes:');
   for (const f of p.fontes) l.push('[' + f.n + '] ' + f.dominio + (r.ehPrimaria(f.dominio) ? ' (primária)' : '') + ' — ' + f.url);
   l.push('');
+  l.push(F.resumoFormato(k));
   l.push('🎬 Roteiro (~' + p.duracao_estimada + ' s):');
   l.push('GANCHO: ' + k.gancho_fala + '  |  tela: ' + k.gancho_tela);
-  k.cenas.forEach((cena, i) => l.push('CENA ' + (i + 1) + ': ' + cena.fala + '  |  tela: ' + cena.tela));
+  k.cenas.forEach((cena, i) => l.push('CENA ' + (i + 1) + (cena.papel && cena.papel !== 'normal' ? ' [' + cena.papel + ']' : '') + ': ' + cena.fala + '  |  tela: ' + cena.tela));
   l.push('FIM: ' + k.fechamento_fala);
   l.push('');
   l.push('📝 Título: ' + k.titulo);
@@ -175,6 +201,8 @@ async function principal() {
 
     // 2 a 4. para cada candidata: pesquisa, checagem e roteiro, até juntar as pautas do dia
     const prontas = [];
+    const todas = lerTodasPautas();      // para a meta de formatos da semana
+    const formatosHoje = [];             // as pautas do dia tentam vir em formatos diferentes
     let numero = proximoNumero(agora);
     for (const ideia of escolhidas) {
       const registro = { data: hoje, tema: ideia.tema, categoria: ideia.categoria, fato: ideia.fato, nota: ideia.nota, origem: ideia.origem || 'ia' };
@@ -191,7 +219,10 @@ async function principal() {
         continue;
       }
       passo = 'roteiro';
-      const roteiro = await escrever(cfg, ideia, checagem);
+      const permitidos = F.ordemDePreferencia(cfg, todas, F.elegiveis(checagem), formatosHoje, agora);
+      const roteiro = await escrever(cfg, ideia, checagem, '', permitidos);
+      formatosHoje.push(roteiro.formato);
+      c.log('  formato: ' + roteiro.formato + ' (permitidos: ' + permitidos.join(', ') + ')');
       const usadas = r.fontesUsadas(checagem, fontes);
       roteiro.descricao_final = r.montarDescricao(roteiro.descricao, usadas, roteiro.hashtags);
       const id = c.novoId(numero++, agora);
@@ -199,7 +230,7 @@ async function principal() {
         id, criada_em: hoje, status: 'aguardando', tema: ideia.tema, categoria: ideia.categoria, nota: ideia.nota,
         ideia, checagem, // "completo" fica guardado: a trava de números confere nele de novo quando você pede um ajuste
         fontes: fontes.map(({ n, titulo, url, dominio, trecho, completo }) => ({ n, titulo, url, dominio, trecho, completo })),
-        roteiro, duracao_estimada: r.estimarDuracao(roteiro), alertas: r.travas(roteiro, fontes, cfg).concat(await revisar(cfg, roteiro, checagem)),
+        roteiro, duracao_estimada: r.estimarDuracao(roteiro), alertas: alertasDoRoteiro(roteiro, fontes, cfg).concat(await revisar(cfg, roteiro, checagem)),
         historico: [{ ts: hoje, acao: 'criada' }],
       };
       c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
@@ -231,4 +262,4 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { formatarPauta, BOTOES, escrever, revisar, assuntosUsados, sugestoesPendentes, proximoNumero };
+module.exports = { formatarPauta, BOTOES, escrever, revisar, alertasDoRoteiro, assuntosUsados, sugestoesPendentes, proximoNumero };

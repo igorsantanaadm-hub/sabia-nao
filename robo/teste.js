@@ -453,6 +453,77 @@ t('voz do Gemini: o áudio único é cortado nos silêncios mais perto de cada d
   assert.deepStrictEqual(v2.escolherCortes([], 10, [50, 50]), [5]);
 });
 
+// ================================================================== formatos
+const F = require('./formatos');
+t('formatos: config tem meta por formato e só formatos conhecidos', () => {
+  for (const f of Object.keys(cfg.formatos)) assert.ok(F.FORMATOS[f], 'formato desconhecido no config.yml: ' + f);
+  assert.ok(Object.values(cfg.formatos).some(n => n > 0), 'todos os formatos estão em 0');
+});
+
+t('formatos: Top 3 só com 3 afirmações confirmadas; Número só com número checado', () => {
+  const um = { fato_corrigido: 'O polvo tem cérebro nos braços.', afirmacoes: [{ texto: 'a', status: 'CONFIRMADO' }] };
+  assert.deepStrictEqual(F.elegiveis(um), ['fato', 'mito', 'quiz']);
+  const tres = { fato_corrigido: 'O polvo tem 3 corações.', afirmacoes: ['a', 'b', 'c'].map(x => ({ texto: x, status: 'CONFIRMADO' })) };
+  assert.deepStrictEqual(F.elegiveis(tres), ['fato', 'mito', 'quiz', 'top3', 'numero']);
+});
+
+t('formatos: preferência segue o que falta na semana, varia no dia e corta 3 iguais seguidos', () => {
+  const meta = { formatos: { fato: 3, mito: 1, quiz: 1, top3: 0, numero: 1 }, formato_max_seguido: 3 };
+  const agora = new Date('2026-11-26T12:00:00Z');   // quinta; semana começa seg 23/11
+  const ap = (f, dia) => ({ status: 'video_aprovado', aprovada_em: dia, roteiro: { formato: f } });
+  const eleg = ['fato', 'mito', 'quiz', 'top3', 'numero'];
+  // semana com 2 fatos e 1 quiz: falta 1 fato, 1 mito, 1 número; top3 desligado
+  const sem = [ap('fato', '2026-11-23T12:00:00Z'), ap('quiz', '2026-11-24T12:00:00Z'), ap('fato', '2026-11-25T12:00:00Z')];
+  const o = F.ordemDePreferencia(meta, sem, eleg, [], agora);
+  assert.ok(!o.includes('top3'));
+  assert.strictEqual(o[o.length - 1], 'quiz');                 // quiz já bateu a meta: vai para o fim
+  // mito já saiu numa pauta de hoje: as outras pautas do dia preferem outro
+  assert.notStrictEqual(F.ordemDePreferencia(meta, sem, eleg, ['fato', 'mito'], agora)[0], 'mito');
+  // 3 fatos seguidos: fato sai da lista
+  const tres = sem.concat([ap('fato', '2026-11-20T12:00:00Z')]).map(x => x).concat([ap('fato', '2026-11-26T10:00:00Z')]);
+  tres[1].roteiro.formato = 'fato';
+  assert.ok(!F.ordemDePreferencia(meta, tres, eleg, [], agora).includes('fato'));
+  // aprovação da semana passada não conta na meta desta semana
+  assert.strictEqual(F.semanaDe('2026-11-29T23:00:00Z'), '2026-11-23');   // domingo 20h de Brasília ainda é esta semana
+});
+
+t('formatos: código confere a estrutura e devolve para "fato" quando vem quebrado', () => {
+  const quiz = { formato: 'quiz', quiz_alternativas: ['Um', 'Dois', 'Três corações'], quiz_correta: 'c',
+    cenas: [{ papel: 'alternativas', fala: 'É A, B ou C?' }, { papel: 'contagem', fala: 'Três, dois, um!' },
+      { papel: 'resposta', fala: 'Resposta certa: letra C! Três corações.' }, { papel: 'normal', fala: 'x' }] };
+  assert.deepStrictEqual(F.validar(quiz, ['quiz']), []);
+  assert.strictEqual(quiz.quiz_correta, 'C');
+  const ruim = { formato: 'quiz', quiz_alternativas: ['Um', 'Dois'], cenas: [{ papel: 'resposta', fala: 'x' }] };
+  const al = F.validar(ruim, ['quiz']);
+  assert.strictEqual(ruim.formato, 'fato');
+  assert.ok(al[0].includes('incompleto'));
+  assert.strictEqual(ruim.cenas[0].papel, 'normal');
+  const mito = { formato: 'mito', veredito: 'mito', cenas: [{ papel: 'contagem', fala: 'Pensa aí' }, { papel: 'veredito', fala: 'É verdade!' }] };
+  assert.ok(F.validar(mito, ['mito']).some(a => a.includes('não diz "mito"')));
+  const top = { formato: 'top3', cenas: [{ papel: 'item' }, { papel: 'item' }, { papel: 'esquisito' }] };
+  F.validar(top, ['top3']);
+  assert.strictEqual(top.formato, 'fato');
+  // número do formato "numero" tem de estar nas fontes; alternativa ERRADA do quiz não precisa
+  const k2 = Object.assign(copia(roteiroBom), { formato: 'numero', numero_valor: '9.999', cenas: roteiroBom.cenas.map(x => Object.assign({}, x)) });
+  assert.ok(r.travas(k2, fontesTeste, cfg).some(a => a.includes('9999')));
+  const k3 = Object.assign(copia(roteiroBom), { formato: 'quiz', quiz_alternativas: ['77 corações', '3 corações', '5'], quiz_correta: 'B' });
+  assert.ok(!r.travas(k3, fontesTeste, cfg).some(a => a.includes('77')));
+});
+
+t('formatos: botão 🔄 Trocar formato pede o roteiro no formato escolhido', () => {
+  const p = pautaTeste();
+  assert.strictEqual(k.aplicarAcao(p, 'fm', '08h00').botoes, 'formatos');
+  assert.deepStrictEqual(k.lerCallback('fq|S261114-1'), { acao: 'fq', id: 'S261114-1' });
+  const res = k.aplicarAcao(p, 'fq', '08h00');
+  assert.strictEqual(res.formato, 'quiz');
+  assert.ok(res.reescrever.includes('quiz'));
+  assert.ok(k.aplicarAcao(p, 'f3', '08h00').aviso.includes('não combina'));   // só 1 afirmação: sem Top 3
+  assert.ok(k.SUBMENU('S261114-1').inline_keyboard.flat().some(b => b.callback_data === 'fm|S261114-1'));
+  // "cena 1b:" troca a segunda imagem
+  assert.ok(k.trocarImagem(p, 'cena 1b: um polvo de perto').includes('Segunda imagem'));
+  assert.strictEqual(p.roteiro.cenas[0].imagem_prompt_2, 'um polvo de perto');
+});
+
 // ================================================================== agenda e publicação (Instagram + Facebook)
 const agd = require('./agenda');
 t('agenda: entende horário escrito no fuso de Brasília', () => {

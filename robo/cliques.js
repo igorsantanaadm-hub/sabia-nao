@@ -11,6 +11,7 @@ const path = require('path');
 const c = require('./comum');
 const r = require('./regras');
 const ag = require('./agenda');
+const F = require('./formatos');
 
 // ------------------------------------------------------------------ recepção da Cloudflare (igual ao Jararaca)
 // Endereço gravado pelo workflow "Instalar a recepção". Sem ele, o robô lê o Telegram direto (getUpdates).
@@ -63,8 +64,20 @@ const BOTOES = id => ({ inline_keyboard: [
 ] });
 const SUBMENU = id => ({ inline_keyboard: [
   [{ text: '🪝 Novo gancho', callback_data: 'gc|' + id }, { text: '✂️ Mais curto', callback_data: 'en|' + id }],
-  [{ text: '💬 Instrução livre', callback_data: 'li|' + id }, { text: '↩️ Voltar', callback_data: 'vo|' + id }],
+  [{ text: '💬 Instrução livre', callback_data: 'li|' + id }, { text: '🔄 Trocar formato', callback_data: 'fm|' + id }],
+  [{ text: '↩️ Voltar', callback_data: 'vo|' + id }],
 ] });
+// formatos que combinam com o fato desta pauta (o atual fica marcado)
+const MENU_FORMATOS = pauta => {
+  const eleg = F.elegiveis(pauta.checagem);
+  const atual = (pauta.roteiro && pauta.roteiro.formato) || 'fato';
+  const botoes = Object.entries(F.BOTAO).filter(([, f]) => eleg.includes(f))
+    .map(([cod, f]) => ({ text: (f === atual ? '• ' : '') + F.FORMATOS[f].nome, callback_data: cod + '|' + pauta.id }));
+  const linhas = [];
+  for (let i = 0; i < botoes.length; i += 2) linhas.push(botoes.slice(i, i + 2));
+  linhas.push([{ text: '↩️ Voltar', callback_data: 'aj|' + pauta.id }]);
+  return { inline_keyboard: linhas };
+};
 const SEM_BOTOES = { inline_keyboard: [] };
 // vídeo aprovado: publicar no Instagram e no Facebook
 const PRONTA = id => ({ inline_keyboard: [
@@ -156,7 +169,7 @@ function acaoPublicar(pauta, acao, agora, ctx = {}) {
 
 // ------------------------------------------------------------------ regras puras (testáveis sem internet)
 function lerCallback(data) {
-  const m = String(data || '').match(/^(ap|aj|gu|de|gc|en|li|vo|va|vr|vd|lt|pb|ag|pv|ah|am|a0|a1|a2|a3|a4|a5|bf)\|(S\d{6}-\d+)$/);
+  const m = String(data || '').match(/^(ap|aj|gu|de|gc|en|li|vo|va|vr|vd|lt|pb|ag|pv|ah|am|a0|a1|a2|a3|a4|a5|bf|fm|ft|fi|fq|f3|fn)\|(S\d{6}-\d+)$/);
   return m ? { acao: m[1], id: m[2] } : null;
 }
 const fechada = p => p.status === 'descartada' || p.status === 'publicado' || p.status === 'agendada' || p.status === 'no_lote' ||
@@ -226,6 +239,13 @@ function aplicarAcao(pauta, acao, hora, agora = new Date().toISOString(), ctx = 
   }
   if (acao === 'aj') return { botoes: 'submenu', aviso: 'escolha o ajuste' };
   if (acao === 'vo') return { botoes: fechada(pauta) ? 'nenhum' : 'principal', aviso: 'ok' };
+  if (acao === 'fm') return { botoes: 'formatos', aviso: 'escolha o formato' };
+  if (F.BOTAO[acao]) {
+    const f = F.BOTAO[acao];
+    if (!F.elegiveis(pauta.checagem).includes(f)) return { aviso: F.FORMATOS[f].nome + ' não combina com este fato' };
+    return { reescrever: 'Reescreva o roteiro no formato "' + f + '", seguindo a estrutura desse formato. Mantenha o fato e o tom.',
+      formato: f, aviso: 'refazendo no formato ' + F.FORMATOS[f].nome + '…' };
+  }
   if (acao === 'gc') return { reescrever: 'Troque SÓ o gancho (gancho_fala e gancho_tela) por um bem mais forte, de até 5 palavras. Mantenha o resto igual.', aviso: 'gerando novo gancho…' };
   if (acao === 'en') return { reescrever: 'Deixe o roteiro uns 30% mais curto, mantendo o gancho e o fato central. Corte o que for menos surpreendente.', aviso: 'encurtando…' };
   if (acao === 'li') return { aviso: 'Responda a mensagem da pauta com o que quer mudar',
@@ -245,15 +265,17 @@ function registroFato(pauta, agora) {
 }
 
 // "cena 2: um micro-ondas antigo" → troca a descrição da imagem daquela cena (1 = primeira cena).
+// "cena 2b: ..." troca a SEGUNDA imagem da cena (as cenas mais longas têm duas).
 // Devolve o aviso para o Telegram, ou null se o texto não for um pedido de imagem.
 function trocarImagem(pauta, texto) {
-  const m = String(texto || '').match(/^\s*(gancho|cena\s*(\d+))\s*[:\-–]\s*(.+)$/is);
+  const m = String(texto || '').match(/^\s*(gancho|cena\s*(\d+)\s*(b?))\s*[:\-–]\s*(.+)$/is);
   if (!m) return null;
-  const desc = m[3].trim().slice(0, 400);
+  const desc = m[4].trim().slice(0, 400);
   if (m[1].toLowerCase().startsWith('gancho')) { pauta.roteiro.gancho_imagem_prompt = desc; return 'Imagem do gancho trocada.'; }
   const i = Number(m[2]) - 1;
   const cenas = pauta.roteiro.cenas || [];
   if (!(i >= 0 && i < cenas.length)) return 'A pauta tem ' + cenas.length + ' cenas; não achei a cena ' + m[2] + '.';
+  if (m[3]) { cenas[i].imagem_prompt_2 = desc; return 'Segunda imagem da cena ' + (i + 1) + ' trocada.'; }
   cenas[i].imagem_prompt = desc;
   return 'Imagem da cena ' + (i + 1) + ' trocada.';
 }
@@ -350,17 +372,18 @@ async function responderClique(cbId, texto) {
   try { await c.chamarTelegram('answerCallbackQuery', { callback_query_id: cbId, text: String(texto || '').slice(0, 190) }); } catch (e) { /* ignora */ }
 }
 
-// Reescreve o roteiro (novo gancho, mais curto ou instrução livre) e manda a versão nova
-async function reescrever(cfg, pauta, instrucao) {
-  const { escrever, revisar, formatarPauta } = require('./pautas');
+// Reescreve o roteiro (novo gancho, mais curto, instrução livre ou outro formato) e manda a versão nova.
+// formato: o formato pedido no 🔄 Trocar formato; sem ele, o roteiro continua no formato que já tinha.
+async function reescrever(cfg, pauta, instrucao, formato) {
+  const { escrever, revisar, formatarPauta, alertasDoRoteiro } = require('./pautas');
   const novo = await escrever(cfg, pauta.ideia, pauta.checagem,
     'ROTEIRO ATUAL (JSON):\n' + JSON.stringify(pauta.roteiro) + '\n\nPEDIDO DE AJUSTE DO DONO DO CANAL: ' + instrucao +
-    '\nMantenha todas as regras (só o fato checado, números por extenso na fala).');
+    '\nMantenha todas as regras (só o fato checado, números por extenso na fala).', [formato || (pauta.roteiro && pauta.roteiro.formato) || 'fato']);
   novo.descricao_final = r.montarDescricao(novo.descricao, r.fontesUsadas(pauta.checagem, pauta.fontes), novo.hashtags);
   pauta.roteiro = novo;
   pauta.versao = (pauta.versao || 1) + 1;
   pauta.duracao_estimada = r.estimarDuracao(novo);
-  pauta.alertas = r.travas(novo, pauta.fontes, cfg).concat(await revisar(cfg, novo, pauta.checagem));
+  pauta.alertas = alertasDoRoteiro(novo, pauta.fontes, cfg).concat(await revisar(cfg, novo, pauta.checagem));
   (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'ajuste: ' + instrucao.slice(0, 120) });
   await botoesNaMensagem(pauta.telegram_msg, SEM_BOTOES);   // a versão antiga perde os botões
   const ids = await c.telegram('✏️ VERSÃO ' + pauta.versao + '\n' + formatarPauta(pauta, 1, 1), BOTOES(pauta.id));
@@ -586,6 +609,7 @@ async function principal() {
         if ('agenda' in res && res.agenda === null && pauta && pauta.buffer_auto) await cancelarBufferAuto(pauta);
         const alvo = q.message && q.message.message_id;
         const teclado = tipo => tipo === 'principal' ? BOTOES(cb.id) : tipo === 'submenu' ? SUBMENU(cb.id) : tipo === 'pronta' ? PRONTA(cb.id)
+          : tipo === 'formatos' && pauta ? MENU_FORMATOS(pauta)
           : tipo === 'agenda' ? AGENDA(cb.id, rotulosAgenda(cfg, todas, cb.id)) : SEM_BOTOES;
         // clique vindo da /agenda: os botões dela não mudam; no fim a própria agenda é redesenhada
         if (res.botoes && !daAgenda) await botoesNaMensagem(alvo, teclado(res.botoes));
@@ -608,7 +632,7 @@ async function principal() {
             }
           }
         }
-        if (res.reescrever) await reescrever(cfg, pauta, res.reescrever);
+        if (res.reescrever) await reescrever(cfg, pauta, res.reescrever, res.formato);
         if (daAgenda && res.salvar) await atualizarAgenda(alvo, cfg);
         continue;
       }
