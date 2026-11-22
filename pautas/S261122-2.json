@@ -1,7 +1,7 @@
 {
   "id": "S261122-2",
   "criada_em": "2026-11-22T09:49:21.212Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A força dos ossos humanos",
   "categoria": "corpo humano",
   "nota": 8.3,
@@ -115,10 +115,16 @@
     {
       "ts": "2026-11-22T09:49:21.212Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-22T10:04:03.979Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 125,
   "mensagens": [
     125
-  ]
+  ],
+  "aprovada_em": "2026-11-22T10:04:03.979Z",
+  "producao_pedida": "2026-11-22T10:04:03.979Z"
 }

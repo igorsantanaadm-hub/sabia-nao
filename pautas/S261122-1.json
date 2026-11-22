@@ -1,7 +1,7 @@
 {
   "id": "S261122-1",
   "criada_em": "2026-11-22T09:49:21.212Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A cor dos ossos dos tubarões",
   "categoria": "animais",
   "nota": 8.7,
@@ -167,10 +167,16 @@
     {
       "ts": "2026-11-22T09:49:21.212Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-22T10:04:02.922Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 124,
   "mensagens": [
     124
-  ]
+  ],
+  "aprovada_em": "2026-11-22T10:04:02.922Z",
+  "producao_pedida": "2026-11-22T10:04:02.922Z"
 }
