@@ -123,13 +123,14 @@ async function validadeToken() {
     if (d.is_valid === false) return { valido: false, erro: (d.error && d.error.message) || 'token inválido' };
     const exp = Number(d.expires_at || 0), dexp = Number(d.data_access_expires_at || 0);
     return { valido: true, nunca: exp === 0, vence_em: exp ? new Date(exp * 1000).toISOString() : null,
-      dados_vencem_em: dexp ? new Date(dexp * 1000).toISOString() : null };
+      dados_vencem_em: dexp ? new Date(dexp * 1000).toISOString() : null, permissoes: d.scopes || [] };
   } catch (e) { return { valido: false, erro: e.message }; }
 }
 
 // ------------------------------------------------------------------ teste de conexão
 async function teste() {
   const k = await contas();
+  const v = await validadeToken();
   const conta = await api('/' + k.ig, { fields: 'username,followers_count,media_count' }).catch(() => ({}));
   const limite = await api('/' + k.ig + '/content_publishing_limit', { fields: 'config,quota_usage' }).catch(() => null);
   const q = limite && (limite.data || [])[0];
@@ -137,7 +138,7 @@ async function teste() {
     'Facebook: Página "' + k.nomePagina + '" (id ' + k.pagina + ')',
     'Instagram: @' + (conta.username || k.usuarioIg || '?') + ' (id ' + k.ig + ')' + (conta.followers_count != null ? ' · ' + conta.followers_count + ' seguidores' : ''),
     q ? 'Cota do Instagram: ' + q.quota_usage + ' de ' + ((q.config || {}).quota_total || '?') + ' publicações nas últimas 24 h' : '',
-    textoValidade(await validadeToken())].filter(Boolean).join('\n');
+    textoValidade(v), textoMetricas(v)].filter(Boolean).join('\n');
   console.log(msg);
   await c.telegram(msg);
 }
@@ -155,4 +156,13 @@ function textoValidade(v) {
     'Ele foi tirado de um token curto: refaça a partir do passo "Estender token de acesso" (docs/meta.md) e confira que fique "Nunca".';
 }
 
-module.exports = { validadeToken, textoValidade, publicarInstagram, publicarFacebook, jaNoInstagram, legendaDaPauta, mesmaLegenda, contas };
+// As métricas (visualizações, alcance, tempo assistido) precisam de 2 permissões a mais no token (pura, testável)
+const PERMISSOES_METRICAS = ['instagram_manage_insights', 'read_insights'];
+function textoMetricas(v) {
+  if (!v || !v.valido || !Array.isArray(v.permissoes) || !v.permissoes.length) return '';
+  const faltam = PERMISSOES_METRICAS.filter(p => !v.permissoes.includes(p));
+  return faltam.length ? '📈 Métricas: falta marcar ' + faltam.join(' e ') + ' ao gerar o token (docs/meta.md, passo 3). Sem isso, só curtidas e comentários.'
+    : '📈 Métricas: permissões completas ✅';
+}
+
+module.exports = { api, textoMetricas, validadeToken, textoValidade, publicarInstagram, publicarFacebook, jaNoInstagram, legendaDaPauta, mesmaLegenda, contas };

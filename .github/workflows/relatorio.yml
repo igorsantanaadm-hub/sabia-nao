@@ -1,0 +1,30 @@
+name: Relatório da semana
+
+on:
+  schedule:
+    - cron: '7 23 * * 0'   # domingo, 20h07 de Brasília
+  workflow_dispatch:       # botão "Run workflow" para ver o relatório na hora
+
+permissions:
+  contents: read
+
+jobs:
+  relatorio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Baixar o código (sempre a versão mais nova, com as métricas de ontem)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+      - run: npm test
+      - name: Mandar o relatório
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node robo/relatorio.js

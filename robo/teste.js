@@ -726,4 +726,60 @@ t('Buffer automático: post agendado com marcação de IA; só rede com conta co
   assert.ok(txt.includes('(TikTok)') && !txt.includes('YouTube'));
 });
 
+// ================================================================== métricas e relatório
+const mt = require('./metricas');
+const rel = require('./relatorio');
+t('métricas: lê todo dia até 14 dias, depois 1 vez por semana até 60', () => {
+  const agora = new Date('2026-12-01T00:37:00Z');
+  const ha = d => new Date(agora - d * 864e5 - 3600000).toISOString();
+  assert.ok(mt.precisaLer(ha(1), agora) && mt.precisaLer(ha(14), agora));
+  assert.ok(!mt.precisaLer(ha(15), agora) && mt.precisaLer(ha(21), agora) && !mt.precisaLer(ha(61), agora));
+  assert.ok(!mt.precisaLer(undefined, agora));
+});
+
+t('métricas: entende a resposta da Meta e usa os mesmos nomes no Instagram e no Facebook', () => {
+  const ig = mt.lerInsights({ data: [{ name: 'views', values: [{ value: 1234 }] }, { name: 'ig_reels_avg_watch_time', total_value: { value: 8350 } }, { name: 'x', values: [] }] });
+  assert.deepStrictEqual(ig, { views: 1234, ig_reels_avg_watch_time: 8350 });
+  assert.deepStrictEqual(mt.traduzir(ig, { views: 'views', ig_reels_avg_watch_time: 'tempo_medio_ms' }), { views: 1234, tempo_medio_s: 8.4 });
+  assert.strictEqual(mt.textoPermissao([]), '');
+  assert.ok(mt.textoPermissao(['read_insights']).includes('read_insights'));
+  const meta = require('./meta');
+  assert.ok(meta.textoMetricas({ valido: true, permissoes: ['instagram_basic'] }).includes('instagram_manage_insights'));
+  assert.ok(meta.textoMetricas({ valido: true, permissoes: ['instagram_manage_insights', 'read_insights'] }).includes('✅'));
+});
+
+// teste assíncrono (simula a Meta): roda junto, e se falhar o npm test falha também
+(async () => {
+  // simula a Meta: recusa o nome "ruim" (código 100) e responde as outras uma a uma
+  const api = async (cam, p) => {
+    if (p.metric.includes('ruim')) throw Object.assign(new Error('invalid metric'), { codigo: 100 });
+    return { data: [{ name: p.metric, values: [{ value: 7 }] }] };
+  };
+  assert.deepStrictEqual(await mt.insights(api, '/1/insights', ['views', 'ruim', 'reach']), { views: 7, reach: 7 });
+  const semPerm = async (cam, p) => { if (cam.includes('insights')) throw Object.assign(new Error('(#10) permission'), { codigo: 10 }); return { like_count: 3, comments_count: 1 }; };
+  const avisos = new Set();
+  assert.deepStrictEqual(await mt.lerVideo(semPerm, 'instagram', '1', avisos), { curtidas: 3, comentarios: 1 });
+  assert.deepStrictEqual([...avisos], ['instagram_manage_insights']);
+  console.log('✅ métricas: métrica com nome recusado é pulada; falta de permissão é avisada, não quebra');
+})().catch(e => { console.error('❌ teste assíncrono das métricas:', e); process.exit(1); });
+
+t('relatório: melhores vídeos, seguidores da semana e comparação por formato e horário', () => {
+  const agora = new Date('2026-11-29T23:07:00Z');   // domingo 20h07
+  const pub = (id, dias, hora, formato, dur) => ({ id, categoria: 'animais', tema: id, video: { duracao: dur },
+    roteiro: { titulo: 'T ' + id, gancho_fala: 'G ' + id, formato },
+    redes: { instagram: { id: 'i' + id, quando: new Date(agora - dias * 864e5).toISOString().slice(0, 11) + hora + ':00:00.000Z' } } });
+  const pautas = [pub('S1', 6, '15', 'quiz', 18), pub('S2', 5, '22', 'fato', 25), pub('S3', 4, '15', 'quiz', 16), pub('S4', 1, '22', 'fato', 40)];
+  const m = (id, views, tempo) => ({ tipo: 'video', video_id: id, rede: 'instagram', data: agora.toISOString(), views, comentarios: 2, tempo_medio_s: tempo });
+  const metricas = [m('S1', 900, 12), m('S2', 300, 10), m('S3', 1500, 14), m('S4', 50, 5),
+    { tipo: 'conta', rede: 'instagram', data: new Date(agora - 8 * 864e5).toISOString(), seguidores: 100 },
+    { tipo: 'conta', rede: 'instagram', data: agora.toISOString(), seguidores: 130 }];
+  const txt = rel.relatorio(pautas, metricas, agora);
+  assert.ok(txt.includes('130 seguidores (+30 na semana)'), txt);
+  assert.ok(txt.includes('1. S3'), txt);
+  assert.ok(/Formato:\n• 🧠 Quiz A, B ou C: 1,2 mil views/.test(txt), txt);    // quiz (1500+900)/2 na frente
+  assert.ok(txt.includes('• 12h:') && txt.includes('• 19h:'), txt);
+  assert.ok(txt.includes('3 vídeos com 2+ dias'), 'S4 (1 dia no ar) não pode entrar nas comparações');
+  assert.ok(rel.relatorio([], [], agora).includes('Ainda não há métricas'));
+});
+
 console.log('\n' + n + ' testes passaram.');
