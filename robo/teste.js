@@ -531,7 +531,7 @@ t('Buffer: pacote com horário, título e legenda; "Agendado no Buffer" tira o v
 
 t('trilhas: só domínio público, sem voz cantada, duração certa; sorteio não repete as últimas', () => {
   const tr = require('./trilhas');
-  const base = { url: 'https://x/a.mp3', duration: 60000, mature: false, title: 'Happy Ukulele', tags: [] };
+  const base = { url: 'https://x/a.mp3', duration: 60000, mature: false, title: 'Happy Ukulele', tags: [], category: 'music' };
   const res = tr.filtrarResultados([
     Object.assign({}, base, { id: 'a', license: 'cc0' }),
     Object.assign({}, base, { id: 'b', license: 'by' }),                       // exige crédito: fora
@@ -542,6 +542,7 @@ t('trilhas: só domínio público, sem voz cantada, duração certa; sorteio nã
   ], new Set(['e']));
   assert.deepStrictEqual(res.map(r => r.id), ['a', 'f']);
   assert.strictEqual(tr.motivoRecusa(Object.assign({}, base, { id: 'g', license: 'by' })), 'licença by');
+  assert.ok(tr.motivoRecusa(Object.assign({}, base, { id: 'h', license: 'cc0', category: 'sound_effect', title: 'door knock' })).startsWith('não é música'));
   const fs2 = require('fs');
   const pasta = fs2.mkdtempSync(path.join(os.tmpdir(), 'trilhas-'));
   const orig = tr.PASTA;
