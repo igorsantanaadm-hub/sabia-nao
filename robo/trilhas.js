@@ -21,14 +21,19 @@ const EVITAR = /\b(vocal|vocals|voice|lyrics|singing|song with|rap|scream|horror
 
 const lerCatalogo = () => c.lerJson(CATALOGO, []) || [];
 
-// Escolhe, entre os resultados da API, os que servem (puro, testável)
-function filtrarResultados(resultados, jaTem = new Set()) {
-  return (resultados || []).filter(r => r && r.id && r.url &&
-    LICENCAS.includes(String(r.license || '').toLowerCase()) && !r.mature &&
-    !jaTem.has(r.id) &&
-    Number(r.duration) >= 25000 && Number(r.duration) <= 300000 &&          // 25 s a 5 min (corto em 90 s)
-    !EVITAR.test(String(r.title || '') + ' ' + (r.tags || []).map(t => t && t.name).join(' ')));
+// Por que um resultado não serve? (null = serve) — puro, testável
+function motivoRecusa(r, jaTem = new Set()) {
+  if (!r || !r.id || !r.url) return 'sem arquivo';
+  if (!LICENCAS.includes(String(r.license || '').toLowerCase())) return 'licença ' + r.license;
+  if (r.mature) return 'conteúdo adulto';
+  if (jaTem.has(r.id)) return 'já está na biblioteca';
+  // duração em milissegundos; muitas faixas vêm sem ela: aí a conferência é feita depois de baixar
+  const d = Number(r.duration);
+  if (d && (d < 25000 || d > 600000)) return 'duração ' + Math.round(d / 1000) + ' s';
+  if (EVITAR.test(String(r.title || '') + ' ' + (r.tags || []).map(t => t && t.name).join(' '))) return 'voz ou clima errado';
+  return null;
 }
+const filtrarResultados = (resultados, jaTem = new Set()) => (resultados || []).filter(r => !motivoRecusa(r, jaTem));
 
 // Sorteia a trilha do vídeo, sem repetir as últimas usadas (puro, testável)
 function sortearTrilha(catalogo, ultimas = [], aleatorio = Math.random) {
@@ -42,9 +47,10 @@ function sortearTrilha(catalogo, ultimas = [], aleatorio = Math.random) {
 // últimas trilhas usadas, pelo registro dos vídeos
 const ultimasUsadas = () => c.lerJsonl(c.ARQ.videos).filter(v => v.trilha).map(v => v.trilha);
 
-async function buscar(termo, pagina) {
-  const url = 'https://api.openverse.org/v1/audio/?' + new URLSearchParams({
-    q: termo, license: LICENCAS.join(','), category: 'music', mature: 'false', page_size: '20', page: String(pagina) });
+async function buscar(termo, pagina, comCategoria = true) {
+  const params = { q: termo, license: LICENCAS.join(','), mature: 'false', page_size: '20', page: String(pagina) };
+  if (comCategoria) params.category = 'music';
+  const url = 'https://api.openverse.org/v1/audio/?' + new URLSearchParams(params);
   const r = await c.buscar(url, { headers: { 'user-agent': 'robo-sabia-nao (trilhas de video)' } }, 60000);
   if (!r.ok) throw new Error('Openverse: HTTP ' + r.status + ' ' + (await r.text()).slice(0, 150));
   return (await r.json()).results || [];
@@ -63,6 +69,9 @@ async function baixar(item, destino) {
     const med = spawnSync('ffmpeg', ['-i', destino, '-af', 'volumedetect', '-f', 'null', '-'], { encoding: 'utf8' }).stderr || '';
     const media = Number((med.match(/mean_volume:\s*(-?[\d.]+)/) || [])[1]);
     if (!Number.isFinite(media) || media < -40) throw new Error('quase sem som (' + media + ' dB)');
+    // duração real (a API às vezes não informa): menos de 20 s não serve de cama para o vídeo
+    const dur = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', destino], { encoding: 'utf8' }).trim());
+    if (!(dur >= 20)) throw new Error('curta demais depois de baixar (' + (dur || 0).toFixed(1) + ' s)');
   } catch (e) {
     if (fs.existsSync(destino)) fs.unlinkSync(destino);
     throw e;
@@ -78,9 +87,16 @@ async function principal() {
     const termos = BUSCAS.slice().sort(() => Math.random() - 0.5);
     for (const termo of termos) {
       if (novas.length >= POR_RODADA) break;
-      let lista = [];
-      try { lista = filtrarResultados(await buscar(termo, 1 + Math.floor(Math.random() * 3)), jaTem); }
-      catch (e) { c.log('busca "' + termo + '" falhou: ' + e.message); continue; }
+      let brutos = [];
+      try {
+        brutos = await buscar(termo, 1);
+        if (!brutos.length) brutos = await buscar(termo, 1, false);   // sem a categoria "música", acha mais coisa
+      } catch (e) { c.log('busca "' + termo + '" falhou: ' + e.message); continue; }
+      const motivos = {};
+      for (const r of brutos) { const m = motivoRecusa(r, jaTem); if (m) motivos[m] = (motivos[m] || 0) + 1; }
+      const lista = filtrarResultados(brutos, jaTem);
+      c.log('busca "' + termo + '": ' + brutos.length + ' resultado(s), ' + lista.length + ' servem' +
+        (Object.keys(motivos).length ? ' · recusados: ' + JSON.stringify(motivos) : ''));
       for (const item of lista) {
         if (novas.length >= POR_RODADA) break;
         const arquivo = 'ov-' + String(item.id).slice(0, 8) + '.mp3';
@@ -110,4 +126,4 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { filtrarResultados, sortearTrilha, ultimasUsadas, lerCatalogo, PASTA, LICENCAS };
+module.exports = { filtrarResultados, motivoRecusa, sortearTrilha, ultimasUsadas, lerCatalogo, PASTA, LICENCAS };
