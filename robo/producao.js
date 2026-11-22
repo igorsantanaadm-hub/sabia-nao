@@ -1,5 +1,5 @@
 // 🎬 Robô Sabia Não? — PRODUÇÃO DO VÍDEO (Etapa 4)
-// Pauta aprovada → narração (Kokoro) + imagens (FLUX) + telas (HTML) + montagem (FFmpeg) → Telegram.
+// Pauta aprovada → narração (Gemini ou Kokoro) + imagens (FLUX) + animação (página HTML fotografada) + montagem (FFmpeg) → Telegram.
 // Nada é publicado: o vídeo chega para você aprovar.
 const fs = require('fs');
 const os = require('os');
@@ -40,32 +40,17 @@ function montarBlocos(roteiro) {
   return blocos;
 }
 
-// Depois que as frases ganham duração, viram os segmentos (legendas) do vídeo
-function montarSegmentos(frases) {
-  const segs = [];
-  for (const f of frases) {
-    const pedacos = voz.dividirLegenda(f.texto);
-    const durs = voz.repartirDuracao(pedacos, f.duracao);
-    pedacos.forEach((legenda, i) => segs.push({ tipo: f.tipo, cena: f.cena, tela: f.tela, legenda, duracao: durs[i] }));
-  }
-  return segs;
-}
-
-// Zoom contínuo dentro de cada cena (e alternando o sentido, para variar)
-function calcularZoom(segs) {
-  const porCena = new Map();
-  for (const s of segs) porCena.set(s.cena, (porCena.get(s.cena) || 0) + s.duracao);
-  const andado = new Map();
-  segs.forEach(s => {
-    const total = porCena.get(s.cena) || s.duracao;
-    const antes = andado.get(s.cena) || 0;
-    andado.set(s.cena, antes + s.duracao);
-    const paraFora = s.cena % 2 === 1;   // cenas ímpares afastam, pares aproximam
-    const a = antes / total, b = (antes + s.duracao) / total;
-    s.zoomInicio = paraFora ? 1 - a : a;
-    s.zoomFim = paraFora ? 1 - b : b;
+// Imagens que o vídeo precisa: gancho + 1 por cena (+ a segunda, nas cenas que têm imagem_prompt_2).
+// Quiz (alternativas, contagem, resposta) não usa imagem. Devolve [{ chave, prompt }].
+function pedidosDeImagem(roteiro) {
+  const F = require('./formatos');
+  const lista = [{ chave: 'gancho', prompt: r.promptGancho(roteiro) }];
+  (roteiro.cenas || []).forEach((cena, i) => {
+    if (F.SEM_IMAGEM.includes(cena.papel)) return;
+    lista.push({ chave: 'c' + i + 'a', prompt: cena.imagem_prompt });
+    if (String(cena.imagem_prompt_2 || '').trim()) lista.push({ chave: 'c' + i + 'b', prompt: cena.imagem_prompt_2 });
   });
-  return segs;
+  return lista.filter(x => String(x.prompt || '').trim());
 }
 
 // ------------------------------------------------------------------ principal
@@ -76,38 +61,33 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // 1. narração: uma gravação por bloco (define a duração de tudo)
   c.log('1/4 narração: ' + blocos.length + ' blocos');
   const narr = await voz.gerar(blocos, c.lerConfig(), pasta);
-  const frases = [];
   blocos.forEach((b, i) => {
     const durs = voz.repartirDuracao(b.frases.map(f => f.texto), narr.audios[i].duracao);
-    b.frases.forEach((f, j) => { f.duracao = durs[j]; frases.push(f); });
+    b.frases.forEach((f, j) => { f.duracao = durs[j]; });
   });
-  const segs = calcularZoom(montarSegmentos(frases));
 
-  // 2. imagens: uma para o gancho e uma por cena (reaproveitadas se já existirem)
-  const prompts = [r.promptGancho(k)].concat((k.cenas || []).map(x => x.imagem_prompt));
-  const imagens = [];
-  for (const [i, p] of prompts.entries()) {
-    const destino = path.join(pasta, 'img' + i + '.jpg');
-    const pronta = (opcoes.imagensProntas || {})[i];
-    if (pronta && fs.existsSync(pronta)) { fs.copyFileSync(pronta, destino); imagens.push(destino); continue; }
-    c.log('2/4 imagem ' + (i + 1) + '/' + prompts.length);
-    imagens.push(await im.gerarImagem(p, destino));
+  // 2. imagens (reaproveitadas se já existirem)
+  const pedidos = pedidosDeImagem(k);
+  const imagens = {};
+  for (const [i, p] of pedidos.entries()) {
+    const destino = path.join(pasta, 'img-' + p.chave + '.jpg');
+    const pronta = (opcoes.imagensProntas || {})[p.chave];
+    if (pronta && fs.existsSync(pronta)) { fs.copyFileSync(pronta, destino); imagens[p.chave] = destino; continue; }
+    c.log('2/4 imagem ' + (i + 1) + '/' + pedidos.length + ' (' + p.chave + ')');
+    imagens[p.chave] = await im.gerarImagem(p.prompt, destino);
   }
-  const imagemDoSegmento = s => s.tipo === 'gancho' ? imagens[0] : imagens[Math.min(s.cena + 1, imagens.length - 1)];
 
-  // 3. telas (uma por legenda)
-  c.log('3/4 telas: ' + segs.length);
-  await v.renderizar(segs.map((s, i) => ({
-    html: v.htmlTela(s.tipo, { tela: s.tela, legenda: s.legenda, imagem: s.tipo === 'fechamento' ? null : imagemDoSegmento(s) }),
-    destino: (s.tela_png = path.join(pasta, 'tela' + String(i).padStart(2, '0') + '.png')),
-  })));
-  segs.forEach(s => { s.tela = s.tela_png; });
+  // 3. animação: a linha do tempo vira uma página animada, fotografada quadro a quadro
+  const linha = require('./linha').montarLinha(k, blocos, imagens, pauta.categoria);
+  c.log('3/4 animação: ' + Math.ceil(linha.duracao * v.FPS) + ' quadros (' + linha.formato + ')');
+  const semSom = await v.renderizarVideo(linha, path.join(pasta, 'sem-som.mp4'));
 
-  // 4. montagem
+  // 4. montagem: voz + trilha + efeitos sonoros
   c.log('4/4 montagem');
   const trilha = opcoes.semTrilha ? null : video.acharTrilha();
-  const mp4 = video.montar(segs, narr.audios.map(a => a.destino), pasta, path.join(pasta, pauta.id + '.mp4'), trilha);
-  return { mp4, segs, frases, prompts, imagens, voz: narr.motor, trilha: trilha && trilha.info, checagem: video.conferir(mp4, c.lerConfig()) };
+  const mp4 = video.montar(semSom, narr.audios.map(a => a.destino), pasta, path.join(pasta, pauta.id + '.mp4'), trilha, linha.efeitos);
+  return { mp4, linha, prompts: pedidos.map(p => p.chave + ': ' + p.prompt), imagens, voz: narr.motor, trilha: trilha && trilha.info,
+    checagem: video.conferir(mp4, c.lerConfig()) };
 }
 
 // ------------------------------------------------------------------ fila de produção
@@ -160,7 +140,8 @@ async function principal() {
       '🎙️ Voz: ' + res.voz + (res.trilha ? ' · 🎵 ' + res.trilha.titulo : ' · sem trilha'),
       res.checagem.problemas.length ? '⚠️ ' + res.checagem.problemas.join(' · ') : '✅ Checagem técnica: tudo certo',
       (pauta.alertas || []).length ? '⚠️ Da pauta: ' + pauta.alertas.join(' · ') : '',
-      '', 'Para trocar uma imagem, responda esta mensagem: "cena 2: um micro-ondas antigo"'].filter(Boolean).join('\n');
+      '🎞️ Formato: ' + require('./formatos').FORMATOS[res.linha.formato].nome,
+      '', 'Para trocar uma imagem, responda esta mensagem: "cena 2: um micro-ondas antigo" (a segunda imagem da cena: "cena 2b: ...")'].filter(Boolean).join('\n');
     const msg = await c.telegramArquivo('sendVideo', { caption: legenda.slice(0, 1000), supports_streaming: true, width: v.LARGURA, height: v.ALTURA,
       duration: Math.round(res.checagem.duracao), reply_markup: BOTOES_VIDEO(pauta.id) }, { video: res.mp4 });
 
@@ -176,7 +157,8 @@ async function principal() {
     c.acrescentarJsonl(c.ARQ.videos, {
       video_id: pauta.id, data: new Date().toISOString(), status: 'aguardando_aprovacao', categoria: pauta.categoria,
       duracao: res.checagem.duracao, gancho: pauta.roteiro.gancho_fala, titulo: pauta.roteiro.titulo,
-      cenas: (pauta.roteiro.cenas || []).length, imagens: res.imagens.length, minutos_producao: Number(minutos),
+      cenas: (pauta.roteiro.cenas || []).length, imagens: Object.keys(res.imagens).length, minutos_producao: Number(minutos),
+      formato: res.linha.formato,
       trilha: res.trilha ? res.trilha.arquivo : null,
     });
     // conta ao workflow onde está o arquivo, para ele guardar como artefato
@@ -196,4 +178,4 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { montarFrases, montarBlocos, montarSegmentos, calcularZoom, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO };
+module.exports = { montarFrases, montarBlocos, pedidosDeImagem, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO };

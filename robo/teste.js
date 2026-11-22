@@ -276,18 +276,17 @@ t('imagem do gancho: se a descrição esquecer o assunto, o código põe na fren
   assert.ok(r.promptGancho({ cenas: [{ imagem_prompt: 'an octopus' }] }).includes('octopus'));   // pauta antiga
 });
 
-// ================================================================== Etapa 4: visual
+// ================================================================== Etapa 4: visual (página animada)
 const v = require('./visual');
-t('visual: telas têm o texto, a imagem e o polvo certo; texto perigoso é neutralizado', () => {
-  const g = v.htmlTela('gancho', { tela: 'Polvo tem 3 corações', legenda: 'tem <script>', imagem: '/tmp/x.jpg' });
-  assert.ok(g.includes('polvo-surpreso.png') && g.includes('/tmp/x.jpg'));
-  assert.ok(g.includes('<b class="am">3 </b>') || g.includes('<b class="am">3</b>'), 'número deveria ficar em amarelo');
-  assert.ok(!g.includes('<script>tem') && g.includes('&lt;script&gt;'));
-  assert.ok(v.htmlTela('cena', { tela: 'x', imagem: '/tmp/x.jpg' }).includes('polvo-curioso.png'));
-  assert.ok(v.htmlTela('fechamento', {}).includes('polvo-rindo.png'));
-  const fs2 = require('fs');
-  for (const a of ['marca/polvo-surpreso.png', 'marca/polvo-curioso.png', 'marca/polvo-rindo.png', 'marca/logo-texto.png', 'fontes/fredoka-latin-700-normal.woff2'])
-    assert.ok(fs2.existsSync(path.join(__dirname, '..', 'assets', a)), 'falta assets/' + a);
+const ln = require('./linha');
+t('visual: a página animada leva o texto como dado (nunca vira HTML) e as cores da categoria', () => {
+  const linha = ln.montarLinha({ formato: 'fato', gancho_tela: 'Polvo </script><b>', cenas: [{ papel: 'normal', fala: 'x', tela: 'y' }] },
+    [{ tipo: 'gancho', cena: -1, frases: [{ texto: 'tem <script>', duracao: 1 }] }], { gancho: '/tmp/x.jpg' }, 'espaço');
+  const h = v.htmlAnimacao(linha);
+  assert.ok(!h.includes('</script><b>') && !h.includes('<script>alert'), 'texto da IA virou HTML');
+  assert.ok(h.includes('polvo-rindo.png') && h.includes('polvo-surpreso.png'));
+  assert.ok(h.includes(ln.PALETAS['espaço'][1]));
+  assert.ok(h.includes('window.desenhar'));
 });
 
 // ================================================================== Etapa 4: voz, segmentos e vídeo
@@ -312,18 +311,53 @@ t('voz: a soma das legendas dá exatamente a duração da frase', () => {
   assert.ok(d[1] > d[0] && d[0] > d[2]);
 });
 
-t('produção: roteiro vira frases (áudio) e segmentos (legendas) com zoom contínuo', () => {
+t('linha do tempo: cenas em sequência, 2 imagens com movimentos diferentes, legenda palavra por palavra', () => {
   const frases = pr.montarFrases(roteiroBom);
   assert.strictEqual(frases[0].tipo, 'gancho');
   assert.strictEqual(frases[frases.length - 1].tipo, 'fechamento');
   assert.ok(frases.filter(f => f.tipo === 'cena').length >= 3);
-  frases.forEach(f => { f.duracao = 2; });
-  const segs = pr.calcularZoom(pr.montarSegmentos(frases));
-  assert.ok(segs.length >= frases.length);
-  // dentro da mesma cena o zoom é contínuo: onde um termina, o outro começa
-  for (let i = 1; i < segs.length; i++) if (segs[i].cena === segs[i - 1].cena)
-    assert.ok(Math.abs(segs[i].zoomInicio - segs[i - 1].zoomFim) < 0.001, 'zoom pula entre segmentos');
-  for (const s2 of segs) { assert.ok(s2.zoomInicio >= 0 && s2.zoomInicio <= 1 && s2.zoomFim >= 0 && s2.zoomFim <= 1); }
+  const k2 = copia(roteiroBom); k2.cenas[0].imagem_prompt_2 = 'octopus heart close-up';
+  const blocos = pr.montarBlocos(k2);
+  blocos.forEach(b => b.frases.forEach(f => { f.duracao = 2; }));
+  const imgs = {}; pr.pedidosDeImagem(k2).forEach(x => { imgs[x.chave] = '/tmp/' + x.chave + '.jpg'; });
+  assert.ok(imgs.c0b, 'a segunda imagem da cena 1 não foi pedida');
+  const L = ln.montarLinha(k2, blocos, imgs, 'animais');
+  const total = blocos.reduce((a, b) => a + b.frases.length * 2, 0);
+  assert.ok(Math.abs(L.duracao - total) < 1e-9);
+  for (let i = 1; i < L.cenas.length; i++) assert.ok(Math.abs(L.cenas[i].inicio - L.cenas[i - 1].fim) < 1e-9, 'buraco entre cenas');
+  const c1 = L.cenas.find(x => x.tipo === 'cena');
+  assert.strictEqual(c1.imagens.length, 2);
+  assert.notStrictEqual(c1.imagens[0].mov, c1.imagens[1].mov);
+  assert.ok(Math.abs(c1.imagens[1].inicio - (c1.inicio + c1.fim) / 2) < 1e-9);   // a segunda imagem entra na metade
+  // cada palavra tem tempo, em ordem, dentro do seu pedaço de legenda
+  for (const lg of L.legendas) {
+    assert.ok(lg.palavras.length <= vz.PALAVRAS_MAX);
+    assert.ok(Math.abs(lg.palavras[lg.palavras.length - 1].fim - lg.fim) < 1e-6);
+  }
+  assert.ok(!L.legendas.some(lg => lg.inicio >= L.cenas[L.cenas.length - 1].inicio), 'fechamento não leva legenda');
+  assert.ok(L.efeitos.filter(e => e.tipo === 'whoosh').length === L.cenas.length - 1);
+});
+
+t('linha do tempo: quiz sem imagem nas alternativas; Top 3 conta 3, 2, 1; número sobe até o valor', () => {
+  const quiz = { formato: 'quiz', gancho_fala: 'Quantos?', gancho_tela: 'O coração do polvo', quiz_alternativas: ['1', '2', '3'], quiz_correta: 'C',
+    cenas: [{ papel: 'alternativas', fala: 'A, B ou C?', imagem_prompt: 'x' }, { papel: 'contagem', fala: 'Três, dois, um!', imagem_prompt: 'x' },
+      { papel: 'resposta', fala: 'Letra C!', imagem_prompt: 'x' }, { papel: 'normal', fala: 'Explicação.', imagem_prompt: 'x' }], fechamento_fala: 'Acertou?' };
+  assert.deepStrictEqual(pr.pedidosDeImagem(quiz).map(x => x.chave), ['gancho', 'c3a']);   // alternativas, contagem e resposta: sem imagem
+  const bq = pr.montarBlocos(quiz); bq.forEach(b => b.frases.forEach(f => { f.duracao = 1.5; }));
+  const Lq = ln.montarLinha(quiz, bq, { c3a: '/tmp/a.jpg' });
+  assert.strictEqual(Lq.quiz.certa, 2);
+  assert.strictEqual(Lq.selo, 'QUIZ');
+  assert.strictEqual(Lq.efeitos.filter(e => e.tipo === 'tique').length, 3);
+  assert.ok(Lq.efeitos.some(e => e.tipo === 'acerto'));
+  const top = { formato: 'top3', gancho_fala: 'Três coisas!', gancho_tela: 'Polvos', cenas: ['a', 'b', 'c'].map(x => ({ papel: 'item', fala: x + '.', tela: x })), fechamento_fala: 'Sabia?' };
+  const bt = pr.montarBlocos(top); bt.forEach(b => b.frases.forEach(f => { f.duracao = 1; }));
+  assert.deepStrictEqual(ln.montarLinha(top, bt).cenas.filter(x => x.papel === 'item').map(x => x.item), [3, 2, 1]);
+  assert.strictEqual(ln.valorNumero('1.500.000'), 1500000);
+  assert.strictEqual(ln.valorNumero('300'), 300);
+  assert.strictEqual(ln.valorNumero('4,5'), null);
+  // gancho: se a legenda repete o título da tela, ela some
+  assert.ok(ln.repete('Tubarão não tem osso?', 'Tubarão não tem osso?'));
+  assert.ok(!ln.repete('O esqueleto secreto', 'Tubarão não tem osso?'));
 });
 
 t('cliques: botões do vídeo (aprovar, refazer, descartar)', () => {
