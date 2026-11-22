@@ -174,7 +174,8 @@ t('travas: algarismo na fala, número inventado na tela e palavra proibida dão 
   assert.ok(alertas.includes('algarismo na fala'), alertas);
   assert.ok(alertas.includes('número 12'), alertas);
   assert.ok(alertas.includes('garantido'), alertas);
-  assert.ok(alertas.includes('duração'), alertas);   // roteiro curto demais para o mínimo de 20 s
+  // roteiro curto demais para um mínimo de 40 s dá alerta de duração
+  assert.ok(r.travas(ruim, fontesTeste, Object.assign({}, cfg, { duracao_min_seg: 40 })).join(' | ').includes('duração'));
 });
 
 t('números: formatos brasileiro e inglês são entendidos', () => {
@@ -473,6 +474,44 @@ t('agenda: "próximo horário do canal" segue o 12h/19h do config e pula o que j
   assert.strictEqual(agd.proximoLivre(cfg, [sab], agora), '2026-11-22T15:00:00.000Z');   // domingo 12h
   assert.strictEqual(agd.quandoHora(12, agora), '2026-11-21T15:00:00.000Z');
   assert.strictEqual(agd.quandoHora(19, agora), '2026-11-20T22:00:00.000Z');
+});
+
+t('agenda: próximo DIA LIVRE às 12h ou 19h pula dia com vídeo agendado ou publicado', () => {
+  const agora = new Date('2026-11-23T13:00:00Z');   // seg 23/11, 10h em Brasília
+  // segunda já tem publicação às 19h (qualquer hora ocupa o dia); terça tem agendado às 12h
+  const ocup = ['2026-11-23T22:00:00.000Z', '2026-11-24T15:00:00.000Z'];
+  assert.strictEqual(agd.proximoDiaLivre(12, ocup, agora), '2026-11-25T15:00:00.000Z');   // qua 12h
+  assert.strictEqual(agd.proximoDiaLivre(19, ocup, agora), '2026-11-25T22:00:00.000Z');   // qua 19h
+  assert.strictEqual(agd.proximoDiaLivre(12, [], agora), '2026-11-23T15:00:00.000Z');     // hoje 12h ainda dá
+  assert.strictEqual(agd.proximoDiaLivre(12, [], new Date('2026-11-23T15:30:00Z')), '2026-11-24T15:00:00.000Z');  // 12h30: amanhã
+  // 23h de Brasília já é outro dia em UTC: conta o dia de Brasília
+  assert.strictEqual(agd.diaBR('2026-11-24T02:00:00.000Z'), '2026-11-23');
+});
+
+t('agenda: botões 🗓️ dia livre 12h/19h agendam e a /agenda mostra dias vazios e redes', () => {
+  const agora = '2026-11-23T13:00:00.000Z';
+  assert.deepStrictEqual(k.lerCallback('a5|S261120-1'), { acao: 'a5', id: 'S261120-1' });
+  const p = Object.assign(pautaTeste(), { id: 'S261120-1', status: 'video_aprovado', video: {} });
+  const r1 = k.aplicarAcao(p, 'a5', '10h00', agora, { cfg, dias: ['2026-11-23T15:00:00.000Z'] });
+  assert.strictEqual(p.agendado, '2026-11-24T22:00:00.000Z');   // ter 19h (segunda ocupada)
+  assert.strictEqual(r1.agenda, p.agendado);
+  const r2 = k.aplicarAcao(p, 'am', '10h00', agora, { cfg });
+  assert.strictEqual(r2.botoesMensagem, 'agenda');
+  assert.ok(k.AGENDA('S261120-1').inline_keyboard.flat().some(b => b.callback_data === 'a4|S261120-1'));
+  // /agenda: um publicado hoje, um agendado amanhã, um pronto sem data
+  const publicada = Object.assign(pautaTeste(), { id: 'S261119-1', status: 'video_aprovado', video: {},
+    redes: { instagram: { quando: '2026-11-23T15:00:00.000Z' }, facebook: { quando: '2026-11-23T15:00:00.000Z' } } });
+  const pronta = Object.assign(pautaTeste(), { id: 'S261121-1', status: 'video_aprovado', video: {} });
+  const a = k.montarAgenda([p, publicada, pronta], Object.assign({}, cfg, { buffer_manual: ['tiktok'], buffer_auto: {} }), new Date(agora));
+  assert.ok(a.texto.startsWith('📅 AGENDA'));
+  assert.ok(a.texto.includes('S261119-1') && a.texto.includes('Instagram ✅ no ar'));
+  assert.ok(a.texto.includes('S261120-1') && a.texto.includes('19h00'));
+  assert.ok(a.texto.includes('TikTok (Buffer) ⚠️ falta agendar'));
+  assert.ok(a.texto.includes('(vazio)'));
+  assert.ok(a.texto.includes('Prontos sem data: 1 (S261121-1)'));
+  const botoes = a.teclado.inline_keyboard.flat().map(b => b.callback_data);
+  assert.ok(botoes.includes('a4|S261121-1') && botoes.includes('a5|S261121-1') && botoes.includes('am|S261120-1') && botoes.includes('agenda'));
+  for (const b of botoes) assert.ok(Buffer.byteLength(b) <= 64);
 });
 
 t('publicação: só depois do vídeo aprovado; publicar, agendar e cancelar', () => {

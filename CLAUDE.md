@@ -25,7 +25,7 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 ## Regras de conteúdo (checadas por código, não só por prompt)
 - Todo fato tem fonte: 2 fontes independentes **ou** 1 fonte primária (artigo científico, órgão oficial, museu, universidade). Wikipedia não conta como fonte. Post de rede social nunca conta.
 - Números: por extenso na fala, em algarismos na tela.
-- Duração variável, de 20 a 60 s. Gancho de até 2 s.
+- Duração variável, de 14 a 60 s. Gancho de até 2 s.
 - Imagens sem marcas registradas, logotipos, pessoas reais ou personagens conhecidos.
 - Trilha só sem direitos autorais (pasta `assets/trilhas/` com a licença anotada).
 - Descrição sempre com as fontes e a frase "Vídeo feito com IA".

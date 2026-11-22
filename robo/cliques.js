@@ -1,7 +1,7 @@
 // 👆 Robô Sabia Não? — CLIQUES DO TELEGRAM (Etapa 3)
 // Acorda de 2 em 2 horas (7h–23h), lê os botões e mensagens pendentes e atualiza as pautas.
 // Botões: ✅ Aprovar · ✏️ Ajustar (novo gancho, mais curto, instrução livre) · 💾 Guardar · 🗑 Descartar
-// Comandos: /tema <assunto> · /guardadas · /fila · /ajuda
+// Comandos: /tema <assunto> · /guardadas · /fila · /agenda · /ajuda
 // Responder a mensagem de uma pauta com um texto = pedir um ajuste livre no roteiro.
 // Vídeo aprovado → 📤 Publicar agora · 🕗 Agendar (Instagram e Facebook, pela API oficial da Meta).
 // Com a recepção da Cloudflare instalada (cloudflare/endereco.txt), roda na hora do clique e lê a fila de lá.
@@ -71,9 +71,11 @@ const PRONTA = id => ({ inline_keyboard: [
   [{ text: '📤 Publicar agora', callback_data: 'pb|' + id }, { text: '🕗 Agendar', callback_data: 'ag|' + id }]] });
 // pacote do Buffer (YouTube e TikTok): confirmar que agendou
 const BUFFER = id => ({ inline_keyboard: [[{ text: '✅ Agendado no Buffer', callback_data: 'bf|' + id }]] });
-// rotuloLivre: o próximo horário do canal ainda livre (ex.: "qui., 26/11, 19:00")
-const AGENDA = (id, rotuloLivre) => ({ inline_keyboard: [
-  [{ text: '📅 ' + (rotuloLivre || 'próximo horário do canal'), callback_data: 'a3|' + id }],
+// rotulos: { livre: próximo horário do canal (ex.: "qui., 26/11, 19:00"), dia12 / dia19: próximo dia livre às 12h / 19h }
+const AGENDA = (id, rotulos = {}) => ({ inline_keyboard: [
+  [{ text: '📅 ' + (rotulos.livre || 'próximo horário do canal'), callback_data: 'a3|' + id }],
+  [{ text: '🗓️ Dia livre 12h' + (rotulos.dia12 ? ' (' + rotulos.dia12 + ')' : ''), callback_data: 'a4|' + id },
+    { text: '🗓️ Dia livre 19h' + (rotulos.dia19 ? ' (' + rotulos.dia19 + ')' : ''), callback_data: 'a5|' + id }],
   [{ text: '🕛 12h', callback_data: 'a1|' + id }, { text: '🕖 19h', callback_data: 'a2|' + id }, { text: '⌨️ Outro', callback_data: 'ah|' + id }],
   [{ text: '✖️ Cancelar agendamento', callback_data: 'a0|' + id }, { text: '↩️ Voltar', callback_data: 'pv|' + id }]] });
 
@@ -87,6 +89,9 @@ function motivoNaoPublica(p) {
 }
 // horários já agendados por outras pautas (para o "próximo horário do canal" não repetir)
 const ocupados = (pautas, menos) => pautas.filter(p => p.agendado && p.id !== menos).map(p => p.agendado);
+// quando cada vídeo saiu (ou sai): agendados + já publicados. Um dia com qualquer um deles não é "dia livre".
+const quandoPublicou = p => p.redes && ((p.redes.instagram && p.redes.instagram.quando) || (p.redes.facebook && p.redes.facebook.quando));
+const diasOcupados = (pautas, menos) => pautas.filter(p => p.id !== menos).map(p => p.agendado || quandoPublicou(p)).filter(Boolean);
 function agendar(pauta, iso, agora) {
   pauta.agendado = iso;
   (pauta.historico = pauta.historico || []).push({ ts: agora, acao: 'agendado para ' + iso });
@@ -126,6 +131,10 @@ function acaoPublicar(pauta, acao, agora, ctx = {}) {
   if (acao === 'ag') return { botoes: 'agenda', aviso: 'escolha o horário' };
   if (acao === 'pv') return { botoes: 'pronta', aviso: 'ok' };
   if (acao === 'ah') return { pedirHorario: true, aviso: 'responda a mensagem com o dia e a hora' };
+  // vindo da /agenda: manda uma mensagem nova com os botões de horário desta pauta
+  if (acao === 'am') return { botoesMensagem: 'agenda', aviso: 'escolha o horário',
+    mensagem: '🕗 ' + pauta.id + ' · ' + ((pauta.roteiro && pauta.roteiro.titulo) || '') +
+      (pauta.agendado ? '\nHoje marcado para ' + ag.diaHoraBR(pauta.agendado) + '.' : '\nAinda sem horário.') + '\nEscolha:' };
   if (acao === 'a0') {
     if (!pauta.agendado) return { botoes: 'pronta', aviso: 'não havia agendamento' };
     delete pauta.agendado; (pauta.historico = pauta.historico || []).push({ ts: agora, acao: 'agendamento cancelado' });
@@ -133,6 +142,10 @@ function acaoPublicar(pauta, acao, agora, ctx = {}) {
   }
   if (acao === 'a1') return agendar(pauta, ag.quandoHora(12, quando), agora);
   if (acao === 'a2') return agendar(pauta, ag.quandoHora(19, quando), agora);
+  if (acao === 'a4' || acao === 'a5') {
+    const iso = ag.proximoDiaLivre(acao === 'a4' ? 12 : 19, ctx.dias || [], quando);
+    return iso ? agendar(pauta, iso, agora) : { aviso: 'não achei dia livre nos próximos 60 dias' };
+  }
   if (acao === 'a3') {
     const iso = ag.proximoLivre(ctx.cfg || {}, ctx.ocupados || [], quando);
     return iso ? agendar(pauta, iso, agora) : { aviso: 'não achei horário livre nos próximos 60 dias' };
@@ -143,7 +156,7 @@ function acaoPublicar(pauta, acao, agora, ctx = {}) {
 
 // ------------------------------------------------------------------ regras puras (testáveis sem internet)
 function lerCallback(data) {
-  const m = String(data || '').match(/^(ap|aj|gu|de|gc|en|li|vo|va|vr|vd|lt|pb|ag|pv|ah|a0|a1|a2|a3|bf)\|(S\d{6}-\d+)$/);
+  const m = String(data || '').match(/^(ap|aj|gu|de|gc|en|li|vo|va|vr|vd|lt|pb|ag|pv|ah|am|a0|a1|a2|a3|a4|a5|bf)\|(S\d{6}-\d+)$/);
   return m ? { acao: m[1], id: m[2] } : null;
 }
 const fechada = p => p.status === 'descartada' || p.status === 'publicado' || p.status === 'agendada' || p.status === 'no_lote' ||
@@ -158,7 +171,7 @@ function lerComando(texto) {
 // { salvar, botoes: 'principal'|'submenu'|'nenhum'|null, aviso (balãozinho), mensagem (mensagem nova), reescrever, registros }
 function aplicarAcao(pauta, acao, hora, agora = new Date().toISOString(), ctx = {}) {
   if (!pauta) return { aviso: 'pauta não encontrada no repositório' };
-  if (['pb', 'ag', 'pv', 'ah', 'a0', 'a1', 'a2', 'a3'].includes(acao)) return acaoPublicar(pauta, acao, agora, ctx);
+  if (['pb', 'ag', 'pv', 'ah', 'am', 'a0', 'a1', 'a2', 'a3', 'a4', 'a5'].includes(acao)) return acaoPublicar(pauta, acao, agora, ctx);
   if (acao === 'bf') return acaoBuffer(pauta, agora);
   if (fechada(pauta) && acao !== 'vo' && !(acao === 'lt' && pauta.status === 'no_lote')) return { aviso: 'já ' + pauta.status + ': clique sem efeito', botoes: 'nenhum' };
   const marca = a => (pauta.historico = pauta.historico || []).push({ ts: agora, acao: a });
@@ -251,14 +264,80 @@ function resumoFila(pautas) {
   return '📦 Fila: ' + conta('aprovada') + ' aprovada(s) esperando vídeo · ' + conta('guardada') + ' guardada(s) · ' + conta('aguardando') + ' esperando sua decisão.';
 }
 
+// ------------------------------------------------------------------ /agenda
+// O que sai nos próximos dias, rede por rede, com os dias vazios à mostra. Pura (testável).
+// Devolve { texto, teclado }. O teclado tem: 🗓️ 12h/19h no próximo dia livre para cada vídeo pronto sem data,
+// 🕗 para mudar cada agendado e 🔄 para atualizar.
+const ROTULO_AGENDA = '📅 AGENDA';
+const NOME_REDE = { instagram: 'Instagram', facebook: 'Facebook', tiktok: 'TikTok', youtube: 'YouTube' };
+function redesDoBuffer(cfg) {
+  const auto = Object.keys(cfg.buffer_auto || {}).filter(k => String(cfg.buffer_auto[k] || '').trim());
+  return [...new Set(auto.concat(cfg.buffer_manual || []))];
+}
+function statusRedes(p, cfg) {
+  const s = ['instagram', 'facebook'].map(r => NOME_REDE[r] + ' ' + (p.redes && p.redes[r] ? '✅ no ar' : p.agendado ? '🕗' : '—'));
+  for (const r of redesDoBuffer(cfg)) {
+    const ok = (p.buffer_auto && p.buffer_auto[r]) || p.buffer || (p.status === 'agendada' && p.publicacao);
+    s.push(NOME_REDE[r] + ' (Buffer) ' + (ok ? '✅' : '⚠️ falta agendar'));
+  }
+  return s.join(' · ');
+}
+function montarAgenda(pautas, cfg, agora = new Date(), diasMin = 7) {
+  const t0 = agora.getTime();
+  // o que tem data: agendado (daqui para frente) ou publicado hoje em diante
+  const itens = [];
+  for (const p of pautas) {
+    if (p.agendado && Date.parse(p.agendado) > t0 - 3600000) itens.push({ p, quando: p.agendado });
+    else if (quandoPublicou(p) && ag.diaBR(quandoPublicou(p)) >= ag.diaBR(agora.toISOString())) itens.push({ p, quando: quandoPublicou(p) });
+  }
+  itens.sort((a, b) => String(a.quando).localeCompare(String(b.quando)));
+  const ultimo = itens.length ? Date.parse(itens[itens.length - 1].quando) : 0;
+  const nDias = Math.min(ag.MAX_DIAS, Math.max(diasMin, Math.ceil((ultimo - t0) / 86400000) + 1));
+  const l = [ROTULO_AGENDA + ' — atualizada às ' + c.horaBR(agora), ''];
+  let vazios = 0;
+  for (let i = 0; i < nDias; i++) {
+    const dia = new Date(t0 + i * 86400000).toISOString();
+    const doDia = itens.filter(x => ag.diaBR(x.quando) === ag.diaBR(dia));
+    if (!doDia.length) { vazios++; l.push(ag.diaCurtoBR(dia) + ' · (vazio)'); continue; }
+    for (const x of doDia) {
+      l.push(ag.diaCurtoBR(x.quando) + ' ' + ag.horaCurtaBR(x.quando) + ' · ' + x.p.id + ' · ' + String((x.p.roteiro || {}).titulo || '').slice(0, 45));
+      l.push('   ' + statusRedes(x.p, cfg));
+    }
+  }
+  const prontos = pautas.filter(p => !motivoNaoPublica(p) && !p.agendado).sort((a, b) => a.id.localeCompare(b.id));
+  const esperando = pautas.filter(p => p.status === 'aprovada' || p.status === 'com_video').length;
+  l.push('');
+  if (vazios) l.push('🕳️ ' + vazios + ' dia(s) vazio(s) nos próximos ' + nDias + '.');
+  l.push('📦 Prontos sem data: ' + prontos.length + (prontos.length ? ' (' + prontos.map(p => p.id).join(', ') + ')' : '') +
+    ' · ⏳ Esperando vídeo ou sua aprovação: ' + esperando);
+  if (prontos.length) l.push('Toque em 🗓️ para pôr um vídeo pronto no próximo dia livre, às 12h ou às 19h.');
+  const teclado = [];
+  for (const p of prontos.slice(0, 6))
+    teclado.push([{ text: '🗓️ ' + p.id + ' · 12h', callback_data: 'a4|' + p.id }, { text: '🗓️ ' + p.id + ' · 19h', callback_data: 'a5|' + p.id }]);
+  for (const x of itens.filter(x => x.p.agendado).slice(0, 6))
+    teclado.push([{ text: '🕗 mudar ' + x.p.id + ' (' + ag.diaCurtoBR(x.quando) + ' ' + ag.horaCurtaBR(x.quando) + ')', callback_data: 'am|' + x.p.id }]);
+  teclado.push([{ text: '🔄 Atualizar', callback_data: 'agenda' }]);
+  return { texto: l.join('\n'), teclado: { inline_keyboard: teclado } };
+}
+const ehMensagemDaAgenda = msg => String((msg && msg.text) || '').startsWith(ROTULO_AGENDA);
+async function atualizarAgenda(msgId, cfg) {
+  const a = montarAgenda(todasPautas(), cfg);
+  try {
+    await c.chamarTelegram('editMessageText', { chat_id: c.segredo('TELEGRAM_CHAT_ID'), message_id: msgId, text: a.texto.slice(0, 4000),
+      reply_markup: a.teclado, link_preview_options: { is_disabled: true } });
+  } catch (e) { if (!/not modified/i.test(e.message)) await c.telegram(a.texto, a.teclado); }
+}
+
 const AJUDA = ['🤖 Comandos do Robô Sabia Não?',
   '/tema <assunto> — sugere um tema para as próximas pautas (ex.: /tema por que o mar é salgado)',
   '/guardadas — mostra as pautas guardadas, com os botões de novo',
   '/fila — quantas pautas estão aprovadas, guardadas e esperando',
+  '/agenda — o que sai nos próximos dias (Instagram, Facebook e Buffer), dias vazios e botões para agendar',
   '/ajuda — esta lista',
   '',
   'Para ajustar um roteiro com suas palavras: responda a mensagem da pauta.',
-  'O robô lê o Telegram de 2 em 2 horas (7h às 23h).'].join('\n');
+  'Para trocar uma imagem do vídeo: responda a mensagem do vídeo com "cena 2: o que você quer ver".',
+  'Os cliques chegam na hora pela recepção da Cloudflare (sem ela, o robô lê de 3 em 3 horas).'].join('\n');
 
 // ------------------------------------------------------------------ Telegram
 async function botoesNaMensagem(msgId, botoes) {
@@ -445,6 +524,13 @@ async function producaoRodando() {
   } catch (e) { return false; }
 }
 
+// rótulos dos botões de horário: próximo horário do canal e próximo dia livre às 12h e às 19h
+function rotulosAgenda(cfg, todas, id, agora = new Date()) {
+  const livre = ag.proximoLivre(cfg, ocupados(todas, id), agora);
+  const d12 = ag.proximoDiaLivre(12, diasOcupados(todas, id), agora), d19 = ag.proximoDiaLivre(19, diasOcupados(todas, id), agora);
+  return { livre: livre && ag.diaHoraBR(livre) + ' (horário do canal)', dia12: d12 && ag.diaCurtoBR(d12), dia19: d19 && ag.diaCurtoBR(d19) };
+}
+
 // "🕗 horário para S…": resposta escrita com o dia e a hora
 function lerHorarioEscrito(m) {
   const alvo = m && m.reply_to_message;
@@ -482,11 +568,14 @@ async function principal() {
       if (u.callback_query) {
         const q = u.callback_query;
         if (String(q.from && q.from.id) !== meuChat && String(q.message && q.message.chat.id) !== meuChat) continue;  // só você manda no robô
+        const daAgenda = ehMensagemDaAgenda(q.message);
+        if (q.data === 'agenda') { await responderClique(q.id, 'atualizando'); await atualizarAgenda(q.message && q.message.message_id, cfg); continue; }
         const cb = lerCallback(q.data);
         if (!cb) { await responderClique(q.id, 'botão antigo ou inválido'); continue; }
         const pauta = lerPauta(cb.id);
         const todas = todasPautas();
-        const res = aplicarAcao(pauta, cb.acao, c.horaBR(), new Date().toISOString(), { cfg, ocupados: ocupados(todas, cb.id) });
+        const res = aplicarAcao(pauta, cb.acao, c.horaBR(), new Date().toISOString(),
+          { cfg, ocupados: ocupados(todas, cb.id), dias: diasOcupados(todas, cb.id) });
         await responderClique(q.id, res.aviso || 'ok');
         // com a recepção, o balãozinho já foi o "⏳ recebido": um aviso sem mais nada vira mensagem
         if (WORKER && res.aviso && !res.botoes && !res.mensagem && !res.publicar && !res.pedirHorario && !res.reescrever)
@@ -496,10 +585,10 @@ async function principal() {
         if ('agenda' in res) await avisarAgenda(cb.id, res.agenda);
         if ('agenda' in res && res.agenda === null && pauta && pauta.buffer_auto) await cancelarBufferAuto(pauta);
         const alvo = q.message && q.message.message_id;
-        const livre = ag.proximoLivre(cfg, ocupados(todas, cb.id));
         const teclado = tipo => tipo === 'principal' ? BOTOES(cb.id) : tipo === 'submenu' ? SUBMENU(cb.id) : tipo === 'pronta' ? PRONTA(cb.id)
-          : tipo === 'agenda' ? AGENDA(cb.id, livre && ag.diaHoraBR(livre) + ' (horário do canal)') : SEM_BOTOES;
-        if (res.botoes) await botoesNaMensagem(alvo, teclado(res.botoes));
+          : tipo === 'agenda' ? AGENDA(cb.id, rotulosAgenda(cfg, todas, cb.id)) : SEM_BOTOES;
+        // clique vindo da /agenda: os botões dela não mudam; no fim a própria agenda é redesenhada
+        if (res.botoes && !daAgenda) await botoesNaMensagem(alvo, teclado(res.botoes));
         if (res.mensagem) await c.telegram(res.mensagem + (cb.acao === 'ap' ? '\n' + resumoFila(todasPautas()) : ''),
           res.botoesMensagem ? teclado(res.botoesMensagem) : undefined);
         if (res.produzir) produzir = true;
@@ -520,6 +609,7 @@ async function principal() {
           }
         }
         if (res.reescrever) await reescrever(cfg, pauta, res.reescrever);
+        if (daAgenda && res.salvar) await atualizarAgenda(alvo, cfg);
         continue;
       }
       // --- mensagem de texto
@@ -551,6 +641,9 @@ async function principal() {
         }
       } else if (cmd && cmd.comando === 'fila') {
         await c.telegram(resumoFila(todasPautas()));
+      } else if (cmd && cmd.comando === 'agenda') {
+        const a = montarAgenda(todasPautas(), cfg);
+        await c.telegram(a.texto, a.teclado);
       } else if (m.reply_to_message) {
         const pauta = pautaDaMensagem(todasPautas(), m.reply_to_message.message_id);
         if (!pauta) await c.telegram('Não achei a pauta dessa mensagem. Responda a mensagem que tem os botões.');
@@ -627,4 +720,4 @@ if (require.main === module) {
     .catch(async e => { await c.avisarErro('cliques', e); process.exit(1); });
 }
 module.exports = { lerCallback, lerComando, aplicarAcao, trocarImagem, registroFato, resumoFila, pautaDaMensagem, lerHorarioEscrito,
-  motivoNaoPublica, textoBuffer, principal, confirmar, BOTOES, SUBMENU, PRONTA, AGENDA, BUFFER };
+  motivoNaoPublica, textoBuffer, montarAgenda, diasOcupados, principal, confirmar, BOTOES, SUBMENU, PRONTA, AGENDA, BUFFER };

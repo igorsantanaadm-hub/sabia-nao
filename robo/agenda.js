@@ -31,6 +31,25 @@ function proximoLivre(cfg, ocupados = [], agora = new Date()) {
   return null;
 }
 
+// Dia em Brasília ("2026-11-24") de uma data ISO
+function diaBR(iso) {
+  const p = c.partesBR(new Date(iso));
+  return p.ano + '-' + String(p.mes).padStart(2, '0') + '-' + String(p.dia).padStart(2, '0');
+}
+
+// Próximo DIA LIVRE no horário pedido (12h ou 19h): o primeiro dia, a partir de hoje, sem nenhum vídeo
+// agendado nem publicado. ocupados = datas ISO dos vídeos agendados e dos já publicados.
+function proximoDiaLivre(hora, ocupados = [], agora = new Date()) {
+  const dias = new Set(ocupados.filter(Boolean).map(diaBR));
+  const p = c.partesBR(agora);
+  for (let i = 0; i <= MAX_DIAS; i++) {
+    const base = new Date(Date.UTC(p.ano, p.mes - 1, p.dia) + i * 86400000);
+    const d = emBR(base.getUTCFullYear(), base.getUTCMonth() + 1, base.getUTCDate(), hora, 0);
+    if (d.getTime() > agora.getTime() + 10 * 60000 && !dias.has(diaBR(d.toISOString()))) return d.toISOString();
+  }
+  return null;
+}
+
 // Horário escrito: "19h", "19:30", "hoje 21h", "amanhã 8h", "sex 18h30", "22/11 9h", "22/11/2026 09:00".
 // Sem dia: hoje, ou amanhã se a hora já passou. Dia da semana: a próxima vez que ele cair.
 // Devolve { iso } ou { erro } (o erro vai direto para o Telegram, então é escrito para gente).
@@ -75,4 +94,8 @@ function interpretarHorario(texto, agora = new Date()) {
 const diaHoraBR = iso => new Intl.DateTimeFormat('pt-BR', { timeZone: c.FUSO, weekday: 'short', day: '2-digit', month: '2-digit',
   hour: '2-digit', minute: '2-digit' }).format(new Date(iso));
 
-module.exports = { quandoHora, proximoLivre, interpretarHorario, diaHoraBR, MAX_DIAS };
+// "seg., 24/11" e "12h00" (para a /agenda)
+const diaCurtoBR = iso => new Intl.DateTimeFormat('pt-BR', { timeZone: c.FUSO, weekday: 'short', day: '2-digit', month: '2-digit' }).format(new Date(iso));
+const horaCurtaBR = iso => { const p = c.partesBR(new Date(iso)); return String(p.hora).padStart(2, '0') + 'h' + String(p.minuto).padStart(2, '0'); };
+
+module.exports = { quandoHora, proximoLivre, proximoDiaLivre, diaBR, interpretarHorario, diaHoraBR, diaCurtoBR, horaCurtaBR, MAX_DIAS };
