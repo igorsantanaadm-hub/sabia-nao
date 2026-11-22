@@ -1,0 +1,176 @@
+{
+  "id": "S261122-1",
+  "criada_em": "2026-11-22T09:49:21.212Z",
+  "status": "aguardando",
+  "tema": "A cor dos ossos dos tubarões",
+  "categoria": "animais",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "A cor dos ossos dos tubarões",
+    "categoria": "animais",
+    "fato": "Os esqueletos dos tubarões não contêm ossos verdadeiros, sendo inteiramente compostos de cartilagem leve e flexível.",
+    "por_que_surpreende": "Desafia o senso comum de que grandes animais marinhos precisam de esqueletos ósseos rígidos.",
+    "busca": "do sharks have bones cartilage",
+    "nota_surpresa": 8,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Os esqueletos dos tubarões não contêm ossos verdadeiros, sendo compostos de cartilagem.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "independentes": 6,
+        "primaria": true
+      },
+      {
+        "texto": "A cartilagem dos tubarões é leve e flexível.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "independentes": 6,
+        "primaria": true
+      },
+      {
+        "texto": "O esqueleto dos tubarões é INTEIRAMENTE composto de cartilagem sem nenhuma calcificação.",
+        "status": "DIVERGENTE",
+        "fontes": [
+          3,
+          4,
+          5
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Os esqueletos dos tubarões não contêm ossos verdadeiros, sendo formados principalmente por cartilagem leve e flexível, embora certas áreas como o crânio e as vértebras possam apresentar calcificação.",
+    "ressalvas": "Dizer que é 'inteiramente' composto de cartilagem traz uma imprecisão, pois áreas como o crânio e as vértebras possuem cartilagem calcificada para maior rigidez e durabilidade.",
+    "veredito": "PASSA",
+    "motivo": "O fato central de que os tubarões não têm ossos e possuem esqueletos de cartilagem está amplamente confirmado pelas fontes. A nuance sobre a calcificação foi corrigida nas ressalvas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Do sharks have bones? - Bharat Articles",
+      "url": "https://bharatarticles.com/do-sharks-have-bones",
+      "dominio": "bharatarticles.com",
+      "trecho": "Title: Do sharks have bones? - Bharat Articles Do sharks have bones? This question touches on a deeper understanding of shark anatomy, evolution, and how these creatures have survived for millions of years without the bone structure that most people are familiar with in other animals. So, do sharks have bones? Sharks, like other cartilaginous fish, do not have bones. Cartilage is the same material that makes up parts of the human body, such as the nose and ears, though in sharks, it forms the entire structure of their skeleton. Cartilage is much lighter than bone, which provides a significant advantage for sharks in their aquatic environments. In sharks, the cartilage that makes up their skeleton is especially durable, giving them the support they need to move, hunt, and survive in their diverse environments. The fact that sharks have cartilage instead of bones is deeply tied to their ev",
+      "completo": ""
+    },
+    {
+      "n": 2,
+      "titulo": "Do sharks have bones or cartilage? - The Institute for Environmental Research and Education",
+      "url": "https://iere.org/do-sharks-have-bones-or-cartilage",
+      "dominio": "iere.org",
+      "trecho": "Home » Do sharks have bones or cartilage? Do sharks have bones or cartilage? Do Sharks Have Bones or Cartilage? Sharks do not have bones; their skeletons are made entirely of cartilage , a flexible and strong tissue that provides support and protection without the weight of bone. Unlike humans and many other vertebrates who possess skeletons made of bone, sharks belong to a group of fishes called Chondrichthyes , characterized by their cartilaginous skeletons. Do sharks have bones or cartilage? The fact that they possess the latter provides numerous evolutionary advantages:. Lightweight: Cartilage is significantly lighter than bone, allowing sharks to be more agile and maneuverable in the water. Healing: Cartilage heals faster than bone, meaning sharks can recover quicker from injuries. Shark Skeleton Structure: More Than Just Cartilage. While sharks lack bones, their cartilaginous skele",
+      "completo": ""
+    },
+    {
+      "n": 3,
+      "titulo": "Why Do Sharks Have Cartilage and Not Bones? - Biology Insights",
+      "url": "https://biologyinsights.com/why-sharks-have-no-bones-and-a-cartilaginous-skeleton",
+      "dominio": "biologyinsights.com",
+      "trecho": "Sharks stand apart from most fish, which belong to the class Osteichthyes, characterized by bony skeletons. Despite lacking bones, sharks are still classified as vertebrates, possessing a backbone made of cartilage. This cartilaginous composition influences how scientists study their evolutionary history, as cartilage does not fossilize as readily as bone. Consequently, the fossil record for sharks primarily consists of their highly mineralized teeth and calcified cartilage structures. [...] The inherent flexibility of cartilage allows sharks to execute rapid turns and powerful swimming motions, making them agile predators. Their bodies are supported by a complex network of collagen fibers beneath the skin, forming a “dermal corset” for muscle attachment. This arrangement efficiently transfers muscular energy into propulsion, contributing to their speed and maneuverability. This flexibil",
+      "completo": "Sharks, apex predators of the ocean, possess a distinctive skeletal structure. Unlike most fish with bony frameworks, sharks navigate marine environments with a skeleton primarily composed of cartilage. This fundamental difference prompts inquiry into why these ancient creatures developed and maintained such a unique biological design. A Cartilaginous Skeleton Sharks, rays, skates, and chimaeras belong to the class Chondrichthyes, meaning “cartilage fish.” Their skeleton is made of cartilage, a strong yet flexible connective tissue also found in human noses and ears. Cartilage is less dense than bone and lacks bone marrow, contributing to a lighter overall body mass. While primarily cartilaginous, certain areas like the vertebrae and skull can be strengthened through calcification. This process involves depositing calcium salts into the cartilage, increasing its rigidity and durability without transforming it into true bone. Calcified cartilage maintains a distinct structure from the hardened bone found in other vertebrates. Benefits of Cartilage The cartilaginous skeleton offers several advantages for a shark’s aquatic lifestyle. Cartilage is about half as dense as bone, significantly reducing the shark’s overall weight. This lighter structure aids buoyancy, allowing sharks to move through water with less effort. Lacking a swim bladder, sharks rely on other mechanisms, such as a large, oil-filled liver, to regulate their position in the water column. The inherent flexibility of cartilage allows sharks to execute rapid turns and powerful swimming motions, making them agile predators. Their bodies are supported by a complex network of collagen fibers beneath the skin, forming a “dermal corset” for muscle attachment. This arrangement efficiently transfers muscular energy into propulsion, contributing to their speed and maneuverability. This flexibility also extends to their jaws, enabling some species to open their mouths wider and exert greater bite force. An Ancient Lineage The cartilaginous skeleton in sharks is not a primitive trait, but a successful adaptation persisting for hundreds of millions of years. Sharks are ancient creatures, with fossil evidence dating back approximately 450 million years, preceding most bony fish. Their unique skeletal structure evolved early in vertebrate history. While once thought to have diverged before bone evolution, newer research suggests a more complex evolutionary path. Some perspectives propose the common ancestor of sharks and bony vertebrates might have possessed a bony skeleton. Sharks then lost the ability to form bone, reverting to a cartilaginous structure. This indicates their cartilaginous skeleton is a specialized adaptation, providing distinct advantages that allowed them to thrive across geological eras. Beyond Bony Fish Sharks stand apart from most fish, which belong to the class Osteichthyes, characterized by bony skeletons. Despite lacking bones, sharks are still classified as vertebrates, possessing a backbone made of cartilage. This cartilaginous composition influences how scientists study their evolutionary history, as cartilage does not fossilize as readily as bone. Consequently, the fossil record for sharks primarily consists of their highly mineralized teeth and calcified cartilage structures. The unique skeletal structure of sharks is a defining characteristic that shaped their biology and predatory success. It is not a deficiency, but a testament to an effective evolutionary strategy, allowing them to occupy a distinct and enduring niche in marine ecosystems. This adaptation underscores their resilience and long-standing presence in the world’s oceans."
+    },
+    {
+      "n": 4,
+      "titulo": "Do Sharks Have Bones? - A-Z Animals",
+      "url": "https://a-z-animals.com/blog/do-sharks-have-bones",
+      "dominio": "a-z-animals.com",
+      "trecho": "- Sharks belong to the class Chondrichthyes of cartilaginous fish. As they have a skeleton made from cartilage rather than bone, sharks don’t have a single bone in their bodies! - Different parts of sharks’ bodies are made from varying strengths of cartilage, such as their heads being made from calcified cartilage to protect their brains. [...] Having a skeleton that is made from cartilage rather than bone is actually a great advantage to sharks and is one of the reasons that they are such capable and powerful predators. Cartilage is much lighter than bone which is important because sharks don’t have a swim bladder. Instead, they have to rely on their large oil-filled liver to provide them with buoyancy. Therefore, a really heavy skeleton would be a major disadvantage to them. Also, as cartilage is much more flexible than bone it also [...] Sharks are classed as vertebrates, which means ",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Do Sharks Have Bones? Guide to Chondrichthyan Shark Cartilage | Storyteller Travel",
+      "url": "https://storyteller.travel/do-sharks-have-bones",
+      "dominio": "storyteller.travel",
+      "trecho": "So shark bones aren’t bones? No. While they appear to be like bones, a shark’s skeleton doesn’t meet the scientific definition of bone: “The bone is an organ that forms the skeleton of vertebrates. It is formed from bone tissues, which are mineralized connective tissues.” In contrast, a shark’s skeleton is calcified cartilage, although having similar characteristics to bone. Sharks belong to the Class Chondrichthyes – which includes all fish with a cartilage skeleton (no bones). [...] How many bones does a shark have? Zero. Unlike a human skeleton, sharks don’t have a skeletal structure made of bone. At least not in the way that we imagine. Sharks are made mostly of cartilage. Cartilage is that soft, elastic-like tissue on the tip of your nose and around your ear lobes. But how does cartilage hold up? How can sharks be known as strong, powerful creatures if they have such soft bodies? Sh",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Curious Kids: Why do humans have bones instead of cartilage like sharks? | KiowaCountyPress.net",
+      "url": "https://kiowacountypress.net/content/curious-kids-why-do-humans-have-bones-instead-cartilage-%C2%A0sharks",
+      "dominio": "kiowacountypress.net",
+      "trecho": "Title: Curious Kids: Why do humans have bones instead of cartilage like sharks? KiowaCountyPress.net Curious Kids: Why do humans have bones instead of cartilage like sharks? Child wearing glass with head tilted in an inquisitive pose in front of a chalkboard with colorful images. Curious Kids is a series for children of all ages. If you have a question you’d like an expert to answer, send it to curiouskidsus@theconversation.com. . Why do humans have bones instead of cartilage like sharks? They both are materials that can make up a skeleton, but they are quite different. It is very strong, but it’s also brittle and can break with too much pressure. Cartilage is strong, but it is squishier and can bend. Human skeletons are made of bone, but we also have cartilage in our ears and noses and as padding in our joints. In fact, much of our skeleton is cartilage when we are babies, but as we gro",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Why do humans have bones instead of cartilage like sharks? | FIU News - Florida International University",
+      "url": "https://news.fiu.edu/2022/why-do-humans-have-bones-instead-of-cartilage-like-sharks",
+      "dominio": "news.fiu.edu",
+      "trecho": "In the water, however, sharks’ cartilaginous skeletons have helped them survive and thrive. Since cartilage is lighter than bone, sharks don’t have to work as hard to swim. This is very important, because they sink if they stop swimming. If they had heavier skeletons, they would have to work harder and spend more energy just to keep moving. [...] Cartilage is strong but flexible, so it helps sharks be fast and maneuverable swimmers. That helps them catch prey and avoid predators. And sharks do have predators. Many large sharks, like great hammerheads, love to eat smaller sharks. And orcas, or killer whales, will eat large white sharks. Some sharks, like lemon sharks, will even eat smaller members of their own species. [...] Placoderms are probably the ancestors of two major groups of fish – modern sharks and rays, with skeletons made of cartilage, and bony fish. Both groups have survived",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Tubarões não têm ossos verdadeiros?",
+    "gancho_tela": "Tubarões sem ossos",
+    "assunto_visual": "a shark skeleton",
+    "gancho_imagem_prompt": "A detailed shark skeleton made of cartilage displayed against a plain background",
+    "cenas": [
+      {
+        "fala": "Os esqueletos dos tubarões não contêm ossos verdadeiros.",
+        "tela": "Sem ossos verdadeiros",
+        "imagem_prompt": "A shark swimming in clear blue ocean water showing its silhouette"
+      },
+      {
+        "fala": "Eles são formados principalmente por cartilagem leve e flexível.",
+        "tela": "Cartilagem flexível",
+        "imagem_prompt": "A close up view of flexible cartilage texture inside a shark"
+      },
+      {
+        "fala": "Mas certas áreas como o crânio e as vértebras podem apresentar calcificação.",
+        "tela": "Crânio e vértebras calcificados",
+        "imagem_prompt": "A shark skull showing calcified areas for durability"
+      }
+    ],
+    "fechamento_fala": "E você, sabia disso?",
+    "titulo": "O esqueleto secreto dos tubarões",
+    "descricao": "Descubra como é formado o esqueleto dos tubarões, que não possui ossos verdadeiros e é composto principalmente de cartilagem.",
+    "hashtags": [
+      "tubarao",
+      "curiosidades",
+      "animaismarinhos",
+      "ciencia"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra como é formado o esqueleto dos tubarões, que não possui ossos verdadeiros e é composto principalmente de cartilagem.\n\nFontes:\n• bharatarticles.com — https://bharatarticles.com/do-sharks-have-bones\n• iere.org — https://iere.org/do-sharks-have-bones-or-cartilage\n• biologyinsights.com — https://biologyinsights.com/why-sharks-have-no-bones-and-a-cartilaginous-skeleton\n• a-z-animals.com — https://a-z-animals.com/blog/do-sharks-have-bones\n• storyteller.travel — https://storyteller.travel/do-sharks-have-bones\n• news.fiu.edu — https://news.fiu.edu/2022/why-do-humans-have-bones-instead-of-cartilage-like-sharks\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#tubarao #curiosidades #animaismarinhos #ciencia"
+  },
+  "duracao_estimada": 17,
+  "alertas": [
+    "duração estimada de 17 s, fora da faixa de 20 a 60 s",
+    "detalhe sem fonte: CENA 3: fala \"Mas certas áreas como o crânio e as vértebras podem apresentar calcificação.\"",
+    "detalhe sem fonte: CENA 3: tela \"Crânio e vértebras calcificados\"",
+    "detalhe sem fonte: CENA 3: imagem \"A shark skull showing calcified areas for durability\""
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-22T09:49:21.212Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 124,
+  "mensagens": [
+    124
+  ]
+}

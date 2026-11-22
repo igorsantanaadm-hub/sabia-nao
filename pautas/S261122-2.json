@@ -1,0 +1,124 @@
+{
+  "id": "S261122-2",
+  "criada_em": "2026-11-22T09:49:21.212Z",
+  "status": "aguardando",
+  "tema": "A força dos ossos humanos",
+  "categoria": "corpo humano",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "A força dos ossos humanos",
+    "categoria": "corpo humano",
+    "fato": "O tecido ósseo humano saudável é incrivelmente resistente, sendo grama por grama mais forte do que o concreto armado.",
+    "por_que_surpreende": "Compara a estrutura do corpo humano a materiais de construção pesados, mostrando a engenharia biológica.",
+    "busca": "are human bones stronger than concrete",
+    "nota_surpresa": 9,
+    "nota_visual": 7,
+    "nota_checavel": 9,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O tecido ósseo humano saudável é incrivelmente resistente, sendo mais forte do que o concreto armado.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": true
+      },
+      {
+        "texto": "O tecido ósseo humano saudável é grama por grama mais forte do que o concreto armado.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O tecido ósseo humano saudável é incrivelmente resistente, sendo mais forte (e grama por grama ou por peso cerca de 4 a 5 vezes mais forte) do que o concreto armado.",
+    "ressalvas": "A fonte [1] apenas afirma que o osso é mais forte que o concreto armado e supera em várias ordens de magnitude em testes de compressão e tensão, enquanto as fontes [2] e [3] detalham que essa proporção é de cerca de 4 a 5 vezes mais forte por peso/grama.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente confirmado pelas fontes apresentadas, que corroboram tanto a superioridade de resistência em relação ao concreto armado quanto a comparação de força por peso.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "The Skeletal System – Human Nutrition",
+      "url": "https://pressbooks.oer.hawaii.edu/humannutrition/chapter/the-skeletal-system",
+      "dominio": "pressbooks.oer.hawaii.edu",
+      "trecho": "Your bones are stronger than reinforced concrete. Bone tissue is a composite of fibrous strands of collagen (a type of protein) that resemble the steel rebar in concrete and a hardened mineralized matrix that contains large amounts of calcium, just like concrete. But this is where the similarities end. Bone outperforms reinforced concrete by several orders of magnitude in compression and tension strength tests. Why? The microarchitecture of bone is complex and built to withstand extreme forces. [...] of remodeling, bone tissue is degraded and built up at the same location. About 10 percent of bone tissue is remodeled each year in adults. Bones adapt their structure to the forces acting upon them, even in adulthood. This phenomenon is called Wolff’s law, which states that bones will develop a structure that is best able to resist the forces acting upon them. This is why exercising, especi",
+      "completo": "The Skeletal System Bone Structure and Function Your bones are stronger than reinforced concrete. Bone tissue is a composite of fibrous strands of collagen (a type of protein) that resemble the steel rebar in concrete and a hardened mineralized matrix that contains large amounts of calcium, just like concrete. But this is where the similarities end. Bone outperforms reinforced concrete by several orders of magnitude in compression and tension strength tests. Why? The microarchitecture of bone is complex and built to withstand extreme forces. Moreover, bone is a living tissue that is continuously breaking down and forming new bone to adapt to mechanical stresses. Why Is the Skeletal System Important? The human skeleton consists of 206 bones and other connective tissues called ligaments, tendons, and cartilage. Ligaments connect bones to other bones, tendons connect bones to muscles, and cartilage provides bones with more flexibility and acts as a cushion in the joints between bones. The skeleton’s many bones and connective tissues allow for multiple types of movement such as typing and running. The skeleton provides structural support and protection for all the other organ systems in the body. The skull, or cranium, is like a helmet and protects the eyes, ears, and brain. The ribs form a cage that surrounds and protects the lungs and heart. In addition to aiding in movement, protecting organs, and providing structural support, red and white blood cells and platelets are synthesized in bone marrow. Another vital function of bones is that they act as a storage depot for minerals such as calcium, phosphorous, and magnesium. Although bone tissue may look inactive at first glance, at the microscopic level you will find that bones are continuously breaking down and reforming. Bones also contain a complex network of canals, blood vessels, and nerves that allow for nutrient transport and communication with other organ systems. Figure 2.25 Human Skeletal Structure The human skeleton contains 206 bones. It is divided into two main parts, the axial and appendicular. Bone Anatomy and Structure To optimize bone health through nutrition, it is important to understand bone anatomy. The skeleton is composed of two main parts, the axial and the appendicular parts. The axial skeleton consists of the skull, vertebral column, and rib cage, and is composed of eighty bones. The appendicular skeleton consists of the shoulder girdle, pelvic girdle, and upper and lower extremities, and is composed of 126 bones. Bones are also categorized by size and shape. There are four types of bone: long bones, short bones, flat bones, and irregular bones. The longest bone in your body is the femur (thigh bone), which extends from your hip to your knee. It is a long bone and functions to support your weight as you stand, walk, or run. Your wrist is composed of eight irregular-shaped bones, which allow for the intricate movements of your hands. Your twelve ribs on each side of your body are curved flat bones that protect your heart and lungs. Thus, the bones’ different sizes and shapes allow for their different functions. Bones are composed of approximately 65 percent inorganic material known as mineralized matrix. This mineralized matrix consists of mostly crystallized hydroxyapatite. The bone’s hard crystal matrix of bone tissue gives it its rigid structure. The other 35 percent of bone is organic material, most of which is the fibrous protein collagen. The collagen fibers are networked throughout bone tissue and provide it with flexibility and strength. The bones’ inorganic and organic materials are structured into two different tissue types. There is spongy bone, also called trabecular or cancellous bone, and compact bone, also called cortical bone (Figure 2.26 “The Arrangement of Bone Tissues”). The two tissue types differ in their microarchitecture and porosity. Trabecular bone is 50 to 90 percent porous and appears as a lattice-like structure under the microsc"
+    },
+    {
+      "n": 2,
+      "titulo": "Bone Strength — Medilex: The Experts on Medical Experts",
+      "url": "https://medilexinc.com/a-spoonful-of-medicine-blog/bone-strength",
+      "dominio": "medilexinc.com",
+      "trecho": "Healthy human bone is extraordinarily strong. One cubic inch of bone can, in principle, bear a load of 19,000 lbs.— roughly the weight of five standard pickup trucks — making it about four times as strong as an equal weight of concrete. The humerus is actually stronger than most bones in the human body and is actually more flexible than the femur, which is regarded as the strongest bone in the body. Bone strength is greatest during the 20-29 age range and deteriorates gradually with age. [...] A Spoonful of Medicine michael lavinger Bone Strength michael lavinger A Spoonful of Medicine Bone Strength michael lavinger A Spoonful of Medicine [...] Bone strength medical expert witness specialties include endocrinology, pediatric endocrinology, orthopaedic surgery, rheumatology, and biomechanics. IF YOU NEED A Bone Strength Medical Expert, CALL MEDILEX AT (212) 234-1999.",
+      "completo": "A Spoonful of Medicine michael lavinger Bone Strength michael lavinger A Spoonful of Medicine Bone Strength michael lavinger A Spoonful of Medicine Healthy human bone is extraordinarily strong. One cubic inch of bone can, in principle, bear a load of 19,000 lbs.— roughly the weight of five standard pickup trucks — making it about four times as strong as an equal weight of concrete. The humerus is actually stronger than most bones in the human body and is actually more flexible than the femur, which is regarded as the strongest bone in the body. Bone strength is greatest during the 20-29 age range and deteriorates gradually with age. Bone strength medical expert witness specialties include endocrinology, pediatric endocrinology, orthopaedic surgery, rheumatology, and biomechanics. IF YOU NEED A Bone Strength Medical Expert, CALL MEDILEX AT (212) 234-1999."
+    },
+    {
+      "n": 3,
+      "titulo": "Fun Fact: Your bones are secretly stronger than concrete",
+      "url": "https://goodvibeswellness.com/fun-fact-your-bones-are-secretly-stronger-than-concrete",
+      "dominio": "goodvibeswellness.com",
+      "trecho": "Human bones are about five times stronger than concrete by weight. Although bones may feel fragile when we break one, they're actually marvels",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Seus ossos são superfortes!",
+    "gancho_tela": "Ossos mais fortes que concreto!",
+    "assunto_visual": "a human bone",
+    "gancho_imagem_prompt": "A close up of a healthy human bone next to a block of reinforced concrete on a wooden table.",
+    "cenas": [
+      {
+        "fala": "O tecido ósseo humano saudável é incrivelmente resistente.",
+        "tela": "Resistência incrível",
+        "imagem_prompt": "A strong healthy human bone being studied in a bright laboratory."
+      },
+      {
+        "fala": "Ele consegue ser mais forte do que o concreto armado.",
+        "tela": "Mais forte que concreto",
+        "imagem_prompt": "A human bone resting on top of a broken piece of reinforced concrete."
+      },
+      {
+        "fala": "Grama por grama, ele é cerca de quatro a cinco vezes mais forte.",
+        "tela": "Quatro a cinco vezes mais forte",
+        "imagem_prompt": "A human bone on a digital scale showing weight next to reinforced concrete."
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "Seus ossos são mais fortes que o concreto?",
+    "descricao": "Descubra como o tecido ósseo humano saudável é incrivelmente resistente e supera o concreto armado.",
+    "hashtags": [
+      "curiosidades",
+      "corpo",
+      "ciencia",
+      "fatos"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra como o tecido ósseo humano saudável é incrivelmente resistente e supera o concreto armado.\n\nFontes:\n• pressbooks.oer.hawaii.edu — https://pressbooks.oer.hawaii.edu/humannutrition/chapter/the-skeletal-system\n• medilexinc.com — https://medilexinc.com/a-spoonful-of-medicine-blog/bone-strength\n• goodvibeswellness.com — https://goodvibeswellness.com/fun-fact-your-bones-are-secretly-stronger-than-concrete\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#curiosidades #corpo #ciencia #fatos"
+  },
+  "duracao_estimada": 17,
+  "alertas": [
+    "duração estimada de 17 s, fora da faixa de 20 a 60 s",
+    "detalhe sem fonte: cerca de quatro a cinco vezes mais forte"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-22T09:49:21.212Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 125,
+  "mensagens": [
+    125
+  ]
+}
