@@ -2,9 +2,11 @@ name: Trilhas sonoras (busca semanal)
 
 # Busca músicas em domínio público (CC0) no Openverse e acrescenta à biblioteca assets/trilhas/.
 # A produção sorteia uma por vídeo. Roda toda segunda às 4h13 de Brasília, ou pelo botão "Run workflow".
+# PAUSADO desde 22/11/2026: o Openverse não tem música CC0 (só efeitos sonoros). O canal usa trilhas PRÓPRIAS,
+# compostas por ferramentas/compor.py (igual ao Jararaca). Para voltar a buscar toda semana, devolva:
+#   schedule:
+#     - cron: '13 7 * * 1'
 on:
-  schedule:
-    - cron: '13 7 * * 1'
   workflow_dispatch:
 
 permissions:

@@ -1,1 +1,52 @@
-[]
+[
+  {
+    "arquivo": "propria-curioso.mp3",
+    "id": "propria-curioso",
+    "titulo": "Sabia Não? — curioso",
+    "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+    "licenca": "propria",
+    "fonte": "composta por código, sem direito autoral de terceiros",
+    "descricao": "pizzicato na ponta dos pés + marimba (104 bpm)",
+    "adicionada_em": "2026-11-22T16:08:06.203Z"
+  },
+  {
+    "arquivo": "propria-alegre.mp3",
+    "id": "propria-alegre",
+    "titulo": "Sabia Não? — alegre",
+    "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+    "licenca": "propria",
+    "fonte": "composta por código, sem direito autoral de terceiros",
+    "descricao": "ukulele com palmas (116 bpm)",
+    "adicionada_em": "2026-11-22T16:08:06.208Z"
+  },
+  {
+    "arquivo": "propria-descoberta.mp3",
+    "id": "propria-descoberta",
+    "titulo": "Sabia Não? — descoberta",
+    "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+    "licenca": "propria",
+    "fonte": "composta por código, sem direito autoral de terceiros",
+    "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+    "adicionada_em": "2026-11-22T16:08:06.208Z"
+  },
+  {
+    "arquivo": "propria-espaco.mp3",
+    "id": "propria-espaco",
+    "titulo": "Sabia Não? — espaco",
+    "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+    "licenca": "propria",
+    "fonte": "composta por código, sem direito autoral de terceiros",
+    "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+    "adicionada_em": "2026-11-22T16:08:06.208Z"
+  },
+  {
+    "arquivo": "propria-saltitante.mp3",
+    "id": "propria-saltitante",
+    "titulo": "Sabia Não? — saltitante",
+    "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+    "licenca": "propria",
+    "fonte": "composta por código, sem direito autoral de terceiros",
+    "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
+    "adicionada_em": "2026-11-22T16:08:06.208Z"
+  }
+]
