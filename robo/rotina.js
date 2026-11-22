@@ -52,7 +52,15 @@ async function principal() {
     const pautas = fs.existsSync(c.ARQ.pautas)
       ? fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json')).map(a => c.lerJson(path.join(c.ARQ.pautas, a), null)).filter(Boolean)
       : [];
-    await c.telegram(resumo(pautas, c.lerConfig()));
+    let texto = resumo(pautas, c.lerConfig());
+    // confere todo dia se o token da Meta ainda vale (venceu em 22/11 sem ninguém perceber até a publicação falhar)
+    if (process.env.META_TOKEN) {
+      const meta = require('./meta');
+      const v = await meta.validadeToken();
+      const perto = v.valido && !v.nunca && Date.parse(v.vence_em) - Date.now() < 7 * 86400000;
+      if (!v.valido || perto || (v.valido && !v.nunca)) texto += '\n\n' + meta.textoValidade(v);
+    }
+    await c.telegram(texto);
   } catch (e) {
     await c.avisarErro('resumo diário', e);
     process.exit(1);

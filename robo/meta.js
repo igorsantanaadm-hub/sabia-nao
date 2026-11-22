@@ -113,6 +113,20 @@ function legendaDaPauta(pauta) {
   return (String(k.titulo || '').trim() + '\n\n' + String(k.descricao_final || k.descricao || '').trim()).slice(0, 2200);
 }
 
+// ------------------------------------------------------------------ validade do token
+// Token de Página certo "nunca expira". Se tiver data, foi tirado de um token curto (passo 2 do docs/meta.md pulado).
+// Devolve { valido, nunca, vence_em (ISO) , erro }
+async function validadeToken() {
+  try {
+    const r = await api('/debug_token', { input_token: token() });
+    const d = r.data || {};
+    if (d.is_valid === false) return { valido: false, erro: (d.error && d.error.message) || 'token inválido' };
+    const exp = Number(d.expires_at || 0), dexp = Number(d.data_access_expires_at || 0);
+    return { valido: true, nunca: exp === 0, vence_em: exp ? new Date(exp * 1000).toISOString() : null,
+      dados_vencem_em: dexp ? new Date(dexp * 1000).toISOString() : null };
+  } catch (e) { return { valido: false, erro: e.message }; }
+}
+
 // ------------------------------------------------------------------ teste de conexão
 async function teste() {
   const k = await contas();
@@ -122,7 +136,8 @@ async function teste() {
   const msg = ['✅ Meta conectada (nada foi publicado)',
     'Facebook: Página "' + k.nomePagina + '" (id ' + k.pagina + ')',
     'Instagram: @' + (conta.username || k.usuarioIg || '?') + ' (id ' + k.ig + ')' + (conta.followers_count != null ? ' · ' + conta.followers_count + ' seguidores' : ''),
-    q ? 'Cota do Instagram: ' + q.quota_usage + ' de ' + ((q.config || {}).quota_total || '?') + ' publicações nas últimas 24 h' : ''].filter(Boolean).join('\n');
+    q ? 'Cota do Instagram: ' + q.quota_usage + ' de ' + ((q.config || {}).quota_total || '?') + ' publicações nas últimas 24 h' : '',
+    textoValidade(await validadeToken())].filter(Boolean).join('\n');
   console.log(msg);
   await c.telegram(msg);
 }
@@ -131,4 +146,13 @@ if (require.main === module) {
   if (process.argv[2] !== 'teste') { console.error('uso: node robo/meta.js teste'); process.exit(1); }
   teste().catch(async e => { await c.avisarErro('teste da Meta', e); process.exit(1); });
 }
-module.exports = { publicarInstagram, publicarFacebook, jaNoInstagram, legendaDaPauta, mesmaLegenda, contas };
+// frase para o Telegram sobre a validade (pura, testável)
+function textoValidade(v) {
+  if (!v || !v.valido) return '⚠️ META_TOKEN inválido ou vencido' + (v && v.erro ? ' (' + String(v.erro).slice(0, 120) + ')' : '') + ': gere outro (docs/meta.md).';
+  if (v.nunca) return '🔑 Token: nunca expira ✅';
+  const dias = Math.round((Date.parse(v.vence_em) - Date.now()) / 86400000);
+  return '⚠️ Token VENCE em ' + new Date(v.vence_em).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo' }) + ' (~' + dias + ' dia(s)). ' +
+    'Ele foi tirado de um token curto: refaça a partir do passo "Estender token de acesso" (docs/meta.md) e confira que fique "Nunca".';
+}
+
+module.exports = { validadeToken, textoValidade, publicarInstagram, publicarFacebook, jaNoInstagram, legendaDaPauta, mesmaLegenda, contas };
