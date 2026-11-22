@@ -9,7 +9,7 @@
 //   POST /robo/fila/confirmar      ← o robô confirma até um update_id {ate}     (idem)
 //   POST /robo/agenda              ← o robô marca/desmarca {id, quando|null}    (idem)
 //   GET  /robo/agenda              ← consulta a agenda                          (idem)
-//   POST /robo/midia?nome=X.mp4    ← o robô guarda um vídeo (corpo = arquivo)   (idem; some sozinho em 15 dias)
+//   POST /robo/midia?nome=X.mp4    ← o robô guarda um vídeo (corpo = arquivo)   (idem; some sozinho em 70 dias)
 //   GET  /midia/X.mp4              → link PÚBLICO do vídeo (o Buffer busca daqui na hora de publicar)
 //   GET  /instalar?chave=…         → liga o webhook do Telegram apontando para cá
 //   GET  /desinstalar?chave=…      → desliga o webhook (o robô volta a buscar de 2 em 2 horas)
@@ -151,7 +151,8 @@ export class Central extends DurableObject {
     return json({ ok: false, erro: 'rota desconhecida' }, 404);
   }
 
-  // Vídeos guardados em pedaços de 1 MB (cada valor guardado aceita no máximo 2 MB) e apagados depois de 15 dias.
+  // Vídeos guardados em pedaços de 1 MB (cada valor guardado aceita no máximo 2 MB) e apagados depois de 70 dias
+  // (o agendamento vai até 60 dias à frente e o Buffer baixa o vídeo só na hora de publicar).
   async guardarMidia(nome, dados) {
     if (!/^[A-Za-z0-9._-]{1,80}$/.test(String(nome || ''))) return json({ ok: false, erro: 'nome inválido' }, 400);
     if (!dados || !dados.byteLength) return json({ ok: false, erro: 'arquivo vazio' }, 400);
@@ -161,9 +162,9 @@ export class Central extends DurableObject {
     const PEDACO = 1024 * 1024, partes = Math.ceil(dados.byteLength / PEDACO);
     for (let i = 0; i < partes; i++) await st.put('m:' + nome + ':' + i, dados.slice(i * PEDACO, (i + 1) * PEDACO));
     await st.put('mm:' + nome, { partes, tamanho: dados.byteLength, criado: Date.now() });
-    // faxina: apaga o que passou de 15 dias
+    // faxina: apaga o que passou de 70 dias
     const meta = await st.list({ prefix: 'mm:' });
-    for (const [k, m] of meta) if (Date.now() - m.criado > 15 * 86400000) await this.limparMidia(k.slice(3));
+    for (const [k, m] of meta) if (Date.now() - m.criado > 70 * 86400000) await this.limparMidia(k.slice(3));
     return json({ ok: true, nome, tamanho: dados.byteLength });
   }
   async limparMidia(nome) {

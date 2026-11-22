@@ -1,7 +1,7 @@
 // 📲 Buffer (API oficial nova, GraphQL, chave pessoal): agenda os vídeos nas redes que o robô não publica direto
 // (TikTok agora; YouTube quando o canal existir). Endpoint único: https://api.buffer.com · Authorization: Bearer <chave>.
 // O Buffer não recebe o arquivo: ele baixa o vídeo de um LINK PÚBLICO na hora de publicar. Esse link vem da
-// recepção da Cloudflare (rota /midia/), que guarda o vídeo por 15 dias.
+// recepção da Cloudflare (rota /midia/), que guarda o vídeo por 70 dias (dá para agendar até 60 dias à frente).
 //
 // Uso manual: node robo/buffer.js teste → lista organização e canais, mostra os campos que a API aceita e
 // confere o link público. NÃO publica nada.
@@ -42,6 +42,34 @@ async function linkPublico(arquivo, nome) {
     (r.status === 404 ? ' → rode de novo "Instalar a recepção (Cloudflare)" para atualizar o Worker' : ''));
   return w + '/midia/' + encodeURIComponent(nome);
 }
+
+// ------------------------------------------------------------------ criar e apagar posts (nomes confirmados no Teste do Buffer, 22/11)
+// Monta a entrada do createPost (pura, testável). quando = ISO (agendado) ou null (publica agora).
+function montarEntrada({ canalId, servico, texto, titulo, videoUrl, quando }) {
+  const entrada = { channelId: canalId, text: String(texto || ''), assets: [{ video: { url: videoUrl } }],
+    schedulingType: 'automatic', mode: quando ? 'customScheduled' : 'shareNow', needsApproval: false, tagIds: [] };
+  if (quando) entrada.dueAt = new Date(quando).toISOString();
+  // marcação "conteúdo gerado por IA" da própria rede (regra do canal: sempre avisar que o vídeo é feito com IA)
+  if (servico === 'tiktok') entrada.metadata = { tiktok: { isAiGenerated: true } };
+  if (servico === 'youtube') entrada.metadata = { youtube: { title: String(titulo || '').slice(0, 100), isAiGenerated: true, madeForKids: false } };
+  return entrada;
+}
+async function criarPost(dados) {
+  const d = await api('mutation ($input: CreatePostInput!) { createPost(input: $input) { __typename ' +
+    '... on PostActionSuccess { post { id dueAt status } } ... on InvalidInputError { message } ... on LimitReachedError { message } } }',
+  { input: montarEntrada(dados) });
+  const r = d.createPost || {};
+  if (r.__typename !== 'PostActionSuccess') throw new Error('o Buffer recusou o post (' + r.__typename + ')' + (r.message ? ': ' + r.message : '') +
+    (r.__typename === 'LimitReachedError' ? ' → a fila do plano grátis (10 por canal) está cheia' : ''));
+  return r.post;
+}
+async function apagarPost(id) {
+  const d = await api('mutation ($input: DeletePostInput!) { deletePost(input: $input) { __typename } }', { input: { id } });
+  return (d.deletePost || {}).__typename;
+}
+// redes que o robô agenda sozinho pelo Buffer: config.yml → buffer_auto: { tiktok: "nome da conta" } (vazio = não)
+const redesAutomaticas = cfg => Object.entries(cfg.buffer_auto || {}).filter(([, nome]) => String(nome || '').trim())
+  .map(([servico, nome]) => ({ servico, nome: String(nome).trim() }));
 
 // ------------------------------------------------------------------ contas e canais
 async function canais() {
@@ -98,4 +126,4 @@ if (require.main === module) {
   if (process.argv[2] !== 'teste') { console.error('uso: node robo/buffer.js teste'); process.exit(1); }
   teste().catch(async e => { await c.avisarErro('teste do Buffer', e); process.exit(1); });
 }
-module.exports = { api, canais, linkPublico, campos };
+module.exports = { api, canais, linkPublico, campos, montarEntrada, criarPost, apagarPost, redesAutomaticas };

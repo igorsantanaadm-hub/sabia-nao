@@ -563,4 +563,23 @@ t('Meta: aviso claro quando o token não é "nunca expira"', () => {
   assert.ok(meta.textoValidade({ valido: false, erro: 'Session has expired' }).includes('vencido'));
 });
 
+t('Buffer automático: post agendado com marcação de IA; só rede com conta configurada', () => {
+  const b = require('./buffer');
+  const e = b.montarEntrada({ canalId: 'c1', servico: 'tiktok', texto: 'oi', titulo: 'T', videoUrl: 'https://w/midia/x.mp4', quando: '2026-11-23T22:00:00.000Z' });
+  assert.strictEqual(e.mode, 'customScheduled');
+  assert.strictEqual(e.dueAt, '2026-11-23T22:00:00.000Z');
+  assert.deepStrictEqual(e.assets, [{ video: { url: 'https://w/midia/x.mp4' } }]);
+  assert.deepStrictEqual(e.metadata, { tiktok: { isAiGenerated: true } });
+  const agora = b.montarEntrada({ canalId: 'c1', servico: 'youtube', texto: 'oi', titulo: 'x'.repeat(150), videoUrl: 'u', quando: null });
+  assert.strictEqual(agora.mode, 'shareNow');
+  assert.strictEqual(agora.dueAt, undefined);
+  assert.strictEqual(agora.metadata.youtube.title.length, 100);
+  assert.ok(agora.metadata.youtube.isAiGenerated);
+  assert.deepStrictEqual(b.redesAutomaticas({ buffer_auto: { tiktok: '', youtube: ' canal ' } }), [{ servico: 'youtube', nome: 'canal' }]);
+  assert.deepStrictEqual(b.redesAutomaticas({}), []);
+  const p = Object.assign(pautaTeste(), { id: 'S261120-1' });
+  const txt = k.textoBuffer(p, null, ['tiktok']);
+  assert.ok(txt.includes('(TikTok)') && !txt.includes('YouTube'));
+});
+
 console.log('\n' + n + ' testes passaram.');
