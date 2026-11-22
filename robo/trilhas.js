@@ -14,8 +14,8 @@ const CATALOGO = path.join(PASTA, 'catalogo.json');
 const LICENCAS = ['cc0', 'pdm'];            // só domínio público: sem crédito, uso comercial liberado
 const MAXIMO = 25;                          // tamanho máximo da biblioteca (as mais antigas saem)
 const POR_RODADA = 3;                       // quantas faixas novas por rodada
-const BUSCAS = ['upbeat instrumental', 'playful', 'happy ukulele', 'curious pizzicato', 'quirky', 'fun background',
-  'cheerful acoustic', 'light electronic', 'whimsical', 'positive corporate'];
+const BUSCAS = ['upbeat', 'happy', 'playful', 'instrumental', 'ukulele', 'piano', 'acoustic guitar', 'fun', 'cheerful',
+  'background music', 'loop', 'children', 'quirky', 'corporate', 'electronic'];
 // palavras no título/etiquetas que indicam voz cantada ou clima errado para curiosidade leve
 const EVITAR = /\b(vocal|vocals|voice|lyrics|singing|song with|rap|scream|horror|scary|dark|sad|funeral|noise|ambient drone|field recording)\b/i;
 
@@ -24,6 +24,8 @@ const lerCatalogo = () => c.lerJson(CATALOGO, []) || [];
 // Por que um resultado não serve? (null = serve) — puro, testável
 function motivoRecusa(r, jaTem = new Set()) {
   if (!r || !r.id || !r.url) return 'sem arquivo';
+  // só MÚSICA: efeito sonoro (porta, whoosh, inseto…) nunca serve de trilha (erro da 1ª busca em 22/11)
+  if (String(r.category || '').toLowerCase() !== 'music') return 'não é música (' + (r.category || 'sem categoria') + ')';
   if (!LICENCAS.includes(String(r.license || '').toLowerCase())) return 'licença ' + r.license;
   if (r.mature) return 'conteúdo adulto';
   if (jaTem.has(r.id)) return 'já está na biblioteca';
@@ -47,9 +49,8 @@ function sortearTrilha(catalogo, ultimas = [], aleatorio = Math.random) {
 // últimas trilhas usadas, pelo registro dos vídeos
 const ultimasUsadas = () => c.lerJsonl(c.ARQ.videos).filter(v => v.trilha).map(v => v.trilha);
 
-async function buscar(termo, pagina, comCategoria = true) {
-  const params = { q: termo, license: LICENCAS.join(','), mature: 'false', page_size: '20', page: String(pagina) };
-  if (comCategoria) params.category = 'music';
+async function buscar(termo, pagina) {
+  const params = { q: termo, license: LICENCAS.join(','), category: 'music', mature: 'false', page_size: '20', page: String(pagina) };
   const url = 'https://api.openverse.org/v1/audio/?' + new URLSearchParams(params);
   const r = await c.buscar(url, { headers: { 'user-agent': 'robo-sabia-nao (trilhas de video)' } }, 60000);
   if (!r.ok) throw new Error('Openverse: HTTP ' + r.status + ' ' + (await r.text()).slice(0, 150));
@@ -89,8 +90,7 @@ async function principal() {
       if (novas.length >= POR_RODADA) break;
       let brutos = [];
       try {
-        brutos = await buscar(termo, 1);
-        if (!brutos.length) brutos = await buscar(termo, 1, false);   // sem a categoria "música", acha mais coisa
+        brutos = await buscar(termo, 1);   // sempre na categoria "música" (sem plano B: ele trazia efeitos sonoros)
       } catch (e) { c.log('busca "' + termo + '" falhou: ' + e.message); continue; }
       const motivos = {};
       for (const r of brutos) { const m = motivoRecusa(r, jaTem); if (m) motivos[m] = (motivos[m] || 0) + 1; }
