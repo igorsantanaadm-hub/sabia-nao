@@ -9,7 +9,7 @@ const v = require('./visual');
 const FPS = 30;
 const ZOOM = 0.07;          // 7% de aproximação ao longo da cena
 const FADE = 0.25;          // fade de entrada e saída, em segundos
-const VOLUME_TRILHA = 0.07; // trilha bem baixa, só de cama
+const VOLUME_TRILHA = 0.22; // volume da trilha nas pausas; enquanto a voz fala, ela abaixa sozinha (ducking)
 
 const ff = (args, rotulo) => {
   try { return execFileSync('ffmpeg', ['-y', '-v', 'error'].concat(args), { encoding: 'utf8', maxBuffer: 1e8 }); }
@@ -24,12 +24,12 @@ function listaConcat(arquivos, destino) {
   return destino;
 }
 
-// Trilha livre de direitos: o primeiro arquivo que o usuário colocar em assets/trilhas/
+// Trilha em domínio público, sorteada da biblioteca assets/trilhas/ (robo/trilhas.js), sem repetir as últimas.
+// Devolve { caminho, info } ou null (sem trilha, o vídeo sai só com a voz).
 function acharTrilha() {
-  const pasta = path.join(c.RAIZ, 'assets', 'trilhas');
-  if (!fs.existsSync(pasta)) return null;
-  const a = fs.readdirSync(pasta).filter(x => /\.(mp3|m4a|ogg|wav)$/i.test(x)).sort()[0];
-  return a ? path.join(pasta, a) : null;
+  const t = require('./trilhas');
+  const escolhida = t.sortearTrilha(t.lerCatalogo(), t.ultimasUsadas());
+  return escolhida ? { caminho: path.join(t.PASTA, escolhida.arquivo), info: escolhida } : null;
 }
 
 // ------------------------------------------------------------------ 1. cada segmento vira um clipe com zoom
@@ -47,7 +47,8 @@ function clipeDoSegmento(seg, destino) {
 
 // ------------------------------------------------------------------ 2. monta o vídeo completo
 // segmentos: [{ tela, duracao, zoomInicio, zoomFim }] (legendas) · audios: WAVs da narração, na ordem
-function montar(segmentos, audios, pasta, destino) {
+// trilha: { caminho } de acharTrilha() (opcional)
+function montar(segmentos, audios, pasta, destino, trilha) {
   const clipes = segmentos.map((s, i) => clipeDoSegmento(s, path.join(pasta, 'clipe' + String(i).padStart(2, '0') + '.mp4')));
   const semSom = path.join(pasta, 'sem-som.mp4');
   ff(['-f', 'concat', '-safe', '0', '-i', listaConcat(clipes, path.join(pasta, 'clipes.txt')), '-c', 'copy', semSom], 'juntar clipes');
@@ -57,14 +58,18 @@ function montar(segmentos, audios, pasta, destino) {
     '-c', 'copy', narracao], 'juntar narração');
 
   const total = sonda(semSom);
-  const trilha = acharTrilha();
   const args = ['-i', semSom, '-i', narracao];
-  let filtro = '[1:a]volume=1.0[voz];';
-  if (trilha) {
-    args.push('-stream_loop', '-1', '-i', trilha);
-    filtro += '[2:a]volume=' + VOLUME_TRILHA + ',afade=t=out:st=' + Math.max(0, total - 1.2).toFixed(2) + ':d=1.2[cama];' +
-      '[voz][cama]amix=inputs=2:duration=first:dropout_transition=0[mix];';
-  } else filtro += '[voz]anull[mix];';
+  let filtro = '';
+  if (trilha && trilha.caminho && fs.existsSync(trilha.caminho)) {
+    args.push('-stream_loop', '-1', '-i', trilha.caminho);
+    // a voz comanda o volume da música: quando ela fala, a trilha abaixa (sidechain); nas pausas, volta
+    filtro += '[1:a]asplit=2[voz][guia];' +
+      '[2:a]aformat=channel_layouts=stereo,volume=' + VOLUME_TRILHA + ',afade=t=in:d=0.3,afade=t=out:st=' + Math.max(0, total - 1.2).toFixed(2) + ':d=1.2[musica];' +
+      '[guia]aformat=channel_layouts=stereo[guia2];' +
+      '[musica][guia2]sidechaincompress=threshold=0.02:ratio=8:attack=20:release=350[cama];' +
+      '[voz]aformat=channel_layouts=stereo[voz2];' +
+      '[voz2][cama]amix=inputs=2:duration=first:dropout_transition=0[mix];';
+  } else filtro += '[1:a]anull[mix];';
   // volume parelho entre os vídeos (padrão de streaming) e fade no fim
   filtro += '[mix]loudnorm=I=-14:TP=-1.5:LRA=11,afade=t=out:st=' + Math.max(0, total - 0.4).toFixed(2) + ':d=0.4[audio];' +
     '[0:v]fade=t=in:st=0:d=' + FADE + ',fade=t=out:st=' + Math.max(0, total - FADE).toFixed(2) + ':d=' + FADE + '[video]';

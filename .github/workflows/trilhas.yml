@@ -1,0 +1,51 @@
+name: Trilhas sonoras (busca semanal)
+
+# Busca músicas em domínio público (CC0) no Openverse e acrescenta à biblioteca assets/trilhas/.
+# A produção sorteia uma por vídeo. Roda toda segunda às 4h13 de Brasília, ou pelo botão "Run workflow".
+on:
+  schedule:
+    - cron: '13 7 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sabia-dados
+  cancel-in-progress: false
+
+jobs:
+  trilhas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+      - run: npm test
+      - name: Instalar o FFmpeg (corta e converte as músicas)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Buscar trilhas novas
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node robo/trilhas.js
+      - name: Salvar a biblioteca
+        id: salvar
+        if: always()
+        run: |
+          git config user.name "robo-sabia-nao"
+          git config user.email "robo-sabia-nao@users.noreply.github.com"
+          git add -A assets/trilhas 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "trilhas: $(TZ=America/Sao_Paulo date +%d/%m)" && git pull --rebase --autostash && git push)
+      - name: Avisar no Telegram se não conseguiu salvar
+        if: failure() && steps.salvar.outcome == 'failure'
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node robo/aviso.js "salvar no repositório (trilhas)" "As trilhas foram baixadas, mas não consegui gravar no GitHub. Abra a aba Actions e veja o passo 'Salvar'."
