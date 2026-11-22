@@ -529,4 +529,28 @@ t('Buffer: pacote com horário, título e legenda; "Agendado no Buffer" tira o v
   assert.deepStrictEqual(fila.map(f => f.pauta.id), ['S261119-1']);
 });
 
+t('trilhas: só domínio público, sem voz cantada, duração certa; sorteio não repete as últimas', () => {
+  const tr = require('./trilhas');
+  const base = { url: 'https://x/a.mp3', duration: 60000, mature: false, title: 'Happy Ukulele', tags: [] };
+  const res = tr.filtrarResultados([
+    Object.assign({}, base, { id: 'a', license: 'cc0' }),
+    Object.assign({}, base, { id: 'b', license: 'by' }),                       // exige crédito: fora
+    Object.assign({}, base, { id: 'c', license: 'pdm', title: 'Song with vocals' }),   // voz cantada: fora
+    Object.assign({}, base, { id: 'd', license: 'cc0', duration: 10000 }),     // curta demais: fora
+    Object.assign({}, base, { id: 'e', license: 'cc0' }),                      // já está na biblioteca: fora
+  ], new Set(['e']));
+  assert.deepStrictEqual(res.map(r => r.id), ['a']);
+  const fs2 = require('fs');
+  const pasta = fs2.mkdtempSync(path.join(os.tmpdir(), 'trilhas-'));
+  const orig = tr.PASTA;
+  // sorteio usa a pasta real: confere só a regra de não repetir com um catálogo de arquivos que existem
+  const cat = fs2.readdirSync(orig).filter(a => a.endsWith('.mp3')).map(a => ({ arquivo: a }));
+  if (cat.length >= 2) {
+    const ultima = cat[0].arquivo;
+    for (let i = 0; i < 20; i++) assert.notStrictEqual(tr.sortearTrilha(cat, [ultima]).arquivo, ultima);
+  }
+  assert.strictEqual(tr.sortearTrilha([], []), null);
+  fs2.rmSync(pasta, { recursive: true, force: true });
+});
+
 console.log('\n' + n + ' testes passaram.');

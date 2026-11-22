@@ -105,8 +105,9 @@ async function produzir(pauta, pasta, opcoes = {}) {
 
   // 4. montagem
   c.log('4/4 montagem');
-  const mp4 = video.montar(segs, narr.audios.map(a => a.destino), pasta, path.join(pasta, pauta.id + '.mp4'));
-  return { mp4, segs, frases, prompts, imagens, voz: narr.motor, checagem: video.conferir(mp4, c.lerConfig()) };
+  const trilha = opcoes.semTrilha ? null : video.acharTrilha();
+  const mp4 = video.montar(segs, narr.audios.map(a => a.destino), pasta, path.join(pasta, pauta.id + '.mp4'), trilha);
+  return { mp4, segs, frases, prompts, imagens, voz: narr.motor, trilha: trilha && trilha.info, checagem: video.conferir(mp4, c.lerConfig()) };
 }
 
 // ------------------------------------------------------------------ fila de produção
@@ -156,7 +157,7 @@ async function principal() {
     const legenda = ['🎬 ' + pauta.id + ' · ' + pauta.categoria,
       '📌 ' + pauta.roteiro.titulo,
       '⏱️ ' + res.checagem.duracao.toFixed(1) + ' s · ' + res.checagem.tamanho_mb + ' MB · feito em ' + minutos + ' min',
-      '🎙️ Voz: ' + res.voz,
+      '🎙️ Voz: ' + res.voz + (res.trilha ? ' · 🎵 ' + res.trilha.titulo : ' · sem trilha'),
       res.checagem.problemas.length ? '⚠️ ' + res.checagem.problemas.join(' · ') : '✅ Checagem técnica: tudo certo',
       (pauta.alertas || []).length ? '⚠️ Da pauta: ' + pauta.alertas.join(' · ') : '',
       '', 'Para trocar uma imagem, responda esta mensagem: "cena 2: um micro-ondas antigo"'].filter(Boolean).join('\n');
@@ -167,7 +168,7 @@ async function principal() {
     pauta.video = {
       produzido_em: new Date().toISOString(), duracao: res.checagem.duracao, tamanho_mb: res.checagem.tamanho_mb,
       file_id: msg.video && msg.video.file_id, telegram_msg: msg.message_id, prompts: res.prompts,
-      minutos_producao: Number(minutos), voz: res.voz, problemas: res.checagem.problemas, versao: (pauta.video ? pauta.video.versao : 0) + 1,
+      minutos_producao: Number(minutos), voz: res.voz, trilha: res.trilha || null, problemas: res.checagem.problemas, versao: (pauta.video ? pauta.video.versao : 0) + 1,
     };
     (pauta.mensagens = pauta.mensagens || []).push(msg.message_id);
     (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'vídeo produzido' });
@@ -176,6 +177,7 @@ async function principal() {
       video_id: pauta.id, data: new Date().toISOString(), status: 'aguardando_aprovacao', categoria: pauta.categoria,
       duracao: res.checagem.duracao, gancho: pauta.roteiro.gancho_fala, titulo: pauta.roteiro.titulo,
       cenas: (pauta.roteiro.cenas || []).length, imagens: res.imagens.length, minutos_producao: Number(minutos),
+      trilha: res.trilha ? res.trilha.arquivo : null,
     });
     // conta ao workflow onde está o arquivo, para ele guardar como artefato
     if (process.env.GITHUB_ENV) fs.appendFileSync(process.env.GITHUB_ENV, 'VIDEO_ID=' + pauta.id + '\nVIDEO_MP4=' + res.mp4 + '\n');

@@ -12,3 +12,4 @@
 | Meta Graph API (Reels no Instagram e no Facebook) | grátis, app do Jararaca em modo de desenvolvimento | Instagram: até 50 publicações por 24 h por conta; robô usa ~1/dia | 20/11/2026 |
 | Cloudflare Workers + Durable Objects (recepção dos cliques e agenda) | grátis (mesma conta das imagens) | 100 mil chamadas/dia; robô usa algumas dezenas | 20/11/2026 |
 | Buffer (YouTube e TikTok, agendamento manual com o lote de sábado) | Free | 3 canais, 10 posts na fila por canal; sem cartão | 21/11/2026 |
+| Openverse (trilhas em domínio público) | grátis, sem chave | limite anônimo por dia/minuto; robô faz ~10 buscas por semana | 22/11/2026 |

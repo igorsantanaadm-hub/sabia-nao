@@ -1,17 +1,18 @@
-# Trilha de fundo (opcional)
+# Trilhas de fundo (automáticas)
 
-Coloque **um** arquivo `.mp3` nesta pasta e o robô usa como cama musical (volume bem baixo, 7%).
-Se a pasta estiver vazia, o vídeo sai só com a narração — funciona bem assim também.
+Desde 22/11/2026 o robô busca as músicas sozinho (decisão do Igor: sem aprovação música a música).
 
-## Onde achar trilha livre, de graça
-- **YouTube Audio Library** (studio.youtube.com → Biblioteca de áudio): filtre por "Sem atribuição necessária".
-- **Pixabay Music**, **Free Music Archive** (filtrando CC0) ou **Incompetech** (exige crédito).
+- **Fonte:** Openverse (api.openverse.org), acervo aberto do WordPress, API oficial e sem chave.
+- **Licença:** só **CC0** e **domínio público** (`pdm`): uso comercial liberado e **sem crédito**.
+  Nada que exija atribuição, "não comercial" ou "sem derivações".
+- **Quando:** workflow "Trilhas sonoras (busca semanal)", toda segunda às 4h13, 3 músicas novas por vez
+  (biblioteca de até 25; as mais antigas saem).
+- **Registro:** `catalogo.json` guarda, para cada arquivo, título, autor, licença, link da licença e a página de
+  origem. É a "licença anotada" que o CLAUDE.md pede.
+- **Uso:** a produção sorteia uma por vídeo, sem repetir as 3 últimas, e a música abaixa sozinha enquanto a voz
+  fala. A mensagem do vídeo no Telegram mostra qual trilha entrou (🎵).
 
-## Regras
-- Só música que permita uso comercial. Na dúvida, não use.
-- Anote aqui embaixo o nome do arquivo, de onde veio e a licença.
-- Prefira algo instrumental, calmo e sem mudanças bruscas (a voz é a protagonista).
-
-| Arquivo | Origem | Licença | Precisa dar crédito? |
-|---|---|---|---|
-| (vazio) | | | |
+**Se uma música der problema** (reclamação de direitos no YouTube, som tirado no Instagram, ou você não gostou):
+apague o `.mp3` dela nesta pasta pelo site do GitHub (lixeira 🗑) e a linha dela no `catalogo.json`.
+Também dá para colocar à mão um `.mp3` de outra fonte livre: acrescente a linha dele no `catalogo.json`
+(campos `arquivo`, `titulo`, `licenca`, `fonte`).
