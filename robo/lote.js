@@ -111,6 +111,11 @@ async function principal() {
     const agora = new Date();
     const pautas = fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json'))
       .map(a => c.lerJson(path.join(c.ARQ.pautas, a), null)).filter(Boolean);
+    // sem nenhuma rede no pacote manual (tudo vai sozinho pelo Buffer), o lote não tem o que entregar
+    if (Array.isArray(cfg.buffer_manual) && !cfg.buffer_manual.length) {
+      await c.telegram('📦 Lote da semana — ' + c.dataBR() + '\nNada a fazer: as redes do Buffer estão no automático (config.yml → buffer_auto).');
+      return;
+    }
     const fila = montarFila(pautas, cfg, agora);
 
     if (!fila.length) {

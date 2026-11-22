@@ -106,13 +106,14 @@ function acaoBuffer(pauta, agora) {
       rede, publica_em: quando, titulo: pauta.roteiro.titulo } })) };
 }
 // texto do pacote do Buffer (puro, testável)
-function textoBuffer(pauta, quandoIso) {
+function textoBuffer(pauta, quandoIso, redes = ['youtube', 'tiktok']) {
   const k = pauta.roteiro || {};
-  return ['📲 BUFFER — ' + pauta.id + ' (YouTube e TikTok)',
+  const nomes = redes.map(r => r === 'tiktok' ? 'TikTok' : r === 'youtube' ? 'YouTube' : r).join(' e ');
+  return ['📲 BUFFER — ' + pauta.id + ' (' + nomes + ')',
     quandoIso ? '📅 Agende para: ' + ag.diaHoraBR(quandoIso) + ' (mesmo horário do Instagram e do Facebook)' : '📅 Publique agora (o Instagram e o Facebook já estão saindo)',
-    '', '📝 TÍTULO DO YOUTUBE (copie):', k.titulo || '',
-    '', '📄 LEGENDA — YouTube e TikTok (copie):', k.descricao_final || k.descricao || '',
-    '', '⚙️ No Buffer: anexe o arquivo que vem logo abaixo, marque YouTube (Short, público) e TikTok, agende e toque em "✅ Agendado no Buffer".',
+    '', '📝 TÍTULO' + (redes.includes('youtube') ? ' DO YOUTUBE' : '') + ' (copie):', k.titulo || '',
+    '', '📄 LEGENDA — ' + nomes + ' (copie):', k.descricao_final || k.descricao || '',
+    '', '⚙️ No Buffer: anexe o arquivo que vem logo abaixo, marque ' + nomes + ', ligue a marcação de IA, agende e toque em "✅ Agendado no Buffer".',
   ].join('\n');
 }
 
@@ -337,12 +338,80 @@ async function publicarPauta(pauta, agendada) {
 // Pacote do Buffer: texto + MP4 original (documento, sem recompressão) + botão "✅ Agendado no Buffer".
 // Se já está no Buffer e o horário mudou, só avisa para ajustar lá.
 async function pacoteBuffer(pauta, quandoIso) {
+  const cfg = c.lerConfig();
+  const b = require('./buffer');
+  const auto = process.env.BUFFER_API_KEY ? b.redesAutomaticas(cfg) : [];
+  const manuais = (cfg.buffer_manual || []).filter(r => !auto.some(a => a.servico === r));
+  if (auto.length) {
+    try { await bufferAutomatico(pauta, quandoIso, auto); }
+    catch (e) {
+      // o automático falhou: não deixa o vídeo sem TikTok — manda o pacote manual dessas redes
+      await c.telegram('⚠️ ' + pauta.id + ': não consegui agendar sozinho no Buffer (' + e.message.slice(0, 200) + '). Segue o pacote para agendar à mão.');
+      auto.forEach(a => manuais.includes(a.servico) || manuais.push(a.servico));
+    }
+  }
+  if (manuais.length) await pacoteManual(pauta, quandoIso, manuais);
+}
+
+// Agenda sozinho pelo Buffer (API): guarda o vídeo na Cloudflare (link público) e cria um post por rede.
+// Horário mudou: apaga o post antigo no Buffer e cria outro. quandoIso = null → publica agora.
+async function bufferAutomatico(pauta, quandoIso, auto) {
+  const b = require('./buffer');
+  pauta.buffer_auto = pauta.buffer_auto || {};
+  const pendentes = [];
+  for (const a of auto) {
+    const atual = pauta.buffer_auto[a.servico];
+    if (atual && quandoIso && atual.quando === quandoIso) continue;              // já está agendado nesse horário
+    if (atual && atual.id) { try { await b.apagarPost(atual.id); } catch (e) { c.log('não apaguei o post antigo ' + atual.id + ': ' + e.message); } }
+    delete pauta.buffer_auto[a.servico];
+    pendentes.push(a);
+  }
+  if (!pendentes.length) return;
+  const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'buffer-'));
+  try {
+    const { buscarVideo } = require('./lote');
+    const arq = (await buscarVideo(pauta, path.join(pasta, pauta.id + '.mp4'))).arquivo;
+    const url = await b.linkPublico(arq, pauta.id + '-v' + ((pauta.video && pauta.video.versao) || 1) + '.mp4');
+    const lista = await b.canais();
+    const feitos = [];
+    for (const a of pendentes) {
+      const ch = lista.find(x => x.service === a.servico && x.name === a.nome);
+      if (!ch) throw new Error('não achei no Buffer a conta ' + a.servico + ' "' + a.nome + '" (confira buffer_auto no config.yml e o Teste do Buffer)');
+      const post = await b.criarPost({ canalId: ch.id, servico: a.servico, texto: require('./meta').legendaDaPauta(pauta),
+        titulo: pauta.roteiro.titulo, videoUrl: url, quando: quandoIso });
+      pauta.buffer_auto[a.servico] = { id: post.id, quando: quandoIso, conta: a.nome, criado_em: new Date().toISOString() };
+      (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: a.servico + ' agendado pelo Buffer' });
+      c.acrescentarJsonl(c.ARQ.videos, { video_id: pauta.id, data: new Date().toISOString(), status: quandoIso ? 'agendado' : 'publicando',
+        via: 'buffer_api', rede: a.servico, publica_em: quandoIso, titulo: pauta.roteiro.titulo });
+      feitos.push(a.servico);
+    }
+    salvarPauta(pauta);
+    const redes = feitos.map(r => r === 'tiktok' ? 'TikTok' : r === 'youtube' ? 'YouTube' : r).join(' e ');
+    await c.telegram('📲 ' + pauta.id + ': ' + redes + (quandoIso ? ' agendado pelo Buffer para ' + ag.diaHoraBR(quandoIso) : ' publicando agora pelo Buffer') +
+      ', com a marcação de conteúdo feito com IA.');
+  } finally { fs.rmSync(pasta, { recursive: true, force: true }); }
+}
+
+// Cancelou o agendamento: apaga os posts automáticos no Buffer
+async function cancelarBufferAuto(pauta) {
+  const b = require('./buffer');
+  const redes = Object.keys(pauta.buffer_auto || {});
+  for (const r of redes) {
+    try { await b.apagarPost(pauta.buffer_auto[r].id); delete pauta.buffer_auto[r]; }
+    catch (e) { await c.telegram('⚠️ Não consegui cancelar o ' + r + ' de ' + pauta.id + ' no Buffer (' + e.message.slice(0, 120) + '). Apague à mão no Buffer.'); }
+  }
+  if (redes.length) { salvarPauta(pauta); await c.telegram('✖️ ' + pauta.id + ': cancelado também no Buffer (' + redes.join(', ') + ').'); }
+}
+
+// Pacote manual: texto + MP4 original (documento, sem recompressão) + botão "✅ Agendado no Buffer".
+// Se já está no Buffer e o horário mudou, só avisa para ajustar lá.
+async function pacoteManual(pauta, quandoIso, redes) {
   if (pauta.buffer) {
     if (quandoIso && quandoIso !== pauta.buffer.publica_em)
-      await c.telegram('📲 ' + pauta.id + ' já está no Buffer para ' + ag.diaHoraBR(pauta.buffer.publica_em) + '. Mude lá para ' + ag.diaHoraBR(quandoIso) + ', para as 4 redes saírem juntas.');
+      await c.telegram('📲 ' + pauta.id + ' já está no Buffer para ' + ag.diaHoraBR(pauta.buffer.publica_em) + '. Mude lá para ' + ag.diaHoraBR(quandoIso) + ', para as redes saírem juntas.');
     return;
   }
-  await c.telegram(textoBuffer(pauta, quandoIso));
+  await c.telegram(textoBuffer(pauta, quandoIso, redes));
   const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'buffer-'));
   try {
     const { buscarVideo } = require('./lote');
@@ -425,6 +494,7 @@ async function principal() {
         if (res.salvar) salvarPauta(pauta);
         for (const reg of res.registros || []) c.acrescentarJsonl(c.ARQ[reg.arquivo], reg.dados);
         if ('agenda' in res) await avisarAgenda(cb.id, res.agenda);
+        if ('agenda' in res && res.agenda === null && pauta && pauta.buffer_auto) await cancelarBufferAuto(pauta);
         const alvo = q.message && q.message.message_id;
         const livre = ag.proximoLivre(cfg, ocupados(todas, cb.id));
         const teclado = tipo => tipo === 'principal' ? BOTOES(cb.id) : tipo === 'submenu' ? SUBMENU(cb.id) : tipo === 'pronta' ? PRONTA(cb.id)
