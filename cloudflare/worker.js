@@ -9,6 +9,8 @@
 //   POST /robo/fila/confirmar      ← o robô confirma até um update_id {ate}     (idem)
 //   POST /robo/agenda              ← o robô marca/desmarca {id, quando|null}    (idem)
 //   GET  /robo/agenda              ← consulta a agenda                          (idem)
+//   POST /robo/midia?nome=X.mp4    ← o robô guarda um vídeo (corpo = arquivo)   (idem; some sozinho em 15 dias)
+//   GET  /midia/X.mp4              → link PÚBLICO do vídeo (o Buffer busca daqui na hora de publicar)
 //   GET  /instalar?chave=…         → liga o webhook do Telegram apontando para cá
 //   GET  /desinstalar?chave=…      → desliga o webhook (o robô volta a buscar de 2 em 2 horas)
 //
@@ -73,8 +75,17 @@ export default {
     }
 
     // ---- o robô (GitHub Actions) conversando com a fila e a agenda
+    // ---- link público de um vídeo guardado (o Buffer e as redes baixam daqui)
+    if (url.pathname.startsWith('/midia/') && (req.method === 'GET' || req.method === 'HEAD')) {
+      const r = await central.fetch('https://central/midia/ler?nome=' + encodeURIComponent(url.pathname.slice(7)));
+      return req.method === 'HEAD' ? new Response(null, { status: r.status, headers: r.headers }) : r;
+    }
+
     if (url.pathname.startsWith('/robo/')) {
       if (!String(env.ROBO_SECRET || '').trim() || !igual(req.headers.get('authorization'), 'Bearer ' + String(env.ROBO_SECRET).trim())) return json({ ok: false, erro: 'sem autorização' }, 401);
+      // vídeo: o corpo é binário (não pode virar texto)
+      if (url.pathname === '/robo/midia' && req.method === 'POST')
+        return central.fetch('https://central/midia/guardar' + url.search, { method: 'POST', body: await req.arrayBuffer() });
       return central.fetch('https://central' + url.pathname.slice(5), { method: req.method, body: req.method === 'POST' ? await req.text() : undefined });
     }
 
@@ -103,8 +114,11 @@ export default {
 export class Central extends DurableObject {
   async fetch(req) {
     const caminho = new URL(req.url).pathname;
-    const corpo = req.method === 'POST' ? await req.json().catch(() => ({})) : {};
     const st = this.ctx.storage;
+    // ---- vídeos (antes de ler o corpo como JSON: aqui ele é binário)
+    if (caminho === '/midia/guardar') return this.guardarMidia(new URL(req.url).searchParams.get('nome'), await req.arrayBuffer());
+    if (caminho === '/midia/ler') return this.lerMidia(new URL(req.url).searchParams.get('nome'));
+    const corpo = req.method === 'POST' ? await req.json().catch(() => ({})) : {};
 
     if (caminho === '/guardar') {
       // chave com zeros à esquerda: a listagem sai na ordem dos cliques
@@ -135,6 +149,39 @@ export class Central extends DurableObject {
       return json({ ok: true, agenda, despertador: await st.getAlarm() });
     }
     return json({ ok: false, erro: 'rota desconhecida' }, 404);
+  }
+
+  // Vídeos guardados em pedaços de 1 MB (cada valor guardado aceita no máximo 2 MB) e apagados depois de 15 dias.
+  async guardarMidia(nome, dados) {
+    if (!/^[A-Za-z0-9._-]{1,80}$/.test(String(nome || ''))) return json({ ok: false, erro: 'nome inválido' }, 400);
+    if (!dados || !dados.byteLength) return json({ ok: false, erro: 'arquivo vazio' }, 400);
+    if (dados.byteLength > 60 * 1024 * 1024) return json({ ok: false, erro: 'arquivo maior que 60 MB' }, 400);
+    const st = this.ctx.storage;
+    await this.limparMidia(nome);
+    const PEDACO = 1024 * 1024, partes = Math.ceil(dados.byteLength / PEDACO);
+    for (let i = 0; i < partes; i++) await st.put('m:' + nome + ':' + i, dados.slice(i * PEDACO, (i + 1) * PEDACO));
+    await st.put('mm:' + nome, { partes, tamanho: dados.byteLength, criado: Date.now() });
+    // faxina: apaga o que passou de 15 dias
+    const meta = await st.list({ prefix: 'mm:' });
+    for (const [k, m] of meta) if (Date.now() - m.criado > 15 * 86400000) await this.limparMidia(k.slice(3));
+    return json({ ok: true, nome, tamanho: dados.byteLength });
+  }
+  async limparMidia(nome) {
+    const st = this.ctx.storage;
+    const m = await st.get('mm:' + nome);
+    if (!m) return;
+    for (let i = 0; i < m.partes; i++) await st.delete('m:' + nome + ':' + i);
+    await st.delete('mm:' + nome);
+  }
+  async lerMidia(nome) {
+    const st = this.ctx.storage;
+    const m = /^[A-Za-z0-9._-]{1,80}$/.test(String(nome || '')) ? await st.get('mm:' + nome) : null;
+    if (!m) return texto('não encontrado', 404);
+    const saida = new Uint8Array(m.tamanho);
+    let pos = 0;
+    for (let i = 0; i < m.partes; i++) { const p = new Uint8Array(await st.get('m:' + nome + ':' + i)); saida.set(p, pos); pos += p.byteLength; }
+    const tipo = /\.mp4$/i.test(nome) ? 'video/mp4' : /\.jpe?g$/i.test(nome) ? 'image/jpeg' : /\.png$/i.test(nome) ? 'image/png' : 'application/octet-stream';
+    return new Response(saida, { headers: { 'content-type': tipo, 'content-length': String(m.tamanho), 'cache-control': 'public, max-age=3600' } });
   }
 
   // acorda no horário mais cedo da agenda
