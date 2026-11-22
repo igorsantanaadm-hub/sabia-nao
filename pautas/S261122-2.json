@@ -1,7 +1,7 @@
 {
   "id": "S261122-2",
   "criada_em": "2026-11-22T09:49:21.212Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A força dos ossos humanos",
   "categoria": "corpo humano",
   "nota": 8.3,
@@ -119,12 +119,36 @@
     {
       "ts": "2026-11-22T10:04:03.979Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-22T10:07:49.524Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 125,
   "mensagens": [
-    125
+    125,
+    130
   ],
   "aprovada_em": "2026-11-22T10:04:03.979Z",
-  "producao_pedida": "2026-11-22T10:04:03.979Z"
+  "producao_pedida": "2026-11-22T10:04:03.979Z",
+  "video": {
+    "produzido_em": "2026-11-22T10:07:49.524Z",
+    "duracao": 18,
+    "tamanho_mb": 3.9,
+    "file_id": "BAACAgEAAxkDAAOCawK-9WJmkmOrxikgchtuhk77vVAAApEHAAJPQRlE-0zS_1Tgv0A9BA",
+    "telegram_msg": 130,
+    "prompts": [
+      "A close up of a healthy human bone next to a block of reinforced concrete on a wooden table.",
+      "A strong healthy human bone being studied in a bright laboratory.",
+      "A human bone resting on top of a broken piece of reinforced concrete.",
+      "A human bone on a digital scale showing weight next to reinforced concrete."
+    ],
+    "minutos_producao": 1.1,
+    "voz": "Gemini (Kore)",
+    "problemas": [
+      "curto demais: 18.0 s"
+    ],
+    "versao": 1
+  }
 }
