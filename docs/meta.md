@@ -26,6 +26,10 @@ O YouTube continua igual: lote de sábado, agendado à mão no Studio.
    `me/accounts?fields=name,access_token,instagram_business_account` e clique em **Enviar**.
 7. Na resposta, ache o bloco com `"name": "Sabia Não?"` e copie o valor de **`access_token`** dele
    (é o token de Página: começa com `EAA` e não vence).
+7b. **Confira antes de gravar:** cole o token em <https://developers.facebook.com/tools/debug/accesstoken>.
+   O campo **"Expira"** tem de dizer **"Nunca"**. Se mostrar data, ele saiu de um token curto: refaça a partir do
+   passo 5 e, no passo 6, cole o token **estendido** antes de rodar `me/accounts`. (Em 22/11 um token com data
+   venceu em poucas horas e a publicação agendada falhou.)
 8. No GitHub: repositório **sabia-nao** → **Settings** → **Secrets and variables** → **Actions** →
    **New repository secret**. Nome: `META_TOKEN`. Valor: o token do passo 7. **Add secret**.
 9. Aba **Actions** → **Teste da Meta (Instagram e Facebook)** → **Run workflow**. Chega no Telegram

@@ -556,4 +556,11 @@ t('trilhas: só domínio público, sem voz cantada, duração certa; sorteio nã
   fs2.rmSync(pasta, { recursive: true, force: true });
 });
 
+t('Meta: aviso claro quando o token não é "nunca expira"', () => {
+  const meta = require('./meta');
+  assert.ok(meta.textoValidade({ valido: true, nunca: true }).includes('nunca expira'));
+  assert.ok(meta.textoValidade({ valido: true, nunca: false, vence_em: new Date(Date.now() + 3600000).toISOString() }).includes('VENCE'));
+  assert.ok(meta.textoValidade({ valido: false, erro: 'Session has expired' }).includes('vencido'));
+});
+
 console.log('\n' + n + ' testes passaram.');
