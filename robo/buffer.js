@@ -59,11 +59,14 @@ async function canais() {
 // campos de um tipo do GraphQL (para confirmar os nomes exatos sem chutar)
 async function campos(tipo) {
   try {
-    const d = await api('query ($n: String!) { __type(name: $n) { name kind inputFields { name type { name kind ofType { name kind } } } ' +
-      'fields { name type { name kind ofType { name kind } } } possibleTypes { name } enumValues { name } } }', { n: tipo });
+    const T = 'type { name kind ofType { name kind ofType { name kind ofType { name kind } } } }';
+    const d = await api('query ($n: String!) { __type(name: $n) { name kind inputFields { name ' + T + ' } ' +
+      'fields { name ' + T + ' } possibleTypes { name } enumValues { name } } }', { n: tipo });
     const t = d.__type;
     if (!t) return tipo + ': (não existe)';
-    const lista = (t.inputFields || t.fields || []).map(f => f.name + ':' + (f.type.name || (f.type.ofType && f.type.ofType.name) || f.type.kind));
+    // desembrulha NON_NULL/LIST até achar o nome do tipo (ex.: [AssetInput!]!)
+    const nome = ty => { let x = ty, marcas = ''; while (x && !x.name) { marcas += x.kind === 'LIST' ? '[]' : '!'; x = x.ofType; } return (x ? x.name : '?') + marcas; };
+    const lista = (t.inputFields || t.fields || []).map(f => f.name + ':' + nome(f.type));
     const extra = (t.possibleTypes || []).map(x => x.name).concat((t.enumValues || []).map(x => x.name));
     return tipo + ' → ' + (lista.join(', ') || '') + (extra.length ? ' | ' + extra.join(', ') : '');
   } catch (e) { return tipo + ': ' + e.message.slice(0, 120); }
@@ -76,8 +79,8 @@ async function teste() {
   linhas.push('Canais conectados: ' + (lista.length ? '' : 'nenhum'));
   for (const ch of lista) linhas.push('• ' + ch.service + ' — ' + ch.name + ' (id ' + ch.id + ')');
   // nomes exatos dos campos (vão para o log do Actions; servem para ligar o agendamento automático sem chutar)
-  for (const tipo of ['CreatePostInput', 'TiktokPostMetadataInput', 'TiktokPostMetadata', 'PostActionPayload', 'AssetsInput',
-    'VideoAssetInput', 'ShareMode', 'SchedulingType', 'PostInputMetaData', 'YoutubePostMetadataInput', 'DeletePostInput'])
+  for (const tipo of ['CreatePostInput', 'TikTokPostMetadataInput', 'PostActionSuccess', 'InvalidInputError', 'LimitReachedError',
+    'Post', 'AssetInput', 'AssetsInput', 'VideoAssetInput', 'VideoMetadataInput', 'YoutubePostMetadataInput', 'Mutation'])
     c.log('esquema: ' + await campos(tipo));
   // link público: guarda um vídeo pequeno de teste e confere que dá para baixar sem senha
   try {
