@@ -1,7 +1,7 @@
 {
   "id": "S261123-2",
   "criada_em": "2026-11-23T10:14:44.285Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "O som dos vulcões",
   "categoria": "ciência do cotidiano",
   "nota": 8.3,
@@ -143,12 +143,44 @@
     {
       "ts": "2026-11-23T10:37:21.836Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-23T10:43:13.457Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 149,
   "mensagens": [
-    149
+    149,
+    154
   ],
   "aprovada_em": "2026-11-23T10:37:21.836Z",
-  "producao_pedida": "2026-11-23T10:37:21.836Z"
+  "producao_pedida": "2026-11-23T10:37:21.836Z",
+  "video": {
+    "produzido_em": "2026-11-23T10:43:13.457Z",
+    "duracao": 22.333333,
+    "tamanho_mb": 4.6,
+    "file_id": "BAACAgEAAxkDAAOaawQYwH11kx82UMlNmhbevot_RogAApkJAAIHKSBEouTXnGEJp8M9BA",
+    "telegram_msg": 154,
+    "prompts": [
+      "A huge volcano erupting violently with smoke and ash, viewed closely, bright and clear",
+      "An erupting volcano with invisible sound waves radiating into the air around it",
+      "A close up of a stylized human ear next to a glowing sound wave graphic",
+      "A globe of the Earth with sound waves traveling across continents from a volcano point"
+    ],
+    "minutos_producao": 1.1,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-saltitante.mp3",
+      "id": "propria-saltitante",
+      "titulo": "Sabia Não? — saltitante",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
