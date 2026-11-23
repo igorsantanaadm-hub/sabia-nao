@@ -1,0 +1,19 @@
+{
+  "id": "PILOTO-1",
+  "titulo": "Nós existimos há só 6 segundos",
+  "blocos": [
+    { "cena": "gancho",    "texto": "Nós existimos há só seis segundos." },
+    { "cena": "terra",     "texto": "Imagine toda a história da Terra, mais de quatro bilhões e meio de anos, espremida em um único dia." },
+    { "cena": "relogio",   "texto": "À meia-noite, o planeta nasce. As horas passam, passam... e os dinossauros só desaparecem às onze e trinta e nove da noite." },
+    { "cena": "minuto",    "texto": "E a nossa espécie? Chega às onze e cinquenta e nove e cinquenta e quatro. Os últimos seis segundos do dia." },
+    { "cena": "segundo",   "texto": "E toda a história escrita, desde as primeiras letras, cabe em um décimo de segundo." },
+    { "cena": "fim",       "texto": "Seis segundos. E a gente ainda se acha dono do relógio. Sabia não?" }
+  ],
+  "fontes": [
+    "USGS (Serviço Geológico dos EUA), idade da Terra: 4,54 bilhões de anos - https://pubs.usgs.gov/gip/geotime/age.html",
+    "Smithsonian, Programa Origens Humanas: fósseis mais antigos de Homo sapiens, cerca de 300 mil anos (Jebel Irhoud, Marrocos) - https://www.smithsonianmag.com/science-nature/essential-timeline-understanding-evolution-homo-sapiens-180976807/",
+    "Museu de História Natural de Londres: extinção dos dinossauros há 66 milhões de anos - https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html",
+    "Museu Britânico: tábua cuneiforme de cerca de 3100 a.C., entre as escritas mais antigas - https://artsandculture.google.com/asset/the-first-writing-counting-beer-for-the-workers/fgF9ioy89DC2Uw"
+  ],
+  "contas": "Dia de 86.400 s = 4,54 bilhões de anos. Dinossauros: 66 mi / 4,54 bi x 86.400 = 1.256 s antes da meia-noite = 23:39. Humanos: 300 mil -> 5,7 s = 23:59:54. Escrita: ~5.100 anos -> 0,097 s."
+}
