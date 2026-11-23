@@ -53,9 +53,9 @@ fila_alvo: 9                      # 7 para o lote semanal + 2 de segurança
 # buffer_auto: rede → NOME da conta como aparece no "Teste do Buffer". O robô agenda sozinho, no mesmo horário
 # do 🕗 Agendar, e SÓ nessa conta (proteção contra postar na conta errada). Vazio = não agenda sozinho.
 buffer_auto:
-  tiktok: ""
+  tiktok: "canal.sabia.nao"       # confirmado no Teste do Buffer em 23/11 (a conta pessoal foi desconectada)
 # buffer_manual: redes que ainda vão no pacote manual (você sobe no Buffer e toca em "✅ Agendado no Buffer").
-buffer_manual: [tiktok]           # quando o YouTube existir e estiver no Buffer: [youtube] ou passe para buffer_auto
+buffer_manual: []                 # quando o YouTube existir e estiver no Buffer: passe para buffer_auto (ou [youtube] para manual)
 
 # ---------------------------------------------------------------- travas
 # Palavras que geram ALERTA no roteiro (promessa exagerada, saúde, apostas)
