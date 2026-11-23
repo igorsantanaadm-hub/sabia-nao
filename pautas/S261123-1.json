@@ -1,0 +1,157 @@
+{
+  "id": "S261123-1",
+  "criada_em": "2026-11-23T10:14:44.285Z",
+  "status": "aguardando",
+  "tema": "O maior organismo vivo da Terra",
+  "categoria": "animais",
+  "nota": 9,
+  "ideia": {
+    "tema": "O maior organismo vivo da Terra",
+    "categoria": "animais",
+    "fato": "O maior organismo vivo do mundo não é uma baleia ou uma sequoia gigante, mas sim um fungo subterrâneo da espécie Armillaria ostoyae no estado de Oregon, nos EUA, que cobre mais de 9 quilômetros quadrados.",
+    "por_que_surpreende": "Muitas pessoas pensam que o maior ser vivo é um animal imenso, quando na verdade é um fungo gigante escondido embaixo da terra.",
+    "busca": "Armillaria ostoyae largest living organism Oregon",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O maior organismo vivo do mundo é um fungo subterrâneo da espécie Armillaria ostoyae no estado de Oregon, nos EUA.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "O organismo cobre mais de 9 quilômetros quadrados.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O maior organismo vivo do mundo é um fungo subterrâneo da espécie Armillaria ostoyae no estado de Oregon, nos EUA, que cobre 2.385 acres (cerca de 3,7 a 4 milhas quadradas, o que equivale a mais de 9 quilômetros quadrados).",
+    "ressalvas": "O fato menciona a baleia e a sequoia para contraste, mas as fontes fornecidas focam apenas em comparar com a baleia azul.",
+    "veredito": "PASSA",
+    "motivo": "O fato central e a área estão amplamente confirmados pelas fontes apresentadas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Largest Living Organism Is the Armillaria Ostoyae Fungus - Business Insider",
+      "url": "https://www.businessinsider.com/largest-living-organism-is-the-armillaria-ostoyae-fungus-2016-10",
+      "dominio": "businessinsider.com",
+      "trecho": "The world's largest living thing is even bigger than a blue whale (the largest animal living now). Meet Armillaria ostoyae, or, as it's nicknamed, the Humongous Fungus. It's an organism that covers 2,385 acres (almost 4 square miles) of the Malheur National Forest in Oregon. [...] But it's a lot more harmful than the nickname might suggest: The Amarillia grows by feeding off of tree roots, leaching off of them and actually killing them, causing them to decay. So, in a forest, it has a good shot of growing to a massive size (at the cost of a few thousand acres of trees). [...] The fungus has a huge network of roots, called mycellia, that permeate below the ground of the forest. What shows up above ground are the mushrooms that get produced about once a year, according to the USDA. They usually pop up around the base of infected or newly-killed trees. Here's a map showing just how big the ",
+      "completo": "The world's largest living thing is even bigger than a blue whale (the largest animal living now). Meet Armillaria ostoyae, or, as it's nicknamed, the Humongous Fungus. It's an organism that covers 2,385 acres (almost 4 square miles) of the Malheur National Forest in Oregon. But it's a lot more harmful than the nickname might suggest: The Amarillia grows by feeding off of tree roots, leaching off of them and actually killing them, causing them to decay. So, in a forest, it has a good shot of growing to a massive size (at the cost of a few thousand acres of trees). The fungus has a huge network of roots, called mycellia, that permeate below the ground of the forest. What shows up above ground are the mushrooms that get produced about once a year, according to the USDA. They usually pop up around the base of infected or newly-killed trees. Here's a map showing just how big the Humongous Fungus, highlighted in red, is compared to other, less humongous Armillaria (in yellow)."
+    },
+    {
+      "n": 2,
+      "titulo": "Largest Living Organism the Armillaria Ostoyae Fungus - Business Insider",
+      "url": "https://www.businessinsider.com/largest-living-organism-the-armillaria-ostoyae-fungus-2017-5?IR=T",
+      "dominio": "businessinsider.com",
+      "trecho": "The world's largest living thing is even bigger than a blue whale (which happens to be the largest animal living now). Meet Armillaria ostoyae, or, as it's nicknamed, the Humongous Fungus. It's an organism that covers 2,385 acres (almost 4 square miles) of the Malheur National Forest in Oregon. [...] But it's a lot more harmful than the nickname might suggest: The Amarillia grows by feeding off of tree roots, leaching off of them and actually killing them, causing them to decay. So, in a forest, it has a good shot of growing to a massive size (at the cost of a few thousand acres of trees). [...] The fungus has a huge network of roots, called mycellia, that permeate below the ground of the forest. What shows up above ground are the mushrooms that get produced about once a year, according to the USDA. They usually pop up around the base of infected or newly-killed trees. Here's a map showi",
+      "completo": "The world's largest living thing is even bigger than a blue whale (which happens to be the largest animal living now). Meet Armillaria ostoyae, or, as it's nicknamed, the Humongous Fungus. It's an organism that covers 2,385 acres (almost 4 square miles) of the Malheur National Forest in Oregon. But it's a lot more harmful than the nickname might suggest: The Amarillia grows by feeding off of tree roots, leaching off of them and actually killing them, causing them to decay. So, in a forest, it has a good shot of growing to a massive size (at the cost of a few thousand acres of trees). The fungus has a huge network of roots, called mycellia, that permeate below the ground of the forest. What shows up above ground are the mushrooms that get produced about once a year, according to the USDA. They usually pop up around the base of infected or newly-killed trees. Here's a map showing just how big the Humongous Fungus, highlighted in red, is compared to other, less humongous Armillaria (in yellow)."
+    },
+    {
+      "n": 3,
+      "titulo": "Largest Living Organism the Armillaria Ostoyae Fungus - Business Insider",
+      "url": "https://www.businessinsider.com/largest-living-organism-the-armillaria-ostoyae-fungus-2017-5",
+      "dominio": "businessinsider.com",
+      "trecho": "The world's largest living thing is even bigger than a blue whale (which happens to be the largest animal living now). Meet Armillaria ostoyae, or, as it's nicknamed, the Humongous Fungus. It's an organism that covers 2,385 acres (almost 4 square miles) of the Malheur National Forest in Oregon. [...] But it's a lot more harmful than the nickname might suggest: The Amarillia grows by feeding off of tree roots, leaching off of them and actually killing them, causing them to decay. So, in a forest, it has a good shot of growing to a massive size (at the cost of a few thousand acres of trees). [...] The fungus has a huge network of roots, called mycellia, that permeate below the ground of the forest. What shows up above ground are the mushrooms that get produced about once a year, according to the USDA. They usually pop up around the base of infected or newly-killed trees. Here's a map showi",
+      "completo": "The world's largest living thing is even bigger than a blue whale (which happens to be the largest animal living now). Meet Armillaria ostoyae, or, as it's nicknamed, the Humongous Fungus. It's an organism that covers 2,385 acres (almost 4 square miles) of the Malheur National Forest in Oregon. But it's a lot more harmful than the nickname might suggest: The Amarillia grows by feeding off of tree roots, leaching off of them and actually killing them, causing them to decay. So, in a forest, it has a good shot of growing to a massive size (at the cost of a few thousand acres of trees). The fungus has a huge network of roots, called mycellia, that permeate below the ground of the forest. What shows up above ground are the mushrooms that get produced about once a year, according to the USDA. They usually pop up around the base of infected or newly-killed trees. Here's a map showing just how big the Humongous Fungus, highlighted in red, is compared to other, less humongous Armillaria (in yellow)."
+    },
+    {
+      "n": 4,
+      "titulo": "Oregon Humongous Fungus Sets Record As Largest Single Living Organism On Earth - OPB",
+      "url": "https://www.opb.org/television/programs/oregon-field-guide/article/oregon-humongous-fungus",
+      "dominio": "opb.org",
+      "trecho": "Oregon Field Guide Oregon Humongous Fungus Sets Record As Largest Single Living Organism On Earth By Vince Patton (OPB) Feb. 13, 2015 4:30 a.m. [...] It's part of the landscape. [...] But to see it, you have to know what to look for.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Humongous Fungus",
+      "url": "https://www.oregonencyclopedia.org/articles/humongous-fungus-armillaria-ostoyae",
+      "dominio": "oregonencyclopedia.org",
+      "trecho": "Oregon’s Malheur National Forest is the home of an occurrence of Armillaria ostoyae, nicknamed the Humongous Fungus, believed to be the largest single living organism, by biomass, on earth. Located in the Reynolds Creek and Clear Creek areas of the forest about eleven miles east of Prairie City, the fungus covers 2,385 acres, about 3.7 square miles. It is one of five individual noncontiguous and genetically distinct occurrences of Armillaria ostoyae in that part of the forest, covering from 50 [...] The Oregon History Wayfinder is an interactive map that identifies significant places, people, and events in Oregon history. Further Reading \"Oregon Humongous Fungus Sets Record as Largest Single Living Organism on Earth.\" Oregon Field Guide, OPB, February 12, 2015. Video. Casselman, Anne. “Strange but True: The Largest Organism on Earth is a Fungus.” Scientific American, October 4, 2007.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Strange but True: The Largest Organism on Earth Is a Fungus | Scientific American",
+      "url": "https://www.scientificamerican.com/article/strange-but-true-largest-organism-is-fungus",
+      "dominio": "scientificamerican.com",
+      "trecho": "Armillaria solidipes (Armillaria ostoyae) or honey mushrooms, growing in a forest in the Cascade Mountains of central Oregon, near Cultus Lake. Buddy Mays/Alamy Stock Photo [...] Scientific American SubscribeSign In Read the November Issue: Social Media Addiction October 4, 2007 4min read Google Logo Add Us On GoogleAdd SciAm The Largest Organism on Earth Is a Fungus The blue whale is big, but nowhere near as huge as a sprawling fungus in eastern Oregon By Anne Casselman Armillaria solidipes (Armillaria ostoyae) or honey mushrooms growing on a forest floor with green leaves. [...] their discovery of the current behemoth 2,384-acre Armillaria ostoyae.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "O maior ser vivo!",
+    "gancho_tela": "Maior ser vivo!",
+    "assunto_visual": "a giant underground fungus",
+    "gancho_imagem_prompt": "A giant underground fungus covering a vast dark subterranean area.",
+    "cenas": [
+      {
+        "fala": "O maior organismo vivo do mundo é um fungo subterrâneo.",
+        "tela": "Maior organismo vivo",
+        "imagem_prompt": "A giant underground fungus growing beneath the soil in Oregon."
+      },
+      {
+        "fala": "Ele pertence à espécie Armillaria ostoyae.",
+        "tela": "Armillaria ostoyae",
+        "imagem_prompt": "Close up of the underground fungus species Armillaria ostoyae in the US."
+      },
+      {
+        "fala": "Esse fungo fica no estado de Oregon, nos Estados Unidos.",
+        "tela": "Estado de Oregon",
+        "imagem_prompt": "A lush forest landscape in the state of Oregon, USA, hiding the underground fungus."
+      },
+      {
+        "fala": "Ele cobre mais de nove quilômetros quadrados.",
+        "tela": "Mais de 9 km²",
+        "imagem_prompt": "A map showing a vast area of more than 9 square kilometers covered by the giant underground fungus."
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "O maior ser vivo do mundo é um fungo gigante",
+    "descricao": "Descubra o maior organismo vivo do planeta, um fungo subterrâneo gigante no estado de Oregon.",
+    "hashtags": [
+      "fungos",
+      "natureza",
+      "curiosidades",
+      "ciencia"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra o maior organismo vivo do planeta, um fungo subterrâneo gigante no estado de Oregon.\n\nFontes:\n• businessinsider.com — https://www.businessinsider.com/largest-living-organism-is-the-armillaria-ostoyae-fungus-2016-10\n• businessinsider.com — https://www.businessinsider.com/largest-living-organism-the-armillaria-ostoyae-fungus-2017-5?IR=T\n• businessinsider.com — https://www.businessinsider.com/largest-living-organism-the-armillaria-ostoyae-fungus-2017-5\n• oregonencyclopedia.org — https://www.oregonencyclopedia.org/articles/humongous-fungus-armillaria-ostoyae\n• scientificamerican.com — https://www.scientificamerican.com/article/strange-but-true-largest-organism-is-fungus\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#fungos #natureza #curiosidades #ciencia"
+  },
+  "duracao_estimada": 18,
+  "alertas": [
+    "duração estimada de 18 s, fora da faixa de 20 a 60 s",
+    "o número 9 da tela não aparece nas fontes: confira"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-23T10:14:44.285Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 148,
+  "mensagens": [
+    148
+  ]
+}

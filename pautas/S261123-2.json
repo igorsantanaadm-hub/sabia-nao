@@ -1,0 +1,148 @@
+{
+  "id": "S261123-2",
+  "criada_em": "2026-11-23T10:14:44.285Z",
+  "status": "aguardando",
+  "tema": "O som dos vulcões",
+  "categoria": "ciência do cotidiano",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "O som dos vulcões",
+    "categoria": "ciência do cotidiano",
+    "fato": "As erupções vulcânicas produzem ondas sonoras de frequência tão baixa, chamadas infrassons, que os ouvidos humanos não conseguem escutar, mas elas viajam por milhares de quilômetros ao redor do planeta.",
+    "por_que_surpreende": "Mostra que os maiores barulhos da Terra podem ser totalmente silenciosos para nós, mas audíveis para instrumentos sensíveis em outros continentes.",
+    "busca": "volcanic infrasound waves low frequency sound",
+    "nota_surpresa": 9,
+    "nota_visual": 7,
+    "nota_checavel": 9,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "As erupções vulcânicas produzem ondas sonoras de frequência muito baixa, chamadas infrassons, que estão abaixo do limiar da audição humana.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4
+        ],
+        "independentes": 3,
+        "primaria": true
+      },
+      {
+        "texto": "As ondas de infrassom geradas por grandes erupções podem viajar por milhares de quilômetros.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          5
+        ],
+        "independentes": 3,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "As erupções vulcânicas produzem ondas sonoras de frequência muito baixa, chamadas infrassons, que ficam abaixo do limiar da audição humana e podem viajar por milhares de quilômetros ao redor do planeta.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "Todas as afirmações centrais do fato proposto estão amplamente confirmadas pelas fontes primárias e secundárias fornecidas, sem contradições.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Get to know CVO: Alex and Infrasound | U.S. Geological Survey",
+      "url": "https://www.usgs.gov/observatories/cvo/news/get-know-cvo-alex-and-infrasound",
+      "dominio": "usgs.gov",
+      "trecho": "When a volcano erupts, it releases a lot of energy. Some of that energy goes into the ground in the form of seismic waves and some of that energy goes into the atmosphere in the form of acoustic, or sound, waves. Volcanoes may sound loud to those that are close to an eruption, but actually the majority of the sound from volcanoes is low frequency (below 20 Hz), which is below the threshold of human hearing. That low frequency sound is called infrasound. Infrasound sensors are microphones [...] Infrasound has an important role in volcano monitoring because it can help locate and learn about volcanic eruptions, lahars, debris flows and more, especially when combined with other data such as seismic. Infrasound waves can propagate for hundreds to thousands of miles due to their low frequency but are 10 times slower than seismic waves. They travel at the speed of sound which is approximately ",
+      "completo": "U.S. flag An official website of the United States government Here's how you know Dot gov Official websites use .gov A .gov website belongs to an official government organization in the United States. Https Secure .gov websites use HTTPS A lock () or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Home Frequently Asked Questions Breadcrumb Breadcrumb Get to know CVO: Alex and Infrasound Did you know that scientists like Alex can use sound waves to monitor volcanoes? At the Cascades Volcano Observatory, staff use technical skills and creativity to solve complex problems and innovate for the future. Alex Iezzi uses sound waves to monitor volcanoes for eruptions and mass movements. Meet Alexandra (Alex) Iezzi Alex Iezzi is a research geophysicist at CVO. Her research focuses on using infrasound and seismic data to study and improve monitoring of volcanic events in the Cascades. Alex focuses on lahar and debris flow research and the development of detection, localization, and characterization algorithms for these types of events. Prior to working at CVO, Alex spent time researching and monitoring volcanoes in Alaska with the Alaska Volcano Observatory as both an intern with the USGS and as a graduate student at the University of Alaska Fairbanks. She is also a great communicator and can been seen in the recent video about Mount Adams Seismicity: <https://www.usgs.gov/observatories/cvo/news/usgs-scientists-wes-thelen-and-alex-iezzi-talk-about-what-they-are-doing Fun fact, Alex also played rugby and sang a cappella in college. USGS scientist Alex Iezzi atop Santa Maria overlooking an eruption of the Santiaguito lava-dome complex, Guatemala. Infographic that illustrates the difference between seismic and infrasound waves. What is Infrasound? When a volcano erupts, it releases a lot of energy. Some of that energy goes into the ground in the form of seismic waves and some of that energy goes into the atmosphere in the form of acoustic, or sound, waves. Volcanoes may sound loud to those that are close to an eruption, but actually the majority of the sound from volcanoes is low frequency (below 20 Hz), which is below the threshold of human hearing. That low frequency sound is called infrasound. Infrasound sensors are microphones specifically designed to detect these sound waves in the atmosphere. Infrasound has an important role in volcano monitoring because it can help locate and learn about volcanic eruptions, lahars, debris flows and more, especially when combined with other data such as seismic. Infrasound waves can propagate for hundreds to thousands of miles due to their low frequency but are 10 times slower than seismic waves. They travel at the speed of sound which is approximately 760 mph (340 meters per second) at sea level. Other things can produce infrasound like wind, ocean waves, meteors, glaciers, thunder, and aircraft. Because there are many possible sources of infrasound, more information about the direction, size, duration, and frequency of infrasound waves is needed to determine exactly what generated the signal. Alex uses Infrasound to Monitor Volcanoes Observing volcanoes can sometimes be difficult due to cloudy weather. Because infrasound is not affected by cloud-cover and can travel long distances, it is a useful tool to detect and monitor volcanic eruptions, especially in remote areas, like the Aleutian Islands in Alaska. Here in the Pacific Northwest, infrasound can be used to help monitor and detect another volcanic hazard - dangerous debris flows and lahars (volcanic mudflows). This is particularly important at volcanoes like Mount Rainier, where large lahars could travel long distances into populated valley communities. Using seismic and infrasound data are common tools for monitoring debris flows, but they don’t give scientists all the information they need to understand and track the flows. To help address this need, Alex and a team o"
+    },
+    {
+      "n": 2,
+      "titulo": "Alaska Volcano Observatory | Infrasound",
+      "url": "https://avo.alaska.edu/about/infrasound",
+      "dominio": "avo.alaska.edu",
+      "trecho": "When a volcano erupts, it releases energy into the ground in the form of seismic waves and into the atmosphere in the form of acoustic (sound) waves (Figure 1). The majority of the sound from volcanoes is low frequency (below 20 Hz, the threshold of human hearing) and is termed infrasound. Recent research has demonstrated how infrasound can be used to detect, locate, characterize, and quantify volcanic eruptions, providing a valuable tool for volcano monitoring. [...] Infrasound waves travel at the speed of sound, approximately 340 m/s (760 mph) at sea level, thus taking about 15 minutes to travel every 300 km (185 miles). The propagation velocity of infrasound waves is about 10 times slower than seismic waves. This velocity is determined by the temperature and wind structure in the atmosphere, and therefore a detailed knowledge of the atmosphere and the prevailing winds is necessary to ",
+      "completo": "Infrasound What is infrasound? When a volcano erupts, it releases energy into the ground in the form of seismic waves and into the atmosphere in the form of acoustic (sound) waves (Figure 1). The majority of the sound from volcanoes is low frequency (below 20 Hz, the threshold of human hearing) and is termed infrasound. Recent research has demonstrated how infrasound can be used to detect, locate, characterize, and quantify volcanic eruptions, providing a valuable tool for volcano monitoring. Infrasound waves travel at the speed of sound, approximately 340 m/s (760 mph) at sea level, thus taking about 15 minutes to travel every 300 km (185 miles). The propagation velocity of infrasound waves is about 10 times slower than seismic waves. This velocity is determined by the temperature and wind structure in the atmosphere, and therefore a detailed knowledge of the atmosphere and the prevailing winds is necessary to understand the long-range propagation of sound. Other sources of infrasound include wind, surf, meteors, glaciers, thunder, and aircraft. Because there are many causes of infrasound, information is needed about the direction, amplitude, duration, and frequency content of infrasound waves to determine what specifically generated the signal. Infrasound Monitoring by AVO Monitoring volcanic eruptions in Alaska is challenging due to the remoteness of many of the volcanoes, making a local monitoring network (e.g. seismic) difficult to establish and maintain. Cloudy weather and delays in satellite image acquisition limit how quickly satellites may detect eruptions. Because infrasound is not affected by cloud-cover and can travel long distances, it is a useful tool to detect and monitor volcanic eruptions in Alaska and other locations worldwide. When a volcano produces infrasound, it provides clear evidence that the volcanic vent is open to the atmosphere. Volcanic seismicity is attributed primarily to fracturing rock and fluid movement beneath the surface, so combining infrasound and seismic data helps determine whether a volcano is erupting or whether the activity is confined below the surface. Nearly all types of volcanic eruptions produce infrasound, and infrasound from large, explosive eruptions can travel up to thousands of miles and be recorded on sensitive infrasonic microphones. AVO, in conjunction with the Geophysical Institute of the University of Alaska Fairbanks (UAF-GI), has a number of infrasound stations deployed in Alaska and the Aleutian Islands (Figure 2). As of December 2015, AVO has installed infrasound sensors at Augustine, Akutan, Cleveland, Okmok, Makushin, and Pavlof volcanoes, as well as one near the town of Adak. The UAF-GI operates infrasound stations in Fairbanks and Dillingham, Alaska, as well as a number of other locations worldwide. Seismometers also occasionally detect infrasound waves, as the sound energy may shake the ground near the seismometer creating a “ground-coupled airwave”. Scientists at AVO and the UAF-GI analyze the infrasound and ground-coupled airwave data to determine if a volcano has erupted, as well as more detailed information on the eruption itself. These analyses help provide timely warnings of eruptions that can help mitigate volcanic hazards, particularly to aviation. Infrasound Sensors Infrasound sensors (microphones) are designed to detect very small acoustic (pressure) waves in the atmosphere. Multiple types of infrasound sensors exist and are divided into two categories: absolute and differential pressure sensors. Absolute sensors record very small changes in background atmospheric pressure, while differential sensors output small changes in pressure relative to a reference pressure. After the pressure wave is recorded, it is digitized by attached electronics and transmitted to AVO via radio, Internet, or satellite communications (similar to a seismic station). AVO often deploys infrasound microphones in groups, called arrays, and uses the relative arrival times of aco"
+    },
+    {
+      "n": 3,
+      "titulo": "How Infrasound Could Help Forecast Volcanic Eruptions",
+      "url": "https://www.sciencefriday.com/segments/the-silent-tremors-of-volcanoes-caught-on-mic",
+      "dominio": "sciencefriday.com",
+      "trecho": "Volcano forecasters already use seismic data from volcanic vibrations in the ground. But these “infrasound” signals are different. They’re low-frequency sound waves generated by vibrations in the air columns within a volcanic crater, can travel many miles from the original source, and can reveal information about the shape and resonance of the crater… and whether it’s changing. And two days before Villarrica erupted, its once-resonant infrasound signals turned thuddy—as if the lava lake had [...] Seismic monitoring, gas emissions, and maybe someday the vibration of air masses in the volcano’s crater. Those vibrations are very low frequency and silent to our ears. But with the right microphones and the right processing, that sound becomes data that can tell us about the shape of a crater, the location of lava at the bottom, and a lot more– something a little bit like this. [...] JEFFREY J",
+      "completo": "Skip to content Science Friday Latest Broadcast Science Friday Facebook Facebook Messenger SMS WhatsApp Email 01/25/19 The Silent Tremors Of Volcanoes, Caught On Mic 15:25 minutes Read Transcript Listen on SoundCloud More from this broadcast Subscribe to Science Friday Subscribe on Apple Podcasts Subscribe on Overcast Subscribe on Spotify Subscribe on YouTube Music Subscribe on Pocket Casts ![close up photo of volcanic crater spewing ash and residue](https://www.sciencefriday.com/wp-content/uploads/2019/01/cotopaxi crater.jpeg) The crater of Ecuador’s Cotopaxi volcano. Vargas/Insituto Geofisico of the Escuela Politecnica Nacional (Quito, Ecuador) When the Chilean volcano Villarrica exploded in 2015, researchers trying to piece together the eruption had a fortuitous piece of extra data to work with: the inaudible infrasound signature of the volcano’s subsurface lava lake rising toward the surface. Volcano forecasters already use seismic data from volcanic vibrations in the ground. But these “infrasound” signals are different. They’re low-frequency sound waves generated by vibrations in the air columns within a volcanic crater, can travel many miles from the original source, and can reveal information about the shape and resonance of the crater… and whether it’s changing. And two days before Villarrica erupted, its once-resonant infrasound signals turned thuddy — as if the lava lake had gotten higher, and left only a loudspeaker-shaped crater to vibrate the air. Jeffrey Johnson, an associate professor of geophysics at Boise State University, explains how scientists are gathering infrasound and learning to interpret signals to understand what’s happening deep inside volcanoes—and why a signal from the Ecuadorian volcano Cotopaxi is exciting just for the unique shape it makes. Plus, Science Friday digital producer Johanna Mayer, who leads the Science Diction project, pulls back the curtain on the origins of the word ‘crater’—which originally had nothing to do with volcanoes. --- Further Reading: Learn more about how volcanic music could help scientists monitor eruptions. Listen to Johnson’s account of when he witness Villarrica erupt in Chile. --- Segment Guests Jeffrey Johnson Jeffrey Johnson is an associate professor of Geophysics at Boise State University in Boise, Idaho. More From Guest Johanna Mayer Johanna Mayer is a podcast producer and hosted Science Diction from Science Friday. When she’s not working, she’s probably baking a fruit pie. Cherry’s her specialty, but she whips up a mean rhubarb streusel as well. More From Guest Segment Transcript JOHN DANKOSKY: This is Science Friday. I’m John Dankosky. If you’ve been following our Winter Book Club, you know volcanoes are high on the list of topics that we’re nerding out about in the next few weeks. The club is tackling NK Jemison’s apocalyptic book The Fifth Season, which follows a world constantly in upheaval from earthquakes and volcanoes. We’ve got a Facebook discussion group, weekly newsletter, and a lot more. It’s not too late to join the fun. Check out everything you need to know on our website sciencefriday.com/bookclub. But in the meantime, volcano forecasters have a lot of tools for figuring out when a dormant volcano is getting active and when it might actually erupt. Seismic monitoring, gas emissions, and maybe someday the vibration of air masses in the volcano’s crater. Those vibrations are very low frequency and silent to our ears. But with the right microphones and the right processing, that sound becomes data that can tell us about the shape of a crater, the location of lava at the bottom, and a lot more– something a little bit like this. Here to explain more is Jeffrey Johnson, associate professor of geosciences at Boise State University in Idaho. Welcome to Science Friday. Thanks for joining us. JEFFREY JOHNSON: Thanks very much for having me. JOHN DANKOSKY: So I just played a sample of some volcano vibrations. What does it actually sound like to our ears, t"
+    },
+    {
+      "n": 4,
+      "titulo": "eduKate Learning Manual: One Volcanic Infrasound Pulse | How an Eruption Pushes the Air, Crosses the Atmosphere and Becomes a Monitoring Signal – eduKate SG",
+      "url": "https://edukatesingapore.com/science-world/edukate-learning-manual-one-volcanic-infrasound-pulse-science-route",
+      "dominio": "edukatesingapore.com",
+      "trecho": "Sound is not a material object flying through the air. It is a travelling pattern of compression and rarefaction. The air molecules oscillate locally while the pressure disturbance carries energy away from the source. Infrasound is simply sound with a frequency below the lower limit of ordinary human hearing, usually taken as about 20 Hz. Volcanic eruptions can generate a broad range of frequencies, but low-frequency energy is often strong enough to be useful for monitoring. [...] Ocean waves, storms, aircraft and other sources can generate low-frequency pressure noise. Atmospheric ducts can make a distant signal unusually strong or leave a nearer receiver in a shadow zone. A weak signal can therefore mean a weak source, an unfavourable propagation path or simply high background noise. Evidence Boundaries [...] What You Will Learn What infrasound is and why low frequency matters. How an ",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Volcano infrasound: A review",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0377027311001727",
+      "dominio": "sciencedirect.com",
+      "trecho": "by combined gravitational and elastic forces (Harkrider, 1964). These large events induced atmospheric oscillations that were recorded globally and have been attributed to massive ejections of mass or thermal energy (Kanamori et al., 1994). The 1883 Krakatau eruption, for instance, induced low frequency pressure oscillations that circled the Earth seven times while also producing intense acoustic waves, including audible sounds of ‘heavy gunfire’, reported at distances as great as 5000 km [...] Early volcano airwave observations were recorded with analog microbarometers capable of measuring frequencies lower than about 1 Hz and sampled with limited time resolution (seconds to tens of seconds). Several large eruptions, like the 17 km 3 Krakatau eruption of 1883 and the 1 km 3 eruptions of Mount St. Helens in 1980 and Agung in 1963 (Pekeris, 1939, Ritsema, 1980, Goerke et al., 1965), produ",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Just a moment...",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0377027312002685",
+      "dominio": "sciencedirect.com",
+      "trecho": "Are you a robot? Please confirm you are a human by completing the captcha challenge below. - Reference number: a5e257668c92b4fe - IP Address: 186.129.20.99 - User Agent: Mozilla/5.0 (X11; Linux x86\\ 64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 - Timestamp: 2026-11-21 20:11:07 UTC",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Vulcões emitem som inaudível?",
+    "gancho_tela": "Som que você não ouve",
+    "assunto_visual": "a volcano erupting",
+    "gancho_imagem_prompt": "A huge volcano erupting violently with smoke and ash, viewed closely, bright and clear",
+    "cenas": [
+      {
+        "fala": "As erupções vulcânicas produzem ondas sonoras de frequência muito baixa chamadas de infrassons.",
+        "tela": "Infrassons dos vulcões",
+        "imagem_prompt": "An erupting volcano with invisible sound waves radiating into the air around it"
+      },
+      {
+        "fala": "Esses sons ficam totalmente abaixo do limiar da audição humana.",
+        "tela": "Abaixo da audição humana",
+        "imagem_prompt": "A close up of a stylized human ear next to a glowing sound wave graphic"
+      },
+      {
+        "fala": "As ondas de infrassom geradas por grandes erupções podem viajar por milhares de quilômetros.",
+        "tela": "Milhares de quilômetros",
+        "imagem_prompt": "A globe of the Earth with sound waves traveling across continents from a volcano point"
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "O som secreto dos vulcões",
+    "descricao": "Descubra como erupções vulcânicas produzem ondas sonoras que viajam milhares de quilômetros sem que ninguém ouça.",
+    "hashtags": [
+      "ciencia",
+      "volcano",
+      "curiosidades",
+      "som"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra como erupções vulcânicas produzem ondas sonoras que viajam milhares de quilômetros sem que ninguém ouça.\n\nFontes:\n• usgs.gov — https://www.usgs.gov/observatories/cvo/news/get-know-cvo-alex-and-infrasound\n• avo.alaska.edu — https://avo.alaska.edu/about/infrasound\n• edukatesingapore.com — https://edukatesingapore.com/science-world/edukate-learning-manual-one-volcanic-infrasound-pulse-science-route\n• sciencedirect.com — https://www.sciencedirect.com/science/article/pii/S0377027311001727\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#ciencia #volcano #curiosidades #som"
+  },
+  "duracao_estimada": 19,
+  "alertas": [
+    "duração estimada de 19 s, fora da faixa de 20 a 60 s"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-23T10:14:44.285Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 149,
+  "mensagens": [
+    149
+  ]
+}
