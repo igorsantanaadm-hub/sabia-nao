@@ -1,7 +1,7 @@
 {
   "id": "S261123-1",
   "criada_em": "2026-11-23T10:14:44.285Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "O maior organismo vivo da Terra",
   "categoria": "animais",
   "nota": 9,
@@ -156,6 +156,10 @@
     {
       "ts": "2026-11-23T10:39:20.650Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-23T10:43:30.805Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 148,
@@ -191,6 +195,7 @@
       "adicionada_em": "2026-11-22T16:08:06.208Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-23T10:43:30.805Z"
   }
 }
