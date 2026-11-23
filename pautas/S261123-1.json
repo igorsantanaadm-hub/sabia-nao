@@ -1,7 +1,7 @@
 {
   "id": "S261123-1",
   "criada_em": "2026-11-23T10:14:44.285Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "O maior organismo vivo da Terra",
   "categoria": "animais",
   "nota": 9,
@@ -148,10 +148,16 @@
     {
       "ts": "2026-11-23T10:14:44.285Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-23T10:37:20.404Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 148,
   "mensagens": [
     148
-  ]
+  ],
+  "aprovada_em": "2026-11-23T10:37:20.404Z",
+  "producao_pedida": "2026-11-23T10:37:20.404Z"
 }

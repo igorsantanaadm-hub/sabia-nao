@@ -1,7 +1,7 @@
 {
   "id": "S261123-2",
   "criada_em": "2026-11-23T10:14:44.285Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "O som dos vulcões",
   "categoria": "ciência do cotidiano",
   "nota": 8.3,
@@ -139,10 +139,16 @@
     {
       "ts": "2026-11-23T10:14:44.285Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-23T10:37:21.836Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 149,
   "mensagens": [
     149
-  ]
+  ],
+  "aprovada_em": "2026-11-23T10:37:21.836Z",
+  "producao_pedida": "2026-11-23T10:37:21.836Z"
 }
