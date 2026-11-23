@@ -117,6 +117,32 @@ async function teste() {
     const r = await c.buscar(url, {}, 30000);
     linhas.push(r.ok ? '🔗 Link público do vídeo: funcionando' : '⚠️ Link público respondeu HTTP ' + r.status);
   } catch (e) { linhas.push('⚠️ Link público: ' + e.message); }
+  // teste de verdade sem publicar: cria um RASCUNHO com um vídeo do canal em cada rede automática e apaga em seguida
+  const auto = redesAutomaticas(c.lerConfig());
+  if (auto.length) {
+    const tmp = fs.mkdtempSync(path.join(require('os').tmpdir(), 'teste-buffer-'));
+    try {
+      const pautas = fs.readdirSync(path.join(c.RAIZ, 'pautas')).filter(a => a.endsWith('.json')).sort().reverse()
+        .map(a => c.lerJson(path.join(c.RAIZ, 'pautas', a), null)).filter(p => p && p.video && p.video.file_id);
+      if (!pautas.length) throw new Error('nenhum vídeo produzido para testar');
+      const arq = (await require('./lote').buscarVideo(pautas[0], path.join(tmp, 'v.mp4'))).arquivo;
+      const url = await linkPublico(arq, 'teste-rascunho.mp4');
+      const lista = await canais();
+      for (const a of auto) {
+        const ch = lista.find(x => x.service === a.servico && x.name === a.nome);
+        if (!ch) { linhas.push('⚠️ ' + a.servico + ': a conta "' + a.nome + '" do config.yml não está no Buffer'); continue; }
+        const entrada = Object.assign(montarEntrada({ canalId: ch.id, servico: a.servico, texto: '[teste do robô — rascunho apagado em seguida]',
+          titulo: 'teste', videoUrl: url, quando: null }), { mode: 'addToQueue', saveToDraft: true });
+        const d = await api('mutation ($input: CreatePostInput!) { createPost(input: $input) { __typename ' +
+          '... on PostActionSuccess { post { id status } } ... on InvalidInputError { message } ... on LimitReachedError { message } } }', { input: entrada });
+        const r = d.createPost || {};
+        if (r.__typename !== 'PostActionSuccess') { linhas.push('⚠️ ' + a.servico + ': o Buffer recusou o rascunho (' + r.__typename + ') ' + (r.message || '')); continue; }
+        const apagado = await apagarPost(r.post.id).catch(e => 'erro: ' + e.message);
+        linhas.push('✅ ' + a.servico + ' (' + a.nome + '): rascunho com vídeo criado e apagado (' + apagado + ') — agendamento automático pronto');
+      }
+    } catch (e) { linhas.push('⚠️ teste do rascunho: ' + e.message.slice(0, 200)); }
+    finally { fs.rmSync(tmp, { recursive: true, force: true }); }
+  }
   const msg = linhas.join('\n');
   console.log(msg);
   await c.telegram(msg);

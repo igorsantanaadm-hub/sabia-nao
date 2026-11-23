@@ -1,11 +1,13 @@
 name: Teste do Buffer
 
-# Só confere a chave do Buffer, lista os canais conectados e testa o link público do vídeo. NÃO publica nada.
+# Confere a chave, lista os canais, testa o link público e cria um RASCUNHO com vídeo em cada rede automática,
+# apagando em seguida. NÃO publica nada.
 on:
   workflow_dispatch:
 
 permissions:
   contents: read
+  actions: read            # para baixar um vídeo guardado e testar o rascunho
 
 jobs:
   teste:
@@ -22,6 +24,7 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           SABIA_WORKER_SECRET: ${{ secrets.SABIA_WORKER_SECRET }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node robo/buffer.js teste
