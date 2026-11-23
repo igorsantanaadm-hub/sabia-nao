@@ -31,3 +31,4 @@
 {"video_id":"S261123-2","data":"2026-11-23T10:43:13.457Z","status":"aguardando_aprovacao","categoria":"ciência do cotidiano","duracao":22.333333,"gancho":"Vulcões emitem som inaudível?","titulo":"O som secreto dos vulcões","cenas":3,"imagens":4,"minutos_producao":1.1,"trilha":"propria-saltitante.mp3"}
 {"video_id":"S261123-1","data":"2026-11-23T10:43:30.805Z","status":"aprovado","titulo":"O maior ser vivo do mundo é um fungo gigante","duracao":21.066667,"categoria":"animais"}
 {"video_id":"S261123-2","data":"2026-11-23T10:44:43.511Z","status":"aprovado","titulo":"O som secreto dos vulcões","duracao":22.333333,"categoria":"ciência do cotidiano"}
+{"video_id":"S261123-2","data":"2026-11-23T18:19:59.347Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-11-24T22:00:00.000Z","titulo":"O som secreto dos vulcões"}
