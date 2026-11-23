@@ -346,7 +346,8 @@ function montarAudio(pasta) {
   entradas.push('-i', path.join(ASSETS, 'trilhas', 'propria-curioso.mp3'));
   const f = filtros.concat([
     `${fala}amix=inputs=${nVoz}:normalize=0[voz]`,
-    `[voz]asplit=2[voz1][chave]`,
+    `[voz]asplit=2[voz1][chave0]`,
+    `[chave0]apad=whole_dur=${TOTAL.toFixed(2)}[chave]`,   // sem isso a música acaba junto com a última fala
     `[${iTrilha}:a]aformat=sample_rates=48000:channel_layouts=stereo,volume=0.22,atrim=0:${TOTAL.toFixed(2)},afade=t=out:st=${(TOTAL - 1.2).toFixed(2)}:d=1.2[trilha]`,
     `[trilha][chave]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=300[trilhaBaixa]`,
     `[voz1]${efeitos}[trilhaBaixa]amix=inputs=${mix.length - nVoz + 2}:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,atrim=0:${TOTAL.toFixed(2)}[audio]`,
@@ -380,7 +381,7 @@ function montarAudio(pasta) {
   const quadros = Math.ceil(TOTAL * FPS);
   const ff = require('child_process').spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-i', '-',
     '-i', audio, '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k',
-    '-shortest', '-movflags', '+faststart', SAIDA], { stdio: ['pipe', 'inherit', 'inherit'] });
+    '-movflags', '+faststart', SAIDA], { stdio: ['pipe', 'inherit', 'inherit'] });
   for (let q = 0; q < quadros; q++) {
     await pg.evaluate(t => window.render(t), q / FPS);
     const img = await pg.screenshot({ type: 'jpeg', quality: 92 });
