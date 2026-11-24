@@ -37,3 +37,5 @@
 {"video_id":"S261124-1","data":"2026-11-24T11:24:56.791Z","status":"aprovado","titulo":"A curiosa origem do Velcro","duracao":28.533333,"categoria":"objetos do dia a dia"}
 {"video_id":"S261124-2","data":"2026-11-24T11:26:19.385Z","status":"aprovado","titulo":"Por que a luz do sol faz algumas pessoas espirrar?","duracao":22.5,"categoria":"corpo humano"}
 {"video_id":"S261124-2","data":"2026-11-24T11:27:08.693Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-11-25T15:00:00.000Z","titulo":"Por que a luz do sol faz algumas pessoas espirrar?"}
+{"video_id":"S261123-2","data":"2026-11-24T22:00:48.414Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DgI-nGmjBAt/","agendada":true,"titulo":"O som secreto dos vulcões"}
+{"video_id":"S261123-2","data":"2026-11-24T22:00:55.451Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1435009242047717/","agendada":true,"titulo":"O som secreto dos vulcões"}
