@@ -505,10 +505,28 @@ t('publicação: resposta "🕗 horário para S…" e legenda com o aviso de IA'
   assert.strictEqual(k.lerHorarioEscrito({ text: 'oi', reply_to_message: { text: 'outra coisa' } }), null);
   const meta = require('./meta');
   const p = pautaTeste();
-  p.roteiro.descricao_final = r.montarDescricao('O polvo tem três corações.', [{ dominio: 'nhm.ac.uk', url: 'https://nhm.ac.uk/x' }], ['polvo']);
   const leg = meta.legendaDaPauta(p);
-  assert.ok(leg.startsWith(p.roteiro.titulo) && leg.includes('Vídeo feito com IA') && leg.includes('nhm.ac.uk') && leg.length <= 2200);
+  const site = r.fontesUsadas(p.checagem, p.fontes)[0].dominio;
+  assert.ok(leg.startsWith(p.roteiro.titulo) && leg.includes('Vídeo feito com IA') && leg.includes(site) && leg.length <= 2200);
   assert.ok(meta.mesmaLegenda('a  b\nc', 'a b c') && !meta.mesmaLegenda('', ''));
+});
+
+t('legenda por rede: nome do site no Instagram/TikTok, link completo no YouTube, sem título repetido', () => {
+  const p = { roteiro: { titulo: 'Por que o sol faz espirrar?', descricao: 'Até 1 em cada 3 pessoas espirra ao ver o sol.',
+    pergunta: 'Você espirra no sol? 👇', hashtags: ['#espirro', 'genética', 'curiosidades', 'corpo humano', 'extra', 'SabiaNao'] },
+    checagem: { afirmacoes: [{ status: 'CONFIRMADO', fontes: [1, 2, 3] }] },
+    fontes: [{ n: 1, dominio: 'blog.lifedna.com', url: 'https://blog.lifedna.com/a' }, { n: 2, dominio: 'lifedna.com', url: 'https://lifedna.com/a' },
+      { n: 3, dominio: 'www.nature.com', url: 'https://www.nature.com/<x>' }] };
+  const ig = r.legendaRede(p, 'instagram'), yt = r.legendaRede(p, 'youtube'), tt = r.legendaRede(p, 'tiktok');
+  assert.ok(ig.startsWith(p.roteiro.titulo) && tt.startsWith(p.roteiro.titulo) && !yt.includes(p.roteiro.titulo));
+  assert.ok(ig.includes('Fontes: blog.lifedna.com, nature.com') && !ig.includes('https://'));
+  assert.ok(yt.includes('https://blog.lifedna.com/a') && !yt.includes('https://lifedna.com/a') && !/[<>]/.test(yt));
+  for (const l of [ig, yt, tt]) assert.ok(l.includes(r.AVISO_IA) && l.includes('Você espirra no sol?'));
+  assert.deepStrictEqual(r.hashtagsFinais(p.roteiro.hashtags), ['#espirro', '#genética', '#curiosidades', '#corpohumano', '#SabiaNao']);
+  assert.deepStrictEqual(r.hashtagsFinais(['polvo']), ['#polvo', '#sabianao']);
+  // pauta antiga sem checagem guardada: continua funcionando
+  const antiga = r.legendaRede({ roteiro: { titulo: 'T', descricao_final: 'D' } }, 'facebook');
+  assert.strictEqual(antiga, 'T\n\nD');
 });
 
 t('Buffer: pacote com horário, título e legenda; "Agendado no Buffer" tira o vídeo do lote de sábado', () => {

@@ -112,7 +112,9 @@ function textoBuffer(pauta, quandoIso, redes = ['youtube', 'tiktok']) {
   return ['📲 BUFFER — ' + pauta.id + ' (' + nomes + ')',
     quandoIso ? '📅 Agende para: ' + ag.diaHoraBR(quandoIso) + ' (mesmo horário do Instagram e do Facebook)' : '📅 Publique agora (o Instagram e o Facebook já estão saindo)',
     '', '📝 TÍTULO' + (redes.includes('youtube') ? ' DO YOUTUBE' : '') + ' (copie):', k.titulo || '',
-    '', '📄 LEGENDA — ' + nomes + ' (copie):', k.descricao_final || k.descricao || '',
+    // uma legenda por rede (YouTube com links completos; TikTok só com o nome dos sites)
+    ...[].concat(...redes.map(rd => ['', '📄 LEGENDA DO ' + (rd === 'tiktok' ? 'TIKTOK' : rd === 'youtube' ? 'YOUTUBE' : rd.toUpperCase()) + ' (copie):',
+      r.legendaRede(pauta, rd)])),
     '', '⚙️ No Buffer: anexe o arquivo que vem logo abaixo, marque ' + nomes + ', ligue a marcação de IA, agende e toque em "✅ Agendado no Buffer".',
   ].join('\n');
 }
@@ -176,8 +178,9 @@ function aplicarAcao(pauta, acao, hora, agora = new Date().toISOString(), ctx = 
     if (acao === 'va') {
       pauta.status = 'video_aprovado'; pauta.video.aprovado_em = agora; marca('vídeo aprovado');
       return { salvar: true, botoes: 'nenhum', botoesMensagem: 'pronta',
-        mensagem: '✅ Vídeo de ' + pauta.id + ' aprovado às ' + hora + '. Entrou na fila do YouTube (lote de sábado).\n\n' +
-          '📲 Instagram e Facebook: publicar agora ou agendar?\n\n✍️ LEGENDA (vai assim):\n' + require('./meta').legendaDaPauta(pauta),
+        mensagem: '✅ Vídeo de ' + pauta.id + ' aprovado às ' + hora + '.\n\n' +
+          '📲 Publicar agora ou agendar? (Instagram e Facebook direto; YouTube e TikTok pelo Buffer, no mesmo horário)\n\n' +
+          '✍️ LEGENDA DO INSTAGRAM E DO FACEBOOK (vai assim; YouTube e TikTok têm a versão de cada rede):\n' + require('./meta').legendaDaPauta(pauta),
         registros: [{ arquivo: 'videos', dados: { video_id: pauta.id, data: agora, status: 'aprovado', titulo: pauta.roteiro.titulo,
           duracao: pauta.video.duracao, categoria: pauta.categoria } }] };
     }
@@ -377,7 +380,7 @@ async function bufferAutomatico(pauta, quandoIso, auto) {
     for (const a of pendentes) {
       const ch = lista.find(x => x.service === a.servico && x.name === a.nome);
       if (!ch) throw new Error('não achei no Buffer a conta ' + a.servico + ' "' + a.nome + '" (confira buffer_auto no config.yml e o Teste do Buffer)');
-      const post = await b.criarPost({ canalId: ch.id, servico: a.servico, texto: require('./meta').legendaDaPauta(pauta),
+      const post = await b.criarPost({ canalId: ch.id, servico: a.servico, texto: r.legendaRede(pauta, a.servico),
         titulo: pauta.roteiro.titulo, videoUrl: url, quando: quandoIso });
       pauta.buffer_auto[a.servico] = { id: post.id, quando: quandoIso, conta: a.nome, criado_em: new Date().toISOString() };
       (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: a.servico + ' agendado pelo Buffer' });
