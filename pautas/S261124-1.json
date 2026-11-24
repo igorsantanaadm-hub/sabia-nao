@@ -1,7 +1,7 @@
 {
   "id": "S261124-1",
   "criada_em": "2026-11-24T10:12:17.587Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A invenção do Velcro",
   "categoria": "objetos do dia a dia",
   "nota": 9,
@@ -154,12 +154,45 @@
     {
       "ts": "2026-11-24T11:19:43.667Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-24T11:22:08.595Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 162,
   "mensagens": [
-    162
+    162,
+    167
   ],
   "aprovada_em": "2026-11-24T11:19:43.667Z",
-  "producao_pedida": "2026-11-24T11:19:43.667Z"
+  "producao_pedida": "2026-11-24T11:19:43.667Z",
+  "video": {
+    "produzido_em": "2026-11-24T11:22:08.595Z",
+    "duracao": 28.533333,
+    "tamanho_mb": 5.9,
+    "file_id": "BAACAgEAAxkDAAOnawVzYKf15Ias4mTwnLERBT7IRtQAAoQJAAIHKTBESAR4wkxn2p89BA",
+    "telegram_msg": 167,
+    "prompts": [
+      "A close-up shot of a Velcro fastener showing the hook and loop sides pressed together",
+      "A Swiss engineer in the countryside holding a hunting rifle",
+      "Burdock seeds stuck on a dog fur and fabric clothing",
+      "Burdock seeds next to a modern Velcro fastener",
+      "Scientific tools and a notebook on a wooden desk"
+    ],
+    "minutos_producao": 1.7,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-curioso.mp3",
+      "id": "propria-curioso",
+      "titulo": "Sabia Não? — curioso",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "pizzicato na ponta dos pés + marimba (104 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.203Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
