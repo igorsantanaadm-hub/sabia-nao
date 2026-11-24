@@ -1,7 +1,7 @@
 {
   "id": "S261124-2",
   "criada_em": "2026-11-24T10:12:17.587Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "O reflexo do espirro pela luz",
   "categoria": "corpo humano",
   "nota": 8.7,
@@ -144,10 +144,16 @@
     {
       "ts": "2026-11-24T10:12:17.587Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-24T11:19:44.891Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 163,
   "mensagens": [
     163
-  ]
+  ],
+  "aprovada_em": "2026-11-24T11:19:44.891Z",
+  "producao_pedida": "2026-11-24T11:19:44.891Z"
 }

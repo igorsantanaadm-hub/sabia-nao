@@ -1,7 +1,7 @@
 {
   "id": "S261124-1",
   "criada_em": "2026-11-24T10:12:17.587Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A invenção do Velcro",
   "categoria": "objetos do dia a dia",
   "nota": 9,
@@ -150,10 +150,16 @@
     {
       "ts": "2026-11-24T10:12:17.587Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-24T11:19:43.667Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 162,
   "mensagens": [
     162
-  ]
+  ],
+  "aprovada_em": "2026-11-24T11:19:43.667Z",
+  "producao_pedida": "2026-11-24T11:19:43.667Z"
 }
