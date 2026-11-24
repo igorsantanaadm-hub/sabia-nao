@@ -33,3 +33,4 @@
 {"video_id":"S261123-2","data":"2026-11-23T10:44:43.511Z","status":"aprovado","titulo":"O som secreto dos vulcões","duracao":22.333333,"categoria":"ciência do cotidiano"}
 {"video_id":"S261123-2","data":"2026-11-23T18:19:59.347Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-11-24T22:00:00.000Z","titulo":"O som secreto dos vulcões"}
 {"video_id":"S261124-1","data":"2026-11-24T11:22:08.596Z","status":"aguardando_aprovacao","categoria":"objetos do dia a dia","duracao":28.533333,"gancho":"Você conhece a origem do Velcro?","titulo":"A curiosa origem do Velcro","cenas":4,"imagens":5,"minutos_producao":1.7,"trilha":"propria-curioso.mp3"}
+{"video_id":"S261124-2","data":"2026-11-24T11:24:39.702Z","status":"aguardando_aprovacao","categoria":"corpo humano","duracao":22.5,"gancho":"Você espirra com o sol?","titulo":"Por que a luz do sol faz algumas pessoas espirrar?","cenas":4,"imagens":5,"minutos_producao":1.5,"trilha":"propria-descoberta.mp3"}
