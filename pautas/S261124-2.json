@@ -156,6 +156,14 @@
     {
       "ts": "2026-11-24T11:26:19.385Z",
       "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-11-24T11:27:03.299Z",
+      "acao": "agendado para 2026-11-25T15:00:00.000Z"
+    },
+    {
+      "ts": "2026-11-24T11:27:08.693Z",
+      "acao": "tiktok agendado pelo Buffer"
     }
   ],
   "telegram_msg": 163,
@@ -193,5 +201,14 @@
     "problemas": [],
     "versao": 1,
     "aprovado_em": "2026-11-24T11:26:19.385Z"
+  },
+  "agendado": "2026-11-25T15:00:00.000Z",
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b05748c25d9e3be7c27de56",
+      "quando": "2026-11-25T15:00:00.000Z",
+      "conta": "canal.sabia.nao",
+      "criado_em": "2026-11-24T11:27:08.693Z"
+    }
   }
 }
