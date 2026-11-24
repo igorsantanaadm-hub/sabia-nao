@@ -35,3 +35,4 @@
 {"video_id":"S261124-1","data":"2026-11-24T11:22:08.596Z","status":"aguardando_aprovacao","categoria":"objetos do dia a dia","duracao":28.533333,"gancho":"Você conhece a origem do Velcro?","titulo":"A curiosa origem do Velcro","cenas":4,"imagens":5,"minutos_producao":1.7,"trilha":"propria-curioso.mp3"}
 {"video_id":"S261124-2","data":"2026-11-24T11:24:39.702Z","status":"aguardando_aprovacao","categoria":"corpo humano","duracao":22.5,"gancho":"Você espirra com o sol?","titulo":"Por que a luz do sol faz algumas pessoas espirrar?","cenas":4,"imagens":5,"minutos_producao":1.5,"trilha":"propria-descoberta.mp3"}
 {"video_id":"S261124-1","data":"2026-11-24T11:24:56.791Z","status":"aprovado","titulo":"A curiosa origem do Velcro","duracao":28.533333,"categoria":"objetos do dia a dia"}
+{"video_id":"S261124-2","data":"2026-11-24T11:26:19.385Z","status":"aprovado","titulo":"Por que a luz do sol faz algumas pessoas espirrar?","duracao":22.5,"categoria":"corpo humano"}
