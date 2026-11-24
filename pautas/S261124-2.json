@@ -1,0 +1,153 @@
+{
+  "id": "S261124-2",
+  "criada_em": "2026-11-24T10:12:17.587Z",
+  "status": "aguardando",
+  "tema": "O reflexo do espirro pela luz",
+  "categoria": "corpo humano",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "O reflexo do espirro pela luz",
+    "categoria": "corpo humano",
+    "fato": "Cerca de 18% a 35% da população mundial sofre do reflexo fótico de espirro, uma condição genética que faz a pessoa espirrar quando é exposta repentinamente a uma luz muito brilhante, como a luz solar.",
+    "por_que_surpreende": "Muitas pessoas experimentam isso a vida inteira sem saber que é um fenômeno neurológico hereditário com nome específico.",
+    "busca": "photic sneeze reflex sunlight genetics",
+    "nota_surpresa": 9,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Cerca de 18% a 35% da população mundial sofre do reflexo fótico de espirro",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          6
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "É uma condição genética que faz a pessoa espirrar quando é exposta repentinamente a uma luz muito brilhante, como a luz solar",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "independentes": 4,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "Cerca de 18% a 35% da população sofre do reflexo fótico de espirro, uma condição genética que faz a pessoa espirrar quando é exposta repentinamente a uma luz muito brilhante, como a luz solar.",
+    "ressalvas": "A porcentagem de 18% a 35% é uma estimativa citada na literatura.",
+    "veredito": "PASSA",
+    "motivo": "O fato central e as características principais estão totalmente respaldados pelas fontes fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "The Genetic Roots of the Photic Sneeze Reflex",
+      "url": "https://blog.lifedna.com/dna-blog/genetics-photic-sneeze-reflex",
+      "dominio": "blog.lifedna.com",
+      "trecho": "Research indicates that this reflex is inherited and follows an autosomal dominant pattern. Researchers have identified several genetic markers that can help predict if you’re likely to sneeze in response to sunlight. Among the genes associated with this trait are ZEB2, found on chromosome 2, and NRF2 found on chromosome 15, both of which are associated with nervous system function and sensitivity. Additionally this means if one parent has photic sneeze reflex (PSR), there’s a 50% chance their [...] - The photic sneeze reflex (PSR), also known as “sun sneeze,” affects 18-35% of people and is triggered by sudden exposure to bright light, particularly sunlight. - PSR may be caused by any abrupt transition to bright light, not just sunlight, such as stepping from a dim room into a well-lit space or from a camera flash. - Genetic disposition to PSR follows an autosomal dominant inheritance p",
+      "completo": "The Genetic Roots of the Photic Sneeze Reflex Date of content: Written by: Catherine Alcalde Reviewed by: Maarit Tiirikainen, PhD Disclaimer: This article is for informational purposes only and is not intended to diagnose any conditions. LifeDNA does not provide diagnostic services for any conditions mentioned in this or any other article. Ever step outside on a sunny day and feel an urge to sneeze? If so, you might be among the 18-35% of people who experience the photic sneeze reflex (PSR), also known as the “sun sneeze.” This reflex occurs when exposure to bright light, particularly sunlight, triggers sneezing. What is the Photic Sneeze Reflex? The photic sneeze reflex is a phenomenon where sudden exposure to bright light, particularly sunlight, triggers sneezing. This reflex isn’t exclusive to sunlight; any abrupt transition to bright light, such as from a camera flash or stepping from a dim room into a well-lit space, may also cause it. The medical term for this reflex is “autosomal dominant compelling helio-ophthalmic outburst” ACHOO syndrome, which simply means uncontrollable sneezing in response to sunlight. The reflex typically begins with a tickling sensation in the nose, followed by one or more sneezes when exposed to light. Interestingly, the phenomenon wasn’t formally studied until the 1950s, when French researcher Jean Sedan observed that some of his patients sneezed in response to the light from his ophthalmoscope, a tool used to examine the eyes. He realized that various types of bright light could trigger sneezing. What Causes a Photic Sneeze Reflex? The photic sneeze reflex is a curious phenomenon where sneezing is triggered by sudden exposure to bright light. This reflex doesn’t occur just because of bright light alone, but rather due to a rapid change in light intensity. For example, stepping into direct sunlight after being in a dark room or driving through a tunnel on a sunny day and sneezing upon exiting are common triggers. The exact cause of this reflex isn’t fully understood, but scientists have a few theories. One leading idea is that it involves a mix-up in the brain’s signaling system. When bright light hits the eyes, it stimulates the optic nerve, which helps us see. In people with the photic sneeze reflex, this stimulation might accidentally trigger the trigeminal nerve, which is responsible for sneezing. This overlap in nerve signals could be why a sudden burst of light may cause sneezing. While the precise reason for this reflex and its purpose are still unclear, this explanation of nerve misfiring is the most commonly accepted one. The Genetics Behind the Sneeze Reflex Research indicates that this reflex is inherited and follows an autosomal dominant pattern. Researchers have identified several genetic markers that can help predict if you’re likely to sneeze in response to sunlight. Among the genes associated with this trait are ZEB2, found on chromosome 2, and NRF2 found on chromosome 15, both of which are associated with nervous system function and sensitivity. Additionally this means if one parent has photic sneeze reflex (PSR), there’s a 50% chance their child will inherit it too. However, the exact genetic mechanisms underlying PSR are still being explored. Scientists are still studying the genetic factors behind PSR. Variants known as single nucleotide polymorphisms (SNPs) in this gene may lead to a more sensitive nervous system, making someone more prone to PSR. SNPs in other genes play a role too, for example, having a C instead of a T-allele in the genetic marker rs10427522 which is in between genes SUMO3 and PTTG1IP is linked to a higher likelihood of developing PSR. Understanding the genetic causes of PSR is crucial as it could provide insights into human genetics and related conditions like photosensitive epilepsy. Studies of these genetic markers help in identifying the biological mechanisms behind the reflex and how they might be linked to other genetic disorders. In addition to t"
+    },
+    {
+      "n": 2,
+      "titulo": "The Genetic Roots of the Photic Sneeze Reflex",
+      "url": "https://lifedna.com/dna-blog/genetics-photic-sneeze-reflex",
+      "dominio": "lifedna.com",
+      "trecho": "Research indicates that this reflex is inherited and follows an autosomal dominant pattern. Researchers have identified several genetic markers that can help predict if you’re likely to sneeze in response to sunlight. Among the genes associated with this trait are ZEB2, found on chromosome 2, and NRF2 found on chromosome 15, both of which are associated with nervous system function and sensitivity. Additionally this means if one parent has photic sneeze reflex (PSR), there’s a 50% chance their [...] The photic sneeze reflex (PSR), also known as “sun sneeze,” affects 18-35% of people and is triggered by sudden exposure to bright light, particularly sunlight. PSR may be caused by any abrupt transition to bright light, not just sunlight, such as stepping from a dim room into a well-lit space or from a camera flash. Genetic disposition to PSR follows an autosomal dominant inheritance pattern",
+      "completo": "The Genetic Roots of the Photic Sneeze Reflex Date of content: Written by: Catherine Alcalde Reviewed by: Maarit Tiirikainen, PhD Facebook(opens in a new tab)Twitter(opens in a new tab)LinkedIn(opens in a new tab) Woman sneezing in the daylight, illustrating the genetic cause behind the photic sneeze reflex Disclaimer: This article is for informational purposes only and is not intended to diagnose any conditions. LifeDNA does not provide diagnostic services for any conditions mentioned in this or any other article. Ever step outside on a sunny day and feel an urge to sneeze? If so, you might be among the 18-35% of people who experience the photic sneeze reflex (PSR), also known as the “sun sneeze.” This reflex occurs when exposure to bright light, particularly sunlight, triggers sneezing. What is the Photic Sneeze Reflex? The photic sneeze reflex is a phenomenon where sudden exposure to bright light, particularly sunlight, triggers sneezing. This reflex isn’t exclusive to sunlight; any abrupt transition to bright light, such as from a camera flash or stepping from a dim room into a well-lit space, may also cause it. The medical term for this reflex is “autosomal dominant compelling helio-ophthalmic outburst” ACHOO syndrome, which simply means uncontrollable sneezing in response to sunlight. The reflex typically begins with a tickling sensation in the nose, followed by one or more sneezes when exposed to light. Interestingly, the phenomenon wasn’t formally studied until the 1950s, when French researcher Jean Sedan observed that some of his patients sneezed in response to the light from his ophthalmoscope, a tool used to examine the eyes. He realized that various types of bright light could trigger sneezing. What Causes a Photic Sneeze Reflex? The photic sneeze reflex is a curious phenomenon where sneezing is triggered by sudden exposure to bright light. This reflex doesn’t occur just because of bright light alone, but rather due to a rapid change in light intensity. For example, stepping into direct sunlight after being in a dark room or driving through a tunnel on a sunny day and sneezing upon exiting are common triggers. The exact cause of this reflex isn’t fully understood, but scientists have a few theories. One leading idea is that it involves a mix-up in the brain’s signaling system. When bright light hits the eyes, it stimulates the optic nerve, which helps us see. In people with the photic sneeze reflex, this stimulation might accidentally trigger the trigeminal nerve, which is responsible for sneezing. This overlap in nerve signals could be why a sudden burst of light may cause sneezing. While the precise reason for this reflex and its purpose are still unclear, this explanation of nerve misfiring is the most commonly accepted one. The Genetics Behind the Sneeze Reflex Research indicates that this reflex is inherited and follows an autosomal dominant pattern. Researchers have identified several genetic markers that can help predict if you’re likely to sneeze in response to sunlight. Among the genes associated with this trait are ZEB2, found on chromosome 2, and NRF2 found on chromosome 15, both of which are associated with nervous system function and sensitivity. Additionally this means if one parent has photic sneeze reflex (PSR), there’s a 50% chance their child will inherit it too. However, the exact genetic mechanisms underlying PSR are still being explored. Scientists are still studying the genetic factors behind PSR. Variants known as single nucleotide polymorphisms (SNPs) in this gene may lead to a more sensitive nervous system, making someone more prone to PSR. SNPs in other genes play a role too, for example, having a C instead of a T-allele in the genetic marker rs10427522 which is in between genes SUMO3 and PTTG1IP is linked to a higher likelihood of developing PSR. Understanding the genetic causes of PSR is crucial as it could provide insights into human genetics and related conditions like photosensitive e"
+    },
+    {
+      "n": 3,
+      "titulo": "Photic Sneeze Reflex: Why Sunlight Makes You Sneeze",
+      "url": "https://www.genesunveiled.com/post/photic-sneeze-reflex-genetics",
+      "dominio": "genesunveiled.com",
+      "trecho": "The two letters at this marker are C and T. In the original European-ancestry study, the C allele was associated with higher odds of reporting light-triggered sneezing. In the later Chinese study, the T allele was associated with higher odds. Both studies linked the same marker to the reflex, but they did not agree on which allele was associated with higher odds \\[R, R]. Ancestry could certainly play a role. [...] Genetics appears to play a role. In 2010, researchers compared DNA data with survey answers from roughly 5,400 participants and identified a statistically strong association between the photic sneeze reflex and rs10427255, a marker on chromosome 2 \\[R]. [...] In 2019, a separate study of 3,417 Chinese participants also found a strong association with rs10427255. About one in four people in that study reported the reflex. The researchers identified another associated marker on c",
+      "completo": "Why Does Sunlight Make You Sneeze? The Photic Sneeze Reflex You step out of a dim movie theater into bright sunlight. A few seconds later, you sneeze. Your friend walks out beside you and feels nothing. That difference is a real trait called the photic sneeze reflex , and research suggests that genetics helps explain why some people experience it \\[R]. What Is the Photic Sneeze Reflex? The photic sneeze reflex is the tendency to sneeze after sudden exposure to bright light. Sunlight is a familiar trigger, especially when you go from a darker space into the open. You may also see it called ACHOO syndrome \\[R]. Why should light hitting your eyes make your nose feel like it needs to sneeze? Researchers haven’t settled on one explanation. A small study that recorded brain activity during light exposure found differences in how people with the reflex responded to visual stimulation. The researchers proposed that visual processing and areas involved in body sensation may both play a role \\[R]. Is Sneezing in Sunlight Genetic? Genetics appears to play a role . In 2010, researchers compared DNA data with survey answers from roughly 5,400 participants and identified a statistically strong association between the photic sneeze reflex and rs10427255, a marker on chromosome 2 \\[R]. In 2019, a separate study of 3,417 Chinese participants also found a strong association with rs10427255. About one in four people in that study reported the reflex. The researchers identified another associated marker on chromosome 3, which supports the idea that more than one genetic region contributes to the trait \\[R]. What Does rs10427255 Tell You? The two letters at this marker are C and T . In the original European-ancestry study, the C allele was associated with higher odds of reporting light-triggered sneezing. In the later Chinese study, the T allele was associated with higher odds. Both studies linked the same marker to the reflex, but they did not agree on which allele was associated with higher odds \\[R, R]. Ancestry could certainly play a role. There’s another useful distinction: the studies looked at whether people reported the reflex . They don’t tell you how many times you’ll sneeze, how strong those sneezes will be, or whether you’re more prone to allergies. If you already know that stepping into sunlight makes you sneeze, your experience tells you more about whether you have the reflex than this one marker can. Explore the Photic Sneeze Reflex in Your DNA Already have a raw DNA file? The Photic Sneeze Reflex report in GenesUnveiled’s paid Traits collection checks rs10427255 . If the marker is present in your file, you can see your genotype and how it relates to the research alongside your other supported trait results."
+    },
+    {
+      "n": 4,
+      "titulo": "Sun Sneezing | AncestryDNA® Traits Learning Hub",
+      "url": "https://www.ancestry.com/c/traits-learning-hub/photic-sneeze-reflex",
+      "dominio": "ancestry.com",
+      "trecho": "Researchers have also discovered that photic sneeze reflex is more common among females and Caucasians. In one study, 94.3% of the photic sneezers were white, and 67% were female. Scientists aren't sure why this is true, but it's possible that genetics are responsible for these trends. What Science Says About Sun Sneezing [...] Skip Ancestry main menuMain MenuImage 1: Ancestry Home Home Trees Search Memories DNA Learn Subscribe Cart 0 Help Sign In HomeSubscribe Loading Support Center Ancestry Academy Community Hire an expert Site Status . He figured out that many types of bright light made them sneeze. Genetics of the Photic Sneeze Reflex Whether or not bright light makes people sneeze is at least partially determined by genetics. [...] A photic sneeze doesn't mean you have a sun allergy or that you’re allergic to being outside. There are other triggers for this kind of sneezing in addit",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "A genome-wide association study on photic sneeze reflex in the Chinese population | Scientific Reports",
+      "url": "https://www.nature.com/articles/s41598-019-41551-0",
+      "dominio": "nature.com",
+      "trecho": "Photic sneeze reflex (PSR) is an interesting but yet mysterious phenotype featured by individuals’ response of sneezing in exposure to bright light. To uncover the underlying genetic markers (single nucleotide polymorphisms, SNPs), a genome-wide association study (GWAS) was conducted exclusively in a Chinese population of 3417 individuals (PSR prevalence at 25.6%), and reproducibly identified both a replicative rs10427255 on 2q22.3 and a novel locus of rs1032507 on 3p12.1 in various effect [...] Photic sneeze reflex (PSR), also known as autosomal dominant compulsive helio-ophthalmic outbursts (ACHOO) syndrome14, refers to uncontrollable reflexive sneezing in response to sudden exposure to bright light. Sneezing is generally a protective reflex expelling particles and irritants from the nasal cavity, but it is a puzzle how bright light could stimulate the sneeze reflex, and evolutionarily",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Photic Sneeze Reflex: ACHOO Syndrome & Sneezing at the Sun",
+      "url": "https://www.allaboutvision.com/conditions/related/photic-sneeze-reflex",
+      "dominio": "allaboutvision.com",
+      "trecho": "The specific genetic variation that leads to ACHOO syndrome isn’t known, but it’s possible that it involves more than one change or gene. It’s relatively common, with around 18% to 35% of people estimated to have it. The sex distribution is not fully established — some studies have reported a higher prevalence in females, while others have found a slightly higher male prevalence. Photic sneeze has been suggested to be more common in people who smoke and people with a deviated septum. People [...] Both natural light (from the sun) and artificial light (from electricity) can cause sneezing. Causes of photic sneeze reflex What causes the photic sneeze reflex isn’t known for sure. The condition itself is a genetic disorder, meaning it’s inherited. But the pathophysiology, or how your body responds to a disease and how it progresses, is unclear. The processes that lead to sneezing in response",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Você espirra com o sol?",
+    "gancho_tela": "Espirro com sol?",
+    "assunto_visual": "bright sunlight and a person sneezing",
+    "gancho_imagem_prompt": "bright sunlight shining directly into a person's eyes causing a sneeze, dramatic lighting, detailed",
+    "cenas": [
+      {
+        "fala": "Cerca de dezoito a trinta e cinco porcento da população mundial sofre do reflexo fótico de espirro.",
+        "tela": "18% a 35% da população",
+        "imagem_prompt": "a large group of people silhouetted against a bright sunny sky, representing a population"
+      },
+      {
+        "fala": "É uma condição genética que afeta muitas pessoas.",
+        "tela": "Condição genética",
+        "imagem_prompt": "a strand of dna glowing with bright sunlight reflecting on it"
+      },
+      {
+        "fala": "Ela faz a pessoa espirrar quando é exposta repentinamente a uma luz muito brilhante.",
+        "tela": "Luz muito brilhante",
+        "imagem_prompt": "a bright sunlight beam hitting someone's face suddenly outdoors"
+      },
+      {
+        "fala": "A luz solar é um dos exemplos mais comuns.",
+        "tela": "Luz solar",
+        "imagem_prompt": "bright sun shining in a clear blue sky during the day"
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "Por que a luz do sol faz algumas pessoas espirrar?",
+    "descricao": "Descubra o reflexo fótico de espirro, uma condição genética que afeta parte da população mundial ao ver a luz do sol.",
+    "hashtags": [
+      "curiosidades",
+      "corpo",
+      "ciencia",
+      "fatos"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra o reflexo fótico de espirro, uma condição genética que afeta parte da população mundial ao ver a luz do sol.\n\nFontes:\n• blog.lifedna.com — https://blog.lifedna.com/dna-blog/genetics-photic-sneeze-reflex\n• lifedna.com — https://lifedna.com/dna-blog/genetics-photic-sneeze-reflex\n• genesunveiled.com — https://www.genesunveiled.com/post/photic-sneeze-reflex-genetics\n• nature.com — https://www.nature.com/articles/s41598-019-41551-0\n• allaboutvision.com — https://www.allaboutvision.com/conditions/related/photic-sneeze-reflex\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#curiosidades #corpo #ciencia #fatos"
+  },
+  "duracao_estimada": 24,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-24T10:12:17.587Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 163,
+  "mensagens": [
+    163
+  ]
+}

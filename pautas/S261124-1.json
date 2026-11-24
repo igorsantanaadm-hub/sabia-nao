@@ -1,0 +1,159 @@
+{
+  "id": "S261124-1",
+  "criada_em": "2026-11-24T10:12:17.587Z",
+  "status": "aguardando",
+  "tema": "A invenção do Velcro",
+  "categoria": "objetos do dia a dia",
+  "nota": 9,
+  "ideia": {
+    "tema": "A invenção do Velcro",
+    "categoria": "objetos do dia a dia",
+    "fato": "O fecho de contato conhecido como Velcro foi inventado em 1941 pelo engenheiro suíço George de Mestral após ele notar como as sementes de bardana grudavam tenazmente no pelo de seu cachorro e em suas próprias roupas.",
+    "por_que_surpreende": "Mostra como a observação da natureza (biomimética) em uma simples caminhada com um animal de estimação gerou um dos materiais mais usados no mundo moderno.",
+    "busca": "George de Mestral Velcro invention burrs",
+    "nota_surpresa": 8,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O fecho de contato conhecido como Velcro foi inventado pelo engenheiro suíço George de Mestral após ele notar como as sementes de bardana grudavam no pelo de seu cachorro e em suas roupas.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "A inspiração ocorreu em 1941 após uma viagem de caça.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          1,
+          3
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O fecho de contato conhecido como Velcro foi concebido pelo engenheiro suíço George de Mestral após ele notar como as sementes de bardana grudavam no pelo de seu cachorro e em suas roupas após uma viagem de caça em 1941, embora o desenvolvimento completo e a patente tenham levado anos de experimentação.",
+    "ressalvas": "A fonte [6] menciona o ano de 1948, mas as fontes oficiais da Velcro [1, 3] e outras [4, 5] apontam 1941 para o momento da inspiração/descoberta inicial. O processo de desenvolvimento e patenteamento levou mais de uma década.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente confirmado pelas fontes, com divergência menor apenas no ano citado por uma das fontes secundárias, mas superado pela documentação oficial da marca.",
+    "ajustes": [
+      "rebaixei \"A inspiração ocorreu em 1941 após uma viagem de ca…\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Who Invented VELCRO® Brand Fasteners? The Story of George de Mestral",
+      "url": "https://www.velcro.com/news-and-blog/2026/02/an-idea-that-stuck-how-george-de-mestral-invented-the-velcro-fastener",
+      "dominio": "velcro.com",
+      "trecho": "He examined the burrs under a microscope and saw thousands of tiny hooks. Those hooks latched onto the little loops in his trousers’ fabric and also his dog’s fur. The burr wasn’t using glue or sap—it was using structure. That insight sparked the core idea behind the VELCRO® Brand’s original fastener. If nature can make a hook and loop connection that closes and pulls apart cleanly, then surely there was a way to manufacture a fastener to do the same thing. [...] FAQs Swiss engineer George de Mestral invented VELCRO® Brand hook and loop fasteners. He got the idea after burrs from burdock plants clung to his clothes and his dog’s fur. The idea began in 1941, but it took years to develop. De Mestral filed for Swiss patent protection in 1951, and his first Swiss patent was issued on March 16, 1954. [...] Long before VELCRO® Brand fasteners existed, George de Mestral (the innovator behind th",
+      "completo": "USA How George de Mestral Invented the VELCRO® Brand Fastener February 11, 2026September 11, 2026 Graphic reading “George de Mestral and the invention of the VELCRO® Brand fastener,” showing a microscope, hook and loop structures and natural burr inspiration Parts of this article reference reporting published by New York Magazine’s Vindicated section in 2016. Long before VELCRO® Brand fasteners existed, George de Mestral (the innovator behind them) was already inventing. He filed a patent for a toy airplane at age 12. But the idea that changed fastening came in 1941, after burrs clung to his clothes and to his dog’s coat on a hunting trip. Curious about why they held so securely, he studied the burrs under a microscope. What he found launched years of work to turn that natural mechanism into a manufactured fastener system. Join us on a journey that explains how de Mestral went from microscope to manufacturing milestones, through patents and naming, to adoption in aerospace and fashion and, finally, his legacy. Table of Contents When Was the VELCRO® Brand Fastener Invented and Who Invented It? In 1941 , George de Mestral was on a hunting trip and noticed that both his pants and his Irish Pointer’s coat were covered in burrs from a burdock plant . Instead of brushing them off and moving on, de Mestral did what great inventors do. He asked one question: why does this work so well? He examined the burrs under a microscope and saw thousands of tiny hooks . Those hooks latched onto the little loops in his trousers’ fabric and also his dog’s fur. The burr wasn’t using glue or sap—it was using structure. That insight sparked the core idea behind the VELCRO® Brand’s original fastener. If nature can make a hook and loop connection that closes and pulls apart cleanly, then surely there was a way to manufacture a fastener to do the same thing. Turning Burrs into Hook and Loop Burdock burrs clinging to fabric, the natural inspiration George de Mestral studied before inventing the VELCRO® Brand hook and loop fastener. De Mestral’s idea was simple: replicate the burr mechanism by pairing tiny hooks with simple loops of fabric. Press the two sides together, and the hooks catch the loops, creating a fastener that can open and close again and again. The hard part came next. Turning tiny hooks and loops into something consistent, durable and repeatable meant solving a manufacturing problem, not just a design problem. The First Roadblock: Scaling the Hooks Biomimicry De Mestral visited fabric manufacturing plants across Europe in search of a partner capable of producing his demanding design—many were skeptical of the idea. While the loop side proved relatively easy to weave, the hook side posed a far greater challenge. The hooks had to do two things at once: remain firm enough to hold when pressed together, yet flexible enough to release when pulled apart. After years of rejection, he found the necessary manufacturing expertise in Lyon, France . There, experimentation led him to nylon, a material with the durability and “memory” required to retain the hook’s shape through repeated use. With a viable base material identified, de Mestral applied for and received a patent in 1955 and took out a $150,000 loan to continue development. He also founded a manufacturing company, naming it Velcro, a portmanteau of the French words velours (velvet) and crochet (hook). With these pieces in place, he could finally produce prototype hook surfaces and pair them with a separate woven loop fabric, moving the invention closer to commercial reality. Turning Prototypes into Production Swiss engineer George de Mestral, inventor of hook and loop Proving the concept was only step one. The next challenge was repeatability. Early hooks could only be made by hand, making them slow and difficult to produce at scale. As money ran out, George de Mestral holed up in a tiny cabin in the village of Commugny in the Swiss Alps, determined to solve the problem. The issue lay in th"
+    },
+    {
+      "n": 2,
+      "titulo": "Human-Made Inventions That Already Exist in Nature - Business Insider",
+      "url": "https://www.businessinsider.com/6-man-made-inventions-that-already-exist-in-nature-biomimicry-2016-5",
+      "dominio": "businessinsider.com",
+      "trecho": "Swiss engineer George de Mestral observed the burrs from the burdock plant that latched on to his pants (and his dog) after a hunting trip. He found that the seeds' tiny hooks allowed them to stick to things with loops, like the cotton fibers of pants. It took Mestral over a decade of experimentation to replicate it perfectly into what he called the \"zipperless-zipper\" and is today known as Velcro brand hook and loop. Source: Today I Found Out SONAR — dolphins do it too [...] From the wheel to the rocket, humans have invented a marvelous lot. But it might surprise you to learn that many of our inventions are not original or unique. Many of them already exist in nature. And sometimes, these natural versions are even more sophisticated than the human-made ones. Here some examples that show how incredibly advanced nature is: Velcro — inspired by the burdock plant [...] Geckos stick to surfa",
+      "completo": "From the wheel to the rocket, humans have invented a marvelous lot. But it might surprise you to learn that many of our inventions are not original or unique. Many of them already exist in nature. And sometimes, these natural versions are even more sophisticated than the human-made ones. Here some examples that show how incredibly advanced nature is: Velcro — inspired by the burdock plant Swiss engineer George de Mestral observed the burrs from the burdock plant that latched on to his pants (and his dog) after a hunting trip. He found that the seeds' tiny hooks allowed them to stick to things with loops, like the cotton fibers of pants. It took Mestral over a decade of experimentation to replicate it perfectly into what he called the \"zipperless-zipper\" and is today known as Velcro brand hook and loop. Source: Today I Found Out SONAR — dolphins do it too The sinking of the Titanic in 1912 prompted researchers to try and develop technology to detect objects in water. In 1915, French physicist Paul Langevin invented a system designed to utilize sound waves and their echoes to locate objects underwater; today we know it as SONAR. While this technology is fairly new for humans, some animals have always used echolocation to navigate, hunt, and forage. Bats and dolphins, for example, emit sounds and listen to the echoes to detect and locate objects around them. Suction cups Suction cups are magical tools that can be used to attach or tightly grip flat surfaces. Using principles of vacuum and pressure, these objects can be used to stick objects to walls or even scale tall buildings. The first human patents for an version of suction cups were filed during the 1860s. However, octopus suckers are a much more advanced version of the human-made kind, with tiny concentric grooves on the edges of every sucker allowing the animal to grasp uneven surfaces even underwater. Source: Scientific American Shinkansen bullet train — you can thank the Kingfisher Bullet trains were initially designed to mimic bullets, and while initial versions of them were met with success, they had one problem: they'd emit a loud thunderous noise when exiting tunnels. But Eji Nakatsu, one of the engineers at the Japanese rail company that made the bullet trains who was also an avid bird-watcher, observed that he could apply the structure of the Kingfisher's beak to the bullet trains, which not only solved the noise problem, but also increased energy efficiency and permitted faster speeds. Sources: San Diego Zoo, EarthSky, Bloomberg Tape Scotch tape was invented by Richard Gurley Drew in 1922. As a lab technician at 3M, he delivered samples of sandpaper to local automotive shops, where he often overheard workers complaining about the residue from the tape they used while painting the cars. For two years, Drew experimented with various adhesives, trying to come up with one that wouldn't leave any residue once it was peeled off. Eventually, this resulted in Scotch Tape. Geckos stick to surfaces without adhesives thanks to millions of microscopic hairs on the bottom of their toes. By simply changing the direction of the hairs, geckos can break the grip — no sticky residues here. Brighter lightbulbs The outer coating of LED bulbs reflects some of the light inwards, reducing its efficiency and brightness. Struggling to overcome this problem, an international team of researchers looked to the firefly lantern. They found that the lanterns had an exoskeleton which was jagged with protruding scales and a tilted slope. This prevented reflection and let most of the light out. Nicolas André at the University of Sherbrooke in Canada used lasers to create a similar texture on LEDs and saw that they shone with 1.5 times more intensity. “The most important aspect of this work is that it shows how much we can learn by carefully observing nature,” Annick Bay, a PhD student at the University of Namur who took part in the study, told The Optical Society. Source: The Optical Society"
+    },
+    {
+      "n": 3,
+      "titulo": "The Story of VELCRO® Brand Fasteners - From Discovery to Now",
+      "url": "https://www.velcro.com/original-thinking/our-story",
+      "dominio": "velcro.com",
+      "trecho": "In 1941, the inventor of VELCRO® Brand fasteners, Swiss engineer George de Mestral, returned from a hunting trip in the Alps to discover burrs clinging to his wool pants and his dog’s fur. Curious about what made them stick, he examined them under a microscope and found tiny hooks gripping the fur. This moment of insight sparked a bold idea: could nature’s fastening system be reimagined through human ingenuity? [...] Inspired by the elegance of this natural mechanism, George de Mestral devoted years to transforming his vision into reality. He tested countless materials, searching for one that could mimic the burr’s hook structure with strength and reliability. In Lyon, France, he discovered nylon—a synthetic fiber with the ideal durability and “memory” for his design. This discovery was a turning point. [...] While the loop component was straightforward to produce, creating thousands of ",
+      "completo": "USA The Story of VELCRO® Brand Fasteners The Story of VELCRO® Brand Fasteners Changing the World How ORIGINAL THINKING® sparked a fastening revolution The story of VELCRO® Brand hook and loop began when one curious glance at a burr led to a question that wouldn’t let go. That moment of inspiration opened the door to an invention that reshaped how people connect objects in their everyday lives. What started in nature now supports millions of tasks across the globe, always marked by the familiar “rip” that tells users their connection is secure. Today, hook and loop is everywhere. Born from ORIGINAL THINKING® and relentless curiosity, it continues to shape industries and redefine convenience for millions around the world. Discovery When was VELCRO® Brand hook and loop invented? In 1941 , the inventor of VELCRO® Brand fasteners, Swiss engineer George de Mestral , returned from a hunting trip in the Alps to discover burrs clinging to his wool pants and his dog’s fur . Curious about what made them stick, he examined them under a microscope and found tiny hooks gripping the fur. This moment of insight sparked a bold idea: could nature’s fastening system be reimagined through human ingenuity? Burr caught in dog's fur, illustrating how the story of VELCRO® Brand fasteners began De Mestral named his company, Velcro Companies, an amalgam of the French words “Velour” (velvet) and “Crochet” (hook). Development Who developed VELCRO® Brand fasteners? Inspired by the elegance of this natural mechanism, George de Mestral devoted years to transforming his vision into reality. He tested countless materials, searching for one that could mimic the burr’s hook structure with strength and reliability. In Lyon, France, he discovered nylon—a synthetic fiber with the ideal durability and “memory” for his design. This discovery was a turning point. While the loop component was straightforward to produce, creating thousands of tiny hooks proved challenging and required further innovation. De Mestral developed a specialized device, inspired by the mechanics of barbershop clippers, to trim loops into hooks. This device brought his concept to life, laying the foundation for the first hook and loop fastener. Once the concept was proven, de Mestral faced the challenge of bringing his invention to the world. From Patents to Global Adoption The birth of the VELCRO® Brand and its journey worldwide In 1951 , de Mestral filed his original patent in Switzerland, which was granted in 1954 . Also, in ‘54, the VELCRO® trademark was born—its name inspired by the French words velour (velvet) and crochet (hook) . Patent for VELCRO® Brand hook and loop, looking into who was the inventor of VELCRO® Brand fasteners. By 1955, the innovation had crossed oceans, securing a US patent and registrations across Europe and Canada. This marked the start of a global movement that would redefine fastening technology. Expanding Possibilities Across Industries How VELCRO® Brand fasteners transformed everyday life As demand grew, Manchester, New Hampshire, became home to the first US manufacturing facility , chosen for its textile expertise. From this foundation, VELCRO® Brand fasteners began transforming everyday life and entire industries— starting with footwear and apparel in the late 1960s . Soon after, NASA relied on our fasteners during the Apollo 11 mission to secure tools and equipment in zero gravity, proving their strength in the most challenging environment imaginable. 1985 marked a turning point as Velcro Companies began supplying MIL-SPEC hook and loop tapes to the US Military , setting new standards for durability. By 1988 , VELCRO® Brand fasteners revolutionized automotive seating —molded hook products replaced wires and hog rings, reducing labor and injury risk while improving design and efficiency. A new chapter unfolded in 1992 when VELCRO® Brand HTH plastic hook tabs appeared on Huggies® Supreme diapers . This breakthrough gave caregivers a simpler, more comfortable w"
+    },
+    {
+      "n": 4,
+      "titulo": "How Did a Walk in the Woods Lead to the Invention of VELCRO® Fasteners? | National Inventors Hall of Fame®",
+      "url": "https://www.invent.org/blog/inventors/walk-in-the-woods-velcro",
+      "dominio": "invent.org",
+      "trecho": "Seeing the efficiency of the burr’s hooks, de Mestral was inspired to apply the same kind of design to develop a useful product. This approach to invention is called biomimicry— solving human problems by emulating designs, systems and processes found in nature. Mimicking the burr’s design, de Mestral thought he could create a product with thousands of tiny hooks and combine it with fabric loops for the hooks to catch, resulting in a reliable fastening system. [...] Curious, de Mestral decided to bring a burr home with him so he could examine it under a microscope. He found that the burr was covered in thousands of tiny hooks, which allowed it to firmly cling to the looped threads of his clothing and the strands of his dog’s coat. Nature’s design allowed the burr to travel by hooking onto nearly anything that happened to pass by, helping it to spread the seeds it contained. [...] It was i",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Inventor Spotlight: George de Mestral | Council for Innovation Promotion (C4IP)",
+      "url": "https://c4ip.org/inventor-spotlight-george-de-mestral",
+      "dominio": "c4ip.org",
+      "trecho": "After nearly a decade of experimentation, de Mestral succeeded in using nylon to reproduce the burrs’ hook-and-loop mechanism, an innovation he patented in 1955. De Mestral founded a company called Velcro (for “velour crochet” in French, or velvet hooks in English) to manufacture his invention. + Today, the company is estimated to be worth over $300 million and serves a global market worth over $3.6 billion. [...] Skip to content Council for Innovation Promotion (C4IP) logo Main MenuMenu Inventor Spotlight: George de Mestral C4IP is recognizing George de Mestral (1907-1990), whose invention of Velcro fasteners has become an integral part of products from clothing to spaceships. De Mestral was a Swiss engineer who conceived the idea for the “hook-and-loop” fastener after noticing burrs clinging to his clothes and his dog’s fur, then studying the burrs’ hooks under a microscope. [...] De M",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "The Inspiration Behind VELCRO Fasteners - Business Insider",
+      "url": "https://www.businessinsider.com/the-amazing-story-behind-the-annoying-inspiration-for-velcro-2016-5",
+      "dominio": "businessinsider.com",
+      "trecho": "It's not every day you're walking your dog when you suddenly get the idea for a remarkable invention. But that's precisely what happened in 1948 when Swiss engineer George de Mestral was on a hunting trip in the Alps. During this trip, de Mestral and his dog were subjected to the annoyances of having burr, a small seed with hooks, get trapped on their clothes and fur. [...] Studying this seemingly irritating pod, de Mestral observed that each of the burrs were covered with what looked like small hooks or teeth. These hooks latched onto anything with microscopic loops. Nothing was safe from the jaws of the burr's teeth. [...] De Mestral then received the inspiration for the \"velour\" and \"crochet\" fabric fastener. After filing a patent for his contraption, the VELCRO brand was established. Since then, it has accrued over 400 patents and is used in a wide array of different applications: ev",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Você conhece a origem do Velcro?",
+    "gancho_tela": "A origem do Velcro",
+    "assunto_visual": "a Velcro fastener",
+    "gancho_imagem_prompt": "A close-up shot of a Velcro fastener showing the hook and loop sides pressed together",
+    "cenas": [
+      {
+        "fala": "Em mil novecentos e quarenta e um, o engenheiro suíço George de Mestral foi caçar.",
+        "tela": "Ano 1941",
+        "imagem_prompt": "A Swiss engineer in the countryside holding a hunting rifle"
+      },
+      {
+        "fala": "Ele notou sementes de bardana grudadas no pelo de seu cachorro e em suas roupas.",
+        "tela": "Sementes no pelo",
+        "imagem_prompt": "Burdock seeds stuck on a dog fur and fabric clothing"
+      },
+      {
+        "fala": "Isso o inspirou a conceber o famoso fecho de contato conhecido como Velcro.",
+        "tela": "Inpiração para o Velcro",
+        "imagem_prompt": "Burdock seeds next to a modern Velcro fastener"
+      },
+      {
+        "fala": "Porém, o desenvolvimento completo e a patente levaram anos de experimentação.",
+        "tela": "Anos de experimentos",
+        "imagem_prompt": "Scientific tools and a notebook on a wooden desk"
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "A curiosa origem do Velcro",
+    "descricao": "Descubra como sementes de bardana e um cachorro inspiraram a criação do famoso fecho Velcro.",
+    "hashtags": [
+      "curiosidades",
+      "historia",
+      "ciencia",
+      "invetos"
+    ],
+    "produto": "tênis com fecho Velcro",
+    "descricao_final": "Descubra como sementes de bardana e um cachorro inspiraram a criação do famoso fecho Velcro.\n\nFontes:\n• velcro.com — https://www.velcro.com/news-and-blog/2026/02/an-idea-that-stuck-how-george-de-mestral-invented-the-velcro-fastener\n• businessinsider.com — https://www.businessinsider.com/6-man-made-inventions-that-already-exist-in-nature-biomimicry-2016-5\n• velcro.com — https://www.velcro.com/original-thinking/our-story\n• invent.org — https://www.invent.org/blog/inventors/walk-in-the-woods-velcro\n• c4ip.org — https://c4ip.org/inventor-spotlight-george-de-mestral\n• businessinsider.com — https://www.businessinsider.com/the-amazing-story-behind-the-annoying-inspiration-for-velcro-2016-5\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#curiosidades #historia #ciencia #invetos"
+  },
+  "duracao_estimada": 27,
+  "alertas": [
+    "detalhe sem fonte: Em mil novecentos e quarenta e um",
+    "detalhe sem fonte: foi caçar",
+    "detalhe sem fonte: Porém, o desenvolvimento completo e a patente levaram anos de experimentação"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-24T10:12:17.587Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 162,
+  "mensagens": [
+    162
+  ]
+}
