@@ -107,10 +107,10 @@ async function publicarFacebook(arquivo, legenda) {
 }
 
 // ------------------------------------------------------------------ legenda
-// A mesma nas duas redes: título, descrição com as fontes, "Vídeo feito com IA" e hashtags (montadas pelo código).
+// A mesma no Instagram e no Facebook, montada pelo código (regras.js → legendaRede): fontes só com o nome do site,
+// porque link na legenda não abre nessas redes.
 function legendaDaPauta(pauta) {
-  const k = pauta.roteiro || {};
-  return (String(k.titulo || '').trim() + '\n\n' + String(k.descricao_final || k.descricao || '').trim()).slice(0, 2200);
+  return require('./regras').legendaRede(pauta, 'instagram');
 }
 
 // ------------------------------------------------------------------ validade do token

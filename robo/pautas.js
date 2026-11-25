@@ -91,9 +91,9 @@ async function escrever(cfg, ideia, checagem, extra) {
     cenas: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
       fala: { type: 'STRING' }, tela: { type: 'STRING' }, imagem_prompt: { type: 'STRING' },
     }, required: ['fala', 'tela', 'imagem_prompt'] } },
-    fechamento_fala: { type: 'STRING' }, titulo: { type: 'STRING' }, descricao: { type: 'STRING' },
+    fechamento_fala: { type: 'STRING' }, titulo: { type: 'STRING' }, descricao: { type: 'STRING' }, pergunta: { type: 'STRING' },
     hashtags: { type: 'ARRAY', items: { type: 'STRING' } }, produto: { type: 'STRING' },
-  }, required: ['gancho_fala', 'gancho_tela', 'assunto_visual', 'gancho_imagem_prompt', 'cenas', 'fechamento_fala', 'titulo', 'descricao', 'hashtags', 'produto'] };
+  }, required: ['gancho_fala', 'gancho_tela', 'assunto_visual', 'gancho_imagem_prompt', 'cenas', 'fechamento_fala', 'titulo', 'descricao', 'pergunta', 'hashtags', 'produto'] };
   const confirmadas = checagem.afirmacoes.filter(a => a.status === 'CONFIRMADO').map(a => '- ' + a.texto).join('\n');
   const pedido = 'FATO CHECADO: ' + checagem.fato_corrigido + '\nAFIRMAÇÕES CONFIRMADAS:\n' + confirmadas +
     (checagem.ressalvas ? '\nRESSALVAS (não afirme o contrário disso): ' + checagem.ressalvas : '') + '\nCATEGORIA: ' + ideia.categoria +

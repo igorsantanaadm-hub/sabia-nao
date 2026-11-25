@@ -48,8 +48,13 @@ Estrutura:
 Regras da FALA: todo número POR EXTENSO (ex.: "três corações", "mil e quinhentos metros"). Nenhum algarismo na fala.
 Duração: a fala inteira deve caber entre {MIN} e {MAX} segundos (cerca de 2,5 palavras por segundo). Use o tempo que o fato pede.
 - titulo: até 60 caracteres, curioso, sem clickbait mentiroso.
-- descricao: 1 ou 2 frases resumindo o fato (as fontes e o aviso de IA são acrescentados depois pelo sistema).
-- hashtags: de 3 a 5, sem o símbolo #.
+- descricao: 1 ou 2 frases. A primeira já entrega o fato mais surpreendente, com as palavras que alguém digitaria para
+  buscar o assunto (só os primeiros ~120 caracteres aparecem antes do "mais"). Não comece com "Descubra", "Saiba" ou
+  "Neste vídeo". As fontes e o aviso de IA são acrescentados depois pelo sistema.
+- pergunta: uma pergunta curta e pessoal sobre o tema para puxar comentários (ex.: "Você espirra quando olha pro sol? 👇"),
+  até 80 caracteres, no máximo 1 emoji no fim.
+- hashtags: de 3 a 4, sem o símbolo #, sem acento. Específicas do assunto (ex.: espirro, genetica), no máximo 1 ampla
+  (ex.: curiosidades). O sistema acrescenta a do canal sozinho.
 - produto: se houver um produto comum e inofensivo ligado ao tema (ex.: um livro sobre o tema, um objeto citado), diga qual; senão, vazio.`;
 
 const REVISAO = `Você é o revisor final do canal "Sabia Não?". Compare o ROTEIRO com as AFIRMAÇÕES CONFIRMADAS.

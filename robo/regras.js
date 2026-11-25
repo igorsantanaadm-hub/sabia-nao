@@ -159,6 +159,56 @@ function montarDescricao(texto, fontesUsadas, hashtags) {
   return linhas.join('\n');
 }
 
+// ------------------------------------------------------------------ legenda de cada rede
+// Instagram, Facebook e TikTok: link na legenda NÃO abre, então as fontes vão só com o nome do site (curto).
+// YouTube: o título vai em campo próprio (não repete) e os links abrem, então as fontes vão com o link completo.
+// O começo da legenda é o que aparece antes do "mais": título (menos no YouTube) e a frase com o fato.
+const AVISO_IA = 'Vídeo feito com IA. Fatos checados antes da publicação.';
+const TAG_MARCA = 'sabianao';
+const LIMITE_LEGENDA = { youtube: 5000, instagram: 2200, facebook: 2200, tiktok: 2200 };
+
+// até 4 hashtags do assunto + a da marca no fim (máximo 5, sem repetir, sem espaço nem pontuação)
+function hashtagsFinais(hashtags) {
+  const vistas = new Set(), saida = [];
+  for (const h of (hashtags || []).concat([TAG_MARCA])) {
+    const tag = String(h || '').replace(/^#+/, '').replace(/[^\p{L}\p{N}_]/gu, '');
+    const chave = norm(tag).replace(/\s/g, '');
+    if (!tag || vistas.has(chave)) continue;
+    if (saida.length >= 4 && chave !== TAG_MARCA) continue;
+    vistas.add(chave); saida.push('#' + tag);
+  }
+  return saida;
+}
+
+// fontes sem repetir o mesmo site (blog.lifedna.com e lifedna.com contam uma vez só)
+function fontesSemRepetir(lista) {
+  const grupos = new Set();
+  return (lista || []).filter(f => { const g = grupoSite(f.dominio); if (grupos.has(g)) return false; grupos.add(g); return true; });
+}
+
+function legendaRede(pauta, rede) {
+  const k = pauta.roteiro || {};
+  const titulo = String(k.titulo || '').trim();
+  // pauta antiga sem checagem guardada: usa a descrição pronta de antes
+  if (!pauta.checagem || !pauta.fontes) {
+    const antiga = String(k.descricao_final || k.descricao || '').trim();
+    return (rede === 'youtube' ? antiga : titulo + '\n\n' + antiga).slice(0, LIMITE_LEGENDA[rede] || 2200);
+  }
+  const fontes = fontesSemRepetir(fontesUsadas(pauta.checagem, pauta.fontes));
+  const pergunta = String(k.pergunta || '').trim();
+  const linhas = [];
+  if (rede !== 'youtube') linhas.push(titulo, '');
+  linhas.push(String(k.descricao || '').trim());
+  if (pergunta) linhas.push('', pergunta);
+  linhas.push('');
+  if (rede === 'youtube') { linhas.push('Fontes:'); for (const f of fontes) linhas.push('• ' + f.dominio + ' — ' + f.url); }
+  else linhas.push('Fontes: ' + fontes.map(f => f.dominio.replace(/^www\./, '')).join(', '));
+  linhas.push('', AVISO_IA, '', hashtagsFinais(k.hashtags).join(' '));
+  let texto = linhas.join('\n');
+  if (rede === 'youtube') texto = texto.replace(/[<>]/g, '');   // o YouTube recusa descrição com < ou >
+  return texto.slice(0, LIMITE_LEGENDA[rede] || 2200);
+}
+
 // Fontes que sustentam as afirmações confirmadas (as que vão na descrição)
 function fontesUsadas(checagem, fontes) {
   const ns = new Set();
@@ -178,4 +228,5 @@ function promptGancho(roteiro) {
 module.exports = {
   norm, palavras, host, naoConta, ehPrimaria, grupoSite, chaves, mesmoAssunto, escolherCandidatas,
   STATUS, aplicarRegras, promptGancho, PALAVRAS_POR_SEG, estimarDuracao, numeros, travas, montarDescricao, fontesUsadas,
+  legendaRede, hashtagsFinais, AVISO_IA,
 };
