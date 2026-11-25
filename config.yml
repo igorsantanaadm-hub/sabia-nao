@@ -57,6 +57,8 @@ buffer_auto:
   youtube: "Canal Sabia Não"      # confirmado no Teste do Buffer em 24/11
 # buffer_manual: redes que ainda vão no pacote manual (você sobe no Buffer e toca em "✅ Agendado no Buffer").
 buffer_manual: []                 # vazio: YouTube e TikTok no automático, o lote de sábado não tem nada a fazer
+# Categoria do vídeo no YouTube (obrigatória: sem ela o post é recusado). 27 = Educação, 28 = Ciência e tecnologia.
+youtube_categoria: 27
 
 # ---------------------------------------------------------------- travas
 # Palavras que geram ALERTA no roteiro (promessa exagerada, saúde, apostas)

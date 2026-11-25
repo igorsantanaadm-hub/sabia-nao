@@ -593,6 +593,11 @@ t('Buffer automático: post agendado com marcação de IA; só rede com conta co
   assert.strictEqual(agora.dueAt, undefined);
   assert.strictEqual(agora.metadata.youtube.title.length, 100);
   assert.ok(agora.metadata.youtube.isAiGenerated);
+  // sem categoria o YouTube recusa o post: padrão 27 (Educação); o config.yml pode trocar
+  assert.strictEqual(agora.metadata.youtube.categoryId, '27');
+  assert.strictEqual(b.montarEntrada({ servico: 'youtube', titulo: 'a <b>', categoria: 28 }).metadata.youtube.categoryId, '28');
+  assert.strictEqual(b.montarEntrada({ servico: 'youtube', titulo: 'a <b>' }).metadata.youtube.title, 'a b');
+  assert.ok(/^\d+$/.test(String(cfg.youtube_categoria)), 'config.yml precisa de youtube_categoria (número)');
   assert.deepStrictEqual(b.redesAutomaticas({ buffer_auto: { tiktok: '', youtube: ' canal ' } }), [{ servico: 'youtube', nome: 'canal' }]);
   assert.deepStrictEqual(b.redesAutomaticas({}), []);
   const p = Object.assign(pautaTeste(), { id: 'S261120-1' });

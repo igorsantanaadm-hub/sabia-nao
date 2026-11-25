@@ -45,13 +45,16 @@ async function linkPublico(arquivo, nome) {
 
 // ------------------------------------------------------------------ criar e apagar posts (nomes confirmados no Teste do Buffer, 22/11)
 // Monta a entrada do createPost (pura, testável). quando = ISO (agendado) ou null (publica agora).
-function montarEntrada({ canalId, servico, texto, titulo, videoUrl, quando }) {
+// categoria = número da categoria do YouTube (config.yml → youtube_categoria; 27 = Educação, 28 = Ciência e tecnologia).
+// Sem ela o YouTube recusa o post (o mesmo problema achado no Jararaca em 25/11).
+function montarEntrada({ canalId, servico, texto, titulo, videoUrl, quando, categoria }) {
   const entrada = { channelId: canalId, text: String(texto || ''), assets: [{ video: { url: videoUrl } }],
     schedulingType: 'automatic', mode: quando ? 'customScheduled' : 'shareNow', needsApproval: false, tagIds: [] };
   if (quando) entrada.dueAt = new Date(quando).toISOString();
   // marcação "conteúdo gerado por IA" da própria rede (regra do canal: sempre avisar que o vídeo é feito com IA)
   if (servico === 'tiktok') entrada.metadata = { tiktok: { isAiGenerated: true } };
-  if (servico === 'youtube') entrada.metadata = { youtube: { title: String(titulo || '').slice(0, 100), isAiGenerated: true, madeForKids: false } };
+  if (servico === 'youtube') entrada.metadata = { youtube: { title: String(titulo || '').replace(/[<>]/g, '').slice(0, 100) || 'Sabia Não?',
+    isAiGenerated: true, madeForKids: false, privacy: 'public', notifySubscribers: true, categoryId: String(categoria || '27') } };
   return entrada;
 }
 async function criarPost(dados) {
@@ -132,7 +135,7 @@ async function teste() {
         const ch = lista.find(x => x.service === a.servico && x.name === a.nome);
         if (!ch) { linhas.push('⚠️ ' + a.servico + ': a conta "' + a.nome + '" do config.yml não está no Buffer'); continue; }
         const entrada = Object.assign(montarEntrada({ canalId: ch.id, servico: a.servico, texto: '[teste do robô — rascunho apagado em seguida]',
-          titulo: 'teste', videoUrl: url, quando: null }), { mode: 'addToQueue', saveToDraft: true });
+          titulo: 'teste', videoUrl: url, quando: null, categoria: c.lerConfig().youtube_categoria }), { mode: 'addToQueue', saveToDraft: true });
         const d = await api('mutation ($input: CreatePostInput!) { createPost(input: $input) { __typename ' +
           '... on PostActionSuccess { post { id status } } ... on InvalidInputError { message } ... on LimitReachedError { message } } }', { input: entrada });
         const r = d.createPost || {};

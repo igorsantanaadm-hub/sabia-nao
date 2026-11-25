@@ -381,7 +381,7 @@ async function bufferAutomatico(pauta, quandoIso, auto) {
       const ch = lista.find(x => x.service === a.servico && x.name === a.nome);
       if (!ch) throw new Error('não achei no Buffer a conta ' + a.servico + ' "' + a.nome + '" (confira buffer_auto no config.yml e o Teste do Buffer)');
       const post = await b.criarPost({ canalId: ch.id, servico: a.servico, texto: r.legendaRede(pauta, a.servico),
-        titulo: pauta.roteiro.titulo, videoUrl: url, quando: quandoIso });
+        titulo: pauta.roteiro.titulo, videoUrl: url, quando: quandoIso, categoria: c.lerConfig().youtube_categoria });
       pauta.buffer_auto[a.servico] = { id: post.id, quando: quandoIso, conta: a.nome, criado_em: new Date().toISOString() };
       (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: a.servico + ' agendado pelo Buffer' });
       c.acrescentarJsonl(c.ARQ.videos, { video_id: pauta.id, data: new Date().toISOString(), status: quandoIso ? 'agendado' : 'publicando',
