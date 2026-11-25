@@ -605,4 +605,24 @@ t('Buffer automático: post agendado com marcação de IA; só rede com conta co
   assert.ok(txt.includes('(TikTok)') && !txt.includes('YouTube'));
 });
 
+t('métricas: só posts dos últimos 30 dias; tenta uma por uma quando a Meta recusa; resumo legível', () => {
+  const m = require('./metricas');
+  const agora = new Date('2026-11-25T23:00:00Z');
+  const pautas = [
+    { id: 'A', redes: { instagram: { id: '1', quando: '2026-11-25T15:00:00+0000' }, facebook: { id: '2', quando: '2026-11-25T15:01:00Z' } } },
+    { id: 'B', redes: { instagram: { id: '3', quando: '2026-10-01T15:00:00Z' } } },   // velho demais
+    { id: 'C' },                                                                          // não publicado
+  ];
+  const itens = m.paraColetar(pautas, agora);
+  assert.deepStrictEqual(itens.map(i => i.pauta.id + i.rede + i.horas), ['Ainstagram8', 'Afacebook8']);
+  const v = {}; m.juntar({ data: [{ name: 'views', values: [{ value: 120 }] }, { name: 'reach', total_value: { value: 90 } }] }, v);
+  assert.deepStrictEqual(v, { views: 120, reach: 90 });
+  const reg = m.registro(itens[0], v, agora);
+  assert.ok(reg.video_id === 'A' && reg.rede === 'instagram' && reg.views === 120 && 'modelo' in reg && 'serie' in reg);
+  assert.ok(m.semPermissao([{ metrica: 'views', erro: 'x', codigo: 10 }]) && !m.semPermissao([]));
+  const txt = m.textoResumo([reg, Object.assign({}, reg, { rede: 'facebook', fb_reels_total_plays: 40, post_video_avg_time_watched: 7400 })]);
+  assert.ok(txt.includes('IG 120 views') && txt.includes('FB 40 plays') && txt.includes('7,4 s'));
+  assert.strictEqual(m.textoResumo([]), '');
+});
+
 console.log('\n' + n + ' testes passaram.');

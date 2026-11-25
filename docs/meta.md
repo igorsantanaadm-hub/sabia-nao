@@ -17,7 +17,8 @@ O YouTube continua igual: lote de sábado, agendado à mão no Studio.
 1. Abra <https://developers.facebook.com/tools/explorer> (Explorador da Graph API).
 2. À direita, em **Aplicativo da Meta**, escolha o app do Jararaca. Em **Usuário ou Página**, deixe **Token do usuário**.
 3. Em **Permissões**, adicione: `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`,
-   `instagram_basic`, `instagram_content_publish`, `business_management`.
+   `instagram_basic`, `instagram_content_publish`, `business_management`,
+   `instagram_manage_insights`, `read_insights` (estas duas são só para LER visualizações e tempo assistido: robo/metricas.js).
 4. Clique em **Generate Access Token**. Na janela da Meta, clique em **Editar acesso** e marque as Páginas
    **Sabia Não?** e **Jararaca** e as contas do Instagram das duas. Conclua.
 5. Clique no **ⓘ** ao lado do token → **Abrir na ferramenta de token de acesso** → botão **Estender token de acesso**
