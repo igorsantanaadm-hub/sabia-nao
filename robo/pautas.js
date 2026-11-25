@@ -84,19 +84,23 @@ async function checar(cfg, ideia, fontes) {
 }
 
 // ------------------------------------------------------------------ 4. roteiro
-async function escrever(cfg, ideia, checagem, extra) {
+// evitar = modelos usados nas últimas pautas (o código passa; a trava confere depois)
+async function escrever(cfg, ideia, checagem, extra, evitar = []) {
   const schema = { type: 'OBJECT', properties: {
-    gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' },
+    modelo: { type: 'STRING', enum: r.MODELOS },
+    gancho_fala: { type: 'STRING' }, gancho_tela: { type: 'STRING' }, fechamento_tela: { type: 'STRING' },
     assunto_visual: { type: 'STRING' }, gancho_imagem_prompt: { type: 'STRING' },
     cenas: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
       fala: { type: 'STRING' }, tela: { type: 'STRING' }, imagem_prompt: { type: 'STRING' },
     }, required: ['fala', 'tela', 'imagem_prompt'] } },
     fechamento_fala: { type: 'STRING' }, titulo: { type: 'STRING' }, descricao: { type: 'STRING' }, pergunta: { type: 'STRING' },
     hashtags: { type: 'ARRAY', items: { type: 'STRING' } }, produto: { type: 'STRING' },
-  }, required: ['gancho_fala', 'gancho_tela', 'assunto_visual', 'gancho_imagem_prompt', 'cenas', 'fechamento_fala', 'titulo', 'descricao', 'pergunta', 'hashtags', 'produto'] };
+  }, required: ['modelo', 'gancho_fala', 'gancho_tela', 'assunto_visual', 'gancho_imagem_prompt', 'cenas', 'fechamento_fala',
+    'fechamento_tela', 'titulo', 'descricao', 'pergunta', 'hashtags', 'produto'] };
   const confirmadas = checagem.afirmacoes.filter(a => a.status === 'CONFIRMADO').map(a => '- ' + a.texto).join('\n');
   const pedido = 'FATO CHECADO: ' + checagem.fato_corrigido + '\nAFIRMAÇÕES CONFIRMADAS:\n' + confirmadas +
     (checagem.ressalvas ? '\nRESSALVAS (não afirme o contrário disso): ' + checagem.ressalvas : '') + '\nCATEGORIA: ' + ideia.categoria +
+    (evitar.length ? '\nEVITE estes modelos: ' + evitar.join(', ') : '') +
     (extra ? '\n\n' + extra : '');
   const sistema = P.ROTEIRO.replace('{MIN}', cfg.duracao_min_seg).replace('{MAX}', cfg.duracao_max_seg);
   return s.gemini(cfg, sistema, pedido, schema, 0.7, 'Roteiro');
@@ -141,10 +145,11 @@ function formatarPauta(p, ordem, total) {
   l.push('📚 Fontes:');
   for (const f of p.fontes) l.push('[' + f.n + '] ' + f.dominio + (r.ehPrimaria(f.dominio) ? ' (primária)' : '') + ' — ' + f.url);
   l.push('');
-  l.push('🎬 Roteiro (~' + p.duracao_estimada + ' s):');
+  l.push('🎬 Roteiro (~' + p.duracao_estimada + ' s)' + (k.modelo ? ' · modelo ' + r.NOME_MODELO[k.modelo] : '') +
+    (k.serie ? ' · série ' + k.serie : '') + ':');
   l.push('GANCHO: ' + k.gancho_fala + '  |  tela: ' + k.gancho_tela);
   k.cenas.forEach((cena, i) => l.push('CENA ' + (i + 1) + ': ' + cena.fala + '  |  tela: ' + cena.tela));
-  l.push('FIM: ' + k.fechamento_fala);
+  l.push('FIM: ' + k.fechamento_fala + (k.fechamento_tela ? '  |  tela: ' + k.fechamento_tela : ''));
   l.push('');
   l.push('📝 Título: ' + k.titulo);
   if (k.produto) l.push('🛒 Produto sugerido: ' + k.produto);
@@ -176,6 +181,10 @@ async function principal() {
     // 2 a 4. para cada candidata: pesquisa, checagem e roteiro, até juntar as pautas do dia
     const prontas = [];
     let numero = proximoNumero(agora);
+    // modelos de roteiro das últimas pautas: a IA não repete os 2 mais recentes
+    const existentes = fs.existsSync(c.ARQ.pautas) ? fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json'))
+      .map(a => c.lerJson(path.join(c.ARQ.pautas, a), null)).filter(Boolean) : [];
+    const recentes = r.modelosRecentes(existentes);
     for (const ideia of escolhidas) {
       const registro = { data: hoje, tema: ideia.tema, categoria: ideia.categoria, fato: ideia.fato, nota: ideia.nota, origem: ideia.origem || 'ia' };
       if (prontas.length >= cfg.pautas_por_dia) { c.acrescentarJsonl(c.ARQ.temas, Object.assign(registro, { status: 'reserva', motivo: 'sobrou (já tinha as pautas do dia)' })); continue; }
@@ -191,7 +200,10 @@ async function principal() {
         continue;
       }
       passo = 'roteiro';
-      const roteiro = await escrever(cfg, ideia, checagem);
+      const evitar = recentes.slice(-2);
+      const roteiro = await escrever(cfg, ideia, checagem, '', evitar);
+      roteiro.serie = r.serieDaCategoria(cfg, ideia.categoria);   // quem decide a série é o código, pela categoria
+      recentes.push(roteiro.modelo);
       const usadas = r.fontesUsadas(checagem, fontes);
       roteiro.descricao_final = r.montarDescricao(roteiro.descricao, usadas, roteiro.hashtags);
       const id = c.novoId(numero++, agora);
@@ -199,7 +211,7 @@ async function principal() {
         id, criada_em: hoje, status: 'aguardando', tema: ideia.tema, categoria: ideia.categoria, nota: ideia.nota,
         ideia, checagem, // "completo" fica guardado: a trava de números confere nele de novo quando você pede um ajuste
         fontes: fontes.map(({ n, titulo, url, dominio, trecho, completo }) => ({ n, titulo, url, dominio, trecho, completo })),
-        roteiro, duracao_estimada: r.estimarDuracao(roteiro), alertas: r.travas(roteiro, fontes, cfg).concat(await revisar(cfg, roteiro, checagem)),
+        roteiro, duracao_estimada: r.estimarDuracao(roteiro), alertas: r.travas(roteiro, fontes, cfg, evitar).concat(await revisar(cfg, roteiro, checagem)),
         historico: [{ ts: hoje, acao: 'criada' }],
       };
       c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);

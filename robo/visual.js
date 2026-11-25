@@ -55,7 +55,7 @@ const mascote = (expressao, estilo) => `<img class="mascote" src="${arq(path.joi
 
 // ------------------------------------------------------------------ telas
 // tipo: 'gancho' | 'cena' | 'fechamento'
-// dados: { tela, legenda, imagem (caminho do jpg) }
+// dados: { tela, legenda, imagem (caminho do jpg), serie (etiqueta "Arquivo Bicho #4", só no gancho) }
 function htmlTela(tipo, dados) {
   let h = cabeca();
   if (tipo === 'fechamento') {
@@ -65,6 +65,9 @@ function htmlTela(tipo, dados) {
     h += `<div style="position:absolute;left:0;right:0;top:1520px;text-align:center"><span class="pilula">Siga para uma curiosidade por dia</span></div>`;
     return h + AJUSTE;
   }
+  // etiqueta da série (só no gancho), pequena, acima do texto do topo
+  if (dados.serie) h += `<div style="position:absolute;left:0;right:0;top:40px;text-align:center"><span class="pilula" ` +
+    `style="font-size:44px;padding:12px 38px;letter-spacing:2px;background:${COR.coral}">${esc(String(dados.serie).toUpperCase())}</span></div>`;
   h += `<div class="topo" data-caber><div class="contorno">${destacar(dados.tela)}</div></div>`;
   h += `<div class="cartao">${dados.imagem ? `<img src="${arq(dados.imagem)}">` : ''}</div>`;
   if (dados.legenda) h += `<div class="legenda" data-caber><div class="contorno">${destacar(dados.legenda)}</div></div>`;

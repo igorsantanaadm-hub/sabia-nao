@@ -96,7 +96,7 @@ function mensagemDoVideo(item) {
   const p = item.pauta, k = p.roteiro;
   return ['📅 ' + item.posicao + '/7 — ' + nomeDia(item.data).toUpperCase() + ' ' + dataBr(item.data) + ' às ' + item.hora,
     '🎬 Arquivo: ' + item.arquivo,
-    '', '📝 TÍTULO DO YOUTUBE (copie):', k.titulo,
+    '', '📝 TÍTULO DO YOUTUBE (copie):', require('./regras').tituloFinal(p),
     '', '📄 LEGENDA DO YOUTUBE (copie; já tem as fontes, o aviso de IA e as hashtags):', require('./regras').legendaRede(p, 'youtube'),
     '', '📄 LEGENDA DO TIKTOK (copie):', require('./regras').legendaRede(p, 'tiktok'),
     '', '⚙️ No Buffer: suba o arquivo que vem logo abaixo, marque YouTube e TikTok (cada um com a sua legenda) e agende para o dia e a hora acima.',
