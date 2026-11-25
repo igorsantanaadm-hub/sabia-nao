@@ -1,7 +1,7 @@
 {
   "id": "S261125-3",
   "criada_em": "2026-11-25T10:14:39.100Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A respiração dos golfinhos",
   "categoria": "animais",
   "nota": 8.7,
@@ -140,10 +140,16 @@
     {
       "ts": "2026-11-25T10:14:39.100Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-25T11:03:07.858Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 178,
   "mensagens": [
     178
-  ]
+  ],
+  "aprovada_em": "2026-11-25T11:03:07.858Z",
+  "producao_pedida": "2026-11-25T11:03:07.858Z"
 }

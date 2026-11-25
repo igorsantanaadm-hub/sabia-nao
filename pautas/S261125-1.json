@@ -1,7 +1,7 @@
 {
   "id": "S261125-1",
   "criada_em": "2026-11-25T10:14:39.100Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "O gosto nas patas das borboletas",
   "categoria": "animais",
   "nota": 9,
@@ -140,10 +140,16 @@
     {
       "ts": "2026-11-25T10:14:39.100Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-25T11:03:06.554Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 176,
   "mensagens": [
     176
-  ]
+  ],
+  "aprovada_em": "2026-11-25T11:03:06.554Z",
+  "producao_pedida": "2026-11-25T11:03:06.554Z"
 }
