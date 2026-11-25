@@ -53,6 +53,13 @@ async function principal() {
       ? fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json')).map(a => c.lerJson(path.join(c.ARQ.pautas, a), null)).filter(Boolean)
       : [];
     let texto = resumo(pautas, c.lerConfig());
+    // métricas lidas pelo passo anterior do workflow (robo/metricas.js)
+    const m = require('./metricas');
+    const tm = m.textoResumo(c.lerJsonl(c.ARQ.metricas));
+    if (tm) texto += '\n\n' + tm;
+    const aviso = c.lerJson(path.join(c.RAIZ, 'dados', 'metricas_aviso.json'), {});
+    if (aviso.falta_permissao) texto += '\n⚠️ Sem visualizações e tempo assistido: falta dar ao META_TOKEN as permissões ' +
+      'instagram_manage_insights e read_insights (docs/meta.md, passo 3).';
     // confere todo dia se o token da Meta ainda vale (venceu em 22/11 sem ninguém perceber até a publicação falhar)
     if (process.env.META_TOKEN) {
       const meta = require('./meta');
