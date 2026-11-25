@@ -1,7 +1,7 @@
 {
   "id": "S261125-1",
   "criada_em": "2026-11-25T10:14:39.100Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "O gosto nas patas das borboletas",
   "categoria": "animais",
   "nota": 9,
@@ -148,6 +148,10 @@
     {
       "ts": "2026-11-25T11:05:59.475Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-25T11:08:08.451Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 176,
@@ -182,6 +186,7 @@
       "adicionada_em": "2026-11-22T16:08:06.208Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-25T11:08:08.451Z"
   }
 }
