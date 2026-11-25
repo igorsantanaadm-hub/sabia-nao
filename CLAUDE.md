@@ -25,7 +25,9 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 ## Regras de conteúdo (checadas por código, não só por prompt)
 - Todo fato tem fonte: 2 fontes independentes **ou** 1 fonte primária (artigo científico, órgão oficial, museu, universidade). Wikipedia não conta como fonte. Post de rede social nunca conta.
 - Números: por extenso na fala, em algarismos na tela.
-- Duração variável, de 20 a 60 s. Gancho de até 2 s.
+- Duração variável, de 25 a 45 s. Gancho de até 3 s (decisão de 25/11).
+- Roteiro em um de 6 modelos (mito, porque, escala, historinha, ese, superpoder), escolhido pela IA; o código não deixa repetir o das 2 últimas pautas.
+- Séries "Arquivo" por categoria (`config.yml → series`), numeradas na produção. Fala de conversa, sem final fixo ("E você, sabia?").
 - Imagens sem marcas registradas, logotipos, pessoas reais ou personagens conhecidos.
 - Trilha só sem direitos autorais (pasta `assets/trilhas/` com a licença anotada).
 - Descrição sempre com as fontes e a frase "Vídeo feito com IA".

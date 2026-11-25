@@ -151,7 +151,7 @@ const roteiroBom = {
     { fala: 'O terceiro manda o sangue para o resto do corpo.', tela: 'um para o corpo', imagem_prompt: 'octopus heart diagram' },
     { fala: 'E esse sangue é azul, por causa do cobre.', tela: 'sangue azul', imagem_prompt: 'blue liquid cinematic' },
   ],
-  fechamento_fala: 'E você, sabia?', titulo: 'O polvo tem três corações', descricao: 'O polvo tem três corações e sangue azul.',
+  fechamento_fala: 'Qual bicho você acha que tem mais?', titulo: 'O polvo tem três corações', descricao: 'O polvo tem três corações e sangue azul.',
 };
 
 t('roteiro: duração estimada pela quantidade de palavras', () => {
@@ -623,6 +623,37 @@ t('métricas: só posts dos últimos 30 dias; tenta uma por uma quando a Meta re
   const txt = m.textoResumo([reg, Object.assign({}, reg, { rede: 'facebook', fb_reels_total_plays: 40, post_video_avg_time_watched: 7400 })]);
   assert.ok(txt.includes('IG 120 views') && txt.includes('FB 40 plays') && txt.includes('7,4 s'));
   assert.strictEqual(m.textoResumo([]), '');
+});
+
+t('modelos e séries: não repete modelo, número da série, título numerado, travas de fala e final', () => {
+  const ps = [{ id: 'S261124-2', roteiro: { modelo: 'porque' } }, { id: 'S261124-10', roteiro: { modelo: 'mito' } },
+    { id: 'S261125-1', roteiro: { modelo: 'escala' } }, { id: 'S261123-1', roteiro: {} }];
+  assert.deepStrictEqual(r.modelosRecentes(ps), ['mito', 'escala']);   // "-10" vem depois de "-2"
+  assert.strictEqual(r.serieDaCategoria(cfg, 'animais'), 'Arquivo Bicho');
+  assert.strictEqual(r.serieDaCategoria(cfg, 'inexistente'), null);
+  const outras = [{ id: 'A', roteiro: { serie: 'Arquivo Bicho' }, serie_numero: 3 }, { id: 'B', roteiro: { serie: 'Arquivo Corpo' }, serie_numero: 9 }];
+  const p = { id: 'C', roteiro: { serie: 'Arquivo Bicho', titulo: 'O golfinho que não pode dormir' } };
+  assert.strictEqual(r.numeroDaSerie(outras, p), 4);
+  assert.strictEqual(r.numeroDaSerie(outras, { id: 'D', roteiro: { serie: 'Arquivo Cósmico' } }), 1);
+  assert.strictEqual(r.numeroDaSerie(outras, { id: 'E', roteiro: {} }), null);
+  assert.strictEqual(r.tituloFinal(p), 'O golfinho que não pode dormir');          // ainda sem número
+  p.serie_numero = 4;
+  assert.strictEqual(r.tituloFinal(p), 'O golfinho que não pode dormir | Arquivo Bicho #4');
+  // travas
+  const base = Object.assign(copia(roteiroBom), { modelo: 'mito', gancho_fala: 'Se um golfinho dormir, ele morre',
+    gancho_tela: 'Golfinho não dorme', fechamento_fala: 'E você, sabia?' });
+  base.cenas[0].fala = 'Esse indivíduo possui um cérebro adequado.';
+  const al = r.travas(base, [], cfg, ['mito']).join(' | ');
+  assert.ok(al.includes('repetido') && al.includes('final batido') && al.includes('"indivíduo"') && al.includes('"possui"'), al);
+  assert.ok(!al.includes('gancho longo'), al);   // 7 palavras cabem em 3 s
+  base.gancho_fala = 'um dois três quatro cinco seis sete oito nove';
+  base.gancho_tela = base.gancho_fala;
+  const al2 = r.travas(base, [], cfg).join(' | ');
+  assert.ok(al2.includes('gancho longo') && al2.includes('repete a fala') && !al2.includes('repetido das'), al2);
+  // etiqueta da série só aparece quando vem
+  const v = require('./visual');
+  assert.ok(v.htmlTela('gancho', { tela: 'x', serie: 'Arquivo Bicho #4' }).includes('ARQUIVO BICHO #4'));
+  assert.ok(!v.htmlTela('gancho', { tela: 'x' }).includes('ARQUIVO'));
 });
 
 console.log('\n' + n + ' testes passaram.');

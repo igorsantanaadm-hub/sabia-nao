@@ -125,13 +125,56 @@ function numeros(texto) {
   return saida;
 }
 
+// ------------------------------------------------------------------ modelos de roteiro e séries (decisão de 25/11)
+// A IA escolhe o modelo que combina com o fato; o código não deixa repetir o das 2 últimas pautas.
+const NOME_MODELO = { mito: 'Mito x verdade', porque: 'Por quê?', escala: 'Escala absurda',
+  historinha: 'Historinha', ese: 'E se…?', superpoder: 'Superpoder' };
+const MODELOS = Object.keys(NOME_MODELO);
+const GANCHO_MAX_PALAVRAS = 8;   // ~3 s a 2,5 palavras por segundo
+
+// modelos das pautas mais recentes, da mais velha para a mais nova (ordem do id S<AAMMDD>-<n>)
+function modelosRecentes(pautas, n = 2) {
+  return pautas.filter(p => p && p.roteiro && p.roteiro.modelo)
+    .sort((a, b) => String(a.id).localeCompare(String(b.id), 'pt', { numeric: true }))
+    .slice(-n).map(p => p.roteiro.modelo);
+}
+// série da categoria (config.yml → series); sem série = null
+const serieDaCategoria = (cfg, categoria) => ((cfg && cfg.series) || {})[categoria] || null;
+
+// número da série: o próximo depois do maior já usado (dado na produção do vídeo; descartes depois deixam buraco, tudo bem)
+function numeroDaSerie(pautas, pauta) {
+  const serie = pauta.roteiro && pauta.roteiro.serie;
+  if (!serie) return null;
+  if (pauta.serie_numero) return pauta.serie_numero;
+  const usados = pautas.filter(p => p.id !== pauta.id && p.roteiro && p.roteiro.serie === serie && p.serie_numero).map(p => p.serie_numero);
+  return (usados.length ? Math.max(...usados) : 0) + 1;
+}
+// título que vai para as redes: "O golfinho que não pode dormir | Arquivo Bicho #4"
+function tituloFinal(pauta) {
+  const k = pauta.roteiro || {};
+  const t = String(k.titulo || '').trim();
+  return k.serie && pauta.serie_numero ? t + ' | ' + k.serie + ' #' + pauta.serie_numero : t;
+}
+const FECHO_BATIDO = /\b(e )?voce (ja )?sabia\b|\bsabia (disso|dessa)\b/;
+
 // Travas: devolvem a lista de alertas (⚠️) que aparecem no Telegram. Não bloqueiam: quem decide é você.
-function travas(roteiro, fontes, cfg) {
+// evitar = modelos das últimas pautas (não repetir)
+function travas(roteiro, fontes, cfg, evitar = []) {
   const alertas = [];
   const dur = estimarDuracao(roteiro);
   if (dur < cfg.duracao_min_seg || dur > cfg.duracao_max_seg)
     alertas.push('duração estimada de ' + dur + ' s, fora da faixa de ' + cfg.duracao_min_seg + ' a ' + cfg.duracao_max_seg + ' s');
-  if (palavras(roteiro.gancho_fala) > 7) alertas.push('gancho longo (' + palavras(roteiro.gancho_fala) + ' palavras; o ideal é até 2 s, umas 5 palavras)');
+  if (palavras(roteiro.gancho_fala) > GANCHO_MAX_PALAVRAS) alertas.push('gancho longo (' + palavras(roteiro.gancho_fala) +
+    ' palavras; o limite é 3 s, umas ' + GANCHO_MAX_PALAVRAS + ' palavras)');
+  if (roteiro.gancho_tela && norm(roteiro.gancho_tela).replace(/[^a-z0-9 ]/g, '') === norm(roteiro.gancho_fala).replace(/[^a-z0-9 ]/g, ''))
+    alertas.push('a tela do gancho repete a fala: ela devia complementar');
+  if (roteiro.modelo && !MODELOS.includes(roteiro.modelo)) alertas.push('modelo de roteiro desconhecido: "' + roteiro.modelo + '"');
+  if (roteiro.modelo && evitar.includes(roteiro.modelo)) alertas.push('modelo "' + NOME_MODELO[roteiro.modelo] + '" repetido das últimas pautas');
+  if (FECHO_BATIDO.test(norm(roteiro.fechamento_fala))) alertas.push('final batido ("E você, sabia?"): use loop, pergunta ou bônus');
+  // fala de conversa: palavras "de livro" (config.yml → palavras_de_livro)
+  const fala = ' ' + norm(falas(roteiro).join(' ')).replace(/[^a-z0-9 -]/g, ' ') + ' ';
+  const livro = (cfg.palavras_de_livro || []).filter(p => fala.includes(' ' + norm(p) + ' '));
+  if (livro.length) alertas.push('fala com cara de livro: ' + livro.map(p => '"' + p + '"').join(', '));
   const comDigito = falas(roteiro).filter(f => /\d/.test(f));
   if (comDigito.length) alertas.push('número em algarismo na fala (a voz precisa de número por extenso): "' + comDigito[0].slice(0, 60) + '"');
   // número na tela tem que aparecer nas fontes
@@ -188,7 +231,7 @@ function fontesSemRepetir(lista) {
 
 function legendaRede(pauta, rede) {
   const k = pauta.roteiro || {};
-  const titulo = String(k.titulo || '').trim();
+  const titulo = tituloFinal(pauta);
   // pauta antiga sem checagem guardada: usa a descrição pronta de antes
   if (!pauta.checagem || !pauta.fontes) {
     const antiga = String(k.descricao_final || k.descricao || '').trim();
@@ -229,4 +272,5 @@ module.exports = {
   norm, palavras, host, naoConta, ehPrimaria, grupoSite, chaves, mesmoAssunto, escolherCandidatas,
   STATUS, aplicarRegras, promptGancho, PALAVRAS_POR_SEG, estimarDuracao, numeros, travas, montarDescricao, fontesUsadas,
   legendaRede, hashtagsFinais, AVISO_IA,
+  NOME_MODELO, MODELOS, GANCHO_MAX_PALAVRAS, modelosRecentes, serieDaCategoria, numeroDaSerie, tituloFinal,
 };

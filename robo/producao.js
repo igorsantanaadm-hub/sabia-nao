@@ -98,7 +98,9 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // 3. telas (uma por legenda)
   c.log('3/4 telas: ' + segs.length);
   await v.renderizar(segs.map((s, i) => ({
-    html: v.htmlTela(s.tipo, { tela: s.tela, legenda: s.legenda, imagem: s.tipo === 'fechamento' ? null : imagemDoSegmento(s) }),
+    html: v.htmlTela(s.tipo, { tela: s.tela, legenda: s.legenda, imagem: s.tipo === 'fechamento' ? null : imagemDoSegmento(s),
+      // etiqueta da série só no gancho: "ARQUIVO BICHO #4"
+      serie: s.tipo === 'gancho' && k.serie && pauta.serie_numero ? k.serie + ' #' + pauta.serie_numero : '' }),
     destino: (s.tela_png = path.join(pasta, 'tela' + String(i).padStart(2, '0') + '.png')),
   })));
   segs.forEach(s => { s.tela = s.tela_png; });
@@ -149,13 +151,14 @@ async function principal() {
   try {
     pauta = escolherPauta();
     const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'video-'));
-    c.log('produzindo ' + pauta.id + ' — ' + pauta.tema);
+    pauta.serie_numero = r.numeroDaSerie(lerPautas(), pauta);   // "Arquivo Bicho #4": o número é dado aqui, na produção
+    c.log('produzindo ' + pauta.id + ' — ' + pauta.tema + (pauta.serie_numero ? ' (' + pauta.roteiro.serie + ' #' + pauta.serie_numero + ')' : ''));
     const inicio = Date.now();
     const res = await produzir(pauta, pasta);
     const minutos = ((Date.now() - inicio) / 60000).toFixed(1);
 
     const legenda = ['🎬 ' + pauta.id + ' · ' + pauta.categoria,
-      '📌 ' + pauta.roteiro.titulo,
+      '📌 ' + r.tituloFinal(pauta),
       '⏱️ ' + res.checagem.duracao.toFixed(1) + ' s · ' + res.checagem.tamanho_mb + ' MB · feito em ' + minutos + ' min',
       '🎙️ Voz: ' + res.voz + (res.trilha ? ' · 🎵 ' + res.trilha.titulo : ' · sem trilha'),
       res.checagem.problemas.length ? '⚠️ ' + res.checagem.problemas.join(' · ') : '✅ Checagem técnica: tudo certo',

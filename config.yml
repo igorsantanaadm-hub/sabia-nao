@@ -23,9 +23,40 @@ categorias:
   - Brasil
   - ciência do cotidiano
 
+# Séries (família "Arquivo"): cada categoria vira uma série numerada, ex.: "Arquivo Bicho #4".
+# O número entra no título e numa etiqueta no começo do vídeo. Categoria sem série aqui = vídeo sem série.
+series:
+  animais: Arquivo Bicho
+  corpo humano: Arquivo Corpo
+  espaço: Arquivo Cósmico
+  história: Arquivo Passado
+  objetos do dia a dia: Arquivo Origem
+  comida: Arquivo Cozinha
+  Brasil: Arquivo Brasil
+  ciência do cotidiano: Arquivo Ciência
+
+# Palavras "de livro" que deixam a fala com cara de enciclopédia: geram ALERTA no roteiro (fala de conversa).
+palavras_de_livro:
+  - indivíduo
+  - indivíduos
+  - adequado
+  - adequada
+  - conceber
+  - concebeu
+  - possuem
+  - possui
+  - denominado
+  - denominada
+  - encontra-se
+  - localizados
+  - localizadas
+  - população mundial
+  - incrivelmente
+  - descubra
+
 # ---------------------------------------------------------------- vídeo
-duracao_min_seg: 20
-duracao_max_seg: 60
+duracao_min_seg: 25               # decisão de 25/11: entre 25 e 45 s, para caber o "por quê"
+duracao_max_seg: 45
 # Voz da narração: "gemini" (mais natural; 1 pedido por vídeo na cota grátis) ou "kokoro" (roda no servidor).
 # Se o Gemini falhar ou a cota acabar, o vídeo sai com o Kokoro mesmo (avisa no Telegram).
 voz_motor: gemini

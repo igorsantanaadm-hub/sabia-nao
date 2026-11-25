@@ -111,7 +111,7 @@ function textoBuffer(pauta, quandoIso, redes = ['youtube', 'tiktok']) {
   const nomes = redes.map(r => r === 'tiktok' ? 'TikTok' : r === 'youtube' ? 'YouTube' : r).join(' e ');
   return ['📲 BUFFER — ' + pauta.id + ' (' + nomes + ')',
     quandoIso ? '📅 Agende para: ' + ag.diaHoraBR(quandoIso) + ' (mesmo horário do Instagram e do Facebook)' : '📅 Publique agora (o Instagram e o Facebook já estão saindo)',
-    '', '📝 TÍTULO' + (redes.includes('youtube') ? ' DO YOUTUBE' : '') + ' (copie):', k.titulo || '',
+    '', '📝 TÍTULO' + (redes.includes('youtube') ? ' DO YOUTUBE' : '') + ' (copie):', r.tituloFinal(pauta),
     // uma legenda por rede (YouTube com links completos; TikTok só com o nome dos sites)
     ...[].concat(...redes.map(rd => ['', '📄 LEGENDA DO ' + (rd === 'tiktok' ? 'TIKTOK' : rd === 'youtube' ? 'YOUTUBE' : rd.toUpperCase()) + ' (copie):',
       r.legendaRede(pauta, rd)])),
@@ -281,6 +281,7 @@ async function reescrever(cfg, pauta, instrucao) {
     'ROTEIRO ATUAL (JSON):\n' + JSON.stringify(pauta.roteiro) + '\n\nPEDIDO DE AJUSTE DO DONO DO CANAL: ' + instrucao +
     '\nMantenha todas as regras (só o fato checado, números por extenso na fala).');
   novo.descricao_final = r.montarDescricao(novo.descricao, r.fontesUsadas(pauta.checagem, pauta.fontes), novo.hashtags);
+  novo.serie = pauta.roteiro.serie || r.serieDaCategoria(cfg, pauta.categoria);   // a série é do código, não da IA
   pauta.roteiro = novo;
   pauta.versao = (pauta.versao || 1) + 1;
   pauta.duracao_estimada = r.estimarDuracao(novo);
@@ -381,7 +382,7 @@ async function bufferAutomatico(pauta, quandoIso, auto) {
       const ch = lista.find(x => x.service === a.servico && x.name === a.nome);
       if (!ch) throw new Error('não achei no Buffer a conta ' + a.servico + ' "' + a.nome + '" (confira buffer_auto no config.yml e o Teste do Buffer)');
       const post = await b.criarPost({ canalId: ch.id, servico: a.servico, texto: r.legendaRede(pauta, a.servico),
-        titulo: pauta.roteiro.titulo, videoUrl: url, quando: quandoIso, categoria: c.lerConfig().youtube_categoria });
+        titulo: r.tituloFinal(pauta), videoUrl: url, quando: quandoIso, categoria: c.lerConfig().youtube_categoria });
       pauta.buffer_auto[a.servico] = { id: post.id, quando: quandoIso, conta: a.nome, criado_em: new Date().toISOString() };
       (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: a.servico + ' agendado pelo Buffer' });
       c.acrescentarJsonl(c.ARQ.videos, { video_id: pauta.id, data: new Date().toISOString(), status: quandoIso ? 'agendado' : 'publicando',
