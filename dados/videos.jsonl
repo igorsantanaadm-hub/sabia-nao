@@ -42,3 +42,4 @@
 {"video_id":"S261125-1","data":"2026-11-25T11:05:59.476Z","status":"aguardando_aprovacao","categoria":"animais","duracao":21.666667,"gancho":"As borboletas provam com os pés!","titulo":"Como as borboletas sentem o gosto das coisas","cenas":3,"imagens":4,"minutos_producao":2.2,"trilha":"propria-espaco.mp3"}
 {"video_id":"S261125-3","data":"2026-11-25T11:07:52.328Z","status":"aguardando_aprovacao","categoria":"animais","duracao":20.233333,"gancho":"Golfinhos respiram conscientemente o tempo todo.","titulo":"O perigo da anestesia em golfinhos","cenas":3,"imagens":4,"minutos_producao":1.2,"trilha":"propria-saltitante.mp3"}
 {"video_id":"S261125-1","data":"2026-11-25T11:08:08.451Z","status":"aprovado","titulo":"Como as borboletas sentem o gosto das coisas","duracao":21.666667,"categoria":"animais"}
+{"video_id":"S261125-3","data":"2026-11-25T11:08:55.058Z","status":"aprovado","titulo":"O perigo da anestesia em golfinhos","duracao":20.233333,"categoria":"animais"}
