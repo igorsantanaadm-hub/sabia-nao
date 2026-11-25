@@ -1,0 +1,154 @@
+{
+  "id": "S261125-2",
+  "criada_em": "2026-11-25T10:14:39.100Z",
+  "status": "aguardando",
+  "tema": "A audição das grilos",
+  "categoria": "animais",
+  "nota": 9,
+  "ideia": {
+    "tema": "A audição das grilos",
+    "categoria": "animais",
+    "fato": "Os grilos não possuem ouvidos na cabeça, mas sim órgãos timpânicos localizados nas suas patas dianteiras, logo abaixo dos joelhos.",
+    "por_que_surpreende": "Mostra uma anatomia sensorial completamente diferente dos mamíferos, com ouvidos nas pernas.",
+    "busca": "where are crickets ears located tympanal organ",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Os grilos possuem órgãos timpânicos localizados nas suas patas dianteiras (tíbia das pernas anteriores ou dianteiras).",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "independentes": 4,
+        "primaria": true
+      },
+      {
+        "texto": "Os grilos não possuem ouvidos na cabeça, ao contrário dos vertebrados.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1
+        ],
+        "independentes": 1,
+        "primaria": true
+      },
+      {
+        "texto": "Os órgãos auditivos dos grilos localizam-se logo abaixo dos joelhos.",
+        "status": "NÃO ENCONTRADO",
+        "fontes": [],
+        "independentes": 0,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Os grilos não possuem ouvidos na cabeça, mas sim órgãos timpânicos localizados nas tíbias das suas patas dianteiras.",
+    "ressalvas": "As fontes confirmam que os ouvidos ficam nas pernas dianteiras (tíbia das pernas anteriores), mas não mencionam especificamente a expressão 'logo abaixo dos joelhos' no contexto dos grilos (embora descrevam a localização na tíbia).",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre os ouvidos dos grilos estarem nas patas dianteiras e não na cabeça está plenamente confirmado pelas fontes científicas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Hearing with exceptionally thin tympana: Ear morphology and tympanal membrane vibrations in eneopterine crickets | Scientific Reports",
+      "url": "https://www.nature.com/articles/s41598-017-15282-z",
+      "dominio": "nature.com",
+      "trecho": "Cricket ears are located on the tibia of the forelegs. The mechanosensory receptors (scolopidia) do not directly attach to the tympanal membrane but are found toward the back of the anterior leg trachea. A spiracle opening located on each side of the thorax and an internal, sound-guiding tracheal system present a complex system of sound inputs to the outside and inside of the tympana, making up a system of internally-coupled ears that are important for sound localization10,11,12; but see13 for [...] The tympanal hearing organs are characterised by the presence of two tympanal membranes located in the proximal part of the foreleg tibiae of the investigated species of Eneopterinae (Fig. 1). A sexual dimorphism was not observed. The ATM is significantly smaller than the PTM. The average calculated lengths (proximal to distal) and widths (from medial to lateral) of the ATMs of the investigat",
+      "completo": "Abstract The receiver sensory system plays a crucial role in the evolution of new communication signals in insects. Among acoustic communicating crickets, the tribe Lebinthini (Eneopterinae) has evolved a unique communication system in that males produce exceptionally high-frequency calls and females respond with vibratory signals to guide males towards them. In this study, we describe nine species of Eneopterinae in which the sound receiving structures have undergone considerable morphological changes. We revealed that the anterior tympanal membrane (ATM) of the ear was extremely thin, as little as 0.35 µm thick, and to the best of our knowledge, this is the thinnest tympanal membrane found in crickets thus far. Measurements of tympanum vibrations obtained from Lebinthus bitaeniatus demonstrated a strong sensitivity towards higher frequencies. The finding also coincides with the neuronal tuning of ascending neurons and the behavioural response of the Lebinthini. The morphologically specialized ATM and its mechanical sensitivity for high frequencies, therefore, may have driven the sensory exploitation of an anti-predator behaviour that led to the evolution of a new communication system known for this group of crickets. The hypothetical phylogenetic origin of the investigated tympanal ears is discussed. Similar content being viewed by others Introduction Tympanate ears of vertebrates and insects alike allow the detection of pressure changes1,2. Unlike vertebrates, which have ears located on the head, insect ears can be found on almost any part of the body and have evolved independently at least 17 times (for reviews, see1,3,4,5). Among insects, crickets and katydids are presumably the most extensively studied insect groups owing to the dominant role of acoustic communication for mate attraction, mate choice, rivalry and spacing6,7. The ears of crickets and katydids evolved primarily to facilitate intraspecific communication long before the appearance of one of their main predators, the bats, which then may have driven the evolution of ultrasonic hearing and predator avoidance behaviour8,9. Cricket ears are located on the tibia of the forelegs. The mechanosensory receptors (scolopidia) do not directly attach to the tympanal membrane but are found toward the back of the anterior leg trachea. A spiracle opening located on each side of the thorax and an internal, sound-guiding tracheal system present a complex system of sound inputs to the outside and inside of the tympana, making up a system of internally-coupled ears that are important for sound localization10,11,12; but see13 for a different view on the directionality of the cricket ear. Most studies on the functional role of tympanate hearing have been conducted on field crickets (subfamily Gryllinae) of the genera Gryllus and Teleogryllus 7. In these species, the ear consists of two oval-shaped, translucent membranes, one at the front (the anterior tympanal membrane, ATM) and one at the back of the leg (the posterior tympanal membrane, PTM). However, only the PTM is regarded as prime sound-receiving structure14,15. In Gryllus bimaculatus , for example, the PTM is thin and tightly apposed to the large posterior tracheal branch (PT) of the leg trachea, together having a combined thickness of less than 5 µm. The ATM, on the other hand, is 15–20 µm thick16,17 and is separated from the anterior tracheal branch (AT) by a tissue layer (cf. “suspensorium” as described by Schwabe18) with a thickness of about 100 µm19. In G . campestris , the vibration velocity of the PTM is about 16 times higher than that of the ATM at a calling song frequency of around 4.5 kHz, which has led researchers to the conclusion that the cricket ear works as a four-input (via two spiracles and two PTMs) rather than a six-input system (with additional two ATMs)20. In contrast to the obvious anatomical and functional differences of the ATM and PTM in Gryllus and Teleogryllus species, tree crickets (subfamily Oe"
+    },
+    {
+      "n": 2,
+      "titulo": "The Auditory Mechanics of the Outer Ear of the Bush Cricket - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6976873",
+      "dominio": "pmc.ncbi.nlm.nih.gov",
+      "trecho": "Bush crickets have tympanal ears located in the forelegs. Their ears are elaborate, as they have outer-, middle-, and inner-ear components.",
+      "completo": ""
+    },
+    {
+      "n": 3,
+      "titulo": "The cricket ear is located in the front legs and is a sound receiver...",
+      "url": "https://www.researchgate.net/figure/The-cricket-ear-is-located-in-the-front-legs-and-is-a-sound-receiver-with-four-acoustic_fig6_5487001",
+      "dominio": "researchgate.net",
+      "trecho": "Bushcrickets and filed crickets, however, have their tympanic ears located in the tibia of the front legs. Their ears are also functioning as pressure",
+      "completo": ""
+    },
+    {
+      "n": 4,
+      "titulo": "Hear, hear! Hearing the same sound twice helps insects locate their mates | Human Frontier Science Program",
+      "url": "https://www.hfsp.org/hfsp-news/hear-hear-hearing-same-sound-twice-helps-insects-locate-their-mates",
+      "dominio": "hfsp.org",
+      "trecho": "creating time and amplitude differences that are big enough to be detectable by the nervous system and to calculate the origin of the signal. Different to vertebrates, bush-crickets have their small ears in their forelegs, which are only a few millimetres away from each other, making sound source location a challenging task. Each front leg exhibits a single ear below the knee with two tympanic membranes, which are backed by a narrow cylindrical tube (the acoustic trachea), which runs along the [...] The research was conducted in part as the initial HFSP fellowship research project conducted at the University of Bristol, and focused on the sound transmission properties of the bush-cricket’s acoustic trachea. The research took a different orientation when, by accident, a cochlea-like organ was discovered during the experiments on C. gorgonensis (results published in Science to show that th",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Sound reception - Invertebrate Organs | Britannica",
+      "url": "https://www.britannica.com/science/sound-reception/Organs-of-sound-reception-in-invertebrates",
+      "dominio": "britannica.com",
+      "trecho": "Among the many orders of insects, hearing is known to exist in only a few: Orthoptera (crickets, grasshoppers, katydids), Homoptera (cicadas), Heteroptera (bugs), Lepidoptera (butterflies and moths), and Diptera (flies). In the Orthoptera, ears are present, and the ability to perceive sounds has been well established. The ears of katydids and crickets are found on the first walking legs; those of grasshoppers are on the first segment of the abdomen. Cicadas are noted for the intensity of sound [...] a male katydid of the species Thamnotrizon apterus responds to the sound of another male by chirping. The first male responds in turn to the second male’s chirp, and the two insects then set up an alternating pattern of chirping. Although this pattern had been observed earlier, Regen was the first to prove by a series of experiments that it depends upon the sense of hearing. After removing th",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "The tympanal ears of insects: structural solutions to acoustic signal analysis | INSECT EARS | Project | Fact Sheet | FP7 | CORDIS | European Commission",
+      "url": "https://cordis.europa.eu/project/id/254455",
+      "dominio": "cordis.europa.eu",
+      "trecho": "Tympanal ears are common among insects and have a simple design- thinned cuticle, the tympanum, overlies a tracheal cavity. The motion of the tympanum in response to sound is transmitted to a mechanotransductor organ, which converts the acoustic signal into an electrical signal for the nervous system. Tympanal ears are, however, not requisite for hearing. Bladder grasshoppers have an atympanate hearing organ and yet are remarkably sensitive. It is increasingly apparent that tympanate ears [...] acoustic sensor design. The interplay between modeling and experimentation will embody the systems biology approach of our research. We will focus on field cricket, tree cricket and locust tympana, investigating the physical mechanisms that underlie frequency tuning, directional hearing and frequency discrimination in these three systems respectively. The research with tree crickets will extend pr",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Onde o grilo ouve?",
+    "gancho_tela": "Onde o grilo ouve?",
+    "assunto_visual": "a cricket",
+    "gancho_imagem_prompt": "A close up of a cricket showing its front legs clearly in bright lighting",
+    "cenas": [
+      {
+        "fala": "Os grilos não possuem ouvidos na cabeça.",
+        "tela": "Sem ouvidos na cabeça",
+        "imagem_prompt": "A detailed close up of a cricket head from the front with no visible ears"
+      },
+      {
+        "fala": "Eles possuem órgãos timpânicos nas patas dianteiras.",
+        "tela": "Ouvidos nas patas",
+        "imagem_prompt": "A cricket showing its front legs and the tibial area clearly in focus"
+      },
+      {
+        "fala": "Esses órgãos ficam localizados nas tíbias das pernas.",
+        "tela": "Localizados nas tíbias",
+        "imagem_prompt": "Macro view of a cricket front leg highlighting the tibia segment"
+      }
+    ],
+    "fechamento_fala": "E você sabia disso?",
+    "titulo": "Onde fica o ouvido do grilo?",
+    "descricao": "Descubra onde o grilo realmente tem seus órgãos de audição, que ficam bem longe da cabeça.",
+    "hashtags": [
+      "curiosidades",
+      "insetos",
+      "animais",
+      "ciencia"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra onde o grilo realmente tem seus órgãos de audição, que ficam bem longe da cabeça.\n\nFontes:\n• nature.com — https://www.nature.com/articles/s41598-017-15282-z\n• pmc.ncbi.nlm.nih.gov — https://pmc.ncbi.nlm.nih.gov/articles/PMC6976873\n• researchgate.net — https://www.researchgate.net/figure/The-cricket-ear-is-located-in-the-front-legs-and-is-a-sound-receiver-with-four-acoustic_fig6_5487001\n• hfsp.org — https://www.hfsp.org/hfsp-news/hear-hear-hearing-same-sound-twice-helps-insects-locate-their-mates\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#curiosidades #insetos #animais #ciencia"
+  },
+  "duracao_estimada": 14,
+  "alertas": [
+    "duração estimada de 14 s, fora da faixa de 20 a 60 s"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-25T10:14:39.100Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 177,
+  "mensagens": [
+    177
+  ]
+}

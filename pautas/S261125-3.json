@@ -1,0 +1,149 @@
+{
+  "id": "S261125-3",
+  "criada_em": "2026-11-25T10:14:39.100Z",
+  "status": "aguardando",
+  "tema": "A respiração dos golfinhos",
+  "categoria": "animais",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "A respiração dos golfinhos",
+    "categoria": "animais",
+    "fato": "Os golfinhos precisam respirar conscientemente o tempo todo e, se sofrerem de anestesia geral profunda, podem parar de respirar e morrer por sufocamento.",
+    "por_que_surpreende": "Diferente dos humanos que respiram de forma autônoma durante o sono ou inconsciência, os cetáceos controlam cada respiração.",
+    "busca": "do dolphins breathe consciously anesthesia danger",
+    "nota_surpresa": 9,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Os golfinhos precisam respirar conscientemente o tempo todo.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "Se os golfinhos sofrerem de anestesia geral profunda, podem parar de respirar e morrer por sufocamento.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3
+        ],
+        "independentes": 2,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "Os golfinhos precisam respirar conscientemente o tempo todo e, se sofrerem de anestesia geral profunda, podem parar de respirar e morrer por sufocamento.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "O fato está plenamente respaldado pelas fontes, que confirmam a respiração voluntária/consciente dos golfinhos e os riscos associados à perda de consciência por anestesia geral.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Dolphins, aquatic humans? - Ocean Dimensions",
+      "url": "https://www.oceandimensions.com/dolphins-aquatic-humans",
+      "dominio": "oceandimensions.com",
+      "trecho": "Wait…how can they do it when they sleep? Dolphins breathe voluntarily, meaning they need to consciously surface to breathe and cannot breathe automatically like humans. They achieve this by entering a state called unihemispheric slow wave sleep (USWS), where one half of their brain rests while the other remains active and aware.The active hemisphere controls breathing and watches for danger, ensuring they rise to the surface to breathe when needed. [...] Dolphins spend their lives cruising the depths of the ocean so they must have gills like fish, correct? Actually no: dolphins breathe air like you and I… Their breathing process is a marvel of nature, a testament to their adaptation to aquatic life. They use blowholes on top of their heads to breathe, a process that is voluntary and conscious. [...] - They must consciously decide when to breathe. - The exhalation and inhalation are rapid",
+      "completo": "Can dolphins breathe underwater? Of all the animals living in the sea, there is one in particular that attracts attention for its intelligence, clever tricks and cute face. That’s right it’s the dolphin! Dolphins spend their lives cruising the depths of the ocean so they must have gills like fish, correct? Actually no: dolphins breathe air like you and I… Their breathing process is a marvel of nature, a testament to their adaptation to aquatic life. They use blowholes on top of their heads to breathe, a process that is voluntary and conscious. Despite their aquatic lifestyle, these mammals need to breathe air. They have lungs, not gills, and must surface to breathe. This is a key distinction from fish, which extract oxygen from water through gills. When a whale or dolphin decides to breathe, it surfaces and opens its blowhole. The exhalation is forceful and quick, expelling the used air from the lungs. The inhalation that follows is equally rapid. The animal takes in a large volume of fresh air into its lungs. This process is much more efficient than in humans. Here are some key points about the breathing process in whales and dolphins: - They must consciously decide when to breathe. - The exhalation and inhalation are rapid and forceful. - The air exchange is highly efficient, allowing for extended breath-holding. After breathing, the blowhole closes tightly. The animal can then dive, safe in the knowledge that its lungs are sealed off from the surrounding water. Wait…how can they do it when they sleep? Dolphins breathe voluntarily, meaning they need to consciously surface to breathe and cannot breathe automatically like humans. They achieve this by entering a state called unihemispheric slow wave sleep (USWS), where one half of their brain rests while the other remains active and aware.The active hemisphere controls breathing and watches for danger, ensuring they rise to the surface to breathe when needed. Bonus dolphin facts Spotted dolphins are on babysitting duties for bottlenose dolphins. They are the only two species where this interaction has been observed. Also it is never the other way around, the bottlenose dolphin does not baby sit for the spotted dolphin. When the mother goes hunting she goes to a deeper depth where a calf can’t yet go as it can’t hold its breath for that long. The nipples of the dolphin mother are hidden within mammary slits, a skin fold. The calf nudges the mammary slit which causes the nipple to be exposed. The calf wraps its tongue around the nipple and is able to make a seal. The mother then releases the milk. This is necessary to be able to nurse under water. We all know that dolphins use ultrasound to navigate, hunt and communicate. With the ultrasound they can also detect if a female dolphin is pregnant."
+    },
+    {
+      "n": 2,
+      "titulo": "Dolphins don’t sleep – Dolphin Communication Project",
+      "url": "https://www.dolphincommunicationproject.org/blog-and-field-reports-305",
+      "dominio": "dolphincommunicationproject.org",
+      "trecho": "conscious at all times or they simply stop breathing. In fact, if a dolphin ever does lose consciousness – like if you give it a general anesthetic – it will suffocate pretty quickly. [...] When humans fall asleep, our conscious minds shut down, leaving the more primitive parts of the brain found in our brainstem – like the medulla oblongata – to take care of unconscious processes like breathing or making the heart beat. But the medulla oblongata in dolphins does not control their breathing. Dolphins must think about every breath they take using the parts of the brain that – in humans – is mostly shut off when we sleep. This means that dolphins need to remain conscious at all [...] Thanks to the “whatever, that’s good enough” attitude of evolution, dolphins are forced to stick their blowholes out of the water every few minutes in order to fill their lungs with oxygen-rich air. Some speci",
+      "completo": "Skip to content ![Dolphin Communication Project](https://www.dolphincommunicationproject.org/) Dolphin Communication Project Dolphins don’t sleep \\ The following blog post is an excerpt from the book Twenty-Two Fantastical Facts about Dolphins\\ Almost all animals that live in the ocean are able to breathe water – extracting the life-giving oxygen that’s swishing around in seawater with their gills. Crustaceans, fish, clams, amphibians – they all have gills, and don’t need (and generally prefer to avoid) air. But marine mammals – which include dolphins, whales, seals, manatees, sea lions, otters and a handful of others – still need access to air in order to get their oxygen. The ancestors of all marine mammals were air-breathing land-animals, and during their millions-of-years-long return to the ocean, none of them bothered to evolve gills or other anatomical features that would allow them to stay submerged in water 100% of the time. Thanks to the “whatever, that’s good enough” attitude of evolution, dolphins are forced to stick their blowholes out of the water every few minutes in order to fill their lungs with oxygen-rich air. Some species can hold their breath longer than others, but most need to be at the surface a few dozen times every hour to breathe. But if dolphins need to swim to the surface to breathe at regular intervals, how then do they ever get any sleep? Some species – like pilot whales – engage in behavior called logging where they float on the surface of the ocean with their blowholes above the waves. This seems a pretty logical way for a dolphin to sleep since it’s able to keep its airway exposed at all times. But the thing is, most species of dolphin don’t sleep at the surface like this. In fact, dolphins don’t really sleep at all. When humans fall asleep, our conscious minds shut down, leaving the more primitive parts of the brain found in our brainstem – like the medulla oblongata – to take care of unconscious processes like breathing or making the heart beat. But the medulla oblongata in dolphins does not control their breathing. Dolphins must think about every breath they take using the parts of the brain that – in humans – is mostly shut off when we sleep. This means that dolphins need to remain conscious at all times or they simply stop breathing. In fact, if a dolphin ever does lose consciousness – like if you give it a general anesthetic – it will suffocate pretty quickly. Luckily, dolphins have evolved a workaround. All animal brains must enter periods of sleep or restfulness in order to survive. Nobody is really sure why, but if an animal is denied sleep for long enough, it will die. Dolphins have found a way to get the rest they need by sleeping one half of their brain at a time. Dolphin brains, like all mammal brains, are divided into two hemispheres. Dolphins are able to shut down just one hemisphere at a time and enter into something called unihemispheric slow-wave sleep. This allows for one half of their brain to go offline while the other stays awake, so dolphins can continue swimming, watch for predators, and return to the surface to breathe with the awake part of their brain. Dolphins in this half-asleep mode usually swim lazily near the surface. Each half of the brain will sleep for a couple of hours before waking up and letting the other half get some shut-eye. And it really is shut-eye in most cases – you can usually tell which half of a dolphin’s brain is asleep by looking at their eyes: the one connected to the sleeping half is shut while the other one is open. Dolphins often sleep like this at night time, and typically for about 8 hours per day – not unlike most humans. Well, except for the half-closed-eye thing. Scientists have tested dolphins to see just how awake they really are when sleeping one half of their brain. In one experiment, dolphins were asked to touch a paddle every time they heard a tone. The tone was played at random every few minutes. Researchers kept producing the t"
+    },
+    {
+      "n": 3,
+      "titulo": "Cardiopulmonary adaptations of a diving marine mammal, the bottlenose dolphin: Physiology during anesthesia",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11381195",
+      "dominio": "pmc.ncbi.nlm.nih.gov",
+      "trecho": "As noted by Ridgway and colleagues, the out‐of‐water induction of anesthesia abates all spontaneous ventilation in dolphins (Bailey et al., 2022; McCormick & Ridgway, 2018). Mechanical ventilation is, therefore, required to prevent the pathophysiologic consequences of hypoventilation. The most employed mechanical ventilation approach in veterinary species, controlled or conventional mechanical ventilation, mirrors the normal respiratory pattern of terrestrial mammals. Dolphins, however, have an [...] mmHg), minimizing all chemoreflex drive to breathing (i.e., dis‐facilitation). Similar to terrestrial mammals, the drive to breathe in pelagic marine mammals is likely influenced more by central chemoreceptor responses to carbon dioxide versus peripheral chemoreceptor response to decreased oxygen levels (Stephenson, 2005). This may be an important consideration when allowing for permissive h",
+      "completo": "Cardiopulmonary adaptations of a diving marine mammal, the bottlenose dolphin: Physiology during anesthesia Carolina R. Le‐Bert, Gordon S. Mitchell, Leah R. Reznikov Physiological Reports · 2024-09-08 · 12(17):e16183 · DOI: 10.14814/phy2.16183 · PMID: 39245795 · PMCID: PMC11381195 Abstract Diving marine mammals are a diverse group of semi‐ to completely aquatic species. Some species are targets of conservation and rehabilitation efforts; other populations are permanently housed under human care and may contribute to clinical and biomedical investigations. Veterinary medical care for species under human care, at times, may necessitate the use of general anesthesia for diagnostic and surgical indications. However, the unique physiologic and anatomic adaptations of one representative diving marine mammal, the bottlenose dolphin, present several challenges in providing ventilatory and cardiovascular support to maintain adequate organ perfusion under general anesthesia. The goal of this review is to highlight the unique cardiopulmonary adaptations of the completely aquatic bottlenose dolphin (Tursiops truncatus), and to identify knowledge gaps in our understanding of how those adaptations influence their physiology and pose potential challenges for sedation and anesthesia of these mammals. Keywords anesthesia, cardiopulmonary, cardiovascular, cetacean, dolphin, perfusion adaptations, physiology, pulmonary, ventilation 1 INTRODUCTION Approximately 50–55 million years ago, a terrestrial artiodactyl similar to a small deer made the transition from land to water (Thewissen et al., 2009, 2007). Fossil records suggest that this ancestor of cetaceans became more amphibious over millennia until it became fully aquatic. Cetacea is the mammalian infraorder that includes whales, dolphins and porpoises. The anatomic and physiologic modifications of cetaceans likely provided evolutionary advantages to survival in completely aquatic ecosystems (Dolar et al., 1999; Kooyman & Ponganis, 1997; Piscitelli et al., 2010, 2013). Within the suborder of toothed whales (Odontocetes), a relatively small, shallow‐diving cetacean, the bottlenose dolphin (Tursiops truncatus), is the most extensively studied in its natural environment and while housed under the care of humans. Observational and capture‐release research of wild dolphin populations has provided copious information on dolphin natural history, disease ecology, and diving physiology, as well as historical and current conditions of ocean health (Schwacke et al., 2012; Wells, 2009; Yordy et al., 2010). While housed under human care, bottlenose dolphins often receive comprehensive veterinary medical services and may even contribute to clinical and translational biomedical research (Houser, Finneran, & Ridgway, 2010; Le‐Bert et al., 2018; Meegan, Ardente, et al., 2021; Venn‐Watson et al., 2015, 2022). General anesthesia, however, remains a challenge in dolphins due to a limited number of experienced anesthesiologists and published studies, the significant limitations of current commercially‐available ventilators, and limited anesthetic drug pharmacokinetic studies, including their effects on whole body physiology (Bailey, 2021; Doescher et al., 2018; Dold & Ridgway, 2014; Dover et al., 1999; Higgins & Hendrickson, 2013; Howard et al., 2006; Jones et al., 2023; Le‐Bert et al., 2024; Lee et al., 2019; Lindemann et al., 2023; McCormick & Ridgway, 2018; Medway et al., 1970; Meegan et al., 2015, 2016; Nagel et al., 1964, 1966, 1968; Ridgway, 2002; Ridgway et al., 1975, 1974; Ridgway & McCormick, 1971, 1967; Rosenberg et al., 2017; Russell et al., 2021; Schmitt et al., 2014, 2018; Sommer et al., 1968; Tamura et al., 2017). In this review, we aim to synthesize the current understanding of anesthesia physiology with knowledge of the normal cardiopulmonary physiology and subsequent perfusion adaptations of dolphins and how these adaptations may be modulated during general anesthesia of this completely aquatic ma"
+    },
+    {
+      "n": 4,
+      "titulo": "https://enviroliteracy.org/animals/what-is-the-breathing-organ-of-dolphin/",
+      "url": "https://enviroliteracy.org/animals/what-is-the-breathing-organ-of-dolphin",
+      "dominio": "enviroliteracy.org",
+      "trecho": "Dolphins don’t sleep in the same way humans do. Because they need to breathe consciously, they can’t afford to lose consciousness entirely. Instead, they enter a state called unihemispheric sleep, where one half of their brain rests while the other remains alert. During this time, they may rest motionless at the surface, breathing regularly, or swim slowly and steadily near the surface. 4. Why do dolphins have a blowhole on top of their heads? [...] One critical distinction between dolphin respiration and human respiration is that dolphins breathe voluntarily. Humans can breathe automatically, but dolphins must consciously decide when to breathe. This complex behavior is controlled by the dolphin’s brain and is essential for coordinating breathing with diving, swimming, and other activities. Efficient Gas Exchange: Maximizing Oxygen Uptake [...] Instead of nostrils located on their snout",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "How do Whales and Dolphins Sleep? - Auckland Whale & Dolphin Safari",
+      "url": "https://whalewatchingauckland.com/blog/how-do-whales-and-dolphins-sleep",
+      "dominio": "whalewatchingauckland.com",
+      "trecho": "The first thing to consider about whales and dolphins is that they are conscious breathers. This means that they must choose to come to the surface and take each breath. They do not have a breathing reflex which takes over during periods of unconsciousness or sleep like humans do, so they must actually remain conscious even during rest, or they risk suffocating or drowning.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "How do dolphins sleep? - Whale and Dolphin Conservation",
+      "url": "https://uk.whales.org/whales-dolphins/how-do-dolphins-sleep",
+      "dominio": "uk.whales.org",
+      "trecho": "Dolphins cannot sleep in this way; they have to remain conscious, even when they are sleeping. This is because their breathing is not automatic, it is consciously controlled. In other words dolphins have to actively decide when to breathe, and so they must be continually conscious to breathe. If like us, dolphins went into a deep unconscious sleep, they would stop breathing and suffocate or drown. [...] To get around this, dolphins only allow one half of their brains to sleep at a time; the other half stays alert to enable the dolphin to continue breathing and look out for dangers in the environment. Dolphins only close one eye when they sleep; the left eye will be closed when the right half of the brain sleeps, and vice versa. This type of sleep is known as unihemispheric sleep as only one brain hemisphere sleeps at a time. Dolphins alternate which half of the brain is sleeping periodic",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Golfinhos respiram conscientemente o tempo todo.",
+    "gancho_tela": "Respiração consciente de golfinhos",
+    "assunto_visual": "a bottlenose dolphin",
+    "gancho_imagem_prompt": "A close up of a bottlenose dolphin swimming near the surface of blue ocean water",
+    "cenas": [
+      {
+        "fala": "Os golfinhos precisam respirar conscientemente o tempo todo.",
+        "tela": "Respiram conscientemente sempre",
+        "imagem_prompt": "A bottlenose dolphin breaking the water surface to breathe through its blowhole"
+      },
+      {
+        "fala": "Por isso, se eles sofrerem de anestesia geral profunda, podem parar de respirar.",
+        "tela": "Anestesia geral profunda",
+        "imagem_prompt": "A bottlenose dolphin underwater with a medical context representation"
+      },
+      {
+        "fala": "Nesse estado, eles podem acabar morrendo por sufocamento.",
+        "tela": "Risco de sufocamento",
+        "imagem_prompt": "A bottlenose dolphin resting underwater in a calm ocean environment"
+      }
+    ],
+    "fechamento_fala": "E você, sabia dessa?",
+    "titulo": "O perigo da anestesia em golfinhos",
+    "descricao": "Descubra por que a anestesia geral profunda pode ser fatal para os golfinhos, que precisam respirar conscientemente.",
+    "hashtags": [
+      "animais",
+      "golfinhos",
+      "ciencia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra por que a anestesia geral profunda pode ser fatal para os golfinhos, que precisam respirar conscientemente.\n\nFontes:\n• oceandimensions.com — https://www.oceandimensions.com/dolphins-aquatic-humans\n• dolphincommunicationproject.org — https://www.dolphincommunicationproject.org/blog-and-field-reports-305\n• pmc.ncbi.nlm.nih.gov — https://pmc.ncbi.nlm.nih.gov/articles/PMC11381195\n• enviroliteracy.org — https://enviroliteracy.org/animals/what-is-the-breathing-organ-of-dolphin\n• whalewatchingauckland.com — https://whalewatchingauckland.com/blog/how-do-whales-and-dolphins-sleep\n• uk.whales.org — https://uk.whales.org/whales-dolphins/how-do-dolphins-sleep\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#animais #golfinhos #ciencia #curiosidades"
+  },
+  "duracao_estimada": 17,
+  "alertas": [
+    "duração estimada de 17 s, fora da faixa de 20 a 60 s"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-25T10:14:39.100Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 178,
+  "mensagens": [
+    178
+  ]
+}

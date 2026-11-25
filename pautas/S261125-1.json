@@ -1,0 +1,149 @@
+{
+  "id": "S261125-1",
+  "criada_em": "2026-11-25T10:14:39.100Z",
+  "status": "aguardando",
+  "tema": "O gosto nas patas das borboletas",
+  "categoria": "animais",
+  "nota": 9,
+  "ideia": {
+    "tema": "O gosto nas patas das borboletas",
+    "categoria": "animais",
+    "fato": "As borboletas sentem o gosto das coisas usando receptores localizados em suas patas, o que lhes permite testar se uma planta é comestível apenas pousando nela.",
+    "por_que_surpreende": "Inverte totalmente a nossa lógica de que o paladar precisa estar na boca ou na língua.",
+    "busca": "butterflies taste with their feet receptors",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "As borboletas sentem o gosto das coisas usando receptores localizados em suas patas, o que lhes permite testar se uma planta é comestível ou adequada para a postura de ovos apenas pousando ou tocando nela.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 7,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "As borboletas sentem o gosto das coisas usando receptores (quimiorreceptores de contato) localizados em suas patas, o que lhes permite avaliar quimicamente uma planta apenas pousando ou tamborilando nela.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente respaldado por todas as fontes fornecidas, que confirmam a presença de quimiorreceptores nas patas das borboletas para a detecção de sabores e compostos químicos.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Do butterflies really taste through their feet? - Department of Biology",
+      "url": "https://carleton.ca/biology/description/do-butterflies-really-taste-through-their-feet",
+      "dominio": "carleton.ca",
+      "trecho": "Butterflies have chemoreceptors on their feet that act like human taste buds. A female butterfly will drum the leaves with her feet to release the plant juices. She is searching for the right plant chemicals and if it is a match will lay her eggs. These chemoreceptors sense dissolved sugars in fermenting fruit. A favorite snack for tropical butterflies. – Greenhouse Manager, Ed Bruggink [...] Taste involves detecting chemicals upon contact or “contact chemoreception”. Butterflies do indeed have contact chemoreceptors on their feet, so yes, they “taste” plant chemicals through their feet, just as we use the receptors on our tongue to taste our food. However, a female butterfly doesn’t taste the plant leaves because she is interested in eating them herself. Her main concern is finding an appropriate plant for her offspring to feed on. She needs to detect the right combination of [...] Yes ",
+      "completo": "Skip to Content Do butterflies really taste through their feet? Many insects, including butterflies, have contact chemoreceptors on their legs. They can also taste with sensory organs on their mouth parts. Insects have sensory organs on different parts of their bodies. Some butterflies can ‘see’ with their back ends, and ‘hear’ with their wings. – Dr. Jayne Yack Taste involves detecting chemicals upon contact or “contact chemoreception”. Butterflies do indeed have contact chemoreceptors on their feet, so yes, they “taste” plant chemicals through their feet, just as we use the receptors on our tongue to taste our food. However, a female butterfly doesn’t taste the plant leaves because she is interested in eating them herself. Her main concern is finding an appropriate plant for her offspring to feed on. She needs to detect the right combination of chemicals on a leaf to determine whether that plant is safe (not toxic) for her caterpillars before she lays an egg. – Dr. Naomi Cappuccino Butterflies have chemoreceptors on their feet that act like human taste buds. A female butterfly will drum the leaves with her feet to release the plant juices. She is searching for the right plant chemicals and if it is a match will lay her eggs. These chemoreceptors sense dissolved sugars in fermenting fruit. A favorite snack for tropical butterflies. – Greenhouse Manager, Ed Bruggink Yes — it’s true. Many insects ‘taste’ with strange parts of their bodies in comparison to how people (i.e. humans) taste (and smell) things — we use our mouth and nose. Taste (and smell) is essentially a process of detecting molecules in the environment and sending messages to the ‘brain’ for processing. Butterflies have receptors on their feet that detect molecules in their environment — basically, detecting the molecules of/in what they are standing on. Ditto for their antenna detecting molecules wafting along in the air (like pheromones). Is taste to a butterfly the same as taste to a human? Well… what is perceived depends on how the butterfly interprets the messages arriving at it’s brain. Clearly a butterfly brain is different than a human brain so it’s very unlikely that both humans and butterflies ‘perceive’ the deliciousness of an orange slice in the same way. – Dr. Jeff Dawson Visit our Instagram page, @cuButterflies, for more facts! This site uses cookies to offer you a better browsing experience. Find out more on how we use cookies and how you can change your settings."
+    },
+    {
+      "n": 2,
+      "titulo": "This Butterfly Tastes With Its Feet - Animals Around The Globe",
+      "url": "https://www.animalsaroundtheglobe.com/this-butterfly-tastes-with-its-feet-6-336010",
+      "dominio": "animalsaroundtheglobe.com",
+      "trecho": "The scientific explanation for a butterfly’s foot-tasting ability lies in specialized structures called chemoreceptors located on their tarsi. These receptors contain sensory neurons that can detect specific chemicals upon contact. When a butterfly lands on a surface, these chemoreceptors immediately begin analyzing the chemical composition of that surface. The information is then transmitted to the butterfly’s brain, where it’s processed and used to make decisions. [...] Their antennae serve as sophisticated olfactory organs, detecting pheromones and other airborne chemicals. But perhaps most remarkably, butterflies have chemoreceptors—essentially taste buds—distributed across their bodies, with the highest concentration on their feet. This distributed sensory system allows them to gather critical information about their environment through direct contact with surfaces, giving them a “t",
+      "completo": "Animals Around The Globe This Butterfly Tastes With Its Feet Published: May 16, 2026 Author: Author Chris Weber Author: Author Chris Weber butterfly perched on flower Home » News » This Butterfly Tastes With Its Feet When we think of tasting food, we naturally think of using our tongues. But in the fascinating world of insects, particularly butterflies, the rules of sensory perception take an unexpected turn. Butterflies have evolved a remarkable adaptation that allows them to taste not with their mouths, but with their feet. This peculiar feature plays a crucial role in their survival, reproduction, and daily activities. Through specialized sensory organs located on their tarsi—the final segments of their legs—butterflies can detect chemicals, identify host plants, and make critical decisions about where to lay their eggs. This extraordinary ability showcases the incredible diversity of sensory adaptations in the natural world and highlights how evolution has crafted unique solutions to life’s challenges. The Unique Sensory World of Butterflies red and black butterfly perched on white flower in close up photography during daytime red and black butterfly perched on white flower in close up photography during daytime Butterflies experience the world through a sensory system vastly different from our own. While humans rely primarily on five basic senses, butterflies possess specialized sensory adaptations that allow them to perceive their environment in ways we can barely imagine. Their compound eyes can detect ultraviolet light and patterns invisible to humans. Their antennae serve as sophisticated olfactory organs, detecting pheromones and other airborne chemicals. But perhaps most remarkably, butterflies have chemoreceptors—essentially taste buds—distributed across their bodies, with the highest concentration on their feet. This distributed sensory system allows them to gather critical information about their environment through direct contact with surfaces, giving them a “taste” of the world with every step they take. The Science of Tarsal Taste black and white butterfly perched on purple flower in close up photography during daytime black and white butterfly perched on purple flower in close up photography during daytime The scientific explanation for a butterfly’s foot-tasting ability lies in specialized structures called chemoreceptors located on their tarsi. These receptors contain sensory neurons that can detect specific chemicals upon contact. When a butterfly lands on a surface, these chemoreceptors immediately begin analyzing the chemical composition of that surface. The information is then transmitted to the butterfly’s brain, where it’s processed and used to make decisions. Remarkably, these tarsal chemoreceptors are incredibly sensitive, capable of detecting chemical compounds in concentrations as low as a few parts per million. This sensitivity allows butterflies to identify suitable host plants with remarkable precision, even when visual and olfactory cues might be insufficient. Essentially, each step a butterfly takes provides it with a detailed chemical analysis of its surroundings. Finding the Perfect Host Plant Queen butterfly perching on yellow flower during daytime Queen butterfly perching on yellow flower during daytime One of the primary functions of a butterfly’s foot-tasting ability is to identify appropriate host plants for egg-laying. Many butterfly species have evolved to be highly specialized, with caterpillars that can only feed on specific plant species. Female butterflies must therefore be extremely selective about where they deposit their eggs, as choosing the wrong plant would doom their offspring. When searching for a host plant, a female butterfly will perform a characteristic behavior called “drumming,” where she rapidly taps her forelegs against a leaf surface. This drumming action allows her to thoroughly sample the leaf’s chemical composition through her tarsal chemoreceptors. If the che"
+    },
+    {
+      "n": 3,
+      "titulo": "How do butterflies taste with their feet? | Ask Dr. Universe | Washington State University",
+      "url": "https://askdruniverse.wsu.edu/2026/07/16/butterflies-taste-feet",
+      "dominio": "askdruniverse.wsu.edu",
+      "trecho": "Let’s say a butterfly is looking for a sweet meal. As it walks around, it taps the plant with its feet. If the plant contains the right sugar, its taste receptors will grab little bits. When the sugar binds the receptor, the receptor changes shape. That opens a channel in the receptor. Ions—positive and negative particles like sodium—flow through the open channel. That flow makes an electrical signal. It zooms down the butterfly’s nerves with a clear message: “Yummy. Eat this.” [...] This is what a gustatory (taste) receptor looks like. The receptor on the left has empty pockets. Its center channel is closed. The receptor on the right has bits of sugar in its pockets. That changed the receptor (see the change at the pink 7 circle). It opened the channel. An open channel sends an electrical signal to the insect’s nerves. ©João Victor Gomes et al. CC BY-NC 4.0, red and blue labels by Dr. U",
+      "completo": "Dear Kalani, As a cat, I don’t have many sweat glands. That can be a bummer. Especially when I’m chasing butterflies with my human friends. Sometimes butterflies land on my less-furry pals. They’re tasting the salt on their sweaty skin—with their teeny butterfly feet. Sometimes butterflies puddle in mud. They’re tasting salt and nutrients in the mud. That’s what these Eastern tiger swallowtail butterflies are doing. Some butterflies puddle on specialized things—like mammal sweat and tears or even carrion. ©Grayson Smith/USFWS I asked my friend Rich Zack about that. He’s an insect scientist at Washington State University. He told me that butterflies use their feet to sample what they land on. “If they’re walking across a leaf, that leaf is giving off all kinds of signals,” Zack said. “So, instead of having to feed on that leaf to evaluate it, the structures on their feet allow them to walk over the leaf and do preliminary tasting. That’s a first evaluation.” Tastes are chemical signals. They’re picked up by gustatory (taste) receptors in some of the butterfly’s cells. Let’s say a butterfly is looking for a sweet meal. As it walks around, it taps the plant with its feet. If the plant contains the right sugar, its taste receptors will grab little bits. When the sugar binds the receptor, the receptor changes shape. That opens a channel in the receptor. Ions—positive and negative particles like sodium—flow through the open channel. That flow makes an electrical signal. It zooms down the butterfly’s nerves with a clear message: “Yummy. Eat this.” This is what a gustatory (taste) receptor looks like. The receptor on the left has empty pockets. Its center channel is closed. The receptor on the right has bits of sugar in its pockets. That changed the receptor (see the change at the pink 7 circle). It opened the channel. An open channel sends an electrical signal to the insect’s nerves. ©João Victor Gomes et al. CC BY-NC 4.0, red and blue labels by Dr. Universe Some taste receptors are universal. All insects have them. They could be on an insect’s mouthparts, antennas, wings, egg-laying organs or feet. Other taste receptors are unique to different species. They can bind salty or sweet things. They can bind bitter stuff—like toxins in a poisonous plant. Male butterflies use their feet to find tasty meals and nutrients for themselves. But female butterflies need to find the right plants for their babies, too. Most caterpillars are specialists. They only eat specific host plants. That’s why a female butterfly has way more taste receptors on its feet. It drums on different plants, tasting for the perfect place to lay eggs. These are the feet of male (left) and female (right) postman butterflies. You can see the female butterfly has extra taste sensors (arrow) and spikes. When male and female individuals have a big physical difference like this, it’s called sexual dimorphism. ©Adriana Briscoe et al. CC BY 4.0, image cropped by Dr. Universe “If you think about the purpose of the different receptors, it makes sense that the female has a lot more receptors bringing in information for the survivability of her offspring,” Zack said. “She has to find the right food. She has to find the right habitat. That’s all up to her.” It’s a big responsibility. But thanks to all those taste receptors, butterfly moms don’t have to wing it. Sincerely, Dr. Universe"
+    },
+    {
+      "n": 4,
+      "titulo": "butterfly exploration – Antonio's Journal",
+      "url": "https://antoniosjournal.com/tag/butterfly-exploration/feed",
+      "dominio": "antoniosjournal.com",
+      "trecho": "The ability to taste with their feet is a sophisticated evolutionary trait that allows butterflies to identify suitable plants for laying eggs and feeding. When a butterfly lands on a plant, its feet have taste receptors that can detect specific chemical compounds present in the leaves. This process is crucial, as it helps butterflies recognize plants that are not only nutritious but also safe for their offspring. Such direct interaction with their surroundings enhances their chances of [...] Butterflies possess a unique and intriguing method of tasting that is fundamentally different from most other animals. Upon landing on a potential food source, typically a flower or a plant, butterflies utilize specialized sensory receptors located on their feet to sample the chemical composition of the surface. This remarkable adaptation allows them to assess the suitability of the plant for feedin",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Ask Dr. Universe: Taste receptors in their feet help butterflies find food - and where to lay eggs",
+      "url": "https://www.spokesman.com/stories/2026/jul/20/ask-dr-universe-taste-receptors-in-their-feet-help",
+      "dominio": "spokesman.com",
+      "trecho": "Tastes are chemical signals. They’re picked up by gustatory (taste) receptors in some of the butterfly’s cells. Let’s say a butterfly is looking for a sweet meal. As it walks around, it taps the plant with its feet. If the plant contains the right sugar, its taste receptors will grab little bits. When the sugar binds the receptor, the receptor changes shape. That opens a channel in the receptor. [...] Ions – positive and negative particles like sodium – flow through the open channel. That flow makes an electrical signal. It zooms down the butterfly’s nerves with a clear message: “Yummy. Eat this.” [...] Male butterflies use their feet to find tasty meals and nutrients for themselves. But female butterflies need to find the right plants for their babies, too. Most caterpillars are specialists. They only eat specific host plants. That’s why a female butterfly has way more taste receptors o",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Do Butterflies Taste With Their Feet?",
+      "url": "https://www.scienceabc.com/nature/how-do-butterflies-taste-and-eat-their-food",
+      "dominio": "scienceabc.com",
+      "trecho": "This is where the taste organs on her feet really earn their keep. When a female lands on a leaf, she drums it with her forelegs, scratching the surface to release its chemical signature. Her tarsal chemoreceptors then read that chemical profile to confirm she has found the correct plant. [...] Nature rarely works in such a straight and predictable manner. While 19th-century naturalists first observed that butterflies appeared to \"taste\" plants with their feet, it was American researcher Dwight Minnich who, in 1922, provided the first experimental proof. He showed that butterflies extended their proboscis when their legs were touched with sugar solution, confirming that the tarsi possess contact chemoreceptors. Credit: Naturespixel A butterfly standing on a leaf. [...] Butterflies taste their food through their legs, which have chemoreceptors attached to neurons that can detect the molec",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "How Butterflies Taste With Their Feet (And Why)",
+      "url": "https://butterflyboogie.com/exploring-how-butterflies-taste-with-their-feet",
+      "dominio": "butterflyboogie.com",
+      "trecho": "Jan 6, 2024 · Butterflies have chemoreceptors on their feet that let them taste food just by landing on it. Females use this to find the right host plants for their eggs.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "As borboletas provam com os pés!",
+    "gancho_tela": "Borboletas provam com os pés!",
+    "assunto_visual": "a butterfly",
+    "gancho_imagem_prompt": "A close up of a butterfly resting on a green plant leaf",
+    "cenas": [
+      {
+        "fala": "As borboletas sentem o gosto das coisas usando receptores localizados em suas patas.",
+        "tela": "Receptores nas patas",
+        "imagem_prompt": "A butterfly standing on a green leaf with a macro view of its legs showing sensors"
+      },
+      {
+        "fala": "Isso permite testar se uma planta é comestível ou adequada para a postura de ovos.",
+        "tela": "Testando a planta",
+        "imagem_prompt": "A butterfly touching a green plant leaf with its feet"
+      },
+      {
+        "fala": "Elas conseguem avaliar quimicamente apenas pousando ou tocando nela.",
+        "tela": "Apenas pousando",
+        "imagem_prompt": "A butterfly landing gently on top of a green plant leaf"
+      }
+    ],
+    "fechamento_fala": "E você, sabia?",
+    "titulo": "Como as borboletas sentem o gosto das coisas",
+    "descricao": "Descubra como as borboletas usam as patas para sentir o gosto das plantas e testar onde colocar os ovos.",
+    "hashtags": [
+      "borboletas",
+      "animais",
+      "curiosidades",
+      "ciencia"
+    ],
+    "produto": "",
+    "descricao_final": "Descubra como as borboletas usam as patas para sentir o gosto das plantas e testar onde colocar os ovos.\n\nFontes:\n• carleton.ca — https://carleton.ca/biology/description/do-butterflies-really-taste-through-their-feet\n• animalsaroundtheglobe.com — https://www.animalsaroundtheglobe.com/this-butterfly-tastes-with-its-feet-6-336010\n• askdruniverse.wsu.edu — https://askdruniverse.wsu.edu/2026/07/16/butterflies-taste-feet\n• antoniosjournal.com — https://antoniosjournal.com/tag/butterfly-exploration/feed\n• spokesman.com — https://www.spokesman.com/stories/2026/jul/20/ask-dr-universe-taste-receptors-in-their-feet-help\n• scienceabc.com — https://www.scienceabc.com/nature/how-do-butterflies-taste-and-eat-their-food\n• butterflyboogie.com — https://butterflyboogie.com/exploring-how-butterflies-taste-with-their-feet\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#borboletas #animais #curiosidades #ciencia"
+  },
+  "duracao_estimada": 20,
+  "alertas": [
+    "detalhe sem fonte: avaliar quimicamente"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-25T10:14:39.100Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 176,
+  "mensagens": [
+    176
+  ]
+}
