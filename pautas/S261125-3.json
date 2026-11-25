@@ -1,7 +1,7 @@
 {
   "id": "S261125-3",
   "criada_em": "2026-11-25T10:14:39.100Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A respiração dos golfinhos",
   "categoria": "animais",
   "nota": 8.7,
@@ -144,12 +144,44 @@
     {
       "ts": "2026-11-25T11:03:07.858Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-25T11:07:52.327Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 178,
   "mensagens": [
-    178
+    178,
+    183
   ],
   "aprovada_em": "2026-11-25T11:03:07.858Z",
-  "producao_pedida": "2026-11-25T11:03:07.858Z"
+  "producao_pedida": "2026-11-25T11:03:07.858Z",
+  "video": {
+    "produzido_em": "2026-11-25T11:07:52.327Z",
+    "duracao": 20.233333,
+    "tamanho_mb": 4.1,
+    "file_id": "BAACAgEAAxkDAAO3awbBh2AG3g3EJ2Qgt9Ul4mGVJ14AAigKAAL6rjBEyCTJSCUuUGQ9BA",
+    "telegram_msg": 183,
+    "prompts": [
+      "A close up of a bottlenose dolphin swimming near the surface of blue ocean water",
+      "A bottlenose dolphin breaking the water surface to breathe through its blowhole",
+      "A bottlenose dolphin underwater with a medical context representation",
+      "A bottlenose dolphin resting underwater in a calm ocean environment"
+    ],
+    "minutos_producao": 1.2,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-saltitante.mp3",
+      "id": "propria-saltitante",
+      "titulo": "Sabia Não? — saltitante",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
