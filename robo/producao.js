@@ -40,13 +40,32 @@ function montarBlocos(roteiro) {
   return blocos;
 }
 
-// Depois que as frases ganham duração, viram os segmentos (legendas) do vídeo
-function montarSegmentos(frases) {
+// Depois que as frases ganham duração, viram os segmentos (legendas) do vídeo.
+// porPalavra (karaokê): cada legenda vira uma tela por palavra, com a palavra falada acesa (ativa).
+// O tempo de cada palavra é repartido pelo tamanho dela dentro do trecho (a voz não diz o tempo exato de cada palavra).
+function montarSegmentos(frases, porPalavra = false) {
   const segs = [];
   for (const f of frases) {
     const pedacos = voz.dividirLegenda(f.texto);
     const durs = voz.repartirDuracao(pedacos, f.duracao);
-    pedacos.forEach((legenda, i) => segs.push({ tipo: f.tipo, cena: f.cena, tela: f.tela, legenda, duracao: durs[i] }));
+    pedacos.forEach((legenda, i) => {
+      if (!porPalavra) { segs.push({ tipo: f.tipo, cena: f.cena, tela: f.tela, legenda, duracao: durs[i] }); return; }
+      const palavras = legenda.trim().split(/\s+/).filter(Boolean);
+      const dp = voz.repartirDuracao(palavras, durs[i]);
+      palavras.forEach((_, j) => segs.push({ tipo: f.tipo, cena: f.cena, tela: f.tela, legenda, ativa: j, duracao: dp[j] }));
+    });
+  }
+  return segs;
+}
+
+// Quadros de cada clipe pelo tempo ACUMULADO: cada clipe termina no quadro mais perto do fim certo.
+// Assim os arredondamentos não se somam e a legenda não escorrega da voz (importante com ~90 clipes curtos).
+function quadrosAcumulados(segs, fps) {
+  let t = 0;
+  for (const s of segs) {
+    const inicio = Math.round(t * fps);
+    t += s.duracao;
+    s.quadros = Math.max(1, Math.round(t * fps) - inicio);
   }
   return segs;
 }
@@ -81,7 +100,8 @@ async function produzir(pauta, pasta, opcoes = {}) {
     const durs = voz.repartirDuracao(b.frases.map(f => f.texto), narr.audios[i].duracao);
     b.frases.forEach((f, j) => { f.duracao = durs[j]; frases.push(f); });
   });
-  const segs = calcularZoom(montarSegmentos(frases));
+  // config.yml → legenda_palavra: true = karaokê (palavra por palavra); false = legenda em blocos, como antes
+  const segs = quadrosAcumulados(calcularZoom(montarSegmentos(frases, c.lerConfig().legenda_palavra !== false)), video.FPS);
 
   // 2. imagens: uma para o gancho e uma por cena (reaproveitadas se já existirem)
   const prompts = [r.promptGancho(k)].concat((k.cenas || []).map(x => x.imagem_prompt));
@@ -98,10 +118,10 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // 3. telas (uma por legenda)
   c.log('3/4 telas: ' + segs.length);
   await v.renderizar(segs.map((s, i) => ({
-    html: v.htmlTela(s.tipo, { tela: s.tela, legenda: s.legenda, imagem: s.tipo === 'fechamento' ? null : imagemDoSegmento(s),
+    html: v.htmlTela(s.tipo, { tela: s.tela, legenda: s.legenda, ativa: s.ativa, imagem: s.tipo === 'fechamento' ? null : imagemDoSegmento(s),
       // etiqueta da série só no gancho: "ARQUIVO BICHO #4"
       serie: s.tipo === 'gancho' && k.serie && pauta.serie_numero ? k.serie + ' #' + pauta.serie_numero : '' }),
-    destino: (s.tela_png = path.join(pasta, 'tela' + String(i).padStart(2, '0') + '.png')),
+    destino: (s.tela_png = path.join(pasta, 'tela' + String(i).padStart(3, '0') + '.png')),
   })));
   segs.forEach(s => { s.tela = s.tela_png; });
 
@@ -199,4 +219,4 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { montarFrases, montarBlocos, montarSegmentos, calcularZoom, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO };
+module.exports = { montarFrases, montarBlocos, montarSegmentos, quadrosAcumulados, calcularZoom, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO };

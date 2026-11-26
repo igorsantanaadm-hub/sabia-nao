@@ -34,11 +34,13 @@ function acharTrilha() {
 
 // ------------------------------------------------------------------ 1. cada segmento vira um clipe com zoom
 function clipeDoSegmento(seg, destino) {
-  const quadros = Math.max(2, Math.round(seg.duracao * FPS));
+  // seg.quadros vem calculado pelo tempo acumulado (producao.js → quadrosAcumulados), para a soma dos clipes
+  // bater com o áudio mesmo com muitos clipes curtos (legenda palavra por palavra)
+  const quadros = seg.quadros || Math.max(2, Math.round(seg.duracao * FPS));
   // zoom contínuo: o segmento começa onde o anterior da mesma cena parou
   const z0 = 1 + ZOOM * seg.zoomInicio, z1 = 1 + ZOOM * seg.zoomFim;
-  const z = z0 === z1 ? z0.toFixed(4) : z0.toFixed(4) + '+' + (z1 - z0).toFixed(4) + '*on/' + (quadros - 1);
-  ff(['-loop', '1', '-i', seg.tela, '-t', seg.duracao.toFixed(3),
+  const z = z0 === z1 || quadros < 2 ? z0.toFixed(4) : z0.toFixed(4) + '+' + (z1 - z0).toFixed(4) + '*on/' + (quadros - 1);
+  ff(['-loop', '1', '-i', seg.tela, '-t', (quadros / FPS).toFixed(4),
     '-filter_complex', 'scale=' + (v.LARGURA * 2) + ':' + (v.ALTURA * 2) + ':flags=lanczos,' +
       "zoompan=z='" + z + "':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=" + quadros + ':s=' + v.LARGURA + 'x' + v.ALTURA + ':fps=' + FPS,
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-pix_fmt', 'yuv420p', destino], 'clipe ' + path.basename(seg.tela));
@@ -49,7 +51,7 @@ function clipeDoSegmento(seg, destino) {
 // segmentos: [{ tela, duracao, zoomInicio, zoomFim }] (legendas) · audios: WAVs da narração, na ordem
 // trilha: { caminho } de acharTrilha() (opcional)
 function montar(segmentos, audios, pasta, destino, trilha) {
-  const clipes = segmentos.map((s, i) => clipeDoSegmento(s, path.join(pasta, 'clipe' + String(i).padStart(2, '0') + '.mp4')));
+  const clipes = segmentos.map((s, i) => clipeDoSegmento(s, path.join(pasta, 'clipe' + String(i).padStart(3, '0') + '.mp4')));
   const semSom = path.join(pasta, 'sem-som.mp4');
   ff(['-f', 'concat', '-safe', '0', '-i', listaConcat(clipes, path.join(pasta, 'clipes.txt')), '-c', 'copy', semSom], 'juntar clipes');
 

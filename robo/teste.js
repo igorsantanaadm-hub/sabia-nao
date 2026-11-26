@@ -656,4 +656,28 @@ t('modelos e séries: não repete modelo, número da série, título numerado, t
   assert.ok(!v.htmlTela('gancho', { tela: 'x' }).includes('ARQUIVO'));
 });
 
+t('legenda palavra por palavra: uma tela por palavra, tempos somam certo e quadros não escorregam', () => {
+  const frases = pr.montarFrases(roteiroBom);
+  frases.forEach(f => { f.duracao = 2.37; });
+  const blocos = pr.montarSegmentos(frases);
+  const palavra = pr.calcularZoom(pr.montarSegmentos(frases, true));
+  const nPalavras = blocos.reduce((s, b) => s + b.legenda.trim().split(/\s+/).length, 0);
+  assert.strictEqual(palavra.length, nPalavras);
+  // cada trecho: ativa vai de 0 até a última palavra, com a mesma legenda
+  assert.strictEqual(palavra[0].ativa, 0);
+  assert.strictEqual(palavra[0].legenda, blocos[0].legenda);
+  const soma = a => a.reduce((s, x) => s + x.duracao, 0);
+  assert.ok(Math.abs(soma(palavra) - soma(blocos)) < 1e-6, 'a duração total mudou');
+  // quadros pelo tempo acumulado: o total bate com a duração (no máximo meio quadro de diferença)
+  pr.quadrosAcumulados(palavra, 30);
+  const quadros = palavra.reduce((s, x) => s + x.quadros, 0);
+  assert.ok(Math.abs(quadros - soma(palavra) * 30) <= 0.5, quadros + ' quadros para ' + soma(palavra) * 30);
+  assert.ok(palavra.every(x => x.quadros >= 1));
+  // tela: só a palavra ativa fica amarela
+  const v = require('./visual');
+  const h = v.htmlTela('cena', { tela: 'x', legenda: 'o polvo tem três corações', ativa: 1 });
+  assert.ok(h.includes('<span class="ativa">polvo</span>') && !h.includes('<span class="ativa">tem'));
+  assert.ok(!v.htmlTela('cena', { tela: 'x', legenda: 'o polvo' }).includes('class="ativa"'));
+});
+
 console.log('\n' + n + ' testes passaram.');

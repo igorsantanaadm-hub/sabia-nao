@@ -33,6 +33,7 @@ body{font-family:Fredoka,sans-serif;color:${COR.branco};position:relative;
 .cartao img{width:100%;height:100%;object-fit:cover;display:block}
 .legenda{position:absolute;left:80px;right:80px;top:1470px;height:200px;display:flex;align-items:center;justify-content:center}
 .legenda .contorno{font-size:80px;-webkit-text-stroke-width:13px}
+.ativa{color:${COR.amarelo};display:inline-block;transform:translateY(-8px)}
 .mascote{position:absolute;filter:drop-shadow(0 10px 0 rgba(27,20,70,.35))}
 .pilula{display:inline-block;background:${COR.noite};color:${COR.branco};font-weight:600;border-radius:999px;padding:18px 44px;font-size:52px}
 </style></head><body>` + decoracao();
@@ -55,7 +56,14 @@ const mascote = (expressao, estilo) => `<img class="mascote" src="${arq(path.joi
 
 // ------------------------------------------------------------------ telas
 // tipo: 'gancho' | 'cena' | 'fechamento'
-// dados: { tela, legenda, imagem (caminho do jpg), serie (etiqueta "Arquivo Bicho #4", só no gancho) }
+// Legenda palavra por palavra (karaokê): a palavra que está sendo falada (ativa = posição, 0 = primeira) fica amarela
+// e um pouco maior; as outras ficam brancas. Sem "ativa", a legenda sai como antes (números em amarelo).
+// O texto é o mesmo em todas as telas do trecho, então o tamanho da fonte não pula de uma palavra para a outra.
+function legendaHtml(texto, ativa) {
+  if (ativa == null) return destacar(texto);
+  return String(texto).trim().split(/\s+/).map((p, i) => i === ativa ? `<span class="ativa">${esc(p)}</span>` : esc(p)).join(' ');
+}
+// dados: { tela, legenda, ativa (palavra acesa da legenda), imagem (caminho do jpg), serie (etiqueta "Arquivo Bicho #4", só no gancho) }
 function htmlTela(tipo, dados) {
   let h = cabeca();
   if (tipo === 'fechamento') {
@@ -70,7 +78,7 @@ function htmlTela(tipo, dados) {
     `style="font-size:44px;padding:12px 38px;letter-spacing:2px;background:${COR.coral}">${esc(String(dados.serie).toUpperCase())}</span></div>`;
   h += `<div class="topo" data-caber><div class="contorno">${destacar(dados.tela)}</div></div>`;
   h += `<div class="cartao">${dados.imagem ? `<img src="${arq(dados.imagem)}">` : ''}</div>`;
-  if (dados.legenda) h += `<div class="legenda" data-caber><div class="contorno">${destacar(dados.legenda)}</div></div>`;
+  if (dados.legenda) h += `<div class="legenda" data-caber><div class="contorno">${legendaHtml(dados.legenda, dados.ativa)}</div></div>`;
   h += tipo === 'gancho'
     ? mascote('surpreso', 'left:-6px;top:440px;height:310px;transform:rotate(-8deg)')
     : mascote('curioso', 'left:-4px;top:420px;height:270px;transform:rotate(-8deg)');
