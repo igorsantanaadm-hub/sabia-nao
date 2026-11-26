@@ -1,7 +1,7 @@
 {
   "id": "S261126-1",
   "criada_em": "2026-11-26T10:13:52.439Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "O canto das baleias jubarte",
   "categoria": "animais",
   "nota": 9.3,
@@ -167,10 +167,16 @@
     {
       "ts": "2026-11-26T10:13:52.439Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-26T11:59:33.925Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 190,
   "mensagens": [
     190
-  ]
+  ],
+  "aprovada_em": "2026-11-26T11:59:33.925Z",
+  "producao_pedida": "2026-11-26T11:59:33.925Z"
 }

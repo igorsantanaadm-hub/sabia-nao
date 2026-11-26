@@ -1,7 +1,7 @@
 {
   "id": "S261126-3",
   "criada_em": "2026-11-26T10:13:52.439Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A rotação da Terra e os voos",
   "categoria": "espaço",
   "nota": 8.3,
@@ -132,10 +132,16 @@
     {
       "ts": "2026-11-26T10:13:52.439Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-26T11:59:36.251Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 192,
   "mensagens": [
     192
-  ]
+  ],
+  "aprovada_em": "2026-11-26T11:59:36.251Z",
+  "producao_pedida": "2026-11-26T11:59:36.251Z"
 }

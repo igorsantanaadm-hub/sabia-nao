@@ -1,7 +1,7 @@
 {
   "id": "S261126-2",
   "criada_em": "2026-11-26T10:13:52.439Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A cor original do espelho",
   "categoria": "objetos do dia a dia",
   "nota": 9,
@@ -144,10 +144,16 @@
     {
       "ts": "2026-11-26T10:13:52.439Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-26T11:59:35.406Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 191,
   "mensagens": [
     191
-  ]
+  ],
+  "aprovada_em": "2026-11-26T11:59:35.406Z",
+  "producao_pedida": "2026-11-26T11:59:35.406Z"
 }
