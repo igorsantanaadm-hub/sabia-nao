@@ -1,0 +1,8 @@
+{
+  "enabledPlugins": {
+    "fabrica-de-reels@avatrix-skills": true
+  },
+  "permissions": {
+    "ask": ["mcp__avatrix__republish_post", "mcp__avatrix__send_dm", "mcp__avatrix__reply_comment"]
+  }
+}
