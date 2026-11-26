@@ -1,7 +1,7 @@
 {
   "id": "S261126-3",
   "criada_em": "2026-11-26T10:13:52.439Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A rotação da Terra e os voos",
   "categoria": "espaço",
   "nota": 8.3,
@@ -136,12 +136,46 @@
     {
       "ts": "2026-11-26T11:59:36.251Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-26T12:09:07.381Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 192,
   "mensagens": [
-    192
+    192,
+    199
   ],
   "aprovada_em": "2026-11-26T11:59:36.251Z",
-  "producao_pedida": "2026-11-26T11:59:36.251Z"
+  "producao_pedida": "2026-11-26T11:59:36.251Z",
+  "serie_numero": 1,
+  "video": {
+    "produzido_em": "2026-11-26T12:09:07.381Z",
+    "duracao": 33.766667,
+    "tamanho_mb": 6.2,
+    "file_id": "BAACAgEAAxkDAAPHawghYq_UXts60fnSRK8CWsbX744AAoUIAAJ4kUBEAiotQtWqgT09BA",
+    "telegram_msg": 199,
+    "prompts": [
+      "An airplane flying high in the blue sky",
+      "An airplane in the sky flying towards the east",
+      "Strong wind currents high in the atmosphere with an airplane",
+      "Fast air streams circling the globe from west to east",
+      "Earth rotating in space showing atmospheric movement"
+    ],
+    "minutos_producao": 1.6,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-descoberta.mp3",
+      "id": "propria-descoberta",
+      "titulo": "Sabia Não? — descoberta",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
