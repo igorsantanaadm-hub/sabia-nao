@@ -4,7 +4,7 @@ Tudo grátis, sem cartão. São duas partes, e cada uma você faz uma vez só:
 1. **Token da Meta**: deixa o robô publicar na Página e no Instagram do Sabia Não? (~10 min).
 2. **Recepção na Cloudflare**: os cliques chegam na hora e o agendamento publica no minuto marcado (~10 min).
 
-Depois disso, todo vídeo aprovado traz os botões **📤 Publicar agora** e **🕗 Agendar**.
+Depois disso, todo vídeo aprovado traz os botões **📤 Publicar agora** e os botões de horário (12h, 19h, amanhã 12h, amanhã 19h, outro).
 O YouTube continua igual: lote de sábado, agendado à mão no Studio.
 
 ---
@@ -76,9 +76,10 @@ Se der erro "não achei o endereço do Worker": abra **Workers & Pages** uma vez
 ---
 
 ## Como fica no dia a dia
-- Vídeo chega → **✅ Aprovar vídeo** → vem a legenda exata e os botões **📤 Publicar agora** · **🕗 Agendar**.
-- **🕗 Agendar**: 📅 próximo horário do canal (segue o 12h/19h do `config.yml` e não repete horário já agendado),
-  🕛 12h, 🕖 19h, ⌨️ outro ("amanhã 12h", "sex 18h30", "22/11 9h") ou ✖️ cancelar.
+- Vídeo chega → **✅ Aprovar vídeo** → vem a legenda exata e os botões de horário direto (desde 26/11, como no Jararaca):
+  **📤 Publicar agora** · 🕛 12h · 🕖 19h (hoje; se já passou, amanhã) · 🌅 amanhã 12h · 🌆 amanhã 19h ·
+  ⌨️ Outro dia/horário ("sex 18h30", "22/11 9h"). Depois de agendar, aparece ✖️ Cancelar agendamento.
+- O mesmo horário vale para o YouTube e o TikTok (pelo Buffer).
 - No minuto marcado, a Cloudflare acorda o robô e ele publica nas duas redes. Chega "🚀 no ar" com os links.
 - Se a publicação falhar, ele tenta de novo em 20 min (até 3 vezes) e avisa.
 - O resumo das 21h37 mostra quantos estão agendados.

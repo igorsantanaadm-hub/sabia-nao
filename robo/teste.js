@@ -656,4 +656,22 @@ t('modelos e séries: não repete modelo, número da série, título numerado, t
   assert.ok(!v.htmlTela('gancho', { tela: 'x' }).includes('ARQUIVO'));
 });
 
+t('publicação: horários direto no botão (12h, 19h, amanhã 12h, amanhã 19h, outro) e cancelar só quando agendado', () => {
+  const agd = require('./agenda');
+  const agora = '2026-11-26T21:00:00.000Z';   // quinta, 18h em Brasília
+  assert.strictEqual(agd.amanhaHora(12, new Date(agora)), '2026-11-27T15:00:00.000Z');
+  assert.strictEqual(agd.amanhaHora(19, new Date(agora)), '2026-11-27T22:00:00.000Z');
+  // 23h30 em Brasília já é outro dia em UTC: "amanhã" continua sendo o dia seguinte em Brasília
+  assert.strictEqual(agd.amanhaHora(12, new Date('2026-11-27T02:30:00.000Z')), '2026-11-27T15:00:00.000Z');
+  const p = Object.assign(pautaTeste(), { status: 'video_aprovado', video: { duracao: 30 } });
+  assert.strictEqual(k.aplicarAcao(p, 'a2', '18h00', agora).agenda, '2026-11-26T22:00:00.000Z');   // hoje 19h
+  assert.strictEqual(k.aplicarAcao(p, 'a5', '18h00', agora).agenda, '2026-11-27T22:00:00.000Z');   // amanhã 19h
+  assert.strictEqual(k.aplicarAcao(p, 'a4', '18h00', agora).agenda, '2026-11-27T15:00:00.000Z');   // amanhã 12h
+  assert.deepStrictEqual(k.lerCallback('a5|S261126-1'), { acao: 'a5', id: 'S261126-1' });
+  const sem = k.PRONTA('S261126-1').inline_keyboard.flat().map(b => b.callback_data.split('|')[0]);
+  assert.deepStrictEqual(sem, ['pb', 'a1', 'a2', 'a4', 'a5', 'ah']);
+  const com = k.PRONTA('S261126-1', '2026-11-27T15:00:00.000Z').inline_keyboard.flat().map(b => b.callback_data.split('|')[0]);
+  assert.ok(com.includes('a0') && !sem.includes('a0') && !sem.includes('ag'));
+});
+
 console.log('\n' + n + ' testes passaram.');

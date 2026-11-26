@@ -16,6 +16,12 @@ function quandoHora(hora, agora = new Date()) {
   return d.toISOString();
 }
 
+// "amanhã 12h" / "amanhã 19h": sempre o dia seguinte em Brasília
+function amanhaHora(hora, agora = new Date()) {
+  const p = c.partesBR(agora);
+  return new Date(emBR(p.ano, p.mes, p.dia, hora, 0).getTime() + 86400000).toISOString();
+}
+
 // Próximo horário do canal (config.yml → horarios: 12h e 19h alternando por dia da semana)
 // que ainda não tem outro vídeo agendado. Assim o teste 12h × 19h continua valendo.
 function proximoLivre(cfg, ocupados = [], agora = new Date()) {
@@ -75,4 +81,4 @@ function interpretarHorario(texto, agora = new Date()) {
 const diaHoraBR = iso => new Intl.DateTimeFormat('pt-BR', { timeZone: c.FUSO, weekday: 'short', day: '2-digit', month: '2-digit',
   hour: '2-digit', minute: '2-digit' }).format(new Date(iso));
 
-module.exports = { quandoHora, proximoLivre, interpretarHorario, diaHoraBR, MAX_DIAS };
+module.exports = { quandoHora, amanhaHora, proximoLivre, interpretarHorario, diaHoraBR, MAX_DIAS };
