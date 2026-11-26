@@ -1,7 +1,7 @@
 {
   "id": "S261126-1",
   "criada_em": "2026-11-26T10:13:52.439Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "O canto das baleias jubarte",
   "categoria": "animais",
   "nota": 9.3,
@@ -171,12 +171,46 @@
     {
       "ts": "2026-11-26T11:59:33.925Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-26T12:02:15.219Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 190,
   "mensagens": [
-    190
+    190,
+    197
   ],
   "aprovada_em": "2026-11-26T11:59:33.925Z",
-  "producao_pedida": "2026-11-26T11:59:33.925Z"
+  "producao_pedida": "2026-11-26T11:59:33.925Z",
+  "serie_numero": 1,
+  "video": {
+    "produzido_em": "2026-11-26T12:02:15.219Z",
+    "duracao": 31.9,
+    "tamanho_mb": 5.9,
+    "file_id": "BAACAgEAAxkDAAPFawgfxuDtraOUrPXH0N6OQVJaDdoAAn0IAAJ4kUBEbwABMVheOB2gPQQ",
+    "telegram_msg": 197,
+    "prompts": [
+      "a majestic humpback whale swimming underwater in deep blue ocean",
+      "a humpback whale opening its mouth underwater with sound waves rippling in the blue sea",
+      "a humpback whale diving deep in the ocean with musical notes floating around it",
+      "two humpback whales swimming in opposite directions in dark ocean waters",
+      "several humpback whales swimming close together in the ocean"
+    ],
+    "minutos_producao": 1.9,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-alegre.mp3",
+      "id": "propria-alegre",
+      "titulo": "Sabia Não? — alegre",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "ukulele com palmas (116 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
