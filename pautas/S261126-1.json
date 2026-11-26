@@ -1,7 +1,7 @@
 {
   "id": "S261126-1",
   "criada_em": "2026-11-26T10:13:52.439Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "O canto das baleias jubarte",
   "categoria": "animais",
   "nota": 9.3,
@@ -175,6 +175,10 @@
     {
       "ts": "2026-11-26T12:02:15.219Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-26T12:34:22.961Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 190,
@@ -211,6 +215,7 @@
       "adicionada_em": "2026-11-22T16:08:06.208Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-26T12:34:22.961Z"
   }
 }
