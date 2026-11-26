@@ -49,3 +49,4 @@
 {"video_id":"S261126-2","data":"2026-11-26T12:04:23.456Z","status":"aguardando_aprovacao","categoria":"objetos do dia a dia","duracao":23.266667,"gancho":"Por que o espelho tem cor verde?","titulo":"Por que todo espelho tem um tom verde?","cenas":4,"imagens":5,"minutos_producao":1.4,"trilha":"propria-curioso.mp3"}
 {"video_id":"S261126-3","data":"2026-11-26T12:09:07.381Z","status":"aguardando_aprovacao","categoria":"espaço","duracao":33.766667,"gancho":"Por que voar pro leste é mais rápido?","titulo":"Por que voar para o leste é mais rápido?","cenas":4,"imagens":5,"minutos_producao":1.6,"trilha":"propria-descoberta.mp3"}
 {"video_id":"S261126-1","data":"2026-11-26T12:34:22.961Z","status":"aprovado","titulo":"A música secreta das baleias jubarte","duracao":31.9,"categoria":"animais"}
+{"video_id":"S261126-2","data":"2026-11-26T12:34:53.573Z","status":"aprovado","titulo":"Por que todo espelho tem um tom verde?","duracao":23.266667,"categoria":"objetos do dia a dia"}

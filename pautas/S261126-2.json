@@ -1,7 +1,7 @@
 {
   "id": "S261126-2",
   "criada_em": "2026-11-26T10:13:52.439Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A cor original do espelho",
   "categoria": "objetos do dia a dia",
   "nota": 9,
@@ -152,6 +152,10 @@
     {
       "ts": "2026-11-26T12:04:23.456Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-26T12:34:53.573Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 191,
@@ -190,6 +194,7 @@
     "problemas": [
       "curto demais: 23.3 s"
     ],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-26T12:34:53.573Z"
   }
 }
