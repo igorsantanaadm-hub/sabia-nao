@@ -1,0 +1,141 @@
+{
+  "id": "S261126-3",
+  "criada_em": "2026-11-26T10:13:52.439Z",
+  "status": "aguardando",
+  "tema": "A rotação da Terra e os voos",
+  "categoria": "espaço",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "A rotação da Terra e os voos",
+    "categoria": "espaço",
+    "fato": "Devido à rotação da Terra de oeste para leste, voar de avião na direção oeste costuma demorar mais tempo do que o voo de volta na direção leste, devido aos ventos de alta altitude chamados de correntes de jato (jet streams).",
+    "por_que_surpreende": "Desafia a intuição de que a distância física é o único fator que define o tempo de duração de um voo.",
+    "busca": "jet stream flight time west to east vs east to west",
+    "nota_surpresa": 8,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Voar de avião na direção leste costuma demorar menos tempo do que o voo na direção oeste devido aos ventos de alta altitude chamados de correntes de jato (jet streams).",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "A rotação da Terra afeta a circulação e o movimento do ar acima da superfície, contribuindo para a formação dos padrões de vento.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "As correntes de jato são bandas estreitas de ar de alta velocidade que fluem predominantemente de oeste para leste ao redor do globo.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Voar de avião na direção leste costuma demorar menos tempo do que o voo na direção oeste devido à influência dos ventos de alta altitude conhecidos como correntes de jato (jet streams), que por sua vez são afetados pela rotação da Terra.",
+    "ressalvas": "O fato original menciona que a rotação da Terra é a causa direta de o voo para o oeste demorar mais. As fontes esclarecem que a rotação afeta o movimento do ar e cria as correntes de jato, e são esses ventos (correntes de jato) que geram a diferença nos tempos de voo.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente respaldado pelas fontes, bastando um pequeno ajuste na relação de causalidade entre rotação da Terra, correntes de jato e tempo de voo para garantir precisão absoluta.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Why flying east is faster than flying west",
+      "url": "https://aerospaceglobalnews.com/news/flying-east-faster-than-west",
+      "dominio": "aerospaceglobalnews.com",
+      "trecho": "Essentially, the combination of jet streams and the Earth’s rotation ensures that eastbound flights are often faster, while westbound flights may take a little longer. So next time your eastbound flight arrives ahead of schedule, remember: it’s not luck, but the result of precise planning and natural forces working in your favour. Featured image: Adobe Stock News Air Transport Sustainability flightplanning fuel burn fuel consumption fuel efficiency jetstream meteorology [...] Jet streams: nature’s high-speed conveyor belts The primary reason eastbound flights tend to be faster is the influence of the jet stream. Jet streams are narrow bands of high-speed air flowing from west to east around the globe. At cruising altitude, jet streams can reach speeds of more than 400 km/h (250mph). Eastbound flights often take advantage of these tailwinds, which can shave significant time off a journey ",
+      "completo": "Air Transport Defence Latest News About Us SubscribeNewsletter Sign Up Topic + Air Transport + Airlines & Business + Defence + Space + Private + Rotorcraft + Manufacturing + Innovation & Technology + Sustainability + Regulation + Urban Air Mobility Company + About Us + Our People + Commercial + Contact Us More + Opinions + Events + Event Wraps + Videos SubscribeNewsletter Sign Up Air Transport Airlines & Business Defence Space Private Rotorcraft Manufacturing Innovation & Technology Sustainability Regulation Urban Air Mobility About Us Our People Commercial Contact Us Opinions Events Event Wraps Videos SubscribeNewsletter Sign Up Why flying east is faster than flying west Ever wondered why eastbound flights are faster than westbound? Jet streams, tailwinds and the Earth’s rotation help aircraft reach their destinations quicker. ![Emma Lewis headshot Emma Lewis](https://aerospaceglobalnews.com/writer/emma-lewis/) •3 min read --- Air Transport Sustainability flightplanning fuel burn fuel consumption fuel efficiency jetstream meteorology Share Share on LinkedIn Share on Facebook Share on X Copied to clipboard Passenger jet flying above clouds during sunset Photo: Adobe Stock Sign up for our newsletter and get our latest content in your inbox. Subscribe If you’ve ever noticed that your eastbound flight seems quicker than the westbound return, you’re not imagining things. The difference is very real, and it comes down to a fascinating mix of science, meteorology and strategic flight planning. How does the Earth’s rotation affect flight times? Earth spins from west to east at roughly 1,670 kilometres per hour (around 1,040mph) at the equator. While aircraft don’t receive a direct boost from this rotation, it has a profound effect on the movement of air above the surface. These atmospheric currents, especially at high altitudes, create wind patterns that flight crews must consider when charting a course. Depending on the direction of travel, these winds can either help or resist a plane’s motion, influencing flight times. Jet streams: nature’s high-speed conveyor belts The primary reason eastbound flights tend to be faster is the influence of the jet stream. Jet streams are narrow bands of high-speed air flowing from west to east around the globe. At cruising altitude, jet streams can reach speeds of more than 400 km/h (250mph). Eastbound flights often take advantage of these tailwinds, which can shave significant time off a journey while also reducing fuel consumption . On the other hand, westbound flights can encounter strong headwinds, which slow down the aircraft relative to the ground. This effect explains why a flight from New York to London might take six to seven hours, while the return journey often stretches closer to seven or eight hours. Airlines carefully study these patterns and adjust flight paths accordingly, optimising travel time while maintaining safety . Aircraft speed vs. wind speed Commercial jets generally cruise at speeds of up to 900 km/h (560mph). While impressive, the wind still makes a big difference. A strong tailwind can act like a push from behind, helping the aircraft cover ground more quickly, whereas a headwind can feel like flying through a persistent resistance. For flight crew and planners, understanding and anticipating these winds is essential for keeping schedules on track and cutting fuel consumption. Environmental and operational benefits Using wind patterns to optimise flight routes isn’t just about speed. Airlines can significantly reduce fuel burn and carbon emissions by flying with tailwinds whenever they can. This demonstrates how aerospace engineering and meteorology work together to enhance both operational efficiency and environmental sustainability. Passengers benefit from shorter flight times, while the industry reduces costs and its ecological footprint. Win-win. The catch: jet lag is usually worse when travelling east Travelling east often triggers stronger jet lag symptoms than h"
+    },
+    {
+      "n": 2,
+      "titulo": "Why it’s faster flying east | Cathay US",
+      "url": "https://www.cathaypacific.com/cx/en_US/inspiration/cathay-stories/why-its-faster-flying-east.html",
+      "dominio": "cathaypacific.com",
+      "trecho": "Why do some flights take longer in one direction than the other – sometimes an hour or two more? The simple answer is wind, and an upper atmosphere effect known – appropriately – as the jet stream. [...] But this varies daily and by season, as Head of Line Operations Captain James Toye explains. He says that last year, the longest outbound flight on this route was 13 hours and 38 minutes in July, while the shortest was 12 hours and 12 minutes in December, aided by massive tailwinds in the jet stream. [...] Credit: windy.com This presents challenges and opportunities for flight planners. Take flights to Los Angeles. The outbound route from Hong Kong – coincidentally pretty similar to those taken by Spanish galleons riding the trade winds 500 years ago – is always quicker than the return, because of the wind direction and the jet stream. Currently, the flight time averages out at 13 hours ",
+      "completo": "Why do some flights take longer in one direction than the other – sometimes an hour or two more? The simple answer is wind, and an upper atmosphere effect known – appropriately – as the jet stream. How does it work? Essentially, the Earth’s rotation causes winds in the northern hemisphere to blow from west to east. It also causes air and water currents to circulate from warmer to colder regions and back. Take the Pacific Ocean: the warm air and water circulates up the coast of Asia and Russia, drops down from the poles along the west coast of the American landmass, and crosses west back above the equator. For centuries, sailors have known these flows as trade winds. A similar phenomenon takes place far above the surface of the earth. As cold and warm air masses meet, they create jet streams: tunnels of faster-moving westerly air that move further north or south, depending on the changing seasons. Credit: windy.com This presents challenges and opportunities for flight planners. Take flights to Los Angeles. The outbound route from Hong Kong – coincidentally pretty similar to those taken by Spanish galleons riding the trade winds 500 years ago – is always quicker than the return, because of the wind direction and the jet stream. Currently, the flight time averages out at 13 hours and 10 minutes outbound, and 15 hours and 30 minutes back. But this varies daily and by season, as Head of Line Operations Captain James Toye explains. He says that last year, the longest outbound flight on this route was 13 hours and 38 minutes in July, while the shortest was 12 hours and 12 minutes in December, aided by massive tailwinds in the jet stream. On the return leg, the flight follows a similar route, because aircraft can use the brute force of jet propulsion rather than rely on the wind that 16th-century galleons required. But even with clever routing, the longest flight time was 16 hours and seven minutes in February, while the shortest was 14 hours and seven minutes in August. You can see the jet stream in an app called Windy , which Toye’s team uses as an overlay when they plan routes or track typhoons. It shows wind speed and direction in a visually clear way. “At sea level, the wind is pointing in myriad directions, and there’s nothing around here at more than 20 knots today,” says Toye. But as he scrolls up the altitude, wind strength increases and the direction becomes more unified. At 34,000 feet, the jet stream is clearly visible. “It’s a completely different picture at this height, and often the wind can be totally different to that at sea level,” he adds. Today’s LA flight is sitting in the jet stream. “We cruise at 480 knots \\[500mph] but they’ve got about a 100-knot advantage today,” he observes. That’s a significant advantage and an excellent reason to plan routes with the strongest winds on the way over and the gentlest for the return. But because jet streams can vary in size, speed and direction, there can be surprising outcomes. Last winter, Cathay Pacific routed some New York flights back to Hong Kong via the Atlantic – the long way around. The physical distance over the Pacific was shorter, but strong winds made it quicker to hitch a lift with the Atlantic jet stream. “We saved 45 minutes,” says Toye. “I sent the operating crew an email to remind them to turn right, not left on departure!” One of these routes clocked in as Cathay Pacific’s longest-ever commercial flight, at just over 10,300 miles. “The flight times may change,” says Toye, “but we’ll always make sure to get you home as quickly as possible.”"
+    },
+    {
+      "n": 3,
+      "titulo": "Jet Stream | SKYbrary Aviation Safety",
+      "url": "https://skybrary.aero/articles/jet-stream",
+      "dominio": "skybrary.aero",
+      "trecho": "- Ground Speed. Aircraft flying west-east will try to exploit the Jet Stream to increase ground speed and, similarly, aircraft flying East-West will plan to avoid the Jet Stream. An unexpected encounter with a Jet Stream while heading West, or failure to gain the expected benefit of flying with the Jet Stream on a west-east flight, will reduce an aircraft's planned fuel reserves overhead its destination and, in extreme cases, cause it to declare a fuel emergency or divert to an enroute airfield [...] Description The two major areas of Jet Stream activity in the upper troposphere are the Subtropical Jet Streams near the 30 degree latitudes and the Polar Jet Streams in mid-latitudes. Both are predominantly west-east. There is also a jet stream of predominantly east-west flow over equatorial land masses, and a belt of strong winds in the stratosphere over the winter pole, the \"polar night j",
+      "completo": "Jet Stream Jet Stream Definition Jet Stream is defined as a flat tubular current of air, quasi-horizontal, whose axis is along a line of maximum speed and which is characterised not only by great speeds but also by strong transverse (horizontal and vertical) gradients of speed (World Meteorological Organisation). Description The two major areas of Jet Stream activity in the upper troposphere are the Subtropical Jet Streams near the 30 degree latitudes and the Polar Jet Streams in mid-latitudes. Both are predominantly west-east. There is also a jet stream of predominantly east-west flow over equatorial land masses, and a belt of strong winds in the stratosphere over the winter pole, the \"polar night jet\", at high latitudes and above FL600, or the 50 hPa level. The Polar Jet Stream is formed as a result of the temperature gradient between the cold polar air mass and the warmer sub-tropical air mass. Since the temperature difference is greatest in the winter, the speed of the Polar Jet Stream is at its highest also in the winter. Its altitude is generally at the 250-300 hPa level. A Jet Stream can be several thousand miles long, but only a few hundred miles wide and a few thousand feet in depth. The winds in a Jet Stream are not constant, nor is the direction always west-east. Jet Streams can intensify or die out and therefore the forecasting of Jet Stream location, direction and strength is not as precise as aviators would like when planning long range intercontinental flights. The Sub-tropical jet Stream is located entirely within the tropical air mass and is not associated with any surface fronts. Its location is less variable than the Polar Jet Streams, and its altitude is at around the 200 hPa level. The Equatorial Jet Stream, located at approximately FL500, or around the 100 hPa level, flows intermittently east to west across Asia and Africa but does not extend into the Atlantic. It is at its strongest in the months of July and August. A second jet stream sometimes forms over Africa, underneath the Equatorial Jet Stream. Large cumulonimbus clouds can form around this jet, moving out into the Atlantic Ocean, developing further and, if the sea temperatures are warm enough, can trigger the development of a hurricane. To be considered a Jet Stream, the accepted minimum speed limit is 60 knots. The speed of the Jet Stream is typically 100 kts (nautical miles per hour) but can reach 200 kts over North America and Europe in the winter. Speeds of 300 kts are not unheard of, particularly over south-east Asia. In areas north of the Alps, in the Bavaria regions of Germany, low level jet streams may arise due to the dynamics of the wind structure in that area, especially with winds from the east. The location of the Polar and Sub-Tropical Jet Streams is influenced by climatic variations such as El Niño and La Niña. Effects - Ground Speed . Aircraft flying west-east will try to exploit the Jet Stream to increase ground speed and, similarly, aircraft flying East-West will plan to avoid the Jet Stream. An unexpected encounter with a Jet Stream while heading West, or failure to gain the expected benefit of flying with the Jet Stream on a west-east flight, will reduce an aircraft's planned fuel reserves overhead its destination and, in extreme cases, cause it to declare a fuel emergency or divert to an enroute airfield in order to refuel. - Clear Air Turbulence . Aircraft flying close to a Jet Stream may encounter clear air turbulence (CAT) caused by low-level wind shear. The CAT is strongest on the cold/low pressure side of the jet (the north side in the northern hemisphere) next to and just underneath the axis of the Jet Stream. Not all jet streams are turbulent but aircraft exploiting the tailwinds afforded by a Jet Stream often experience light to moderate turbulence for much of the flight. This turbulence can sometimes be severe and has on at least one occasion led to the death of a passenger (see Further Reading). Jet Streams passing "
+    }
+  ],
+  "roteiro": {
+    "modelo": "escala",
+    "gancho_fala": "Por que voar pro leste é mais rápido?",
+    "gancho_tela": "Viagens mais curtas",
+    "assunto_visual": "an airplane",
+    "gancho_imagem_prompt": "An airplane flying high in the blue sky",
+    "cenas": [
+      {
+        "fala": "Voar de avião na direção leste costuma demorar menos tempo do que o voo na direção oeste.",
+        "tela": "Mais rápido para o leste",
+        "imagem_prompt": "An airplane in the sky flying towards the east"
+      },
+      {
+        "fala": "Isso acontece devido aos ventos de alta altitude chamados de correntes de jato.",
+        "tela": "Correntes de jato",
+        "imagem_prompt": "Strong wind currents high in the atmosphere with an airplane"
+      },
+      {
+        "fala": "Essas correntes de jato são bandas estreitas de ar de alta velocidade que fluem de oeste para leste ao redor do globo.",
+        "tela": "Ventos ao redor do globo",
+        "imagem_prompt": "Fast air streams circling the globe from west to east"
+      },
+      {
+        "fala": "E a rotação da Terra afeta o movimento do ar acima da superfície, ajudando a formar esses padrões de vento.",
+        "tela": "Rotação da Terra",
+        "imagem_prompt": "Earth rotating in space showing atmospheric movement"
+      }
+    ],
+    "fechamento_fala": "Já reparou na diferença de tempo na sua viagem?",
+    "fechamento_tela": "Tempo de voo",
+    "titulo": "Por que voar para o leste é mais rápido?",
+    "descricao": "Voar de avião na direção leste costuma demorar menos tempo do que para o oeste devido às correntes de jato.",
+    "pergunta": "Você já percebeu essa diferença no seu voo? 👇",
+    "hashtags": [
+      "viagem",
+      "aviao",
+      "ciencia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Cósmico",
+    "descricao_final": "Voar de avião na direção leste costuma demorar menos tempo do que para o oeste devido às correntes de jato.\n\nFontes:\n• aerospaceglobalnews.com — https://aerospaceglobalnews.com/news/flying-east-faster-than-west\n• cathaypacific.com — https://www.cathaypacific.com/cx/en_US/inspiration/cathay-stories/why-its-faster-flying-east.html\n• skybrary.aero — https://skybrary.aero/articles/jet-stream\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#viagem #aviao #ciencia #curiosidades"
+  },
+  "duracao_estimada": 37,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-26T10:13:52.439Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 192,
+  "mensagens": [
+    192
+  ]
+}

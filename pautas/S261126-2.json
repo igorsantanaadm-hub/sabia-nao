@@ -1,0 +1,153 @@
+{
+  "id": "S261126-2",
+  "criada_em": "2026-11-26T10:13:52.439Z",
+  "status": "aguardando",
+  "tema": "A cor original do espelho",
+  "categoria": "objetos do dia a dia",
+  "nota": 9,
+  "ideia": {
+    "tema": "A cor original do espelho",
+    "categoria": "objetos do dia a dia",
+    "fato": "Os espelhos comuns refletem a luz verde ligeiramente melhor do que outras cores do espectro visível, o que significa que o reflexo perfeito de um espelho tem um tom esverdeado sutil e imperceptível a olho nu.",
+    "por_que_surpreende": "Achamos que o espelho reflete tudo perfeitamente, mas ele tem uma preferência microscópica pela cor verde.",
+    "busca": "what color is a mirror green reflection science",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Os espelhos reais não são perfeitos e dão a qualquer reflexo um tom esverdeado muito leve, pois os átomos da camada de vidro de silica refletem a luz verde mais fortemente do que outras cores.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Um espelho perfeito refletiria de volta todas as cores que compõem a luz branca, sendo portanto tecnicamente branco.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Espelhos modernos são fabricados aplicando-se uma camada fina de prata ou alumínio na parte de trás de uma folha de vidro.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          3
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Os espelhos comuns reais não são perfeitos e possuem uma camada subjacente de vidro de sílica que reflete a luz verde com mais intensidade do que outras cores, conferindo um tom esverdeado muito leve ao reflexo.",
+    "ressalvas": "O fato proposto menciona que o tom esverdeado é imperceptível a olho nu, mas as fontes consultadas afirmam apenas que o tom é 'muito leve' (very slight green tinge) ou 'fênix/leve' (faint green tint), sem especificar se é imperceptível para a visão humana.",
+    "veredito": "PASSA",
+    "motivo": "O fato central de que espelhos comuns refletem mais a luz verde devido aos materiais utilizados (vidro/sílica) está diretamente confirmado pelas fontes científicas.",
+    "ajustes": [
+      "rebaixei \"Espelhos modernos são fabricados aplicando-se uma …\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "What colour is a mirror? - BBC Science Focus Magazine",
+      "url": "https://www.sciencefocus.com/science/what-colour-is-a-mirror",
+      "dominio": "sciencefocus.com",
+      "trecho": "Asked by: Kate Watts, by email In white light, which includes the wavelengths of the visible spectrum, the colour of an object is dictated by those wavelengths of light that its surface atoms fail to mop up. As a perfect mirror reflects back all the colours comprising white light, it’s also white. That said, real mirrors aren’t perfect, and their surface atoms give any reflection a very slight green tinge, as the atoms in the glass reflect back green light more strongly than any other colour. [...] Read more: - Why do mirrors reverse left and right, not up and down? - Do two mirrors facing each other produce infinite reflections? - The best smart mirrors to buy for your home Subscribe to BBC Focus magazine for fascinating new Q&As every month and follow @sciencefocusQA on Twitter for your daily dose of fun science facts.",
+      "completo": "Asked by: Kate Watts, by email In white light, which includes the wavelengths of the visible spectrum, the colour of an object is dictated by those wavelengths of light that its surface atoms fail to mop up. As a perfect mirror reflects back all the colours comprising white light, it’s also white. That said, real mirrors aren’t perfect, and their surface atoms give any reflection a very slight green tinge, as the atoms in the glass reflect back green light more strongly than any other colour. Read more: - Why do mirrors reverse left and right, not up and down? - Do two mirrors facing each other produce infinite reflections? - The best smart mirrors to buy for your home Subscribe to BBC Focus magazine for fascinating new Q&As every month and follow @sciencefocusQA on Twitter for your daily dose of fun science facts."
+    },
+    {
+      "n": 2,
+      "titulo": "What color is a mirror? Let us explain the science for you.",
+      "url": "https://www.usatoday.com/story/tech/science/2022/07/05/what-color-mirror/7761375001",
+      "dominio": "usatoday.com",
+      "trecho": "But mirrors aren’t perfect. Most mirrors reflect green light stronger than other colors because they have an underlying layer of silica glass, the atoms of which reflect green wavelengths more than other colors, according to ZME Science. How do mirrors work? [...] The Joukowsky Institute says one explanation for the mirror’s popularity as a large decoration goes back to the reign of Louis XIV of France, who decreed in 1689 that silver, a popular decorative material, would be confiscated to fund military campaigns. As a result, the upper class turned to shiny, reflective glass to decorate their homes. What color is a mirror? Most mirrors are technically white with a slight green tinge, according to BBC Science Focus Magazine. [...] Color is a result of reflected light, Live Science explains. To produce color, objects absorb some wavelengths of light while reflecting others. An object that",
+      "completo": "What color is a mirror? Here's a scientific explanation of how they work. Portrait of Jacob Livesay Jacob Livesay With morning and nighttime routines alone, people spend plenty of time looking in the mirror, but did you know the history of this everyday item dates to 4000 B.C.? According to Brown University’s Joukowsky Institute for Archaeology and the Ancient World, the earliest mirrors were made of polished obsidian, a type of natural glass formed by volcanoes. Artificial glass mirrors didn’t come until the third century AD, and when they did, they were very small. The Joukowsky Institute says one explanation for the mirror’s popularity as a large decoration goes back to the reign of Louis XIV of France, who decreed in 1689 that silver, a popular decorative material, would be confiscated to fund military campaigns. As a result, the upper class turned to shiny, reflective glass to decorate their homes. What color is a mirror? Most mirrors are technically white with a slight green tinge, according to BBC Science Focus Magazine. Color is a result of reflected light, Live Science explains. To produce color, objects absorb some wavelengths of light while reflecting others. An object that appears red, for example, is simply reflecting red light. Objects that are black reflect no light. Because a mirror is designed to reflect all wavelengths on the visible spectrum, a perfect mirror would be white — the reflection of all colors. But mirrors aren’t perfect. Most mirrors reflect green light stronger than other colors because they have an underlying layer of silica glass, the atoms of which reflect green wavelengths more than other colors, according to ZME Science. How do mirrors work? When light hits an object, it is either absorbed, reflected or transmitted through the object. Reflected light often scatters in countless directions based on the shape of the object, affected by even microscopic textural features, Live Science says. For this reason, mirrors are very smooth, according to Live Science. This means that they can reflect light without scattering it. By sending light particles back in nearly the same arrangement, a mirror reflects the light back at the observer in a way that lets them see their reflection clearly. Why do mirrors flip everything horizontally? It turns out they don't. There is a change happening, but it's not a horizontal one. As educational YouTube creator Dianna Cowern, also known as Physics Girl, explains, an image is actually reversed along the z-axis, which can be difficult to understand. When you hold something with printed text up to a mirror, it may appear to be flipped, but think about it this way: If you could see through the paper, you wouldn't be able to read it from the back either. It would be backward. This means you're the one who flipped it horizontally, as if for someone standing across from you to read it — but mirrors don't actually reflect things back exactly as another person would see them. You would need a photograph to see that perspective. To present it another way, someone standing in front of you would have their left hand across from your right and their right hand across from your left. In this scenario, they are actually horizontally flipped because their body is not in the same orientation as yours. In the mirror, your left hand still corresponds to your left hand, and your right hand corresponds to your right. Cowern says we're just not used to this because we're accustomed to standing across from people who are rotated to face us. So, next time you look in a mirror, remember you're not actually seeing yourself the way others do. You're seeing yourself flipped along the z-axis. Just Curious for more? We've got you covered USA TODAY is exploring the questions you and others ask every day. From \"What order should I watch the Marvel movies?\" to \"What do blind people see?\" to \"What vitamin comes from the sun?\" – we're striving to find answers to the most common questions you ask ev"
+    },
+    {
+      "n": 3,
+      "titulo": "What color is a mirror? It's not a trick question",
+      "url": "https://www.zmescience.com/feature-post/natural-sciences/physics-articles/matter-and-energy/what-color-is-a-mirror-its-not-a-trick-question",
+      "dominio": "zmescience.com",
+      "trecho": "This greenish tint is imperceptible but it is truly there. You can see it in action by placing two perfectly aligned mirrors facing each other so the reflected light constantly bounces off each other. This phenomenon is known as a “mirror tunnel” or “infinity mirror.” According to a study performed by physicists in 2004, “the color of objects becomes darker and greener the deeper we look into the mirror tunnel.” The physicists found that mirrors are biased at wavelengths between 495 and 570 [...] However, mirrors aren’t perfectly white because the material they’re made from is imperfect itself. Modern mirrors are made by silvering, or spraying a thin layer of silver or aluminum onto the back of a sheet of glass. The silica glass substrate reflects a bit more green light than other wavelengths, giving the reflected mirror image a greenish hue. RelatedPosts Tiny fish passes mirror test, mi",
+      "completo": "![ZME Science](https://www.zmescience.com/) No Result View All Result ![ZME Science](https://www.zmescience.com/) What color is a mirror? It’s not a trick question Share Share this article Facebook X LinkedIn Reddit WhatsApp Flipboard Bluesky Email Copy Link ![ZME Science](https://www.zmescience.com/) Home → Features → Natural Sciences → Physics → Matter and Energy What color is a mirror? It’s not a trick question Mirrors aren't 'silver' or 'colorless'. Tibi PuiubyTibi Puiu March 4, 2022 - Updated on May 2, 2023 in Matter and Energy A A Edited and reviewed by Zoe Gordon Credit: Pixabay. When looking into a mirror, you can see yourself or the mirror’s surroundings in the reflection. But what is a mirror’s true color? It’s an intriguing question for sure since answering it requires us to delve into some fascinating optical physics. If you answered ‘silver’ or ‘no color’ you’re wrong. The real color of a mirror is white with a faint green tint. The discussion itself is more nuanced, though. After all, a t-shirt can also be white with a green tint but that doesn’t mean you can use it in a makeup kit. The many faces of reflected light We perceive the contour and color of objects due to light bouncing off them that hits our retina. The brain then reconstructs information from the retina — in the form of electrical signals — into an image, allowing us to see. Objects are initially hit by white light, which is basically colorless daylight. This contains all the wavelengths of the visible spectrum at equal intensity. Some of these wavelengths are absorbed, while others are reflected. So it is these reflected visible-spectrum wavelengths that we ultimately perceive as color. When an object absorbs all visible lengths we perceive it as black while an object that reflects all visible wavelengths will appear white to our eyes. In practice, there is no object that absorbs or reflects 100% of incoming light — this is important when discerning the true color of a mirror. Why isn’t a mirror plain white? Not all reflections are the same. The reflection of light and other forms of electromagnetic radiation can be categorized into two distinct types of reflection. Specular reflection is light reflected from a smooth surface at a definite angle, whereas diffuse reflection is produced by rough surfaces that reflect light in all directions. Credit: Olympus Lifescience. A simple example of both types using water is to observe a pool of water. When the water is calm, incident light is reflected in an orderly manner thereby producing a clear image of the scenery surrounding the pool. But if the water is disturbed by a rock, waves disrupt the reflection by scattering the reflected light in all directions, erasing the image of the scenery. × Get smarter every day... Stay ahead with ZME Science and subscribe. Thank you! One more thing... Please check your inbox and confirm your subscription. Credit: Olympus Lifescience. Mirrors employ specular reflection. When visible white light hits the surface of a mirror at an incident angle, it is reflected back into space at a reflected angle that is equal to the incident angle. The light that hits a mirror is not separated into its component colors because it is not being “bent” or refracted, so all wavelengths are being reflected at equal angles. The result is an image of the source of light. But because the order of light particles (photons) is reversed by the reflection process, the product is a mirror image. However, mirrors aren’t perfectly white because the material they’re made from is imperfect itself. Modern mirrors are made by silvering, or spraying a thin layer of silver or aluminum onto the back of a sheet of glass. The silica glass substrate reflects a bit more green light than other wavelengths, giving the reflected mirror image a greenish hue. Related Posts Tiny fish passes mirror test, might be self-aware Do animals recognize themselves in the mirror? And what does that mean for us? Mysterious ancie"
+    },
+    {
+      "n": 4,
+      "titulo": "Molecular Expressions Microscopy Primer: Light and Color - Reflection of Light",
+      "url": "https://micro.magnet.fsu.edu/primer/lightandcolor/reflectionintro.html",
+      "dominio": "micro.magnet.fsu.edu",
+      "trecho": "tutorial investigates variations in reflectivity of surfaces as they transition from smooth, mirror-like textures to very rough and irregular. To visualize the differences between specular and diffuse reflection, consider two very different surfaces: a smooth mirror and a rough reddish surface. The mirror reflects all of the components of white light (such as red, green, and blue wavelengths) almost equally and the reflected specular light follows a trajectory having the same angle from [...] the same angle from the normal as the incident light. The rough reddish surface, however, does not reflect all wavelengths because it absorbs most of the blue and green components, and reflects the red light. Also, the diffuse light that is reflected from the rough surface is scattered in all directions. Perhaps the best example of specular reflection, which we encounter on a daily basis, is the mir",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Por que o espelho tem cor verde?",
+    "gancho_tela": "Cor oculta",
+    "assunto_visual": "a glass mirror",
+    "gancho_imagem_prompt": "a flat glass mirror close up reflecting soft light",
+    "cenas": [
+      {
+        "fala": "Os espelhos comuns que a gente usa não são perfeitos.",
+        "tela": "Imperfeitos",
+        "imagem_prompt": "a glass mirror resting on a wooden table"
+      },
+      {
+        "fala": "Eles possuem uma camada de vidro de sílica no fundo.",
+        "tela": "Vidro de sílica",
+        "imagem_prompt": "transparent silica glass sheet in a workshop"
+      },
+      {
+        "fala": "Essa camada reflete a luz verde com mais força do que outras cores.",
+        "tela": "Luz verde",
+        "imagem_prompt": "a glass mirror reflecting a subtle green glow"
+      },
+      {
+        "fala": "É por isso que o reflexo ganha um tom esverdeado muito leve.",
+        "tela": "Tom leve",
+        "imagem_prompt": "close up of a mirror edge showing a very slight green tint"
+      }
+    ],
+    "fechamento_fala": "Um espelho perfeito refletiria todas as cores da luz branca.",
+    "fechamento_tela": "Luz *branca*",
+    "titulo": "Por que todo espelho tem um tom verde?",
+    "descricao": "Os espelhos comuns não são perfeitos e possuem uma camada de vidro de sílica que reflete a luz verde com mais intensidade, dando um tom esverdeado ao reflexo.",
+    "pergunta": "Você já tinha reparado nessa cor no espelho? 👇",
+    "hashtags": [
+      "espelho",
+      "ciencia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Origem",
+    "descricao_final": "Os espelhos comuns não são perfeitos e possuem uma camada de vidro de sílica que reflete a luz verde com mais intensidade, dando um tom esverdeado ao reflexo.\n\nFontes:\n• sciencefocus.com — https://www.sciencefocus.com/science/what-colour-is-a-mirror\n• usatoday.com — https://www.usatoday.com/story/tech/science/2022/07/05/what-color-mirror/7761375001\n• zmescience.com — https://www.zmescience.com/feature-post/natural-sciences/physics-articles/matter-and-energy/what-color-is-a-mirror-its-not-a-trick-question\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#espelho #ciencia #curiosidades"
+  },
+  "duracao_estimada": 26,
+  "alertas": [
+    "fala com cara de livro: \"possuem\"",
+    "detalhe sem fonte: no fundo",
+    "detalhe sem fonte: todo espelho"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-26T10:13:52.439Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 191,
+  "mensagens": [
+    191
+  ]
+}

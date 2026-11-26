@@ -1,0 +1,176 @@
+{
+  "id": "S261126-1",
+  "criada_em": "2026-11-26T10:13:52.439Z",
+  "status": "aguardando",
+  "tema": "O canto das baleias jubarte",
+  "categoria": "animais",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "O canto das baleias jubarte",
+    "categoria": "animais",
+    "fato": "As baleias-jubarte da mesma região compõem e cantam a mesma música complexa, que pode durar horas, mas os grupos de diferentes oceanos cantam melodias totalmente distintas e aprendem novas canções uns com os outros.",
+    "por_que_surpreende": "Revela que animais marinhos possuem cultura musical própria e trocam sucessos musicais entre populações distantes.",
+    "busca": "humpback whale song culture transmission ocean basins",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Baleias-jubarte da mesma população tipicamente cantam a mesma música complexa e estruturada, que evolui progressivamente ao longo do tempo.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2
+        ],
+        "independentes": 1,
+        "primaria": true
+      },
+      {
+        "texto": "As canções podem durar ciclos de até 30 minutos, consistindo em arranjos complexos de partes ou temas com wails, moans e shrieks.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          7
+        ],
+        "independentes": 1,
+        "primaria": false
+      },
+      {
+        "texto": "Populações de diferentes regiões ou oceanos podem apresentar músicas distintas, e novas canções podem ser transmitidas horizontalmente entre populações vizinhas e através de bacias oceânicas.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "independentes": 4,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "Baleias-jubarte da mesma população/região tipicamente cantam a mesma música complexa (que pode durar ciclos de até 30 minutos), sendo que as canções evoluem com o tempo e podem ser transmitidas horizontalmente para populações vizinhas e de diferentes regiões oceânicas.",
+    "ressalvas": "A duração mencionada nas fontes atinge ciclos de até 30 minutos (e não horas genéricas). A transmissão entre diferentes populações ocorre por contato ou proximidade cultural horizontal, mas o fato original exagera um pouco ao dar a entender que grupos de oceanos inteiros são completamente isolados, visto que há evidências de transmissão em grande escala entre bacias oceânicas vizinhas (como no Pacífico Sul).",
+    "veredito": "PASSA",
+    "motivo": "O fato central e os detalhes estão amplamente respaldados pelas fontes científicas primárias fornecidas.",
+    "ajustes": [
+      "rebaixei \"As canções podem durar ciclos de até 30 minutos, c…\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Dynamic horizontal cultural transmission of humpback whale song at the ocean basin scale",
+      "url": "https://www.academia.edu/1379442/Dynamic_horizontal_cultural_transmission_of_humpback_whale_song_at_the_ocean_basin_scale",
+      "dominio": "academia.edu",
+      "trecho": "in the absence of cross-population interactions. There is no direct evidence that singing humpback whales learn songs by copying other singers. The fact that groups of singers change songs in similar ways is not evidence of vocal imitation, cultural transmission, or cultural evolution. So called \"cultural revolutions\" in humpback whale songs, which have been touted as the clearest and most impressive evidence of culture in any nonhuman animal, actually provide evidence against vocal culture in [...] through time. This form of cultural transmission of information has features that are different in speed and form from genetic transmission. More recently, culture, vocal traditions, and an extreme form of song evolution have been documented in cetaceans. Humpback whale song \"revolutions,\" where the single population-wide shared song type is rapidly replaced by a new, novel song type introduc",
+      "completo": "close Welcome to Academia Sign up to get access to over 66 million papers By clicking Continue, you agree to our Terms of Use and Privacy Policy Image 1Continue with GoogleImage 2Continue with AppleImage 3Continue with Facebook email Continue with Email arrow back Continue with Email Sign up or log in to continue. Email Next arrow forward arrow back Welcome to Academia Sign up to continue. By clicking Sign Up, you agree to our Terms of Use and Privacy Policy First name Last name Password Sign Up arrow forward arrow back Hi, Log in to continue. Password Reset password Log in arrow forward arrow back Password reset Check your email for your reset link. Your link was sent to Done arrow back Facebook login is no longer available Reset your password to access your account: Reset Password Please hold while we log you in ![Image 4: Academia.eduImage 5: Academia.edu](https://www.academia.edu/) Log In Sign Up Log In Sign Up more About Press Papers Terms Privacy Copyright We're Hiring! Help Center less Outline keyboard arrow down Title Abstract Key Takeaways Results and Discussion Conclusions Experimental Procedures Field Locations and Data Collection References FAQs Image 6: First page of “Dynamic horizontal cultural transmission of humpback whale song at the ocean basin scale”Image 7: PDF Icon download Download Free PDF Download Free PDF Dynamic horizontal cultural transmission of humpback whale song at the ocean basin scale ![Image 8: Profile image of Jooke RobbinsJooke Robbins](https://independent.academia.edu/JookeRobbins) description See full PDF download Download PDF format quote Cite Cite this paper close MLA content copy Robbins, Jooke. “Dynamic Horizontal Cultural Transmission of Humpback Whale Song at the Ocean Basin Scale.” Current Biology, Elsevier, 2011, doi:10.1016/J.CUB.2011.03.019. APA content copy Robbins, J. (2011). Dynamic horizontal cultural transmission of humpback whale song at the ocean basin scale. Current Biology. https://doi.org/10.1016/J.CUB.2011.03.019 Chicago content copy Robbins, Jooke. “Dynamic Horizontal Cultural Transmission of Humpback Whale Song at the Ocean Basin Scale.” Current Biology, 2011. https://doi.org/10.1016/J.CUB.2011.03.019. Vancouver content copy Robbins J. Dynamic horizontal cultural transmission of humpback whale song at the ocean basin scale. Current Biology. 2011; doi:10.1016/J.CUB.2011.03.019 Harvard content copy Robbins, J. (2011) “Dynamic horizontal cultural transmission of humpback whale song at the ocean basin scale,” Current Biology. doi: 10.1016/J.CUB.2011.03.019. bookmark Save to Library share Share download 14 downloads format quote 81 citations 2011, Current Biology https://doi.org/10.1016/J.CUB.2011.03.019 visibility 80 views description 5 pages close Image 9 Sign up for access to the world's latest research Sign up for free arrow forward check Get notified about relevant papers check Save papers to use in your research check Join the discussion with peers check Track your impact Abstract Image 10: sparkles AI Cultural transmission is observed in various animal groups, including humpback whales (Megaptera novaeangliae), which exhibit a dynamic vocal display known as song. This study documents the horizontal transmission of multiple song types among male humpback whale populations in the western and central South Pacific over an 11-year period, highlighting the rapid spread of cultural traits akin to cultural ripples. The findings reveal a unique pattern of cultural evolution within cetaceans at a vast geographic scale, showing that song types can evolve and be transmitted across generations and populations. ... Read more Key takeaways Image 11: sparkles AI 1. Humpback whale song demonstrates rapid horizontal cultural transmission across populations in the South Pacific over 11 years. 2. Eleven song types and six lineages evolved, showcasing dynamic cultural changes in vocal displays. 3. Song types propagate unidirectionally from eastern Australia to French Polynesia, indica"
+    },
+    {
+      "n": 2,
+      "titulo": "Humpback whale song revolutions continue to spread from the central into the eastern South Pacific | Royal Society Open Science | The Royal Society",
+      "url": "https://royalsocietypublishing.org/rsos/article/9/8/220158/96907/Humpback-whale-song-revolutions-continue-to-spread",
+      "dominio": "royalsocietypublishing.org",
+      "trecho": "in 2018 Ecuadorian song, suggesting continued easterly transmission of song to Ecuador, and vocal connectivity across the entire South Pacific Ocean basin. This study demonstrates songs first identified in western populations can be transmitted across the entire South Pacific, supporting the potential for a circumpolar Southern Hemisphere cultural transmission of song and a vocal culture rivalled in its extent only by our own. [...] Here, we documented the first evidence of eastward cultural transmission of songs from the central South Pacific breeding population of French Polynesia across to the eastern South Pacific breeding population of Ecuador. Three song themes were shared between the populations, with the song type being traced back as far as Tonga in the western South Pacific. This demonstrates that humpback whales are vocally connected across the ocean basin. Song transmission b",
+      "completo": "Abstract Cultural transmission of behaviour is an important aspect of many animal communities ranging from humans to birds. Male humpback whales ( Megaptera novaeangliae ) sing a repetitive, stereotyped, socially learnt and culturally transmitted song display that slowly evolves each year. Most males within a population sing the same, slow-evolving song type; but in the South Pacific, song ‘revolutions’ have led to rapid and complete replacement of one song type by another introduced from a neighbouring population. Songs spread eastwards, from eastern Australia to French Polynesia, but the easterly extent of this transmission was unknown. Here, we investigated whether song revolutions continue to spread from the central (French Polynesia) into the eastern (Ecuador) South Pacific region. Similarity analyses using three consecutive years of song data (2016–2018) revealed that song themes recorded in 2016–2018 French Polynesian song matched song themes sung in 2018 Ecuadorian song, suggesting continued easterly transmission of song to Ecuador, and vocal connectivity across the entire South Pacific Ocean basin. This study demonstrates songs first identified in western populations can be transmitted across the entire South Pacific, supporting the potential for a circumpolar Southern Hemisphere cultural transmission of song and a vocal culture rivalled in its extent only by our own. 1 Introduction Cultural traditions are significant to human society \\[1], but also shape non-human mammalian societies including primates, rats and cetaceans, and non-mammalian species such as fish and birds \\[2–10]. Vocally learnt displays play an important role in shaping culture in oscine birds and cetaceans, in particular \\[11–14]. Culture is defined here, following others, as the social learning of information or behaviours from conspecifics within a community \\[10,15–17]. Information can flow in a number of different directions. Horizontal transmission is within-generation spread of cultural traditions, while vertical transmission occurs from parent to offspring, and oblique transmission is spread from non-parental individuals belonging to the previous generation to the next generation \\[10,18,19]. Song is a striking example of non-human cultural transmission and evolution exhibited by oscine songbirds and possibly most baleen whales including humpback whales \\[12,20]. Bird song is a crucial part of courtship behaviour, and despite some basic song structure being innate, the complexity and detail are added through contact with conspecifics \\[21]. Further, some bird songs undergo changes from year to year by individuals dropping and adding syllables \\[22,23]. Corn buntings ( Emberiza (Miliaria) calandra ), for example, possess local dialects that are distinct from conspecifics beyond a geographical boundary \\[24,25]. The song of a certain dialect changes slowly each year, with all males adopting the novel version in unison \\[12,24,26]. This process of small changes through individuals performing their own rendition of the song is described as cultural evolution \\[27]. Song is also thought to play a role in breeding success of baleen whales \\[28–30]. The song produced by baleen whales ranges in complexity in terms of the number of sound types, structure and length. Blue whales ( Balaenoptera musculus ) and fin whales ( Balaenoptera physalus ) sing simple songs made up of only a few sound types \\[31,32]. By contrast, bowhead whales ( Balaena mysticetus ) and humpback whales sing complex songs that change over breeding seasons \\[30,33–35]. Unlike bowhead whale song where many song types appear to be present in one season \\[34,36], humpback whales within a population typically sing a single, shared song type that progressively evolves each year, much like that of corn buntings, but there are notable exceptions (see below) \\[29,30,37,38]. 30, 39]. At the lowest level, each vocalization (defined as the shortest continuous sound to our ears) is called a ‘u"
+    },
+    {
+      "n": 3,
+      "titulo": "Dynamic Horizontal Cultural Transmission of Humpback Whale Song at the Ocean Basin Scale",
+      "url": "https://www.academia.edu/85386884/Dynamic_Horizontal_Cultural_Transmission_of_Humpback_Whale_Song_at_the_Ocean_Basin_Scale",
+      "dominio": "academia.edu",
+      "trecho": "in the absence of cross-population interactions. There is no direct evidence that singing humpback whales learn songs by copying other singers. The fact that groups of singers change songs in similar ways is not evidence of vocal imitation, cultural transmission, or cultural evolution. So called \"cultural revolutions\" in humpback whale songs, which have been touted as the clearest and most impressive evidence of culture in any nonhuman animal, actually provide evidence against vocal culture in [...] Cultural transmission is a social learning process observed in various animal species. Male humpback whales exhibit a dynamic cultural phenomenon through the vocal display of songs that evolves rapidly over time, specifically through horizontal transmission among unrelated individuals across vast ocean basins. This research documents the spread of multiple song types among humpback whale popu",
+      "completo": "close Welcome to Academia Sign up to get access to over 66 million papers By clicking Continue, you agree to our Terms of Use and Privacy Policy Image 1Continue with GoogleImage 2Continue with AppleImage 3Continue with Facebook email Continue with Email arrow back Continue with Email Sign up or log in to continue. Email Next arrow forward arrow back Welcome to Academia Sign up to continue. By clicking Sign Up, you agree to our Terms of Use and Privacy Policy First name Last name Password Sign Up arrow forward arrow back Hi, Log in to continue. Password Reset password Log in arrow forward arrow back Password reset Check your email for your reset link. Your link was sent to Done arrow back Facebook login is no longer available Reset your password to access your account: Reset Password Please hold while we log you in ![Image 4: Academia.eduImage 5: Academia.edu](https://www.academia.edu/) Log In Sign Up Log In Sign Up more About Press Papers Terms Privacy Copyright We're Hiring! Help Center less Outline keyboard arrow down Title Abstract Results and Discussion Conclusions Experimental Procedures Field Locations and Data Collection References All Topics Biology Image 6: First page of “Dynamic Horizontal Cultural Transmission of Humpback Whale Song at the Ocean Basin Scale”Image 7: PDF Icon download Download Free PDF Download Free PDF Dynamic Horizontal Cultural Transmission of Humpback Whale Song at the Ocean Basin Scale ![Image 8: Profile image of Nan HauserNan Hauser](https://aut.academia.edu/NanHauser) description View full PDF download Download PDF format quote Cite Cite this paper close MLA content copy Hauser, Nan. “Dynamic Horizontal Cultural Transmission of Humpback Whale Song at the Ocean Basin Scale.” Current Biology, Elsevier BV, 2011, doi:10.1016/J.CUB.2011.03.019. APA content copy Hauser, N. (2011). Dynamic Horizontal Cultural Transmission of Humpback Whale Song at the Ocean Basin Scale. Current Biology. https://doi.org/10.1016/J.CUB.2011.03.019 Chicago content copy Hauser, Nan. “Dynamic Horizontal Cultural Transmission of Humpback Whale Song at the Ocean Basin Scale.” Current Biology, 2011. https://doi.org/10.1016/J.CUB.2011.03.019. Vancouver content copy Hauser N. Dynamic Horizontal Cultural Transmission of Humpback Whale Song at the Ocean Basin Scale. Current Biology. 2011; doi:10.1016/J.CUB.2011.03.019 Harvard content copy Hauser, N. (2011) “Dynamic Horizontal Cultural Transmission of Humpback Whale Song at the Ocean Basin Scale,” Current Biology. doi: 10.1016/J.CUB.2011.03.019. bookmark Save to Library share Share format quote 81 citations 2011, Current Biology https://doi.org/10.1016/J.CUB.2011.03.019 visibility 13 views description 5 pages close Image 9 Sign up for access to the world's latest research Sign up for free arrow forward check Get notified about relevant papers check Save papers to use in your research check Join the discussion with peers check Track your impact Abstract Image 10: sparkles AI Cultural transmission is a social learning process observed in various animal species. Male humpback whales exhibit a dynamic cultural phenomenon through the vocal display of songs that evolves rapidly over time, specifically through horizontal transmission among unrelated individuals across vast ocean basins. This research documents the spread of multiple song types among humpback whale populations over an 11-year period in the western and central South Pacific, revealing patterns of conformity, thematic development, and significant cultural exchange at a large geographic scale. ... Read more description See full PDF download Download PDF Related papers Temporal and geographical variation in songs of humpback whales, Megaptera novaeangliae: synchronous change in Hawaiian and Mexican breeding assemblages Salvatore Cerchio Animal Behaviour, 2001 Humpback whale song, a male breeding display, shows a remarkable degree of similarity among distant breeding assemblages, despite constant progressive change. It has bee"
+    },
+    {
+      "n": 4,
+      "titulo": "Global cultural evolutionary model of humpback whale song",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8419575",
+      "dominio": "pmc.ncbi.nlm.nih.gov",
+      "trecho": "where multiple song types and thus revolutions have been horizontally transmitted east from the east Australian population across the populations in the South Pacific, in a series of cultural waves spanning a decade [7,43,51,52]. Multiple song types are thus present in the South Pacific Ocean at any point in time in contrast to the single ocean song type characteristic of the Northern Hemisphere oceans. This pattern of not only population-wide concerted song evolution but also revolution in [...] only occur between neighbouring populations. By contrast, both oceans in the Northern Hemisphere are constrained by continents on the east and west sides, so there is no contact between the two oceans. Moreover, within an ocean, land-masses funnel populations into a comparatively small area during the summer feeding season, allowing greater interaction between the multiple populations that are d",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Report Dynamic Horizontal Cultural Transmission of Humpback Whale Song at the Ocean Basin Scale",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0960982211002910",
+      "dominio": "sciencedirect.com",
+      "trecho": "by EC Garland · 2011 · Cited by 465 — Humpback whale songs have repeatedly moved east across the South Pacific ▻ The songs moved across the region in a series of cultural waves ▻ The waves",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Song complexity is maintained during inter-population cultural transmission of humpback whale songs | Scientific Reports",
+      "url": "https://www.nature.com/articles/s41598-022-12784-3",
+      "dominio": "nature.com",
+      "trecho": "A clear example of broad-scale cultural exchange among multiple populations is the transmission of humpback whale song within the South Pacific meta-population14. Song patterns are transmitted eastward from the west Australian population first to east Australia, then to New Caledonia, Tonga, and American Samoa, and then on to the Cook Islands, and French Polynesia14. However, the mechanism(s) for this transmission are not fully understood. Payne and Guinee15 proposed three possible vectors for [...] et al. Culturally transmitted song exchange between humpback whales (Megaptera novaeangliae) in the southeast Atlantic and southwest Indian Ocean basins. R. Soc. Open Sci. 5, 172305 (2018). 57. Suzuki, R. & Shimodaira, H. Pvclust: an R package for assessing the uncertainty in hierarchical clustering. Bioinformatics 22, 1540–1542 (2006). 58. Sokal, R. R. & Rohlf, F. J. The comparison of dendro",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Same Ocean, Different Songs > Newsroom",
+      "url": "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/5622/Same-Ocean-Different-Songs.aspx",
+      "dominio": "newsroom.wcs.org",
+      "trecho": "For the most part, it is the male humpback whales that sing as they court mates on their winter breeding grounds, or along their migratory routes and on summer feeding grounds. The songs are complex arrangements of parts or \"themes,\" consisting of ascending and descending wails, moans, and shrieks repeated in cycles lasting up to 30 minutes. The transmission of songs between individuals from different populations is likely to occur on feeding grounds or during migration when whale populations [...] WCS has been involved in research on humpback whales since the 1960s, when researchers from the New York Zoological Society (now WCS) discovered that the vocalizations of humpback whales are, in fact, songs, defined as a series of themes repeated in cycles. For the past decade, WCS's Ocean Giants Program has conducted an extensive molecular analysis of humpback whale populations in the souther",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "Esses gigantes do mar cantam a mesma música.",
+    "gancho_tela": "Cantos idênticos",
+    "assunto_visual": "a humpback whale",
+    "gancho_imagem_prompt": "a majestic humpback whale swimming underwater in deep blue ocean",
+    "cenas": [
+      {
+        "fala": "Baleias-jubarte da mesma população cantam uma música complexa e estruturada.",
+        "tela": "Música complexa",
+        "imagem_prompt": "a humpback whale opening its mouth underwater with sound waves rippling in the blue sea"
+      },
+      {
+        "fala": "Essas canções duram ciclos de até trinta minutos e evoluem ao longo do tempo.",
+        "tela": "Até trinta minutos",
+        "imagem_prompt": "a humpback whale diving deep in the ocean with musical notes floating around it"
+      },
+      {
+        "fala": "Populações de oceanos diferentes podem apresentar músicas totalmente distintas.",
+        "tela": "Músicas distintas",
+        "imagem_prompt": "two humpback whales swimming in opposite directions in dark ocean waters"
+      },
+      {
+        "fala": "Novas canções são transmitidas horizontalmente para populações vizinhas e de outras regiões.",
+        "tela": "Transmissão entre grupos",
+        "imagem_prompt": "several humpback whales swimming close together in the ocean"
+      }
+    ],
+    "fechamento_fala": "Qual música será que elas estão ouvindo agora?",
+    "fechamento_tela": "Que som será?",
+    "titulo": "A música secreta das baleias jubarte",
+    "descricao": "Baleias-jubarte da mesma população cantam músicas complexas que duram até trinta minutos e mudam com o tempo. Essas canções podem se espalhar por oceanos inteiros.",
+    "pergunta": "Você já ouviu o som de uma baleia? 👇",
+    "hashtags": [
+      "baleia",
+      "oceano",
+      "animais",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Bicho",
+    "descricao_final": "Baleias-jubarte da mesma população cantam músicas complexas que duram até trinta minutos e mudam com o tempo. Essas canções podem se espalhar por oceanos inteiros.\n\nFontes:\n• academia.edu — https://www.academia.edu/1379442/Dynamic_horizontal_cultural_transmission_of_humpback_whale_song_at_the_ocean_basin_scale\n• royalsocietypublishing.org — https://royalsocietypublishing.org/rsos/article/9/8/220158/96907/Humpback-whale-song-revolutions-continue-to-spread\n• academia.edu — https://www.academia.edu/85386884/Dynamic_Horizontal_Cultural_Transmission_of_Humpback_Whale_Song_at_the_Ocean_Basin_Scale\n• pmc.ncbi.nlm.nih.gov — https://pmc.ncbi.nlm.nih.gov/articles/PMC8419575\n• nature.com — https://www.nature.com/articles/s41598-022-12784-3\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#baleia #oceano #animais #curiosidades"
+  },
+  "duracao_estimada": 26,
+  "alertas": [
+    "detalhe sem fonte: duram ciclos de até trinta minutos"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-26T10:13:52.439Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 190,
+  "mensagens": [
+    190
+  ]
+}
