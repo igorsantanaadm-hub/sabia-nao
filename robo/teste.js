@@ -702,4 +702,30 @@ t('legenda palavra por palavra: uma tela por palavra, tempos somam certo e quadr
   assert.ok(!v.htmlTela('cena', { tela: 'x', legenda: 'o polvo' }).includes('class="ativa"'));
 });
 
+t('montagem animada: cenas, trechos de legenda, palavras com tempo e polvo por cena', () => {
+  const an = require('./animacao');
+  const frases = pr.montarFrases(roteiroBom);
+  frases.forEach(f => { f.duracao = 2; });
+  const segs = pr.montarSegmentos(frases, true);
+  const imgs = ['g.jpg', 'c1.jpg', 'c2.jpg', 'c3.jpg'];
+  const f = an.montarFilme(segs, imgs, { serie: 'Arquivo Bicho #2' });
+  assert.ok(Math.abs(f.total - frases.length * 2) < 1e-6, 'o filme tem que durar o mesmo que a narração');
+  assert.strictEqual(f.cenas[0].tipo, 'gancho');
+  assert.strictEqual(f.cenas[0].imagem, 'g.jpg');
+  assert.strictEqual(f.cenas[1].imagem, 'c1.jpg');
+  assert.strictEqual(f.cenas[f.cenas.length - 1].tipo, 'fechamento');
+  assert.strictEqual(f.cenas[f.cenas.length - 1].imagem, null);
+  assert.strictEqual(f.cenas[0].polvo, 'surpreso');
+  assert.strictEqual(f.cenas[f.cenas.length - 1].polvo, 'rindo');
+  // cenas encostadas uma na outra, sem buraco
+  for (let i = 1; i < f.cenas.length; i++) assert.ok(Math.abs(f.cenas[i].inicio - f.cenas[i - 1].fim) < 1e-9);
+  // cada trecho tem as palavras em ordem, a primeira começando junto com o trecho
+  for (const tr of f.trechos) {
+    assert.strictEqual(tr.palavras[0].i, 0);
+    assert.ok(Math.abs(tr.palavras[0].inicio - tr.inicio) < 1e-9);
+    assert.strictEqual(tr.palavras.length, tr.legenda.trim().split(/\s+/).length);
+  }
+  assert.ok(an.htmlFilme(f).includes('Arquivo Bicho #2'));
+});
+
 console.log('\n' + n + ' testes passaram.');

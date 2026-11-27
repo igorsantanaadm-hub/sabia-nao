@@ -114,6 +114,20 @@ async function produzir(pauta, pasta, opcoes = {}) {
     imagens.push(await im.gerarImagem(p, destino));
   }
   const imagemDoSegmento = s => s.tipo === 'gancho' ? imagens[0] : imagens[Math.min(s.cena + 1, imagens.length - 1)];
+  const serie = k.serie && pauta.serie_numero ? k.serie + ' #' + pauta.serie_numero : '';
+
+  // montagem ANIMADA (prova de 27/11): config.yml → montagem: animada, ou opcoes.montagem = 'animada'
+  if ((opcoes.montagem || c.lerConfig().montagem) === 'animada') {
+    const anim = require('./animacao');
+    const filme = anim.montarFilme(segs, imagens, { serie });
+    c.log('3/4 quadros: ' + Math.ceil(filme.total * anim.FPS) + ' (' + filme.total.toFixed(1) + ' s)');
+    const q = await anim.fotografar(filme, pasta);
+    c.log('4/4 montagem');
+    const trilha = opcoes.semTrilha ? null : video.acharTrilha();
+    const mp4 = video.montarDeQuadros(q.padrao, narr.audios.map(a => a.destino), pasta, path.join(pasta, pauta.id + '.mp4'), trilha);
+    return { mp4, segs, frases, prompts, imagens, voz: narr.motor, trilha: trilha && trilha.info, montagem: 'animada',
+      checagem: video.conferir(mp4, c.lerConfig()) };
+  }
 
   // 3. telas (uma por legenda)
   c.log('3/4 telas: ' + segs.length);
