@@ -110,6 +110,8 @@ async function principal() {
     }
   }
   c.log('Métricas gravadas: ' + gravados);
+  // nunca falhar em silêncio: tinha post para ler e nada foi gravado (foi assim de 25 a 27/11, por um erro no código)
+  if (itens.length && !gravados) await c.avisarErro('métricas', new Error('havia ' + itens.length + ' post(s) para ler e nenhum número foi gravado. Veja o log do passo "Ler métricas" no Actions.'));
   // o resumo das 21h37 lê este arquivo para avisar que falta permissão
   c.salvarJson(path.join(c.RAIZ, 'dados', 'metricas_aviso.json'), { data: new Date().toISOString(), falta_permissao: faltaPermissao });
 }

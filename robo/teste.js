@@ -656,4 +656,8 @@ t('modelos e séries: não repete modelo, número da série, título numerado, t
   assert.ok(!v.htmlTela('gancho', { tela: 'x' }).includes('ARQUIVO'));
 });
 
+t('métricas: o coletor encontra a função da API da Meta (bug de 25–27/11: "meta.api is not a function")', () => {
+  assert.strictEqual(typeof require('./meta').api, 'function');
+});
+
 console.log('\n' + n + ' testes passaram.');
