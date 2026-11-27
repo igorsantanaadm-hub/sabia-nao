@@ -1,7 +1,7 @@
 {
   "id": "S261127-1",
   "criada_em": "2026-11-27T10:10:19.587Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A idade dos tubarões e as árvores",
   "categoria": "animais",
   "nota": 9.3,
@@ -146,6 +146,10 @@
     {
       "ts": "2026-11-27T11:18:55.396Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-27T11:46:18.937Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 204,
@@ -181,6 +185,7 @@
       "adicionada_em": "2026-11-22T16:08:06.208Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-27T11:46:18.937Z"
   }
 }
