@@ -1,7 +1,7 @@
 {
   "id": "S261127-3",
   "criada_em": "2026-11-27T10:10:19.587Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A origem do café",
   "categoria": "comida",
   "nota": 8.7,
@@ -151,10 +151,16 @@
     {
       "ts": "2026-11-27T10:10:19.587Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-27T11:17:06.086Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 206,
   "mensagens": [
     206
-  ]
+  ],
+  "aprovada_em": "2026-11-27T11:17:06.086Z",
+  "producao_pedida": "2026-11-27T11:17:06.086Z"
 }

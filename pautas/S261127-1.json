@@ -1,7 +1,7 @@
 {
   "id": "S261127-1",
   "criada_em": "2026-11-27T10:10:19.587Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A idade dos tubarões e as árvores",
   "categoria": "animais",
   "nota": 9.3,
@@ -138,10 +138,16 @@
     {
       "ts": "2026-11-27T10:10:19.587Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-27T11:17:04.711Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 204,
   "mensagens": [
     204
-  ]
+  ],
+  "aprovada_em": "2026-11-27T11:17:04.711Z",
+  "producao_pedida": "2026-11-27T11:17:04.711Z"
 }
