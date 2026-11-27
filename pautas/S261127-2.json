@@ -1,0 +1,177 @@
+{
+  "id": "S261127-2",
+  "criada_em": "2026-11-27T10:10:19.587Z",
+  "status": "aguardando",
+  "tema": "O som mais silencioso do mundo",
+  "categoria": "ciência do cotidiano",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "O som mais silencioso do mundo",
+    "categoria": "ciência do cotidiano",
+    "fato": "A câmara anecóica da Orfield Laboratories, considerada o lugar mais silencioso do mundo, absorve 99,99% do som, fazendo com que a pessoa comece a ouvir o próprio batimento cardíaco, o fluxo sanguíneo e os ossos se movendo.",
+    "por_que_surpreende": "Mostra que o silêncio absoluto na Terra não existe e que o próprio corpo humano produz ruídos constantes e altos o suficiente para causar alucinações se ouvidos isoladamente.",
+    "busca": "Orfield Laboratories anechoic chamber quietest place",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A câmara anecóica da Orfield Laboratories é considerada o lugar mais silencioso do mundo e absorve 99,99% do som.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "Por causa do silêncio extremo, a atenção se volta para o próprio corpo, permitindo ouvir o batimento cardíaco, os pulmões e o estômago gurgulando.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3,
+          5
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "O fundador Steven Orfield explica que, na câmara, 'você se torna o som'.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          4,
+          5
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "A câmara anecóica da Orfield Laboratories, considerada o lugar mais silencioso do mundo, absorve 99,99% do som, fazendo com que a pessoa passe a ouvir sons corporais como o batimento cardíaco, a respiração e o estômago gurgulando.",
+    "ressalvas": "A menção aos ossos se movendo não é citada textualmente nas fontes fornecidas, sendo substituída por pulmões e estômago/órgãos.",
+    "veredito": "PASSA",
+    "motivo": "O fato central e as principais características descritas sobre a câmara e os sons corporais ouvidos dentro dela estão amplamente confirmados pelas fontes.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Orfield Laboratories' Anechoic Chamber is World's Quietest Place | Interference Technology",
+      "url": "https://interferencetechnology.com/orfield-laboratories-anechoic-chamber-is-worlds-quietest-place",
+      "dominio": "interferencetechnology.com",
+      "trecho": "The longest that anyone has survived in the anechoic chamber at Orfield Laboratories in South Minneapolis is just 45 minutes. It’s 99.99 percent sound absorbent and holds the Guinness World Record for the world’s quietest place. It achieves its ultra-quietness by virtue of metre-thick fibreglass acoustic wedges, double walls of insulated steel and 30cm-thick concrete. [...] The chamber is used by companies all over the US, including NASA, which tests its astronauts there by floating them in a water-filled container to see how long it takes before hallucinations take place and whether they can work through it. The chamber is also used by a multitude of manufacturers to test how loud their products are. Harley-Davidson used the lab to make their bikes quieter, while still sounding like Harley-Davidsons.",
+      "completo": "The longest that anyone has survived in the anechoic chamber at Orfield Laboratories in South Minneapolis is just 45 minutes. It’s 99.99 percent sound absorbent and holds the Guinness World Record for the world’s quietest place. It achieves its ultra-quietness by virtue of metre-thick fibreglass acoustic wedges, double walls of insulated steel and 30cm-thick concrete. The chamber is used by companies all over the US, including NASA, which tests its astronauts there by floating them in a water-filled container to see how long it takes before hallucinations take place and whether they can work through it. The chamber is also used by a multitude of manufacturers to test how loud their products are. Harley-Davidson used the lab to make their bikes quieter, while still sounding like Harley-Davidsons."
+    },
+    {
+      "n": 2,
+      "titulo": "Orfield Laboratories in Minneapolis is the world's quietest place",
+      "url": "https://www.slate.com/blogs/atlas_obscura/2014/05/05/orfield_laboratories_in_minneapolis_is_the_world_s_quietest_place.html",
+      "dominio": "slate.com",
+      "trecho": "Orfield Laboratories, an acoustics and architecture test facility in Minnesota, is home to a room that’s Guinness-certified as the quietest place on Earth. The anechoic chamber — “anechoic” meaning “echo-free” — is behind two heavy vault-style doors and encased in double walls of steel and foot-thick concrete. Inside, the floor is mesh and the walls are lined with three-foot-thick fiberglass acoustic wedges. [...] Orfield Labs owner Steve Orfield likes to challenge visitors to endurance tests in the chamber. Most can’t stay longer than about 20 minutes and emerge disoriented and unsettled. Orfield himself has trouble staying in the room beyond the 30-minute mark. When not being used to spook people, the anechoic chamber serves as a test room for product manufacturers, who use the quiet room to gauge the volume of switches, displays, and other components. [...] It doesn’t seem like a pote",
+      "completo": "Atlas Obscura on Slate is a blog about the world’s hidden wonders. Like us on Facebook, Tumblr, or follow us on Twitter @atlasobscura. Silent spaces ordinarily induce calm, but the world’s quietest place tends to freak people out. Orfield Laboratories, an acoustics and architecture test facility in Minnesota, is home to a room that’s Guinness-certified as the quietest place on Earth. The anechoic chamber — “anechoic” meaning “echo-free” — is behind two heavy vault-style doors and encased in double walls of steel and foot-thick concrete. Inside, the floor is mesh and the walls are lined with three-foot-thick fiberglass acoustic wedges. It doesn’t seem like a potential torture chamber until those vault doors close behind you and the lights go off. That’s when the noise level plummets to -9 decibels — quiet bedrooms and libraries are around 30 decibels. With no sounds coming from your surroundings, your attention turns to your own body, which suddenly seems to be a cacophony of digestive gurgles, whistley breathing, and a heartbeat that could be the intro to Black Sabbath’s “Iron Man”. Orfield Labs owner Steve Orfield likes to challenge visitors to endurance tests in the chamber. Most can’t stay longer than about 20 minutes and emerge disoriented and unsettled. Orfield himself has trouble staying in the room beyond the 30-minute mark. When not being used to spook people, the anechoic chamber serves as a test room for product manufacturers, who use the quiet room to gauge the volume of switches, displays, and other components. Visit Atlas Obscura for more on the world’s quietest place. Other locations where the silence is haunting:"
+    },
+    {
+      "n": 3,
+      "titulo": "The world's quietest place is a chamber at Orfield Laboratories | Daily Mail Online",
+      "url": "http://www.dailymail.co.uk/sciencetech/article-2124581/The-worlds-quietest-place-chamber-Orfield-Laboratories.html#ixzz3EAjuLqju",
+      "dominio": "dailymail.co.uk",
+      "trecho": "The Anechoic Test Chamber at Orfield Laboratories was deemed the quietest place on Earth in 2004 - a record it still holds to this day The Anechoic Test Chamber at Orfield Laboratories was deemed the quietest place on Earth in 2004 - a record it still holds to this day It achieves its ultra-quietness by virtue of 3.3-foot-thick fiberglass acoustic wedges, double walls of insulated steel and foot-thick concrete. [...] It’s 99.99 per cent sound absorbent and holds the Guinness World Record for the world’s quietest place, but stay there too long and you may start hallucinating. Earth's quietest place: The 'anechoic chamber' at Orfield Laboratories, which is 99.99 per cent sound absorbent and capable of giving you hallucinations Earth's quietest place: The 'anechoic chamber' at Orfield Laboratories, which is 99.99 per cent sound absorbent and capable of giving you hallucinations [...] We all",
+      "completo": "We all crave it, but can you stand the silence? The longest anyone can bear Earth's quietest place is 45 minutes - Orfield Laboratories' 'anechoic chamber' in the U.S is 99.99% sound absorbent - Volunteers see hallucinations after a short while They say silence is golden – but there’s a room in the U.S that’s so quiet it becomes unbearable after a short time. The longest that anyone has survived in the ‘anechoic chamber’ at Orfield Laboratories in South Minneapolis is just 45 minutes. It’s 99.99 per cent sound absorbent and holds the Guinness World Record for the world’s quietest place, but stay there too long and you may start hallucinating. Earth's quietest place: The 'anechoic chamber' at Orfield Laboratories, which is 99.99 per cent sound absorbent and capable of giving you hallucinations Earth's quietest place: The 'anechoic chamber' at Orfield Laboratories, which is 99.99 per cent sound absorbent and capable of giving you hallucinations The Anechoic Test Chamber at Orfield Laboratories was deemed the quietest place on Earth in 2004 - a record it still holds to this day The Anechoic Test Chamber at Orfield Laboratories was deemed the quietest place on Earth in 2004 - a record it still holds to this day It achieves its ultra-quietness by virtue of 3.3-foot-thick fiberglass acoustic wedges, double walls of insulated steel and foot-thick concrete. The company’s founder and president, Steven Orfield, told MailOnline: ‘We challenge people to sit in the chamber in the dark - one reporter stayed in there for 45 minutes. ‘When it’s quiet, ears will adapt. The quieter the room, the more things you hear. You'll hear your heart beating, sometimes you can hear your lungs, hear your stomach gurgling loudly. ‘In the anechoic chamber, you become the sound.’ And this is a very disorientating experience. Mr Orfield explained that it’s so disconcerting that sitting down is a must. He said: ‘How you orient yourself is through sounds you hear when you walk. In the anechnoic chamber, you don't have any cues. You take away the perceptual cues that allow you to balance and manoeuvre. If you're in there for half an hour, you have to be in a chair.’ The chamber is used by a multitude of manufacturers, which test how loud their products are. Mr Orfield said: ‘It's used for formal product testing, for research into the sound of different things - heart valves, the sound of the display of a cellphone, the sound of a switch on a car dashboard.’ Silence is not so golden: The longest anyone has lasted is 45 minutes Silence is not so golden: The longest anyone has lasted sitting alone in the dark in the chamber is 45 minutes It’s also put to use to determine sound quality. Mr Orfield and his team will help companies such as washing-machine maker Whirlpool develop metaphors for what sound should, well, sound like. Motorbike maker Harley-Davidson used the lab, for instance, to make their bikes quieter, while still sounding like Harley-Davidsons. ‘We record products and people listen to them based on semantic terms, like “expensive”, “low quality”, said Mr Orfield. ‘We measure their feelings and associations.’ Nasa, meanwhile, uses a similar chamber to test its astronauts. They are put in a water-filled tank inside the room to see ‘how long it takes before hallucinations take place and whether they could work through it’. As Mr Orfield explains, space is like one giant anechoic chamber, so it’s crucial that astronauts are able to stay focussed. Mr Orfield admits that he can last a very respectable 30 minutes in his chamber, despite having an off-putting mechanical heart valve that suddenly becomes very loud indeed once he's inside."
+    },
+    {
+      "n": 4,
+      "titulo": "The Silence That Screams: Inside the World’s Quietest Room · ELYSIAN",
+      "url": "https://readelysian.com/sports-and-wellbeing/the-silence-that-screams-inside-the-worlds-quietest-room",
+      "dominio": "readelysian.com",
+      "trecho": "Exercise & Wellbeing·13 June 2025 The Silence That Screams: Inside the World’s Quietest Room In a world that craves stillness for clarity and wellness, there exists a place where silence becomes something far more intense. Tucked inside Orfield Laboratories in Minneapolis, Minnesota, lies the world’s quietest room—an anechoic chamber that doesn’t simply offer peace and quiet; it strips away every trace of external noise until the only sound left is you. [...] Steven Orfield, the lab’s founder, explains, “In the anechoic chamber, you become the sound.” This extreme stillness forces a confrontation with the hidden orchestra inside the human body. Without external noise to distract or mask it, even the subtlest internal sound is amplified in a deeply personal, even haunting, way. [...] For the curious, Orfield Laboratories offers experiences ranging from $75 group visits to $400 private hou",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Inside quietest place on earth where you can hear your own organs",
+      "url": "https://www.ladbible.com/community/orfield-labs-quietest-place-guinness-world-record-263883-20230416",
+      "dominio": "ladbible.com",
+      "trecho": "Inside quietest place on earth where you can hear your own organs The world’s quietest room might sound like a pretty relaxing place, but it’s actually so silent that most people can’t stand to be in it for more than a few minutes. The anechoic test chamber at Orfield Laboratories in Minneapolis, Minnesota is officially the quietest place on Earth and has got itself the Guinness World Record to prove it. Advert [...] \"We challenge people to sit in the chamber in the dark,\" said Orfield. \"When it's quiet, ears will adapt. The quieter the room, the more things you hear. \"You'll hear your heart beating, sometimes you can hear your lungs, hear your stomach gurgling loudly. In the anechoic chamber, you become the sound.\" Well, that sounds absolutely horrible, doesn’t it? [...] Designed by Stephen Orfield, the area comprises a large masonry and concrete chamber, with a smaller steel chamber su",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "A room so quiet, no one can spend more than 45 minutes in it | Hacker News",
+      "url": "https://news.ycombinator.com/item?id=4053296",
+      "dominio": "news.ycombinator.com",
+      "trecho": "I'm wondering what it is they 'can't stand.' The article text is pretty vague. '“Your eyes don’t feel as comfortable in this room,” Orfield pointed out, adding that some visitors have had hallucinations during or after a spell in there. “You lose your touchstones.” Small wonder, then, that even Orfield spends no more than a half-hour at a time in the 99.99 percent soundproof anechoic chamber, and no one has lasted in there for more than 45 minutes.' [...] --- I wonder how this would equate to being in space (preferably in a space suit) ? --- I wonder what it sounds like in units of noise cancelling headphones. I've been in the Orfield labs anechoic chamber. I didn't feel too disturbed, but then I never got the chance to be in there alone -- some friends and I went together. [...] Steve's a great guy. He'll give you a little tour of everything going on at Orfield labs, but the price of ad",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Delta Modtech",
+      "url": "https://www.mapquest.com/us/minnesota/delta-modtech-416287094",
+      "dominio": "mapquest.com",
+      "trecho": "8 am - 4:30 pm Fri 8 am - 4:30 pm Sat Closed Advertisement Yes, MapQuest has an app No printouts. Just live voice directions. Get the free app Image 174.4 You might also like Image 18 Kehl Associates Industrial engineers Image 19: Orfield Labs Orfield Labs Industrial engineers “We went there as part of a community ed tour. There were ten people and we split into two groups of four. One part of the tour is in the anechoic chamber. He explained some of the history...” Mike F.(3)",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Onde fica o lugar mais silencioso do mundo?",
+    "gancho_tela": "Silêncio absoluto",
+    "assunto_visual": "a soundproof room",
+    "gancho_imagem_prompt": "An empty soundproof room with acoustic foam walls, brightly lit, highly detailed",
+    "cenas": [
+      {
+        "fala": "Na câmara anecóica da Orfield Laboratories, o silêncio é quase total.",
+        "tela": "Orfield Laboratories",
+        "imagem_prompt": "The exterior door of a specialized acoustic test laboratory with thick steel construction"
+      },
+      {
+        "fala": "Essa sala consegue absorver noventa e nove vírgula noventa e nove porcento de todo o som.",
+        "tela": "99,99% de absorção",
+        "imagem_prompt": "Interior walls covered in wedge shaped fiberglass acoustic wedges absorbing sound"
+      },
+      {
+        "fala": "Como o som desaparece de vez, a sua atenção vai toda para dentro.",
+        "tela": "Atenção no corpo",
+        "imagem_prompt": "Close up of acoustic foam panels inside a completely silent dark room"
+      },
+      {
+        "fala": "Você passa a ouvir o seu próprio batimento cardíaco, a respiração e o estômago gurgulando.",
+        "tela": "Ouvindo o próprio corpo",
+        "imagem_prompt": "A person sitting alone inside a futuristic silent white anechoic chamber"
+      }
+    ],
+    "fechamento_fala": "O fundador Steven Orfield resume tudo: ali dentro, você se torna o som.",
+    "fechamento_tela": "Você é o *som*",
+    "titulo": "O lugar mais silencioso do mundo",
+    "descricao": "A câmara anecóica da Orfield Laboratories absorve 99,99% do som, fazendo você ouvir o próprio corpo.",
+    "pergunta": "Você conseguiria ficar trancado num lugar totalmente silencioso? 👇",
+    "hashtags": [
+      "ciencia",
+      "curiosidades",
+      "fisica",
+      "som"
+    ],
+    "produto": "",
+    "serie": "Arquivo Ciência",
+    "descricao_final": "A câmara anecóica da Orfield Laboratories absorve 99,99% do som, fazendo você ouvir o próprio corpo.\n\nFontes:\n• interferencetechnology.com — https://interferencetechnology.com/orfield-laboratories-anechoic-chamber-is-worlds-quietest-place\n• slate.com — https://www.slate.com/blogs/atlas_obscura/2014/05/05/orfield_laboratories_in_minneapolis_is_the_world_s_quietest_place.html\n• dailymail.co.uk — http://www.dailymail.co.uk/sciencetech/article-2124581/The-worlds-quietest-place-chamber-Orfield-Laboratories.html#ixzz3EAjuLqju\n• readelysian.com — https://readelysian.com/sports-and-wellbeing/the-silence-that-screams-inside-the-worlds-quietest-room\n• ladbible.com — https://www.ladbible.com/community/orfield-labs-quietest-place-guinness-world-record-263883-20230416\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#ciencia #curiosidades #fisica #som"
+  },
+  "duracao_estimada": 32,
+  "alertas": [
+    "detalhe sem fonte: respiração"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-27T10:10:19.587Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 205,
+  "mensagens": [
+    205
+  ]
+}

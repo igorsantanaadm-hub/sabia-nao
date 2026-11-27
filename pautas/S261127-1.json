@@ -1,0 +1,147 @@
+{
+  "id": "S261127-1",
+  "criada_em": "2026-11-27T10:10:19.587Z",
+  "status": "aguardando",
+  "tema": "A idade dos tubarões e as árvores",
+  "categoria": "animais",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "A idade dos tubarões e as árvores",
+    "categoria": "animais",
+    "fato": "A linhagem dos tubarões é tão antiga na Terra que eles já existiam antes mesmo das primeiras árvores crescerem e dos anéis de Saturno se formarem.",
+    "por_que_surpreende": "Coloca em perspectiva a antiguidade desses animais em comparação com elementos fundamentais do nosso planeta e do sistema solar.",
+    "busca": "sharks older than trees and Saturn rings",
+    "nota_surpresa": 10,
+    "nota_visual": 9,
+    "nota_checavel": 9,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A linhagem dos tubarões surgiu há cerca de 450 milhões de anos, tornando-se mais antiga que as árvores e os anéis de Saturno.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "As árvores apareceram na Terra entre 30 a 100 milhões de anos (ou cerca de 365 a 390 milhões de anos) após o surgimento dos primeiros tubarões.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Dados recentes da sonda Cassini indicam que os anéis de Saturno se formaram muito recentemente em termos cósmicos, entre 10 e 100 milhões de anos atrás.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4
+        ],
+        "independentes": 3,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "A linhagem dos tubarões é extremamente antiga, tendo surgido há cerca de 450 milhões de anos, o que precede o surgimento das árvores e a formação dos anéis de Saturno.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "O fato central e os detalhes surpreendentes (árvores e anéis de Saturno) estão amplamente confirmados por múltiplas fontes científicas e astronômicas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Sharks Are Older Than Trees, Which Seems Wrong",
+      "url": "https://www.popularmechanics.com/science/animals/a65775651/sharks-are-old",
+      "dominio": "popularmechanics.com",
+      "trecho": "To say sharks are ancient is a behemoth of an understatement. They evolved around 450 million years ago, before Saturn’s rings, the Pleiades cluster, too many exoplanets to name, and the North Star came into existence. During the stretch of astronomical time sharks have existed, the Solar System has fully orbited the core of the Milky Way twice. [...] Skip to Content 1. Science 2. Animals 3. Sharks Are Older Than Trees, Which Seems Wrong Sharks Are Older Than Trees, Which Seems Wrong They were around before everything from Saturn’s rings to flowering plants to the literal North Star. By Elizabeth Rayne Mark Chivers//Getty Images Here’s what you’ll learn when you read this story: [...] out of water. Trees (in the form of progynmosperms) would eventually come around, beginning to grow anywhere from 30 to 100 million years after sharks came into existence, but flowering plants would not blo",
+      "completo": "Skip to Content 1. Science 2. Animals 3. Sharks Are Older Than Trees, Which Seems Wrong Sharks Are Older Than Trees, Which Seems Wrong They were around before everything from Saturn’s rings to flowering plants to the literal North Star. By Elizabeth Rayne Mark Chivers//Getty Images Here’s what you’ll learn when you read this story: Sharks are older than a surprising amount of things, both on Earth and in the rest of the universe. While sharks have seen evolutionary changes in the 450 million years they have been around, their body plans have held up for eons because they have been so successful. The oldest known individual vertebrate is a shark that has probably reached its 400th birthday by now. --- To say sharks are ancient is a behemoth of an understatement. They evolved around 450 million years ago, before Saturn’s rings, the Pleiades cluster, too many exoplanets to name, and the North Star came into existence. During the stretch of astronomical time sharks have existed, the Solar System has fully orbited the core of the Milky Way twice. Sharks are thought to have emerged late during the Ordovician period—an epoch during which the continents that formed the supercontinent Gondwana would begin to shift into what would become Pangaea. During that era, Earth was an almost alien planet. The seas were rife with bizarre forms of life such as trilobites, crinoids, moss-like bryozoans, shelled cephalopods known as ellesmocerids, and conodonts (the ancestors of hagfish). Land plants had just begun to appear after transitioning out of water. Trees (in the form of progynmosperms) would eventually come around, beginning to grow anywhere from 30 to 100 million years after sharks came into existence, but flowering plants would not bloom for another 230 million years. Even dinosaurs only began to roam Earth during the Triassic, about 243 million years ago—they evolved well after sharks and went extinct just a few hundred million years later. Us humans have only been wandering the planet for around 300,000 years, making sharks over a thousand times older than us. These toothy elasmobranchs have also survived mass extinction after mass extinction—all five of them. So... how did they do it? How did sharks manage to remain so unchanged and thriving through destructions of apocalyptic proportions? The End-Permian Mass Extinction, or The Great Dying, took out 96% of marine life. It turns out, sharks are highly adaptable—enough so that it saved them from annihilation by everything from sulfurous volcanic gases that acidified the oceans to the massive Chixculub asteroid impact that ended non-avian dinosaurs. Sharks lurk in the dark depths, the shallows, and everywhere in between. When an immense amount of oxygen was choked out of the oceans towards the end of the Permian period, they were able to easily move to more oxygenated areas and occupy different niches. If one species of prey died out, sharks would just hunt another. While sharks have certainly evolved over the years, the prototype of the body plan that would give them an edge was established early on. Their skeletons are made entirely of cartilage and much lighter than bone, giving them more buoyancy and requiring less energy from them to swim than bony fish (which are more prone to sinking and need to expend more energy to stay afloat). Shark skin is protected by dermal denticles—overlapping hard plates that reduce drag to facilitate swimming. Those iconic jaws and teeth are assets that allow sharks to devour prey larger than they are so as to not need to refuel as often. Sharks aren't alone in their ancient-ness, however. There are other creatures that have not changed too drastically over eons. Crocodilians, for instance, haven’t seen much change in over 200 million years, with fossils from their earliest periods of existence showing remarkable morphological similarities to species that exist today. The tuatara%20is,nocturnal%20lifestyle%20as%20an%20adult)—a reptile that is often und"
+    },
+    {
+      "n": 2,
+      "titulo": "This prehistoric apex predator is older than trees, the Atlantic Ocean and even the North Star. A biologist explains why | Discover Wildlife",
+      "url": "https://www.discoverwildlife.com/prehistoric-life/are-sharks-older-than-trees",
+      "dominio": "discoverwildlife.com",
+      "trecho": "As a group, sharks emerged roughly 450 million years ago in the Late Ordovician, back when Earth was covered by a vast ocean known as Panthalassa. This not only makes sharks older than trees, which first appeared 385 million years ago, but older than the North Star, the Atlantic Ocean and even Saturn’s Rings! - What was the first ever shark? Meet the prehistoric predator that survived five mass extinctions - 10 deadly, utterly terrifying prehistoric fish [...] Not a lot is known about the earliest sharks. So far, palaeontologists have only found a few isolated scales of these enigmatic predators; but we know they belong to sharks – or at least shark-like fish – because they look very similar to the scales of living sharks. Even after 450 million years of evolution, sharks have seldom changed. The first confirmed shark, Cladoselache, lived at the same time as the first trees and looks jus",
+      "completo": "As a group, sharks emerged roughly 450 million years ago in the Late Ordovician, back when Earth was covered by a vast ocean known as Panthalassa. This not only makes sharks older than trees, which first appeared 385 million years ago, but older than the North Star, the Atlantic Ocean and even Saturn’s Rings! - What was the first ever shark? Meet the prehistoric predator that survived five mass extinctions - 10 deadly, utterly terrifying prehistoric fish Not a lot is known about the earliest sharks. So far, palaeontologists have only found a few isolated scales of these enigmatic predators; but we know they belong to sharks – or at least shark-like fish – because they look very similar to the scales of living sharks. Even after 450 million years of evolution, sharks have seldom changed. The first confirmed shark, Cladoselache, lived at the same time as the first trees and looks just like today’s sharks. The same can’t be said for trees, though: they’ve changed a lot since they took root in the Middle Devonian, evolving from 8m-tall, fern-like trees known as Wattieza into towering redwoods that exceed heights of 115m. While sharks may have emerged before trees, it’s the latter that holds the title of the longest-living organisms. The oldest-known, still-living, individual tree is a 4,857-year-old Californian bristlecone pine known as Methuselah."
+    },
+    {
+      "n": 3,
+      "titulo": "How Old Are Sharks? Older Than Trees, the North Star & More",
+      "url": "https://www.syfy.com/syfy-wire/how-old-are-sharks-older-than-trees-the-north-star-more",
+      "dominio": "syfy.com",
+      "trecho": "Photo: NASA Certainly, Saturn has been around much longer than sharks, having formed about 4.5 billion years ago along with the rest of the solar system, but the rings are a relatively new addition. It has long been believed that Saturn’s rings formed about 400 million years ago, right around the same time sharks were showing up, but new evidence has changed that. [...] Data recovered by the Cassini probe in 2017 revealed that the rings are actually much younger than we previously thought. Cassini plunged into the rings to measure their mass which scientists were able to use to constrain their age. Based on the most recent data, Saturn’s rings formed between 10 and 100 million years ago. Trees [...] Having only been around for about 300,000 years, humanity is a relative newcomer while sharks are grizzled veterans of our planet. Even the age of dinosaurs, spanning about 165 million years ",
+      "completo": "SYFY WIRE Science Sharks Are Older Than Trees, the North Star & Much More It's really a shark planet when you think about it. By Cassidy Ward Is Jaws Actually a Horror Movie? ![Video thumbnail Now Playing 11:42 Highlight Is Jaws Actually a Horror Movie?](/videos/is-jaws-actually-a-horror-movie)![Video thumbnail 1:41 Web Exclusive Why Charlie Hunnam Was Driven to Make Sons of Anarchy Spinoff Legends](/videos/why-charlie-hunnam-was-driven-to-make-sons-of-anarchy-spinoff-legends)![Video thumbnail 2:10 Web Exclusive Kate Siegel Teases Summer H. Howell’s “Brand New” Take on Stephen King’s Carrie (Exclusive)](/videos/kate-siegel-teases-summer-h-howells-brand-new-take-on-stephen-kings-carrie-exclusive) When Steven Spielberg’s Jaws hit theaters in 1975 it changed the way we think about sharks. Before Jaws most people hardly ever thought of sharks and certainly didn’t consider them monsters of the deep. The only real silver lining is the uptick in scientific interest in sharks which also emerged in the aftermath of Jaws . While our fascination with and fear of sharks is relatively new, sharks themselves are ancient. They’ve been around so long that sharks are older than a whole bunch of things we think of as having always been there. The exact date of the emergence of sharks is a matter of ongoing research but it’s generally accepted that they showed up in the world’s oceans between 450 and 400 million years ago. RELATED: Great White Sharks More Common and More Chill Than We Thought Having only been around for about 300,000 years, humanity is a relative newcomer while sharks are grizzled veterans of our planet. Even the age of dinosaurs, spanning about 165 million years in total, could fit inside the dominion of sharks nearly three times over. Sharks are not only one of the most successful and enduring animal groups in the world, they’re also older than… The Rings of Saturn When we look out at the expanse of space, we tend to think that we’re glimpsing the eternal. Distant worlds and even more distant stars are so long-lasting that it bends the mind to imagine that they were ever not there or even that they have significantly changed. Saturn's Rings Saturn's Rings Photo: NASA Certainly, Saturn has been around much longer than sharks, having formed about 4.5 billion years ago along with the rest of the solar system, but the rings are a relatively new addition. It has long been believed that Saturn’s rings formed about 400 million years ago, right around the same time sharks were showing up, but new evidence has changed that. Data recovered by the Cassini probe in 2017 revealed that the rings are actually much younger than we previously thought. Cassini plunged into the rings to measure their mass which scientists were able to use to constrain their age. Based on the most recent data, Saturn’s rings formed between 10 and 100 million years ago. Trees “Older than the trees” is a saying for a reason. Even individual trees seemingly live forever, with some trees having racked up thousands of years. Trees as a type of organism, however, are a relatively new addition to the Earth. Close-Up Of Tree Roots Close-Up Of Tree Roots Photo: Chn Ling Do Chen Liang Dao / EyeEm / Getty Images Plants first showed up on land about 470 million years ago, with a bit of a head start on sharks, but trees didn’t show up until about 390 million years ago. Before then, plants were busy evolving the leaf and root systems they would need to really take hold. The first trees were small, as you might expect, and they stayed that way for tens of millions of years. RELATED: The Evolution of Tree Roots Nearly Ended Life on Earth At the time, CO2 levels and the Earth’s average temperature were high. It was too hot for large leaves to really blow up but, as other plants gobbled up the CO2 the levels dropped to the point that trees and forests could really… take root… about 360 million years ago. Polaris (the North Star) Surely the stars in the sky are older than sharks, r"
+    },
+    {
+      "n": 4,
+      "titulo": "Sharks vs. the Universe: Just How Old Are Sharks Compared to the Cosmos? - Lowell Observatory",
+      "url": "https://lowell.edu/sharks-vs-the-universe-just-how-old-are-sharks-compared-to-the-cosmos",
+      "dominio": "lowell.edu",
+      "trecho": "- Saturn’s Rings (~100 million years old): The rings of Saturn are younger than you might think. By the time they formed, sharks had already survived multiple extinction events. - The Pleiades Star Cluster (75–150 million years old): This bright cluster in Taurus is beloved by stargazers. Sharks had been gliding through prehistoric seas for hundreds of millions of years before the Pleiades took shape. [...] This Shark Week, take a moment to appreciate not just the power and beauty of these misunderstood marine animals, but their incredible place in the timeline of the universe. From Earth’s primordial seas to Saturn’s shimmering rings, sharks have outlasted some of the cosmos’s greatest wonders. [...] You read that right: sharks aren’t just fierce ocean predators, they’re also some of Earth’s most enduring survivors. Here’s a look at just how ancient sharks are compared to some well-know",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "Os tubarões são mais velhos que muita coisa.",
+    "gancho_tela": "Mais velhos que você pensa",
+    "assunto_visual": "a shark",
+    "gancho_imagem_prompt": "A shark swimming in deep blue ocean water, highly detailed",
+    "cenas": [
+      {
+        "fala": "A linhagem dos tubarões surgiu há cerca de quatrocentos e cinquenta milhões de anos.",
+        "tela": "450 milhões de anos",
+        "imagem_prompt": "An ancient shark swimming in a primordial ocean with glowing coral reefs"
+      },
+      {
+        "fala": "Isso significa que eles são mais antigos do que o surgimento das árvores na Terra.",
+        "tela": "Mais velhos que as árvores",
+        "imagem_prompt": "A prehistoric forest with giant ferns and ancient trees near a shoreline"
+      },
+      {
+        "fala": "Eles também são mais antigos do que a própria formação dos anéis de Saturno.",
+        "tela": "Antes dos anéis de Saturno",
+        "imagem_prompt": "The planet Saturn with bright rings shining in deep space"
+      }
+    ],
+    "fechamento_fala": "Já pensou que eles nadavam por aqui antes de existir árvore?",
+    "fechamento_tela": "Muito *antigos*",
+    "titulo": "Os tubarões são mais velhos que as árvores",
+    "descricao": "A linhagem dos tubarões surgiu há cerca de quatrocentos e cinquenta milhões de anos, antes das árvores e dos anéis de Saturno.",
+    "pergunta": "Qual outro animal antigo te surpreende? 👇",
+    "hashtags": [
+      "tubaroes",
+      "prehistoria",
+      "curiosidades",
+      "ciencia"
+    ],
+    "produto": "",
+    "serie": "Arquivo Bicho",
+    "descricao_final": "A linhagem dos tubarões surgiu há cerca de quatrocentos e cinquenta milhões de anos, antes das árvores e dos anéis de Saturno.\n\nFontes:\n• popularmechanics.com — https://www.popularmechanics.com/science/animals/a65775651/sharks-are-old\n• discoverwildlife.com — https://www.discoverwildlife.com/prehistoric-life/are-sharks-older-than-trees\n• syfy.com — https://www.syfy.com/syfy-wire/how-old-are-sharks-older-than-trees-the-north-star-more\n• lowell.edu — https://lowell.edu/sharks-vs-the-universe-just-how-old-are-sharks-compared-to-the-cosmos\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#tubaroes #prehistoria #curiosidades #ciencia"
+  },
+  "duracao_estimada": 26,
+  "alertas": [
+    "detalhe sem fonte: Cena 1: o detalhe 'corais brilhantes' (glowing coral reefs) na imagem não consta nas afirmações."
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-27T10:10:19.587Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 204,
+  "mensagens": [
+    204
+  ]
+}

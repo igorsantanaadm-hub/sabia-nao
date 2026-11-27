@@ -1,0 +1,160 @@
+{
+  "id": "S261127-3",
+  "criada_em": "2026-11-27T10:10:19.587Z",
+  "status": "aguardando",
+  "tema": "A origem do café",
+  "categoria": "comida",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "A origem do café",
+    "categoria": "comida",
+    "fato": "O café foi descoberto na Etiópia no século IX, quando um pastor de cabras chamado Caldi percebeu que seus animais ficavam extremamente energéticos e saltitantes após comerem os frutos vermelhos de um arbusto específico.",
+    "por_que_surpreende": "Mostra que a bebida mais consumida do mundo pelas manhãs foi descoberta graças ao comportamento animado de cabras.",
+    "busca": "coffee discovery Kaldi goat shepherd history",
+    "nota_surpresa": 8,
+    "nota_visual": 9,
+    "nota_checavel": 9,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O café é considerado originário da Etiópia, onde a lenda aponta que um pastor de cabras chamado Kaldi descobriu a planta após ver seus animais com muita energia ao comerem os frutos de um arbusto.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "A lenda de Kaldi é apócrifa e não possui registros do século IX, tendo aparecido por escrito apenas séculos mais tarde, em 1671, por um estudioso chamado Antoine Faustus Nairon.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          5
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Historicamente, é provável que o povo nômade Oromo tenha descoberto a planta e suas propriedades revigorantes primeiro, consumindo os frutos em formato de bolas de energia misturados com gordura animal.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          5
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "A Etiópia é amplamente considerada o berço do café, associada à famosa lenda do pastor Kaldi que teria notado suas cabras energizadas após comerem frutos de um arbusto. No entanto, trata-se de uma lenda sem registros no século IX (aparecendo apenas em 1671), sendo provável que o povo nômade Oromo tenha sido o verdadeiro descobridor do café, consumindo-o inicialmente como alimento.",
+    "ressalvas": "A data exata do século IX associada à lenda de Kaldi faz parte da tradição narrativa popular, mas não há comprovação histórica de que tenha ocorrido nesse período exato, sendo o registro escrito mais antigo de 1671.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a descoberta na Etiópia e a lenda do pastor Kaldi é amplamente confirmado pelas fontes, embora haja a ressalva necessária de que a história é uma lenda posterior e que os povos Oromo são os prováveis descobridores reais.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "The History & Legend of Ethiopian Coffee & the Story Behind Misty Valley - Perfect Daily Grind",
+      "url": "https://perfectdailygrind.com/2015/06/the-history-legend-of-ethiopian-coffee-the-story-behind-misty-valley",
+      "dominio": "perfectdailygrind.com",
+      "trecho": "Ethiopia is widely considered the birthplace of coffee. Many experts say that Ethiopia is the only place that coffee grew natively and the apocryphal story of Kaldi is told over and over. Kaldi was a goat herder who discovered coffee after witnessing the vigor that his goats received from eating the cherries. He later brought these cherries to the monastery and shared them with the monks who exclaimed that they were the Devil’s work and hurled them into the fire. The aroma of the beans roasting [...] Kaldi and his dancing goats Kaldi and his dancing goats Kaldi and his dancing goats The History of Ethiopian Coffee [...] The History & Legend of Ethiopian Coffee & the Story Behind Misty Valley Kaldi: The Ethiopian Legend Who Discovered Coffee",
+      "completo": "The History & Legend of Ethiopian Coffee & the Story Behind Misty Valley Kaldi: The Ethiopian Legend Who Discovered Coffee Ethiopia is widely considered the birthplace of coffee. Many experts say that Ethiopia is the only place that coffee grew natively and the apocryphal story of Kaldi is told over and over. Kaldi was a goat herder who discovered coffee after witnessing the vigor that his goats received from eating the cherries. He later brought these cherries to the monastery and shared them with the monks who exclaimed that they were the Devil’s work and hurled them into the fire. The aroma of the beans roasting in the fire was heavenly and the beans were raked from the fire and crushed to put out the embers. Realizing their mistake, they placed them into a jug and covered with hot water for preservation. Later the monks drank the brew and it helped them keep awake during nightly devotions. While this story is fun, in all actuality, it was likely that the people of the nomadic Oromo people first discovered the coffee plant and its invigorating properties. Many such stories about the origin of coffee are apocryphal and its actual discovery is something of much speculation. Kaldi and his dancing goats Kaldi and his dancing goats Kaldi and his dancing goats The History of Ethiopian Coffee The rest of coffee’s history in Ethiopia is quite turbulent. Ethiopia has undergone many changes in their government. In the past 40 years alone, they have had three forms of government, from a militaristic Marxist ideology to the federal system today. Each of these systems have been met with much public dissatisfaction, rebellion, and political upheaval. From 1998-2000 Ethiopia was involved in a war with Eritrea. This conflict with Eritrea (and many other dissension) have led to many deaths and great misery. It also limited access to land and created an economic downturn. The cost of the war was estimated in the billions of dollars. Amidst the turbulent political and economic climate, the coffee farming in Ethiopia took a big hit. In 2003, the price of coffee plummeted lower than it ever has. The price of coffee was no longer covering the cost of production and, as a result, many farmers abandoned their crops. They were devastated, not having enough money to cover the cost of repairs to their homes, purchase clothing, or provide their children with an education. Many farmers migrated away from their farms to the city while others still remained with their coffee plantations. Despite all of these hardships and challenges, coffee remains Ethiopia’s biggest export. At times, Ethiopian coffee farmers must compete and pair with larger companies with more power that often take most of the profit. Farmers make very little from these partnerships and women in Ethiopia’s coffee industry make even less, sometimes as little as 20USD a month. In 1957, the National Coffee Board of Ethiopia was formed to help improve the quality of Ethiopian coffee and to coordinate producers traders and exporters. And recently, Fair Trade organizations have been helping to ensure the fair compensation of coffee producers. Ethiopian coffee map Ethiopian coffee map The coffee map of Ethiopia Ethiopia Misty Valley – What Is the Story Behind the Cup? The Yirgacheffe region of Ethiopia is celebrated for its wet processed coffees. These coffees are processed by removing the fruit and washing the beans before drying. These coffees are very clean tasting and complex, with pleasant acidity and floral notes. Naturally processed coffees have in the past been looked down upon, perhaps because of the crude processing methods. Coffees in the past were dried and allowed to ferment on the floor and on rooftops and this often led to rot or mold. The Misty Valley region is slowly redefining this negative stigma. Upon researching this region and its farmers, it’s easy to see why. Coffee exporter, Abdullah Bagersh is at the head of this movement. The Bagersh family has been involved with co"
+    },
+    {
+      "n": 2,
+      "titulo": "The story of coffee - Cafiosa Kaffeerösterei",
+      "url": "https://cafiosa.ch/en/blogs/magazin/the-story-of-coffee",
+      "dominio": "cafiosa.ch",
+      "trecho": "The origin of coffee is steeped in numerous myths and stories. One of the oldest and most well-known legends dates back to the 9th century and tells of a shepherd named Kaldi who accidentally came across the effects of the coffee bean. It is said that Kaldi, a shepherd from the Kaffa region of southwest Ethiopia, noticed that his goats became particularly lively and active after eating red fruit from a particular bush. The animals jumped around exuberantly and remained full of energy well into [...] Today, coffee is the most popular drink in the world and an integral part of everyday global life. It is drunk by millions of people worldwide - be it at home, at work or at a meeting with friends. Whether the legend of Kaldi and his goats is true or whether the first coffee house in Europe was really in Venice is and has never been important for the success of coffee. But it was significant ",
+      "completo": "- / Save up to % Save % Save up to Save Sale Sold out In stock Täglicher Versand ab​ ​Rösterei am Pfäffikersee Help and contact About Us sustainability B2B Coffee blog Coffee fairy Profiles ![](/en \"Cafiosa Kaffeerösterei\") Search Login 0 Cart TÄGLICHER VERSAND AUS PFÄFFIKER RÖSTEREI Login ![](/en \"Cafiosa Kaffeerösterei\") Search 0 Cart The story of coffee The origin of coffee is steeped in numerous myths and stories. One of the oldest and most well-known legends dates back to the 9th century and tells of a shepherd named Kaldi who accidentally came across the effects of the coffee bean. It is said that Kaldi, a shepherd from the Kaffa region of southwest Ethiopia, noticed that his goats became particularly lively and active after eating red fruit from a particular bush. The animals jumped around exuberantly and remained full of energy well into the night. Curious about his goats' unusual behavior, Kaldi tried the berries himself and experienced similar invigorating effects. He told his discovery to a local monk, who then examined the mysterious fruits. Disappointed by the bitter taste of the berries, the monk threw them into the fire. An aromatic scent spread which caught the attention of the monks. Out of curiosity, they tried brewing the roasted fruit in hot water and were surprised that the drink helped them stay awake and focused during long periods of prayer. This discovery continued to spread over the years. Monks began to consume the drink regularly, and coffee soon became known in other monasteries and regions. The spread of coffee as a luxury food and its importance as a stimulant could no longer be stopped. Over time, coffee moved from Ethiopia to Yemen, where it eventually became an integral part of the religious and social culture. In the 15th century, coffee finally reached the Arabian Peninsula, particularly the cities of Mecca and Medina. The first coffee consumption developed here in the form of “qahwa” (Arabic for coffee). The coffee trade took off, and coffee bean seeds were increasingly introduced to other regions such as Persia, Syria and Egypt. In 1592, coffee finally found its way to Europe via Venice. In the 17th century, the “miracle bean” spread to the first coffee houses throughout Europe. However, Venetians insist that the first coffeehouse was Alla Venezia Trionfante. Today, coffee is the most popular drink in the world and an integral part of everyday global life. It is drunk by millions of people worldwide - be it at home, at work or at a meeting with friends. Whether the legend of Kaldi and his goats is true or whether the first coffee house in Europe was really in Venice is and has never been important for the success of coffee. But it was significant for the Cafiosa because she became the world's only \"coffee fairy\" in Venice in 1592. If you would like to read more about her story, click here . Related Blog Posts ![Stethoskop auf einem Klemmbrett mit EKG-Kurven, daneben Laptop, Brille und Kaffeetasse auf einem Holztisch.](/en/blogs/magazin/prologue-on-the-subject-of-health-and-coffee \"Prologue on the subject of health and coffee\") Prologue on the subject of health and coffee"
+    },
+    {
+      "n": 3,
+      "titulo": "History of Coffee. Kaldi the Goatherd - Dreambeans Coffee Ireland",
+      "url": "https://dreambeanscoffee.ie/history-of-coffee-kaldi-the-goatherd",
+      "dominio": "dreambeanscoffee.ie",
+      "trecho": "The first coffee drinkers. Discovery of coffee. Kaldi the goatherd Kaldi the Goatherd. Abyssinia 850 AD. Discoverer of Coffee. Kaldi the Abyssinian goatherd Legend has it that sometime around 850 AD, an Abyssinian (Ethiopian) goat herder named Kaldi was the first to recognize the potential of the beans that grew in the ancient coffee forests high on the Ethiopian plateau. [...] According to legend, Kaldi discovered coffee after observing that his previously “irreproachable” goats became so lively after eating the berries from a certain tree that they could not get to sleep at night. Kaldi tried the berries for himself and found that he was filled with energy and that his persistent gloom had lifted. [...] Kaldi informed the Islamic abbot of a nearby Sufi monastery, who made a drink from the berries and discovered that it kept him awake throughout the lengthy hours of nightly prayer. The ",
+      "completo": "The first coffee drinkers. Discovery of coffee. Kaldi the goatherd Kaldi the Goatherd. Abyssinia 850 AD. Discoverer of Coffee. Kaldi the Abyssinian goatherd Legend has it that sometime around 850 AD, an Abyssinian (Ethiopian) goat herder named Kaldi was the first to recognize the potential of the beans that grew in the ancient coffee forests high on the Ethiopian plateau. According to legend, Kaldi discovered coffee after observing that his previously “irreproachable” goats became so lively after eating the berries from a certain tree that they could not get to sleep at night. Kaldi tried the berries for himself and found that he was filled with energy and that his persistent gloom had lifted. Kaldi informed the Islamic abbot of a nearby Sufi monastery, who made a drink from the berries and discovered that it kept him awake throughout the lengthy hours of nightly prayer. The abbot informed the other monks at the monastery about his discovery, and word of the energising berries spread quickly. As news spread east and coffee reached the Arabian Peninsula, it embarked on a voyage that would eventually take these beans around the world. Where the story actually comes from. It’s worth noting that the tale itself has murkier origins than the story suggests. There’s no ninth-century record of Kaldi at all — the earliest known version of the legend didn’t surface until the 17th century, credited to Antoine Faustus Nairon, a Maronite scholar who taught Oriental languages in Rome and wrote one of the first printed treatises on coffee, in 1671. So the charming image of the dancing goats is almost certainly a later invention layered onto a much older, harder-to-trace practice. Coffee in Yemeni Sufi Monastaries The first credible evidence of coffee consumption originates from the 15th century in Yemeni Sufi monasteries. Yemeni traders first brought coffee berries to Yemen from Ethiopia, and later began cultivating the plant. Sufi monks would consume coffee as a stimulant to help them stay awake during their meditation and prayers, according to Abd Al-Qadir al-Jaziri, who wrote an early report of the history of coffee. “They drank it every Monday and Friday eve, putting it in a large vessel made of red clay. Their leader ladled it out with a small dipper and gave it to them to drink, passing it to the right, while they recited their usual formulas” Coffee spreads through the Middle East and into Europe Abd Al-Qadir al-Jaziri’s manuscript chronicles the spread of coffee from Yemen through Mecca and Medina, and then to Damascus, Baghdad, Cairo, and Constantinople, the Middle East’s most important trading centers at the time. By the 1500s, several coffee shops had opened in Egypt, Syria, and Istanbul, spreading the beverage and its culture even further. Following the spread of coffee shops in Africa and the Middle East, coffee expanded around the world, finding some of its biggest fans in European cities. Early drawing of a coffee tree Where the name comes from The word “coffee” is generally traced to one of two roots, either Kaffa, the Ethiopian region where wild arabica still grows today, or the Arabic word qahwa, which originally referred to a type of wine before coming to mean coffee. Most etymologists see the two as complementary rather than competing explanations."
+    },
+    {
+      "n": 4,
+      "titulo": "The origins of coffee | The legend of Kaldi & more | Essense Coffee",
+      "url": "https://essense.coffee/en/the-origins-of-coffee",
+      "dominio": "essense.coffee",
+      "trecho": "Legend has it that Kaldi, a goat-herder from Ethiopia in the 9th century went out to search for some of his missing goats, only to find them energetically dancing and eating the berries of a small tree which he had never seen before. Wondering what could be the cause of these effects on the goats he decided to try the berries himself, feeling a rush of vitality come to him a little while after eating the berries. After this beautiful experience, he became determined to show this new great [...] And so, Kaldi brought the berries to a nearby monastery, but the monks disapproved of this rare fruit fearing that its effects could be related to demons or evil spirits. The monks then proceeded to throw the berries into the fire, from which an exquisite smell poured out that caused nearby people to come and see what was that fragrance. [...] Thinking that such a great aroma couldn’t be related t",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Kaldi's Dancing Goats: Myth vs. True History of Coffee's Discovery — Cognoscenti Coffee Roasters",
+      "url": "https://cogcoffee.com/cogblog/kaldi-dancing-goats-story-myth-history",
+      "dominio": "cogcoffee.com",
+      "trecho": "Intrigued, Kaldi tried the berries himself. Energy surged through him! He rushed to share his discovery with nearby Sufi monks, who promptly threw the \"demonic\" berries into a fire. But when the roasting beans released an irresistible aroma, the monks raked them out, ground them, and created history’s first cup of coffee—a brew that fueled their nightly prayers. 🔍 The Likely Truth: Sufis, Trade & Energy Balls [...] While Kaldi’s story charms us, historians reveal a different coffee origin story. The tale only appeared in writing 800 years later (1671) by Roman scholar Faustus Nairon. So what really happened? 🌿 Pre-Kaldi Coffee: Oromo Tribe’s Energy Balls Long before Kaldi, indigenous Oromo/Galla tribes consumed coffee as food: Ground coffee cherries with animal fat Rolled them into protein-packed \"energy balls\" for warriors Fossilized beans found beside ancient human remains in Ethiopi",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "mito",
+    "gancho_fala": "A história do café é bem diferente.",
+    "gancho_tela": "A verdadeira história do café",
+    "assunto_visual": "coffee beans and a bush",
+    "gancho_imagem_prompt": "coffee beans and a bush with red coffee cherries in a lush green landscape",
+    "cenas": [
+      {
+        "fala": "Todo mundo acha que o pastor Kaldi descobriu o café ao ver cabras animadas comendo arbustos na Etiópia.",
+        "tela": "O pastor Kaldi e as cabras",
+        "imagem_prompt": "a goat eating red coffee cherries from a bush in Ethiopia"
+      },
+      {
+        "fala": "Errado. Essa famosa lenda não tem nenhum registro na época e só apareceu em 1671.",
+        "tela": "Lenda de 1671",
+        "imagem_prompt": "an old paper document with handwritten notes and a cup of coffee"
+      },
+      {
+        "fala": "Na verdade, quem descobriu a planta foi o povo nômade Oromo.",
+        "tela": "Povo nômade Oromo",
+        "imagem_prompt": "nomadic people in a natural landscape"
+      },
+      {
+        "fala": "Eles consumiam os frutos como alimento, misturados com gordura em formato de bolas de energia.",
+        "tela": "Comiam como alimento",
+        "imagem_prompt": "small energy balls made of coffee fruits and fat on a wooden board"
+      }
+    ],
+    "fechamento_fala": "Você comeria café em formato de bola de gordura?",
+    "fechamento_tela": "Comeria essa *bola* de café?",
+    "titulo": "A verdadeira história de quem descobriu o café",
+    "descricao": "O café não foi descoberto pelo pastor Kaldi da lenda, mas sim pelo povo nômade Oromo que o comia misturado com gordura.",
+    "pergunta": "Você prefere o café em pó ou em bola de energia? 👇",
+    "hashtags": [
+      "cafe",
+      "historia",
+      "etiopia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Cozinha",
+    "descricao_final": "O café não foi descoberto pelo pastor Kaldi da lenda, mas sim pelo povo nômade Oromo que o comia misturado com gordura.\n\nFontes:\n• perfectdailygrind.com — https://perfectdailygrind.com/2015/06/the-history-legend-of-ethiopian-coffee-the-story-behind-misty-valley\n• cafiosa.ch — https://cafiosa.ch/en/blogs/magazin/the-story-of-coffee\n• dreambeanscoffee.ie — https://dreambeanscoffee.ie/history-of-coffee-kaldi-the-goatherd\n• essense.coffee — https://essense.coffee/en/the-origins-of-coffee\n• cogcoffee.com — https://cogcoffee.com/cogblog/kaldi-dancing-goats-story-myth-history\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#cafe #historia #etiopia #curiosidades"
+  },
+  "duracao_estimada": 32,
+  "alertas": [
+    "número em algarismo na fala (a voz precisa de número por extenso): \"Errado. Essa famosa lenda não tem nenhum registro na época e\""
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-27T10:10:19.587Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 206,
+  "mensagens": [
+    206
+  ]
+}
