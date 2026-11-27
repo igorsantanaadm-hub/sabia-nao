@@ -80,4 +80,4 @@ Depois de enviar, guarde o e-mail de confirmação. O Google responde por e-mail
    Te guio no chat; vira os segredos `YT_CLIENT_ID`, `YT_CLIENT_SECRET` e `YT_REFRESH_TOKEN`.
 2. Eu escrevo o envio pela API no robô. Enquanto a auditoria não sai, os vídeos de teste ficam privados
    (é esperado), e isso serve de demonstração para o Google.
-3. Auditoria aprovada: o YouTube sai do pacote do Buffer e passa a publicar sozinho no horário do 🕗 Agendar.
+3. Auditoria aprovada: o YouTube sai do pacote do Buffer e passa a publicar sozinho no horário escolhido no Telegram.

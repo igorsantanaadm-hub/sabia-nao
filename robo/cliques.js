@@ -66,11 +66,17 @@ const SUBMENU = id => ({ inline_keyboard: [
   [{ text: '💬 Instrução livre', callback_data: 'li|' + id }, { text: '↩️ Voltar', callback_data: 'vo|' + id }],
 ] });
 const SEM_BOTOES = { inline_keyboard: [] };
-// vídeo aprovado: publicar no Instagram e no Facebook
-const PRONTA = id => ({ inline_keyboard: [
-  [{ text: '📤 Publicar agora', callback_data: 'pb|' + id }, { text: '🕗 Agendar', callback_data: 'ag|' + id }]] });
+// vídeo aprovado: publicar agora ou já escolher o horário (como no Jararaca), sem passar por "🕗 Agendar".
+// "12h"/"19h" = hoje (se a hora já passou, vira amanhã). Com agendamento feito, aparece "Cancelar".
+const PRONTA = (id, agendado) => ({ inline_keyboard: [
+  [{ text: '📤 Publicar agora', callback_data: 'pb|' + id }],
+  [{ text: '🕛 12h', callback_data: 'a1|' + id }, { text: '🕖 19h', callback_data: 'a2|' + id }],
+  [{ text: '🌅 amanhã 12h', callback_data: 'a4|' + id }, { text: '🌆 amanhã 19h', callback_data: 'a5|' + id }],
+  [{ text: '⌨️ Outro dia/horário', callback_data: 'ah|' + id }]]
+  .concat(agendado ? [[{ text: '✖️ Cancelar agendamento', callback_data: 'a0|' + id }]] : []) });
 // pacote do Buffer (YouTube e TikTok): confirmar que agendou
 const BUFFER = id => ({ inline_keyboard: [[{ text: '✅ Agendado no Buffer', callback_data: 'bf|' + id }]] });
+// menu antigo (só para mensagens de antes de 26/11 que ainda têm o botão "🕗 Agendar")
 // rotuloLivre: o próximo horário do canal ainda livre (ex.: "qui., 26/11, 19:00")
 const AGENDA = (id, rotuloLivre) => ({ inline_keyboard: [
   [{ text: '📅 ' + (rotuloLivre || 'próximo horário do canal'), callback_data: 'a3|' + id }],
@@ -92,7 +98,7 @@ function agendar(pauta, iso, agora) {
   (pauta.historico = pauta.historico || []).push({ ts: agora, acao: 'agendado para ' + iso });
   return { salvar: true, botoes: 'pronta', agenda: iso,
     mensagem: '🕗 ' + pauta.id + ' agendada para ' + ag.diaHoraBR(iso) + ' no Instagram e no Facebook. Publica sozinha nesse horário.\n' +
-      'Para mudar ou desistir: 🕗 Agendar de novo.' };
+      'Para mudar: toque em outro horário. Para desistir: ✖️ Cancelar agendamento.' };
 }
 // "✅ Agendado no Buffer": YouTube e TikTok ficam por conta do Buffer (o lote de sábado deixa este vídeo de fora)
 function acaoBuffer(pauta, agora) {
@@ -135,6 +141,8 @@ function acaoPublicar(pauta, acao, agora, ctx = {}) {
   }
   if (acao === 'a1') return agendar(pauta, ag.quandoHora(12, quando), agora);
   if (acao === 'a2') return agendar(pauta, ag.quandoHora(19, quando), agora);
+  if (acao === 'a4') return agendar(pauta, ag.amanhaHora(12, quando), agora);
+  if (acao === 'a5') return agendar(pauta, ag.amanhaHora(19, quando), agora);
   if (acao === 'a3') {
     const iso = ag.proximoLivre(ctx.cfg || {}, ctx.ocupados || [], quando);
     return iso ? agendar(pauta, iso, agora) : { aviso: 'não achei horário livre nos próximos 60 dias' };
@@ -145,7 +153,7 @@ function acaoPublicar(pauta, acao, agora, ctx = {}) {
 
 // ------------------------------------------------------------------ regras puras (testáveis sem internet)
 function lerCallback(data) {
-  const m = String(data || '').match(/^(ap|aj|gu|de|gc|en|li|vo|va|vr|vd|lt|pb|ag|pv|ah|a0|a1|a2|a3|bf)\|(S\d{6}-\d+)$/);
+  const m = String(data || '').match(/^(ap|aj|gu|de|gc|en|li|vo|va|vr|vd|lt|pb|ag|pv|ah|a0|a1|a2|a3|a4|a5|bf)\|(S\d{6}-\d+)$/);
   return m ? { acao: m[1], id: m[2] } : null;
 }
 const fechada = p => p.status === 'descartada' || p.status === 'publicado' || p.status === 'agendada' || p.status === 'no_lote' ||
@@ -160,7 +168,7 @@ function lerComando(texto) {
 // { salvar, botoes: 'principal'|'submenu'|'nenhum'|null, aviso (balãozinho), mensagem (mensagem nova), reescrever, registros }
 function aplicarAcao(pauta, acao, hora, agora = new Date().toISOString(), ctx = {}) {
   if (!pauta) return { aviso: 'pauta não encontrada no repositório' };
-  if (['pb', 'ag', 'pv', 'ah', 'a0', 'a1', 'a2', 'a3'].includes(acao)) return acaoPublicar(pauta, acao, agora, ctx);
+  if (['pb', 'ag', 'pv', 'ah', 'a0', 'a1', 'a2', 'a3', 'a4', 'a5'].includes(acao)) return acaoPublicar(pauta, acao, agora, ctx);
   if (acao === 'bf') return acaoBuffer(pauta, agora);
   if (fechada(pauta) && acao !== 'vo' && !(acao === 'lt' && pauta.status === 'no_lote')) return { aviso: 'já ' + pauta.status + ': clique sem efeito', botoes: 'nenhum' };
   const marca = a => (pauta.historico = pauta.historico || []).push({ ts: agora, acao: a });
@@ -336,7 +344,7 @@ async function publicarPauta(pauta, agendada) {
   if (agendada) await avisarAgenda(pauta.id, pauta.agendado || null);
   await c.telegram('⚠️ ' + pauta.id + ': a publicação não completou.\n' + erros.join('\n') + (links.length ? '\nJá no ar: ' + links.join(' · ') : '') +
     (agendada && !desiste ? '\n\n🔁 Tento de novo em 20 minutos (tentativa ' + falhas + ' de 3).' : '\n\nA pauta continua pronta: toque em 📤 para tentar de novo.'),
-  PRONTA(pauta.id));
+  PRONTA(pauta.id, pauta.agendado));
 }
 
 // Pacote do Buffer: texto + MP4 original (documento, sem recompressão) + botão "✅ Agendado no Buffer".
@@ -501,7 +509,7 @@ async function principal() {
         if ('agenda' in res && res.agenda === null && pauta && pauta.buffer_auto) await cancelarBufferAuto(pauta);
         const alvo = q.message && q.message.message_id;
         const livre = ag.proximoLivre(cfg, ocupados(todas, cb.id));
-        const teclado = tipo => tipo === 'principal' ? BOTOES(cb.id) : tipo === 'submenu' ? SUBMENU(cb.id) : tipo === 'pronta' ? PRONTA(cb.id)
+        const teclado = tipo => tipo === 'principal' ? BOTOES(cb.id) : tipo === 'submenu' ? SUBMENU(cb.id) : tipo === 'pronta' ? PRONTA(cb.id, pauta && pauta.agendado)
           : tipo === 'agenda' ? AGENDA(cb.id, livre && ag.diaHoraBR(livre) + ' (horário do canal)') : SEM_BOTOES;
         if (res.botoes) await botoesNaMensagem(alvo, teclado(res.botoes));
         if (res.mensagem) await c.telegram(res.mensagem + (cb.acao === 'ap' ? '\n' + resumoFila(todasPautas()) : ''),
@@ -540,7 +548,7 @@ async function principal() {
         const res = agendar(pauta, h.iso, new Date().toISOString());
         salvarPauta(pauta);
         await avisarAgenda(pauta.id, pauta.agendado);
-        await c.telegram(res.mensagem, PRONTA(pauta.id));
+        await c.telegram(res.mensagem, PRONTA(pauta.id, pauta.agendado));
         await pacoteBuffer(pauta, pauta.agendado);
       } else if (cmd && cmd.comando === 'tema') {
         if (!cmd.resto) { await c.telegram('Escreva o assunto depois do comando. Ex.: /tema por que o mar é salgado'); continue; }
