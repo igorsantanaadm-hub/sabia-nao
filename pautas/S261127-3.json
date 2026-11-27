@@ -1,7 +1,7 @@
 {
   "id": "S261127-3",
   "criada_em": "2026-11-27T10:10:19.587Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A origem do café",
   "categoria": "comida",
   "nota": 8.7,
@@ -159,6 +159,10 @@
     {
       "ts": "2026-11-27T11:20:58.247Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-27T11:45:39.280Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 206,
@@ -195,6 +199,7 @@
       "adicionada_em": "2026-11-22T16:08:06.208Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-27T11:45:39.280Z"
   }
 }
