@@ -155,4 +155,4 @@ function textoValidade(v) {
     'Ele foi tirado de um token curto: refaça a partir do passo "Estender token de acesso" (docs/meta.md) e confira que fique "Nunca".';
 }
 
-module.exports = { validadeToken, textoValidade, publicarInstagram, publicarFacebook, jaNoInstagram, legendaDaPauta, mesmaLegenda, contas };
+module.exports = { api, validadeToken, textoValidade, publicarInstagram, publicarFacebook, jaNoInstagram, legendaDaPauta, mesmaLegenda, contas };
