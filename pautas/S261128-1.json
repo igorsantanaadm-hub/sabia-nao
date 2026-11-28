@@ -1,7 +1,7 @@
 {
   "id": "S261128-1",
   "criada_em": "2026-11-28T09:54:57.044Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A primeira webcam da história",
   "categoria": "objetos do dia a dia",
   "nota": 9,
@@ -159,10 +159,16 @@
     {
       "ts": "2026-11-28T09:54:57.044Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-28T10:38:32.022Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 216,
   "mensagens": [
     216
-  ]
+  ],
+  "aprovada_em": "2026-11-28T10:38:32.022Z",
+  "producao_pedida": "2026-11-28T10:38:32.022Z"
 }
