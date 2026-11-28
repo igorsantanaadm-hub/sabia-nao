@@ -1,0 +1,149 @@
+{
+  "id": "S261128-4",
+  "criada_em": "2026-11-28T11:01:13.325Z",
+  "status": "aguardando",
+  "tema": "A conservação das batatas na história",
+  "categoria": "comida",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "A conservação das batatas na história",
+    "categoria": "comida",
+    "fato": "Antes de serem amplamente aceitas na Europa, as batatas foram rejeitadas por séculos porque botânicos na época achavam que elas pertenciam à família da beladona e transmitiam lepra.",
+    "por_que_surpreende": "Ilumina como o preconceito cultural e o medo quase impediram a expansão de um dos alimentos mais consumidos do mundo moderno.",
+    "busca": "history of potato rejection Europe poisonous nightshade",
+    "nota_surpresa": 9,
+    "nota_visual": 7,
+    "nota_checavel": 9,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Antes de serem amplamente aceitas na Europa, as batatas foram inicialmente rejeitadas e consideradas com grande suspeita como uma planta maligna.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3
+        ],
+        "independentes": 2,
+        "primaria": true
+      },
+      {
+        "texto": "As pessoas acreditavam que a batata era aparentada com a beladona (deadly nightshade) e ligada à lepra devido à sua pele manchada.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          1
+        ],
+        "independentes": 1,
+        "primaria": false
+      },
+      {
+        "texto": "A família botânica das solanáceas (Solanaceae), à qual a batata pertence, é rica em fitoquímicos venenosos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3
+        ],
+        "independentes": 2,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "Antes de serem amplamente aceitas na Europa, as batatas foram inicialmente rejeitadas, vistas com grande suspeita como alimento de camponeses, consideradas um mal e associadas à lepra devido à pele manchada, além de serem associadas à beladona.",
+    "ressalvas": "O fato menciona que foram rejeitadas por 'séculos' por botânicos; as fontes confirmam a rejeição generalizada e a associação com a beladona e lepra, mas não especificam que a rejeição partiu exclusivamente de botânicos.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a rejeição da batata na Europa e sua associação com a lepra e a beladona está plenamente sustentado pelas fontes.",
+    "ajustes": [
+      "rebaixei \"As pessoas acreditavam que a batata era aparentada…\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "How the potato went from banned to beloved | National Geographic",
+      "url": "https://www.nationalgeographic.com/history/article/potato-history-france-western-europe",
+      "dominio": "nationalgeographic.com",
+      "trecho": "By the 18th century, most French recipes were rooted in religion, so while orchard fruits and game birds were celebrated, anything dug from the “devil’s dirt”—like onions, carrots, and especially potatoes—was deemed fit only for peasants and swine. People believed the potato was akinto the deadly nightshade and linked to leprosy due to its spotted skin; it was deemed un-Christian, and its cultivation for human use was banned. [...] While Parmentier was staging tuber tactics in France, potato propaganda was planting roots across the globe. In Prussia, Frederick the Great saw political promise in the crop and ordered peasants to grow it. When they resisted, he threatened to cut off their ears and tongues, then used Parmentier-esque reverse psychology, declaring the potato a “dish fit for a king,” essentially transforming it from pig food to royal fare. [...] In 1772, the Paris Faculty of M",
+      "completo": "HISTORY & CULTURE How the potato went from banned to beloved Potatoes were once so despised they were linked to leprosy. What changed? It's a tale of propaganda, survival, and ordinary people’s resilience. The potato’s journey from despised and feared to dinner-table staple reveals how this simple root reshaped economies and cultures. ByLauren Paige Richeson Published June 13, 2025 This history of the potato, like the spud itself, has been baked into folklore, mashed into politics, and fried into a thousand origin myths. However, the tuber’s rise to global stardom wasn’t a simple matter of hunger meets harvest—it was a slow-cooked saga of stigma, spin, and sheer necessity. What started as sacred Indigenous knowledge of the potato was swiftly rebranded as salvation. Monarchs, scientists, and opportunistic propagandists all took turns serving the spud as miracle, menace, or national mascot. ( Meet the Lumper: Ireland’s New Old Potato) Still, the potato’s real ascent sprouted far from palace gates. While elites thought they were handing down deliverance, it was the people on the ground—farmers, foragers, and famine survivors—who really made the potato take root. This is the story of how this unlikely outsider made it to the center of the plate, and how optics, politics, and the people who had no choice but to eat it transformed the potato from a rejected root to a revolutionary staple. A ceremony performed after harvest to bring the spirit of the potato. In Incan civilization, the potato was considered sacred. Photograph by Jim Richardson, Nat Geo Image Collection How the potato was first cultivated Before it became comfort food, the potato was considered sacrosanct. High in the Andes, some 8,000 years ago, the Incas and their ancestors cultivated the crop not just as food, but as fortune. Nutrient-dense, cold-resistant, and capable of growing in thin, rocky soil, the potato thrived where little else could and sustained sprawling pre-Columbian civilizations for centuries. The Spanish conquistadors introduced the potato to Europe in the 1500s, smuggling it among the spoils of colonization alongside maize, cacao, and tobacco. But while the stolen gold and chocolate dazzled, the potato did not. It was fast-growing but unfamiliar, ugly, and covered in dirt like something best left unearthed. Though it had divine roots in South America, the strange tuber had to dig its way to respectability in the West. Potato propaganda By the 18th century, most French recipes were rooted in religion, so while orchard fruits and game birds were celebrated, anything dug from the “devil’s dirt”—like onions, carrots, and especially potatoes—was deemed fit only for peasants and swine. People believed the potato was akinto the deadly nightshade and linked to leprosy due to its spotted skin; it was deemed un-Christian, and its cultivation for human use was banned. France was facing a famine by the late 1700s and starving—literally and figuratively—for a solution. Due to dreadful weather and poor farming techniques, wheat fields lay fallow, bread was scarce, and bellies were empty. Portrait of Antoine Augustin Parmentier (1737-1813), French military pharmacist and agronomist. Photograph by Stefano Bianchetti/Bridgeman Images But Antoine-Augustin Parmentier, a French pharmacist who survived on potatoes as a prisoner in Prussia, rose to become a staunch spokesperson for the spud. To sway the scientific community, he penned pro-potato pamphlets, won scientific accolades for using potatoes to treat dysentery and replace flour, and hosted glamorous, starch-studded soirées for Parisians and international elites. He also gave the tuber the royal treatment by gifting potato blossoms for Marie Antoinette’s wigs and the king’s lapels to debut exotic potato couture at court. Still, convincing the aristocracy to enjoy and advertise the potato wasn’t enough. Parmentier had to win over the working class,who had long been taught to despise the spuds. Proving potatoes were"
+    },
+    {
+      "n": 2,
+      "titulo": "You Say Tomato, I Say Potato: - The Nightshade Family (Solanaceae)",
+      "url": "https://www.uvm.edu/~cparis/PBIO006/Solanaceae'15,%20to%20post.pdf",
+      "dominio": "uvm.edu",
+      "trecho": "perhaps as early as 1493 by Christopher Columbus • Mostly ornamental: considered unsafe to eat, and probably poisonous Tomato history Tomato culinary history In North America, too, tomatoes were considered poisonous, even though Thomas Jeﬀerson, having eaten them in France, declared them safe. Their edibility was convincingly demonstrated by Colonel Robert G. Johnson, who, at at noon on September 26, 1820, sat on the courthouse steps in Salem, New Jersey, and ate a baskeaul of tomatoes. He [...] explosively. All parts of the plant become infected; the plant dies. In the summer of 1846, the blight struck again, followed by a severe winter. Troops were dispatched to control food riots and maintain order. 1847 -­‐ decent summer but not enough seed potatoes to plant. Landowners deprived of income, started repossessing land. More than 500,000 Irish leN the country in the famine years, many bo",
+      "completo": "You Say Tomato, I Say Potato: The Nightshade Family (Solanaceae) You Say Tomato, I Say Potato: the Nightshade Family Chapter 14 • Solanaceae: The Nightshade Family • Economically Important Members of the Nightshade Family • Tomato: History, Uses • Potato: Morphology, NutriHonal Value, History, Uses Solanaceae Family Characters • Leaves alternate • Crushed foliage pungent-­‐ smelling • Flowers radially symmetrical, oNen star-­‐shaped • 4 or 5 fused petals • Fruit commonly a berry Family is rich in poisonous phytochemicals! The nightshade family is the seventh-­‐most economically important plant family potato eggplant Capsicum peppers tomato Nico+ana tabacum Tobacco Datura stramonium Jimson weed Not all of the important ones are edibles … Mandrake Mandragora oﬃcianarum Tomato (Solanum lycopersicum) Tomato (Solanum lycopersicum) Originated in Peru 8 species grow wild • The common name is from the Aztec tomatl • Introduced to Spain by Cortez in 1521, or perhaps as early as 1493 by Christopher Columbus • Mostly ornamental: considered unsafe to eat, and probably poisonous Tomato history Tomato culinary history In North America, too, tomatoes were considered poisonous, even though Thomas Jeﬀerson, having eaten them in France, declared them safe. Their edibility was convincingly demonstrated by Colonel Robert G. Johnson, who, at at noon on September 26, 1820, sat on the courthouse steps in Salem, New Jersey, and ate a baskeaul of tomatoes. He lived to tell the tale! Crop Species Million metric tons 1 Wheat 468 2 Maize 429 3 Rice 330 4 Barley 160 5 Soybean 88 6 Cane Sugar 67 7 Potato 60 8 Sorghum 54 9 Oats 43 10 Cassava 41 11 Sweet Potato 35 12 Beet Sugar 34 13 Rye 29 14 Millet 26 15 Rape (Canola) Seed 19 The World’s Top 15 Food Crops Potato (Solanum tuberosum) The potato is a tuber, a modiﬁed underground stem. The ‘eyes’ are axillary buds. Potato (Solanum tuberosum) • Origin -­‐ Peruvian Andes • CulHvated 7000 yrs • 5000 varieHes grown worldwide • Adapted to cool, moist condiHons Potatoes provided the food source for the Incan Empire The word ‘potato’ is a compound of the Taino ‘batata’ (sweet potato) and the Quechua ‘papa’ (potato). InteresHngly, sweet potatoes are not very closely related to white potatoes: the ﬂeshy, edible parts are modiﬁed roots (not stems) and they belong to the morning glory family! Ipomoea batata, the sweet potato Like the potato, it is naHve to the New World, probably Central American and Peru And, just to complicate the issue, neither potato nor sweet potato is closely related to yam, a tuber of the monocot family Dioscoriaceae. Yams are naHve to Africa and Asia. The word ‘yam’ comes from the Senegalese word ‘nyami,’ which means \"to eat.” Potato Nutri:on • 148 calories • 27 mg of vitamin C (45%) • 620 mg of potassium (18%) • 0.2 mg vitamin B6 (10%) • Trace amounts of the vitamins thiamin, riboﬂavin, folate, and niacin • Trace amounts of the minerals magnesium, zinc, phosphorus, and iron It is not a rich source of protein. A medium-­‐sized 150 g potato with the skin provides: History • Spain introduced the potato to Europe in 1536. • European mariners carried them to ports throughout the world. • Sir Francis Drake introduced the potato to England in 1580 • Basque ﬁsherman introduced them to western Ireland in the late 1500s. The potato was the most important new food crop throughout Europe food in the 1800s. Potato oﬀered 3 big advantages over other food crops: Van Gogh’s The Potato Eaters! 1) Low rate of spoilage 2) Bulk, which easily saHsﬁed hunger 3) They were cheap! By 1845, potatoes made up about 10% of European caloric intake. The Great Famine: What Went Wrong? • Irish populaHon was already living on the edge: many were tenant farmers • Their rights and access to power had previously been curtailed by the Penal Laws • A potato-­‐based diet had allowed the populaHon to exceed a sustainable level • Most of Ireland’s potatoes were one geneHc clone A diet of potatoes allowed the Irish populaHon to soar: 12 "
+    },
+    {
+      "n": 3,
+      "titulo": "The Solanaceae: foods and poisons.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17153152",
+      "dominio": "pubmed.ncbi.nlm.nih.gov",
+      "trecho": "The plant family Solanaceae contains important foodstuffs such as the potato, tomato and aubergine, together with powerful poisons including mandrake, henbane and deadly nightshade. In the first article in this short series on the family, the history and importance of the potato are described. It was first cultivated by the Inca people in the altiplano of the Andes in prehistoric times. Then it was translocated to Europe by the Spanish invaders. Originally reviled as'peasant food', it was [...] food', it was regarded with great suspicion as an evil plant and a potential cause of leprosy. Over several centuries it gradually became established throughout Britain, France and the continent, and in particular in Ireland, where its growth allowed the population to expand very rapidly between 1750 and 1850. In the late 1840s, nemesis arrived in the form of the potato blight and the Irish famine",
+      "completo": "The Solanaceae: foods and poisons. M R Lee The journal of the Royal College of Physicians of Edinburgh · 2006-06-01 · 36(2):162-9 · PMID: 17153152 Publication type: Historical Article, Journal Article Abstract The plant family Solanaceae contains important foodstuffs such as the potato, tomato and aubergine, together with powerful poisons including mandrake, henbane and deadly nightshade. In the first article in this short series on the family, the history and importance of the potato are described. It was first cultivated by the Inca people in the altiplano of the Andes in prehistoric times. Then it was translocated to Europe by the Spanish invaders. Originally reviled as'peasant food', it was regarded with great suspicion as an evil plant and a potential cause of leprosy. Over several centuries it gradually became established throughout Britain, France and the continent, and in particular in Ireland, where its growth allowed the population to expand very rapidly between 1750 and 1850. In the late 1840s, nemesis arrived in the form of the potato blight and the Irish famine. The 'tatties' went black, a great hunger ensued and thousands died. Later, the causative fungus was isolated and steps were taken to avoid further similar disasters. It is not generally appreciated that potatoes can be poisonous if they are turning green or sprouting (chitting). The tuber is then producing toxic quantities of the alkaloid alpha-solanine. The clinical syndrome of potato poisoning is described briefly. MeSH Terms - Europe - History, 16th Century - History, 19th Century - Humans - Ireland - Solanaceae / adverse effects - Solanum tuberosum / history, poisoning - Starvation / history, mortality"
+    },
+    {
+      "n": 4,
+      "titulo": "Deadly Nightshade - 2026 Company Profile - Tracxn",
+      "url": "https://tracxn.com/d/companies/deadly-nightshade/__Q9sj5jmEqn2ch7b9I3VucPXwTy9iLppKaXesyeSkaIw",
+      "dominio": "tracxn.com",
+      "trecho": "JavaScript is disabled in your browser. enable it to enjoy the full features of Tracxn. Tracxn.com Android Apple Chrome Web Store Firefox Extension Tracxn AI Suite AI-powered market intelligence across companies, investors, and sectors. Logo for Deadly Nightshade Deadly Nightshade - Company Profile lock lock lock lock Deadly Nightshade - About the company Company Details Facebook PDF Illustration Image Deadly Nightshade's funding and investors [...] Accel Partners Partech IN-Q-TEL - US Fujitsu Tenity Stanford [...] Deadly Nightshade has not raised any funding rounds yet. Deadly Nightshade's founders and board of directors Deadly Nightshade's employee count trend Employee count trend for Deadly Nightshade lock chrome extension cta illustration Deadly Nightshade's Investments and acquisitions Reports related to Deadly Nightshade An image depicting US FinTech Geo Funding Trends Report US Fi",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "mito",
+    "gancho_fala": "A batata já foi rejeitada na Europa.",
+    "gancho_tela": "Alimento rejeitado",
+    "assunto_visual": "a potato",
+    "gancho_imagem_prompt": "a single raw potato on a dark rustic wooden table, highly detailed",
+    "cenas": [
+      {
+        "fala": "Antigamente, as batatas foram vistas com grande suspeita como uma planta maligna.",
+        "tela": "Planta maligna",
+        "imagem_prompt": "a dark mysterious potato plant growing in soil with an eerie atmosphere"
+      },
+      {
+        "fala": "Elas foram associadas à beladona e até à lepra por causa da pele manchada.",
+        "tela": "Lepra e beladona",
+        "imagem_prompt": "a rough textured potato skin showing spotted patterns next to a deadly nightshade plant"
+      },
+      {
+        "fala": "Isso aconteceu porque a batata pertence à família botânica das solanáceas.",
+        "tela": "Solanáceas venenosas",
+        "imagem_prompt": "green potato leaves and toxic nightshade flowers grouped together"
+      },
+      {
+        "fala": "Essa família de plantas é muito rica em fitoquímicos venenosos.",
+        "tela": "Fitoquímicos venenosos",
+        "imagem_prompt": "a close up of a potato tuber cut open showing chemical structures glowing softly"
+      }
+    ],
+    "fechamento_fala": "Você teria coragem de comer batata naquela época?",
+    "fechamento_tela": "Comeria a *batata*?",
+    "titulo": "Quando a batata era considerada um mal na Europa",
+    "descricao": "As batatas foram rejeitadas na Europa e consideradas uma planta maligna associada à lepra e à beladona.",
+    "pergunta": "Você comeria batata se ela fosse rejeitada hoje? 👇",
+    "hashtags": [
+      "batata",
+      "historia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Cozinha",
+    "descricao_final": "As batatas foram rejeitadas na Europa e consideradas uma planta maligna associada à lepra e à beladona.\n\nFontes:\n• nationalgeographic.com — https://www.nationalgeographic.com/history/article/potato-history-france-western-europe\n• uvm.edu — https://www.uvm.edu/~cparis/PBIO006/Solanaceae'15,%20to%20post.pdf\n• pubmed.ncbi.nlm.nih.gov — https://pubmed.ncbi.nlm.nih.gov/17153152\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#batata #historia #curiosidades"
+  },
+  "duracao_estimada": 26,
+  "alertas": [
+    "detalhe sem fonte: associadas à beladona e até à lepra por causa da pele manchada"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-28T11:01:13.325Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 223,
+  "mensagens": [
+    223
+  ]
+}

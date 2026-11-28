@@ -1,0 +1,161 @@
+{
+  "id": "S261128-3",
+  "criada_em": "2026-11-28T11:01:13.325Z",
+  "status": "aguardando",
+  "tema": "A antiguidade do jogo de xadrez",
+  "categoria": "história",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "A antiguidade do jogo de xadrez",
+    "categoria": "história",
+    "fato": "O ancestral do xadrez, conhecido como Chaturanga, surgiu na Índia no século VI d.C. e simulava as quatro divisões do exército indiano: infantaria, cavalaria, elefantes e carruagens.",
+    "por_que_surpreende": "Conecta um jogo de tabuleiro moderno diretamente à estratégia militar da Índia antiga.",
+    "busca": "chaturanga history origin ancient India chess",
+    "nota_surpresa": 8,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O ancestral do xadrez, conhecido como Chaturanga, surgiu na Índia no século VI d.C.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "O jogo simulava as quatro divisões do exército indiano: infantaria, cavalaria, elefantes e carruagens.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 5,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O ancestral do xadrez, conhecido como Chaturanga, surgiu na Índia por volta do século VI d.C. e simulava as quatro divisões do exército indiano: infantaria, cavalaria, elefantes e carruagens.",
+    "ressalvas": "Algumas fontes mencionam que o surgimento também pode ter ocorrido no século VII d.C. ou durante o Império Gupta.",
+    "veredito": "PASSA",
+    "motivo": "Todas as afirmações principais do fato proposto encontram respaldo claro nas fontes fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "History and Rules of Chaturanga Chess | PDF",
+      "url": "https://www.scribd.com/document/664383199/Chaturanga",
+      "dominio": "scribd.com",
+      "trecho": "Chaturanga is an ancient Indian strategy board game that is considered the common ancestor of chess and similar games. It was first known in India around the 7th century CE and was adopted as chatrang in Persia, which was the form of chess brought to Europe in the late Middle Ages. The exact rules of chaturanga are unknown but it is thought to have had similar rules to its successor, shatranj. History and Rules of Chaturanga Chess",
+      "completo": "Chaturanga is an ancient Indian strategy board game that is considered the common ancestor of chess and similar games. It was first known in India around the 7th century CE and was adopted as chatrang in Persia, which was the form of chess brought to Europe in the late Middle Ages. The exact rules of chaturanga are unknown but it is thought to have had similar rules to its successor, shatranj. History and Rules of Chaturanga Chess"
+    },
+    {
+      "n": 2,
+      "titulo": "How a 7th-Century War Game Transformed Into a Symbol of Intelligence | TheCollector",
+      "url": "https://www.thecollector.com/history-of-chess-war-game-intelligence",
+      "dominio": "thecollector.com",
+      "trecho": "The origins of chaturanga remain something of a mystery. The earliest clear reference appears during the Gupta Empire in North India, where it is described in the Hindu text Bhavishya Purana. The name also features in the two great Hindu epics, the Mahabharata and Ramayana, where it is deployed as a noun meaning “four-membered army” (Mcdonnell, 1898). The game may have even older roots. A comparison of a modern chess board and Chaturanga board. [...] Ancient Chess Krishna and Radha playing chaturanga on an 8×8 uncheckered board The earliest known predecessor of modern chess is chaturanga, a strategic board game developed in India around the 6th or 7th century AD. The name chaturanga translates to “four divisions of the military,” referring to the infantry, cavalry, elephants, and chariots — which later evolved into the pawn, knight, bishop, and rook pieces of the modern game. [...] By th",
+      "completo": "Skip to content![TheCollectorTheCollector](/)![TheCollectorTheCollector](/) Write for us Hamburge IconHamburge Icon HomeHistoryAnswers How a 7th-Century War Game Transformed Into a Symbol of Intelligence Chess has evolved over centuries from an ancient Indian board game into a global competitive sport, reflecting cultural exchange over time and the rise of computing. Published: Jul 21, 2025 written by Scott Mclaughlan, PhD Sociology Published: Jul 21, 2025written by Scott Mclaughlan, PhD Sociology ![Add us on GoogleAdd Us](https://www.google.com/preferences/source?q=thecollector.com) The game of chess has a history spanning over a thousand years, evolving from the ancient Indian game of chaturanga into a modern global sport. Shaped by cultural exchange, conquest, and innovation, its rules and strategies have transformed dramatically. Today, modern chess emphasizes strategy, control, and planning. Following the rise of computer analysis, chess grandmasters now blend classical knowledge with cutting-edge technological insights. From its slow, methodical origins to a fast-paced, data-driven game, chess remains a reflection of both its ancient lineage and the rise of modern computer technology. Ancient Chess Krishna and Radha playing chaturanga on an 8×8 uncheckered board The earliest known predecessor of modern chess is chaturanga, a strategic board game developed in India around the 6th or 7th century AD. The name chaturanga translates to “four divisions of the military,” referring to the infantry, cavalry, elephants, and chariots — which later evolved into the pawn, knight, bishop, and rook pieces of the modern game. The origins of chaturanga remain something of a mystery. The earliest clear reference appears during the Gupta Empire in North India, where it is described in the Hindu text Bhavishya Purana. The name also features in the two great Hindu epics, the Mahabharata and Ramayana, where it is deployed as a noun meaning “four-membered army” (Mcdonnell, 1898). The game may have even older roots. A comparison of a modern chess board and Chaturanga board. Chaturanga bears several striking similarities to modern chess. It was played on an 8×8 uncheckered board, and many of its pieces had movements akin to those in chess today. The Raja (king) moved one square in any direction, like the modern king; the Ratha (chariot) moved like a rook; and the Ashva (horse) moved like a knight. However, much of the gameplay and broader rules remain unknown. Although the exact lineage of modern chess is unclear, chaturanga is widely considered a common ancestor of several chess-related games across Asia (Davidson, 1949). These include the Chinese game xiangqi, the Thai game makruk, and shatranj, which was played in Sassanid Persia and later introduced to Europe, laying the foundation for the chess we know today. Medieval Chess Tamerlane, depicted in an Indian painting approximately three centuries after his death, 1750-55. Source: The Rijkmuseum By the 7th century, then, chaturanga had evolved into shatranj in Sassanid Persia. According to 14th-century Persian manuscripts, an ambassador from India introduced the game to the Persian court, where it was further refined (McDonnell, 1898). In Central Asia, the 14th-century Turco-Mongol conqueror, Timur, is credited with creating “Tamerlane Chess,” a complex variant played on an expanded 10×11 board with unique squares and over 25 distinct pieces that reflected the militaristic culture of his time. Tamerlane Chess Board, 10×11. With the rise of the Arabian Islamic Caliphates, shatranj spread widely, reaching as far as the Byzantine Empire and Islamic Spain. From there, the game gradually spread through southern and eventually northern Europe. During the Middle Ages, chess was played widely in Europe, though the rules differed significantly from today’s game, and varied significantly by region. Illustration of King Otto IV of Brandenburg playing chess with an unidentified woman, 1305-40, Source: Wik"
+    },
+    {
+      "n": 3,
+      "titulo": "The Fascinating History of Chess: From Ancient India to Global Arena | CHESSBAZAAR",
+      "url": "https://chessbazaar.com/blogs/chess/the-fascinating-history-of-chess-from-ancient-india-to-the-global-arena",
+      "dominio": "chessbazaar.com",
+      "trecho": "The Origins of Chess in Ancient India Chess finds its roots in a game called ‘Chaturanga’ which emerged in northern India during the Gupta Empire around the 6th century AD. The word 'Chaturanga' means 'four divisions of the military': infantry, cavalry, elephants, and chariots — which later transformed into the pawn, knight, bishop, and rook in modern chess. [...] Chaturanga was played on an 8x8 board called 'Ashtapada' and was not merely a game, but a reflection of real-life warfare strategy. It was designed to enhance tactical thinking and strategic decision-making among warriors and kings. Unlike today’s standardized rules, the gameplay of Chaturanga varied slightly in different regions. How Chess Spread Across the World [...] From India, the game traveled westward to Persia, where it was known as ‘Shatranj’. Here, the rules evolved and the pieces began to take more familiar forms. Wh",
+      "completo": "Introduction Chess is not just a game — it's a legacy of intellect, strategy, and culture that spans across more than 1500 years. From the palaces of ancient India to the world championship arenas of today, chess has grown into a symbol of wisdom, patience, and battle of minds. But how did this iconic game begin? Who first conceptualized it? And what role did India play in shaping its journey? Let's explore the captivating origins and transformation of chess. The Origins of Chess in Ancient India Chess finds its roots in a game called ‘Chaturanga’ which emerged in northern India during the Gupta Empire around the 6th century AD. The word 'Chaturanga' means 'four divisions of the military': infantry, cavalry, elephants, and chariots — which later transformed into the pawn, knight, bishop, and rook in modern chess. Chaturanga was played on an 8x8 board called 'Ashtapada' and was not merely a game, but a reflection of real-life warfare strategy. It was designed to enhance tactical thinking and strategic decision-making among warriors and kings. Unlike today’s standardized rules, the gameplay of Chaturanga varied slightly in different regions. How Chess Spread Across the World From India, the game traveled westward to Persia, where it was known as ‘Shatranj’. Here, the rules evolved and the pieces began to take more familiar forms. When Persia was conquered by the Islamic Caliphate, chess was embraced by the Muslim world and further spread into North Africa and Europe through Moorish Spain. By the 15th century, chess underwent significant transformations in Europe — the queen became the most powerful piece, and the bishop gained more mobility. These changes marked the birth of modern chess, leading to the standardized rules we use today. India’s Timeless Connection to Chess Even after chess spread globally, India remained a vital part of its story. The country has produced several renowned grandmasters, most notably Viswanathan Anand, a five-time World Chess Champion who became a national hero and global icon. In modern times, India is considered a rising chess superpower, with thousands of young talents emerging every year. Cities like Chennai are known as the chess hubs of the country, and Indian players consistently perform on the global stage. The First Chess Sets: Simplicity and Symbolism The earliest physical chess pieces discovered were simple, functional, and symbolic. Made from wood, ivory, or stone, these pieces were not as decorative as today’s designs, but they carried deep meaning. In early Indian and Persian sets, each piece resembled the actual military unit it represented. One of the most famous ancient chess sets is the ‘Isle of Lewis Chessmen’ discovered in Scotland, dating back to the 12th century. These pieces were made of walrus ivory and whale teeth, showcasing the game’s migration and evolution in Europe. Chess in the 21st Century Today, chess is more than just a board game. It’s a professional sport, a digital entertainment, and a teaching tool used in schools around the world. Online platforms like Chess.com and Lichess have brought chess into the digital age, making it accessible to millions globally. With the rise of streamers, YouTubers, and global tournaments, chess has entered a new golden era. India continues to shine with emerging stars like R Praggnanandhaa, Nihal Sarin, and Gukesh D, who are already making waves internationally at a young age. Conclusion: More Than Just a Game From ancient Indian battlefields to global online tournaments, the journey of chess is nothing short of extraordinary. It is a game of war, peace, intelligence, and art — all played on 64 squares. India’s contribution to this timeless game is foundational, and as the game evolves, the legacy of its origin continues to thrive. Explore timeless handcrafted chess sets inspired by this rich history at Chessbazaar"
+    },
+    {
+      "n": 4,
+      "titulo": "India Travel Trivia | War Games | Overseas Adventure Travel",
+      "url": "https://www.oattravel.com/community/the-inside-scoop/travel-trivia/trivia-1-chess",
+      "dominio": "oattravel.com",
+      "trecho": "While its origins can’t be traced to any individual, most historians agree that chess evolved from a sixth-century Indian game called chaturanga. Although the rules and game pieces evolved through the centuries, chaturanga was a board game whose name means “four limbs,” a reference to the four divisions of India’s army—the infantry, cavalry, elephantry, and chariotry. The pieces in chaturanga moved in the same way as today’s pawns, knights, bishops, and rooks to trap or capture an opponent’s [...] While some elements of the game are less recognizable today, the game pieces in chaturanga moved similarly to those in modern chess. Visit the likely birthplace of chess during Heart of India. War Games Travel TriviaTravel Trivia Question: What modern board game can trace its origins to an ancient Indian military game called chaturanga? Answer: Chess [...] the game itself gained such prestige t",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "The Complete History of Chess: From Chaturanga to Modern Masters",
+      "url": "https://ancientgames.org/chess-from-chaturanga-to-grandmasters",
+      "dominio": "ancientgames.org",
+      "trecho": "The earliest ancestor of chess is widely believed to be Chaturanga, a Sanskrit word meaning “four divisions” - referring to the four branches of the ancient Indian army: infantry, cavalry, elephants, and chariots. These military divisions correspond directly to the chess pieces we know today as pawns, knights, bishops, and rooks, preserving across millennia a conceptual framework rooted in Indian military strategy. [...] Physical evidence for early Chaturanga remains tantalizingly scarce. A set of ivory pieces discovered at Afrasiab (ancient Samarkand) in Uzbekistan, dated to approximately 760 CE, represents some of the oldest surviving chess pieces. While these pieces were found outside India, their style reflects Indian artistic conventions, supporting the theory of Indian origin and subsequent eastward transmission along the Silk Road. [...] Few games in human history have achieved th",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "'the Queen's Gambit': the Surprising History of Modern-Day Chess - Business Insider",
+      "url": "https://www.businessinsider.com/surprising-dramatic-history-of-chess-chaturanga-the-queens-gambit-netflix-2020-12",
+      "dominio": "businessinsider.com",
+      "trecho": "From the development of the \"queen\" chess piece to the banning of the game by the Catholic Church, here is a brief and surprising history of chess. Though the precise origins of chess are debated, a widely accepted theory is that the chess game we play today originated in India around 1,400 years ago. The game was originally called \"chaturanga,\" a Sanskrit word meaning four arms, or four dimensions. [...] The four dimensions \"refer to the elephants, horses, chariots, and foot soldiers of the Indian army,\" linguistics professor Edwin Battistella wrote for the Oxford University Press in 2017. By 600 AD, the game of chaturanga evolved into the Persian game chatrang, which is considered \"the first true version of what we now call chess,\" David Shenk writes in his 2006 book \"The Immortal Game: A History of Chess.\" [...] Chatrang was a two-player game involving 32 pieces on a 64-square board, ",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "De onde veio a ideia do xadrez?",
+    "gancho_tela": "A origem secreta",
+    "assunto_visual": "an ancient chess game",
+    "gancho_imagem_prompt": "An ancient wooden chess board with carved pieces on a stone table",
+    "cenas": [
+      {
+        "fala": "O ancestral do xadrez se chama Chaturanga.",
+        "tela": "Chaturanga",
+        "imagem_prompt": "An ancient ornate board game Chaturanga on a wooden table in India"
+      },
+      {
+        "fala": "Ele surgiu na Índia por volta do século seis depois de Cristo.",
+        "tela": "Século VI na Índia",
+        "imagem_prompt": "An old Indian map and ancient artifacts representing the sixth century"
+      },
+      {
+        "fala": "O jogo simulava as quatro divisões do exército indiano.",
+        "tela": "Exército indiano",
+        "imagem_prompt": "Miniatures of an ancient Indian army with infantry and cavalry"
+      },
+      {
+        "fala": "Eram infantaria, cavalaria, elefantes e carruagens.",
+        "tela": "Quatro divisões",
+        "imagem_prompt": "Carved wooden figures of elephants and chariots on a board"
+      }
+    ],
+    "fechamento_fala": "Você teria paciência para comandar esse exército?",
+    "fechamento_tela": "Seu *movimento*",
+    "titulo": "A verdadeira origem do xadrez na Índia antiga",
+    "descricao": "O ancestral do xadrez chamado Chaturanga surgiu na Índia no século VI d.C. e simulava quatro divisões do exército indiano.",
+    "pergunta": "Você joga xadrez com frequência? 👇",
+    "hashtags": [
+      "xadrez",
+      "historia",
+      "india",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Passado",
+    "descricao_final": "O ancestral do xadrez chamado Chaturanga surgiu na Índia no século VI d.C. e simulava quatro divisões do exército indiano.\n\nFontes:\n• thecollector.com — https://www.thecollector.com/history-of-chess-war-game-intelligence\n• chessbazaar.com — https://chessbazaar.com/blogs/chess/the-fascinating-history-of-chess-from-ancient-india-to-the-global-arena\n• oattravel.com — https://www.oattravel.com/community/the-inside-scoop/travel-trivia/trivia-1-chess\n• ancientgames.org — https://ancientgames.org/chess-from-chaturanga-to-grandmasters\n• businessinsider.com — https://www.businessinsider.com/surprising-dramatic-history-of-chess-chaturanga-the-queens-gambit-netflix-2020-12\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#xadrez #historia #india #curiosidades"
+  },
+  "duracao_estimada": 21,
+  "alertas": [
+    "duração estimada de 21 s, fora da faixa de 25 a 45 s"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-28T11:01:13.325Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 222,
+  "mensagens": [
+    222
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "S261128-2",
+  "criada_em": "2026-11-28T11:01:13.325Z",
+  "status": "aguardando",
+  "tema": "A velocidade da luz na água",
+  "categoria": "ciência do cotidiano",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "A velocidade da luz na água",
+    "categoria": "ciência do cotidiano",
+    "fato": "A luz viaja mais devagar quando passa através da água, movendo-se a cerca de 75% da sua velocidade máxima no vácuo, o que gera o efeito visual de radiação de Cherenkov em reatores nucleares.",
+    "por_que_surpreende": "Invalida a crença comum de que a velocidade da luz é uma constante absoluta imutável em qualquer meio material.",
+    "busca": "speed of light in water Cherenkov radiation",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A luz viaja mais devagar quando passa através da água, movendo-se a cerca de 75% da sua velocidade máxima no vácuo.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 3,
+        "primaria": true
+      },
+      {
+        "texto": "Isso gera o efeito visual de radiação de Cherenkov em reatores nucleares quando partículas carregadas (como elétrons) viajam mais rápido do que a luz nesse meio.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 4,
+        "primaria": true
+      },
+      {
+        "texto": "O fenômeno é análogo a uma onda de choque, como um estrondo sônico produzido por um avião que viaja mais rápido que o som.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 3,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "A luz viaja mais devagar quando passa através da água, movendo-se a cerca de 75% da sua velocidade no vácuo, o que permite que partículas carregadas da reação nuclear viajem mais rápido que a luz na água, gerando o efeito visual de radiação de Cherenkov em reatores nucleares.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "Todas as afirmações centrais e detalhes de suporte estão explicitamente confirmados pelas fontes fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Cherenkov Effect - radioactivity.eu.com",
+      "url": "https://radioactivity.eu.com/articles/phenomenon/cherenkov_effect",
+      "dominio": "radioactivity.eu.com",
+      "trecho": "In the field of radioactivity, the particles concerned by the Cherenkov effect are electrons and positrons. Very light, they reach very high speeds. In water, the speed of light is 200,000 km / sec. An electron must have an energy greater than 175 keV to go faster than light in water. This condition is often fulfilled by beta electrons of radioactivity, but never with the heavy and too slow alpha particles. [...] A 500 keV (500,000 eV ) electron that would spend all its energy in emitting blue photons would produce 200,000 of them! The path of the beta electrons in water is of the order of a few millimeters. On this very short course, the emitted photons are therefore very numerous. Photons are also elementary waves. These blue waves combine along the trajectory to form spherical light waves. If the electron goes faster than light in water, these spherical waves combine in turn into a co",
+      "completo": "A general public knowledge base dedicated to radioactivity created and maintained by the french physics community icon THE PHENOMENON THE PHENOMENON The atomic world The atomic nucleus Radioactive nuclei Alpha Beta Gamma rays Radioactive decay law Radiations effects in matter Neutronic Radiations Main Radioactive Nuclei icon IN DAILY LIFE IN DAILY LIFE Mr Prudent Natural Radioactivity Cosmic Rays Exposure Solar Energy The Earth's Heat Artificial Radioactivity Accidental Releases Radiation in Flight Improving safety ... Applications of Radioactivity icon QUESTION OF DOSES QUESTION OF DOSES Radiation Effects Radioactive Doses Types of exposure Radioprotection Major Accident Case Dosimetry icon AT THE DOCTOR’S AT THE DOCTOR’S Nuclear Imaging Scintigraphic examinations Radiation Therapy Radioisotopes and Tracers Expositions in Medicine icon At the laboratory At the laboratory Gamma-ray Astronomy Detection tools Radioactive Dating Markers and tracers GANIL accelerator Earth Sciences icon At the museum At the museum Cultural heritage objects Object Analysis Atoms for museums Preservation techniques Great Pyramid Muography icon NUCLEAR ENERGY NUCLEAR ENERGY Nuclear Fission Nuclear Reactors Nuclear Fuel Reactors Control Reactor Safety Breeders and surgeneration Future Reactors Military Applications Nuclear Proliferation Nuclear Accidents Chernobyl accident Fukushima accident Nuclear Fusion icon RADIOACTIVE WASTE RADIOACTIVE WASTE The waste issue Waste strategies Waste Inventory Waste Classification Spent nuclear fuel Fuel reprocessing Waste Conditioning Waste management Geological disposal Waste Outlooks NewsDossiersGlossaryFrequently asked questionsForewordContact-usLegalsPrivacy policy A general public knowledge base dedicated to radioactivity created and maintained by the french physics community © 2026— Laradioactivite.com RADIOACTIVITY.EU.COM A general public knowledge base dedicated to radioactivity created and maintained by the french physics community RADIOACTIVITY.EU.COM A general public knowledge base dedicated to radioactivity created and maintained by the french physics community icon Cherenkov Effect Cherenkov Effect Homepage/THE PHENOMENON/Radiations effects in matter/Cherenkov Effect When an electron goes faster than light in air and water … The Cherenkov effect occurs when a particle carrying an electric charge travels through a transparent medium like water or air. If the particle travels faster than light in this medium, its passage causes a brief flash of light, a Cherenkov light. The effect is named after the Soviet physicist Pavel Alekseyevich Cherenkov (1904-1990) who discovered the phenomenon and obtained the Nobel Prize in Physics for his discovery in 1958. In the field of radioactivity, the particles concerned by the Cherenkov effect are electrons and positrons. Very light, they reach very high speeds. In water, the speed of light is 200,000 km / sec. An electron must have an energy greater than 175 keV to go faster than light in water. This condition is often fulfilled by beta electrons of radioactivity, but never with the heavy and too slow alpha particles. The Cherenkov wavefront On the left, are represented the waves emitted by an electron going slowler than light in water. The spherical light wave emitted in position (b) does not catch up with the one emitted previously in position (a). In the center, the electron goes faster than the light in the medium. The spherical waves catch up, generating a conical wave front which follows the corpuscle. On the right, the formula gives the angle of the Cherenkov wavefront with respect to the corpuscule direction as a function of its speed. © IN2P3 During their journey, the corpuscles ionize and rattle the many atoms and molecules they encounter. The restoration of the medium is accompanied by the emission of de-excitation photons, for instance in water of visible photons of blue light. The emission of these photons does not cost much in energy: 2.5 electronvolts (e"
+    },
+    {
+      "n": 2,
+      "titulo": "Cherenkov radiation | Theory, Derivation, & Facts | Britannica",
+      "url": "https://www.britannica.com/science/Cherenkov-radiation",
+      "dominio": "britannica.com",
+      "trecho": "Cherenkov radiation, when it is intense, appears as a weak bluish white glow in the pools of water shielding some nuclear reactors. The Cherenkov radiation in cases such as this is caused by electrons from the reactor traveling at speeds greater than the speed of light in water, which is 75 percent of the speed of light in a vacuum. The energetic charged particle traveling through the medium displaces electrons in some of the atoms along its path. The electromagnetic radiation that is emitted [...] that is emitted by the displaced atomic electrons combines to form a strong electromagnetic wave analogous to the bow wave caused by a power boat traveling faster than the speed of water waves or to the shock wave (sonic boom) produced by an airplane traveling faster than the speed of sound in air. The phenomenon was discovered by the Soviet physicist Pavel A. Cherenkov in 1934 and was explain",
+      "completo": "Preferred Source tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews. verified Cite Cherenkov radiation Cherenkov radiation , light produced by charged particles when they pass through an optically transparent medium at speeds greater than the speed of light in that medium. Devices sensitive to this particular form of radiation, called Cherenkov detectors, have been used extensively to detect the presence of charged subatomic particles moving at high velocities. Cherenkov radiation, when it is intense, appears as a weak bluish white glow in the pools of water shielding some nuclear reactors. The Cherenkov radiation in cases such as this is caused by electrons from the reactor traveling at speeds greater than the speed of light in water, which is 75 percent of the speed of light in a vacuum. The energetic charged particle traveling through the medium displaces electrons in some of the atoms along its path. The electromagnetic radiation that is emitted by the displaced atomic electrons combines to form a strong electromagnetic wave analogous to the bow wave caused by a power boat traveling faster than the speed of water waves or to the shock wave (sonic boom) produced by an airplane traveling faster than the speed of sound in air. The phenomenon was discovered by the Soviet physicist Pavel A. Cherenkov in 1934 and was explained by Ilya M. Frank and Igor Y. Tamm in 1937."
+    },
+    {
+      "n": 3,
+      "titulo": "Cherenkov Radiation, Explained | Department of Energy",
+      "url": "https://www.energy.gov/ne/articles/cherenkov-radiation-explained",
+      "dominio": "energy.gov",
+      "trecho": "Cherenkov radiation happens when electrically charged particles, such as protons or electrons, travel faster than light in a clear medium like water. When this happens, the water molecules and particles interact to give off light. How is it possible to travel faster than the speed of light? Light slows down to 75 percent of its normal speed when it travels through water. This allows the particles emitted from nuclear fuel to move faster than light in water. [...] Funding Opportunities Breadcrumb Cherenkov Radiation, Explained Cherenkov radiation happens when electrically charged particles, such as protons or electrons, travel faster than light in a clear medium like water. Office of Nuclear Energy If you’ve ever seen photos of a nuclear reactor, then you might notice a blue glow surrounding the core. This phenomenon is called Cherenkov radiation, which is essentially a shockwave of light",
+      "completo": "An official website of the United States government Here's how you know Dot gov Official websites use .gov A .gov website belongs to an official government organization in the United States. Https Secure .gov websites use HTTPS A lock ( Lock Locked padlock ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites. Home Chris Wright James Danly Deputy Secretary of Energy Headshot Hydrocarbons and Geothermal Energy Office Funding Opportunities Breadcrumb Cherenkov Radiation, Explained Cherenkov radiation happens when electrically charged particles, such as protons or electrons, travel faster than light in a clear medium like water. Office of Nuclear Energy If you’ve ever seen photos of a nuclear reactor, then you might notice a blue glow surrounding the core. This phenomenon is called Cherenkov radiation, which is essentially a shockwave of light! Cherenkov radiation was first discovered in 1934 by Russian physicist Pavel Cherenkov and later expanded upon by Ilya Frank and Igor Tamm. The three men won a Nobel Prize in 1958 for their work to demonstrate and explain how Cherenkov radiation actually works. How does Cherenkov Radiation Work? Cherenkov Radiation captured inside the Advanced Test Reactor at Idaho National Laboratory. Cherenkov radiation happens when electrically charged particles, such as protons or electrons, travel faster than light in a clear medium like water. When this happens, the water molecules and particles interact to give off light. How is it possible to travel faster than the speed of light? Light slows down to 75 percent of its normal speed when it travels through water. This allows the particles emitted from nuclear fuel to move faster than light in water. As these charged particles disrupt water molecules in their path, light particles, known as photons, are released — creating a visible “shockwave” of blue or violet light. This is similar to the sonic boom when objects move faster than the speed of sound. Perhaps you’ve witnessed this phenomenon when a plane zips by and the sound follows. Why is Cherenkov Radiation Blue? Comparison of wavelength, frequency and energy for the electromagnetic spectrum. Photons are a type of electromagnetic radiation that travel in waves. The wave forms are defined by the height and distance between them. The photons resulting from Cherenkov radiation have a high frequency and short wavelength. This appears to the human eye as blue or violet on the electromagnetic spectrum. The light intensity can be used for accounting of nuclear material at nuclear facilities, conducting physics experiments to determine the energy and trajectory of subatomic particles, and for helping to study and detect cosmic showers in outer space. Department of Energy Committed to Restoring America’s Energy Dominance. Follow Us"
+    },
+    {
+      "n": 4,
+      "titulo": "What Can Travel Faster Than the Speed of Light? - Business Insider",
+      "url": "http://www.businessinsider.com/what-can-travel-faster-than-the-speed-of-light-2016-1",
+      "dominio": "businessinsider.com",
+      "trecho": "Cherenkov radiation glows because the core of the Advanced Test Reactor is submerged in water to keep it cool. In water, light travels at 75 % the speed it would in the vacuum of outer space, but the electrons created by the reaction inside of the core travel through the water faster than the light does. Particles, like these electrons, that surpass the speed of light in water, or some other medium such as glass, create a shock wave similar to the shock wave from a sonic boom. [...] In fact, this light boom happens on a daily basis in facilities around the world — you can see it with your own eyes. It's called Cherenkov radiation, and it shows up as a blue glow inside of nuclear reactors, like in the Advanced Test Reactor at the Idaho National Laboratory in the image to the right. Cherenkov radiation is named for Soviet scientist Pavel Alekseyevich Cherenkov, who first measured it in 193",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "What Can Travel Faster Than the Speed of Light? - Business Insider",
+      "url": "https://www.businessinsider.com/what-can-travel-faster-than-the-speed-of-light-2016-1",
+      "dominio": "businessinsider.com",
+      "trecho": "Cherenkov radiation glows because the core of the Advanced Test Reactor is submerged in water to keep it cool. In water, light travels at 75 % the speed it would in the vacuum of outer space, but the electrons created by the reaction inside of the core travel through the water faster than the light does. Particles, like these electrons, that surpass the speed of light in water, or some other medium such as glass, create a shock wave similar to the shock wave from a sonic boom. [...] In fact, this light boom happens on a daily basis in facilities around the world — you can see it with your own eyes. It's called Cherenkov radiation, and it shows up as a blue glow inside of nuclear reactors, like in the Advanced Test Reactor at the Idaho National Laboratory in the image to the right. Cherenkov radiation is named for Soviet scientist Pavel Alekseyevich Cherenkov, who first measured it in 193",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "What Can Travel Faster Than the Speed of Light? - Business Insider",
+      "url": "https://www.businessinsider.com/what-can-travel-faster-than-the-speed-of-light-2015-2",
+      "dominio": "businessinsider.com",
+      "trecho": "Cherenkov radiation glows because the core of the Advanced Test Reactor is submerged in water to keep it cool. In water, light travels at 75 % the speed it would in the vacuum of outer space, but the electrons created by the reaction inside of the core travel through the water faster than the light does. Particles, like these electrons, that surpass the speed of light in water, or some other medium such as glass, create a shock wave similar to the shock wave from a sonic boom. [...] In fact, this light boom happens on a daily basis in facilities around the world — you can see it with your own eyes. It's called Cherenkov radiation, and it shows up as a blue glow inside of nuclear reactors, like in the Advanced Test Reactor at the Idaho National Laboratory in the image to the right. Cherenkov radiation is named for Soviet scientist Pavel Alekseyevich Cherenkov, who first measured it in 193",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "escala",
+    "gancho_fala": "A luz consegue ficar mais devagar?",
+    "gancho_tela": "Velocidade da luz",
+    "assunto_visual": "a nuclear reactor core",
+    "gancho_imagem_prompt": "A glowing blue nuclear reactor core underwater with bright Cherenkov radiation",
+    "cenas": [
+      {
+        "fala": "Na água, a luz se move a cerca de setenta e cinco por cento da velocidade no vácuo.",
+        "tela": "75% da velocidade",
+        "imagem_prompt": "A beam of light slowing down as it enters clear blue water in a glass tank"
+      },
+      {
+        "fala": "Isso faz com que partículas carregadas viajem mais rápido do que a luz nesse meio.",
+        "tela": "Partículas mais rápidas",
+        "imagem_prompt": "Fast moving charged particles shooting through water inside a nuclear reactor"
+      },
+      {
+        "fala": "O resultado é o brilho da radiação de Cherenkov nos reatores nucleares.",
+        "tela": "Radiação de Cherenkov",
+        "imagem_prompt": "Glowing blue water surrounding nuclear reactor fuel rods"
+      },
+      {
+        "fala": "O fenômeno é parecido com o estrondo sônico de um avião que passa da velocidade do som.",
+        "tela": "Estrondo sônico",
+        "imagem_prompt": "An airplane breaking the sound barrier creating a shockwave in the sky"
+      }
+    ],
+    "fechamento_fala": "Já imaginou ver esse brilho azul de perto?",
+    "fechamento_tela": "Brilho *azul* incrível",
+    "titulo": "Quando a luz fica mais lenta que partículas",
+    "descricao": "A luz viaja mais devagar na água e permite que partículas passem dela, criando o efeito visual azul da radiação de Cherenkov.",
+    "pergunta": "Você já viu imagens de reatores nucleares? 👇",
+    "hashtags": [
+      "ciencia",
+      "fisica",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Ciência",
+    "descricao_final": "A luz viaja mais devagar na água e permite que partículas passem dela, criando o efeito visual azul da radiação de Cherenkov.\n\nFontes:\n• radioactivity.eu.com — https://radioactivity.eu.com/articles/phenomenon/cherenkov_effect\n• britannica.com — https://www.britannica.com/science/Cherenkov-radiation\n• energy.gov — https://www.energy.gov/ne/articles/cherenkov-radiation-explained\n• businessinsider.com — http://www.businessinsider.com/what-can-travel-faster-than-the-speed-of-light-2016-1\n• businessinsider.com — https://www.businessinsider.com/what-can-travel-faster-than-the-speed-of-light-2016-1\n• businessinsider.com — https://www.businessinsider.com/what-can-travel-faster-than-the-speed-of-light-2015-2\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#ciencia #fisica #curiosidades"
+  },
+  "duracao_estimada": 32,
+  "alertas": [
+    "detalhe sem fonte: clear blue water in a glass tank"
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-28T11:01:13.325Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 221,
+  "mensagens": [
+    221
+  ]
+}
