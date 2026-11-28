@@ -1,7 +1,7 @@
 {
   "id": "S261128-4",
   "criada_em": "2026-11-28T11:01:13.325Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A conservação das batatas na história",
   "categoria": "comida",
   "nota": 8.3,
@@ -140,10 +140,16 @@
     {
       "ts": "2026-11-28T11:01:13.325Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-28T11:04:35.033Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 223,
   "mensagens": [
     223
-  ]
+  ],
+  "aprovada_em": "2026-11-28T11:04:35.033Z",
+  "producao_pedida": "2026-11-28T11:04:35.033Z"
 }
