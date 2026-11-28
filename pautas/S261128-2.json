@@ -1,7 +1,7 @@
 {
   "id": "S261128-2",
   "criada_em": "2026-11-28T11:01:13.325Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A velocidade da luz na água",
   "categoria": "ciência do cotidiano",
   "nota": 9.3,
@@ -173,6 +173,10 @@
     {
       "ts": "2026-11-28T11:07:33.743Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-28T11:23:40.564Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 221,
@@ -209,6 +213,7 @@
       "adicionada_em": "2026-11-22T16:08:06.208Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-28T11:23:40.564Z"
   }
 }
