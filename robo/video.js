@@ -54,7 +54,18 @@ function montar(segmentos, audios, pasta, destino, trilha) {
   const clipes = segmentos.map((s, i) => clipeDoSegmento(s, path.join(pasta, 'clipe' + String(i).padStart(3, '0') + '.mp4')));
   const semSom = path.join(pasta, 'sem-som.mp4');
   ff(['-f', 'concat', '-safe', '0', '-i', listaConcat(clipes, path.join(pasta, 'clipes.txt')), '-c', 'copy', semSom], 'juntar clipes');
+  return finalizar(semSom, audios, pasta, destino, trilha);
+}
 
+// montagem ANIMADA: os quadros já vêm prontos (robo/animacao.js); aqui só viram vídeo e ganham voz e trilha
+function montarDeQuadros(padrao, audios, pasta, destino, trilha) {
+  const semSom = path.join(pasta, 'sem-som.mp4');
+  ff(['-framerate', String(FPS), '-i', padrao, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', semSom], 'juntar quadros');
+  return finalizar(semSom, audios, pasta, destino, trilha);
+}
+
+// voz + trilha (abaixa quando a voz fala) + volume parelho + fades, por cima do vídeo sem som
+function finalizar(semSom, audios, pasta, destino, trilha) {
   const narracao = path.join(pasta, 'narracao.wav');
   ff(['-f', 'concat', '-safe', '0', '-i', listaConcat(audios, path.join(pasta, 'audios.txt')),
     '-c', 'copy', narracao], 'juntar narração');
@@ -100,4 +111,4 @@ function conferir(arquivo, cfg) {
   return { problemas, duracao: dur, tamanho_mb: Number(mb.toFixed(1)) };
 }
 
-module.exports = { montar, conferir, acharTrilha, sonda, FPS };
+module.exports = { montar, montarDeQuadros, conferir, acharTrilha, sonda, FPS };

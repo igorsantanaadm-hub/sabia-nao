@@ -1,0 +1,67 @@
+name: Prova da montagem animada
+
+# Refaz o vídeo de uma pauta no formato animado e manda no Telegram para comparar.
+# Não muda a pauta, não publica e não grava nada no repositório.
+on:
+  workflow_dispatch:
+    inputs:
+      pauta:
+        description: 'ID da pauta para refazer (ex.: S261125-3)'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Preparar o Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+
+      - name: Testar as regras (se falhar, a prova não roda)
+        run: npm test
+
+      - name: Preparar o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Guardar o modelo de voz entre as execuções
+        uses: actions/cache@v4
+        with:
+          path: .kokoro
+          key: kokoro-v1.0-fp32
+
+      - name: Instalar o FFmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Instalar a voz (Kokoro, reserva)
+        run: pip install --quiet kokoro-onnx soundfile
+
+      - name: Fazer a prova
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PAUTA: ${{ inputs.pauta }}
+        run: node robo/prova.js
+
+      - name: Guardar o vídeo da prova (para baixar em qualidade original)
+        if: success() && env.VIDEO_MP4 != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: prova-${{ inputs.pauta }}
+          path: ${{ env.VIDEO_MP4 }}
+          retention-days: 7
