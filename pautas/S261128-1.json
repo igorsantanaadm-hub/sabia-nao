@@ -1,7 +1,7 @@
 {
   "id": "S261128-1",
   "criada_em": "2026-11-28T09:54:57.044Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A primeira webcam da história",
   "categoria": "objetos do dia a dia",
   "nota": 9,
@@ -163,12 +163,46 @@
     {
       "ts": "2026-11-28T10:38:32.022Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-28T10:42:14.691Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 216,
   "mensagens": [
-    216
+    216,
+    219
   ],
   "aprovada_em": "2026-11-28T10:38:32.022Z",
-  "producao_pedida": "2026-11-28T10:38:32.022Z"
+  "producao_pedida": "2026-11-28T10:38:32.022Z",
+  "serie_numero": 2,
+  "video": {
+    "produzido_em": "2026-11-28T10:42:14.691Z",
+    "duracao": 34.133333,
+    "tamanho_mb": 8,
+    "file_id": "BAACAgEAAxkDAAPbawqwBeZuwBfIREHfxq8303Yeg7gAAjMKAAI-FlFECU5nDfylV2w9BA",
+    "telegram_msg": 219,
+    "prompts": [
+      "A vintage coffee maker sitting on a wooden lab table with early computer equipment in the background",
+      "An old computer monitor displaying a live grayscale video feed of a coffee maker next to it on a desk",
+      "Two researchers working in a retro computer laboratory from the nineties looking at a monitor with a coffee pot image",
+      "A thick computer cable plugged into an old desktop computer on a messy desk with papers and a coffee cup",
+      "An old computer screen showing a web browser interface with a live image of a coffee pot inside a pixelated window"
+    ],
+    "minutos_producao": 3,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-alegre.mp3",
+      "id": "propria-alegre",
+      "titulo": "Sabia Não? — alegre",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "ukulele com palmas (116 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
