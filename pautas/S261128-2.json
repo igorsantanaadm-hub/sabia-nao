@@ -1,7 +1,7 @@
 {
   "id": "S261128-2",
   "criada_em": "2026-11-28T11:01:13.325Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A velocidade da luz na água",
   "categoria": "ciência do cotidiano",
   "nota": 9.3,
@@ -169,12 +169,46 @@
     {
       "ts": "2026-11-28T11:04:33.892Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-28T11:07:33.743Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 221,
   "mensagens": [
-    221
+    221,
+    227
   ],
   "aprovada_em": "2026-11-28T11:04:33.892Z",
-  "producao_pedida": "2026-11-28T11:04:33.892Z"
+  "producao_pedida": "2026-11-28T11:04:33.892Z",
+  "serie_numero": 1,
+  "video": {
+    "produzido_em": "2026-11-28T11:07:33.743Z",
+    "duracao": 27.4,
+    "tamanho_mb": 6.2,
+    "file_id": "BAACAgEAAxkDAAPjawq19RGYhxiYtDZVGTLtvUrRSnUAAjwKAAI-FlFEaPTef7leI8U9BA",
+    "telegram_msg": 227,
+    "prompts": [
+      "A glowing blue nuclear reactor core underwater with bright Cherenkov radiation",
+      "A beam of light slowing down as it enters clear blue water in a glass tank",
+      "Fast moving charged particles shooting through water inside a nuclear reactor",
+      "Glowing blue water surrounding nuclear reactor fuel rods",
+      "An airplane breaking the sound barrier creating a shockwave in the sky"
+    ],
+    "minutos_producao": 2.3,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-descoberta.mp3",
+      "id": "propria-descoberta",
+      "titulo": "Sabia Não? — descoberta",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
