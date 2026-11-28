@@ -1,7 +1,7 @@
 {
   "id": "S261128-4",
   "criada_em": "2026-11-28T11:01:13.325Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A conservação das batatas na história",
   "categoria": "comida",
   "nota": 8.3,
@@ -144,12 +144,46 @@
     {
       "ts": "2026-11-28T11:04:35.033Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-28T11:10:18.875Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 223,
   "mensagens": [
-    223
+    223,
+    228
   ],
   "aprovada_em": "2026-11-28T11:04:35.033Z",
-  "producao_pedida": "2026-11-28T11:04:35.033Z"
+  "producao_pedida": "2026-11-28T11:04:35.033Z",
+  "serie_numero": 2,
+  "video": {
+    "produzido_em": "2026-11-28T11:10:18.875Z",
+    "duracao": 26.7,
+    "tamanho_mb": 5.8,
+    "file_id": "BAACAgEAAxkDAAPkawq2mtk4LP_0wwMEyRTiyDlgbxcAAj4KAAI-FlFEHJTJVgO0BaQ9BA",
+    "telegram_msg": 228,
+    "prompts": [
+      "a single raw potato on a dark rustic wooden table, highly detailed",
+      "a dark mysterious potato plant growing in soil with an eerie atmosphere",
+      "a rough textured potato skin showing spotted patterns next to a deadly nightshade plant",
+      "green potato leaves and toxic nightshade flowers grouped together",
+      "a close up of a potato tuber cut open showing chemical structures glowing softly"
+    ],
+    "minutos_producao": 1.9,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
