@@ -58,7 +58,7 @@ palavras_de_livro:
 duracao_min_seg: 25               # decisão de 25/11: entre 25 e 45 s, para caber o "por quê"
 duracao_max_seg: 45
 legenda_palavra: true             # legenda palavra por palavra (karaokê); false = em blocos, como antes de 26/11
-montagem: classica                # "animada" = formato novo (imagem em tela cheia, polvo animado, barra); teste antes com o workflow "Prova da montagem animada"
+montagem: animada                # "animada" = formato novo (imagem em tela cheia, polvo animado, barra); teste antes com o workflow "Prova da montagem animada"
 # Voz da narração: "gemini" (mais natural; 1 pedido por vídeo na cota grátis) ou "kokoro" (roda no servidor).
 # Se o Gemini falhar ou a cota acabar, o vídeo sai com o Kokoro mesmo (avisa no Telegram).
 voz_motor: gemini
