@@ -1,7 +1,7 @@
 {
   "id": "S261128-4",
   "criada_em": "2026-11-28T11:01:13.325Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A conservação das batatas na história",
   "categoria": "comida",
   "nota": 8.3,
@@ -148,6 +148,10 @@
     {
       "ts": "2026-11-28T11:10:18.875Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-28T11:20:40.229Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 223,
@@ -184,6 +188,7 @@
       "adicionada_em": "2026-11-22T16:08:06.208Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-28T11:20:40.229Z"
   }
 }
