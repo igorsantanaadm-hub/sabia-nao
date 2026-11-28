@@ -1,0 +1,168 @@
+{
+  "id": "S261128-1",
+  "criada_em": "2026-11-28T09:54:57.044Z",
+  "status": "aguardando",
+  "tema": "A primeira webcam da história",
+  "categoria": "objetos do dia a dia",
+  "nota": 9,
+  "ideia": {
+    "tema": "A primeira webcam da história",
+    "categoria": "objetos do dia a dia",
+    "fato": "A primeira webcam do mundo foi criada na Universidade de Cambridge em 1991 com um único propósito: monitorar uma cafeteira para que os pesquisadores soubessem se o café havia acabado antes de irem até a sala.",
+    "por_que_surpreende": "Mostra que uma tecnologia usada hoje no mundo todo nasceu de pura preguiça acadêmica por causa de café.",
+    "busca": "trojan room coffee pot first webcam history",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A primeira webcam do mundo foi criada na Universidade de Cambridge em 1991 para monitorar uma cafeteira e mostrar aos pesquisadores se havia café antes de irem até lá.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "O sistema inicial funcionava apenas na rede interna de computadores do laboratório, sendo conectado à internet posteriormente em 1993 quando os navegadores passaram a exibir imagens.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Os pesquisadores responsáveis pela criação do sistema para monitorar o café foram Quentin Stafford-Fraser e Paul Jardetzky.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          5
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "A primeira webcam do mundo foi criada na Universidade de Cambridge em 1991 com o propósito de monitorar uma cafeteira para que os pesquisadores soubessem se o café havia acabado antes de irem até a sala, funcionando inicialmente na rede interna e indo para a internet em 1993.",
+    "ressalvas": "O aparelho começou como uma câmera conectada à rede local (1991) e só se tornou propriamente uma webcam acessível pela internet em 1993.",
+    "veredito": "PASSA",
+    "motivo": "O fato central e os detalhes essenciais estão totalmente respaldados pelas fontes fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Curlie - Computers: Internet: History: The Trojan Room Coffee Machine",
+      "url": "https://www.curlie.org/Computers/Internet/History/The_Trojan_Room_Coffee_Machine",
+      "dominio": "curlie.org",
+      "trecho": "The coffee machine was set up in 1991 so that researchers at the Computer Laboratory, the University of Cambridge, England could know there was coffee in the machine before they traveled through the seven floor building to the one coffee machine in the department. It was originally broadcast across the network, and viewed with an application called xcoffee. Since 1993, when it became the world's first webcam, it has attracted around 2.4 million visitors worldwide. In March 2001 it was announced [...] it was announced the coffee machine camera would be no more, since the laboratory was moving to a new building. The camera was finally switched off at 0954 UTC on Wednesday 22nd August 2001. One of the coffee pots, which starred on the web from October 1997 until March 2001, was auctioned on eBay, and fetched £3,350. [...] Guardian Unlimited - Plug Pulled on Web's Historic Coffee Pot Report ",
+      "completo": "My Account Computers Internet History The Trojan Room Coffee Machine 8 The coffee machine was set up in 1991 so that researchers at the Computer Laboratory, the University of Cambridge, England could know there was coffee in the machine before they traveled through the seven floor building to the one coffee machine in the department. It was originally broadcast across the network, and viewed with an application called xcoffee. Since 1993, when it became the world's first webcam, it has attracted around 2.4 million visitors worldwide. In March 2001 it was announced the coffee machine camera would be no more, since the laboratory was moving to a new building. The camera was finally switched off at 0954 UTC on Wednesday 22nd August 2001. One of the coffee pots, which starred on the web from October 1997 until March 2001, was auctioned on eBay, and fetched £3,350. More information Related categories 1 ReferenceEducationColleges and Universiti­esEuropeUnited KingdomEnglandUniversity of CambridgeDepartment­s and ProgramsSchool of Technology­Computer Laboratory 2 Sites 8 Sorted by Review Date Sorted Alphabetically The Trojan Room Coffee Machine The official site. Includes the final image of the machine being switched off, a non-technical biography, and an audio copy of a 1994 radio report. Demise of Early Online Star (a Coffee Machine) Puts Web's Evolution in Perspective History of the coffee machine, covering the reasons for its invention, its impact on the web, and its demise. Guardian Unlimited - Plug Pulled on Web's Historic Coffee Pot Report on the announcement that the first webcam was going to be taken offline, and a brief history of it. Wikipedia: Trojan Room coffee pot Encyclopedia article with history and sitings in popular culture. The Register: Do you Want to Own the Trojan Room Coffee Pot? Article discussing the sale of the coffee pot on eBay. (August 01, 2001) ABCNEWS.com: Plug Pulled on Web's Historic Coffeepot Report by Leela Jacinto, looking at the coffeepot's practicality, invention, and rise to fame. (March 07, 2001) CNN.com - Web Coffee Pot Goes off the Boil Article on the origins, history, and demise of the coffee machine. (March 07, 2001) The Register: World's First Webcam Coffee Pot to be Scrapped Article discussing the reasoning behind the coffee pot camera, its history, and its end. (March 07, 2001) The Trojan Room Coffee Machine The official site. Includes the final image of the machine being switched off, a non-technical biography, and an audio copy of a 1994 radio report. Demise of Early Online Star (a Coffee Machine) Puts Web's Evolution in Perspective History of the coffee machine, covering the reasons for its invention, its impact on the web, and its demise. Guardian Unlimited - Plug Pulled on Web's Historic Coffee Pot Report on the announcement that the first webcam was going to be taken offline, and a brief history of it. Wikipedia: Trojan Room coffee pot Encyclopedia article with history and sitings in popular culture. The Register: Do you Want to Own the Trojan Room Coffee Pot? Article discussing the sale of the coffee pot on eBay. (August 01, 2001) The Register: World's First Webcam Coffee Pot to be Scrapped Article discussing the reasoning behind the coffee pot camera, its history, and its end. (March 07, 2001) CNN.com - Web Coffee Pot Goes off the Boil Article on the origins, history, and demise of the coffee machine. (March 07, 2001) ABCNEWS.com: Plug Pulled on Web's Historic Coffeepot Report by Leela Jacinto, looking at the coffeepot's practicality, invention, and rise to fame. (March 07, 2001) Category editor: rpfuller Last update: May 30, 2023 at 5:35:10 UTC Computers Games Health Home News Recreation Reference Regional Science Shopping Society Sports All Languages \" Computers ... The Trojan Room Coffee Machine \" search on: AOL by Yahoo - Bing - Brave - DuckDuckGo - Ecosia - Mojeek - Google - StartPage - Tiger - Wiby - Yahoo - Yandex"
+    },
+    {
+      "n": 2,
+      "titulo": "The First Webcam: The Story of the Trojan Room Coffee Pot",
+      "url": "https://aliant.tech/en/news/the-first-webcam-the-story-of-the-trojan-room-coffee-pot",
+      "dominio": "aliant.tech",
+      "trecho": "How it all began! In 1991, researchers Quentin Stafford-Fraser and Paul Jardetzky, faced with the problem of the often empty coffee maker, decided to install a video camera to monitor the coffee level. The coffee maker was located in the Trojan Room, and many of the researchers worked in other rooms or even on other floors. The frustration of making the drive only to find there was no coffee left inspired this ingenious solution. [...] In 1993, with the ability of web browsers to display images, the idea of ​​connecting the camera to the Internet took shape. Daniel Gordon and Martyn Johnson adapted the system to allow access via HTTP, which made images of the coffee maker available to users around the world. The image was updated three times a minute, showing the coffee pot either empty, full, or, at \"pulsating\" moments, half full. cofee cut 64298512 coffee.jpg-1 [...] The camera, a 128×",
+      "completo": "![ALN Logo RGB 1 white-2](//aliant.tech) ![ALN Logo RGB 1 white-2](//aliant.tech) En ![Aliant Logo 80x80mm copy](//aliant.tech) English Romnă En Choose your language. What are you looking for? The First Webcam: The Story of the Trojan Room Coffee Pot Picture of The Ant The Ant Discover the story of the first webcam, born from a simple solution to monitor a coffee pot at the University of Cambridge. The Trojan Room Coffee Pot became a symbol of the early internet, inspiring the evolution of live streaming and leaving a cultural legacy that continues to influence modern technology. The Story of the First Web Camera: The Coffee Maker in the Trojan Room In the early 1990s, before the age of search engines and social media, the University of Cambridge was becoming the epicenter of a small technological revolution. What started as a practical solution to monitor a simple coffee maker became the first example of live streaming technology, marking the birth of the modern webcam. The coffee maker in the Trojan Room, located in the University's Computer Laboratory, made history thanks to a video camera connected to the computer network and later to the Internet. How it all began! In 1991, researchers Quentin Stafford-Fraser and Paul Jardetzky, faced with the problem of the often empty coffee maker, decided to install a video camera to monitor the coffee level. The coffee maker was located in the Trojan Room, and many of the researchers worked in other rooms or even on other floors. The frustration of making the drive only to find there was no coffee left inspired this ingenious solution. The camera, a 128×128 grayscale pixel unit, was connected to an Acorn Archimedes computer via a video capture card. Quentin Stafford-Fraser created the client software, called XCoffee, which allowed images to be displayed via the X Window System protocol, and Paul Jardetzky developed the server software. Thus, the image of the coffee maker became accessible to all computers in the laboratory's internal network. 64298514 cam.png The researchers connected a small Philips camera to provide the images. How a cold coffee lit the fire of the Internet! Evolution: from the local network to the Internet! In 1993, with the ability of web browsers to display images, the idea of ​​connecting the camera to the Internet took shape. Daniel Gordon and Martyn Johnson adapted the system to allow access via HTTP, which made images of the coffee maker available to users around the world. The image was updated three times a minute, showing the coffee pot either empty, full, or, at \"pulsating\" moments, half full. cofee cut 64298512 coffee.jpg-1 The original webcam updated the image of a coffee maker about three times a minute. This camera, known as the world's first webcam, quickly attracted international attention, becoming a symbol of the early Internet. Millions of users around the world accessed the camera feed, and the coffee maker was included in popular culture. For example, American tourists visiting Cambridge would request to see the famous coffee shop. The coffee maker that retired, but remained a legend! Statement of a Symbol: The Last Days After 10 years of operation and notoriety, in August 2001, the University of Cambridge Computer Laboratory moved to a new location and the system had become difficult to maintain. Trojan Room Coffee Pot and the camera monitoring it were taken out of service on 22 August 2001 at 09:54 UTC. an event that was reported on the front page of publications such as The Times and The Washington Post. The last image captured by the camera was a hand reaching out to shut down the server. 64296822 finalk The coffee maker itself, a Krups model, was sold on eBay for £3,350 to German news website Der Spiegel. After restoration, it was used in the magazine's editorial office, and since 2016 it has been in the permanent custody of the Heinz Nixdorf MuseumsForum in Paderborn, Germany as a historical exhibit. From Hot Coffee to Pixels of Glory: Cu"
+    },
+    {
+      "n": 3,
+      "titulo": "The Trojan Room Coffee Pot",
+      "url": "https://quentinsf.com/coffeepot",
+      "dominio": "quentinsf.com",
+      "trecho": "The very first reference to it, though, was a decade earlier in Bob Metcalfe’s column in Communications Week in 1992; at this point it was a networked camera, but not yet a webcam, for the simple reason that web browsers could not yet display images. But that changed in 1993, and in December the New York Times published an article by John Markoff about the new Mosaic web browser, which included a reference to the coffee pot as an example of one of the things you could now view using this new [...] The first video footage of it was taken by a Japanese TV network – I think perhaps TV Asahi – and you can find a (very poor quality) copy of it here. The original webcam The original webcam In 1998, Larry Masinter wrote RFC2324. An RFC is a ‘request for comments’, and these documents define some of the most fundamental protocols used on the Internet. RFC2324 describes HTCPCP, the ‘Hyper Text Co",
+      "completo": "Quentin Stafford-Fraser About Quentin Companies Writing Talks & Interviews Research Personal Software Blog The Trojan Room Coffee Pot Photos Quotations Personal The Trojan Room Coffee Pot Photos Quotations The Trojan Room Coffee Pot I have often been credited in the media with inventing the webcam. This is not really justified - at least, I certainly didn’t do it single-handed! But I was part of the team that did. You can find out about the history of The Trojan Room Coffee Pot - the first web-enabled camera - from my page of ‘Coffee Pot Resources’ on the Computer Lab’s site. Here’s my quick 3-minute introduction to the story: View on YouTube website (Video also available here) And for a more complete history, you can watch this splendid video by Peter Leigh (of the Nostalgia Nerd YouTube channel): View on YouTube website XCoffee, the original desktop view Early articles about the pot featured in many major newspapers around the world (see the list at the bottom of the page), but the peak of its publicity came when we decided it had run its course, and it was time to switch it off. It made the front pages of both the London Times and the Washington Post in one month! The articles are no longer easy to find online, but there are links to scans of both of them below. It was also in The Guardian, in Wired, and, auf Deutsch , in Der Spiegel. The very first reference to it, though, was a decade earlier in Bob Metcalfe’s column in Communications Week in 1992; at this point it was a networked camera, but not yet a webcam, for the simple reason that web browsers could not yet display images. But that changed in 1993, and in December the New York Times published an article by John Markoff about the new Mosaic web browser, which included a reference to the coffee pot as an example of one of the things you could now view using this new technology. The first video footage of it was taken by a Japanese TV network – I think perhaps TV Asahi – and you can find a (very poor quality) copy of it here. The original webcam The original webcam In 1998, Larry Masinter wrote RFC2324. An RFC is a ‘request for comments’, and these documents define some of the most fundamental protocols used on the Internet. RFC2324 describes HTCPCP, the ‘Hyper Text Coffee Pot Control Protocol’. It was published on April 1st… Another early TV appearance was when I was interviewed by Leo Laporte for his show on the American ZDTV network in 1999. This clip has webcam appearances by both me and the coffee machine, on the same screen, on the far side of the world! View on YouTube website There’s more information about this clip in one of my recent blog posts. Later examples of press coverage include a cartoon in The Joy of Tech and, more recently, some discussion on BBC Breakfast TV and Radio 5 Live. The pot was even mentioned on the world’s longest-running soap opera: BBC Radio 4’s The Archers . Here’s the clip. In Nov 2012, Paul, Martyn and I got together for an edition of the BBC World Service’s ‘Witness’ programme. There’s lots more stuff about the coffee pot here, including a video interview recorded as part of the ‘Cambridge Invents’ series here. More recently, we discussed the story on a nicely-edited episode on the Computerphile channel: View on YouTube website A fun little video was also made for the 2017 Lovie Awards, and I gave a short talk there too. In 2017 we did a recording for the Centre for Computing History, which was finally released in Aug 2021 as part of their Web @30 celebrations: View on YouTube website When the camera was finally switched off in 2001, the longest-serving pot was auctioned on eBay and purchased by Der Spiegel magazine, for some years it resided in their office in Hamburg, before moving to the Heinz Nixdorf museum in Paderborn, where it is on permanent display, with, of course, a webcam pointing at it: A recently-captured image of the pot in the Heinz Nixdorf museum A recently-captured image of the pot in the Heinz Nixdorf museum Back"
+    },
+    {
+      "n": 4,
+      "titulo": "History of Information",
+      "url": "https://www.historyofinformation.com/detail.php?id=1507",
+      "dominio": "historyofinformation.com",
+      "trecho": "Small original image of the the coffee pot, seemingly empty. In 1991 the first webcam, called the CoffeeCam, pointed at the Trojan room coffee pot in the computer science department of Cambridge University. The purpose of the CoffeeCam was to show computer scientists who were not working close to the coffee pot when there might be fresh coffee in the pot so that they could make the journey to the pot without being disappointed. [...] Athena's Owl Jeremy Norman’s HistoryofInformation.com Exploring the History of Information and Media through Timelines Home Maps Recent Additions About Essays The First Webcam Points at the Trojan Room Coffee Pot 1991 to 8/22/2001 Permalink Detail map of Cambridge, England, United Kingdom Overview map of Cambridge, England, United Kingdom A: Cambridge, England, United Kingdom Small original image of the the coffee pot, seemingly empty. Image Source: www.cl.c",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "How the world's first webcam made a coffee pot famous - BBC News",
+      "url": "https://www.bbc.com/news/technology-20439301",
+      "dominio": "bbc.com",
+      "trecho": "\"They would often turn up to get some coffee from the pot, only to find it had all been drunk,\" Dr Stafford-Fraser remembers. Streaming coffee To solve the problem, he and another research scientist, Dr Paul Jardetzky, rigged up a camera to monitor the Trojan room coffee pot. The camera would grab images three times a minute, and they wrote software that would allow researchers in the department to run the images from the camera on their internal computer network. [...] \"In 10 years it had gone from being a wacky new idea, to a novelty that a reasonable number of people knew about, to a widely viewed icon of the early web, to an historic artefact, and then to something that people were mourning over when it was no longer there,\" concludes Dr Stafford-Fraser. \"Only on the internet can that sort of thing happen in just a few years.\" The Trojan room coffee pot was sold at auction - predicta",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Trojan Room Coffee Machine",
+      "url": "https://www.cl.cam.ac.uk/coffee/coffee.html",
+      "dominio": "cl.cam.ac.uk",
+      "trecho": "A video capture board in an Acorn Archimedes grabs one frame every second and the WWW server requests a frame from it using MSRPC2 (indirectly). Each frame is JPEG encoded by the Archimedes. The online coffee pot actually predates our World Wide Web server by some time. If you want to know how it all came about, take a look at its (non-technical) biography. The University of Cambridge Computer Laboratory home page is here. Note:",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "historinha",
+    "gancho_fala": "A primeira webcam nasceu por pura preguiça.",
+    "gancho_tela": "Criada em mil novecentos e noventa e um",
+    "assunto_visual": "a coffee maker",
+    "gancho_imagem_prompt": "A vintage coffee maker sitting on a wooden lab table with early computer equipment in the background",
+    "cenas": [
+      {
+        "fala": "Em mil novecentos e noventa e um, na Universidade de Cambridge, pesquisadores criaram um jeito de monitorar uma cafeteira.",
+        "tela": "Universidade de Cambridge",
+        "imagem_prompt": "An old computer monitor displaying a live grayscale video feed of a coffee maker next to it on a desk"
+      },
+      {
+        "fala": "Quentin Stafford-Fraser e Paul Jardetzky queriam saber se o café tinha acabado antes de andarem até a sala.",
+        "tela": "Para ver o café",
+        "imagem_prompt": "Two researchers working in a retro computer laboratory from the nineties looking at a monitor with a coffee pot image"
+      },
+      {
+        "fala": "O sistema funcionava só na rede interna do laboratório.",
+        "tela": "Rede interna",
+        "imagem_prompt": "A thick computer cable plugged into an old desktop computer on a messy desk with papers and a coffee cup"
+      },
+      {
+        "fala": "Só em mil novecentos e noventa e três que a câmera foi conectada à internet.",
+        "tela": "Conectada em mil novecentos e noventa e três",
+        "imagem_prompt": "An old computer screen showing a web browser interface with a live image of a coffee pot inside a pixelated window"
+      }
+    ],
+    "fechamento_fala": "E tudo isso por causa de uma xícara.",
+    "fechamento_tela": "Tudo pelo *café*",
+    "titulo": "A primeira webcam do mundo foi criada para ver café",
+    "descricao": "A primeira webcam do mundo foi criada na Universidade de Cambridge em mil novecentos e noventa e um para monitorar uma cafeteira.",
+    "pergunta": "Você deixaria uma câmera ligada só para vigiar seu café? 👇",
+    "hashtags": [
+      "webcam",
+      "cafe",
+      "tecnologia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Origem",
+    "descricao_final": "A primeira webcam do mundo foi criada na Universidade de Cambridge em mil novecentos e noventa e um para monitorar uma cafeteira.\n\nFontes:\n• curlie.org — https://www.curlie.org/Computers/Internet/History/The_Trojan_Room_Coffee_Machine\n• aliant.tech — https://aliant.tech/en/news/the-first-webcam-the-story-of-the-trojan-room-coffee-pot\n• quentinsf.com — https://quentinsf.com/coffeepot\n• historyofinformation.com — https://www.historyofinformation.com/detail.php?id=1507\n• bbc.com — https://www.bbc.com/news/technology-20439301\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#webcam #cafe #tecnologia #curiosidades"
+  },
+  "duracao_estimada": 32,
+  "alertas": [
+    "detalhe sem fonte: E tudo isso por causa de uma xícara."
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-28T09:54:57.044Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 216,
+  "mensagens": [
+    216
+  ]
+}
