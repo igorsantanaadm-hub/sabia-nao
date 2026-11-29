@@ -1,7 +1,7 @@
 {
   "id": "S261129-1",
   "criada_em": "2026-11-29T09:55:05.220Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A temperatura das estrelas",
   "categoria": "espaço",
   "nota": 9,
@@ -137,12 +137,46 @@
     {
       "ts": "2026-11-29T10:23:52.965Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-29T10:26:39.940Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 238,
   "mensagens": [
-    238
+    238,
+    245
   ],
   "aprovada_em": "2026-11-29T10:23:52.965Z",
-  "producao_pedida": "2026-11-29T10:23:52.965Z"
+  "producao_pedida": "2026-11-29T10:23:52.965Z",
+  "serie_numero": 2,
+  "video": {
+    "produzido_em": "2026-11-29T10:26:39.940Z",
+    "duracao": 31.133333,
+    "tamanho_mb": 6.3,
+    "file_id": "BAACAgEAAxkDAAP1awv93-fAoC621PajiGf9_MM9H30AAs0JAAL_6mBE4jAwSDfCFd89BA",
+    "telegram_msg": 245,
+    "prompts": [
+      "A glowing blue star and a glowing red star side by side in deep space",
+      "A close up of a bright star in space showing vibrant colors on its surface",
+      "A glowing red star in the dark space with a cool surface texture",
+      "A very bright glowing blue star in space with intense light",
+      "A massive blazing blue star radiating intense heat waves in space"
+    ],
+    "minutos_producao": 2,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-saltitante.mp3",
+      "id": "propria-saltitante",
+      "titulo": "Sabia Não? — saltitante",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
