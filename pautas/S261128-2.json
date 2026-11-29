@@ -189,6 +189,10 @@
     {
       "ts": "2026-11-28T11:24:02.778Z",
       "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-11-29T15:00:54.407Z",
+      "acao": "publicado no facebook"
     }
   ],
   "telegram_msg": 221,
@@ -228,7 +232,7 @@
     "versao": 1,
     "aprovado_em": "2026-11-28T11:23:40.564Z"
   },
-  "agendado": "2026-11-29T15:00:00.000Z",
+  "agendado": "2026-11-29T15:20:54.408Z",
   "buffer_auto": {
     "tiktok": {
       "id": "6b0ab9d2669c22f85dea2f84",
@@ -242,5 +246,13 @@
       "conta": "Canal Sabia Não",
       "criado_em": "2026-11-28T11:24:02.778Z"
     }
-  }
+  },
+  "redes": {
+    "facebook": {
+      "id": "1811282603513019",
+      "permalink": "https://www.facebook.com/reel/1811282603513019/",
+      "quando": "2026-11-29T15:00:54.407Z"
+    }
+  },
+  "falhas_publicacao": 1
 }
