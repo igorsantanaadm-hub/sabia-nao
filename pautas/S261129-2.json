@@ -1,7 +1,7 @@
 {
   "id": "S261129-2",
   "criada_em": "2026-11-29T09:55:05.220Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A maior fronteira do Brasil",
   "categoria": "Brasil",
   "nota": 8.3,
@@ -154,12 +154,46 @@
     {
       "ts": "2026-11-29T10:23:54.218Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-29T10:30:03.530Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 239,
   "mensagens": [
-    239
+    239,
+    246
   ],
   "aprovada_em": "2026-11-29T10:23:54.218Z",
-  "producao_pedida": "2026-11-29T10:23:54.218Z"
+  "producao_pedida": "2026-11-29T10:23:54.218Z",
+  "serie_numero": 1,
+  "video": {
+    "produzido_em": "2026-11-29T10:30:03.530Z",
+    "duracao": 25.933333,
+    "tamanho_mb": 6,
+    "file_id": "BAACAgEAAxkDAAP2awv-q_r4CVoAAfY-rYEmKbnSGlz7AALPCQAC_-pgRPoNXqwgmk0XPQQ",
+    "telegram_msg": 246,
+    "prompts": [
+      "a detailed map of South America highlighting the international border line on the map",
+      "a map focusing on South America showing Brazil and Bolivia next to each other",
+      "a close up of the border line between Brazil and Bolivia on a physical map",
+      "a large geographic border region between Brazil and Bolivia with a distance sign",
+      "a detailed geographical measurement marker at a South American border"
+    ],
+    "minutos_producao": 2.5,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-curioso.mp3",
+      "id": "propria-curioso",
+      "titulo": "Sabia Não? — curioso",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "pizzicato na ponta dos pés + marimba (104 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.203Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
