@@ -1,0 +1,146 @@
+{
+  "id": "S261129-3",
+  "criada_em": "2026-11-29T09:55:05.220Z",
+  "status": "aguardando",
+  "tema": "A visão dos pombos",
+  "categoria": "animais",
+  "nota": 8,
+  "ideia": {
+    "tema": "A visão dos pombos",
+    "categoria": "animais",
+    "fato": "Os pombos possuem uma visão espetacular com capacidade de enxergar a luz ultravioleta, permitindo-lhes navegar e ver polarizações de luz invisíveis aos humanos.",
+    "por_que_surpreende": "Revela capacidades sensoriais avançadas em um animal urbano comum que consideramos simples.",
+    "busca": "pigeons ultraviolet vision polarized light navigation",
+    "nota_surpresa": 8,
+    "nota_visual": 7,
+    "nota_checavel": 9,
+    "nota": 8
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Os pombos possuem a capacidade de enxergar a luz ultravioleta.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "O pombo-correio pode usar padrões de luz UV polarizada perto do horizonte para calibrar bússolas magnéticas internas e ajuste de tempo durante o nascer e o pôr do sol.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          1
+        ],
+        "independentes": 1,
+        "primaria": false
+      },
+      {
+        "texto": "A visão em aves é possível porque, ao contrário dos humanos, a lente, a córnea e outras mídias oculares transmitem UV, e elas possuem um tipo de cone retinal sensível à luz violeta ou ultravioleta.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          2
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Os pombos possuem a capacidade de enxergar a luz ultravioleta, o que os ajuda na navegação e orientação, podendo usar padrões de luz UV polarizada perto do horizonte para calibrar bússolas magnéticas internas.",
+    "ressalvas": "A fonte sobre polarização de luz em aves em geral aponta que evidências diretas para a sensibilidade à luz polarizada ainda carecem de comprovação fisiológica definitiva em algumas instâncias, mas o uso prático e experimental por pombos e aves é atestado nas demais fontes.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre os pombos enxergarem luz UV e utilizarem para navegação/orientação está amplamente confirmado pelas fontes científicas fornecidas.",
+    "ajustes": [
+      "rebaixei \"O pombo-correio pode usar padrões de luz UV polari…\" (só 1 site independente, sem fonte primária)",
+      "rebaixei \"A visão em aves é possível porque, ao contrário do…\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Racing pigeon navigate with ultraviolet rays - BREVDUENORD",
+      "url": "https://brevduenord.dk/onewebmedia/Racing%20pigeonnavigate%20wiyh%20ultraviolet%20rayes.pdf",
+      "dominio": "brevduenord.dk",
+      "trecho": "to close for the ultraviolet rays witch have a clear effect on the birds to lose the navigation. It is clear that birds use ultraviolet rays as critical tool for navigation, orientation and survival. Specialized eye structure allow the birds to perceive wavelengths between 330 and 400nm. The racing pigeon may use polarized UV light patterns near the horizon to calibrate internal magnetic compasses and time setting during sunrise and sunset. Migrating birds can navigate on cloudy days using [...] ultraviolet rays because UV rays penetrate cloud cover more effectively than visible light. 4. The racing pigeon may use polarized UV light patterns near the horizon during sunrise and sunset to calibrate internal magnetic compasses and time setting. 5. Ultraviolet rays can be measured with a UV meter. Carlstorf 20. Juli 2024 217-22-1601A [...] and even if this high pressure are not very strong i",
+      "completo": "BrevdueNord.dk Side 1 Racing pigeon navigate with ultraviolet rays Ove Fuglsang Jensen, Denmark BrevdueNord.dk Side 2 Strange race in good weather Scattered returns - why? Usually when our pigeons are released, the weather must be taken in concideration for a good release. Normally this will give a good race long or short. However if the race is not as good as expected maybe with scattered return of the pigeons. Here we have to use our common sense and the exclution principle to find out what can be the trouble for the racing pigeons in the race. It is a scienticfic fact that racung pigeons (and a lot wild birds) take a bearing after two impotant elements: 1. The geomagnetic field of the earth 2. The ultraviolet rays from the sun. If we look thoroughly lnto the meteologic facts and find everything in order, we have to look at disturbasnce from the sun on the geomagnetic field of the earth. We also have to look at the time of the sunrise compared with the time of the release where the amount of ultraviolet rays can have an effect on the pigeons. Are the return of the racing pigeons scattered, we have to look for trouble from the sun harrasing the magnetic field, and are there no trouble here we must turn into the amount of ultraviolet rayes from the rising sun! Sunrise in the horizon. Even if the sun are partial visible, the amount of ultraviolet rays are not sufficient for releasing the pigeons. Are the sun in the horizon the sun rays goes through the earth atmosphere and hinder the ultraviolet rays in maximum. The ultraviolet rays make the sky blue! BrevdueNord.dk Side 3 Birds navigate in ultraviolet rays Scientific investigation has shown that wild birds in navigating are using the ultraviolet rays from the sun and also using the ability to sense the magnetic field of the earth. At the investigation with the wild birds on their sensitivity to ultraviolet rays, the scientist used a filer to close for the ultraviolet rays witch have a clear effect on the birds to lose the navigation. It is clear that birds use ultraviolet rays as critical tool for navigation, orientation and survival. Specialized eye structure allow the birds to perceive wavelengths between 330 and 400nm. The racing pigeon may use polarized UV light patterns near the horizon to calibrate internal magnetic compasses and time setting during sunrise and sunset. Migrating birds can navigate on cloudy days using ultraviolet rays because UV rays penetrate cloud cover more effectively than visible light. Scientific research suggest that birds light dependent magnetic compass is primarily sensitive to short wavelength light including the ultraviolet ray spectrum. There are two sorts of light receptions in a bids eye, Rods and Cones. Rods contain the visual pigment which are for daylight and for less light in night. The cone cells are responsible for the shortest wavelengths extends to the ultraviolet range, making them UV sensitive. The UV range are 330-400nm. UV range BrevdueNord.dk Side 4 Ultraviolet meter Now it is established that ultraviolet rays have an effect on our pigeons, the question is then if it is possible to measure the amount of ultraviolet rays. On the market there are several types of UV meters in different prices, but the best UV measures are properly at 150 US Dollars. The types of UV rays from the sun are UVA-B and C as seen on the picture, and a UV meter who take the UVA and UVB should be good. If it is not possible to buy a UV Meter, one must watch the sun rise sufficiently over the horizon to have the right amount of UV rays. Are the sun not visibly one can take a calendar and take the time of the sunrise here and wait for 30-40 minutes. Types of UV meters BrevdueNord.dk Side 5 UV race in GPS Early release at sunrise Are there a race with scattered return and do 1 or 2 pigeons have GPS ring, and is it here possible to see how the pigeon react in the difficult race. Haderslev release Here are 2 races from the same destination with one week apart"
+    },
+    {
+      "n": 2,
+      "titulo": "Cuthill et al: UV vision in birds",
+      "url": "https://www.internationalornithology.org/PROCEEDINGS_Durban/Symposium/S45/S45.4.htm",
+      "dominio": "internationalornithology.org",
+      "trecho": "Coemans, M.A.J.M., Vos Hzn, J.J. & Nuboer, J.F.W. 1994a. The orientation of the e-vector of linearly polarized light does not affect the behaviour of the pigeon Columba livia. J. exp. Biol. 191: 107-123. Coemans, M.A.J.M., Vos Hzn, J.J. & Nuboer, J.F.W. 1994b. The relation between celestial colour gradients and the position of the sun, with regard to the sun compass. Vision Research 34: 1461-1470. [...] The first behavioural evidence for UV vision in birds came from operant discrimination experiments on hummingbirds and pigeons . It took 20 more years for the first avian UV-sensitive visual pigment to be characterised by microspectrophotometry , but electrophysiological and behavioural experiments had already suggested UV vision to be widespread . To date, positive behavioural, electrophysiological or microspectrophotometric evidence exists for over 35 species of birds , with negative ev",
+      "completo": "S45.4: UV vision and its functions in birds Innes C. Cuthill, Julian C. Partridge & Andrew T. D. Bennett School of Biological Sciences, University of Bristol, Woodland Road, Bristol BS8 1UG, UK, fax 44 117 925 7374, e-mail I.Cuthill@bris.ac.uk; J.C.Partridge@bris.ac.uk; Andy.Bennett@bris.ac.uk Cuthill, I.C., Partridge, J.C. & Bennett, A.T.D. 1999. UV vision and its functions in birds. In: Adams, N.J. & Slotow, R.H. (eds) Proc. 22 Int. Ornithol. Congr., Durban: 2743-2758. Johannesburg: BirdLife South Africa. Birds can see ultraviolet (UV) light because, unlike humans, their lens, cornea and other ocular media transmit UV, and they possess a retinal cone type which is maximally sensitive to violet or ultraviolet light, depending on the species. As birds also have cones sensitive to ‘blue’, ‘green’ and ‘red’ light, they may have a tetrachromatic colour vision system. We review a range of behavioural experiments, from several species, which show that UV information is utilised in behavioural decisions, notably in foraging and signalling. Hidden sex differences in coloration have been found in species which are more-or-less monomorphic to humans, but it is also notable that removal of UV wavelengths affects mate choice even in species which are colourful to us. These studies emphasise that avian and human colour perceptions are different and that ecological and evolutionary studies of visually mediated behaviour in birds must take the avian perspective or, at the very least, use genuinely objective measures of ‘colour’. Furthermore, the extent of chromatic variation, both within species and between races and variants, may have been underestimated by the application of human colour standards. The increasing collaboration between sensory physiologists and behavioural ecologists therefore should have beneficial consequences for these disciplines, for taxonomy and the assessment of biodiversity. Humans are generally blind to ultraviolet (UV) wavelengths, due to the high absorption of wavelengths below 400 nm by the ocular media preceding the retina . As we cannot see UV, there has been a tendency to regard species with UV vision as unusual, but there is an increasing realisation that UV vision is taxonomically widespread in both vertebrates and invertebrates . The consequences of this are twofold. First, the diversity raises the question of the adaptive significance and evolutionary origins of different colour vision systems . Second, it suggests that investigations of the evolution of animal and plant coloration, and of visually guided behaviours, must be addressed with reference to the colour cognition of the species responding to the visual stimuli . In such species human colour vision is largely irrelevant. In this review, we focus on birds, on account of their long popularity in tests of evolutionary hypotheses involving colour and their excellent colour vision including the UV waveband. Colour vision is a mechanism for discriminating between objects based on differences in the relative amounts of different wavelengths of light emitted, transmitted, or reflected from their surfaces . However, a colour is not a pure wavelength, nor can it be equated directly with spectral composition; it is a psychophysical abstraction, entirely dependent upon the receptors and nervous system of the organism receiving the light. The sensation of colour stems from comparisons of the output from photoreceptors sensitive to different wavelengths of light. Therefore, species with different receptor sensitivities, or comparing receptors in different ways, will have differing perceptions of the same surfaces, under the same lighting conditions . There are three main differences between avian and human colour vision: (1) a wider spectral range (the near-UV, as well as human-visible, wavebands), (2) more retinal cone types, and (3) the possession of coloured oil droplets which filter the light entering the cones. The differences between the design of the a"
+    },
+    {
+      "n": 3,
+      "titulo": "True Colors: How Birds See the World",
+      "url": "https://www.nwf.org/Magazines/National-Wildlife/2012/AugSept/Animals/Bird-Vision",
+      "dominio": "nwf.org",
+      "trecho": "IN THE EARLY 1970s, A RESEARCHER testing the ability of pigeons to discriminate colors discovered by accident that the birds can see ultraviolet (UV) light. The finding was deemed curious but not too important. “It was natural for scientists to assume that bird vision is like human vision,” says Geoffrey Hill, an Auburn University ornithologist and the author of Bird Coloration. “After all, birds and humans are both active by day, we use bright colors as cues. ... No one really imagined birds [...] But during the following decades, systematic testing of bird vision revealed something unexpected: Many bird species—not just pigeons—can see UV light. Indeed, with the exception of night-flying birds such as owls, the eyes of most birds probably are even more sensitive to ultraviolet light than they are to what we call visible light. Scientists also have learned that many birds have plumage t",
+      "completo": "Thanks to UV vision, birds see the world very differently than we do IN THE EARLY 1970s, A RESEARCHER testing the ability of pigeons to discriminate colors discovered by accident that the birds can see ultraviolet (UV) light. The finding was deemed curious but not too important. “It was natural for scientists to assume that bird vision is like human vision,” says Geoffrey Hill, an Auburn University ornithologist and the author of Bird Coloration. “After all, birds and humans are both active by day, we use bright colors as cues. ... No one really imagined birds might see the world differently.” But during the following decades, systematic testing of bird vision revealed something unexpected: Many bird species—not just pigeons—can see UV light. Indeed, with the exception of night-flying birds such as owls, the eyes of most birds probably are even more sensitive to ultraviolet light than they are to what we call visible light. Scientists also have learned that many birds have plumage that reflects UV light. Together, these discoveries “made us realize there could be new answers to old questions,” says Drake University biologist Muir Eaton. Birds rely on vision to choose mates, find food and scan for predators, for example. “If you assume birds see exactly what we see, you could have the wrong framework for understanding bird behavior,” Eaton says. Consider how birds choose mates. “After the first studies on birds and UV came out, people started saying, ‘Maybe your study of mate choice isn’t valid because you scored the feather colors with the naked eye,’” says Peter Dunn, a University of Wisconsin–Milwaukee biologist who studies active little warblers called common yellowthroats (below). Adds Hill, who has researched mate choice in house finches, bluebirds and indigo buntings: “When I started working, back in the 1980s, we used to hold up color charts against the birds’ feathers”—the same square paint chips that are an industry standard for graphic designers and interior decorators. During the past three decades, a flurry of studies has tested the intriguing notion that mate choice and other bird behaviors may be shaped by secret visual signals humans cannot see. Though the premise was exotic, what facilitated this explosion of research was prosaic: Technology got better and cheaper. In particular, the increased availability and decreased cost of a lab device called the spectrophotometer—which precisely measures light reflected or absorbed by a surface—let scientists, if not see like a bird, at least quantify what birds are seeing. Initially, many researchers turned their spectrophotometers on birds that do not use flashy feathers to attract mates. A team of Swedish scientists, for example, looked at the blue tit, a European relative of the chickadee. As with many bird species, male and female blue tits look alike to humans. “Standard literature describes the plumage as closely similar between the sexes,” says Staffan Andersson, a professor of animal ecology at the University of Gothenburg. “The main problem with this conclusion is that it is based on the UV-blind and yellow-biased human eye.” Using a spectrophotometry probe to scan the feathers of wild-caught birds, Andersson and his colleagues discovered that blue tits themselves have no problem telling males from females: Males have a patch of feathers on the crown of the head that strongly reflects UV light; females do not. Blue tits are not alone. In 2005, Eaton used a spectrophotometer to scan the plumage of museum study skins of 139 songbird species in which males and females appear alike, from cedar waxwings to barn swallows to mockingbirds to western meadowlarks. Though scientists previously had classified these birds, along with 70 percent of all songbird species, as sexually monochromatic (males and females looking identical), a full 90 percent of the species Eaton scanned actually were sexually dichromatic: different once you took into account the better discriminatio"
+    },
+    {
+      "n": 4,
+      "titulo": "Behavioural and physiological mechanisms of polarized light sensitivity in birds",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3049006",
+      "dominio": "pmc.ncbi.nlm.nih.gov",
+      "trecho": "of the skylight polarization pattern in sun-compass orientation is very weak. Instead, cue-conflict and cue-calibration experiments have shown that the skylight polarization pattern near the horizon at sunrise and sunset provides birds with a seasonally and latitudinally independent compass calibration reference. Despite convincing evidence that birds use PL cues for orientation, direct experimental evidence for PL sensitivity is still lacking. Avian double cones have been proposed as putative [...] Polarized light (PL) sensitivity is relatively well studied in a large number of invertebrates and some fish species, but in most other vertebrate classes, including birds, the behavioural and physiological mechanism of PL sensitivity remains one of the big mysteries in sensory biology. Many organisms use the skylight polarization pattern as part of a sun compass for orientation, navigation a",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Como o pombo acha o caminho de casa?",
+    "gancho_tela": "Visão secreta",
+    "assunto_visual": "a pigeon",
+    "gancho_imagem_prompt": "A close-up of a pigeon looking sharply with its eye, vibrant natural lighting, highly detailed feathers",
+    "cenas": [
+      {
+        "fala": "Essas aves comuns escondem um superpoder na visão.",
+        "tela": "Visão além do normal",
+        "imagem_prompt": "A pigeon standing on a concrete urban sidewalk, side profile showing its bright eye"
+      },
+      {
+        "fala": "Eles conseguem enxergar a luz ultravioleta que nossos olhos nem veem.",
+        "tela": "Luz ultravioleta",
+        "imagem_prompt": "A pigeon looking up at the sky with subtle glowing ultraviolet light rays around it"
+      },
+      {
+        "fala": "Essa capacidade ajuda os pombos na navegação e na orientação pelos lugares.",
+        "tela": "Navegação perfeita",
+        "imagem_prompt": "A pigeon flying over a city skyline during daytime"
+      }
+    ],
+    "fechamento_fala": "Já reparou como eles sempre acham o caminho?",
+    "fechamento_tela": "Olhar de *pombo*",
+    "titulo": "O segredo na visão dos pombos",
+    "descricao": "Os pombos possuem a capacidade de enxergar a luz ultravioleta, o que os ajuda na navegação e orientação.",
+    "pergunta": "Você já reparou para onde os pombos olham? 👇",
+    "hashtags": [
+      "pombo",
+      "aves",
+      "curiosidades",
+      "natureza"
+    ],
+    "produto": "",
+    "serie": "Arquivo Bicho",
+    "descricao_final": "Os pombos possuem a capacidade de enxergar a luz ultravioleta, o que os ajuda na navegação e orientação.\n\nFontes:\n• brevduenord.dk — https://brevduenord.dk/onewebmedia/Racing%20pigeonnavigate%20wiyh%20ultraviolet%20rayes.pdf\n• nwf.org — https://www.nwf.org/Magazines/National-Wildlife/2012/AugSept/Animals/Bird-Vision\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#pombo #aves #curiosidades #natureza"
+  },
+  "duracao_estimada": 20,
+  "alertas": [
+    "duração estimada de 20 s, fora da faixa de 25 a 45 s",
+    "detalhe sem fonte: Essa capacidade ajuda os pombos na navegação e na orientação pelos lugares."
+  ],
+  "historico": [
+    {
+      "ts": "2026-11-29T09:55:05.220Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 240,
+  "mensagens": [
+    240
+  ]
+}

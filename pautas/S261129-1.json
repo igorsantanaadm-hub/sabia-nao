@@ -1,0 +1,142 @@
+{
+  "id": "S261129-1",
+  "criada_em": "2026-11-29T09:55:05.220Z",
+  "status": "aguardando",
+  "tema": "A temperatura das estrelas",
+  "categoria": "espaço",
+  "nota": 9,
+  "ideia": {
+    "tema": "A temperatura das estrelas",
+    "categoria": "espaço",
+    "fato": "As estrelas vermelhas são na verdade as mais frias do universo visível, enquanto as estrelas azuis são as mais quentes e intensas.",
+    "por_que_surpreende": "Inverte totalmente a intuição humana de que vermelho significa fogo quente e azul significa frio.",
+    "busca": "why blue stars are hotter than red stars",
+    "nota_surpresa": 8,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "As estrelas vermelhas são as mais frias e as estrelas azuis são as mais quentes.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "A cor de uma estrela indica a temperatura da sua superfície visível.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "As estrelas azuis mais quentes podem atingir temperaturas de dezenas de milhares de kelvins ou graus.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "As estrelas vermelhas são as mais frias e as estrelas azuis são as mais quentes, refletindo a temperatura de suas superfícies.",
+    "ressalvas": "As fontes não utilizam o termo \"universo visível\", mas sim tratam das estrelas em geral.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre estrelas vermelhas serem as mais frias e as azuis as mais quentes está amplamente confirmado pelas fontes científicas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Colors of Stars | Astronomy",
+      "url": "https://courses.lumenlearning.com/suny-astronomy/chapter/colors-of-stars",
+      "dominio": "courses.lumenlearning.com",
+      "trecho": "As we learned in The Electromagnetic Spectrum section, Wien’s law relates stellar color to stellar temperature. Blue colors dominate the visible light output of very hot stars (with much additional radiation in the ultraviolet). On the other hand, cool stars emit most of their visible light energy at red wavelengths (with more radiation coming off in the infrared) (Table 1). The color of a star therefore provides a measure of its intrinsic or true surface temperature (apart from the effects of [...] By agreement among astronomers, the ultraviolet, blue, and visual magnitudes of the UBV system are adjusted to give a color index of 0 to a star with a surface temperature of about 10,000 K, such as Vega. The B–V color indexes of stars range from −0.4 for the bluest stars, with temperatures of about 40,000 K, to +2.0 for the reddest stars, with temperatures of about 2000 K. The B–V index for ",
+      "completo": "Analyzing Starlight Colors of Stars Learning Objectives By the end of this section, you will be able to: Compare the relative temperatures of stars based on their colors Understand how astronomers use color indexes to measure the temperatures of stars Look at the beautiful picture of the stars in the Sagittarius Star Cloud shown in Figure 1. The stars show a multitude of colors, including red, orange, yellow, white, and blue. As we have seen, stars are not all the same color because they do not all have identical temperatures. To define color precisely, astronomers have devised quantitative methods for characterizing the color of a star and then using those colors to determine stellar temperatures. In the chapters that follow, we will provide the temperature of the stars we are describing, and this section tells you how those temperatures are determined from the colors of light the stars give off. Hubble Space Telescope image of the Sagittarius Star Cloud. The image shows many stars of various colors, white, blue, red and yellow spread over a black background. The most common star colors in this image are red and yellow. Figure 1: Sagittarius Star Cloud . This image, which was taken by the Hubble Space Telescope, shows stars in the direction toward the center of the Milky Way Galaxy. The bright stars glitter like colored jewels on a black velvet background. The color of a star indicates its temperature. Blue-white stars are much hotter than the Sun, whereas red stars are cooler. On average, the stars in this field are at a distance of about 25,000 light-years (which means it takes light 25,000 years to traverse the distance from them to us) and the width of the field is about 13.3 light-years. (credit: Hubble Heritage Team (AURA/STScI/NASA)) Color and Temperature As we learned in The Electromagnetic Spectrum section, Wien’s law relates stellar color to stellar temperature . Blue colors dominate the visible light output of very hot stars (with much additional radiation in the ultraviolet). On the other hand, cool stars emit most of their visible light energy at red wavelengths (with more radiation coming off in the infrared) (Table 1). The color of a star therefore provides a measure of its intrinsic or true surface temperature (apart from the effects of reddening by interstellar dust, which will be discussed in Between the Stars: Gas and Dust in Space). Color does not depend on the distance to the object. This should be familiar to you from everyday experience. The color of a traffic signal, for example, appears the same no matter how far away it is. If we could somehow take a star, observe it, and then move it much farther away, its apparent brightness (magnitude) would change. But this change in brightness is the same for all wavelengths, and so its color would remain the same. Table 1. Example Star Colors and Corresponding Approximate Temperatures --- Star Color Approximate Temperature Example Blue 25,000 K Spica White 10,000 K Vega Yellow 6000 K Sun Orange 4000 K Aldebaran Red 3000 K Betelgeuse Go to this interactive simulation from the University of Colorado to see the color of a star changing as the temperature is changed. The hottest stars have temperatures of over 40,000 K, and the coolest stars have temperatures of about 2000 K. Our Sun’s surface temperature is about 6000 K; its peak wavelength color is a slightly greenish-yellow. In space, the Sun would look white, shining with about equal amounts of reddish and bluish wavelengths of light. It looks somewhat yellow as seen from Earth’s surface because our planet’s nitrogen molecules scatter some of the shorter (i.e., blue) wavelengths out of the beams of sunlight that reach us, leaving more long wavelength light behind. This also explains why the sky is blue: the blue sky is sunlight scattered by Earth’s atmosphere. Color Indices In order to specify the exact color of a star, astronomers normally measure a star’s apparent brightness through filters, each of which tra"
+    },
+    {
+      "n": 2,
+      "titulo": "Star colours explained for beginners | BBC Sky at Night Magazine",
+      "url": "https://www.skyatnightmagazine.com/space-science/star-colours",
+      "dominio": "skyatnightmagazine.com",
+      "trecho": "Star colours are an indication of how hot a star's visible ‘surface’ is. As a star’s temperature increases, as a result of there being more gas in the star – and hence more fuel to burn – it becomes hotter. Its colour changes from orange, through yellow, to white. Hottest stars are blue, with temperatures up to 40,000ºC. Coolest stars are red with surface temperatures of about 3,000ºC. A guide to the different types of stars, their temperature, structure and colour. [...] In this beginner's guide we'll go through the science of star colours and reveal why some stars are red and some stars are blue, and why stars are different colours at all. Star colours and temperature Globular cluster M15 is filled with stars of different colours. Blue stars are hot and golden stars are cooler. Credit: ESA, Hubble, NASA Globular cluster M15 is filled with stars of different colours. Blue stars are hot ",
+      "completo": "Star colours explained for beginners Star colours explained for beginners Why are stars different colours, and which colours can we see in the night sky? Get monthly inspiration to your door with BBC Sky At Night Magazine - subscribe today Anton Vamplew While the sizes of stars in the night sky are not apparent to the naked eye, we can see subtle colours in brighter stars Not all stars are the same size or colour, but why is this? In this beginner's guide we'll go through the science of star colours and reveal why some stars are red and some stars are blue, and why stars are different colours at all. Star colours and temperature Globular cluster M15 is filled with stars of different colours. Blue stars are hot and golden stars are cooler. Credit: ESA, Hubble, NASA Globular cluster M15 is filled with stars of different colours. Blue stars are hot and golden stars are cooler. Credit: ESA, Hubble, NASA Star colours are an indication of how hot a star's visible ‘surface’ is. As a star’s temperature increases, as a result of there being more gas in the star – and hence more fuel to burn – it becomes hotter. Its colour changes from orange, through yellow, to white. Hottest stars are blue, with temperatures up to 40,000ºC. Coolest stars are red with surface temperatures of about 3,000ºC. A guide to the different types of stars, their temperature, structure and colour. A guide to the different types of stars, their temperature, structure and colours. You might have seen diagrams showing how different stars compare if they are put next to each other. This way you can compare the large, bluish star Vega with the seemingly tiny red star of Proxima Centauri. The artist's illustration at the top of this page shows how stars glow different colours according to their temperature. The colourful stars of the Antares Region captured by Rafael Compassi. The colourful stars of the Antares Region captured by Rafael Compassi. If you look up on a clear night, you’ll see there are bright stars that sparkle with a tint of their true colours. Some stars also appear to flicker between different colours as a result of the distorting effects of Earth's atmosphere, which is also the reason why stars twinkle. There are the red stars of Betelgeuse in Orion, Aldebaran in Taurus and Antares in Scorpius. There’s the golden-looking Arcturus in Boötes, the yellowish Capella in Auriga and the blue-whites of Rigel in Orion and Spica in Virgo. But this is only a hint of the true nature of the heavens. If only our eyes could see them, the entire night sky would be filled with the most amazing colours. So what’s up with our eyes? Nothing, of course – they’re just not able to pick up colours in faint light. We evolved as a daytime species, and our eyes evolved to work with the powerful light from the Sun. The orange-red colour of the cooler star Betelgeuse above centre contrasts the hot blue stars that make up the rest of Orion. Credit: Rolf Löhr / CCDGuide.com The orange-red colour of the cooler star Betelgeuse above centre contrasts the hot blue stars that make up the rest of Orion. Credit: Rolf Löhr / CCDGuide.com Why some stars appear white Inside each eyeball we have cells that enable us to see, called rods and cones. The more numerous rods pick up light intensity, while the cones add in the colour. As the light intensity falls, the cones begin to switch off and go to sleep. A good example of this can be witnessed in the evening after the Sun has set. If you are outside, you may have noticed that the general scene begins to lose its colour as dusk sets in. This is simply due to your cones not having enough light to function, so they turn off. If we translate this to the sky, it’s easy to work out that it is only the brighter stars that are able to set off any of the cones – thus enabling us to see some colour. The other stars are too faint for this and so with the naked eye we only see them as white. This mosaic of stars Rigel, Betelgeuse and Sirius was created by"
+    },
+    {
+      "n": 3,
+      "titulo": "Stars | Causes of Color",
+      "url": "https://www.webexhibits.org/causesofcolor/18B.html",
+      "dominio": "webexhibits.org",
+      "trecho": "A star’s color is critical in identifying the star, because it tells us the star’s surface temperature in the black body radiation scale. The sun has a surface temperature of 5,500 K, typical for a yellow star. Red stars are cooler than the sun, with surface temperatures of 3,500 K for a bright red star and 2,500 K for a dark red star. The hottest stars are blue, with their surface temperatures falling anywhere between 10,000 K and 50,000 K. [...] When the core reaches a temperature of 100 million K, helium fusion begins. The star continues to use up hydrogen and helium until they are exhausted, which takes around 10 million years. Once all the helium in the core has been used up, the core cools again and the star undergoes a second contraction. Once more, this produces massive heat, and hydrogen fusion is initiated in the next outer layer. The star becomes a giant again, but this time a",
+      "completo": "A page from the \"Causes of Color\" exhibit... What causes the colors seen in stars and nebulae? Stars great and small, and their life cycles A star’s color is critical in identifying the star, because it tells us the star’s surface temperature in the black body radiation scale. The sun has a surface temperature of 5,500 K, typical for a yellow star. Red stars are cooler than the sun, with surface temperatures of 3,500 K for a bright red star and 2,500 K for a dark red star. The hottest stars are blue, with their surface temperatures falling anywhere between 10,000 K and 50,000 K. Stars are fuelled by the nuclear fusion reactions at their core. There is a dynamic equilibrium maintained throughout the star’s life between the expanding heat of the reactive core and gravitational forces holding the star together. Fusion produces extremely high energy. Fusion releases some of the energy that binds the particles of the nucleus together, unleashing remarkable power. Stars begin as a mass of dust and gas dense enough to start collapsing inwards under the pressure of its own gravity. If this protostar is massive enough, it will eventually initiate a nuclear reaction in its hot, dense core. This initiates the main sequence of a star’s life cycle, when hydrogen forms helium at the star’s core through the process of nuclear fusion. Heat from the star’s core radiates outwards through the layers of the star to the photosphere, the visible surface, which emits electromagnetic energy and charged particles as a solar wind. A star does not stay the same color throughout its lifecycle, since the surface temperature alters depending on the type of fusion reaction fuelling the star at the time. Depending on the initial mass of the star, it will evolve along the lines of one of three main star types: low-mass stars, intermediate-mass stars (like our sun) and high-mass stars. Intermediate-mass stars are stars similar in mass to our sun. The sun is an intermediate-mass star in its main sequence, which means it is fuelled by hydrogen fusion in its core. Typically, the main sequence for an intermediate-mass star lasts around 10 billion years. Once all the hydrogen in the core has been converted to helium by nuclear fusion, there is no energy outflow to counter the inward force of gravity and the star rapidly collapses. This in turn heats the core and the region around it to such an extent that hydrogen fusion begins in the outer layers. Even more heat is generated than in the main sequence, and the star expands to become a red giant . When the core reaches a temperature of 100 million K, helium fusion begins. The star continues to use up hydrogen and helium until they are exhausted, which takes around 10 million years. Once all the helium in the core has been used up, the core cools again and the star undergoes a second contraction. Once more, this produces massive heat, and hydrogen fusion is initiated in the next outer layer. The star becomes a giant again, but this time a blue-hot giant . Expansion due to heat overcomes the force of gravity, and the outer layers of the star start to strip away from the star and expand out into space as a nebula. Once the nebula fades, the core is called a white dwarf , and has a temperature of 100,000 K. This cools slowly, over billions of years, to become a black dwarf too faint to detect. This is the end of the star’s life. High-mass stars have a mass eight or more times that of our sun. They are a thousand to a million times more luminous than the sun, and around ten times bigger in diameter. These stars are highly visible in the sky, even when they are far from the earth. They burn brighter, but their lifetimes are correspondingly much shorter than those of less massive stars. Low-mass stars have a mass of between a tenth and a half of the sun. If their mass is below this level, they do not have sufficient gravity to sufficiently pull their material inwards to initiate nuclear fusion. Blue stragglers have been id"
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "A cor de uma estrela revela um segredo.",
+    "gancho_tela": "Segredo estelar",
+    "assunto_visual": "a glowing blue star and a glowing red star",
+    "gancho_imagem_prompt": "A glowing blue star and a glowing red star side by side in deep space",
+    "cenas": [
+      {
+        "fala": "A cor mostra exatamente a temperatura da superfície visível dela.",
+        "tela": "Temperatura na cor",
+        "imagem_prompt": "A close up of a bright star in space showing vibrant colors on its surface"
+      },
+      {
+        "fala": "As estrelas vermelhas são as mais frias de todas.",
+        "tela": "Vermelhas são frias",
+        "imagem_prompt": "A glowing red star in the dark space with a cool surface texture"
+      },
+      {
+        "fala": "Já as estrelas azuis são as mais quentes.",
+        "tela": "Azuis são quentes",
+        "imagem_prompt": "A very bright glowing blue star in space with intense light"
+      },
+      {
+        "fala": "As estrelas azuis mais quentes podem atingir temperaturas de dezenas de milhares de kelvins ou graus.",
+        "tela": "Dezenas de milhares",
+        "imagem_prompt": "A massive blazing blue star radiating intense heat waves in space"
+      }
+    ],
+    "fechamento_fala": "Você prefere o calor da estrela azul ou o frio da vermelha?",
+    "fechamento_tela": "Qual você prefere?",
+    "titulo": "A cor revela a temperatura das estrelas",
+    "descricao": "As estrelas vermelhas são as mais frias e as estrelas azuis são as mais quentes, refletindo a temperatura de suas superfícies.",
+    "pergunta": "Qual cor de estrela você acha mais bonita? 👇",
+    "hashtags": [
+      "estrelas",
+      "espaco",
+      "ciencia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Cósmico",
+    "descricao_final": "As estrelas vermelhas são as mais frias e as estrelas azuis são as mais quentes, refletindo a temperatura de suas superfícies.\n\nFontes:\n• courses.lumenlearning.com — https://courses.lumenlearning.com/suny-astronomy/chapter/colors-of-stars\n• skyatnightmagazine.com — https://www.skyatnightmagazine.com/space-science/star-colours\n• webexhibits.org — https://www.webexhibits.org/causesofcolor/18B.html\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#estrelas #espaco #ciencia #curiosidades"
+  },
+  "duracao_estimada": 27,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-29T09:55:05.220Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 238,
+  "mensagens": [
+    238
+  ]
+}
