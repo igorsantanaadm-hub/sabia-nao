@@ -1,7 +1,7 @@
 {
   "id": "S261129-2",
   "criada_em": "2026-11-29T09:55:05.220Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A maior fronteira do Brasil",
   "categoria": "Brasil",
   "nota": 8.3,
@@ -150,10 +150,16 @@
     {
       "ts": "2026-11-29T09:55:05.220Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-29T10:23:54.218Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 239,
   "mensagens": [
     239
-  ]
+  ],
+  "aprovada_em": "2026-11-29T10:23:54.218Z",
+  "producao_pedida": "2026-11-29T10:23:54.218Z"
 }

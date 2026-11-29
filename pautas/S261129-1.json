@@ -1,7 +1,7 @@
 {
   "id": "S261129-1",
   "criada_em": "2026-11-29T09:55:05.220Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A temperatura das estrelas",
   "categoria": "espaço",
   "nota": 9,
@@ -133,10 +133,16 @@
     {
       "ts": "2026-11-29T09:55:05.220Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-29T10:23:52.965Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 238,
   "mensagens": [
     238
-  ]
+  ],
+  "aprovada_em": "2026-11-29T10:23:52.965Z",
+  "producao_pedida": "2026-11-29T10:23:52.965Z"
 }
