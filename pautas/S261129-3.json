@@ -1,7 +1,7 @@
 {
   "id": "S261129-3",
   "criada_em": "2026-11-29T09:55:05.220Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A visão dos pombos",
   "categoria": "animais",
   "nota": 8,
@@ -145,6 +145,10 @@
     {
       "ts": "2026-11-29T10:32:28.396Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-29T10:35:51.156Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 240,
@@ -182,6 +186,7 @@
     "problemas": [
       "curto demais: 22.5 s"
     ],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-11-29T10:35:51.156Z"
   }
 }
