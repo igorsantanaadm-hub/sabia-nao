@@ -158,6 +158,10 @@
     {
       "ts": "2026-11-29T10:30:03.530Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-11-29T10:32:45.369Z",
+      "acao": "refazer vídeo"
     }
   ],
   "telegram_msg": 239,
@@ -166,7 +170,7 @@
     246
   ],
   "aprovada_em": "2026-11-29T10:23:54.218Z",
-  "producao_pedida": "2026-11-29T10:23:54.218Z",
+  "producao_pedida": "2026-11-29T10:32:45.369Z",
   "serie_numero": 1,
   "video": {
     "produzido_em": "2026-11-29T10:30:03.530Z",
