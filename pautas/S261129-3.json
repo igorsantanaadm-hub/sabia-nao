@@ -1,7 +1,7 @@
 {
   "id": "S261129-3",
   "criada_em": "2026-11-29T09:55:05.220Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A visão dos pombos",
   "categoria": "animais",
   "nota": 8,
@@ -141,12 +141,47 @@
     {
       "ts": "2026-11-29T10:23:54.987Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-29T10:32:28.396Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 240,
   "mensagens": [
-    240
+    240,
+    247
   ],
   "aprovada_em": "2026-11-29T10:23:54.987Z",
-  "producao_pedida": "2026-11-29T10:23:54.987Z"
+  "producao_pedida": "2026-11-29T10:23:54.987Z",
+  "serie_numero": 3,
+  "video": {
+    "produzido_em": "2026-11-29T10:32:28.396Z",
+    "duracao": 22.466667,
+    "tamanho_mb": 4.5,
+    "file_id": "BAACAgEAAxkDAAP3awv_O8ipXQemGBcuQAF_lqkxcPwAAtAJAAL_6mBEljJqyBCXOPs9BA",
+    "telegram_msg": 247,
+    "prompts": [
+      "A close-up of a pigeon looking sharply with its eye, vibrant natural lighting, highly detailed feathers",
+      "A pigeon standing on a concrete urban sidewalk, side profile showing its bright eye",
+      "A pigeon looking up at the sky with subtle glowing ultraviolet light rays around it",
+      "A pigeon flying over a city skyline during daytime"
+    ],
+    "minutos_producao": 1.6,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-descoberta.mp3",
+      "id": "propria-descoberta",
+      "titulo": "Sabia Não? — descoberta",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [
+      "curto demais: 22.5 s"
+    ],
+    "versao": 1
+  }
 }
