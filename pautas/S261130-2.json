@@ -1,7 +1,7 @@
 {
   "id": "S261130-2",
   "criada_em": "2026-11-30T10:25:09.303Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "O papel higiénico moderno",
   "categoria": "objetos do dia a dia",
   "nota": 8.3,
@@ -145,10 +145,16 @@
     {
       "ts": "2026-11-30T10:25:09.303Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-30T10:35:25.332Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 265,
   "mensagens": [
     265
-  ]
+  ],
+  "aprovada_em": "2026-11-30T10:35:25.332Z",
+  "producao_pedida": "2026-11-30T10:35:25.332Z"
 }
