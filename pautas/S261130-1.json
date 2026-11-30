@@ -1,0 +1,164 @@
+{
+  "id": "S261130-1",
+  "criada_em": "2026-11-30T10:25:09.303Z",
+  "status": "aguardando",
+  "tema": "O relógio de sol do Equador",
+  "categoria": "Brasil",
+  "nota": 9,
+  "ideia": {
+    "tema": "O relógio de sol do Equador",
+    "categoria": "Brasil",
+    "fato": "O monumento do Marco Zero em Macapá (AP) está exatamente sobre a linha do equador, o que faz com que o sol fique exatamente a pino duas vezes por ano, sem projetar sombra vertical no equinócio.",
+    "por_que_surpreende": "Mostra um fenômeno astronômico exato que acontece bem no Brasil, contrariando a ideia de que o monumento seja apenas decorativo.",
+    "busca": "Marco Zero Macapá equinócio sol a pino",
+    "nota_surpresa": 8,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O monumento do Marco Zero em Macapá possui um obelisco cuja abertura circular enquadra o sol nos equinócios de março e setembro.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "O equinócio ocorre duas vezes ao ano, marcando a passagem das estações e fazendo com que o dia e a noite tenham a mesma duração.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Nesses dias de equinócio, a sombra cai no chão sobre a linha do Equador e o sol se alinha perfeitamente com o monumento.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O monumento do Marco Zero em Macapá (AP) marca a passagem da linha do equador, permitindo observar nos equinócios de março e setembro o alinhamento do sol com o obelisco do local, momento em que o sol se encaixa na abertura circular e a sombra é projetada no chão.",
+    "ressalvas": "As fontes não mencionam explicitamente a ausência total de sombra vertical, mas sim que o sol se alinha com o obelisco e projeta sombra no chão.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre o alinhamento do monumento com o sol nos equinócios em Macapá está amplamente confirmado pelas fontes.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Equinócio da primavera: ápice do fenômeno da passagem das estações é celebrado por visitantes do monumento Marco Zero, em Macapá | Agência de Notícias",
+      "url": "https://agenciaamapa.com.br/noticia/25081/equinocio-da-primavera-apice-do-fenomeno-da-passagem-das-estacoes-e-celebrado-por-visitantes-do-monumento-marco-zero-em-macapa",
+      "dominio": "agenciaamapa.com.br",
+      "trecho": "O momento em que o Sol incide com mais intensidade sobre os hemisférios norte e sul iniciou logo pela manhã, às 9h44, com o astro alinhado ao monumento que representa a Linha do Equador. Visitantes aproveitaram a programação do Festival Equinócio, promovido pelo Governo do Amapá, para registrarem o momento e também se aventurarem nas atividades de escalada e rapel realizada pelo Corpo de Bombeiros Militar. [...] O guia de turismo Sandro Borges destaca que o fenômeno acontece quando que o Sol nasce no leste e se põe no oeste alinhado com o centro da Terra, conhecido como a linha equador. Nesse dia começa no hemisfério sul a primavera e no hemisfério norte o outono. [...] Equinócio da primavera: ápice do fenômeno da passagem das estações é celebrado por visitantes do monumento Marco Zero, em Macapá Momento foi marcado pela passagem do Sol alinhado à Linha do Equador. Governo do Amapá reali",
+      "completo": "![Agência de Notícias do Amapá](/) ![Governo do Amapá](/) Ir para o conteúdo 1 Ir para o menu 2 Ir para a busca 3 Ir para o rodapé 4 Acessibilidade Alto contraste) Mapa do site portal.ap.gov.br Transparência ![Agência de Notícias do Amapá](/) ![Governo do Amapá](https://www.portal.ap.gov.br/) ![Facebook](https://www.facebook.com/governoamapa \"Curta nossa página no Facebook\") ![WhatsApp](https://www.whatsapp.com/channel/0029Vb6JpUK3GJOpIq3AOD1E \"Siga o canal do Governo do Amapá no WhatsApp\") ![Youtube](https://www.youtube.com/channel/UC t5kDI7Esbg9ftn2Y8CP6A \"Assine nosso Canal no Youtube\") ![Instagram](https://www.instagram.com/governoamapa/ \"Siga nossa página no Instagram\") Agência de Notícias do Amapá INÍCIO NOTÍCIAS PAUTAS NOTAS FOTOS VÍDEOS ÁUDIOS RÁDIO DIFUSORA MUNICÍPIOS + Amapá + Calçoene + Ferreira Gomes + Laranjal do Jari + Macapá + Mazagão + Oiapoque + Pedra Branca do Amapari + Porto Grande + Pracuuba + Santana + Tartarugalzinho + Vitória do Jari AMAPÁ NA COP30 Assessorias Jornalistas Acessibilidade Alto Contraste) Mapa do Site portal.ap.gov.br Ferramenta de pesquisa TURISMO NO MEIO DO MUNDO Equinócio da primavera: ápice do fenômeno da passagem das estações é celebrado por visitantes do monumento Marco Zero, em Macapá Momento foi marcado pela passagem do Sol alinhado à Linha do Equador. Governo do Amapá realizou programação de aventura e lazer no domingo, 22. Por Amelline de Queiroz 23/09/2024 13h20 Colaboração: Iago Fonseca ![](/midias/2024/grandes/up ag 25081 9e5c0563-34c8-e08e-eeb5-75332300e5d1.jpg)Ápice do equinócio foi marcado por programação de aventura e lazer em Macapá O Amapá foi, mais uma vez, palco de um dos maiores fenômenos astronômicos observáveis a olho nu. O Equinócio da Primavera, que representa a mudança de estações e faz que o dia e a noite tenham a mesma duração, teve o seu ápice marcado com uma programação de aventura e lazer para os visitantes do Monumento Marco Zero do Equador, no domingo, 22, em Macapá. O momento em que o Sol incide com mais intensidade sobre os hemisférios norte e sul iniciou logo pela manhã, às 9h44, com o astro alinhado ao monumento que representa a Linha do Equador. Visitantes aproveitaram a programação do Festival Equinócio, promovido pelo Governo do Amapá, para registrarem o momento e também se aventurarem nas atividades de escalada e rapel realizada pelo Corpo de Bombeiros Militar. ![](/midias/2024/grandes/up ag 25081 fd54dda0-8c1d-1ec8-279e-5207e9295215.jpg)Adilson Fernandes e família Moradores do bairro Muca, Zona Sul de Macapá, a família do administrador Adilson Fernandes, fizeram o registro fotográfico exatamente no horário previsto para ápice do fenômeno. Foi a primeira vez que participaram da programação dedicada ao evento anual. “É um sentimento único de pertencimento e exaltação da nossa cultura, poder presenciar algo que só acontece aqui no meio do mundo, no Amapá. A festa está muito bonita e vamos aproveitar toda a programação”, celebrou Adilson Fernandes junto da esposa Vnia Furtado e a filha Lorena. Segundo a secretaria de Estado do Turismo, Syntia Lamarão, o equinócio é um dos principais produtos turísticos do estado e, por isso, toda programação feita em torno do fenômeno natural está incluída dentro do Plano de Governo da gestão no eixo de desenvolvimento econômico. ![](/midias/2024/grandes/up ag 25081 5ce10b23-6386-0453-969a-1618547cc300.jpg)Syntia Lamarão, secretária de Turismo do Amapá “A programação do Equinócio da Primavera é muito aguardada pelos amapaenses e turistas de todo o país. Além do fenômeno, observável no relógio solar no monumento Marco Zero, os visitantes contam com uma vasta programação que movimenta toda uma cadeia econômica com a geração de oportunidades de negócios”, explicou a secretária. O guia de turismo Sandro Borges destaca que o fenômeno acontece quando que o Sol nasce no leste e se põe no oeste alinhado com o centro da Terra, conhecido como a linha equador. Nesse dia começa no hemisfério sul a primavera e no hemisfério norte o"
+    },
+    {
+      "n": 2,
+      "titulo": "De ovo em pé a fenômeno do Equinócio: conheça o Monumento Marco Zero do Equador, no Amapá | Agência de Notícias",
+      "url": "https://agenciaamapa.com.br/noticia/22160/de-ovo-em-pe-a-fenomeno-do-equinocio-conheca-o-monumento-marco-zero-do-equador-no-amapa",
+      "dominio": "agenciaamapa.com.br",
+      "trecho": "Como uma espécie de relógio do sol, o Monumento Marco Zero do Equador, é um dos principais atrativos de Macapá. O obelisco com 30 metros de altura, marca a passagem da linha imaginária do Equador, que divide a capital em hemisférios Norte e Sul. No Marco Zero também é possível contemplar o Equinócio, quando dias e noites têm a mesma duração. O fenômeno acontece duas vezes ao ano, em março, quando é chamado de \"Equinócio da Primavera\", e em setembro, quando ocorre o \"Equinócio de Outono\". [...] A imagem do sol se alinhando perfeitamente no círculo do topo do obelisco e a projeção do raio de luz é uma das imagens mais esperadas. Neste período, o Governo do Amapá promove uma extensa programação cultural, que atrai centenas de turistas. [...] Mas há quem acredite que a curiosidade ocorre devido ao \"Coriólis\", uma força aparente devido à rotação da Terra, que depende da velocidade do moviment",
+      "completo": "![Agência de Notícias do Amapá](/) ![Governo do Amapá](/) Ir para o conteúdo 1 Ir para o menu 2 Ir para a busca 3 Ir para o rodapé 4 Acessibilidade Alto contraste) Mapa do site portal.ap.gov.br Transparência ![Agência de Notícias do Amapá](/) ![Governo do Amapá](https://www.portal.ap.gov.br/) ![Facebook](https://www.facebook.com/governoamapa \"Curta nossa página no Facebook\") ![WhatsApp](https://www.whatsapp.com/channel/0029Vb6JpUK3GJOpIq3AOD1E \"Siga o canal do Governo do Amapá no WhatsApp\") ![Youtube](https://www.youtube.com/channel/UC t5kDI7Esbg9ftn2Y8CP6A \"Assine nosso Canal no Youtube\") ![Instagram](https://www.instagram.com/governoamapa/ \"Siga nossa página no Instagram\") Agência de Notícias do Amapá INÍCIO NOTÍCIAS PAUTAS NOTAS FOTOS VÍDEOS ÁUDIOS RÁDIO DIFUSORA MUNICÍPIOS + Amapá + Calçoene + Ferreira Gomes + Laranjal do Jari + Macapá + Mazagão + Oiapoque + Pedra Branca do Amapari + Porto Grande + Pracuuba + Santana + Tartarugalzinho + Vitória do Jari AMAPÁ NA COP30 Assessorias Jornalistas Acessibilidade Alto Contraste) Mapa do Site portal.ap.gov.br Ferramenta de pesquisa De ovo em pé a fenômeno do Equinócio: conheça o Monumento Marco Zero do Equador, no Amapá Ponto turístico tem um obelisco de 30 metros de altura por onde passa a linha imaginária do Equador. Por Mikhael Santos 07/04/2024 12h00 ![](/midias/2024/grandes/5e5c99bdc4ac3f1ea69117c3f73d1392.jpg)Monumento Marco Zero do Equador, em Macapá Como uma espécie de relógio do sol, o Monumento Marco Zero do Equador, é um dos principais atrativos de Macapá. O obelisco com 30 metros de altura, marca a passagem da linha imaginária do Equador, que divide a capital em hemisférios Norte e Sul. No Marco Zero também é possível contemplar o Equinócio, quando dias e noites têm a mesma duração. O fenômeno acontece duas vezes ao ano, em março, quando é chamado de \"Equinócio da Primavera\", e em setembro, quando ocorre o \"Equinócio de Outono\". A imagem do sol se alinhando perfeitamente no círculo do topo do obelisco e a projeção do raio de luz é uma das imagens mais esperadas. Neste período, o Governo do Amapá promove uma extensa programação cultural, que atrai centenas de turistas. No monumento, é comum ver as marabaixeiras rodando a saia ao som do batuque, a principal expressão cultural do estado. O local também recebe com frequência, eventos, atividades esportivas, clubes de astronomia para observar o céu, e os fenômenos que passam pela terra como a \"Superlua Azul\". Inaugurado em 1987, há 37 anos ele é um dos principais símbolos históricos e turísticos amapaense, e de grande relevncia geográfica. Uma das curiosidades do local é que um ovo pode ficar em pé. A brincadeira atrai os visitantes, que fazem questão de fazer o teste. Alguns especialistas em física, acreditam que tudo não passa de mito, e que deixar o ovo equilibrado na estrutura que simboliza a linha do Equador, é apenas \"uma probabilidade\" e uma questão de várias tentativas até dar certo. Mas há quem acredite que a curiosidade ocorre devido ao \"Coriólis\", uma força aparente devido à rotação da Terra, que depende da velocidade do movimento e da latitude na qual o movimento se realiza. Essa força é zero no Equador. Mito ou verdade, basta visitar o ponto turístico. Serviço O Monumento Marco Zero do Equador está localizado na rotatória da Rodovia Josmar Pinto (antiga JK), na Zona Sul de Macapá. Ao lado dele, tem ainda o Estádio Milton de Souza Corrêa, o estádio Zerão. Conheça o Monumento Marco Zero do Equador, no Amapá: Fique por dentro das notícias do Governo do Amapá no == Instagram e Facebook . Tá no ZAP == Entre no grupo de WhatsApp e receba notícias em primeira mão aqui ! ÁREA: LOCAL:AP - Macapá Veja também ![notícia: Governo do Amapá orienta população sobre como agir diante de uma parada cardiorrespiratória](/noticia/37314/governo-do-amapa-orienta-populacao-sobre-como-agir-diante-de-uma-parada-cardiorrespiratoria \"Governo do Amapá orienta população sobre como agir diante de uma parada cardiorrespiratória\") ATENTO AOS SI"
+    },
+    {
+      "n": 3,
+      "titulo": "Visitantes observam e registram Equinócio em ponto turístico do AP sob forte sol | G1",
+      "url": "https://g1.globo.com/ap/amapa/noticia/visitantes-observam-e-registram-equinocio-em-ponto-turistico-do-ap-sob-forte-sol.ghtml",
+      "dominio": "g1.globo.com",
+      "trecho": "O Sol reinou e animou os visitantes do monumento Marco Zero do Equador, em Macapá, nesta terça-feira (20). É que o dia foi de visualização do fenômeno do Equinócio Solar, que ocorreu às 13h15. Não foi realizada nenhuma programação pela Secretaria de Estado do Turismo (Setur), mas o espaço ficou aberto para receber amapaenses e turistas, com visitas guiadas. [...] “Impressionante que o Equinócio é realmente materializar a linha do equador, no dia do Equinócio ela ganha forma. Macapá não era uma cidade que estava na minha rota turística, como a da maioria das pessoas, mas estou surpresa com a quantidade de coisas que consegui fazer aqui em uma semana”, comentou. Visualização do Equinócio no Marco Zero do Equador, em Macapá, ocorre quando o sol projeta sombra através do obelisco — Foto: Fabiana Figueiredo/G1 [...] Visitantes observam e registram Equinócio em ponto turístico do AP sob forte ",
+      "completo": "Visitantes observam e registram Equinócio em ponto turístico do AP sob forte sol Sombra pode ser visualizada no Marco Zero do Equador nesta terça-feira (20). Sem programação oficial da Setur, amapaenses e turistas tiveram visita tranquila e guiada. Por Fabiana Figueiredo, G1 AP — Macapá 20/03/2018 18h19 Atualizado 20/03/2018 Casal Valderi e Tereza levaram as netas para observar Equinócio no monumento Marco Zero do Equador, em Macapá — Foto: Fabiana Figueiredo/G1 O Sol reinou e animou os visitantes do monumento Marco Zero do Equador, em Macapá, nesta terça-feira (20). É que o dia foi de visualização do fenômeno do Equinócio Solar, que ocorreu às 13h15. Não foi realizada nenhuma programação pela Secretaria de Estado do Turismo (Setur), mas o espaço ficou aberto para receber amapaenses e turistas, com visitas guiadas. O fenômeno é o alinhamento do sol com a linha imaginária do equador, que divide os hemisférios Norte e Sul do planeta. O Equinócio marca o ponto da órbita da Terra, em que o dia e a noite têm a mesma duração. No dia marcado, o sol projeta uma sombra sobre o meio do obelisco que é ponto turístico de Macapá. Nelyzeth Lisboa (de óculos) e Márcia Carvalho aproveitaram Equinócio para fazer fotos no monumento — Foto: Fabiana Figueiredo/G1 Para a jornalista e turista Nelyzeth Lisboa, de 51 anos, de Minas Gerais, essa foi a oportunidade de visualizar a linha do equador que é imaginária. Ela veio para o Amapá participar da 1ª Exposição Numismática do Amapá, no dia 15 de março. “Impressionante que o Equinócio é realmente materializar a linha do equador, no dia do Equinócio ela ganha forma. Macapá não era uma cidade que estava na minha rota turística, como a da maioria das pessoas, mas estou surpresa com a quantidade de coisas que consegui fazer aqui em uma semana”, comentou. Visualização do Equinócio no Marco Zero do Equador, em Macapá, ocorre quando o sol projeta sombra através do obelisco — Foto: Fabiana Figueiredo/G1 A arquiteta Márcia Carvalho, de 32 anos, é de Rondônia e mora no Amapá desde 2014. Ela conta que sempre que vai ao monumento, acompanhada de amigos turistas, como a Nelyzeth, ela descobre curiosidades sobre o obelisco. “A gente gosta muito de receber amigos aqui, então sempre que chega um amigo, tem que ter a foto clássica no hemisfério Norte e no hemisfério Sul. Eu fiquei surpresa e muito feliz ao chegar aqui e ver a sombra no marco zero, porque pensei que seria em outra data”, disse. O casal Valderi Régis e Tereza Cristina da Costa, ambos de 56 anos, é do Recife e mora há 7 anos na capital. Eles levaram as netas Mel e Flor para passear no ponto turístico quando se depararam com o fenômeno. Eles contaram com ajuda de um professor que também visitava o local, para entenderem a relação do equinócio com o obelisco. “Essa experiência que estamos tendo agora é a primeira vez. Geralmente tem muita gente, o movimento é maior, e nem acreditei que era hoje”, falou Cristina. Observação do fenômeno do Equinócio foi tranquilo no Marco Zero do Equador nesta terça-feira (20) — Foto: Fabiana Figueiredo/G1 Eles contaram com ajuda de um professor que também visitava o local, para entenderem a relação do equinócio com o obelisco. “Nós sempre visitamos aqui, mas hoje tivemos uma explicação diferenciada, com o professor Magalhães, que nos ajudou a entender o Equinócio. Estar aqui é observar essa maravilha e ter uma ideia mais lógica do que é a linha do equador, não somente imaginária, mas algo visível. É só estar aqui para ver”, finalizou Régis. O alinhamento do Sol com a Linha do Equador acontece duas vezes ao ano, nos meses de março (Equinócio das Águas) e setembro (Equinócio da Primavera). O evento atrai famílias, turistas, estudantes e estudiosos. Apesar de o fenômeno ter sido registrado às 13h15 desta terça, a observação no monumento é possível até 5 dias antes ou depois do dia marcado para o equinócio. Tem alguma notícia para compartilhar? Envie para o Tô Na Rede ! Resumo do dia De segunda a sábado, as notícias que você nã"
+    },
+    {
+      "n": 4,
+      "titulo": "Marco Zero em Macapá: 5 opiniões e 9 fotos",
+      "url": "https://www.minube.com.br/sitio-preferido/marco-zero-a2213208",
+      "dominio": "minube.com.br",
+      "trecho": "Aqui está o monumento que indica o meio do mundo. É de praxe posar para a foto com um pé em cada hemisfério. Monitores acompanham a visita para contar como foram os longos estudos para se chegar ao Marco Zero. Em março, a cidade comemora o equinócio com grande festa no local e ao meio dia o sol se “encaixa” perfeitamente no círculo do topo do monumento. Aqui também pode ser observado um interessante fenômeno chamado de curiolis, se jogar água no chão, verá que em cada hemisfério ela gira para [...] O monumento do Marco Zero é uma edificação em forma de torre, de aproximandamente 30 metros de altura, e na parte superior bem no alto há um círculo oco onde é possível observar o fenômeno do Equinócio, que acontece duas vezes por ano (entre 20 e 21",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Marco Zero - Monumento do equador no Jardim Marco Zero, Macapá, Brasil",
+      "url": "https://pt.aroundus.com/p/6099837-marco-zero",
+      "dominio": "pt.aroundus.com",
+      "trecho": "O obelisco fica ao lado do estádio Zerão, e sua abertura circular enquadra o sol apenas nos equinócios de março e setembro. Nesses dias a sombra cai no chão sobre a linha do Equador, e o Corpo de Bombeiros Militar do Amapá já fez demonstrações de salvamento nas alturas dentro da programação do Equinócio. A comunidade de viajantes curiosos [...] O monumento fica ao lado do estádio Zerão, no bairro Jardim Marco Zero, e não no centro. A abertura do obelisco só se alinha com o sol nos equinócios de março e setembro, por isso vale programar a visita para essas datas. O terreno aberto ao redor oferece pouca sombra. [...] A cada equinócio de março e setembro, o monumento recebe celebrações com apresentações, oficinas e feiras. O Corpo de Bombeiros Militar do Amapá já fez ali demonstrações de salvamento nas alturas. O obelisco fica no bairro Jardim Marco Zero, ao lado do estádio Zerão.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Equinócio de primavera acontece nesta terça e pode ser observado em Macapá - Imediato Online",
+      "url": "https://imediato.ncnews.com.br/2026/09/22/equinocio-de-primavera-acontece-nesta-terca-e-pode-ser-observado-em-macapa",
+      "dominio": "imediato.ncnews.com.br",
+      "trecho": "Em Macapá, o Monumento Marco Zero do Equador é um dos pontos que ajudam a visualizar o fenômeno. A posição da capital, na latitude zero, permite observar a relação entre a incidência da luz solar e a projeção das sombras no monumento. O equinócio acontece duas vezes ao ano, em março e setembro. Enquanto no Hemisfério Sul o fenômeno de setembro marca a chegada da primavera, no Hemisfério Norte ele representa o início do outono. Leia também",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "O sol se encaixa perfeitamente neste monumento.",
+    "gancho_tela": "Sol encaixado no monumento",
+    "assunto_visual": "an obelisco",
+    "gancho_imagem_prompt": "An obelisk monument with a circular opening at the top, standing under a bright sun",
+    "cenas": [
+      {
+        "fala": "O monumento do Marco Zero em Macapá tem um obelisco com uma abertura circular.",
+        "tela": "Marco Zero em Macapá",
+        "imagem_prompt": "An obelisk monument with a circular opening at the top located in Macapa"
+      },
+      {
+        "fala": "Nos equinócios de março e setembro, o sol se alinha exatamente com essa abertura.",
+        "tela": "Equinócios de março e setembro",
+        "imagem_prompt": "The sun aligned perfectly inside the circular opening of an obelisk monument"
+      },
+      {
+        "fala": "Nesse momento, o dia e a noite têm a mesma duração e a sombra cai sobre a linha do Equador.",
+        "tela": "Dia e noite iguais",
+        "imagem_prompt": "The shadow of an obelisk monument falling straight on the ground over a line"
+      }
+    ],
+    "fechamento_fala": "Você visitaria esse lugar no equinócio?",
+    "fechamento_tela": "Visitaria o *Marco Zero*?",
+    "titulo": "O dia em que o sol se encaixa no Marco Zero",
+    "descricao": "O monumento do Marco Zero em Macapá tem um obelisco que enquadra perfeitamente o sol nos equinócios de março e setembro.",
+    "pergunta": "Você já conhecia o Marco Zero de Macapá? 👇",
+    "hashtags": [
+      "macapa",
+      "marcozero",
+      "brasil",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Brasil",
+    "descricao_final": "O monumento do Marco Zero em Macapá tem um obelisco que enquadra perfeitamente o sol nos equinócios de março e setembro.\n\nFontes:\n• agenciaamapa.com.br — https://agenciaamapa.com.br/noticia/25081/equinocio-da-primavera-apice-do-fenomeno-da-passagem-das-estacoes-e-celebrado-por-visitantes-do-monumento-marco-zero-em-macapa\n• agenciaamapa.com.br — https://agenciaamapa.com.br/noticia/22160/de-ovo-em-pe-a-fenomeno-do-equinocio-conheca-o-monumento-marco-zero-do-equador-no-amapa\n• g1.globo.com — https://g1.globo.com/ap/amapa/noticia/visitantes-observam-e-registram-equinocio-em-ponto-turistico-do-ap-sob-forte-sol.ghtml\n• minube.com.br — https://www.minube.com.br/sitio-preferido/marco-zero-a2213208\n• pt.aroundus.com — https://pt.aroundus.com/p/6099837-marco-zero\n• imediato.ncnews.com.br — https://imediato.ncnews.com.br/2026/09/22/equinocio-de-primavera-acontece-nesta-terca-e-pode-ser-observado-em-macapa\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#macapa #marcozero #brasil #curiosidades"
+  },
+  "duracao_estimada": 26,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-30T10:25:09.303Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 264,
+  "mensagens": [
+    264
+  ]
+}

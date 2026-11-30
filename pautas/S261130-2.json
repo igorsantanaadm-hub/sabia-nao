@@ -1,0 +1,154 @@
+{
+  "id": "S261130-2",
+  "criada_em": "2026-11-30T10:25:09.303Z",
+  "status": "aguardando",
+  "tema": "O papel higiénico moderno",
+  "categoria": "objetos do dia a dia",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "O papel higiénico moderno",
+    "categoria": "objetos do dia a dia",
+    "fato": "O papel higiênico em rolo com folhas perfuradas tal como usamos hoje só foi patenteado comercialmente em 1891 por Seth Wheeler nos Estados Unidos.",
+    "por_que_surpreende": "Mostra que um item absolutamente essencial nos banheiros modernos de hoje é uma invenção surpreendentemente recente na história humana.",
+    "busca": "history of toilet paper roll patent 1891 Seth Wheeler",
+    "nota_surpresa": 8,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Em 1891, Seth Wheeler patenteou o rolo de papel higiênico com folhas perfuradas nos Estados Unidos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": true
+      },
+      {
+        "texto": "A invenção teve como base uma patente anterior do próprio Wheeler de 1871 para um rolo de papel de embrulho perfurado.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": true
+      },
+      {
+        "texto": "O novo rolo melhorado de 1891 consistia em folhas conectadas para uso em toalete com incisões em intervalos, servindo como forma de evitar desperdício ao permitir o uso em suportes mais simples.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O rolo de papel higiênico com folhas perfuradas foi patenteado em 1891 por Seth Wheeler nos Estados Unidos, evoluindo a partir de uma patente anterior de papel de embrulho perfurado de 1871.",
+    "ressalvas": "A palavra comercialmente não altera o fato central, mas as fontes enfatizam estritamente a concessão e o registro das patentes em 1871 e 1891 por Seth Wheeler e sua empresa APW.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a patente do papel higiênico perfurado em rolo por Seth Wheeler em 1891 está amplamente confirmado pelas fontes.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "First Modern Perforated Toilet Paper Roll | Visit the Empire State Plaza & New York State Capitol",
+      "url": "https://empirestateplaza.ny.gov/first-modern-perforated-toilet-paper-roll",
+      "dominio": "empirestateplaza.ny.gov",
+      "trecho": "nygov-logo Visit the Empire State Plaza & New York State Capitol First Modern Perforated Toilet Paper Roll Albany In 1891, Seth Wheeler of Albany patented the first modern perforated toilet paper roll, based on his 1871 patent for a perforated roll of wrapping paper. Toilet paper became the flagship product of Wheeler’s company, the Albany Perforated Wrapping Paper Company (later APW).",
+      "completo": "nygov-logo Visit the Empire State Plaza & New York State Capitol First Modern Perforated Toilet Paper Roll Albany In 1891, Seth Wheeler of Albany patented the first modern perforated toilet paper roll, based on his 1871 patent for a perforated roll of wrapping paper. Toilet paper became the flagship product of Wheeler’s company, the Albany Perforated Wrapping Paper Company (later APW). NY Firsts - Toilet paperNY Firsts - Packaged Toilet PaperNY Firsts - Liberty Paper Mills TPNY Firsts - The former Liberty Paper MillsNY Firsts - Albany Perforated Wrapping Paper Ad CONNECT WITH US"
+    },
+    {
+      "n": 2,
+      "titulo": "Who is Zeth (Seth) Wheeler? American entrepreneur and inventor (1838 - 1925) | Biography, Facts, Information, Life, Career, Wiki",
+      "url": "https://peoplepill.com/i/zeth-wheeler",
+      "dominio": "peoplepill.com",
+      "trecho": "Over his career, Wheeler received over a hundred patents in the United States, Canada, and Europe for both machinery and new developments with paper products, including several for improvements with perforations. On December 22, 1891, he patented Toilet-paper roll (Patent No. US465588A)—a toilet paper roll that \"consists of a roll of connected sheets of paper for toilet use, said roll having incisions at intervals extending from the side of the web toward the center.\" [...] Wheeler is also often credited with patenting a bracket to hold those tubes. His other patents include: Fixtures for toilet paper (CA38180A, February 1, 1892), Improvements on portable writing cases (CA14227A, February 21, 1882), Ornamented paper (CA45219A, February 2, 1894), and Machine for folding and interfolding single or superposed sheets (US777761A, December 20, 1904.) Personal life",
+      "completo": "United States of America Zeth (Seth) Wheeler Zeth (Seth) Wheeler Biography Lists Also Viewed Quick Facts Taurus Biography Seth Wheeler or Zeth Wheeler (18 May 1838-22 May 1925) was an American entrepreneur and inventor credited as the inventor of modern commercially available toilet paper. Early life Seth Wheeler was born on May 18, 1838, in Chatham, New York, to Alonzo Wheeler (1805–1867) and Harriet H. Hatch Wheeler (1813–1880). Career In 1871, Wheeler created perforated wrapping paper for which he received a patent on July 25, 1871, (No. US117355A). His patent titled Improvement in wrapping-papers consisted of a \"roll of wrapping-paper with perforations on the line of the division between one sheet and the next, so as to be easily torn apart.\" Before the development of perforated rolled papers, manufacturers would manually cut their paper into sheets, count them out into quires or half-quires, fold them, and tie them up into bundles, such as halfreams or reams. The existing process involved considerable manual labor and expense. In 1877, Wheeler incorporated Albany Perforated Wrapping Company (later known as APW) in a building on the Northwest corner of Montgomery and Colonie Streets in Albany. That building was occupied by Albany Terminal Warehouse after the turn of the century. His firm, APW, also produced cabinets and fixtures for dispensing their rolled papers and it manufactured a medicated paper \"heavily charged with ointment approved by the profession,\" which by the 1880s received positive testimonials from across the country. According to a history of the company published in 1886, \"their specialty is hotel paper with fixture,\" indicating a broader market than just home consumers. Over his career, Wheeler received over a hundred patents in the United States, Canada, and Europe for both machinery and new developments with paper products, including several for improvements with perforations. On December 22, 1891, he patented Toilet-paper roll (Patent No. US465588A)—a toilet paper roll that \"consists of a roll of connected sheets of paper for toilet use, said roll having incisions at intervals extending from the side of the web toward the center.\" Wheeler is also often credited with patenting a bracket to hold those tubes. His other patents include: Fixtures for toilet paper (CA38180A, February 1, 1892), Improvements on portable writing cases (CA14227A, February 21, 1882), Ornamented paper (CA45219A, February 2, 1894), and Machine for folding and interfolding single or superposed sheets (US777761A, December 20, 1904.) Personal life Wheeler was married to his wife Elizabeth Boyd Wheeler (1839–1911) since 1860. The couple had four children: Children Edgar J. Wheeler (1861–1908), Harriet Wheeler Martin (1863–1944), William Alonzo Wheeler (1870–1953), and Seth Wheeler (1878–1941). Death Wheeler died on May 22, 1925, in Albany, New York. By the time he died, APW was a flourishing company with headquarters on Broadway in Albany. In lists Famous American Bankers and Business people Famous Bankers and Business people By field of work Notable American businesspeople By work and/or country Notable American Inventors Notable American Businesspeople United States of America Anna Kalinskaya Anna Kalinskaya Josh Johnson Josh Johnson Frances Tiafoe Frances Tiafoe Nikoloz Basilashvili Nikoloz Basilashvili Dane Strother Dane Strother Pamela Munro Pamela Munro Henry Blanchard Freeman Henry Blanchard Freeman Darren Carrington Darren Carrington Bill Wilmore Bill Wilmore Dmitry Petrovich Maksutov Dmitry Petrovich Maksutov Gale Norton Gale Norton William Dennistoun Murphy William Dennistoun Murphy Frazier Reams Frazier Reams Benny Leonard Benny Leonard Max the Impaler Max the Impaler"
+    },
+    {
+      "n": 3,
+      "titulo": "Patent Shows Right Way to Hang Toilet Paper - Business Insider",
+      "url": "https://www.businessinsider.com/patent-shows-right-way-to-hang-toilet-paper-2015-3",
+      "dominio": "businessinsider.com",
+      "trecho": "The inventor of perforated toilet paper Seth Wheeler illustrated his new and futuristic creation with the paper going up and over the roll. The Google Patents Database also displays a series of diagrams with the toilet paper going over as well. The idea for perforated toilet paper was originally patented by Wheeler’s Albany Perforated Wrapping Paper Company in 1871 and then re-patented again in a roll-form in 1891 as a way of preventing waste. [...] “Since the advent of rolls of paper…many devices designed to prevent waste have been patented; but all effort in this direction has been apart from the roll of paper-namely, in the construction of holders for the rolls provided with means to prevent free unwinding of the roll and cause the sheets to separate singly at their connecting points,” Wheeler wrote in his patent. “My improved roll may be used on the simplest holders.” So now it’s off",
+      "completo": "The “over versus under” toilet paper argument has been waged in bathrooms around everywhere since it was first invented. Plenty of space online in the form of polls and listicles has been dedicated to the proper way to orient our toilet paper. The subject even has its own section on Wikipedia filled with arguments for “over” (reduces the risk of transferring germs, easier to find the end, looks better) versus “under” (tidier appearance, harder for a pet to unravel the roll). And now, thanks to a patent for perforated toilet paper from 1891, we officially have our answer. Spotted by The Huffington Post, writer Owen Williams discovered a picture of the original patent on Monday and shared it with the world. The patent for toilet paper should settle the over vs under debate pic.twitter.com/arZl6l6ALn — Owen Williams (@ow) March 17, 2015 The inventor of perforated toilet paper Seth Wheeler illustrated his new and futuristic creation with the paper going up and over the roll. The Google Patents Database also displays a series of diagrams with the toilet paper going over as well. The idea for perforated toilet paper was originally patented by Wheeler’s Albany Perforated Wrapping Paper Company in 1871 and then re-patented again in a roll-form in 1891 as a way of preventing waste. “Since the advent of rolls of paper…many devices designed to prevent waste have been patented; but all effort in this direction has been apart from the roll of paper-namely, in the construction of holders for the rolls provided with means to prevent free unwinding of the roll and cause the sheets to separate singly at their connecting points,” Wheeler wrote in his patent. “My improved roll may be used on the simplest holders.” So now it’s official — hang your toilet paper accordingly. Jump to"
+    },
+    {
+      "n": 4,
+      "titulo": "Toilet on paper – Seth Wheeler",
+      "url": "https://cartoonbase.com/en/drawings/toilet-on-paper-seth-wheeler",
+      "dominio": "cartoonbase.com",
+      "trecho": "Toilet on paper – Seth Wheeler Toilet on paper – Seth Wheeler Toilet on paper – Seth Wheeler Context Which way should you hang a roll of toilet paper? No, this question is not a matter of personal preference! The official answer comes from the inventor of the concept himself, Seth Wheeler. In June 1891, he filed a patent for toilet paper in roll format. And the accompanying drawings leave no room for doubt. An innovation drawn out [...] The meticulous drawings accompanying the patent application demonstrate that the invention was designed with hygiene and comfort in mind from the very beginning. From the perforated lines for easy tearing, to the cardboard roller in the centre for rotating it, and the recommended direction (last sheet on top to minimise contact with the wall), it was all there. It’s a simple invention that hasn’t been updated in over 130 years, and has played an essential",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "historinha",
+    "gancho_fala": "A invenção que mudou o banheiro moderno.",
+    "gancho_tela": "A patente de 1891",
+    "assunto_visual": "a roll of perforated toilet paper",
+    "gancho_imagem_prompt": "a vintage roll of perforated toilet paper on a simple holder",
+    "cenas": [
+      {
+        "fala": "Em mil oitocentos e noventa e um, Seth Wheeler registrou uma patente nos Estados Unidos.",
+        "tela": "Patente de 1891",
+        "imagem_prompt": "an old paper document with a patent stamp and drawing of a paper roll"
+      },
+      {
+        "fala": "Ele criou o rolo de papel higiênico com folhas perfuradas.",
+        "tela": "Folhas perfuradas",
+        "imagem_prompt": "a roll of perforated toilet paper showing the tearing line clearly"
+      },
+      {
+        "fala": "Tudo começou com uma patente anterior dele de papel de embrulho em mil oitocentos e setenta e um.",
+        "tela": "Ideia de 1871",
+        "imagem_prompt": "a vintage roll of brown wrapping paper with dotted cutting lines"
+      },
+      {
+        "fala": "O novo rolo trazia folhas conectadas com cortes em intervalos.",
+        "tela": "Cortes em intervalos",
+        "imagem_prompt": "close up of toilet paper sheets connected by small incisions"
+      },
+      {
+        "fala": "A ideia servia para evitar desperdício e permitir o uso em suportes mais simples.",
+        "tela": "Evitar desperdício",
+        "imagem_prompt": "a simple metal toilet paper holder mounted on a wall"
+      }
+    ],
+    "fechamento_fala": "Você rasga muito papel na hora de usar?",
+    "fechamento_tela": "E *você*?",
+    "titulo": "Quem inventou o papel higiênico perfurado?",
+    "descricao": "Em 1891, Seth Wheeler patenteou nos Estados Unidos o rolo de papel higiênico com folhas perfuradas para evitar desperdício.",
+    "pergunta": "Você costuma puxar muito papel de uma vez só? 👇",
+    "hashtags": [
+      "banheiro",
+      "invencoes",
+      "curiosidades",
+      "historia"
+    ],
+    "produto": "",
+    "serie": "Arquivo Origem",
+    "descricao_final": "Em 1891, Seth Wheeler patenteou nos Estados Unidos o rolo de papel higiênico com folhas perfuradas para evitar desperdício.\n\nFontes:\n• empirestateplaza.ny.gov — https://empirestateplaza.ny.gov/first-modern-perforated-toilet-paper-roll\n• peoplepill.com — https://peoplepill.com/i/zeth-wheeler\n• businessinsider.com — https://www.businessinsider.com/patent-shows-right-way-to-hang-toilet-paper-2015-3\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#banheiro #invencoes #curiosidades #historia"
+  },
+  "duracao_estimada": 34,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-11-30T10:25:09.303Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 265,
+  "mensagens": [
+    265
+  ]
+}
