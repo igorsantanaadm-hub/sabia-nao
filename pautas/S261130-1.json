@@ -1,7 +1,7 @@
 {
   "id": "S261130-1",
   "criada_em": "2026-11-30T10:25:09.303Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "O relógio de sol do Equador",
   "categoria": "Brasil",
   "nota": 9,
@@ -155,10 +155,16 @@
     {
       "ts": "2026-11-30T10:25:09.303Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-11-30T10:31:26.735Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 264,
   "mensagens": [
     264
-  ]
+  ],
+  "aprovada_em": "2026-11-30T10:31:26.735Z",
+  "producao_pedida": "2026-11-30T10:31:26.735Z"
 }
