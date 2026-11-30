@@ -1,7 +1,7 @@
 {
   "id": "S261130-2",
   "criada_em": "2026-11-30T10:25:09.303Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "O papel higiénico moderno",
   "categoria": "objetos do dia a dia",
   "nota": 8.3,
@@ -149,12 +149,47 @@
     {
       "ts": "2026-11-30T10:35:25.332Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-30T10:39:03.900Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 265,
   "mensagens": [
-    265
+    265,
+    273
   ],
   "aprovada_em": "2026-11-30T10:35:25.332Z",
-  "producao_pedida": "2026-11-30T10:35:25.332Z"
+  "producao_pedida": "2026-11-30T10:35:25.332Z",
+  "serie_numero": 3,
+  "video": {
+    "produzido_em": "2026-11-30T10:39:03.900Z",
+    "duracao": 34.333333,
+    "tamanho_mb": 5.8,
+    "file_id": "BAACAgEAAxkDAAIBEWsNUkeP62vRhE63WpzmcKfvGOuPAALQCAAC_-poRIvSm2zi4HYHPQQ",
+    "telegram_msg": 273,
+    "prompts": [
+      "a vintage roll of perforated toilet paper on a simple holder",
+      "an old paper document with a patent stamp and drawing of a paper roll",
+      "a roll of perforated toilet paper showing the tearing line clearly",
+      "a vintage roll of brown wrapping paper with dotted cutting lines",
+      "close up of toilet paper sheets connected by small incisions",
+      "a simple metal toilet paper holder mounted on a wall"
+    ],
+    "minutos_producao": 2.9,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-saltitante.mp3",
+      "id": "propria-saltitante",
+      "titulo": "Sabia Não? — saltitante",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }

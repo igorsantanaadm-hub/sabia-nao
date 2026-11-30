@@ -85,3 +85,4 @@
 {"video_id":"S261130-1","data":"2026-11-30T10:35:02.227Z","status":"aprovado","titulo":"O dia em que o sol se encaixa no Marco Zero","duracao":27.5,"categoria":"Brasil"}
 {"video_id":"S261130-1","data":"2026-11-30T10:35:24.389Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-11-30T15:00:00.000Z","titulo":"O dia em que o sol se encaixa no Marco Zero"}
 {"video_id":"S261130-1","data":"2026-11-30T10:35:25.094Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-11-30T15:00:00.000Z","titulo":"O dia em que o sol se encaixa no Marco Zero"}
+{"video_id":"S261130-2","data":"2026-11-30T10:39:03.900Z","status":"aguardando_aprovacao","categoria":"objetos do dia a dia","duracao":34.333333,"gancho":"A invenção que mudou o banheiro moderno.","titulo":"Quem inventou o papel higiênico perfurado?","cenas":5,"imagens":6,"minutos_producao":2.9,"trilha":"propria-saltitante.mp3"}
