@@ -1,7 +1,7 @@
 {
   "id": "S261130-1",
   "criada_em": "2026-11-30T10:25:09.303Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "O relógio de sol do Equador",
   "categoria": "Brasil",
   "nota": 9,
@@ -159,12 +159,45 @@
     {
       "ts": "2026-11-30T10:31:26.735Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-11-30T10:34:10.481Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 264,
   "mensagens": [
-    264
+    264,
+    268
   ],
   "aprovada_em": "2026-11-30T10:31:26.735Z",
-  "producao_pedida": "2026-11-30T10:31:26.735Z"
+  "producao_pedida": "2026-11-30T10:31:26.735Z",
+  "serie_numero": 2,
+  "video": {
+    "produzido_em": "2026-11-30T10:34:10.481Z",
+    "duracao": 27.5,
+    "tamanho_mb": 4.1,
+    "file_id": "BAACAgEAAxkDAAIBDGsNUSLRM8BQUlnPVOUfSw5aeDrOAALOCAAC_-poRPa5_nFwnX-qPQQ",
+    "telegram_msg": 268,
+    "prompts": [
+      "Close-up of an obelisco as the clear main subject, An obelisk monument with a circular opening at the top, standing under a bright sun",
+      "An obelisk monument with a circular opening at the top located in Macapa",
+      "The sun aligned perfectly inside the circular opening of an obelisk monument",
+      "The shadow of an obelisk monument falling straight on the ground over a line"
+    ],
+    "minutos_producao": 2,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-alegre.mp3",
+      "id": "propria-alegre",
+      "titulo": "Sabia Não? — alegre",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "ukulele com palmas (116 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
