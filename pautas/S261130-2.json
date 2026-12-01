@@ -1,7 +1,7 @@
 {
   "id": "S261130-2",
   "criada_em": "2026-11-30T10:25:09.303Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "O papel higiénico moderno",
   "categoria": "objetos do dia a dia",
   "nota": 8.3,
@@ -153,6 +153,10 @@
     {
       "ts": "2026-11-30T10:39:03.900Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-01T11:22:30.904Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 265,
@@ -190,6 +194,7 @@
       "adicionada_em": "2026-11-22T16:08:06.208Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-01T11:22:30.904Z"
   }
 }

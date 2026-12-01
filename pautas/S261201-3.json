@@ -1,7 +1,7 @@
 {
   "id": "S261201-3",
   "criada_em": "2026-12-01T11:19:44.766Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A atmosfera de Plutão",
   "categoria": "espaço",
   "nota": 8.7,
@@ -166,10 +166,16 @@
     {
       "ts": "2026-12-01T11:19:44.766Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-01T11:22:33.123Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 278,
   "mensagens": [
     278
-  ]
+  ],
+  "aprovada_em": "2026-12-01T11:22:33.123Z",
+  "producao_pedida": "2026-12-01T11:22:33.123Z"
 }

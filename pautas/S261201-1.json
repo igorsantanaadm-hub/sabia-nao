@@ -1,7 +1,7 @@
 {
   "id": "S261201-1",
   "criada_em": "2026-12-01T11:19:44.766Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A maior caverna do mundo no Vietnã",
   "categoria": "ciência do cotidiano",
   "nota": 10,
@@ -168,10 +168,16 @@
     {
       "ts": "2026-12-01T11:19:44.766Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-01T11:22:32.244Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 276,
   "mensagens": [
     276
-  ]
+  ],
+  "aprovada_em": "2026-12-01T11:22:32.244Z",
+  "producao_pedida": "2026-12-01T11:22:32.244Z"
 }
