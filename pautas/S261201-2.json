@@ -1,0 +1,201 @@
+{
+  "id": "S261201-2",
+  "criada_em": "2026-12-01T11:19:44.766Z",
+  "status": "aguardando",
+  "tema": "A ilha brasileira que muda de lugar",
+  "categoria": "Brasil",
+  "nota": 9,
+  "ideia": {
+    "tema": "A ilha brasileira que muda de lugar",
+    "categoria": "Brasil",
+    "fato": "A Ilha do Bananal, localizada no estado do Tocantins, é considerada a maior fluvial do mundo, delimitada por braços do rio Araguaia que mudam de curso constantemente.",
+    "por_que_surpreende": "Destaca uma gigantesca feição geográfica brasileira cercada por água doce.",
+    "busca": "Ilha do Bananal maior ilha fluvial do mundo Tocantins",
+    "nota_surpresa": 8,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A Ilha do Bananal, localizada no estado do Tocantins, é considerada a maior ilha fluvial do mundo, delimitada por braços do rio Araguaia.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 6,
+        "primaria": true
+      },
+      {
+        "texto": "A ilha é delimitada especificamente pelos rios Araguaia e Javaés.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "independentes": 5,
+        "primaria": true
+      },
+      {
+        "texto": "Possui uma área de cerca de 20.000 quilômetros quadrados.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "Parte da ilha fica inundada durante os meses de cheia devido à variação no volume dos rios.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          4,
+          5
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "A Ilha do Bananal, localizada no estado do Tocantins, é considerada a maior ilha fluvial do mundo, delimitada pelos rios Araguaia e Javaés.",
+    "ressalvas": "O fato proposto menciona apenas braços do rio Araguaia, mas as fontes especificam que ela é delimitada pelos rios Araguaia e seu afluente Javaés.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente confirmado pelas fontes apresentadas, com pequenos ajustes de precisão geográfica contemplados.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Ilha do Bananal - Turismo Tocantins",
+      "url": "https://turismotocantins.com/pontos-turisticos/ilha-do-bananal",
+      "dominio": "turismotocantins.com",
+      "trecho": "A Ilha do Bananal, a maior ilha genuinamente fluvial do mundo, possui cerca de 20.000 km² (1.916.225 hectares). Está situada no estado brasileiro do Tocantins, sendo delimitada pelos rios Araguaia e Javaés. A ilha é subdividida entre os municípios de Formoso do Araguaia, Lagoa da Confusão e Pium. Além disso, Bananal marca a divisa entre Tocantins e os estados de Mato Grosso (rio Araguaia) e Goiás (porção sul do rio Javaés). A tríplice divisa entre Tocantins, Mato Grosso e Pará está localizada",
+      "completo": "Ir para o conteúdo Edit Content Login Cadastrar Ponto Turístico Ilha do Bananal Geografia e Localização A Ilha do Bananal, a maior ilha genuinamente fluvial do mundo, possui cerca de 20.000 km² (1.916.225 hectares). Está situada no estado brasileiro do Tocantins, sendo delimitada pelos rios Araguaia e Javaés. A ilha é subdividida entre os municípios de Formoso do Araguaia, Lagoa da Confusão e Pium. Além disso, Bananal marca a divisa entre Tocantins e os estados de Mato Grosso (rio Araguaia) e Goiás (porção sul do rio Javaés). A tríplice divisa entre Tocantins, Mato Grosso e Pará está localizada na foz do rio Javaés, no extremo norte da ilha. Geograficamente, a ilha se encontra entre as latitudes 9°44’S e 12°49’S e as longitudes 49°52’O e 50°44’O. Reservas e Populações Indígenas Desde 1959, a Ilha do Bananal é uma reserva ambiental brasileira e, desde 1993, é reconhecida como Reserva da Biosfera pela UNESCO e como uma zona úmida de importncia internacional pela Convenção de Ramsar. A ilha é ocupada por diversas reservas: Terra Indígena Parque do Araguaia : Cobre toda a porção sul e grande parte da porção oeste até a latitude da cidade de Santa Terezinha (MT). Parque Nacional do Araguaia : Abrange as porções norte e nordeste da ilha. Terra Indígena Inãwébohona : Sobrepõe-se ao Parque Nacional do Araguaia, localizada na porção nordeste da ilha. Terra Indígena Utaria Wyhyna/Iròdu Iràna : Também sobrepõe-se ao Parque Nacional do Araguaia e está situada na porção norte da ilha. Toda a Ilha do Bananal é considerada terra da União, formando o maior complexo de reservas do Tocantins. Entre os povos indígenas presentes estão os Carajás, Javaés, Tapirapés, Tuxás e Avá-Canoeiros, conhecidos localmente como Cara-Preta. Há aproximadamente quinze aldeias indígenas na ilha, sendo a maior a Aldeia Santa Isabel do Morro, próxima à cidade de São Félix do Araguaia, Mato Grosso. Acesso e Infraestrutura O acesso à Ilha do Bananal se dá por meio da rodovia BR-242 (Transbananal), da Transaraguaia (extensão não oficial da TO-255), e de uma estrada sem nome que liga a Aldeia Santa Isabel do Morro ao extremo sul da ilha, margeando os rios Araguaia e Caracol. História Descoberta em 26 de julho de 1773 pelo sertanista José Pinto Fonseca, a ilha foi inicialmente chamada de “ilha Sant’Ana”. Posteriormente, passou a ser conhecida como Bananal, devido à abundncia de bananais. Clima e Hidrografia O clima é tropical quente semiúmido, com temperaturas variando entre máximas de 38°C (agosto a setembro) e mínimas de 22°C (julho). A ilha possui duas estações bem definidas: o inverno (novembro a abril), caracterizado por chuvas intensas, e o verão (maio a outubro), marcado pela seca. A umidade relativa do ar oscila entre 60% (julho) e 80% (período chuvoso). Durante os meses de janeiro a março, parte da ilha fica inundada devido à cheia do rio Araguaia, com chuvas que correspondem a cerca de 50% do total anual. A ilha é banhada pelos rios Araguaia, Javaés, Jaburu, Riozinho, Urubu, Randi-Toró, Barreiro, Vinte e Três e Mururé. Fauna e Flora A Ilha do Bananal é um dos santuários ecológicos mais importantes do Brasil, situando-se na transição entre a Floresta Amazônica e o cerrado, o que resulta em uma fauna e flora diversificadas. Entre os animais, destacam-se a onça-pintada, o boto, o uirapuru, a garça-azul e a tartaruga-da-amazônia. A flora inclui várias espécies de orquídeas terrestres e árvores como maçaranduba, piaçava e canjerana. A vegetação predominante é composta por campos (varjões), cerrado, mata seca de transição, matas ciliares de igapó, vegetação de encostas secas e bancos de areia. Populações Indígenas e Cultura A Ilha do Bananal é habitada por grupos indígenas desde antes da descoberta do Brasil. Atualmente, as etnias Karajá-Javaé, Avá-Canoeiro e Tapirapé predominam nas aldeias da ilha, ocupando as Terras Indígenas Parque do Araguaia e Inãwébohona. Na “Mata do Mamão”, localizada no centro-norte da ilha, vive um grupo de Avá-Canoeiros que permanece isolad"
+    },
+    {
+      "n": 2,
+      "titulo": "TO - Ilha do Bananal no rio Araguaia: a maior ilha fluvial do mundo ameaçada por atividade madeireira e pecuária - Mapa de Conflitos Envolvendo Injustiça Ambiental e Saúde no Brasil",
+      "url": "https://mapadeconflitos.ensp.fiocruz.br/conflito/to-ilha-do-bananal-no-rio-araguaia-a-maior-ilha-fluvial-do-mundo-ameacada-por-atividade-madeireira-e-pecuaria",
+      "dominio": "mapadeconflitos.ensp.fiocruz.br",
+      "trecho": "A Ilha do Bananal está situada entre os estados de Tocantins e Mato Grosso, cabendo sua jurisdição ao Estado do Tocantins, com uma área de aproximadamente 2 milhões de hectares sendo considerada a maior ilha fluvial do mundo e com uma rica biodiversidade. É delimitada por um lado pelo rio Araguaia e por outro pelo seu afluente o rio Javaés. Foi descoberta em 26 de julho de 1773 por José Pinto Fonseca. No entanto há mais de 400 anos já residiam nesta Ilha povos indígenas, principalmente as [...] Além dos Avá – Canoeiro, as etnias mais presentes na Ilha do Bananal são os Javaé e os Karajá. A Ilha do Bananal ou InÿOlona (o lugar de onde surgiram os inÿ), como é nomeada pela população indígena, tem a totalidade de seu espaço ocupada pelos Karajá e Javaé. Os primeiros vivem principalmente nas aldeias localizadas na parte ocidental, principalmente na margem do rio Araguaia. Os Javaé, por sua v",
+      "completo": "Pular para o conteúdo ![Mapa de Conflitos Envolvendo Injustiça Ambiental e Saúde no Brasil](https://mapadeconflitos.ensp.fiocruz.br/) TO – Ilha do Bananal no rio Araguaia: a maior ilha fluvial do mundo ameaçada por atividade madeireira e pecuária Síntese Contexto Ampliado Fontes UF: TO Município Atingido: Tocantinópolis (TO) Outros Municípios: Lagoa da Confusão (TO), Pium (TO), Tocantinópolis (TO) População: Povos indígenas Atividades Geradoras do Conflito: Barragens e hidrelétricas, Hidrovias, rodovias, ferrovias, complexos/terminais portuários e aeroportos, Pecuária Impactos Socioambientais: Alteração no ciclo reprodutivo da fauna, Desmatamento e/ou queimada, Erosão do solo, Invasão / dano a área protegida ou unidade de conservação, Mudanças climáticas, Poluição do solo Síntese A Ilha do Bananal está situada entre os estados de Tocantins e Mato Grosso, cabendo sua jurisdição ao Estado do Tocantins, com uma área de aproximadamente 2 milhões de hectares sendo considerada a maior ilha fluvial do mundo e com uma rica biodiversidade. É delimitada por um lado pelo rio Araguaia e por outro pelo seu afluente o rio Javaés. Foi descoberta em 26 de julho de 1773 por José Pinto Fonseca. No entanto há mais de 400 anos já residiam nesta Ilha povos indígenas, principalmente as etnias Karajá e Javaé. Atualmente a Ilha do Bananal encontra-se dividida em Parque Nacional do Araguaia ao norte com 562.000 ha e Terra Indígena (TI) do Araguaia ao sul com 1.528.000 ha, sendo que o período transcorrido desde a criação do parque e da terra indígena foi marcado por conflitos entre FUNAI e IBAMA em função da demarcação do território. A existência da criação de gado no interior da Ilha do Bananal, atualmente nos limites do PARNA do Araguaia e na TI, ocorre desde a década de 1930 , quando os criadores de gado da região já procuravam as terras da ilha para pastagem, introduzidos no período da seca e retirados no início chuvoso. Estima-se que a ocupação de não-brancos na área indígena e na área do parque acelerou-se de tal forma que segundo cálculos da Funai no ano de 1991, havia aproximadamente 150.000 mil cabeças de gado na Ilha?. Contexto Ampliado Em 2008, o Ministério Público Federal no Tocantins (MPF-TO) foi informado da entrada ilegal de caravanas de pescadores na Ilha do Bananal, usando como acesso a aldeia indígena Boto Velho. Além dos Avá – Canoeiro, as etnias mais presentes na Ilha do Bananal são os Javaé e os Karajá. A Ilha do Bananal ou InÿOlona (o lugar de onde surgiram os inÿ), como é nomeada pela população indígena, tem a totalidade de seu espaço ocupada pelos Karajá e Javaé. Os primeiros vivem principalmente nas aldeias localizadas na parte ocidental, principalmente na margem do rio Araguaia. Os Javaé, por sua vez, vivem no interior da ilha e na margem do rio Javaés, o braço menor do rio Araguaia, que contorna a ilha no lado oriental. A ocupação dessa ilha por representantes dessas sociedades indígenas data de pelo menos 400 anos, durante os quais diversas fronteiras econômicas levaram esses índios a uma situação social e cultural bastante crítica (Maciel, 2006). Nos últimos anos, os Avá-Canoeiro do Tocantins têm sofrido o impacto da hidrelétrica de Serra da Mesa, operada por Furnas Centrais Elétricas S.A., subsidiária da Eletrobrás. A hidrelétrica é vizinha e contígua a TI Avá-Canoeiro. O processo de regularização das terras dos Avá-Canoeiro do Tocantins teve início por meio da portaria assinada pelo presidente da FUNAI em 8 de abril de 1985, que interditou, para fins de atração, uma área de 38.000 hectares localizada nos municípios de Cavalcante e Minaçu (GO). A portaria destinava-se a preservar as áreas de perambulação dos Avá-Canoeiro, ainda arredios, e a área então ocupada pelo grupo que fez o contato em 1983. Posteriormente, por meio de uma portaria assinada pelo ministro da Justiça em 02 de outubro de 1996, a área denominada Terra Indígena Avá-Canoeiro foi declarada como de posse permanente dos índios. A área encontra-se, no entanto,"
+    },
+    {
+      "n": 3,
+      "titulo": "Ilha do Bananal: Melhor Época, Atrativos e Curiosidades Sobre a Maior Ilha Fluvial do Mundo",
+      "url": "https://freeway.tur.br/blog/ilha-do-bananal-viagem-turismo",
+      "dominio": "freeway.tur.br",
+      "trecho": "A Ilha do Bananal, localizada no estado do Tocantins, é um dos maiores tesouros naturais do Brasil e detentora de um título impressionante: é a maior ilha fluvial do mundo. Situada entre os rios Araguaia e Javaés, essa joia da biodiversidade é um verdadeiro paraíso para quem busca aventuras, contato com a natureza e a rica cultura dos povos indígenas. [...] Chegar à Ilha do Bananal requer planejamento, mas a experiência vale a pena para quem busca explorar esse paraíso natural. O principal ponto de acesso é a cidade de Caseara, no Tocantins, localizada às margens do rio Araguaia. Outra alternativa é partir de São Félix do Araguaia, no Mato Grosso, dependendo da região que você deseja explorar. [...] Viaje com a Freeway para a Ilha do Bananal, um destino exótico e cheio de história, localizado no coração do Brasil, no estado do Tocantins. Com sua biodiversidade exuberante e cultura local ",
+      "completo": "A Ilha do Bananal, localizada no estado do Tocantins, é um dos maiores tesouros naturais do Brasil e detentora de um título impressionante: é a maior ilha fluvial do mundo. Situada entre os rios Araguaia e Javaés, essa joia da biodiversidade é um verdadeiro paraíso para quem busca aventuras, contato com a natureza e a rica cultura dos povos indígenas. Além de sua importância ambiental, a Ilha do Bananal é um destino turístico fascinante, repleto de paisagens deslumbrantes, fauna e flora e curiosidades que despertam a atenção de visitantes de todo o mundo. Neste artigo, vamos ver a melhor época para visitá-la, os principais atrativos e algumas curiosidades que tornam este local tão especial. Prepare-se para descobrir um lugar mágico, onde a natureza se revela em sua forma mais exuberante. Como ir à Ilha do Bananal? Chegar à Ilha do Bananal requer planejamento, mas a experiência vale a pena para quem busca explorar esse paraíso natural. O principal ponto de acesso é a cidade de Caseara, no Tocantins, localizada às margens do rio Araguaia. Outra alternativa é partir de São Félix do Araguaia, no Mato Grosso, dependendo da região que você deseja explorar. O aeroporto mais próximo é o de Palmas, capital do Tocantins, de onde é possível alugar um carro ou pegar um ônibus para Caseara, que fica a cerca de 260 km de distância. Para quem prefere viajar por terra, o trajeto pode ser feito pela TO-080, que liga Palmas a Caseara. As estradas são asfaltadas em grande parte, mas podem apresentar condições rústicas durante a estação chuvosa. O acesso à ilha é feito por barcos e o trajeto pelo rio Araguaia é uma atração à parte, com paisagens deslumbrantes. Vale lembrar que a Ilha do Bananal está localizada em uma área protegida, que inclui o Parque Nacional do Araguaia e terras indígenas como o Parque do Cantão e a Terra Indígena Javaés. Por isso, é necessário obter autorizações específicas para visitar algumas áreas, especialmente as terras indígenas. Para garantir uma visita segura e respeitosa, recomenda-se contratar um guia local ou agências especializadas que sigam as normas ambientais e culturais. Qual a melhor época para viajar à ilha do Bananal? A melhor época para visitar a Ilha do Bananal é durante a estação seca, que ocorre entre os meses de maio e setembro. Nesse período, os níveis dos rios Araguaia e Javaés estão mais baixos, facilitando o acesso e a realização de atividades como trilhas, observação de fauna e flora e pesca esportiva. Além disso, o clima é mais estável, com menos chuvas, o que torna as paisagens ainda mais exuberantes e permite uma experiência mais confortável para os visitantes. Por outro lado, a estação chuvosa, que vai de outubro a abril, pode dificultar o deslocamento em algumas áreas, pois os rios transbordam e parte da ilha fica alagada. Apesar disso, a paisagem ganha um visual, com uma rica biodiversidade que atrai fotógrafos e amantes da natureza. Se o objetivo é aproveitar o turismo e a infraestrutura da região com maior facilidade, a estação seca é a escolha ideal. Já para quem busca uma experiência mais imersiva e não se importa com desafios, a estação chuvosa também oferece um cenário incrível. O que fazer na Ilha do Bananal? A Ilha do Bananal oferece uma variedade de atividades para quem busca explorar sua riqueza natural e cultural. Listamos algumas das melhores experiências para aproveitar na maior ilha fluvial do mundo: Trilhas na Ilha do Bananal Os cenários das trilhas são diversificados, passando por áreas de cerrado, campos alagados, florestas de galeria e praias fluviais, proporcionando uma experiência única com vários ecossistemas. Durante as caminhadas, é possível avistar uma rica fauna, incluindo araras, capivaras e até onças-pintadas, além de uma flora exuberante. A presença de guias locais experientes é indispensável, garantindo não apenas a segurança dos visitantes, mas também uma imersão cultural e ambiental, com explicações sobre a fauna, a flora e a história da ilha. Entre as trilhas "
+    },
+    {
+      "n": 4,
+      "titulo": "Ilha do Bananal: conheça todos os encantos da maior ilha fluvial do mundo que fica no Tocantins - Curta Mais - Goiânia",
+      "url": "https://curtamais.com.br/goiania/ilha-do-bananal-conheca-todos-os-encantos-da-maior-ilha-fluvial-do-mundo-que-fica-no-tocantins",
+      "dominio": "curtamais.com.br",
+      "trecho": "Ela é a maior ilha genuinamente fluvial do mundo e tem o nome de Ilha do Bananal em razão da existência de extensos bananais. É uma atração perfeita para os viajantes que amam o contato com natureza pura e preservada. A Ilha do Bananal tem cerca de vinte mil quilômetros quadrados de área (1 916 225 hectares). O local é uma reserva ambiental brasileira desde 1959 e é considerada Reserva da Biosfera pela UNESCO desde 1993.A região é também uma das zonas úmidas de importncia internacional, [...] A maior ilha fluvial do mundo, fica em grande parte do ano submersa, ressurgindo exuberante a cada período de seca e trazendo, praticamente intocada, uma riquíssima biodiversidade – resultado do encontro entre a Floresta Amazônica e o Cerrado, que é cientificamente chamado de ecotono. Por ser um local privilegiado com diversas belezas naturais e ainda alguns tesouros históricos, a ilha pode oferecer",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "A maior ilha fluvial do mundo fica no Brasil: como dois rios formam a gigantesca Ilha do Bananal, no Tocantins, com cerca de 20 mil quilômetros quadrados - Correio Braziliense",
+      "url": "https://www.correiobraziliense.com.br/cbradar/ilha-do-bananal-maior-ilha-fluvial-do-mundo-no-tocantins",
+      "dominio": "correiobraziliense.com.br",
+      "trecho": "Com cerca de 20 mil quilômetros quadrados, a Ilha do Bananal, localizada no Tocantins, é considerada a maior ilha genuinamente fluvial do mundo. Cercada pelos rios Araguaia e Javaés, essa gigantesca extensão de terra apresenta paisagens que se transformam conforme as cheias e as secas. Além de sua dimensão impressionante, a ilha abriga comunidades indígenas e uma rica biodiversidade. Como dois rios formam a maior ilha fluvial do mundo? [...] Situada na porção sudoeste do Tocantins, próxima à divisa com Mato Grosso, a ilha apresenta um formato alongado e terrenos predominantemente planos. Essa característica favorece o espalhamento das águas durante as cheias, criando extensas áreas inundáveis. Sua paisagem fluvial está diretamente relacionada às mudanças no volume dos rios que a cercam. As cheias transformam a paisagem durante vários meses do ano [...] Os aproximadamente 20 mil quilômetr",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Maior ilha fluvial do mundo fica no Brasil e é um centro turístico que merece sua visita - Correio Braziliense - Aqui",
+      "url": "https://www.correiobraziliense.com.br/aqui/2025/07/29/maior-ilha-fluvial-do-mundo-fica-no-brasil-e-e-um-centro-turistico-que-merece-sua-visita",
+      "dominio": "correiobraziliense.com.br",
+      "trecho": "Localizada no coração do Brasil, a Ilha do Bananal se destaca como a maior ilha fluvial do mundo, ocupando uma posição geográfica única entre os estados de Tocantins e Mato Grosso. Cercada pelos rios Araguaia e Javaés, esta gigantesca ilha abriga uma biodiversidade impressionante, além de uma rica cultura desenvolvida por diversos povos indígenas. A importncia natural e cultural do local atrai pesquisadores, turistas e amantes da natureza interessados em explorar cenários pouco comuns. [...] O título de maior ilha fluvial é atribuído à Ilha do Bananal por suas dimensões extraordinárias. Com uma área aproximada de 20 mil quilômetros quadrados, o território da ilha supera em tamanho diversos países e muitas outras ilhas conhecidas globalmente. Diferente de ilhas marítimas, a Ilha do Bananal é cercada por grandes cursos de água doce, o que contribui para sua rica variedade de ecossistemas. ",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Ilha do Bananal: o que é, formação, características e importância geográfica",
+      "url": "https://suapesquisa.com/geografia_do_brasil/ilha_bananal.htm",
+      "dominio": "suapesquisa.com",
+      "trecho": "Localização e definição A Ilha do Bananal está situada no centro do Brasil, entre os estados do Tocantins e de Mato Grosso, sendo delimitada pelos rios Araguaia e Javaés. Trata-se da maior ilha fluvial do mundo, com aproximadamente 20 mil quilômetros quadrados de extensão, o que a torna um espaço de grande relevncia geográfica e ambiental.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "escala",
+    "gancho_fala": "Uma ilha gigante no meio de rios.",
+    "gancho_tela": "Ilha fluvial gigante",
+    "assunto_visual": "an island in a river",
+    "gancho_imagem_prompt": "an island in a wide river surrounded by dense green forest, an island in a river",
+    "cenas": [
+      {
+        "fala": "A Ilha do Bananal fica no estado do Tocantins.",
+        "tela": "Tocantins",
+        "imagem_prompt": "a map outline of Tocantins state highlighting a large river island, an island in a river"
+      },
+      {
+        "fala": "Ela é considerada a maior ilha fluvial do mundo.",
+        "tela": "Maior do mundo",
+        "imagem_prompt": "aerial view of a massive green river island between wide blue rivers, an island in a river"
+      },
+      {
+        "fala": "A área tem cerca de vinte mil quilômetros quadrados.",
+        "tela": "20.000 km²",
+        "imagem_prompt": "vast green landscape of a river island seen from high above, an island in a river"
+      },
+      {
+        "fala": "Ela é delimitada pelos rios Araguaia e Javaés.",
+        "tela": "Rios Araguaia e Javaés",
+        "imagem_prompt": "two rivers meeting around a large green landmass, an island in a river"
+      },
+      {
+        "fala": "Parte da ilha fica inundada nos meses de cheia.",
+        "tela": "Inundada na cheia",
+        "imagem_prompt": "part of a green river island flooded with shallow water, an island in a river"
+      }
+    ],
+    "fechamento_fala": "Você conhecia essa ilha gigante?",
+    "fechamento_tela": "Ilha do Bananal",
+    "titulo": "A maior ilha fluvial do mundo fica no Brasil",
+    "descricao": "A Ilha do Bananal no Tocantins é a maior ilha fluvial do mundo com vinte mil quilômetros quadrados.",
+    "pergunta": "Você já visitou o Tocantins? 👇",
+    "hashtags": [
+      "ilha",
+      "tocantins",
+      "brasil",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Brasil",
+    "descricao_final": "A Ilha do Bananal no Tocantins é a maior ilha fluvial do mundo com vinte mil quilômetros quadrados.\n\nFontes:\n• turismotocantins.com — https://turismotocantins.com/pontos-turisticos/ilha-do-bananal\n• mapadeconflitos.ensp.fiocruz.br — https://mapadeconflitos.ensp.fiocruz.br/conflito/to-ilha-do-bananal-no-rio-araguaia-a-maior-ilha-fluvial-do-mundo-ameacada-por-atividade-madeireira-e-pecuaria\n• freeway.tur.br — https://freeway.tur.br/blog/ilha-do-bananal-viagem-turismo\n• curtamais.com.br — https://curtamais.com.br/goiania/ilha-do-bananal-conheca-todos-os-encantos-da-maior-ilha-fluvial-do-mundo-que-fica-no-tocantins\n• correiobraziliense.com.br — https://www.correiobraziliense.com.br/cbradar/ilha-do-bananal-maior-ilha-fluvial-do-mundo-no-tocantins\n• correiobraziliense.com.br — https://www.correiobraziliense.com.br/aqui/2025/07/29/maior-ilha-fluvial-do-mundo-fica-no-brasil-e-e-um-centro-turistico-que-merece-sua-visita\n• suapesquisa.com — https://suapesquisa.com/geografia_do_brasil/ilha_bananal.htm\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#ilha #tocantins #brasil #curiosidades"
+  },
+  "duracao_estimada": 24,
+  "alertas": [
+    "duração estimada de 24 s, fora da faixa de 25 a 45 s"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-01T11:19:44.766Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 277,
+  "mensagens": [
+    277
+  ]
+}

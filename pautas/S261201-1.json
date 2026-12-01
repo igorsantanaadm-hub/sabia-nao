@@ -1,0 +1,177 @@
+{
+  "id": "S261201-1",
+  "criada_em": "2026-12-01T11:19:44.766Z",
+  "status": "aguardando",
+  "tema": "A maior caverna do mundo no Vietnã",
+  "categoria": "ciência do cotidiano",
+  "nota": 10,
+  "ideia": {
+    "tema": "A maior caverna do mundo no Vietnã",
+    "categoria": "ciência do cotidiano",
+    "fato": "A caverna Son Doong, no Vietnã, é tão colossal que possui seu próprio sistema climático interno, com nuvens próprias sendo geradas em seu interior.",
+    "por_que_surpreende": "É difícil imaginar um espaço subterrâneo grande o suficiente para ter seu próprio microclima e nuvens.",
+    "busca": "Son Doong cave own weather clouds",
+    "nota_surpresa": 10,
+    "nota_visual": 10,
+    "nota_checavel": 10,
+    "nota": 10
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A caverna Son Doong, no Vietnã, é colossal e possui seu próprio sistema climático interno, com nuvens sendo geradas em seu interior.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 6,
+        "primaria": false
+      },
+      {
+        "texto": "O calor que entra pelos colapsos do teto (dolinas) atinge o rio subterrâneo, gerando vapor e nuvens.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          5,
+          6,
+          7
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "As nuvens e a névoa também se formam pelo encontro de ar quente e úmido com ar mais frio vindo de fora.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          6
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "A caverna Son Doong, no Vietnã, possui um sistema climático próprio e gera nuvens em seu interior, impulsionadas pelo encontro de massas de ar ou pelo calor das dolinas evaporando a água do rio subterrâneo.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "O fato central e os mecanismos de formação das nuvens estão amplamente confirmados por múltiplas fontes confiáveis.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Weather in Son Doong cave",
+      "url": "https://www.weatherapi.com/",
+      "dominio": "weatherapi.com",
+      "trecho": "{\"location\": {\"name\": \"Doong\", \"region\": \"Cebu\", \"country\": \"Philippines\", \"localtime\": \"2026-12-01 19:19\"}, \"current\": {\"last updated\": \"2026-12-01 19:15\", \"temp c\": 28.2, \"temp f\": 82.7, \"feelslike c\": 32.7, \"feelslike f\": 90.9, \"humidity\": 81, \"wind kph\": 23.8, \"wind mph\": 14.8, \"wind dir\": \"ENE\", \"precip mm\": 0.29, \"precip in\": 0.01, \"chance of rain\": 34, \"chance of snow\": 0, \"uv\": 0.0, \"condition\": \"Light rain shower\"}}",
+      "completo": "{\"location\": {\"name\": \"Doong\", \"region\": \"Cebu\", \"country\": \"Philippines\", \"lat\": 11.0744, \"lon\": 123.6353, \"tz id\": \"Asia/Manila\", \"localtime epoch\": 1796123994, \"localtime\": \"2026-12-01 19:19\"}, \"current\": {\"last updated epoch\": 1796123700, \"last updated\": \"2026-12-01 19:15\", \"temp c\": 28.2, \"temp f\": 82.7, \"is day\": 0, \"condition\": {\"text\": \"Light rain shower\", \"icon\": \"//cdn.weatherapi.com/weather/64x64/night/353.png\", \"code\": 1240}, \"wind mph\": 14.8, \"wind kph\": 23.8, \"wind degree\": 69, \"wind dir\": \"ENE\", \"pressure mb\": 1014.0, \"pressure in\": 29.94, \"precip mm\": 0.29, \"precip in\": 0.01, \"humidity\": 81, \"cloud\": 62, \"feelslike c\": 32.7, \"feelslike f\": 90.9, \"windchill c\": 28.2, \"windchill f\": 82.7, \"heatindex c\": 32.9, \"heatindex f\": 91.2, \"dewpoint c\": 24.6, \"dewpoint f\": 76.4, \"vis km\": 10.0, \"vis miles\": 6.0, \"uv\": 0.0, \"gust mph\": 23.5, \"gust kph\": 37.8, \"will it rain\": 0, \"chance of rain\": 34, \"will it snow\": 0, \"chance of snow\": 0, \"wetbulb c\": 25.6, \"wetbulb f\": 78.0}}"
+    },
+    {
+      "n": 2,
+      "titulo": "Son Doong Cave In Vietnam: Worlds Largest Cave With Its Own Weather",
+      "url": "https://www.ndtv.com/travel/son-doong-cave-in-vietnam-worlds-largest-cave-with-its-own-weather-9279145",
+      "dominio": "ndtv.com",
+      "trecho": "Summer (June to August): Clouds appear inside the cave. Steam and vapour form from the underground river, combined with heat from the doline (a natural limestone depression). Clear weather often exists underground even during rain above. Waterfalls also appear at campsites and cave openings. Despite the season, the cave remains cool. Winter: Chilly winds sweep through the cave, adding to its atmosphere. [...] Photo: Unsplash Son Doong is not just about size; it also has its own microclimate. Clouds, fog, and even rain form inside the chambers, giving the cave an otherworldly weather system. Scientists and adventurers continue to study this rare phenomenon, making Son Doong one of the few caves on Earth with such natural conditions. Here is what you can expect across seasons: [...] Son Doong Cave stretches over 9 kilometres in length, rises 503 metres in height, and spans 175 metres in wi",
+      "completo": "home Inspiration This Vietnamese Cave Is So Big It Has Clouds, Rain And A Jungle Inside This Article is From Sep 15, 2025 This Vietnamese Cave Is So Big It Has Clouds, Rain And A Jungle Inside First found in 1990, Son Doong Cave in Vietnam is so vast that it can fit multiple 40-storey skyscrapers inside. Written by: Nikita Nikhil Edited by: Shubham Bhatnagar Inspiration Sep 15, 2025 12:53 IST + Published On Sep 15, 2025 12:52 IST + Last Updated On Sep 15, 2025 12:53 IST Read Time: 7 mins Share Twitter WhatsApp Facebook Reddit Email This Vietnamese Cave Is So Big It Has Clouds, Rain And A Jungle Inside Did you know about this cave before? (Photo: Unsplash) Son Doong Cave in Vietnam, discovered in 1990, is the world's largest cave with its own weather system and an underground jungle. Tours run January to August by Oxalis Adventure, costing around USD 3,000, with strict safety and conservation rules in place Caves have always fascinated humanity. They are not just hollow spaces in the earth but have been considered sacred dwellings, shelters, and the backdrop for stories of survival. Across the world, thousands of caves have been studied, but some stand apart for their sheer scale and mystery. Among them is Son Doong Cave in Vietnam, a natural wonder so immense that it feels like another world hidden away from the chaos above. If you are planning a trip to Vietnam and wish to experience something extraordinary, Son Doong is an adventure that captures both imagination and awe. Also Read: 7 US Cities You'll Want To Keep Visiting For Amazing Food How Was Son Doong Cave Discovered? Latest and Breaking News on NDTV Photo: Unsplash Son Doong was first found in 1990 by Ho Khanh, a local farmer who sought shelter from a storm. Inside, the roaring underground river and fierce winds drove him away, and the cave's location remained a secret for almost twenty years. In 2009, British explorers returned with Khanh and revealed its astonishing size. Son Doong Cave stretches over 9 kilometres in length, rises 503 metres in height, and spans 175 metres in width. To put that in perspective, it can house several of the world's largest caves and even fit multiple 40-storey skyscrapers. Once revealed, it gained international recognition not only for being the largest cave but also as one of the rarest natural formations on Earth. Son Doong Cave's Unique Weather System Latest and Breaking News on NDTV Photo: Unsplash Son Doong is not just about size; it also has its own microclimate. Clouds, fog, and even rain form inside the chambers, giving the cave an otherworldly weather system. Scientists and adventurers continue to study this rare phenomenon, making Son Doong one of the few caves on Earth with such natural conditions. Here is what you can expect across seasons: Summer (June to August): Clouds appear inside the cave. Steam and vapour form from the underground river, combined with heat from the doline (a natural limestone depression). Clear weather often exists underground even during rain above. Waterfalls also appear at campsites and cave openings. Despite the season, the cave remains cool. Winter: Chilly winds sweep through the cave, adding to its atmosphere. Spring to Early Summer (January to April): Clear views emerge inside, with sunlight piercing through the collapses in the roof to create striking beams. While slightly cold, the illumination highlights the cave's grandeur. Rainy Season: The cave is closed during heavy rainfall to protect both visitors and the ecosystem, as flooding risks are high. What Makes Son Doong Cave Special Latest and Breaking News on NDTV Photo: Oxalis Adventure Knowing that Son Doong is the world's largest cave with its own weather system is remarkable in itself. Yet, there is even more that makes it unique: 1. An Underground Jungle Centuries ago, when the cave's roof partially collapsed, sunlight streamed inside and gave life to a rainforest. This underground jungle now flourishes 200 metres beneath the limeston"
+    },
+    {
+      "n": 3,
+      "titulo": "The Magical Son Doong Cave with Its Own Clouds and Wind - Seasia.co",
+      "url": "https://seasia.co/2026/01/18/the-magical-son-doong-cave-with-its-own-clouds-and-wind",
+      "dominio": "seasia.co",
+      "trecho": "Combined with mist, wind, and shifting temperatures, these elements give Son Doong a dynamic weather system. It is one of the few places on Earth where rain can fall inside a cave while clouds float overhead, all without any direct connection to the sky. A Jungle Inside the Earth Where parts of the cave ceiling collapsed long ago, massive sinkholes formed, allowing sunlight to pour in. In these areas, dense jungle ecosystems have developed, often called underground jungles. [...] This sense of scale is what makes Son Doong fundamentally different from other famous caves; it is not merely something to walk through, but something to exist within. A Cave with Its Own Climate One of the most extraordinary features of Son Doong is its ability to generate clouds and wind. Warm, moist air trapped inside the cave meets cooler air flowing in from outside entrances. [...] When these air masses col",
+      "completo": "![Seasia.co](https://seasia.co \"Seasia.co\") Article Short Snapshot Stats Login English / Nature The Magical Son Doong Cave with Its Own Clouds and Wind ![Daniel Dimays Sumarno](https://seasia.co/u/danielsumarno) By Daniel Dimays Sumarno January 18, 2026 7:35 PM GMT+7 3 mins Share this: The Magical Son Doong Cave with Its Own Clouds and Wind Source: Flickr/Nguyen Tan Tin. Deep in the dense jungles of Phong Nha–Ke Bang National Park in central Viet Nam lies Son Doong Cave, the largest known cave on Earth by volume. For centuries it remained concealed, known only as a place where wind roared from a limestone opening and clouds of mist drifted outward. When fully explored in the early twenty-first century, scientists realized they had found not just a cave, but a vast underground world. Son Doong is so enormous that it is often described as being able to fit an entire city inside, complete with skyscraper-sized chambers, rivers, jungles, and weather of its own. Scale Beyond Imagination The sheer size of Son Doong is difficult to comprehend. Some of its main passages are more than 200 meters high and 150 meters wide, large enough to accommodate a 40-story building. Stretched end to end, the cave extends for nearly nine kilometers. If a modern city were placed within its largest sections, there would still be space left over. Streets, parks, and towering structures could exist beneath the rock ceiling without ever touching it. This sense of scale is what makes Son Doong fundamentally different from other famous caves; it is not merely something to walk through, but something to exist within. A Cave with Its Own Climate One of the most extraordinary features of Son Doong is its ability to generate clouds and wind. Warm, moist air trapped inside the cave meets cooler air flowing in from outside entrances. When these air masses collide, condensation forms, creating thick mist and cloud formations that drift through the caverns. In some chambers, sunlight streams through collapsed ceilings known as dolines, illuminating swirling clouds that resemble mountain fog. Temperature differences between the cave’s interior and the jungle above also create strong air currents, producing winds powerful enough to be felt and heard deep underground. Rivers, Rain, and Underground Weathers Son Doong is not a dry cavern. An underground river flows through it, carving passages over millions of years. During the rainy season, water levels rise dramatically, transforming calm pools into roaring torrents. Rainwater seeps through the porous limestone ceiling, creating internal rainfall in certain areas. Combined with mist, wind, and shifting temperatures, these elements give Son Doong a dynamic weather system. It is one of the few places on Earth where rain can fall inside a cave while clouds float overhead, all without any direct connection to the sky. A Jungle Inside the Earth Where parts of the cave ceiling collapsed long ago, massive sinkholes formed, allowing sunlight to pour in. In these areas, dense jungle ecosystems have developed, often called underground jungles. Trees grow tall, vines stretch toward the light, and plants evolve in isolation from the outside world. These green oases support insects, birds, and other forms of life adapted to the cave’s unique conditions. Some species found here exist nowhere else, shaped by darkness, humidity, and the constant presence of stone. Discovery and Human Exploration Although local villagers knew of the cave’s entrance, Son Doong was largely ignored until a full scientific expedition in 2009 confirmed its scale. Explorers faced immense challenges, from navigating flooded tunnels to descending steep rock walls. Even today, only a limited number of people are allowed to enter each year, ensuring the cave remains protected. Modern explorers often describe a feeling of insignificance when standing inside, as if they have stepped into a natural cathedral built on a scale far beyond human design. Why the Stunni"
+    },
+    {
+      "n": 4,
+      "titulo": "Exploring the unique weather inside Son Doong Cave",
+      "url": "https://sondoongcave.info/exploration/the-unique-weather-inside-son-doong-cave",
+      "dominio": "sondoongcave.info",
+      "trecho": "At the cave entrance, travelers can feel cool air carrying moisture flowing out, often forming clouds. As they rappel 80 meters down into the cave, they gradually adjust to the refreshing, cool temperature inside. From January to March, at the first doline, also known as Dinosaur Watch, sunlight streams into the cave, creating stunning sunbeams that illuminate the vast underground chamber with a radiant glow. [...] From June to August, travelers standing at the cave entrance or at the campsites near the dolines in Son Doong can witness clouds forming and drifting gently inside the cave. Especially at the second doline, they will be greeted with the magical sight of a primeval forest hidden among floating clouds, creating an otherworldly and unforgettable scene. The unique weather conditions inside Son Doong have also created an ideal habitat for many rare species of plants and animals, w",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Son Doong Cave in Vietnam, world's largest cave, is so big it has its own weather",
+      "url": "https://www.accuweather.com/en/weather-news/son-doong-cave-in-vietnam-worlds-largest-cave-is-so-big-it-has-its-own-weather/779176",
+      "dominio": "accuweather.com",
+      "trecho": "“When the heat reaches inside the cave, it evaporates the water generating 'clouds' inside the cave,\" Josh White, a cave safety expert and guide with Oxalis Adventure, told AccuWeather in an interview. \"The airflow of the cave varies depending on the pressure and temperature outside each of the four main openings,\" he explained, adding, \"This can suck this cloud into the darker sections of the cave.” There are periods of time when the cave is devoid of clouds. [...] “When spring arrives, so do the clouds. These, we believe, are created within the cave,\" Limbert said. \"The heat that comes down the dolines hits the river and clouds are made. We can see this clearly near our first camp near doline one.\" A stagnant temperature and clouds inside a cave are not entirely uncommon sensations, as AccuWeather Meteorologist Matt Benz explained. [...] Wind flowing to and from the cave entrances blow",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Weather In Son Doong Cave And Phong Nha Area • Oxalis Adventure",
+      "url": "https://oxalisadventure.com/weather-and-climate-inside-son-doong-cave",
+      "dominio": "oxalisadventure.com",
+      "trecho": "but the sun shining brightens up the cave. From June till August, Son Doong Cave clouds will appear (often seen looking towards the first campsite, Doline 1 and Doline 2). Due to the underground river inside the cave, the heat coming from the doline creates steam and mysterious clouds. During rainy days the weather inside will often be clear, however, there are some cracks and holes in the cave roof that allow water to enter Son Doong Cave and create magnificent waterfalls that are clearly seen [...] Yes it does. Thanks to the weather system and the underground river that runs through the cave, clouds formed. You could see this amazing form of clouds very clearly at both of the Camps in Son Doong. These are the views that you cannot miss. Why are there clouds inside Son Doong Cave? The mist and clouds are created by warm and cold air meeting in highly humid conditions. The humidity is cr",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Weather In Son Doong Cave And Phong Nha Area • Oxalis Adventure",
+      "url": "https://oxalis.com.vn/weather-and-climate-inside-son-doong-cave",
+      "dominio": "oxalis.com.vn",
+      "trecho": "but the sun shining brightens up the cave. From June till August, Son Doong Cave clouds will appear (often seen looking towards the first campsite, Doline 1 and Doline 2). Due to the underground river inside the cave, the heat coming from the doline creates steam and mysterious clouds. During rainy days the weather inside will often be clear, however, there are some cracks and holes in the cave roof that allow water to enter Son Doong Cave and create magnificent waterfalls that are clearly seen",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Uma caverna gigante que faz o próprio clima.",
+    "gancho_tela": "Clima dentro de caverna",
+    "assunto_visual": "the Son Doong cave",
+    "gancho_imagem_prompt": "An entrance to a colossal underground cave in Vietnam with misty air inside",
+    "cenas": [
+      {
+        "fala": "A caverna Son Doong, no Vietnã, é colossal e tem um sistema climático próprio.",
+        "tela": "Caverna colossal",
+        "imagem_prompt": "Inside the massive Son Doong cave showing vast underground chambers and thick fog"
+      },
+      {
+        "fala": "O calor do sol entra pelos grandes buracos no teto da caverna.",
+        "tela": "Calor pelos buracos",
+        "imagem_prompt": "A huge hole in a cave ceiling letting bright sunlight beam down onto the cave floor"
+      },
+      {
+        "fala": "Esse calor atinge o rio subterrâneo e gera vapor de água.",
+        "tela": "Rio subterrâneo",
+        "imagem_prompt": "An underground river inside a dark cave with steam rising from the water"
+      },
+      {
+        "fala": "As nuvens também nascem quando o ar quente se encontra com o ar mais frio de fora.",
+        "tela": "Nuvens formadas",
+        "imagem_prompt": "Visible clouds and mist swirling inside a giant cavern near a rocky wall"
+      }
+    ],
+    "fechamento_fala": "Você teria coragem de entrar numa nuvem subterrânea?",
+    "fechamento_tela": "Nuvem subterrânea",
+    "titulo": "A caverna que cria o próprio clima",
+    "descricao": "A caverna Son Doong, no Vietnã, é tão colossal que possui seu próprio sistema climático interno e gera nuvens.",
+    "pergunta": "Você teria coragem de entrar numa caverna com nuvens? 👇",
+    "hashtags": [
+      "vietna",
+      "caverna",
+      "natureza",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Ciência",
+    "descricao_final": "A caverna Son Doong, no Vietnã, é tão colossal que possui seu próprio sistema climático interno e gera nuvens.\n\nFontes:\n• ndtv.com — https://www.ndtv.com/travel/son-doong-cave-in-vietnam-worlds-largest-cave-with-its-own-weather-9279145\n• seasia.co — https://seasia.co/2026/01/18/the-magical-son-doong-cave-with-its-own-clouds-and-wind\n• sondoongcave.info — https://sondoongcave.info/exploration/the-unique-weather-inside-son-doong-cave\n• accuweather.com — https://www.accuweather.com/en/weather-news/son-doong-cave-in-vietnam-worlds-largest-cave-is-so-big-it-has-its-own-weather/779176\n• oxalisadventure.com — https://oxalisadventure.com/weather-and-climate-inside-son-doong-cave\n• oxalis.com.vn — https://oxalis.com.vn/weather-and-climate-inside-son-doong-cave\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#vietna #caverna #natureza #curiosidades"
+  },
+  "duracao_estimada": 30,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-01T11:19:44.766Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 276,
+  "mensagens": [
+    276
+  ]
+}

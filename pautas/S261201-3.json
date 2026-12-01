@@ -1,0 +1,175 @@
+{
+  "id": "S261201-3",
+  "criada_em": "2026-12-01T11:19:44.766Z",
+  "status": "aguardando",
+  "tema": "A atmosfera de Plutão",
+  "categoria": "espaço",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "A atmosfera de Plutão",
+    "categoria": "espaço",
+    "fato": "Plutão possui uma atmosfera tênue que se expande quando o planeta anão está mais próximo do Sol e congela, caindo como neve, quando ele se afasta.",
+    "por_que_surpreende": "Revela que o corpo celeste mais distante tem um ciclo dinâmico com 'neve' sazonal.",
+    "busca": "Pluto atmosphere collapses snow nitrogen",
+    "nota_surpresa": 8,
+    "nota_visual": 9,
+    "nota_checavel": 9,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Plutão possui uma atmosfera tênue que congela e cai na superfície como neve ou geada à medida que o planeta anão se afasta do Sol.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          7
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "A órbita de Plutão ao redor do Sol dura 248 anos terrestres.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "A atmosfera de Plutão é composta principalmente de nitrogênio, com quantidades menores de metano e monóxido de carbono.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Plutão possui uma atmosfera tênue rica em nitrogênio que se resfria, congela e condensa na superfície como geada/neve conforme o planeta se afasta do Sol em sua órbita.",
+    "ressalvas": "As fontes indicam que o congelamento ocorre à medida que o planeta se afasta e a temperatura cai, mas o ciclo exato e as previsões de colapso total variam em estudos recentes sobre a pressão atmosférica.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a atmosfera tênue de Plutão que congela e cai como neve quando ele se afasta do Sol está amplamente respaldado pelas fontes científicas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Pluto's Atmosphere for Kids — A Blue Sky That Freezes and Falls as Snow",
+      "url": "https://www.planetsforkids.org/planet/pluto/pluto-atmosphere.html",
+      "dominio": "planetsforkids.org",
+      "trecho": "Yes. When Pluto moves far away from the Sun on its long oval orbit, it gets so cold that the nitrogen in its atmosphere freezes solid and falls to the ground as snow. Then, when Pluto moves closer to the Sun again, the ice turns back into gas. This cycle takes 248 Earth years. Can you breathe Pluto's air? No. Pluto's atmosphere is about 100,000 times thinner than Earth's, and it contains no oxygen at all. Even if you could survive the cold (−229 °C), you would suffocate within seconds. [...] Yes. Pluto has a very thin atmosphere made mostly of nitrogen, with small amounts of methane and carbon monoxide. It is about 100,000 times thinner than Earth's atmosphere — you couldn't breathe it. The sky is blue. And every 248 years, when Pluto reaches the far end of its orbit, the whole atmosphere freezes and falls to the ground as snow. What Pluto's Atmosphere Is Made Of If you could scoop up a ",
+      "completo": "![Planets for Kids logo](https://www.planetsforkids.org/) Home › Planets › Pluto › Pluto's Atmosphere Pluto Hub Pluto's Atmosphere for Kids — A Blue Sky That Freezes and Falls as Snow Pluto has air. Not much — about 100,000 times thinner than yours — but enough to make a sky. A blue sky, with about 20 layers of haze rising 200 km above the surface. And every 248 years, the whole atmosphere freezes solid and falls to the ground. When NASA's New Horizons spacecraft flew past Pluto in 2015 and then looked back, the photo it took stopped people in their tracks. It showed Pluto from behind, lit from the far side by the distant Sun — and floating around it was a delicate, glowing, blue ring . Pluto's atmosphere. Tiny, fragile, and beautiful. Mission scientist Alan Stern said simply: \"Who would have expected a blue sky in the Kuiper Belt? It's glorious.\" ✅ Quick Answer — Does Pluto Have an Atmosphere? Yes. Pluto has a very thin atmosphere made mostly of nitrogen , with small amounts of methane and carbon monoxide . It is about 100,000 times thinner than Earth's atmosphere — you couldn't breathe it. The sky is blue. And every 248 years, when Pluto reaches the far end of its orbit, the whole atmosphere freezes and falls to the ground as snow. What Pluto's Atmosphere Is Made Of If you could scoop up a small sample of Pluto's air, you would find: Nitrogen — the main gas, just like in Earth's atmosphere Methane — the same gas burned in kitchen stoves on Earth Carbon monoxide — the gas that comes out of car exhaust pipes There is no oxygen. None at all. You would suffocate in seconds even if the cold didn't get you first. And the whole atmosphere is so thin — about 10 microbars of pressure compared to Earth's 1,000,000 microbars — that even on the ground it's closer to space than to sea level. Why the Sky Is Blue Earth's sky is blue because tiny molecules in the air scatter blue light from the Sun in every direction. Blue is the colour with the shortest wavelength of visible light, so it bounces around the most. Pluto's sky is blue for almost the same reason — but with a twist. Pluto's blue comes from tiny haze particles called tholins , which form high up in the atmosphere when sunlight hits the methane. The tholins are the same chemicals that paint Pluto's surface red. Up high they scatter blue light beautifully. Lower down they drift onto the surface as a fine reddish snow over billions of years. The same chemicals create a blue sky and a red ground. More on Pluto's red surface. 💡 Imagine This — A Frozen Twilight Imagine standing on Pluto. The Sun is a bright star. The sky is a thin, dim blue band on the horizon, fading to black just a short way up. Above your head is space, almost. The atmosphere is so thin you can see the stars even when the Sun is up. And it would still feel like dusk, with no shadows, because the Sun is too small to cast them well. The 20 Layers of Haze When New Horizons looked sideways through Pluto's atmosphere, it found something nobody had predicted. The atmosphere isn't a smooth blanket. It is made of about 20 separate layers of haze , stacked one above the other, rising more than 200 km above the surface . Each haze layer is thin and faint, but they show up clearly when sunlight passes through them sideways. Nobody is completely sure why they form, but scientists think the layers are caused by ripples in Pluto's gravity as it spins, plus the way different chemicals freeze out at different heights. The Freeze-Thaw Cycle The most amazing thing about Pluto's atmosphere is that it isn't always there. Every 248 years, when Pluto reaches the farthest point in its long oval orbit, it gets so cold that the atmosphere freezes solid and falls to the ground as snow . Then, when Pluto swings back closer to the Sun, the snow turns back into gas and the atmosphere reforms. This freeze-thaw cycle is sometimes called \"the Breath of Pluto.\" Pluto is the only world we know that has a complete atmosphere that comes and goes eve"
+    },
+    {
+      "n": 2,
+      "titulo": "Pluto's atmosphere could disappear soon",
+      "url": "https://www.techexplorist.com/pluto-atmosphere-disappear-soon/22850",
+      "dominio": "techexplorist.com",
+      "trecho": "It takes 248 Earth years for Pluto to complete one orbit around the Sun. Unlike earth, it has different weather patterns. Still, it experiences four seasons. Now, a new study suggests that Pluto’s atmosphere may completely collapse and freeze by 2030 due to winter. Scientists suggest that the winter on Pluto is just a decade away, and once it begins the nitrogen-heavy atmosphere could collapse entirely and fall, turning into a layer of solid frost. [...] “If Pluto’s atmosphere collapses and freezes over, the dwarf planet may appear brighter in our sky because it will reflect more sunlight.” “The striking red terrain seen in the New Horizons images could fade away if they are snowed under with nitrogen frost. This research has been crucial in furthering our understanding of Pluto and testing what we know about atmospheres, ices, and climate at extreme conditions.” [...] Andrew Cole, study",
+      "completo": "Puto’s atmosphere contains tenuous layer of gases surrounding the planet. It consists mainly of nitrogen (N2), with minor amounts of methane (CH4) and carbon monoxide (CO), all of which are vaporized from their ices on Pluto’s surface. It contains layered haze, probably consisting of heavier compounds which form from these gases due to high-energy radiation. It takes 248 Earth years for Pluto to complete one orbit around the Sun. Unlike earth, it has different weather patterns. Still, it experiences four seasons. Now, a new study suggests that Pluto’s atmosphere may completely collapse and freeze by 2030 due to winter. Scientists suggest that the winter on Pluto is just a decade away, and once it begins the nitrogen-heavy atmosphere could collapse entirely and fall, turning into a layer of solid frost. Every 248 years, Pluto completes another orbit around the sun. This long orbit and its great distance from the star means the surface temperature is between minus 378 and minus 396 degrees Fahrenheit. A study recently shares data on Pluto’s atmosphere gathered between 1988 and 2016. Scientists used the data to model seasons on Pluto and how those react to the amount of sunlight it receives during different parts of its orbit. The researchers were able to record how surface pressure evolves during the seasons on Pluto. This helped paint a complete picture of the atmosphere, including density, pressure, and temperature. Andrew Cole, study author, an associate professor at the University of Tasmania’s School of Natural Sciences said, “We found that when Pluto is farthest away from the Sun, and during its Winter in the Northern Hemisphere, nitrogen freezes out of the atmosphere. The atmospheric pressure has tripled over the past three decades, but as the planet orbits, our modeling showed that most of the atmosphere would condense out to almost nothing left. What are predictions show is that by 2030 the atmosphere is going to frost out and vanish around the whole planet.” Scientists gathered this data when scientists observed ground-based stellar occultations when planets pass in front of background stars. This allows scientists to measure how much starlight is absorbed by a planet’s atmosphere. Cole said, “These observations are tricky. The telescopes have to be positioned in the right spot to capture when a path outlined by the planet’s shadow also passes over a spot on Earth. This lasts only a minute or two.” “If Pluto’s atmosphere collapses and freezes over, the dwarf planet may appear brighter in our sky because it will reflect more sunlight.” “The striking red terrain seen in the New Horizons images could fade away if they are snowed under with nitrogen frost. This research has been crucial in furthering our understanding of Pluto and testing what we know about atmospheres, ices, and climate at extreme conditions.”"
+    },
+    {
+      "n": 3,
+      "titulo": "Pluto’s Atmosphere May Be Starting to Collapse as a 150 Year Winter Takes Hold",
+      "url": "https://www.zmescience.com/science/geology/pluto-collapsing-atmosphere",
+      "dominio": "zmescience.com",
+      "trecho": "Most theories predict that once the collapse starts, Pluto’s atmospheric pressure will continue to drop for more than 150 years before eventually bouncing back in the 23rd century. Pinning down when and how fast the collapse happens holds clues for where atmospheric nitrogen is condensing and snowing down onto Pluto’s southern hemisphere ice deposits. The next opportunity for high-quality occultation observations of Pluto is in 2027 and could verify whether atmospheric collapse is imminent. [...] Nitrogen Snow Like many trans-Neptunian objects (TNOs), Pluto’s orbit is very noncircular and angled steeply from the ecliptic plane. Its temperature changes drastically throughout its year, depending on how far it is from the Sun. Since the discovery of Pluto’s atmosphere, astronomers have theorized that the atmosphere may freeze out, or collapse, as Pluto’s temperature drops. [...] Because Plu",
+      "completo": "-3 It takes Pluto 248 years to complete one journey around the Sun. Humanity has known of its existence for less than half of that time, and we are still discovering the myriad ways that Pluto is unlike other celestial objects. Among other oddities: Pluto is the only object beyond Neptune’s orbit to have an atmosphere. But that might not always be the case. Because Pluto experiences such a drastic change in the amount of sunlight it receives throughout its 2-century year, planetary scientists have theorized that Pluto’s nitrogen-dominated atmosphere might come and go with its seasons. Now, new research suggests that Pluto’s atmospheric pressure is beginning to drop, potentially heralding atmospheric collapse ahead of Plutonian winter. Power of the Occult Pluto was discovered in 1930, but astronomers didn’t detect its atmosphere until 1988. They carefully observed as Pluto briefly blocked the light from a distant star and noticed that the starlight traveled through a thin gaseous layer of mostly nitrogen, with a little bit of methane, carbon monoxide, and hydrocarbons. This method of detection, called stellar occultation, allows scientists to monitor the bulk properties of Pluto’s atmosphere, like the height and pressure, as well as some finer details like atmospheric waves and the presence of haze. Then in 2015, NASA’s New Horizons spacecraft flew through the Pluto system. It provided the clearest pictures to date of Pluto’s atmosphere and revealed surprising complexity. Since then, planetary scientists have continued to monitor the dwarf planet’s atmosphere via occultations. -3 “Stellar occultations provide a snapshot of the physical properties of Pluto’s atmosphere \\[at] a given time. The path that the starlight takes through a thin atmosphere is a function of its composition as well as the temperature and density profiles,” Amanda Sickafoose, a planetary scientist at the Planetary Science Institute in Tucson, Ariz., told Eos via email. Sickafoose is the lead author on the new discovery. But occultations happen only when Pluto and a background star line up just right, which is maybe once or twice a year. What’s more, given how subtle the signal from Pluto’s atmosphere is, the answers inferred from one telescope and analysis method might differ from those of another method. These challenges make it difficult for astronomers to put together a uniform and cohesive dataset that shows the subtle changes in Pluto’s atmosphere over time. An Almost Airless Winter Sickafoose and her colleagues sought to overcome these challenges by compiling Pluto occultation data spanning 1988–2023, including 10 new occultations from 2017 to 2023, and analyzing them in a consistent way. The observations were made at more than 15 different telescope sites around the world. But by reanalyzing the data in a uniform way, the team minimized telescope-specific differences and was able to tease out details of how Pluto’s atmosphere has evolved. The team’s analysis showed that Pluto’s upper and lower atmospheres have responded differently to weakening sunlight. “In terms of size and pressure, we find that Pluto’s atmosphere remained roughly stable from the New Horizons flyby in 2015 through 2021,” Sickafoose said. “Our most recent datasets in 2022 and 2023 suggest that the pressure has dropped, at a level of 16%, in the lower atmosphere.” -3 The data also indicate that while Pluto’s upper atmosphere remains haze free, its lower atmosphere haze has started to clear up. Astronomers have noted the change in haze before and suspect that haze particles are snowing down as Pluto’s atmosphere cools. The team published these results in The Planetary Science Journal in July. “This is great work!” said Perianne Johnson, a Pluto climate scientist at Purdue University in West Lafayette, Ind., who was not involved with this research. “We are hoping to identify slight changes in Pluto’s atmosphere, and it can be difficult to ascertain if reported differences are truly ch"
+    },
+    {
+      "n": 4,
+      "titulo": "Pluto’s Atmosphere May Be Collapsing - Eos",
+      "url": "https://eos.org/research-spotlights/plutos-atmosphere-may-be-collapsing",
+      "dominio": "eos.org",
+      "trecho": "Pluto and its hazy atmosphere backlit by the Sun. The atmosphere is colored in blue light to mimic what the human eye would perceive. As Pluto’s atmosphere cools down, the haze particles in its atmosphere will fall down as nitrogen snow. Credit: NASA/JHUAPL/SwRI, Public Domain [...] Nitrogen Snow Like many trans-Neptunian objects (TNOs), Pluto’s orbit is very noncircular and angled steeply from the ecliptic plane. Its temperature changes drastically throughout its year, depending on how far it is from the Sun. Since the discovery of Pluto’s atmosphere, astronomers have theorized that the atmosphere may freeze out, or collapse, as Pluto’s temperature drops. [...] Most theories predict that once the collapse starts, Pluto’s atmospheric pressure will continue to drop for more than 150 years before eventually bouncing back in the 23rd century. Pinning down when and how fast the collapse happ",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Pluto's Atmosphere May Be Collapsing - Eos.org",
+      "url": "https://eos.org/articles/plutos-atmosphere-may-be-collapsing",
+      "dominio": "eos.org",
+      "trecho": "The atmosphere is colored in blue As Pluto's atmosphere cools down, the haze particles in its atmosphere will fall down as nitrogen snow.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Pluto’s atmosphere has probably persisted in some form for millions of years, but observations suggest its pressure fell 16% between mid-2021 and July 2023. With Pluto continuing away from the Sun until 2114, astronomers may be witnessing the beginning of its nitrogen sky slowly freezing onto the surface.",
+      "url": "https://spacedaily.com/t-pluto-atmosphere-pressure-decline-nitrogen-freezeout",
+      "dominio": "spacedaily.com",
+      "trecho": "Planetary scientists sometimes call a large condensation-driven pressure loss an atmospheric collapse. The phrase is technically useful but emotionally misleading. Nothing falls in like a roof. On Pluto, much of the nitrogen would simply change phase and join the ice reservoir. It is not necessarily lost from the dwarf planet. Under warmer conditions in another part of the seasonal cycle, some of that frost can sublimate and become atmosphere again. [...] A 2026 study in The Planetary Science Journal reports that the dwarf planet’s atmospheric pressure appears to have begun falling after a plateau that lasted from the New Horizons flyby in 2015 until roughly 2021. In the team’s haze-inclusive model, the post-2021 pressure was 16 per cent lower. The likely destination of that missing gas is not deep space. Much of it may be condensing as nitrogen frost on Pluto’s surface as the world cont",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Pluto's atmosphere is collapsing as it drifts away from the sun into a deep freeze | Space",
+      "url": "https://www.space.com/astronomy/pluto/plutos-atmosphere-is-collapsing-as-it-drifts-away-from-the-sun-into-a-deep-freeze",
+      "dominio": "space.com",
+      "trecho": "Pluto is already cold. Its surface temperature is about –382 degrees Fahrenheit (–230 degrees Celsius), while its upper atmosphere is a little warmer at –333 degrees Fahrenheit (–203 degrees Celsius). As Pluto moves away from the sun it will grow even colder and its nitrogen-rich atmosphere should start to collapse and freeze out, condensing as frost on the frigid surface. [...] It is thought that Pluto's atmosphere won't have completely frozen onto the dwarf planet's surface by the time it reaches aphelion, and then as Pluto begins moving in towards the sun once more the feeble solar heating that Pluto receives will slowly begin to increase, causing nitrogen frost to sublimate from the surface and thicken the atmosphere once more. The findings were published on July 31 in the Planetary Science Journal. Keith Cooper Keith Cooper Social Links Navigation [...] When NASA's New Horizons miss",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "ese",
+    "gancho_fala": "Se Plutão se afasta do Sol...",
+    "gancho_tela": "Neve em Plutão",
+    "assunto_visual": "the dwarf planet Pluto",
+    "gancho_imagem_prompt": "The dwarf planet Pluto in deep space with a faint glowing atmosphere",
+    "cenas": [
+      {
+        "fala": "A atmosfera dele é feita principalmente de nitrogênio.",
+        "tela": "Atmosfera de nitrogênio",
+        "imagem_prompt": "A thin glowing gaseous layer surrounding the dwarf planet Pluto"
+      },
+      {
+        "fala": "Conforme o planeta se afasta do Sol, essa camada fina se resfria.",
+        "tela": "Frio extremo",
+        "imagem_prompt": "The dwarf planet Pluto drifting far away from the bright distant Sun in space"
+      },
+      {
+        "fala": "O gás então congela e cai na superfície como neve ou geada.",
+        "tela": "Neve e geada",
+        "imagem_prompt": "Icy white frost and snow covering the dark rocky surface of Pluto"
+      },
+      {
+        "fala": "Tudo isso acontece porque a órbita dele ao redor do Sol dura duzentos e quarenta e oito anos terrestres.",
+        "tela": "248 anos",
+        "imagem_prompt": "An orbital path line showing the dwarf planet Pluto circling far away in the solar system"
+      }
+    ],
+    "fechamento_fala": "Já pensou como seria viver em um lugar onde a atmosfera cai em forma de neve?",
+    "fechamento_tela": "Neve de *nitrogênio*",
+    "titulo": "Neve que cai do céu em Plutão",
+    "descricao": "A atmosfera de Plutão congela e cai na superfície como neve ou geada conforme o planeta se afasta do Sol em sua longa órbita.",
+    "pergunta": "Você moraria em um planeta gelado? 👇",
+    "hashtags": [
+      "plutao",
+      "espaco",
+      "astronomia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Cósmico",
+    "descricao_final": "A atmosfera de Plutão congela e cai na superfície como neve ou geada conforme o planeta se afasta do Sol em sua longa órbita.\n\nFontes:\n• planetsforkids.org — https://www.planetsforkids.org/planet/pluto/pluto-atmosphere.html\n• techexplorist.com — https://www.techexplorist.com/pluto-atmosphere-disappear-soon/22850\n• zmescience.com — https://www.zmescience.com/science/geology/pluto-collapsing-atmosphere\n• eos.org — https://eos.org/research-spotlights/plutos-atmosphere-may-be-collapsing\n• space.com — https://www.space.com/astronomy/pluto/plutos-atmosphere-is-collapsing-as-it-drifts-away-from-the-sun-into-a-deep-freeze\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#plutao #espaco #astronomia #curiosidades"
+  },
+  "duracao_estimada": 31,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-01T11:19:44.766Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 278,
+  "mensagens": [
+    278
+  ]
+}
