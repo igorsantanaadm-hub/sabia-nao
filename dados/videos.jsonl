@@ -95,3 +95,5 @@
 {"video_id":"S261201-3","data":"2026-12-01T11:29:19.227Z","status":"aprovado","titulo":"Neve que cai do céu em Plutão","duracao":29.9,"categoria":"espaço"}
 {"video_id":"S261201-1","data":"2026-12-01T11:30:14.895Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-01T15:00:00.000Z","titulo":"A caverna que cria o próprio clima"}
 {"video_id":"S261201-1","data":"2026-12-01T11:30:15.761Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-01T15:00:00.000Z","titulo":"A caverna que cria o próprio clima"}
+{"video_id":"S261201-1","data":"2026-12-01T15:00:49.016Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DgaQHJ-BnAx/","agendada":true,"titulo":"A caverna que cria o próprio clima"}
+{"video_id":"S261201-1","data":"2026-12-01T15:00:57.026Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/2196836827564484/","agendada":true,"titulo":"A caverna que cria o próprio clima"}
