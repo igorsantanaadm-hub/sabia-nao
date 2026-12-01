@@ -1,7 +1,7 @@
 {
   "id": "S261201-1",
   "criada_em": "2026-12-01T11:19:44.766Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A maior caverna do mundo no Vietnã",
   "categoria": "ciência do cotidiano",
   "nota": 10,
@@ -172,12 +172,46 @@
     {
       "ts": "2026-12-01T11:22:32.244Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-01T11:26:00.960Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 276,
   "mensagens": [
-    276
+    276,
+    283
   ],
   "aprovada_em": "2026-12-01T11:22:32.244Z",
-  "producao_pedida": "2026-12-01T11:22:32.244Z"
+  "producao_pedida": "2026-12-01T11:22:32.244Z",
+  "serie_numero": 2,
+  "video": {
+    "produzido_em": "2026-12-01T11:26:00.960Z",
+    "duracao": 30.7,
+    "tamanho_mb": 7,
+    "file_id": "BAACAgEAAxkDAAIBG2sOrsjYyNFFdlraIv_k-QABz39D6wAC1wgAAsCbcUSI_xGr6pfzbT0E",
+    "telegram_msg": 283,
+    "prompts": [
+      "An entrance to a colossal underground cave in Vietnam with misty air inside",
+      "Inside the massive Son Doong cave showing vast underground chambers and thick fog",
+      "A huge hole in a cave ceiling letting bright sunlight beam down onto the cave floor",
+      "An underground river inside a dark cave with steam rising from the water",
+      "Visible clouds and mist swirling inside a giant cavern near a rocky wall"
+    ],
+    "minutos_producao": 2.7,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-descoberta.mp3",
+      "id": "propria-descoberta",
+      "titulo": "Sabia Não? — descoberta",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
