@@ -1,7 +1,7 @@
 {
   "id": "S261201-3",
   "criada_em": "2026-12-01T11:19:44.766Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A atmosfera de Plutão",
   "categoria": "espaço",
   "nota": 8.7,
@@ -170,12 +170,46 @@
     {
       "ts": "2026-12-01T11:22:33.123Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-01T11:28:42.490Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 278,
   "mensagens": [
-    278
+    278,
+    284
   ],
   "aprovada_em": "2026-12-01T11:22:33.123Z",
-  "producao_pedida": "2026-12-01T11:22:33.123Z"
+  "producao_pedida": "2026-12-01T11:22:33.123Z",
+  "serie_numero": 3,
+  "video": {
+    "produzido_em": "2026-12-01T11:28:42.490Z",
+    "duracao": 29.9,
+    "tamanho_mb": 5.5,
+    "file_id": "BAACAgEAAxkDAAIBHGsOr2om6jgXnBz80qJ0ny-pn1YnAALYCAACwJtxRIJmrg_-kksDPQQ",
+    "telegram_msg": 284,
+    "prompts": [
+      "The dwarf planet Pluto in deep space with a faint glowing atmosphere",
+      "A thin glowing gaseous layer surrounding the dwarf planet Pluto",
+      "The dwarf planet Pluto drifting far away from the bright distant Sun in space",
+      "Icy white frost and snow covering the dark rocky surface of Pluto",
+      "An orbital path line showing the dwarf planet Pluto circling far away in the solar system"
+    ],
+    "minutos_producao": 1.9,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
