@@ -92,3 +92,4 @@
 {"video_id":"S261201-1","data":"2026-12-01T11:26:00.961Z","status":"aguardando_aprovacao","categoria":"ciência do cotidiano","duracao":30.7,"gancho":"Uma caverna gigante que faz o próprio clima.","titulo":"A caverna que cria o próprio clima","cenas":4,"imagens":5,"minutos_producao":2.7,"trilha":"propria-descoberta.mp3"}
 {"video_id":"S261201-3","data":"2026-12-01T11:28:42.491Z","status":"aguardando_aprovacao","categoria":"espaço","duracao":29.9,"gancho":"Se Plutão se afasta do Sol...","titulo":"Neve que cai do céu em Plutão","cenas":4,"imagens":5,"minutos_producao":1.9,"trilha":"propria-espaco.mp3"}
 {"video_id":"S261201-1","data":"2026-12-01T11:28:59.830Z","status":"aprovado","titulo":"A caverna que cria o próprio clima","duracao":30.7,"categoria":"ciência do cotidiano"}
+{"video_id":"S261201-3","data":"2026-12-01T11:29:19.227Z","status":"aprovado","titulo":"Neve que cai do céu em Plutão","duracao":29.9,"categoria":"espaço"}
