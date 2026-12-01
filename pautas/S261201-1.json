@@ -1,7 +1,7 @@
 {
   "id": "S261201-1",
   "criada_em": "2026-12-01T11:19:44.766Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A maior caverna do mundo no Vietnã",
   "categoria": "ciência do cotidiano",
   "nota": 10,
@@ -176,6 +176,10 @@
     {
       "ts": "2026-12-01T11:26:00.960Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-01T11:28:59.830Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 276,
@@ -212,6 +216,7 @@
       "adicionada_em": "2026-11-22T16:08:06.208Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-01T11:28:59.830Z"
   }
 }
