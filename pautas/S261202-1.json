@@ -1,7 +1,7 @@
 {
   "id": "S261202-1",
   "criada_em": "2026-12-02T11:16:39.064Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A menor asa e o voo dos pinguins",
   "categoria": "animais",
   "nota": 9,
@@ -165,10 +165,16 @@
     {
       "ts": "2026-12-02T11:16:39.064Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-02T21:45:43.126Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 291,
   "mensagens": [
     291
-  ]
+  ],
+  "aprovada_em": "2026-12-02T21:45:43.126Z",
+  "producao_pedida": "2026-12-02T21:45:43.126Z"
 }
