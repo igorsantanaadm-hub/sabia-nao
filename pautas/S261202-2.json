@@ -1,7 +1,7 @@
 {
   "id": "S261202-2",
   "criada_em": "2026-12-02T11:16:39.064Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A origem histórica do saca-rolhas",
   "categoria": "história",
   "nota": 8.7,
@@ -177,10 +177,16 @@
     {
       "ts": "2026-12-02T11:16:39.064Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-02T11:24:04.056Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 292,
   "mensagens": [
     292
-  ]
+  ],
+  "aprovada_em": "2026-12-02T11:24:04.056Z",
+  "producao_pedida": "2026-12-02T11:24:04.056Z"
 }

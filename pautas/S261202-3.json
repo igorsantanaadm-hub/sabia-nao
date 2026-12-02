@@ -1,7 +1,7 @@
 {
   "id": "S261202-3",
   "criada_em": "2026-12-02T11:16:39.064Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A física do sabão e a tensão superficial",
   "categoria": "ciência do cotidiano",
   "nota": 8.7,
@@ -173,10 +173,16 @@
     {
       "ts": "2026-12-02T11:16:39.064Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-02T11:24:02.886Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 293,
   "mensagens": [
     293
-  ]
+  ],
+  "aprovada_em": "2026-12-02T11:24:02.886Z",
+  "producao_pedida": "2026-12-02T11:24:02.886Z"
 }
