@@ -1,7 +1,7 @@
 {
   "id": "S261202-3",
   "criada_em": "2026-12-02T11:16:39.064Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A física do sabão e a tensão superficial",
   "categoria": "ciência do cotidiano",
   "nota": 8.7,
@@ -177,12 +177,47 @@
     {
       "ts": "2026-12-02T11:24:02.886Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-02T11:28:59.189Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 293,
   "mensagens": [
-    293
+    293,
+    297
   ],
   "aprovada_em": "2026-12-02T11:24:02.886Z",
-  "producao_pedida": "2026-12-02T11:24:02.886Z"
+  "producao_pedida": "2026-12-02T11:24:02.886Z",
+  "serie_numero": 3,
+  "video": {
+    "produzido_em": "2026-12-02T11:28:59.189Z",
+    "duracao": 33.266667,
+    "tamanho_mb": 6.7,
+    "file_id": "BAACAgEAAxkDAAIBKWsQAAH6nLTd0JB38L0RmRDHgVpSCgACfwsAAgQ9gESEFX5-LjiE3j0E",
+    "telegram_msg": 297,
+    "prompts": [
+      "A close up of a colorful bar of soap with water drops on it, clean background",
+      "A close up scientific illustration of a single soap molecule showing two distinct ends",
+      "A soap molecule bridging between a droplet of water and a drop of grease",
+      "Water surface molecules breaking apart under a microscopic view",
+      "Water spreading smoothly and thinly across a dirty surface",
+      "Water soaking deep into clothing fabric fibers washing away oil"
+    ],
+    "minutos_producao": 2.6,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-curioso.mp3",
+      "id": "propria-curioso",
+      "titulo": "Sabia Não? — curioso",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "pizzicato na ponta dos pés + marimba (104 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.203Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
