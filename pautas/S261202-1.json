@@ -1,0 +1,174 @@
+{
+  "id": "S261202-1",
+  "criada_em": "2026-12-02T11:16:39.064Z",
+  "status": "aguardando",
+  "tema": "A menor asa e o voo dos pinguins",
+  "categoria": "animais",
+  "nota": 9,
+  "ideia": {
+    "tema": "A menor asa e o voo dos pinguins",
+    "categoria": "animais",
+    "fato": "Embora sejam aves e não voem no céu, os pinguins usam suas asas rígidas como nadadeiras para 'voar' sob a água a velocidades de até 36 km/h.",
+    "por_que_surpreende": "Mostra que eles realmente voam, mas em um elemento totalmente diferente.",
+    "busca": "penguins fly underwater speed biology",
+    "nota_surpresa": 8,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Os pinguins são aves que não voam no ar, mas usam suas asas rígidas como nadadeiras para 'voar' sob a água.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          7
+        ],
+        "independentes": 4,
+        "primaria": true
+      },
+      {
+        "texto": "Eles podem atingir velocidades de nado de até 22 mph (aproximadamente 35 a 36 km/h).",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "A espécie Gentoo é apontada como a mais rápida entre os pinguins.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          5
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Embora sejam aves e não voem no céu, os pinguins usam suas asas rígidas como nadadeiras para 'voar' sob a água a velocidades que podem alcançar até 22 mph (cerca de 35 a 36 km/h), especialmente no caso de espécies como o pinguim-gentoo.",
+    "ressalvas": "A velocidade máxima de 22 mph (cerca de 35 a 36 km/h) aplica-se a espécies específicas, como o pinguim-gentoo, sendo que diferentes fontes citam faixas de velocidade variadas para outras espécies.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente respaldado pelas fontes, incluindo a conversão exata da velocidade máxima de 22 mph para cerca de 35-36 km/h encontrada na literatura de suporte.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Why penguins can't fly: Biological facts",
+      "url": "https://vogelhaus-mit-kamera.com/en/blogs/guide-for-bird-lovers-tips-on-feeding-observation-and-more/why-cant-penguins-fly",
+      "dominio": "vogelhaus-mit-kamera.com",
+      "trecho": "The main advantage of not being able to fly is energy economy. In the water, short, powerful fin strokes can be used to bridge long distances and target prey. Species such as the gentoo penguin are known for their sprints of up to around 30-36 km/h. Emperor penguins, on the other hand, dive very deeply (up to approx. 500 m) and remain underwater for minutes - efficiency that would be difficult to achieve with light bones suitable for flight. Thermoregulation and protection from cold [...] Energy requirements in water Cheap (very efficient propulsion) Significantly less specialized Typical cruising speed Under water approx. 6-10 km/h, peaks up to approx. 30-36 km/h (depending on the species) Depending on the species, significantly higher in the air, energy-saving gliding [...] Art Height (approx.) Swimming speed (approx.) Max. diving depth (approx.) --- --- Emperor penguin Up to approx. 1",
+      "completo": "Your shopping cart is empty Do you have an account? Log in, so that the checkout is faster. Your shopping cart Is loading ... Estimated total costs €0,00 EUR Nature experience at home: bird house with camera including AI bird detection 🧐 Free shipping within Germany! (Europe-wide only 5,95€) 🚚 Discover our brand new bird guide 🐦 Land/region Language Logo von Vogelhaus mit Kamera - Eine Karikatur eines Vogelhauses mit einer Kamera und einem kleinen Vogel davor Verwirrter Pinguin mit ausgestreckten Flügeln auf Gras, schaut nach oben in einem klaren, minimalistischen Design. Why can't penguins fly? Why can't penguins fly? The question touches on biology, physics and evolution at the same time. Penguins are birds - but their bodies are uncompromisingly optimized for life in the water. Fin-like wings, dense bones and a streamlined torso make them efficient diving specialists, while these characteristics make flying in the air extremely energy-intensive or even impossible. The article explains the evolutionary causes, the anatomical details and what can be learned from this special adaptation - from hydrodynamic efficiency to practical observation tips for bird enthusiasts in Germany. A cartoon penguin sits on grass in the garden and looks confusedly at the sky, surrounded by warm colors and lots of white. TL;DR – The most important things in brief Why can't penguins fly? Evolutionary reasons How did the trade-off between flying and diving come about? Flight ability and diving efficiency require opposite characteristics. Flying in the air requires light, often pneumatized bones, large wings with flexible joint play and an optimal ratio of wing area to body mass. For diving, however, a compact, dense body with short, rigid fins that work like propellers in the water is ideal. In penguins, selection clearly tipped the balance in favor of diving—a classic evolutionary trade-off. What role did habitat and food play? Penguins primarily inhabit coastal marine regions in the southern hemisphere. Prey such as krill, fish and squid are mainly found below the water surface. Those who dive faster, deeper and more efficiently reach more food with less risk. In many colonies, island locations and a lack of terrestrial predators also reduced the pressure to take off. Instead, it was worth specializing in hydrodynamic locomotion and thermal insulation in cold water. Timing: When did penguins stop flying? Fossil finds suggest that early penguin-like birds existed around 50-60 million years ago. Over this long period of time, the characteristics conducive to diving increased step by step. Increases in size in individual lines, more robust bones, shortened wings and specialized feather structures are milestones in this development. Why can't penguins fly? Because evolution in their world has “rewarded” swimming much more than flying. Note: Wing shapes that generate thrust in the water provide too little lift in the air with too high a wing load. In evolutionary terms, “underwater flight” became established – at the expense of aerial flight. Why can't penguins fly? Anatomy in focus Fins instead of wings: What changes aerodynamically and hydrodynamically? Penguin wings are short, stiff and boney. Instead of flexible hand wings, compact fins that only allow slight deformation dominate. This is ideal in the water: the fins beat like paddles with high frequency and provide propulsion while providing good maneuverability. In the air, however, this very shortness and rigidity would lead to an extremely high wing loading - too little lift with too much weight. Bone structure and density: Why is “heavy” an advantage in the water? In contrast to many flying birds, penguins tend to have denser, less hollow bones. This “heaviness” reduces buoyancy and makes diving easier. At the same time, it increases inertia - helpful for stable, straight swimming paths. Such a skeleton would be disadvantageous for air flight because the energy required to take off and main"
+    },
+    {
+      "n": 2,
+      "titulo": "Can Penguins Fly At All? The Evolutionary Reason Why - Biology Insights",
+      "url": "https://biologyinsights.com/can-penguins-fly-at-all-the-evolutionary-reason-why",
+      "dominio": "biologyinsights.com",
+      "trecho": "In the water, penguins are exceptional swimmers and divers, with some species spending up to 75% of their lives in the ocean. Their cruising speed in water can reach about 10 kilometers per hour, with some species, like the Gentoo penguin, capable of bursts up to 22 miles per hour. Emperor penguins dive deeper than any other bird, regularly descending to 100-200 meters and holding their breath for over 20 minutes. Their physiology is adapted for an existence beneath the waves. [...] Penguin wings, far from being vestigial, have transformed into highly efficient tools for underwater movement. These strong, stiff appendages function as powerful flippers, propelling the birds through water with remarkable speed and agility. Their wings are shorter and flatter than those of flying birds, with fused bones that provide rigidity, allowing them to act like hydrofoils. Powerful wing and breast mu",
+      "completo": "Search Menu Biology Insights Search Can Penguins Fly At All? The Evolutionary Reason Why The sight of a penguin often sparks a common question: can these birds fly? Their unique appearance naturally leads to curiosity about their aerial capabilities. Understanding why penguins navigate their world as they do involves exploring their deep evolutionary history and specialized adaptations. The Straight Answer Penguins are birds, but they cannot fly in the air. Instead, their bodies have evolved to excel in an entirely different medium. These aquatic birds use their wings to “fly” through water. Evolutionary Trade-Offs Penguins lost the ability to fly due to a profound evolutionary trade-off that favored aquatic efficiency over aerial locomotion. Their ancestors, like other birds, likely possessed the capacity for flight. However, over millions of years, penguins transitioned to a marine existence, and natural selection shaped their bodies for life in the ocean. This shift was driven by factors such as abundant food sources in the water and a reduced threat from land predators. The demands of powerful underwater propulsion led to changes incompatible with flight. Flying birds possess hollow, lightweight bones to reduce their body mass, which is crucial for lift. In contrast, penguins developed dense, solid bones, which help them overcome buoyancy and dive deeper. This increased bone density, coupled with large fat reserves for insulation in cold water, makes their bodies too heavy for aerial flight. Wings Transformed Penguin wings, far from being vestigial, have transformed into highly efficient tools for underwater movement. These strong, stiff appendages function as powerful flippers, propelling the birds through water with remarkable speed and agility. Their wings are shorter and flatter than those of flying birds, with fused bones that provide rigidity, allowing them to act like hydrofoils. Powerful wing and breast muscles enable both the upstroke and downstroke to generate thrust, allowing for continuous propulsion. This specialized wing structure, along with their streamlined bodies and dense feathers, minimizes drag and allows them to navigate water efficiently. Life on Land and Sea Penguins have developed distinct methods of locomotion to thrive in both their terrestrial and aquatic environments. While clumsy and comical on land, they exhibit surprising agility. Their legs, positioned far back on their bodies for efficient underwater movement, result in an upright, waddling gait. Although seemingly inefficient, this waddle is an energy-saving method, especially over long distances. On ice or snow, penguins frequently “toboggan” by sliding on their bellies, using their feet and flippers for propulsion and steering. In the water, penguins are exceptional swimmers and divers, with some species spending up to 75% of their lives in the ocean. Their cruising speed in water can reach about 10 kilometers per hour, with some species, like the Gentoo penguin, capable of bursts up to 22 miles per hour. Emperor penguins dive deeper than any other bird, regularly descending to 100-200 meters and holding their breath for over 20 minutes. Their physiology is adapted for an existence beneath the waves."
+    },
+    {
+      "n": 3,
+      "titulo": "Penguin Vs Human Swim Speed: 3 Fascinating Comparisons",
+      "url": "https://penguinehub.com/penguin-swim-speed-vs-human",
+      "dominio": "penguinehub.com",
+      "trecho": "Building on their streamlined body shape, penguins employ efficient propulsion techniques utilizing their powerful pectoral muscles and flipper-like wings to achieve remarkable underwater speeds. You'll find that penguins can swim up to 22 mph (35 km/h) thanks to their unique wing structure, resembling hydrofoils. These wings generate lift and thrust, allowing penguins to glide effortlessly through the water. [...] Penguin Body Structure You'll notice that penguins possess a streamlined torpedo shape, reducing drag and enhancing their swimming efficiency. Their flippers, adapted from wings, act like powerful paddles, allowing them to reach speeds of up to 22 mph underwater. This specialized body structure is a key factor in their superior aquatic agility compared to humans. Streamlined Torpedo Shape [...] In stark contrast, penguins, specifically the Gentoo species, can reach speeds up t",
+      "completo": "Skip to content ![PenguineHub.com](https://penguinehub.com/) ![PenguineHub.com](https://penguinehub.com/) Penguin vs Human Swim Speed: 3 Fascinating Comparisons Updated on Penguins' streamlined bodies and powerful flippers enable them to swim at speeds up to 22 mph, far surpassing human swimming speeds, which average between 2 to 3 mph. Penguins have evolved a torpedo-like shape and efficient flipper mechanics, reducing drag by 20% and optimizing propulsion. In contrast, human swimmers rely heavily on muscle groups like the Latissimus Dorsi and Quadriceps, achieving peak speeds around 5.3 mph in ideal conditions. Environmental factors like water temperature and ocean currents further highlight penguins' superior adaptations for aquatic environments . Explore more to understand the intricate details of their incredible speed and agility. penguin swim faster humans Table of Contents Toggle Penguin vs Human Swim Speed: 3 Fascinating Comparisons : Penguins’ streamlined bodies and powerful flippers enable them to swim at speeds up to 22 mph, far surpassing human swimming speeds, which average between 2 to 3 mph. Penguins have evolved a torpedo-like shape and efficient flipper mechanics, reducing drag by 20% and optimizing propulsion. Key Takeaways Penguins can reach swim speeds of up to 22 mph, significantly faster than humans. Human swimmers achieve average speeds of 2 to 3 mph. Penguins' streamlined bodies and powerful flippers contribute to their superior aquatic speeds. Emperor and Gentoo Penguins hold the record speeds among penguin species. Michael Phelps, one of the fastest human swimmers, reached speeds of 5.3 mph. Evolution of Penguin Swimming adaptation in penguin swimming Penguins evolved streamlined bodies and powerful flippers , enabling them to swim at speeds up to 15 miles per hour. This adaptation is critical for their survival in the cold, predator-rich waters of the Antarctic. Their hydrodynamic shape minimizes drag, allowing efficient energy use. Evidence shows that flipper propulsion generates thrust comparable to that of a small outboard motor. Continuous evolution has fine-tuned their muscle structure and feather density, enhancing buoyancy and maneuverability. Studies indicate that these adaptations allow penguins to dive up to 1,850 feet, reaching prey in otherwise inaccessible zones. When you see a penguin darting through the water, you're witnessing millions of years of evolutionary engineering designed for aquatic freedom . Penguin Body Structure You'll notice that penguins possess a streamlined torpedo shape , reducing drag and enhancing their swimming efficiency. Their flippers, adapted from wings, act like powerful paddles , allowing them to reach speeds of up to 22 mph underwater. This specialized body structure is a key factor in their superior aquatic agility compared to humans. Streamlined Torpedo Shape A penguin's body, resembling a streamlined torpedo , minimizes drag, allowing it to reach impressive underwater speeds of up to 22 mph (35 km/h). You can appreciate how its hydrodynamic form , characterized by a tapered head, smooth surface, and reduced frontal area , reduces resistance to a great extent. This design isn't just about aesthetics; it's an evolutionary adaptation backed by biomechanics. Studies show that the penguin's body shape decreases drag by about 20% compared to less streamlined forms. This efficiency means less energy expenditure for every stroke, giving penguins the freedom to swim faster and farther in pursuit of prey. Flipper Adaptation Unlike the human arm, the penguin's flipper, with its rigid structure and paddle-like shape, is specially adapted to generate powerful thrusts underwater. You'll find that penguin flippers are composed of flattened bones, reducing drag and enhancing swimming efficiency. The dense, short feathers on the flippers create a smooth surface, minimizing water resistance. Penguins can reach speeds up to 22 mph (35 km/h) thanks to their flippers' optim"
+    },
+    {
+      "n": 4,
+      "titulo": "Why Can't Penguins Fly? [The Underwater Flight Paradox] - AnimalAnswers.blog",
+      "url": "https://animalanswers.blog/why-penguins-cant-fly-evolution",
+      "dominio": "animalanswers.blog",
+      "trecho": "Water is roughly 800 times denser than air. To move through this medium efficiently, penguins have adapted their pectoral muscles to be exceptionally powerful, allowing them to \"fly\" through the water at high speeds. Water Density vs. Air Resistance Because water provides much more resistance than air, a penguin’s small, stiff wings are perfectly suited for propulsion. Large, flexible wings would likely break or create too much drag under the pressure of deep-sea dives. [...] Can a penguin jump as high as it would need to fly? While penguins cannot achieve sustained flight, they use a technique called \"porpoising\" to propel themselves out of the water using pure kinetic energy. By releasing air bubbles trapped in their feathers, they reduce drag and accelerate to high speeds underwater. Recommended Reading [What Attracts Grizzly Bears? [Essential Safety Checklist]](/what-attracts-grizzly",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "How Fast Can a Penguin Swim? Top Speeds by Species",
+      "url": "https://sportssurge.alibaba.com/swimming/how-fast-can-a-penguin-swim",
+      "dominio": "sportssurge.alibaba.com",
+      "trecho": "This remarkable speed is achieved through streamlined bodies, powerful flippers, and efficient oxygen use during dives. Unlike many marine animals that rely on tail propulsion, penguins 'fly' through water using their wing-like flippers, allowing for agile and rapid movement. Factors That Influence Penguin Swimming Speed Species Variation [...] 1, 2, 3 The data shows that Gentoo penguins are the fastest in both average and maximum speed, while Emperor penguins excel in dive depth rather than velocity. Adélie and Chinstrap penguins maintain moderate speeds suited for their coastal habitats. King penguins combine respectable speed with deep-diving ability, supporting their long foraging journeys. How Penguins Achieve High Speeds Underwater Anatomy Built for Aquatic Flight [...] Frequently Asked Questions About Penguin Swimming Speed What is the fastest penguin species in water? The Gentoo ",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "http://boldogelet.hu/media/70726048210.pdf",
+      "url": "http://boldogelet.hu/media/70726048210.pdf",
+      "dominio": "boldogelet.hu",
+      "trecho": "have wings, these appendages have evolved to help penguins with their swimming abilities. So they don’t actually have the ability to fly. The only flying that penguins are able to do is fly through the water at terrific speeds. They typically swim underwater at speeds of between 15 to 25 miles per hour. Penguins spend the majority of their time in the water, too. It is estimated that they spend around 75% of their lifespan swimming through water! So if penguins can’t fly, and their wings don’t [...] the water, saving their long, narrow wings for flying.To catch their prey, boobies will dive from heights of “up to 80 feet,” diving down as far as 65 feet as they hunt for anchovies, sardines, mackerel, and other fish.Most penguins swim at a speed of around 6.5 to 7.9 kph, occasionally reaching a top speed of approximately 12kph. The exception to this rule is the gentoo penguin which uses it",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Can penguins fly?",
+      "url": "https://oceanservice.noaa.gov/facts/penguinsfly.html",
+      "dominio": "oceanservice.noaa.gov",
+      "trecho": "Penguins are birds, so they do have wings. However, the wing structures of penguins are evolved for swimming, rather than flying in the traditional sense. Penguins swim underwater at speeds of up to 15 to 25 miles per hour. As adept swimmers, penguins spend a lot of time in the water. Some penguins spend up to 75 percent of their lives in the water. Like other birds, penguins do lay eggs and they raise their chicks on land. All penguins live in the Southern Hemisphere.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "Esse bicho voa debaixo d'água.",
+    "gancho_tela": "Voo subaquático",
+    "assunto_visual": "a gentoo penguin",
+    "gancho_imagem_prompt": "a gentoo penguin swimming fast underwater with rigid wings acting like flippers",
+    "cenas": [
+      {
+        "fala": "Os pinguins são aves que não voam no ar.",
+        "tela": "Aves sem voo",
+        "imagem_prompt": "a gentoo penguin standing on ice"
+      },
+      {
+        "fala": "Eles usam suas asas rígidas como nadadeiras para voar sob a água.",
+        "tela": "Asas como nadadeiras",
+        "imagem_prompt": "a gentoo penguin underwater showing its rigid wings"
+      },
+      {
+        "fala": "A espécie gentoo é a mais rápida entre eles.",
+        "tela": "A espécie gentoo",
+        "imagem_prompt": "a gentoo penguin swimming rapidly in the ocean"
+      },
+      {
+        "fala": "Eles podem atingir velocidades de nado de até vinte e duas milhas por hora.",
+        "tela": "Até 36 km/h",
+        "imagem_prompt": "a gentoo penguin cutting through clear blue water at high speed"
+      }
+    ],
+    "fechamento_fala": "Qual outro animal nada tão rápido assim?",
+    "fechamento_tela": "Velocidade na *água*",
+    "titulo": "O pinguim que voa debaixo d'água",
+    "descricao": "Os pinguins usam suas asas rígidas como nadadeiras para voar sob a água, alcançando velocidades de até trinta e seis quilômetros por hora na espécie gentoo.",
+    "pergunta": "Você sabia que pinguins nadavam tão rápido? 👇",
+    "hashtags": [
+      "pinguim",
+      "animais",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Bicho",
+    "descricao_final": "Os pinguins usam suas asas rígidas como nadadeiras para voar sob a água, alcançando velocidades de até trinta e seis quilômetros por hora na espécie gentoo.\n\nFontes:\n• vogelhaus-mit-kamera.com — https://vogelhaus-mit-kamera.com/en/blogs/guide-for-bird-lovers-tips-on-feeding-observation-and-more/why-cant-penguins-fly\n• biologyinsights.com — https://biologyinsights.com/can-penguins-fly-at-all-the-evolutionary-reason-why\n• penguinehub.com — https://penguinehub.com/penguin-swim-speed-vs-human\n• animalanswers.blog — https://animalanswers.blog/why-penguins-cant-fly-evolution\n• sportssurge.alibaba.com — https://sportssurge.alibaba.com/swimming/how-fast-can-a-penguin-swim\n• oceanservice.noaa.gov — https://oceanservice.noaa.gov/facts/penguinsfly.html\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#pinguim #animais #curiosidades"
+  },
+  "duracao_estimada": 24,
+  "alertas": [
+    "duração estimada de 24 s, fora da faixa de 25 a 45 s"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-02T11:16:39.064Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 291,
+  "mensagens": [
+    291
+  ]
+}

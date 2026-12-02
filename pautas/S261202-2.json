@@ -1,0 +1,186 @@
+{
+  "id": "S261202-2",
+  "criada_em": "2026-12-02T11:16:39.064Z",
+  "status": "aguardando",
+  "tema": "A origem histórica do saca-rolhas",
+  "categoria": "história",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "A origem histórica do saca-rolhas",
+    "categoria": "história",
+    "fato": "O saca-rolhas foi adaptado diretamente de uma ferramenta militar chamada 'tire-bouchon' que os soldados usavam no século XVII para remover balas de canhão emperradas.",
+    "por_que_surpreende": "Conecta um utensílio comum de cozinha a armas de guerra antigas.",
+    "busca": "corkscrew invention cannon ball worm history",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 9,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O saca-rolhas teve origem na adaptação de uma ferramenta militar chamada 'gun worm' (ou worm), usada para retirar resíduos e munição de canos de armas de fogo.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 7,
+        "primaria": false
+      },
+      {
+        "texto": "A ferramenta militar original consistia em uma haste com ponta em espiral (hélice) empregada por soldados desde o século XVII (década de 1630 em diante).",
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          4,
+          7
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "A primeira menção escrita a essa ferramenta aplicada para puxar rolhas de garrafas data de 1681, na Inglaterra.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          6,
+          7
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "O termo 'tire-bouchon' específico não é citado nas fontes em inglês, que utilizam majoritariamente os termos 'gun worm', 'steel worm', 'bottlescrew' ou 'corkscrew'.",
+        "status": "NÃO ENCONTRADO",
+        "fontes": [],
+        "independentes": 0,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O saca-rolhas evoluiu a partir da adaptação de uma ferramenta militar de limpeza de armas chamada 'gun worm' ou 'worm' (um parafuso/espiral de metal usado por soldados desde o século XVII para remover munição e estopa emperradas em mosquetes), sendo adaptada para retirar rolhas de garrafas com registros documentados desde 1681.",
+    "ressalvas": "As fontes não utilizam o termo em francês 'tire-bouchon' citado no fato proposto, mas sim os termos em inglês 'gun worm' e 'bottlescrew'.",
+    "veredito": "PASSA",
+    "motivo": "O fato central de que o saca-rolhas descende de uma ferramenta militar em espiral para limpar mosquetes e retirar cartuchos/balas emperradas do século XVII está amplamente confirmado pelas fontes.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "How corkscrew is made - material, making, history, used, composition, machine, History, Raw Materials, Design",
+      "url": "https://madehow.com/Volume-6/Corkscrew.html",
+      "dominio": "madehow.com",
+      "trecho": "The parallel development was the invention and evolution of the corkscrew. It began with the adaptation of the gun worm, a long-handled, helix-tipped tool that could be inserted in the barrel of a musket or pistol to retrieve wadding and unspent bullets. The earliest written reference to a true corkscrew dates back to 1681. Until 1720, when the word \"corkscrew\" came into use, the tools were called bottlescrews. Bronze and iron were sometimes used to make the worm, but steel became more popular [...] The first corkscrew patent was issued in England to Reverend Samuel Henshall in 1795. It was a simple, T-shaped device with a steel worm protruding perpendicularly from the center of a handle made of bone or wood. Like many corkscrews of that period, brush bristles extended from one end of the handle; the brush was used to clean dust and sealing wax from the cork before opening a bottle. The ",
+      "completo": "1. Made How 2. Volume 6 3. Corkscrew Corkscrew --- --- Background Uncorking a bottle of wine presents a challenge. There is no way to grip the cork, which is completely recessed in the bottle's neck. Furthermore, pulling the cork out requires a force of 25-100 lb (110-450 N), depending on whether the cork is moist or dry (from the bottle being stored on its side or upright, respectively). A corkscrew is an implement designed to mechanically remove the cork. It consists of a handle and a helical or screw-like blade that is commonly called a worm. (A corkscrew without a center post is actually a helix, with all the coils having the same radius; however, it is often called a spiral, even though that term technically means a curve with a constantly changing radius.) Screwing the worm through the center of the cork allows the corkscrew to grip the cork internally. Pulling on the handle draws both the corkscrew and the cork out of the bottle. Some corkscrews employ levers, springs, gears, or other mechanical devices to lessen the amount of force needed to pull out the cork. History Corks were used to seal bottles in the ancient Greek and Roman civilizations. Removing them was not difficult, however, because they extended above the rim of the bottleneck far enough to be grasped firmly. After the fall of Rome in the fifth century, cork bottle stoppers disappeared from use for a thousand years. During the late sixteenth century, cork bottle stoppers reappeared as in England. Again, no special implement was required to remove them, since they were tapered in shape and protruded a comfortable distance from the vessel. Blown-glass bottles began to replace barrels and skins as wine storage vessels. The bottles consisted of a squatty chamber topped with a tapered neck. These \"shaft and globe\" bottles were sealed with tapered corks wrapped with waxed linen, making it easy to grasp and remove the stoppers. Between the late seventeenth and eighteenth centuries, two developments proceeded simultaneously. It is unclear which was the cause and which was the effect. Manufacturers began mass-producing bottles of uniform size by pouring molten glass into molds rather than hand-blowing bottles one at a time. This manufacturing method allowed production of tall, slender bottles with straight sides and cylindrical necks. This shape of bottle could be laid on its side for storage and shipment, an advantage that boosted the international wine trade. Tighter seals were required so the bottles would not leak, a challenge solved with cylindrical corks that were compressed prior to being forced into the bottle necks. Because of their tighter fit, these corks were harder to remove than the earlier, tapered versions. The parallel development was the invention and evolution of the corkscrew. It began with the adaptation of the gun worm, a long-handled, helix-tipped tool that could be inserted in the barrel of a musket or pistol to retrieve wadding and unspent bullets. The earliest written reference to a true corkscrew dates back to 1681. Until 1720, when the word \"corkscrew\" came into use, the tools were called bottlescrews. Bronze and iron were sometimes used to make the worm, but steel became more popular because of its greater strength and its ability to retain a sharp point. Examples of mandrels. Examples of mandrels. During the early 1700s, pocket corkscrews became popular. A metal or wooden sheath covered the spiral, protecting the worm and the owner's pocket. In some models, the sheath could be inserted in a loop at the end of the worm's shaft to provide an effective T-handle for the corkscrew. During the latter half of the eighteenth century, corkscrews became increasingly elaborate, using materials like silver, gold, exotic woods, ivory, and jewels. Multipurpose tools often combined corkscrews with devices such as pipe tobacco tampers, nutmeg graters, seals, and folding pocket knives. Dainty corkscrews were produced to open small bottles containing per"
+    },
+    {
+      "n": 2,
+      "titulo": "Corkscrew | Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/sports-and-everyday-life/food-and-drink/alcoholic-beverages/corkscrew",
+      "dominio": "encyclopedia.com",
+      "trecho": "The parallel development was the invention and evolution of the corkscrew. It began with the adaptation of the gun worm, a long-handled, helix-tipped tool that could be inserted in the barrel of a musket or pistol to retrieve wadding and unspent bullets. The earliest written reference to a true corkscrew dates back to 1681. Until 1720, when the word \"corkscrew\" came into use, the tools were called bottlescrews. Bronze and iron were sometimes used to make the worm, but steel became more popular [...] The first corkscrew patent was issued in England to Reverend Samuel Henshall in 1795. It was a simple, T-shaped device with a steel worm protruding perpendicularly from the center of a handle made of bone or wood. Like many corkscrews of that period, brush bristles extended from one end of the handle; the brush was used to clean dust and sealing wax from the cork before opening a bottle. The ",
+      "completo": "Corkscrew Corkscrew Background Uncorking a bottle of wine presents a challenge. There is no way to grip the cork, which is completely recessed in the bottle's neck. Furthermore, pulling the cork out requires a force of 25-100 lb (110-450 N), depending on whether the cork is moist or dry (from the bottle being stored on its side or upright, respectively). A corkscrew is an implement designed to mechanically remove the cork. It consists of a handle and a helical or screw-like blade that is commonly called a worm. (A corkscrew without a center post is actually a helix, with all the coils having the same radius; however, it is often called a spiral, even though that term technically means a curve with a constantly changing radius.) Screwing the worm through the center of the cork allows the corkscrew to grip the cork internally. Pulling on the handle draws both the corkscrew and the cork out of the bottle. Some corkscrews employ levers, springs, gears, or other mechanical devices to lessen the amount of force needed to pull out the cork. History Corks were used to seal bottles in the ancient Greek and Roman civilizations. Removing them was not difficult, however, because they extended above the rim of the bottleneck far enough to be grasped firmly. After the fall of Rome in the fifth century, cork bottle stoppers disappeared from use for a thousand years. During the late sixteenth century, cork bottle stoppers reappeared as in England. Again, no special implement was required to remove them, since they were tapered in shape and protruded a comfortable distance from the vessel. Blown-glass bottles began to replace barrels and skins as wine storage vessels. The bottles consisted of a squatty chamber topped with a tapered neck. These \"shaft and globe\" bottles were sealed with tapered corks wrapped with waxed linen, making it easy to grasp and remove the stoppers. Between the late seventeenth and eighteenth centuries, two developments proceeded simultaneously. It is unclear which was the cause and which was the effect. Manufacturers began mass-producing bottles of uniform size by pouring molten glass into molds rather than hand-blowing bottles one at a time. This manufacturing method allowed production of tall, slender bottles with straight sides and cylindrical necks. This shape of bottle could be laid on its side for storage and shipment, an advantage that boosted the international wine trade. Tighter seals were required so the bottles would not leak, a challenge solved with cylindrical corks that were compressed prior to being forced into the bottle necks. Because of their tighter fit, these corks were harder to remove than the earlier, tapered versions. The parallel development was the invention and evolution of the corkscrew. It began with the adaptation of the gun worm, a long-handled, helix-tipped tool that could be inserted in the barrel of a musket or pistol to retrieve wadding and unspent bullets. The earliest written reference to a true corkscrew dates back to 1681. Until 1720, when the word \"corkscrew\" came into use, the tools were called bottlescrews. Bronze and iron were sometimes used to make the worm, but steel became more popular because of its greater strength and its ability to retain a sharp point. During the early 1700s, pocket corkscrews became popular. A metal or wooden sheath covered the spiral, protecting the worm and the owner's pocket. In some models, the sheath could be inserted in a loop at the end of the worm's shaft to provide an effective T-handle for the corkscrew. During the latter half of the eighteenth century, corkscrews became increasingly elaborate, using materials like silver, gold, exotic woods, ivory, and jewels. Multipurpose tools often combined corkscrews with devices such as pipe tobacco tampers, nutmeg graters, seals, and folding pocket knives. Dainty corkscrews were produced to open small bottles containing perfumes and medicines, for corks were the preferred sealer for all types of bottl"
+    },
+    {
+      "n": 3,
+      "titulo": "Twisted Origins: The Surprising History of the Corkscrew",
+      "url": "https://lissin.com/library/the-origin-of-things/twisted-origins-the-surprising-history-of-the-corkscrew",
+      "dominio": "lissin.com",
+      "trecho": "Since at least the early 1630s, soldiers had a tool called a \"gun worm.\" It was a simple, single or double-spiraled piece of metal on a rod. If a musket charge failed to fire, you’d screw the gun worm into the lead ball and wad of cloth and pull the whole thing out. It was a bullet extractor. And sometime in the mid-1600s, someone... we don't know who... looked at a stubbornly sealed bottle of cider or wine, and then looked at their gun worm, and had an idea. The first written reference we have [...] It was just a \"steel worm.\" And for about a hundred years, that's what people used. A crude, often clumsy tool, repurposed from military life. It worked. Sort of. It often tore the cork to pieces, or you’d screw it in too far and break the bottom of the cork, leaving most of it stuck in the neck. The tool was a clever adaptation, but it wasn't a true invention. Not yet. The first person to r",
+      "completo": "The Origin of Things · Episode 19 · 11 min · English audio · 11 July 2026 Twisted Origins: The Surprising History of the Corkscrew From Musket Tools to Wine Openers—Unpacking the Science and Stories Behind Everyday Objects From the show The full history and science behind one everyday object nobody thinks to question — from paperclips to zippers, told by someone obsessively curious. Podcast · 38 episodes · Latest 21 November 2026 · English audio Make a show like thisWith the Lissin app for iPhone What this episode covers Dive into the fascinating world of the corkscrew, an everyday object with a surprisingly complex history. This episode uncovers its origins, evolution, and the science behind its design, revealing why this simple tool has persisted through centuries. Perfect for curious minds, you'll come away with a deeper appreciation for how such a common item embodies innovation and cultural shifts over time. Play this episode 11 min of audio, free in your browser — no account, no app. Listen now Transcript 1,551words · Script-based transcript; wording may differ from the recording. The modern corkscrew began its life as a tool for clearing unspent charges from a musket barrel. Last week we explored the strange science behind everyday things like the humble eraser, and this week... well, this week we're looking at an object that also has a surprisingly violent origin story. It seems the most peaceful household tools often start out with a different purpose entirely. We're talking about the corkscrew. And to understand it, you have to understand the problem it was built to solve. A problem that, for a while, had no good solution. For most of history, wine wasn't really aged. It was stored in barrels, or amphorae, and you drank it relatively young. It was perishable. The idea of laying down a bottle of wine for ten, twenty, fifty years... that was impossible. The technology simply wasn't there. Then, in the seventeenth century, two things happened that changed everything: the mass production of stronger, more uniform glass bottles, and the popularization of the cork stopper, mostly from the cider-making traditions in England. Suddenly, you could seal a bottle of wine. TRULY seal it. Airtight. This meant it could be stored, transported, and most importantly, aged. As the wine historian Hugh Johnson said, the invention of the cork was \"the most important event in the history of fine wine.\" But it created a new, and deeply frustrating, problem. How do you get the cork out? Journalist George Taber described the situation perfectly. He said for decades, there were only two ways to remove a cork, and both of them were bad. Option one: you leave a bit of the cork sticking out of the bottle. But that compromises the seal, defeating the whole purpose of aging the wine. Option two: you push the cork all the way in, flush with the top of the bottle, to get a perfect seal. But then... you have to break the neck of the bottle to get the wine out. Not exactly an elegant solution for dinner. So for a time, that was the choice. Spoil the wine, or smash the bottle. The first hint of a solution came from the battlefield. Since at least the early 1630s, soldiers had a tool called a \"gun worm.\" It was a simple, single or double-spiraled piece of metal on a rod. If a musket charge failed to fire, you’d screw the gun worm into the lead ball and wad of cloth and pull the whole thing out. It was a bullet extractor. And sometime in the mid-1600s, someone... we don't know who... looked at a stubbornly sealed bottle of cider or wine, and then looked at their gun worm, and had an idea. The first written reference we have is from 1681, in England. It describes a \"steel worm used for the drawing of Corks out of Bottles.\" It wasn't called a corkscrew yet. It was just a \"steel worm.\" And for about a hundred years, that's what people used. A crude, often clumsy tool, repurposed from military life. It worked. Sort of. It often tore the cork to pieces, or you"
+    },
+    {
+      "n": 4,
+      "titulo": "The Corkscrew: A Short History from Muskets to Waiter's Friends – The Riedel Shop - Wine Glass Specialists",
+      "url": "https://theriedelshop.co.uk/blogs/wine-and-glasses/the-corkscrew-a-short-history",
+      "dominio": "theriedelshop.co.uk",
+      "trecho": "- Cork-sealed bottles only became possible once English glassmakers created stronger, coal-fired glass in the 1600s. - The corkscrew's direct ancestor is a musket cleaning tool called a \"worm\", not a wine invention at all. - The first corkscrew patent came in 1795, from Reverend Samuel Henshall, and its basic shape hasn't really changed since. - 1882 gave us the waiter's friend, still the professional's tool of choice. [...] The \"worm\", a helical spike used to clear wadding and unspent shot from a musket barrel, had been a part of a standard soldier's kit since the 1600s. It's a short leap from \"spiral tool that pulls debris out of a narrow tube\" to \"spiral tool that pulls cork out of a narrow tube\", and references to a \"steele worme used for drawing corkes\" start turning up in English writing by the end of the century. [...] It's a direct carryover from firearms terminology. The helical",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "The Art and Evolution of the Corkscrew: From Ancient Tool to Modern Engineering",
+      "url": "https://www.mfgrobots.com/Article/mfg/mpm/2104.html",
+      "dominio": "mfgrobots.com",
+      "trecho": "Concurrently, the corkscrew evolved. Its ancestor was the gun worm, a long‑handled, helix‑tipped tool used to retrieve spent cartridges. The earliest documented corkscrew dates to 1681; the term “corkscrew” entered common usage in 1720. Early versions were crafted from bronze, iron, and later steel, which offered superior strength and a sharper point. [...] In 1802, British engineer Edward Thomason patented a more sophisticated mechanical corkscrew. A bell‑shaped cylinder encased the worm, positioning it vertically above the cork’s center. After full penetration, continued turning of the handle extracted the cork. The user could then reverse the handle to eject the cork cleanly, protecting fingers from splinters. [...] The first patent was granted in England to Reverend Samuel Henshall in 1795. His design featured a T‑shaped handle with a steel worm protruding perpendicularly from a bone",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "A Brief History Of The Wine Corkscrew | VinePair",
+      "url": "https://vinepair.com/wine-blog/history-of-the-wine-corkscrew",
+      "dominio": "vinepair.com",
+      "trecho": "The earliest reference to a corkscrew was noted in the 1680s. These crude instruments — “steel worms” — were variations on musket barrel cleaning tools (gun worms) manufactured by gunsmiths. Over the next 300 years inventors would file hundreds of patents, relentlessly improving upon these first adapted corkscrews. Here’s a brief history of the most important advances. The First Patented Corkscrew [...] Reverend Samuel Henshall received the world’s first patent for a corkscrew in 1795. Henshall, a religious official in Oxford, England, collaborated with Mathew Boulton, a prominent manufacturer in Birmingham, to bring his corkscrew to the market. Henshall’s key improvement on the wooden-handled steel worm was the insertion of a concave disk between the handle and the worm. The disk served two purposes: it prevents its user from screwing too deep into the cork and it forces the cork itself",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "The corkscrew began as a tool for muskets, not merlot | Popular Science",
+      "url": "https://www.popsci.com/science/wine-corkscrew-history",
+      "dominio": "popsci.com",
+      "trecho": "We don’t know exactly who first applied the gun worm to corked bottles or when, causing Johnson to label the origins of the corkscrew “a teasing mystery.” An English source from 1681 features the first-known written reference to a “bottlescrew” being used on corks. Just like the glass bottle, the corkscrew or bottlescrew spread from English cidermaking into winemaking. By the mid-1700s, the corkscrew had become commonplace throughout Europe, helping to usher in a new chapter in the history of [...] Enter the corkscrew Since the 1630s, European soldiers and hunters had employed a small metal spiral for twisting unspent charges out of the barrels of their muskets. This tool was known by various names, including “wad hook,” “steel worm,” and “gun worm.” It turned out that the gun worm was also ideal for removing stuck corks from bottles. Even today, the spiral part of a corkscrew is called ",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "historinha",
+    "gancho_fala": "Uma arma antiga deu origem ao saca-rolhas.",
+    "gancho_tela": "Invenção militar",
+    "assunto_visual": "a gun worm tool",
+    "gancho_imagem_prompt": "A close up of a vintage metal gun worm tool with a spiral tip used for cleaning muskets",
+    "cenas": [
+      {
+        "fala": "Soldados usavam uma ferramenta militar chamada gun worm desde o século dezessete.",
+        "tela": "Século XVII",
+        "imagem_prompt": "A metal gun worm tool with a spiral tip resting on a wooden table next to an old musket"
+      },
+      {
+        "fala": "A ferramenta era um parafuso de metal usado para limpar canos de armas e tirar munição emperrada.",
+        "tela": "Remover munição",
+        "imagem_prompt": "A close up of a metal gun worm tool showing its spiral tip designed for cleaning weapons"
+      },
+      {
+        "fala": "Mas essa mesma espiral foi adaptada para puxar rolhas de garrafas na Inglaterra.",
+        "tela": "Na Inglaterra",
+        "imagem_prompt": "An early style metal gun worm tool placed next to an old glass wine bottle with a cork"
+      },
+      {
+        "fala": "O primeiro registro escrito desse uso inusitado data de mil seiscentos e oitenta e um.",
+        "tela": "1681",
+        "imagem_prompt": "An old parchment document with 1681 written on it next to a vintage metal gun worm tool"
+      }
+    ],
+    "fechamento_fala": "Você imaginava que a sua garrafa de vinho dependia de uma ferramenta de mosquete?",
+    "fechamento_tela": "*Arma* virou saca-rolhas",
+    "titulo": "A origem militar surpreendente do saca-rolhas",
+    "descricao": "O saca-rolhas nasceu da adaptação de uma ferramenta militar do século XVII chamada gun worm, usada para limpar armas e remover munição.",
+    "pergunta": "Você sabia dessa origem dos utensílios? 👇",
+    "hashtags": [
+      "historia",
+      "curiosidades",
+      "vinho"
+    ],
+    "produto": "",
+    "serie": "Arquivo Passado",
+    "descricao_final": "O saca-rolhas nasceu da adaptação de uma ferramenta militar do século XVII chamada gun worm, usada para limpar armas e remover munição.\n\nFontes:\n• madehow.com — https://madehow.com/Volume-6/Corkscrew.html\n• encyclopedia.com — https://www.encyclopedia.com/sports-and-everyday-life/food-and-drink/alcoholic-beverages/corkscrew\n• lissin.com — https://lissin.com/library/the-origin-of-things/twisted-origins-the-surprising-history-of-the-corkscrew\n• theriedelshop.co.uk — https://theriedelshop.co.uk/blogs/wine-and-glasses/the-corkscrew-a-short-history\n• mfgrobots.com — https://www.mfgrobots.com/Article/mfg/mpm/2104.html\n• vinepair.com — https://vinepair.com/wine-blog/history-of-the-wine-corkscrew\n• popsci.com — https://www.popsci.com/science/wine-corkscrew-history\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#historia #curiosidades #vinho"
+  },
+  "duracao_estimada": 33,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-02T11:16:39.064Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 292,
+  "mensagens": [
+    292
+  ]
+}

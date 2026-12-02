@@ -1,0 +1,182 @@
+{
+  "id": "S261202-3",
+  "criada_em": "2026-12-02T11:16:39.064Z",
+  "status": "aguardando",
+  "tema": "A física do sabão e a tensão superficial",
+  "categoria": "ciência do cotidiano",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "A física do sabão e a tensão superficial",
+    "categoria": "ciência do cotidiano",
+    "fato": "O sabão limpa a gordura porque suas moléculas têm duas pontas: uma que se liga à água e outra que se liga à gordura, quebrando a tensão superficial.",
+    "por_que_surpreende": "Mostra a microengenharia química invisível que acontece toda vez que lavamos a louça.",
+    "busca": "how soap breaks surface tension chemistry",
+    "nota_surpresa": 7,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O sabão limpa porque suas moléculas têm duas pontas: uma que se liga à água e outra que se liga à gordura.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "As extremidades hidrofóbicas das moléculas de sabão se deslocam para a superfície e quebram os fortes laços de hidrogênio, reduzindo a tensão superficial da água.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          7
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "A redução da tensão superficial faz com que a água espalhe-se mais facilmente e penetre em superfícies ou tecidos para remover óleos e sujeiras.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          7
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O sabão limpa a gordura porque suas moléculas têm duas pontas (uma hidrofílica que se liga à água e uma hidrofóbica que se liga à gordura) e o sabão reduz a tensão superficial da água ao interromper os laços de hidrogênio.",
+    "ressalvas": "O sabão reduz ou diminui a tensão superficial, mas o processo físico-químico principal de limpeza envolve a formação de micelas que aprisionam a gordura.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente respaldado pelas fontes, que confirmam a estrutura de duas pontas do sabão e a redução da tensão superficial.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "How Does soap Work chemical reaction?",
+      "url": "https://scienceoxygen.com/how-does-soap-work-chemical-reaction",
+      "dominio": "scienceoxygen.com",
+      "trecho": "The hydrophobic ends of the soap molecules crowd to the surface, trying to avoid the water, and stick out away from the layer of water molecules. As a result, water molecules separate from each other. The increased distance between the water molecules causes a decrease in surface tension, enabling bubbles to form. Why is soap a surfactant? [...] Soap is a surfactant, or a compound that lowers the surface tension of a liquid. Soap, in particular, decreases the surface tension of water by weakening the hydrogen bonds that make water such a special substance. What causes surface tension? [...] Detergent and Soap Break Surface Tension It is known as hydrophobic, meaning “water fearing.” By attempting to move away from the water molecules, the hydrophobic ends of the detergent molecules push up to the surface. This weakens the hydrogen bonds holding the water molecules together at the surface",
+      "completo": "![ScienceOxygen](https://scienceoxygen.com/) --- How Does soap Work chemical reaction? Alexander Johnson --- Published: Sharing is Caring --- Water molecules form hydrogen bonds which have strong intermolecular force between each other; a strong surface tension is produced as a result. They are drawn to each other by the polar end of the soap molecules. The soap molecules‘ nonpolar ends stick out of the water and help keep bubbles together. Table of Contents How soap Works simple explanation? “Pin-shaped soap molecules have one end that bonds with water (the hydrophilic head) and the other end that bonds with oils and fats (the hydrophobic tail). When you build up a soapy lather, the molecules help lift the dirt, oil and germs from your skin. Then, rinsing with clean water washes it all away.” See also Why is it important to be able to problem solve? Why does soap break surface tension? Detergent and Soap Break Surface Tension It is known as hydrophobic, meaning “water fearing.” By attempting to move away from the water molecules, the hydrophobic ends of the detergent molecules push up to the surface. This weakens the hydrogen bonds holding the water molecules together at the surface. What is the chemical structure of soap? The exact chemical formula is C17H35COO- plus a metal cation, either Na+ or K+. The final molecule is called sodium stearate and is a type of salt. Depending on the metal cation, soaps are either potassium salts or sodium salts arranged as long-chain carboxylic acids. Why is soap polar and non-polar? Soaps are unique compounds because soap molecules contain a small polar end (known as the polar head) and a long non-polar tail: Because of the two different parts of the molecule, a soap molecule is soluble in water and at the same time can dissolve fats. How does soap work polar and non-polar? The soap molecule has two different ends, one that is hydrophilic (polar head) that binds with water and the other that is hydrophobic (non-polar hydrocarbon tail) that binds with grease and oil. Since soap molecules have both properties of non-polar and polar molecules soap can act as an emulsifier. Is soap polar or nonpolar? Soap is effective as a cleaning agent because it is amphiphilic; it is partly polar and partly nonpolar. Soap molecules contain an intensely polar “head” (the ionic part) and a non-polar “tail” (the long hydrocarbon chain, usually 10-18 carbons, depending on which fatty acid is used). See also Does Sparge water pH matter? Does soap increase or decrease surface tension? Adding soap lowers the water’s surface tension so the drop becomes weaker and breaks apart sooner. Making water molecules stick together less is what helps soaps clean dishes and clothes more easily. Why does soap form bubbles? The hydrophobic ends of the soap molecules crowd to the surface, trying to avoid the water, and stick out away from the layer of water molecules. As a result, water molecules separate from each other. The increased distance between the water molecules causes a decrease in surface tension, enabling bubbles to form. Why is soap a surfactant? Soaps and detergents are made from long molecules that contain a head and tail. These molecules are called surfactants; the diagram below represents a surfactant molecule. The head of the molecule is attracted to water (hydrophilic) and the tail is attracted to grease and dirt (hydrophobic). Why is soap organic chemistry? One of the organic chemical reactions known to ancient man was the preparation of soaps through a reaction called saponification. Natural soaps are sodium or potassium salts of fatty acids, originally made by boiling lard or other animal fat together with lye or potash (potassium hydroxide). What are the properties of soap? What are the properties of soap? Soaps are water-soluble, fatty acid sodium salts. Soaps are made of fats and oils, or they are fatty acids, using solid alkali (a base) to handle them. The most widely used process for making soap is the"
+    },
+    {
+      "n": 2,
+      "titulo": "How does soap work chemistry?",
+      "url": "https://scienceoxygen.com/how-does-soap-work-chemistry",
+      "dominio": "scienceoxygen.com",
+      "trecho": "The hydrophobic ends of the soap molecules crowd to the surface, trying to avoid the water, and stick out away from the layer of water molecules. As a result, water molecules separate from each other. The increased distance between the water molecules causes a decrease in surface tension, enabling bubbles to form. See also What is the easiest PA school to get into? What is the chemical reaction of soap and water? [...] Soap is a cleansing and emusifying agent made usually by action of alkali on fat or fatty acids and consisting essentially of sodium or potassium salts. Why does soap break surface tension? Detergent and Soap Break Surface Tension It is known as hydrophobic, meaning “water fearing.” By attempting to move away from the water molecules, the hydrophobic ends of the detergent molecules push up to the surface. This weakens the hydrogen bonds holding the water molecules together",
+      "completo": "--- How does soap work chemistry? Alexander Johnson --- Published: Sharing is Caring --- Soap molecules have on one end what’s known as a polar salt, which is hydrophilic, or attracted to water. The other end of the molecule is a nonpolar chain of fatty acids or hydrocarbons, which is hydrophobic—meaning that it’s repelled by water but attracted to grease and other oily substances. Table of Contents What is the molecular structure of soap? Soap molecules are composed of long chains of carbon and hydrogen atoms. At one end of the chain is a configuration of atoms which likes to be in water (hydrophilic). The other end shuns water (hydrophobic) but attaches easily to grease. See also What is CA on BMP? What properties do soap molecules have quizlet? A soap molecule is dual nature. The non polar carbon chain is hydrophobic and attracted to non polar substances such as grease. The polar head of the carboxylate salt is hydrophilic and attracted to water. The hydrocarbon tails of the soap molecules dissolve in the non polar fats and oils that accompany dirt. What is soap considered quizlet? Soap is a cleansing and emusifying agent made usually by action of alkali on fat or fatty acids and consisting essentially of sodium or potassium salts. Why does soap break surface tension? Detergent and Soap Break Surface Tension It is known as hydrophobic, meaning “water fearing.” By attempting to move away from the water molecules, the hydrophobic ends of the detergent molecules push up to the surface. This weakens the hydrogen bonds holding the water molecules together at the surface. How does soap remove an oil spot quizlet? how does soap remove an oil spot? the hydrophobic tails attach to the non-polar oil. the polar heads are then attracted to that of the polar water molecules. The Micelles form from clusters of soap particles, allowing the oil to be washed away with water. Why does soap form bubbles? The hydrophobic ends of the soap molecules crowd to the surface, trying to avoid the water, and stick out away from the layer of water molecules. As a result, water molecules separate from each other. The increased distance between the water molecules causes a decrease in surface tension, enabling bubbles to form. See also What is the easiest PA school to get into? What is the chemical reaction of soap and water? Answer and Explanation: The mixing of soap and water is a physical rather than a chemical reaction. How is soap polar and nonpolar? Soap is effective as a cleaning agent because it is amphiphilic; it is partly polar and partly nonpolar. Soap molecules contain an intensely polar “head” (the ionic part) and a non-polar “tail” (the long hydrocarbon chain, usually 10-18 carbons, depending on which fatty acid is used). How does soap remove an oil spot? The oil-loving (hydrophobic) parts stick to the oil and trap oil in the centre. The soap molecules arrange themselves to become a barrier, trapping the oil in the centre. As the soapy water is rinsed away the greasy dirt goes along with it. What happens when soap is used with hard water quizlet? Hard water is water that contains mineral salts (such as calcium and magnesium ions) that limit the formation of lather with soap. Hard water affects soap by keeping it from creating as many suds. It can also reduce the cleansing power of soap. This reduces the effectiveness of the soap. What happens during the process of saponification? Saponification is a process that converts fats, oils, or lipids (the acid) into soap by combining them with Sodium Hydroxide (the base). The chemical reaction relies on friction and self-generated heat. Through saponification, the acid and the base are neutralized. What is the benefit of using SOAP notes quizlet? What is the benefit of using SOAP notes? Employees know where to look for information. How should subjective statements by the patient be documented? See also Why is it important to identify unknown substances? What are the 4 parts of soap? The acronym SOAP"
+    },
+    {
+      "n": 3,
+      "titulo": "How Does Soap Break Surface Tension? The Science of Surfactants",
+      "url": "https://asmr.education/faq/laundry/how-detergent-breaks-surface-tension",
+      "dominio": "asmr.education",
+      "trecho": "Surface tension arises because water molecules at the surface are pulled inward by hydrogen bonds with no balancing force from above, creating a cohesive film. Detergent molecules are surfactants with a hydrophilic head and a hydrophobic tail, and they migrate to the water's surface where they wedge between water molecules. By interrupting hydrogen bonds at the surface, surfactants dramatically lower surface tension, often by 50% or more at relatively low concentrations. [...] Surface tension is the product of cohesive forces among water molecules at an interface, and detergent dismantles it by introducing molecules that do not participate in that cohesion. The hydrophobic tails of surfactant molecules break the continuity of the hydrogen bond network, weakening the elastic film that pure water naturally forms. The result is water that spreads, wets, and penetrates in ways it otherwise c",
+      "completo": "asmr.education app icon asmr.education - Sleep Helper iOS - iPhone & iPad ![Download on the App Store](https://apps.apple.com/app/id6755416580) asmr.education app icon asmr.education - Sleep Helper Education Android - Phones & Tablets ![Get it on Google Play](https://play.google.com/store/apps/details?id=com.digitalcircuitstudios.asmreducation) ![asmr.education Logo](/) Back How does detergent break down surface tension in water? Published: Drop a needle onto a still glass of water and, with a steady hand, you can watch it float. The metal is denser than the liquid beneath it, yet it sits there, cradled by an invisible elastic film at the surface. Now add a single drop of dish soap. Within a fraction of a second the needle plunges to the bottom, as though the water suddenly forgot how to hold it. That dramatic collapse reveals something fundamental about how detergent molecules interact with water at the molecular level, and it explains why soap is so remarkably good at cleaning everything from greasy pans to oil soaked feathers. TL;DR: Detergent molecules are surfactants with a water loving head and a water repelling tail. When they dissolve in water, they wedge themselves into the surface layer, disrupting the hydrogen bonds that create surface tension. This allows water to spread more easily, penetrate fabrics, and lift away oils and grime that pure water would simply bead up against. Why water clings to itself in the first place Water molecules are polar, meaning each one carries a slight positive charge near its hydrogen atoms and a slight negative charge near its oxygen atom. This polarity lets neighboring molecules form hydrogen bonds with one another, a constant, flickering network of attractions that gives liquid water many of its unusual properties. In the interior of a glass of water, every molecule is tugged roughly equally in all directions by its neighbors, so the forces balance out. But molecules sitting right at the surface have no water neighbors above them. They are pulled inward and sideways by the molecules below and beside them, but nothing pulls them upward. That imbalance creates a net inward force that contracts the surface into the smallest possible area, behaving almost like a stretched rubber sheet. Physicists measure this effect as surface tension, typically around 72 millinewtons per meter for pure water at room temperature. It is one of the highest surface tension values of any common liquid, which is precisely why water beads up on a waxed car hood and why small insects can stride across a pond without breaking through. Surface tension is not a membrane in any structural sense; it is simply the collective consequence of billions of hydrogen bonds pulling surface molecules toward the bulk of the liquid. The anatomy of a surfactant molecule Detergent molecules belong to a class of chemicals called surfactants, short for \"surface active agents.\" Each molecule has a dual personality built right into its structure. One end, the hydrophilic head, is strongly attracted to water. It may carry an ionic charge or contain polar groups that hydrogen bond easily with surrounding water molecules. The other end, the hydrophobic tail, is a long hydrocarbon chain that behaves much like a tiny strand of oil. It has no affinity for water and, given the choice, would rather associate with fats, greases, or other nonpolar substances. This split personality is not a minor chemical curiosity; it is the entire reason detergents work. When you dissolve a surfactant in water, the hydrophobic tails are thermodynamically uncomfortable surrounded by polar water molecules. The system lowers its energy by pushing those tails toward interfaces, places where water meets air, or water meets an oily surface. The molecules migrate to the water's surface and orient themselves with their hydrophilic heads dipping into the water and their hydrophobic tails pointing up into the air. This arrangement satisfies both halves of the molecul"
+    },
+    {
+      "n": 4,
+      "titulo": "How Soap Breaks Down Water’s Surface Tension - ScienceInsights",
+      "url": "https://scienceinsights.org/how-soap-breaks-down-waters-surface-tension",
+      "dominio": "scienceinsights.org",
+      "trecho": "When a section of a soap film gets stretched thin (say, by a gust of air), the soap molecules in that area spread apart. With fewer surfactant molecules per unit of area, the local surface tension rises. That higher tension resists further stretching and pulls the film back toward equilibrium. This self-correcting behavior is called the Marangoni effect, and it’s the reason soap bubbles can survive for seconds or even minutes. Pure water films have no such mechanism. Their surface tension is [...] Adding more soap keeps lowering surface tension, but only up to a point. Once the water’s surface is fully packed with soap molecules, any extra soap added to the solution has nowhere to go at the surface. Instead, the excess molecules cluster together in the water itself, forming tiny spherical structures called micelles. The concentration at which this shift happens is called the critical mic",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "The Science Behind Bubbles: How Does Soap Affect the Surface Tension of Water?",
+      "url": "https://test.chirpstack.io/how-does-soap-affect-the-surface-tension-of-water",
+      "dominio": "test.chirpstack.io",
+      "trecho": "This process isn’t instantaneous. When soap dissolves, the amphiphilic molecules first disperse randomly. But as concentration increases, they align at the water-air interface, tails pointing outward, heads anchored in the liquid. This alignment reduces the surface energy, making it easier for water to spread, foam, or mix with oils. The more soap you add, the more these molecules crowd the surface, further lowering tension—until you reach a saturation point where excess soap forms micelles [...] Water’s surface tension is a force so strong it allows insects to skate across ponds and droplets to bead into perfect spheres. Yet, add a drop of soap, and that tension collapses like a house of cards. The transformation happens at the molecular level, where soap’s dual nature—both water-loving and oil-loving—rewrites the rules of liquid behavior. This isn’t magic; it’s chemistry in action, a d",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Problem 34 Explain why soap is a surfactant... [FREE SOLUTION] | Vaia",
+      "url": "https://www.vaia.com/en-us/textbooks/chemistry/holt-chemistry-2006-edition/chapter-13/problem-34-explain-why-soap-is-a-surfactant-a-detergent-and-",
+      "dominio": "vaia.com",
+      "trecho": "This effect occurs because soap molecules are like tiny magicians with two tricks: one part that's drawn to water (hydrophilic) and another that shuns it (hydrophobic). When soap is in water, the hydrophilic head stays in the water, and the hydrophobic tail tries to escape, causing the surface-close molecules to push away from each other, which decreases surface tension. [...] This effect occurs because soap molecules are like tiny magicians with two tricks: one part that's drawn to water (hydrophilic) and another that shuns it (hydrophobic). When soap is in water, the hydrophilic head stays in the water, and the hydrophobic tail tries to escape, causing the surface-close molecules to push away from each other, which decreases surface tension. Emulsifying Agent [...] surface tension. It's the reason why raindrops are round and why some insects can walk on water. When you add soap to wate",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Flexi answers - How does soap affect the surface tension of water? | CK-12 Foundation",
+      "url": "https://www.ck12.org/flexi/chemistry/surface-tension/how-does-soap-affect-the-surface-tension-of-water",
+      "dominio": "ck12.org",
+      "trecho": "Soap affects the surface tension of water by reducing it. Water molecules are attracted to each other, creating a \"tight\" surface. This is why small objects, like a paperclip, can float on water if placed gently. When soap is added, it disrupts the attraction between water molecules. Soap molecules have two ends: one that is hydrophilic (attracted to water) and one that is hydrophobic (repelled by water). The hydrophobic ends push their way to the surface, breaking the strong bonds between [...] bonds between water molecules and lowering the surface tension. This makes it easier for water to spread and mix with oils and dirt, which is why soap is effective for cleaning. It's like how superheroes team up to tackle a big challenge—soap and water work together to clean up messes!",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Por que o sabão limpa a gordura?",
+    "gancho_tela": "Segredos do sabão",
+    "assunto_visual": "a bar of soap",
+    "gancho_imagem_prompt": "A close up of a colorful bar of soap with water drops on it, clean background",
+    "cenas": [
+      {
+        "fala": "As moléculas do sabão têm duas pontas bem diferentes.",
+        "tela": "Duas pontas",
+        "imagem_prompt": "A close up scientific illustration of a single soap molecule showing two distinct ends"
+      },
+      {
+        "fala": "Uma ponta se liga à água e a outra se liga à gordura.",
+        "tela": "Água e gordura",
+        "imagem_prompt": "A soap molecule bridging between a droplet of water and a drop of grease"
+      },
+      {
+        "fala": "Essas pontas que odeiam água vão para a superfície e quebram os fortes laços de hidrogênio.",
+        "tela": "Quebrando laços",
+        "imagem_prompt": "Water surface molecules breaking apart under a microscopic view"
+      },
+      {
+        "fala": "Isso reduz a tensão superficial da água e faz ela espalhar mais fácil.",
+        "tela": "Água espalhando",
+        "imagem_prompt": "Water spreading smoothly and thinly across a dirty surface"
+      },
+      {
+        "fala": "Assim a água penetra nos tecidos para remover os óleos e a sujeira.",
+        "tela": "Limpeza profunda",
+        "imagem_prompt": "Water soaking deep into clothing fabric fibers washing away oil"
+      }
+    ],
+    "fechamento_fala": "Você sabia que tudo isso acontece toda vez que você lava a louça?",
+    "fechamento_tela": "*Lavar* a louça",
+    "titulo": "Como o sabão limpa a gordura",
+    "descricao": "O sabão limpa a gordura porque suas moléculas têm duas pontas que se ligam à água e à gordura enquanto reduzem a tensão superficial.",
+    "pergunta": "Você sabia como o sabão funciona? 👇",
+    "hashtags": [
+      "ciencia",
+      "quimica",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Ciência",
+    "descricao_final": "O sabão limpa a gordura porque suas moléculas têm duas pontas que se ligam à água e à gordura enquanto reduzem a tensão superficial.\n\nFontes:\n• scienceoxygen.com — https://scienceoxygen.com/how-does-soap-work-chemical-reaction\n• scienceoxygen.com — https://scienceoxygen.com/how-does-soap-work-chemistry\n• asmr.education — https://asmr.education/faq/laundry/how-detergent-breaks-surface-tension\n• test.chirpstack.io — https://test.chirpstack.io/how-does-soap-affect-the-surface-tension-of-water\n• ck12.org — https://www.ck12.org/flexi/chemistry/surface-tension/how-does-soap-affect-the-surface-tension-of-water\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#ciencia #quimica #curiosidades"
+  },
+  "duracao_estimada": 35,
+  "alertas": [
+    "final batido (\"E você, sabia?\"): use loop, pergunta ou bônus",
+    "detalhe sem fonte: toda vez que você lava a louça"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-02T11:16:39.064Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 293,
+  "mensagens": [
+    293
+  ]
+}
