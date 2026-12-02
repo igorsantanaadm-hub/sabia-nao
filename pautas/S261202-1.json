@@ -1,7 +1,7 @@
 {
   "id": "S261202-1",
   "criada_em": "2026-12-02T11:16:39.064Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A menor asa e o voo dos pinguins",
   "categoria": "animais",
   "nota": 9,
@@ -169,12 +169,48 @@
     {
       "ts": "2026-12-02T21:45:43.126Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-02T21:49:15.511Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 291,
   "mensagens": [
-    291
+    291,
+    308
   ],
   "aprovada_em": "2026-12-02T21:45:43.126Z",
-  "producao_pedida": "2026-12-02T21:45:43.126Z"
+  "producao_pedida": "2026-12-02T21:45:43.126Z",
+  "serie_numero": 4,
+  "video": {
+    "produzido_em": "2026-12-02T21:49:15.511Z",
+    "duracao": 22.933333,
+    "tamanho_mb": 4.8,
+    "file_id": "BAACAgEAAxkDAAIBNGsQklp1IfzUXXPfcSp4w_Xa7RtIAALdDAACBD2IRAh7hmDpJeMJPQQ",
+    "telegram_msg": 308,
+    "prompts": [
+      "a gentoo penguin swimming fast underwater with rigid wings acting like flippers",
+      "a gentoo penguin standing on ice",
+      "a gentoo penguin underwater showing its rigid wings",
+      "a gentoo penguin swimming rapidly in the ocean",
+      "a gentoo penguin cutting through clear blue water at high speed"
+    ],
+    "minutos_producao": 2.6,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-alegre.mp3",
+      "id": "propria-alegre",
+      "titulo": "Sabia Não? — alegre",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "ukulele com palmas (116 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [
+      "curto demais: 22.9 s"
+    ],
+    "versao": 1
+  }
 }
