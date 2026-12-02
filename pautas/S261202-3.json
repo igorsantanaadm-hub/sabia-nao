@@ -1,7 +1,7 @@
 {
   "id": "S261202-3",
   "criada_em": "2026-12-02T11:16:39.064Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A física do sabão e a tensão superficial",
   "categoria": "ciência do cotidiano",
   "nota": 8.7,
@@ -181,6 +181,10 @@
     {
       "ts": "2026-12-02T11:28:59.189Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-02T11:58:56.817Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 293,
@@ -218,6 +222,7 @@
       "adicionada_em": "2026-11-22T16:08:06.203Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-02T11:58:56.817Z"
   }
 }
