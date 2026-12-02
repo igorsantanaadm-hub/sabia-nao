@@ -1,7 +1,7 @@
 {
   "id": "S261202-2",
   "criada_em": "2026-12-02T11:16:39.064Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A origem histórica do saca-rolhas",
   "categoria": "história",
   "nota": 8.7,
@@ -185,6 +185,10 @@
     {
       "ts": "2026-12-02T11:32:35.706Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-02T12:03:08.348Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 292,
@@ -221,6 +225,7 @@
       "adicionada_em": "2026-11-22T16:08:06.208Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-02T12:03:08.348Z"
   }
 }
