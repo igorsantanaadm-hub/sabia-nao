@@ -1,7 +1,7 @@
 {
   "id": "S261201-2",
   "criada_em": "2026-12-01T11:19:44.766Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A ilha brasileira que muda de lugar",
   "categoria": "Brasil",
   "nota": 9,
@@ -196,12 +196,47 @@
     {
       "ts": "2026-12-02T21:49:31.617Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-02T21:53:41.437Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 277,
   "mensagens": [
-    277
+    277,
+    310
   ],
   "aprovada_em": "2026-12-02T21:49:31.617Z",
-  "producao_pedida": "2026-12-02T21:49:31.617Z"
+  "producao_pedida": "2026-12-02T21:49:31.617Z",
+  "serie_numero": 3,
+  "video": {
+    "produzido_em": "2026-12-02T21:53:41.437Z",
+    "duracao": 25.766667,
+    "tamanho_mb": 6.9,
+    "file_id": "BAACAgEAAxkDAAIBNmsQk2T4ey26GRBrEeHjMnBVzOzgAALfDAACBD2IRJtT0-nZaIRQPQQ",
+    "telegram_msg": 310,
+    "prompts": [
+      "an island in a wide river surrounded by dense green forest, an island in a river",
+      "a map outline of Tocantins state highlighting a large river island, an island in a river",
+      "aerial view of a massive green river island between wide blue rivers, an island in a river",
+      "vast green landscape of a river island seen from high above, an island in a river",
+      "two rivers meeting around a large green landmass, an island in a river",
+      "part of a green river island flooded with shallow water, an island in a river"
+    ],
+    "minutos_producao": 3.4,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
