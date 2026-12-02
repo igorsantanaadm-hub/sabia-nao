@@ -1,7 +1,7 @@
 {
   "id": "S261201-2",
   "criada_em": "2026-12-01T11:19:44.766Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A ilha brasileira que muda de lugar",
   "categoria": "Brasil",
   "nota": 9,
@@ -192,10 +192,16 @@
     {
       "ts": "2026-12-01T11:19:44.766Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-02T21:49:31.617Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 277,
   "mensagens": [
     277
-  ]
+  ],
+  "aprovada_em": "2026-12-02T21:49:31.617Z",
+  "producao_pedida": "2026-12-02T21:49:31.617Z"
 }
