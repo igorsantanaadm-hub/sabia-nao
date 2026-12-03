@@ -1,7 +1,7 @@
 {
   "id": "S261203-1",
   "criada_em": "2026-12-03T10:59:34.834Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "O coração do polvo",
   "categoria": "animais",
   "nota": 9.3,
@@ -185,6 +185,10 @@
     {
       "ts": "2026-12-03T10:59:34.834Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-03T16:30:19.219Z",
+      "acao": "aprovada"
     }
   ],
   "encomenda": {
@@ -195,5 +199,7 @@
   "telegram_msg": 321,
   "mensagens": [
     321
-  ]
+  ],
+  "aprovada_em": "2026-12-03T16:30:19.219Z",
+  "producao_pedida": "2026-12-03T16:30:19.219Z"
 }
