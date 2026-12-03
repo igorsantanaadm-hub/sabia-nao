@@ -1,0 +1,177 @@
+{
+  "id": "S261203-4",
+  "criada_em": "2026-12-03T11:24:03.985Z",
+  "status": "aguardando",
+  "tema": "A temperatura das chamas das velas",
+  "categoria": "ciência do cotidiano",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "A temperatura das chamas das velas",
+    "categoria": "ciência do cotidiano",
+    "fato": "A parte mais quente de uma chama de vela comum não é a ponta amarela brilhante, mas sim a base azulada invisível, que pode ultrapassar 1.400 °C.",
+    "por_que_surpreende": "Inverte a lógica visual: a parte que brilha mais forte e parece mais 'quente' aos olhos é na verdade mais fria do que a base azul.",
+    "busca": "hottest part of a candle flame blue base temperature",
+    "nota_surpresa": 8,
+    "nota_visual": 8,
+    "nota_checavel": 9,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A parte mais quente de uma chama de vela é a zona azul externa/base azulada, e não a ponta amarela brilhante.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          4,
+          7
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Essa região azulada pode atingir temperaturas de até 1.400 °C.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          4,
+          7
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Isso acontece porque a área azul entra em contato direto com o oxigênio da atmosfera, permitindo a combustão completa.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          4,
+          7
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "A parte mais quente de uma chama de vela é a camada ou zona azul externa, que fica na base e nas laterais da chama, podendo atingir temperaturas de até 1.400 °C devido à combustão completa.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "O fato central e os detalhes complementares sobre a temperatura máxima e a causa (combustão completa por contato com oxigênio) estão perfeitamente respaldados pelas fontes científicas fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "What’s the Colour of the Hottest Part of the Flame? - Bharat Articles",
+      "url": "https://bharatarticles.com/whats-the-colour-of-the-hottest-part-of-the-flame",
+      "dominio": "bharatarticles.com",
+      "trecho": "Title: What’s the Colour of the Hottest Part of the Flame? - Bharat Articles What’s the Colour of the Hottest Part of the Flame? Have you ever stared into a campfire, a candle, or a gas burner and noticed that flames are made of multiple colors? From deep orange to pale blue and even white, flames display a beautiful gradient—but what do these colors actually mean? If you’re wondering which part of the flame is the hottest and what color it is , the short answer is:. The hottest part of the flame is blue or white. . Let’s explore the science of flame color , temperature, and combustion to understand this fiery phenomenon in depth. What Causes the Color of a Flame? As temperature increases, the color shifts from red to orange, yellow, white, and then blue. But for a basic, hydrocarbon-based flame (like a candle or gas stove), color mostly depends on temperature and oxygen availability . W",
+      "completo": ""
+    },
+    {
+      "n": 2,
+      "titulo": "https://candlelore.com/blogs/news/candle-temperature",
+      "url": "https://candlelore.com/blogs/news/candle-temperature",
+      "dominio": "candlelore.com",
+      "trecho": "The hottest part of a candle flame is usually the blue area near the base. This is where the flame has the most oxygen and thus is the best place for combustion to occur, creating temperatures between 1400-1800°F. On the contrary, the yellow part of the flame is cooler, often around 1200°F. The outermost part (red to orange in color), or the luminous mantle, is the coolest area with temperatures around 800°F to 1000°F. Blue Flame: approximately 1400-1800°F Yellow: approximately 1200°F [...] Measuring the temperature of a candle flame is not as straightforward as it may seem. The heat varies depending on which part of the flame you're measuring. Generally, a candle flame burns at around 1000°C (around 1800°F) in its hottest part - the blue area at the base of the flame. Image 12: colors of a wicks flame The Hottest Part of a Candle Flame",
+      "completo": "Candle Temperature: How Hot Does It Get? – Candlelore =============== NOT SURE WHICH SCENT TO TRY? CLICK HERE TO TAKE THE FRAGRANCE QUIZ Find anything you need ![Image 1: logoImage 2: logoImage 3: logo](https://candlelore.com/) BOOK CANDLES Bookish CandlesLicensed Carissa BroadbentLicensed Nisha J. TuliLicensed Jaclyn KotLicensed Jessica Leigh TTRPG CANDLES TTRPG ClassesTTRPG ThemedDragons SOY WAX MELTSFRAGRANCE QUIZBUY NOW, PAY LATER - [x] Log inRegisterView cart - [x] 0 Your cart (0)Close Your cart is empty Check out our offering ![Image 4: logoImage 5: logoImage 6: logo](https://candlelore.com/) - [x] BOOK CANDLES- [x] Bookish CandlesLicensed Carissa BroadbentLicensed Nisha J. TuliLicensed Jaclyn KotLicensed Jessica Leigh TTRPG CANDLES- [x] TTRPG ClassesTTRPG ThemedDragons SOY WAX MELTSFRAGRANCE QUIZBUY NOW, PAY LATER Log inRegister - [x] 0 Your cart (0)Close Your cart is empty Check out our offering Image 7 Item added to cart! Image 8 %title%%variant% You have %itemCount% in your cart. Total being %total% Continue shoppingView cartCheckout Home/Candle Blog/Candle Temperature: How Hot Does It Get? Candle Temperature: How Hot Does It Get? ======================================== The Town Crier on 10/22/2023 Image 9Image 10 Candles, with their soothing flicker and gentle warmth, have been a source of light and comfort for thousands of years. But have you ever paused to ponder how hot does a candle get? The simple act of lighting a wick triggers a fascinating dance of chemistry and physics, involving everything from combustion to capillary action. In this blog post, we'll delve into the mesmerizing world of candle flames, exploring not just their serene beauty, but also the heat that is generated. From the role of wax to the impact of wick, we'll illuminate the intricacies of candle heat, and how to stay safe. Understanding the Intricacies of a Candle's Heat ---------------------------------------------------- A candle's gentle flame might seem simple at first glance, but it's actually a complex interplay of factors that determine its heat. From the materials used in the candle to the environment it's in, every element plays a part in the fascinating dance of a candle's flame. Image 11: several pillar candles lit What Determines the Temperature of a Candle? The temperature of a candle flame is primarily determined by two factors: the type of fuel (wax) it burns and the wick that channels this fuel to the flame. However, external factors such as oxygen supply and ambient temperature can also impact the flame's heat. The Role of Wax in a Candle's Heat Wax serves as the primary fuel for a candle. As the flame melts the wax near the wick, it's drawn up into the flame to continue fueling the burn. Different types of wax can burn at different temperatures. The purity of the wax can also impact the flame temperature, with impurities often leading to a cooler burn. The Impact of the Wick on Flame Temperature The wick is more than just a delivery system for the wax. Its size, shape, and material composition can significantly influence the temperature of the flame. A thicker wick tends to produce a larger and hotter flame, while a thinner one might generate a smaller, cooler flame. The material of the wick also plays a role. Cotton wicks are most common and provide a stable burn, but wooden wicks can create a slightly higher temperature due to their wider structure. How Hot Does a Candle Get: A Comprehensive Look --------------------------------------------------- When it comes to understanding the heat of a candle, one must delve into the heart of the flame itself. By exploring the temperature of the flame and the wax, we can gain a more holistic understanding of the heat produced by these seemingly simple sources of light. Measuring the Temperature of a Candle Flame Measuring the temperature of a candle flame is not as straightforward as it may seem. The heat varies depending on which part of the flame you're measuring. Generally, a c"
+    },
+    {
+      "n": 3,
+      "titulo": "How a Candle Works: The Science of a Burning Flame - Biology Insights",
+      "url": "https://biologyinsights.com/how-a-candle-works-the-science-of-a-burning-flame",
+      "dominio": "biologyinsights.com",
+      "trecho": "The outer layer is the thin, nearly invisible blue outer mantle that wraps around the base and sides of the flame. This blue zone is where the wax vapor is exposed to the most oxygen from the air, allowing for the most complete combustion. Complete combustion releases the most energy, making this outer layer the hottest part of the flame, reaching temperatures of up to 1,400°C. The blue color results from the emission of light by excited molecules of carbon and hydrogen intermediates during the",
+      "completo": "![Biology Insights](https://biologyinsights.com) Menu ![Biology Insights](https://biologyinsights.com)Biology Insights Search How a Candle Works: The Science of a Burning Flame A candle transforms the stored chemical energy of wax into both light and heat. This continuous process is a self-sustaining cycle rooted in physics and chemistry. The visible results, like the teardrop shape of the flame and the slow consumption of the wax, are part of a chain reaction. The core mechanism is a continuous loop where the heat generated by the flame ensures the steady supply of its own fuel. How the Wick Draws Up Fuel The candle’s operation begins with solid wax, the primary fuel source, which cannot burn in its solid or liquid state. When the wick is lit, the initial heat melts a small pool of wax around the cotton fibers. This liquid wax is then drawn upward against gravity through the braided wick via capillary action. The interwoven fibers of the wick act like tiny straws, pulling the molten fuel up toward the flame. As the liquid wax reaches the hottest part of the wick, intense heat converts it into a gaseous state, known as wax vapor. This vapor is the true fuel the flame consumes, not the liquid wax itself. The constant flow of wax vapor also serves to cool the exposed portion of the cotton wick. This cooling prevents the wick from burning down immediately like a regular string. The Chemical Reaction That Creates Light The candle flame is the site of continuous combustion, which is essentially rapid oxidation. The wax vapor, composed of hydrocarbon molecules, mixes with oxygen from the surrounding air. In this high-temperature environment, the fuel’s chemical bonds break, and the hydrogen and carbon atoms combine with oxygen to form new compounds. The most complete form of this reaction produces water vapor (H2O) and carbon dioxide (CO2), releasing energy as heat and light. However, the oxygen supply is not uniform across the flame, leading to incomplete combustion in the inner regions. This partial burning results in the formation of tiny, solid particles of unburned carbon, commonly known as soot. These carbon particles are rapidly heated to incandescence, causing them to glow brightly due to the high temperature. This incandescence creates the flame’s characteristic yellow color and the majority of its visible light, where temperatures reach approximately 1,200°C. Understanding the Different Zones of the Flame A burning candle displays distinct structural layers, each representing a different stage of combustion. The innermost section, directly above the wick, is the dark inner core, which appears non-luminous. This zone is the coolest, with temperatures around 1,000°C, and consists primarily of unburned wax vapor that has not yet encountered enough oxygen to ignite. Surrounding this core is the luminous yellow zone, which is the largest and brightest part of the flame. This area is where incomplete combustion occurs, and the glowing soot particles emit the majority of the candle’s light. The outer layer is the thin, nearly invisible blue outer mantle that wraps around the base and sides of the flame. This blue zone is where the wax vapor is exposed to the most oxygen from the air, allowing for the most complete combustion. Complete combustion releases the most energy, making this outer layer the hottest part of the flame, reaching temperatures of up to 1,400°C. The blue color results from the emission of light by excited molecules of carbon and hydrogen intermediates during the clean-burning reaction."
+    },
+    {
+      "n": 4,
+      "titulo": "NEET UG : candle flame",
+      "url": "https://unacademy.com/content/neet-ug/study-material/chemistry/candle-flame",
+      "dominio": "unacademy.com",
+      "trecho": "The fourth zone of the candle (also known as the veil) is the faint blue edge that stretches from the blue zone at the base of the fire up the sides of the flame cone. It is blue because it comes into direct contact with the oxygen in the atmosphere. It is blue because it comes into direct contact with the oxygen in the air, and it is the warmest part of the flame, generally reaching 1400⁰ C. (2552⁰ F). [...] A blue region at the base of a candle flame can be seen if you look closely. Above that is a small dark orange-brown section, followed by the large yellow region associated with candle flames. The oxygen-rich coloured zone is where hydrocarbon molecules vaporise and begin to disintegrate into hydrogen and carbon atoms. The hydrogen separates first and reacts with both the oxygen to form water vapour. Some of the carbon here burns to produce carbon dioxide.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Candle Flame Temperature Zones: The Ultimate Guide - askpro.blog",
+      "url": "https://askpro.blog/candle-flame-temperature-zones-guide",
+      "dominio": "askpro.blog",
+      "trecho": "Visual Description: Describe the blue zone as the small, often barely visible, area at the base of the flame. Emphasize that it's the region of complete combustion. Temperature Range: State the approximate temperature range of this zone. It's the hottest part of the flame. Provide a specific range in Celsius and Fahrenheit. For example: \"The blue zone is the hottest part of the flame, reaching temperatures of approximately 1000°C (1832°F) to 1200°C (2192°F) or higher.\" [...] Zone Location Temperature Range (Approx.) Color Process --- --- Dark Zone Around the Wick 600°C - 800°C (1112°F - 1472°F) Dark/Invisible Wax Vaporization Blue Zone Base of Flame 1000°C - 1200°C+ (1832°F - 2192°F+) Blue Complete Combustion Yellow Zone Middle/Outer Flame 800°C - 1000°C (1472°F - 1832°F) Yellow Incomplete Com [...] The Blue Zone (Combustion Zone) This section delves into the innermost, often subtle, blu",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Fire II: Color and Temperature - Smashing Color",
+      "url": "https://maggiemaggio.com/color/2011/08/fire-ii-color-and-temperature",
+      "dominio": "maggiemaggio.com",
+      "trecho": "Color also tells us about the temperature of a candle flame. The inner core of the candle flame is light blue, with a temperature of around 1800 K (1500 °C). That is the hottest part of the flame. The color inside the flame becomes yellow, orange, and finally red. The further you get from the center of the flame, the lower the temperature will be. The brightest red portion is around 1070 K (800 °C). [...] According to the info above (source: Wikipedia) the difference between red-hot and white-hot is about 1000 degrees. But what about blue-hot? Anytime you see blue in a fire it is hotter than white. The range is between 2,600 and 3,000 degrees Fahrenheit and its the most oxygen-rich type of flame. A bunsen burner is a good example: Bunsen burner flames: 1\\) air hole closed 2\\) air hole slightly open 3\\) air hole half open 4\\) air hole almost fully open (this is the roaring blue flame). [.",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Candle Flame Diagram, Different Zones and Working",
+      "url": "https://www.orchidsinternationalschool.com/science-concepts/candle-flame",
+      "dominio": "orchidsinternationalschool.com",
+      "trecho": "A candle flame may look small, but it produces enough heat and light to illuminate a dark room. It releases energy continuously as the wax burns. The temperature of a candle flame varies in its different regions. The different zones of candle flame range from about 600°C in the inner zone to nearly 1400°C in the outer zone. The hottest part of a candle flame is the outer blue zone. It can reach temperatures of around 1400°C because complete combustion takes place there. [...] A luminous flame is bright yellow and produces light. Characteristics Example: Candle flame's yellow region. A non-luminous flame is blue in colour and produces more heat. Example: The outer blue region of a candle flame. A candle flame consists of three distinct zones. The outermost region appears blue. Approximate Temperature: Around 1400°C. The middle region is bright yellow and produces most of the visible light",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "mito",
+    "gancho_fala": "A ponta da vela não é a mais quente.",
+    "gancho_tela": "Surpresa na chama",
+    "assunto_visual": "a burning candle",
+    "gancho_imagem_prompt": "A close up of a burning candle with a clear flame in a dark room",
+    "cenas": [
+      {
+        "fala": "Muita gente acha que o topo amarelo brilhante é o lugar mais quente.",
+        "tela": "Falso topo amarelo",
+        "imagem_prompt": "A close up of the bright yellow tip of a candle flame"
+      },
+      {
+        "fala": "Errado. A parte mais quente fica bem na base e nas laterais.",
+        "tela": "Base e laterais",
+        "imagem_prompt": "A close up of a burning candle focusing on the blue base"
+      },
+      {
+        "fala": "Lá fica uma zona azul que chega a mil e quatrocentos graus.",
+        "tela": "1400 graus",
+        "imagem_prompt": "A close up of the blue zone at the bottom of a candle flame"
+      },
+      {
+        "fala": "Isso acontece porque essa área pega oxigênio direto do ar e faz a combustão completa.",
+        "tela": "Oxigênio puro",
+        "imagem_prompt": "A close up of a candle flame showing the interaction with air"
+      }
+    ],
+    "fechamento_fala": "Quem diria que a cor azul escondia tanto calor?",
+    "fechamento_tela": "Calor *azul*",
+    "titulo": "Onde fica a parte mais quente da vela?",
+    "descricao": "A parte mais quente de uma chama de vela é a zona azul na base e nas laterais, chegando a 1400 graus.",
+    "pergunta": "Você sabia que a base da vela era tão quente? 👇",
+    "hashtags": [
+      "vela",
+      "ciencia",
+      "curiosidades",
+      "fogo"
+    ],
+    "produto": "",
+    "serie": "Arquivo Ciência",
+    "descricao_final": "A parte mais quente de uma chama de vela é a zona azul na base e nas laterais, chegando a 1400 graus.\n\nFontes:\n• biologyinsights.com — https://biologyinsights.com/how-a-candle-works-the-science-of-a-burning-flame\n• unacademy.com — https://unacademy.com/content/neet-ug/study-material/chemistry/candle-flame\n• orchidsinternationalschool.com — https://www.orchidsinternationalschool.com/science-concepts/candle-flame\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#vela #ciencia #curiosidades #fogo"
+  },
+  "duracao_estimada": 30,
+  "alertas": [
+    "gancho longo (9 palavras; o limite é 3 s, umas 8 palavras)",
+    "detalhe sem fonte: Oxigênio puro"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-03T11:24:03.985Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 324,
+  "mensagens": [
+    324
+  ]
+}

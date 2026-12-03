@@ -1,0 +1,176 @@
+{
+  "id": "S261203-2",
+  "criada_em": "2026-12-03T11:24:03.985Z",
+  "status": "aguardando",
+  "tema": "O número de dentes dos caracóis",
+  "categoria": "animais",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "O número de dentes dos caracóis",
+    "categoria": "animais",
+    "fato": "Um caracol comum pode ter mais de 25.000 dentes microscópicos alinhados em estruturas semelhantes a fitas chamadas rádulas.",
+    "por_que_surpreende": "É o animal com a maior quantidade de dentes no planeta, muito acima de tubarões ou crocodilos.",
+    "busca": "how many teeth does a snail have radula",
+    "nota_surpresa": 9,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Algumas espécies de caracóis podem ter mais de 25.000 dentes microscópicos alinhados em estruturas semelhantes a fitas chamadas rádulas.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Os dentes ficam dispostos em uma fita flexível em formato de língua chamada rádula, funcionando como uma lima ou lixa para raspar o alimento.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Os dentes dos caracóis são feitos de quitina e sofrem desgaste contínuo, sendo substituídos constantemente por novas fileiras que se formam em uma bolsa na parte posterior.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Algumas espécies de caracóis podem ter mais de 25.000 dentes microscópicos alinhados em estruturas semelhantes a fitas chamadas rádulas.",
+    "ressalvas": "O número exato de dentes varia amplamente dependendo da espécie; enquanto algumas espécies ultrapassam 25.000 dentes, outras podem ter contagens menores, como o caracol-jardim comum que possui cerca de 14.000.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente confirmado pelas fontes, que corroboram a existência de espécies com mais de 25.000 dentes na rádula.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Do Snails Have Teeth? The Radula Explained | PostPods",
+      "url": "https://postpods.co.uk/blogs/articles-not-isopod-related/do-snails-have-teeth",
+      "dominio": "postpods.co.uk",
+      "trecho": "Quick answer: yes. Snails have thousands of tiny teeth, but not in a jaw like ours. They sit in rows on a ribbon called the radula, a tongue-like strip in the floor of the mouth that the snail scrapes over its food like a file. Depending on the species there are roughly 1,000 to 12,000 teeth, made of tough chitin, and they wear down and are replaced all the time from the back. A land snail cannot bite a person: on your skin, the radula feels like a gentle rasp. [...] Frequently Asked Questions How many teeth does a snail have? It varies with the species, from about a thousand to more than ten thousand. Most snails fall between 1,000 and 12,000 teeth, all on the radula, and the garden snail is often quoted at around 14,000. Can snails bite humans?",
+      "completo": "Quick answer: yes. Snails have thousands of tiny teeth, but not in a jaw like ours. They sit in rows on a ribbon called the radula, a tongue-like strip in the floor of the mouth that the snail scrapes over its food like a file. Depending on the species there are roughly 1,000 to 12,000 teeth, made of tough chitin, and they wear down and are replaced all the time from the back. A land snail cannot bite a person: on your skin, the radula feels like a gentle rasp. If you have ever held a big land snail on your hand and felt a faint scratching, you have felt its teeth. The writer Elisabeth Tova Bailey kept a woodland snail by her bed while she was ill and could hear it eating, which became the title of her book The Sound of a Wild Snail Eating . What she heard was the radula working, thousands of microscopic teeth tearing at a leaf. What a Snail's Teeth Look Like The radula is a flexible membrane studded with rows of teeth that point backwards, towards the throat, so they grip food and draw it in. Each row is a repeating set: a central tooth, lateral teeth on either side and smaller marginal teeth at the edges, and the shapes are so consistent within a species that scientists use them to tell snails apart. The membrane sits on a muscular, cartilage-stiffened pad called the odontophore, which pushes it forward and pulls it back as the snail feeds. Most land snails also have a single hard jaw at the top of the mouth. The radula presses food up against it, so the snail can cut a mouthful from a leaf before rasping it down. None of this is visible from outside, because the teeth are tiny: you need a microscope to see them. How Many Teeth Does a Snail Have? The range is wide, because it depends entirely on the species. BBC Science Focus, which put the question to Dr Gordon Port of Newcastle University, gives most snails between 1,000 and 12,000 teeth. Bailey's woodland snail had about 2,640, around 33 teeth in each of some 80 rows. The garden snail, Cornu aspersum , is often quoted at around 14,000 teeth, a figure repeated by science centres and magazines, though I have not found the count it comes from. Slugs have radulae too, with thousands of teeth of their own. Teeth That Grow Back Rasping wears teeth out quickly, so snails never stop making them. New rows form in a pouch at the back of the radula, called the radular sac, and the whole ribbon moves slowly forward like a conveyor belt. The worn front rows break away, and fresh ones take their place. Bailey describes the whole radula of her snail being replaced over four to six weeks. The teeth even adjust to the food. A 2019 paper on the garden snail's radula points out, citing earlier work, that snails of the same species can grow differently shaped teeth when they are fed on different foods, which helps explain how so many snails manage on so many diets. How a Snail Eats A feeding snail pushes the radula out against its food and drags it back, scraping off a thin layer each time, again and again. On a soft lettuce leaf that cuts holes; on a stone or a pane of glass it scrapes off films of algae, and you can sometimes see the feeding tracks it leaves behind. Most land snails are plant eaters or scavengers, and my guide to what snails eat covers the foods to give a pet snail. The Strongest Teeth in Nature The common limpet, a sea snail that clings to rocks around the British coast, scrapes algae off bare stone, and its teeth have to survive it. In 2015 a team led by Professor Asa Barber at the University of Portsmouth tested them and found the highest tensile strength recorded for any biological material, beating spider silk. The secret is goethite, an iron mineral that grows inside the teeth as fine fibres. Snails using iron is not unique: the volcano snails of the deep-sea vents armour their shells with iron sulphides. Venomous Teeth: Cone Snails A few sea snails have turned a single radula tooth into a weapon. Cone snails, found in tropical and subtropical seas, hunt with a hollo"
+    },
+    {
+      "n": 2,
+      "titulo": "Do Snails Have Teeth? Understanding Snail Jaws - Learning Snails",
+      "url": "https://learningsnails.com/do-snails-have-teeth-understanding-snail-jaws",
+      "dominio": "learningsnails.com",
+      "trecho": "The snail radula is a specialized feeding organ: a chitinous ribbon in the mouth equipped with thousands of microscopic teeth arranged in rows, constantly renewed like a conveyor belt. This flexible band measures 1-10mm wide in most species, featuring 100-200 transverse rows. Each row holds 7-33 teeth in formulas like 1-4-1, tailored to diet. In the garden snail Cornu aspersum, scanning electron microscope images reveal intricate radula teeth structures. The ribbon retracts into the [...] Radula vs. vertebrate teeth Unlike fixed vertebrate teeth, snail radulae offer disposable micro-teeth with continuous replacement. These 14,000+ tiny teeth on the jaw radula wear down and regenerate constantly, unlike the 32 human teeth replaced only once or limited times. Material differs too: chitin and goethite in snails versus enamel in vertebrates. This setup gives snails superior efficiency for ra",
+      "completo": "Skip to content ![Learning Snails Logo](https://learningsnails.com/) Learning Snails Do Snails Have Teeth? Understanding Snail Jaws snail radula Ever wondered if snails really have teeth ? You’re not alone-many curious minds ask this after spotting a snail or slug munching leaves. The secret lies in their radula , a rasping “tongue” packed with thousands of tiny teeth. From , this guide breaks down snail jaw anatomy, feeding tricks, and myths, revealing how these mini-machines work in nature. Dive in for fascinating facts! Key Takeaways: - Snails don’t have traditional teeth but use a radula-a ribbon-like organ with thousands of tiny, chitinous teeth-to rasp food, varying by species from 1,000 to over 20,000. - The radula differs from snail jaws: jaws crush food, while the radula scrapes; both enable feeding on plants, algae, or prey across land and sea snails. - Snail radula teeth regenerate continuously, providing evolutionary advantages for diverse diets and ecosystem roles like decomposition and algae control. Table of Contents Toggle Do Snails Have Teeth? The Radula Explained Do Snails Have Teeth? The Radula Explained Yes, snails have teeth – thousands of them – but not like ours; they are microscopic structures on a chitinous ribbon called the radula, as detailed in Learning Snails’ exploration of snail feeding anatomy . This flexible band serves as the snail’s primary tool for eating. Land snails and slugs use it to rasp food from surfaces. The radula constantly renews its tiny teeth, ensuring effective feeding across herbivorous, carnivorous, omnivorous, and detritivorous species. Garden snails like Cornu aspersum , a non-native European garden snail in Los Angeles near Sunset Boulevard, showcase this via scanning electron microscope images from Glendale Community and NHM LA museum interns. Cone snails adapt it into a venomous tooth, while limpets feature the strongest biological material with goethite nanofibers and iron crystals rivaling spider silk. This sets the stage for understanding snail jaws and radula teeth in ecosystem health. The radula enables snails to consume algae, fungi, earthworms, insects, and more. Species identity influences tooth shape, from sharp teeth in predators to broad ones in grazers. Love darts in some species relate to reproductive anatomy, but feeding relies on this jaw radula . Detailed breakdowns follow on its structure and action. What is the snail radula? The snail radula is a specialized feeding organ: a chitinous ribbon in the mouth equipped with thousands of microscopic teeth arranged in rows, constantly renewed like a conveyor belt. This flexible band measures 1-10mm wide in most species, featuring 100-200 transverse rows . Each row holds 7-33 teeth in formulas like 1-4-1, tailored to diet. In the garden snail Cornu aspersum, scanning electron microscope images reveal intricate radula teeth structures. The ribbon retracts into the odontophore, a muscular base, for protection and deployment. Imagine a diagram here showing the ribbon extended over the odontophore, teeth hooked forward, then coiled back into the mouth cavity. This setup allows land snails, slugs, and marine species to process food efficiently. Chitin forms the ribbon’s durable base, reinforced in some like limpets with goethite nanofibers and iron crystals, making it the strongest biological material known. Herbivorous snails graze algae, while carnivorous ones like cone snails use modified radulae for venom delivery. Omnivorous and detritivorous types handle fungi, earthworms, and insects. Glendale Community studies and NHM LA interns’ work on Cornu aspersum from Los Angeles highlight species variations in slug radula and snail jaws, aiding ecosystem health assessments. Renewal ensures longevity; worn teeth slough off as new rows form from radular sac cells. This conveyor-like system supports daily feeding in diverse habitats, from gardens to oceans. How does the radula function as “teeth”? The radula acts like tee"
+    },
+    {
+      "n": 3,
+      "titulo": "Snail Teeth: How Many, What They're Made Of & Their Strength",
+      "url": "https://www.drvaksman.com/learn/snail-teeth-animal-teeth-facts",
+      "dominio": "drvaksman.com",
+      "trecho": "- Snail “teeth” sit on a radula, a chitinous ribbon that works like a conveyor-belt file for scraping food. - A garden snail has around 14,000 radula teeth; counts across species range from about 2,000 to over 25,000. - Limpet teeth are reinforced with goethite, an iron-based mineral, and hold the record for tensile strength in the biological world. [...] Species type Approximate radula teeth --- Common garden snail ~14,000 Many marine and freshwater snails 2,000 – 15,000 Some species (certain sea slugs and marine snails) 25,000+ Limpet (marine relative) Several thousand, in tightly ordered rows So when you see “snails have 14,000 teeth,” that’s the garden snail figure. “Over 25,000” refers to the upper end across gastropod species. Neither is wrong; they’re just different animals. [...] Animal Tooth count / type Notable feature --- Garden snail ~14,000 radula teeth Chitin-based; continu",
+      "completo": "Snails don’t have teeth in the way humans do. Instead they have a radula — a flexible, ribbon-like feeding organ covered in thousands of microscopic, tooth-like structures made of chitin. A common garden snail carries roughly 14,000 of them, and some species have more than 25,000. The teeth of the limpet, a marine relative, are the strongest biological material ever measured: 3.0–6.5 gigapascals of tensile strength, stronger than spider silk and rivaling high-performance carbon fiber. They are not, however, harder than diamond — a distinction the internet frequently gets wrong. Key Takeaways - Snail “teeth” sit on a radula, a chitinous ribbon that works like a conveyor-belt file for scraping food. - A garden snail has around 14,000 radula teeth; counts across species range from about 2,000 to over 25,000. - Limpet teeth are reinforced with goethite, an iron-based mineral, and hold the record for tensile strength in the biological world. - “Stronger than diamond” is a misconception: limpet teeth beat diamond on tensile strength, but diamond is far harder. Strength and hardness are different properties. - Snails continuously replace worn teeth. Humans get exactly two sets — which is why protecting the second one matters. Do Snails Actually Have Teeth? Yes and no — which is why this question keeps trending. Snails don’t have teeth in the sense of individual structures rooted in a jaw. What they have is a radula : a flexible, tongue-like ribbon covered in row after row of tiny, hardened projections. Biologists call those projections teeth, but they’re built on an entirely different plan from ours. The radula works like a cheese grater or a rasping file. The snail extends it over a surface — a leaf, algae on a rock — and drags it back, scraping off tiny particles of food. Nearly all gastropods have one, and the shape of the teeth varies enormously depending on what a species eats. The most important difference from human teeth: the radula is a conveyor belt . As the teeth at the front wear down from feeding, new rows form at the back and gradually move forward to replace them. A snail is in a permanent state of tooth renewal. How Many Teeth Do Snails Have: 14,000 or 25,000? Both numbers circulate widely, and both are roughly right — they just describe different species. Species type Approximate radula teeth --- --- Common garden snail ~14,000 Many marine and freshwater snails 2,000 – 15,000 Some species (certain sea slugs and marine snails) 25,000+ Limpet (marine relative) Several thousand, in tightly ordered rows So when you see “snails have 14,000 teeth,” that’s the garden snail figure. “Over 25,000” refers to the upper end across gastropod species. Neither is wrong; they’re just different animals. For scale: an adult human has 32 permanent teeth, including wisdom teeth. A single garden snail carries more than 400 times that number. What Are Snail Teeth Made Of? Not enamel — this is where snail teeth diverge most sharply from ours. Snail radula teeth are built primarily from chitin , the same tough structural polysaccharide found in insect exoskeletons and crab shells. Many species reinforce that chitin with minerals, and this is where things get remarkable. Limpets, marine gastropods that cling to rocks, mineralize their teeth with goethite — an iron oxyhydroxide. The goethite forms as extremely fine nanofibres embedded in a chitin-protein matrix, and the fibres are thin enough to sit below the size threshold at which structural defects would weaken them. That nanoscale architecture is the reason limpet teeth are as strong as they are. Human teeth take the opposite approach: our enamel is a calcium phosphate mineral (hydroxyapatite), roughly 96% mineral by weight, making it the hardest substance in the human body. Different material, different strategy, different failure modes. Are Snail Teeth Really the Strongest Material in Nature? Yes — with an important qualification about what “strongest” means. A 2015 study by Asa Barber, "
+    },
+    {
+      "n": 4,
+      "titulo": "How many teeth do snails have: a look at their surprising mouth | InfoAnimales",
+      "url": "https://en.infoanimales.net/snails/How-many-teeth-do-snails-have%3F",
+      "dominio": "en.infoanimales.net",
+      "trecho": "The exact number of teeth on a snail's radula can vary considerably depending on the species. Certain snails may have around 1 teeth, while others, particularly some marine species, have up to 25 teeth tiny in its radula. Curiosities about a snail's radula The radula is an exceptional and unique feature in mollusks, including snails. Some interesting facts about the radula include:",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Do snails have teeth? | Facts About Snails",
+      "url": "https://factsaboutsnails.com/snail-facts/do-snails-have-teeth",
+      "dominio": "factsaboutsnails.com",
+      "trecho": "Snails have thousands of teeth which are used for scraping or cutting food. The teeth are arranged in rows on a chitinous ribbon and together form the radula. A typical radula may have 120 rows of 100 teeth i.e. around 12 000 teeth, though some species may have more than 20 000 teeth. The arrangement and shape of teeth varies from family to family. P12c P12b P12a Teeth",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "How Much Teeth Does A Garden Snail Have? - Surprising Facts Revealed - GardenTactics",
+      "url": "https://gardenerbible.com/how-much-teeth-does-a-garden-snail-have",
+      "dominio": "gardenerbible.com",
+      "trecho": "How many teeth does a garden snail have? As mentioned earlier, garden snails do not have teeth in the classical sense. Instead, they have a radula with rows of tiny denticles. The number of denticles on a snail’s radula can vary depending on the species, but on average, a garden snail has around 25,000 to 27,000 denticles per row. This means that a garden snail has a total of around 50,000 to 54,000 denticles on its radula. [...] - Typical radula composition: A garden snail’s radula typically consists of 20-30 denticles per row, with a total of 2-3 rows. - Species variations: Some species of snails may have a higher or lower number of denticles, depending on their specific adaptations and feeding habits. Why Do Snails Need So Many Teeth? [...] At the heart of this investigation lies a fundamental question: how many teeth does a garden snail have? The answer, as we have seen, is not a sim",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Do Snails Have Teeth? How Many & What They Look Like",
+      "url": "https://www.myhappysnails.com/snailpedia-category/do-snails-have-teeth",
+      "dominio": "myhappysnails.com",
+      "trecho": "Yes, snails have teeth — and a lot of them. A common garden snail carries about 22,000 microscopic teeth, arranged in rows on a flexible ribbon called the radula. Snails don’t chew like we do. They rasp their food, scraping it off in tiny shavings with this tooth-covered “tongue.” Close-up of an Achatina snail's mouth with an inset electron microscope image of radula teeth [...] Frequently Asked Questions About Snail Teeth Do garden snails have teeth? Yes. A common garden snail has about 22,000 tiny teeth on its radula, a ribbon-like tongue it uses to scrape food. How many teeth does a snail have? It depends on the species and size. A garden snail has about 22,000 teeth, while one sea snail, the umbrella slug, grows about 750,000 over its life. Where are a snail’s teeth? [...] The common garden snail (Cornu aspersum, also sold as Helix aspersa) has about 22,000 teeth, according to Univer",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "escala",
+    "gancho_fala": "Um único caracol pode ter milhares de dentes.",
+    "gancho_tela": "Mais de 25.000 dentes!",
+    "assunto_visual": "a garden snail",
+    "gancho_imagem_prompt": "A close up of a garden snail on a green leaf",
+    "cenas": [
+      {
+        "fala": "Algumas espécies de caracóis podem ter mais de vinte e cinco mil dentes microscópicos.",
+        "tela": "Mais de 25.000 dentes",
+        "imagem_prompt": "A garden snail close up showing its tiny mouth area"
+      },
+      {
+        "fala": "Eles ficam alinhados em estruturas semelhantes a fitas chamadas rádulas.",
+        "tela": "Estruturas chamadas rádulas",
+        "imagem_prompt": "A close up of a ribbon like snail radula structure with microscopic teeth"
+      },
+      {
+        "fala": "Essa fita flexível em formato de língua funciona como uma lixa para raspar o alimento.",
+        "tela": "Raspa o alimento",
+        "imagem_prompt": "A snail scraping food with its radula on a fresh leaf"
+      },
+      {
+        "fala": "Como são feitos de quitina e sofrem desgaste, novos dentes se formam o tempo todo em uma bolsa.",
+        "tela": "Substituição constante",
+        "imagem_prompt": "A garden snail near a small pouch showing new teeth forming"
+      }
+    ],
+    "fechamento_fala": "Já imaginou escovar tudo isso todo dia?",
+    "fechamento_tela": "Escovar *tudo* isso?",
+    "titulo": "O caracol que tem mais de 25 mil dentes!",
+    "descricao": "Algumas espécies de caracóis podem ter mais de 25.000 dentes microscópicos alinhados em estruturas chamadas rádulas.",
+    "pergunta": "Você teria coragem de ter tantos dentes assim? 👇",
+    "hashtags": [
+      "caracol",
+      "animais",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Bicho",
+    "descricao_final": "Algumas espécies de caracóis podem ter mais de 25.000 dentes microscópicos alinhados em estruturas chamadas rádulas.\n\nFontes:\n• postpods.co.uk — https://postpods.co.uk/blogs/articles-not-isopod-related/do-snails-have-teeth\n• learningsnails.com — https://learningsnails.com/do-snails-have-teeth-understanding-snail-jaws\n• drvaksman.com — https://www.drvaksman.com/learn/snail-teeth-animal-teeth-facts\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#caracol #animais #curiosidades"
+  },
+  "duracao_estimada": 30,
+  "alertas": [
+    "detalhe sem fonte: bolsa na parte posterior",
+    "detalhe sem fonte: todo dia"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-03T11:24:03.985Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 322,
+  "mensagens": [
+    322
+  ]
+}

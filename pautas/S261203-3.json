@@ -1,0 +1,164 @@
+{
+  "id": "S261203-3",
+  "criada_em": "2026-12-03T11:24:03.985Z",
+  "status": "aguardando",
+  "tema": "A baunilha e o seu ingrediente secreto na indústria",
+  "categoria": "comida",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "A baunilha e o seu ingrediente secreto na indústria",
+    "categoria": "comida",
+    "fato": "Uma parcela significativa da baunilha artificial usada em flavorizantes e perfumes mundialmente utiliza uma substância chamada vanilina.",
+    "por_que_surpreende": "Historicamente, parte dessa vanilina industrializada já foi sintetizada a partir de subprodutos da indústria de fabricação de papel (lignina).",
+    "busca": "vanillin derived from wood pulp paper industry",
+    "nota_surpresa": 9,
+    "nota_visual": 7,
+    "nota_checavel": 9,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Uma parcela significativa da baunilha artificial usada em flavorizantes e perfumes mundialmente utiliza uma substância chamada vanilina.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "A vanilina é a principal molécula que confere o cheiro e o sabor característicos da baunilha.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Atualmente, a maior parte da vanilina sintética mundial (mais de 85%) é produzida a partir de guaiacol de origem petroquímica.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          6
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Uma parcela significativa da baunilha artificial usada em flavorizantes e perfumes mundialmente utiliza uma substância chamada vanilina, sendo que a maior parte da vanilina sintética hoje é derivada de precursores petroquímicos.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente confirmado pelas fontes, que corroboram o uso da vanilina na baunilha artificial e sua origem predominante na indústria.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "What Is Vanillin? Who Found It and Where It Comes From",
+      "url": "https://premierepeau.com/blogs/news/vanillin",
+      "dominio": "premierepeau.com",
+      "trecho": "Is vanillin made from wood pulp? Partly, and less than the story says. Vanillin made from lignin, the wood constituent left over from pulping, exists. The Journal of Chemical Education carried a paper in 1997 titled \"Vanillin: Synthetic Flavoring from Spent Sulfite Liquor,\" which shows the route was taught as a standard industrial case. A vanilla extract maker writes that \"Historically, lignin, a byproduct of the paper industry, was used as a starting block.\" [...] Partly, and less than the story says. Lignin from pulping makes vanillin, and a 1997 paper taught that route. But a 2019 review puts more than 85% of about 20,000 tons a year on petroleum-derived guaiacol with glyoxylic acid, and says lignin makes the remainder. A wood-based maker counts around 88% from crude oil. Who discovered vanillin? [...] Search the word and the same story comes back. A food site of 2021 wrote that \"wood",
+      "completo": "Tonka ← JournalScience Discovery Set Albâtre Sépia Vanillin: What the Wood Pulp Story Leaves Out Seven perfumes One of them is looking at you → TonkaFig. 01 · Tonka Vanillin is the molecule that gives vanilla most of its smell and taste, 4-hydroxy-3-methoxybenzaldehyde. The French chemist Gobley crystallised it from vanilla pods in 1858, and it was first made from conifer sap in 1874. A 2019 review says more than 85% of world supply comes from petroleum-derived guaiacol. Wood-pulp vanillin is real and a minority. 19.11.26 13 min PREMIEREPEAU Tonka What is vanillin? Vanillin is the molecule that gives vanilla most of its smell and taste. Its chemical name is 4-hydroxy-3-methoxybenzaldehyde, and it is the same substance whether it comes from a vanilla pod, a clove, rice bran or oil. A French chemist crystallised it from the pods in 1858. Today most of it is made from petroleum. Search the word and the same story comes back. A food site of 2021 wrote that \"wood pulp and coal tar are key ingredients in making this\" imitation vanilla. A food site of 2024 titled a section \"Imitation vanilla comes from wood pulp.\" A vanilla extract maker wrote that \"Common synthetic vanillin substrates are wood pulp.\" The record is narrower. Wood-pulp vanillin is real and it is the smaller share. The first synthesis, in 1874, started from conifer sap, and the sources show no coal tar route. Is vanillin the same as vanilla? No. Vanilla is the cured pod of an orchid and the extract made from it. Vanillin is one molecule inside it: C8H8O3, molecular weight 152.15, CAS 121-33-5, PubChem compound 1183. A 2019 paper on bacterial vanillin describes natural vanilla as a mixture of more than 200 molecules, with vanillin present in cured pods at 1.0 to 2.0% of their weight. A pod is mostly other matter. In the green pod the vanillin is held as a glucoside, and a curing of months frees it, according to a 2019 review by Ciriminna and colleagues in ChemistryOpen . It is not vanilla extract either. American rules define vanilla extract as \"the solution in aqueous ethyl alcohol of the sapid and odorous principles extractable from vanilla beans,\" with at least 35% alcohol by volume. A bottle that adds vanillin must say so. It is then a vanilla-vanillin extract, it must read \"contains vanillin, an artificial flavor (or flavoring),\" and it may hold no more than 1 ounce of added vanillin per unit of vanilla constituent (21 CFR 169.175 and 169.180). The Good Scents record lists the smell as sweet, vanilla, creamy and chocolate, and Leffingwell as creamy and vanilla. Our glossary describes vanillin as smelling of vanilla, \"sweet, balsamic and pleasant.\" The first chemist to see it wrote in 1858 that it has \"une odeur aromatique très-forte qui rappelle puissamment le parfum de la vanille.\" Who discovered vanillin? Gobley did, in Paris. In December 1858 he read his paper, \"Recherches sur le principe odorant de la vanille,\" to the École and the Société de pharmacie. It appeared in the Journal de pharmacie et de chimie . He treated vanilla with alcohol and ether, took the aromatic principle into boiling water and purified the crystals with animal charcoal. They came out colourless, as long needles with four faces, and they smelled strongly of vanilla. He proposed a name for the substance, vanilline. The paper also ends an old mistake. Pods that carry a white crust are called \"vanille givrée,\" frosted vanilla, and the frost had been read as benzoic acid by the chemists Bucholz and then Vogel the elder. Gobley found it to be the same crystalline substance he had just isolated. He added that the best pods give far more of it than the poor grade, vanillon, though he printed no number. Date What happened Source --- --- --- 1858 Gobley isolates vanilline from vanilla pods and shows the frost is the same substance Gobley, Journal de pharmacie et de chimie 1861 Hartig finds coniferin in the cambium juice of the larch Sawer, Odorographia , 1892 1874 Tiemann and Haarmann make vanillin"
+    },
+    {
+      "n": 2,
+      "titulo": "Indispensable Flavor - Vanillin",
+      "url": "https://www.snowballmachinery.com/know_view.php?id=235",
+      "dominio": "snowballmachinery.com",
+      "trecho": "Synthetic vanillin became significantly more available in the 1930s, when production from clove oil was supplanted by production from the lignin-containing waste produced by the sulfite pulping process for preparing wood pulp for the paper industry. By 1981, a single pulp a-nd paper mill in Ontario supplied 60% of the world market for synthetic vanillin. However, subsequent developments in the wood pulp industry have made its lignin wastes less attractive as a raw material for vanillin",
+      "completo": "snowball machinery ice cream solutions provider Welcome to our New Website www.hiicecream.com HOME ABOUT US PRODUCTS KNOWLEDGES OUR SERVICE CONTACT US Indispensable Flavor - Vanillin Indispensable Flavor - Vanillin Vanillin is a widely used edible spice. It is a phenolic aldehyde, which is an organic compound with the molecular formula C8H8O3. Its functional groups include aldehyde, hydroxyl, a-nd ether. It is the primary component of the extract of the vanilla bean. Synthetic vanillin is now used more often than natural vanilla extract as a flavoring agent in foods, beverages, a-nd pharmaceuticals. Vanillin has rich milk flavor, it is widely used in food industry, such as ice cream, cakes, chocolate, ca-ndies, etc. It can also be used in soap, toothpaste, perfume, rubber, plastics, pharmaceuticals, etc. Natural \"vanilla extract\" is a mixture of several hundred different compounds in addition to vanillin. Artificial vanilla flavoring is often a solution of pure vanillin, usually of synthetic origin. Because of the scarcity a-nd expense of natural vanilla extract, synthetic preparation of its predominant component has long been of interest. Vanillin is the first essence made by human being. It was first isolated as a relatively pure substance in 1858 by Nicolas-Theodore Gobley, who obtained it by evaporating a vanilla extract to dryness, a-nd recrystallizing the resulting solids from hot water. In 1874, the German scientists Ferdina-nd Tiemann a-nd Wilhelm Haarmann deduced its chemical structure, at the same time finding a synthesis for vanillin from coniferin, a glucoside of isoeugenol found in pine bark. Tiemann a-nd Haarmann founded a company, Haarmann a-nd Reimer a-nd started the first industrial production of vanillin using their process in Holzminden, Germany. In 1876, Karl Reimer synthesized vanillin from guaiacol. By the late 19th century, semisynthetic vanillin derived from the eugenol found in clove oil was commercially available. Synthetic vanillin became significantly more available in the 1930s, when production from clove oil was supplanted by production from the lignin-containing waste produced by the sulfite pulping process for preparing wood pulp for the paper industry. By 1981, a single pulp a-nd paper mill in Ontario supplied 60% of the world market for synthetic vanillin. However, subsequent developments in the wood pulp industry have made its lignin wastes less attractive as a raw material for vanillin synthesis. While some vanillin is still made from lignin wastes, most synthetic vanillin is today synthesized in a two-step process from the petrochemical precursors guaiacol a-nd glyoxylic acid. Copyright © 2011, Snowball Machinery, All Rights Reserved. ![SNOWBALLMACHINERY hiicecream.com](http://hiicecream.com/) ![Packing Tech package](http://www.pack-ing.com/)"
+    },
+    {
+      "n": 3,
+      "titulo": "Vanillin - wikidoc",
+      "url": "https://wikidoc.org/index.php/Vanillin",
+      "dominio": "wikidoc.org",
+      "trecho": "Synthetic vanillin became significantly more available in the 1930s, when production from clove oil was supplanted by production from the lignin-containing waste produced by the Kraft process\") for preparing wood pulp for the paper\") industry. By 1981, a single pulp and paper mill in Ontario supplied 60% of the world market for synthetic vanillin. However, subsequent developments in the wood pulp industry have made its lignin wastes less attractive as a raw material for vanillin synthesis. [...] is made from either the petrochemical guaiacol, or from lignin, a natural constituent of wood which is a byproduct of the paper industry\").",
+      "completo": "Vanillin Template:Chembox new\") Vanillin , methyl vanillin , or 4-hydroxy-3-methoxybenzaldehyde , is an organic compound with the molecular formula C8H8O3. Its functional groups include aldehyde, ether, and phenol. It is the primary component of the extract of the vanilla bean. Synthetic vanillin is used as a flavoring agent\") in foods, beverages, and pharmaceuticals. Methyl vanillin is used by the food industry as well as ethyl vanillin . The ethyl is more expensive but has a stronger note, and differs by having an ethoxy group (-O-CH2CH3) instead of a methoxy group (-O-CH3). Natural vanilla extract is a mixture of several hundred different compounds in addition to vanillin. Artificial vanilla flavoring is a solution of pure vanillin, usually of synthetic origin. Because of the scarcity and expense of natural vanilla extract, there has long been interest in the synthetic preparation of its predominant component. The first commercial synthesis of vanillin began with the more readily available natural compound eugenol. Today, artificial vanillin is made from either the petrochemical guaiacol, or from lignin, a natural constituent of wood which is a byproduct of the paper industry\"). Lignin-based artificial vanilla flavoring is alleged to have a richer flavor profile than oil-based flavoring; the difference is due to the presence of acetovanillone\") in the lignin-derived product, an impurity not found in vanillin synthesized from guaiacol.[[1]]( cite note-1) Contents History Vanilla was cultivated as a flavoring by pre-Columbian Mesoamerican peoples; at the time of their conquest by Hernándo Cortés\"), the Aztecs\") used it as a flavoring for chocolate. Europeans became aware of both chocolate and vanilla around the year 1520.[[2]]( cite note-2) Vanillin was first isolated as a relatively pure substance in 1858 by Nicolas-Theodore Gobley\"), who obtained it by evaporating a vanilla extract to dryness, and recrystallizing the resulting solids from hot water.[[3]]( cite note-3) In 1874, the German scientists Ferdinand Tiemann\") and Wilhelm Haarmann\") deduced its chemical structure, at the same time finding a synthesis for vanillin from coniferin\"), a glycoside of isoeugenol found in pine bark,[[4]]( cite note-4) and in 1876, Karl Reimer\") synthesized vanillin from guaiacol.[[5]]( cite note-5) By the late 19th century, semisynthetic vanillin derived from the eugenol found in clove oil was commercially available.[[6]]( cite note-6) Synthetic vanillin became significantly more available in the 1930s, when production from clove oil was supplanted by production from the lignin-containing waste produced by the Kraft process\") for preparing wood pulp for the paper\") industry. By 1981, a single pulp and paper mill in Ontario supplied 60% of the world market for synthetic vanillin.[[7]]( cite note-7) However, subsequent developments in the wood pulp industry have made its lignin wastes less attractive as a raw material for vanillin synthesis. While some vanillin is still made from lignin wastes, most synthetic vanillin is today synthesized in a two-step process from the petrochemical precursors guaiacol and glyoxylic acid.[[8]]( cite note-8) Beginning in 2000, Rhodia&action=edit&redlink=1 \"Rhodia (company) (page does not exist)\") began marketing biosynthetic vanillin prepared by the action of microorganisms on ferulic acid extracted from rice bran\"). At $700/kg, this product, sold under the trademarked name Rhovanil Natural, is not cost-competitive with petrochemical vanillin, which sells for around $15/kg.[[9]]( cite note-9) However, unlike vanillin synthesized from lignin or guaiacol, it can be labeled as a natural flavoring. Occurrence Vanillin is most prominent as the principal flavor and aroma compound in vanilla. Cured vanilla pods contain approximately 2% by dry weight vanillin; on cured pods of high quality, relatively pure vanillin may be visible as a white dust or \"frost\" on the exterior of the pod. At smaller concentrations, vanill"
+    },
+    {
+      "n": 4,
+      "titulo": "Chemistry:Vanillin - HandWiki",
+      "url": "https://handwiki.org/wiki/Chemistry:Vanillin",
+      "dominio": "handwiki.org",
+      "trecho": "Synthetic vanillin became significantly more available in the 1930s, when production from clove oil was supplanted by production from the lignin-containing waste produced by the sulfite pulping process for preparing wood pulp for the paper industry. By 1981, a single pulp and paper mill in Thorold, Ontario, supplied 60% of the world market for synthetic vanillin.[\\[7\\]]( cite note-%23hocking1997%7CHocking 1997-9) However, subsequent developments in the wood pulp industry have made its lignin [...] eugenol until the 1920s.[\\[31\\]]( cite note-34) Later it was synthesized from lignin-containing \"brown liquor\", a byproduct of the sulfite process for making wood pulp.[\\[7\\]]( cite note-%23hocking1997%7CHocking 1997-9) Counterintuitively, though it uses waste materials, the lignin process is no longer popular because of environmental concerns, and today most vanillin is produced from guaiacol.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Vanillin Page",
+      "url": "https://smakbo.github.io/tugas-labkom-2018-ibraiii/history.html",
+      "dominio": "smakbo.github.io",
+      "trecho": "Synthetic vanillin became significantly more available in the 1930s, when production from clove oil was supplanted by production from the lignin-containing waste produced by the sulfite pulping process for preparing wood pulp for the paper industry. By 1981, a single pulp and paper mill in Thorold, Ontario supplied 60% of the world market for synthetic vanillin. However, subsequent developments in the wood pulp industry have made its lignin wastes less attractive as a raw material for vanillin",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "VANILLIN - Ataman Kimya",
+      "url": "https://www.atamanchemicals.com/vanillin_u33060",
+      "dominio": "atamanchemicals.com",
+      "trecho": "Synthetic Vanillin became significantly more available in the 1930s, when production from clove oil was supplanted by production from the lignin-containing waste produced by the sulfite pulping process for preparing wood pulp for the paper industry. By 1981, a single pulp and paper mill in Thorold, Ontario supplied 60% of the world market for synthetic Vanillin. [...] However, subsequent developments in the wood pulp industry have made its lignin wastes less attractive as a raw material for Vanillin synthesis. Today, approximately 15% of the world's production of Vanillin is still made from lignin wastes, while approximately 85% synthesized in a two-step process from the petrochemical precursors guaiacol and glyoxylic acid.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "De onde vem o gosto da baunilha?",
+    "gancho_tela": "O segredo da baunilha",
+    "assunto_visual": "a vanilla bean",
+    "gancho_imagem_prompt": "A close-up of a dark brown vanilla bean next to a small glass bottle of extract on a wooden table.",
+    "cenas": [
+      {
+        "fala": "A substância que dá o cheiro e o sabor característicos da baunilha se chama vanilina.",
+        "tela": "A substância chamada vanilina",
+        "imagem_prompt": "A microscopic view simulation of a chemical structure glowing near a vanilla pod on a dark background."
+      },
+      {
+        "fala": "Uma parcela significativa da baunilha artificial usada em flavorizantes e perfumes utiliza essa substância.",
+        "tela": "Baunilha em flavorizantes e perfumes",
+        "imagem_prompt": "A dropper bottle of perfume and a glass jar with yellow food flavoring on a clean surface."
+      },
+      {
+        "fala": "Atualmente, a maior parte da vanilina sintética mundial é produzida a partir de guaiacol de origem petroquímica.",
+        "tela": "Mais de oitenta e cinco por cento petroquímica",
+        "imagem_prompt": "Industrial chemical glassware and pipelines in a laboratory setting with amber liquid."
+      }
+    ],
+    "fechamento_fala": "Você imaginava que o seu perfume vinha do petróleo?",
+    "fechamento_tela": "Vem do *petróleo*",
+    "titulo": "De onde vem a baunilha artificial?",
+    "descricao": "A maior parte da vanilina sintética usada em flavorizantes e perfumes no mundo é derivada de precursores petroquímicos.",
+    "pergunta": "Você sabia que a baunilha podia vir do petróleo? 👇",
+    "hashtags": [
+      "baunilha",
+      "perfume",
+      "ciencia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Cozinha",
+    "descricao_final": "A maior parte da vanilina sintética usada em flavorizantes e perfumes no mundo é derivada de precursores petroquímicos.\n\nFontes:\n• premierepeau.com — https://premierepeau.com/blogs/news/vanillin\n• snowballmachinery.com — https://www.snowballmachinery.com/know_view.php?id=235\n• wikidoc.org — https://wikidoc.org/index.php/Vanillin\n• atamanchemicals.com — https://www.atamanchemicals.com/vanillin_u33060\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#baunilha #perfume #ciencia #curiosidades"
+  },
+  "duracao_estimada": 26,
+  "alertas": [
+    "detalhe sem fonte: GANCHO: a cor da fava de baunilha (dark brown) e o material da mesa (wooden table)",
+    "detalhe sem fonte: CENA 3: a porcentagem escrita na tela (oitenta e cinco por cento) comparada ao termo numérico do texto base (mais de 85%), embora equivalente, o formato por extenso não está explicitamente escrito nas afirmações",
+    "detalhe sem fonte: FIM: a frase final mencionando petróleo"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-03T11:24:03.985Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 323,
+  "mensagens": [
+    323
+  ]
+}
