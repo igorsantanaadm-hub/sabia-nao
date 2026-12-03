@@ -1,7 +1,7 @@
 {
   "id": "S261203-3",
   "criada_em": "2026-12-03T11:24:03.985Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A baunilha e o seu ingrediente secreto na indústria",
   "categoria": "comida",
   "nota": 8.3,
@@ -163,6 +163,10 @@
     {
       "ts": "2026-12-03T11:57:39.016Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-03T12:04:12.035Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 323,
@@ -198,6 +202,7 @@
       "adicionada_em": "2026-11-22T16:08:06.208Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-03T12:04:12.035Z"
   }
 }

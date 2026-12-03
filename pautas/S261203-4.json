@@ -1,7 +1,7 @@
 {
   "id": "S261203-4",
   "criada_em": "2026-12-03T11:24:03.985Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A temperatura das chamas das velas",
   "categoria": "ciência do cotidiano",
   "nota": 8.3,
@@ -176,6 +176,10 @@
     {
       "ts": "2026-12-03T12:00:36.043Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-03T12:04:11.068Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 324,
@@ -212,6 +216,7 @@
       "adicionada_em": "2026-11-22T16:08:06.208Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-03T12:04:11.068Z"
   }
 }
