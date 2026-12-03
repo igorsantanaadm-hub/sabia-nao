@@ -1,0 +1,80 @@
+name: Pauta sob encomenda
+
+# Você manda o assunto e o robô faz UMA pauta com ele (pesquisa, checagem, roteiro) e manda no Telegram com os botões.
+# Dois jeitos de pedir:
+#   - aqui: aba Actions → "Pauta sob encomenda" → "Run workflow" → escreva a pauta → botão verde
+#   - no Telegram: /pauta <assunto>   (o robô dos cliques chama este workflow)
+on:
+  workflow_dispatch:
+    inputs:
+      pauta:
+        description: 'Assunto ou fato da pauta (ex.: por que o mar é salgado)'
+        type: string
+        required: true
+      origem:
+        description: 'De onde veio o pedido (não precisa mexer)'
+        type: string
+        default: github
+
+permissions:
+  contents: write         # para salvar a pauta no repositório
+
+# Grupo próprio: o pedido nunca é cancelado por um clique que chegue enquanto ele espera.
+# Ele só cria um arquivo novo (pautas/<id>.json), então não briga com os outros robôs na hora de salvar.
+concurrency:
+  group: sabia-encomenda
+  cancel-in-progress: false
+
+jobs:
+  encomenda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      # o texto entra por variável (nunca colado direto no comando), para nenhum caractere virar comando
+      PAUTA: ${{ inputs.pauta }}
+      ORIGEM: ${{ inputs.origem }}
+    steps:
+      - name: Baixar o código (sempre a versão mais nova)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Preparar o Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+
+      - name: Testar as regras (se falhar, o robô não roda)
+        run: npm test
+
+      - name: Montar a pauta
+        run: node robo/encomenda.js
+
+      - name: Salvar a pauta (antes de mandar, para os botões já acharem ela)
+        id: salvar
+        run: |
+          git config user.name "robo-sabia-nao"
+          git config user.email "robo-sabia-nao@users.noreply.github.com"
+          git add pautas 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "encomenda: pauta de $(TZ=America/Sao_Paulo date +%d/%m)" && git pull --rebase --autostash && git push)
+
+      - name: Mandar no Telegram
+        run: node robo/encomenda.js --enviar
+
+      - name: Salvar o número da mensagem
+        id: salvar2
+        run: |
+          git add pautas 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "encomenda: enviada" && git pull --rebase --autostash && git push)
+
+      - name: Avisar no Telegram se não conseguiu salvar
+        if: failure() && (steps.salvar.outcome == 'failure' || steps.salvar2.outcome == 'failure')
+        run: node robo/aviso.js "salvar no repositório (pauta sob encomenda)" "O robô trabalhou, mas não conseguiu gravar o resultado no GitHub (git push). Abra a aba Actions e veja o passo 'Salvar'."

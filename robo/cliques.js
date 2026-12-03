@@ -263,6 +263,7 @@ function resumoFila(pautas) {
 }
 
 const AJUDA = ['🤖 Comandos do Robô Sabia Não?',
+  '/pauta <assunto> — o robô faz uma pauta com esse assunto AGORA (ex.: /pauta o coração do polvo)',
   '/tema <assunto> — sugere um tema para as próximas pautas (ex.: /tema por que o mar é salgado)',
   '/guardadas — mostra as pautas guardadas, com os botões de novo',
   '/fila — quantas pautas estão aprovadas, guardadas e esperando',
@@ -554,6 +555,19 @@ async function principal() {
         if (!cmd.resto) { await c.telegram('Escreva o assunto depois do comando. Ex.: /tema por que o mar é salgado'); continue; }
         c.acrescentarJsonl(c.ARQ.temas, { data: new Date().toISOString(), tema: cmd.resto.slice(0, 200), origem: 'você', status: 'sugerida' });
         await c.telegram('📝 Anotado: "' + cmd.resto.slice(0, 200) + '". Entra nas ideias da próxima rodada de pautas (6h07).');
+      } else if (cmd && cmd.comando === 'pauta') {
+        // pauta sob encomenda: chama o workflow "Pauta sob encomenda", que faz UMA pauta com esse assunto agora
+        const pedido = require('./encomenda').limparPedido(cmd.resto);
+        if (!pedido) { await c.telegram('Escreva a pauta depois do comando. Ex.: /pauta por que o mar é salgado'); continue; }
+        if (await c.dispararWorkflow('encomenda.yml', { pauta: pedido, origem: 'telegram' })) {
+          await c.telegram('📝 Pauta recebida: "' + pedido.slice(0, 200) + '".\nO robô vai pesquisar e checar agora; a pauta chega aqui em uns 3 a 5 minutos, com os botões de sempre. ' +
+            'Se não passar na checagem, ele explica o motivo.');
+        } else {
+          // não deu para chamar agora: não perde o pedido, vira sugestão para a próxima rodada
+          c.acrescentarJsonl(c.ARQ.temas, { data: new Date().toISOString(), tema: pedido.slice(0, 200), origem: 'você', status: 'sugerida' });
+          await c.telegram('⚠️ Não consegui começar a pauta agora. Guardei "' + pedido.slice(0, 200) + '" como sugestão para a próxima rodada de pautas (6h07). ' +
+            'Para fazer na hora: aba Actions → "Pauta sob encomenda" → "Run workflow".');
+        }
       } else if (cmd && cmd.comando === 'guardadas') {
         const g = todasPautas().filter(p => p.status === 'guardada');
         if (!g.length) await c.telegram('💾 Nenhuma pauta guardada.');

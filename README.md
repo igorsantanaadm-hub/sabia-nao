@@ -53,7 +53,7 @@ Robô que produz 1 Short de curiosidades por dia (YouTube, Instagram, Facebook),
 
 - **Pautas:** chegam todo dia às 6h07. Para rodar na hora: **Actions → Pautas do dia → Run workflow**.
 - **Cliques:** o robô lê os botões de 2 em 2 horas (7h33 às 23h33). Para ler na hora: **Actions → Cliques do Telegram → Run workflow**.
-- **Comandos no Telegram:** /tema <assunto>, /guardadas, /fila, /ajuda. Responder a mensagem de uma pauta = ajuste livre do roteiro.
+- **Comandos no Telegram:** /pauta <assunto> (faz uma pauta com esse assunto na hora: workflow "Pauta sob encomenda", que também roda pelo botão "Run workflow"), /tema <assunto>, /guardadas, /fila, /ajuda. Responder a mensagem de uma pauta = ajuste livre do roteiro.
 - **Vídeo:** aprovar uma pauta já dispara a produção. Para rodar na mão: **Actions → Produzir vídeo → Run workflow**.
 - **Trocar uma imagem do vídeo:** responda a mensagem do vídeo com `cena 2: o que você quer ver` (ou `gancho: ...`).
 - **Lote do YouTube:** sai no sábado às 9h07. Baixe o zip em **Actions → Lote semanal → Artifacts → lote-da-semana**.

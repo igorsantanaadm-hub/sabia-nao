@@ -84,4 +84,14 @@ const REVISAO = `Você é o revisor final do canal "Sabia Não?". Compare o ROTE
    da fala/tela daquela cena. Se não houver, lista vazia.
 Seja rigoroso, mas não invente problema.`;
 
-module.exports = { IDEIAS, CHECAGEM, ROTEIRO, REVISAO };
+// Pauta sob encomenda (/pauta ou "Run workflow"): o dono manda o assunto, a IA só arruma em UMA ideia checável.
+const ENCOMENDA = `Você é o pauteiro do canal "Sabia Não?", de Shorts de curiosidades em português do Brasil.
+O dono do canal mandou uma PAUTA. Transforme essa pauta em UMA ideia, sem trocar de assunto.
+- Se a pauta já traz um fato, mantenha o fato como ele veio (a checagem vai conferir depois). Não "melhore" números.
+- Se a pauta traz só um assunto ou pergunta, escolha o fato central mais surpreendente E checável sobre esse assunto.
+- Nada de inventar: se não tem certeza do fato, escreva o fato do jeito mais simples e cauteloso possível.
+- "categoria": uma das categorias da lista que vier no pedido (a mais próxima do assunto).
+- "busca": a melhor consulta para achar fontes confiáveis desse fato (pode ser em inglês, se as melhores fontes forem em inglês).
+- Notas de 0 a 10 como na rodada normal: surpresa, visual (dá para ilustrar sem pessoas reais) e checavel.`;
+
+module.exports = { IDEIAS, CHECAGEM, ROTEIRO, REVISAO, ENCOMENDA };

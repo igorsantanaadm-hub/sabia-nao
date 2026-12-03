@@ -269,6 +269,32 @@ t('comandos: /tema, /fila e resposta a mensagem da pauta', () => {
   assert.ok(k.resumoFila(ps).includes('1 esperando'));
 });
 
+t('pauta sob encomenda: /pauta lido, pedido limpo e cortado no limite', () => {
+  const e = require('./encomenda');
+  assert.deepStrictEqual(k.lerComando('/pauta o coração\ndo polvo'), { comando: 'pauta', resto: 'o coração\ndo polvo' });
+  assert.strictEqual(e.limparPedido('  o coração\n\n  do polvo '), 'o coração do polvo');
+  assert.strictEqual(e.limparPedido(''), '');
+  assert.strictEqual(e.limparPedido(undefined), '');
+  assert.strictEqual(e.limparPedido('x'.repeat(5000)).length, e.LIMITE);
+  assert.ok(fs.readFileSync(path.join(__dirname, 'cliques.js'), 'utf8').includes("'/pauta <assunto>"), 'falta /pauta no /ajuda');
+});
+
+t('pauta sob encomenda: não conta como "pautas do dia" (a rodada das 6h07 continua rodando)', () => {
+  const pt = require('./pautas');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sabia-'));
+  const antes = c.ARQ.pautas;
+  c.ARQ.pautas = dir;
+  try {
+    const dia = new Date('2026-12-03T15:00:00Z');
+    assert.strictEqual(pt.jaTemPautasDoDia(dia), false);
+    c.salvarJson(path.join(dir, 'S261203-1.json'), { id: 'S261203-1', encomenda: { pedido: 'x' } });
+    assert.strictEqual(pt.jaTemPautasDoDia(dia), false);
+    assert.strictEqual(pt.proximoNumero(dia), 2);   // mas o número não repete
+    c.salvarJson(path.join(dir, 'S261203-2.json'), { id: 'S261203-2' });
+    assert.strictEqual(pt.jaTemPautasDoDia(dia), true);
+  } finally { c.ARQ.pautas = antes; fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
 t('imagem do gancho: se a descrição esquecer o assunto, o código põe na frente', () => {
   assert.ok(r.promptGancho({ assunto_visual: 'a microwave oven', gancho_imagem_prompt: 'a vintage lab in 1945' }).startsWith('Close-up of a microwave oven'));
   assert.strictEqual(r.promptGancho({ assunto_visual: 'a microwave oven', gancho_imagem_prompt: 'a shiny microwave oven glowing' }), 'a shiny microwave oven glowing');

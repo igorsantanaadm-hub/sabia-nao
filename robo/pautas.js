@@ -38,6 +38,14 @@ function proximoNumero(agora = new Date()) {
   return maior + 1;
 }
 
+// A rodada do dia já entregou? Pautas sob encomenda (/pauta) não contam: elas não substituem as pautas do dia.
+function jaTemPautasDoDia(agora = new Date()) {
+  const prefixo = c.novoId(0, agora).replace(/-0$/, '-');
+  if (!fs.existsSync(c.ARQ.pautas)) return false;
+  return fs.readdirSync(c.ARQ.pautas).filter(a => a.startsWith(prefixo) && a.endsWith('.json'))
+    .some(a => !(c.lerJson(path.join(c.ARQ.pautas, a), {}) || {}).encomenda);
+}
+
 // ------------------------------------------------------------------ 1. ideias
 async function ideias(cfg, usados, sugestoes = []) {
   const schema = { type: 'OBJECT', properties: { ideias: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
@@ -128,6 +136,22 @@ async function revisar(cfg, roteiro, checagem) {
   }
 }
 
+// ------------------------------------------------------------------ 6. pauta pronta
+// Roteiro + série + descrição + travas + revisão. Usado pela rodada do dia e pela pauta sob encomenda (encomenda.js).
+async function montarPauta(cfg, ideia, fontes, checagem, id, hoje, evitar = []) {
+  const roteiro = await escrever(cfg, ideia, checagem, '', evitar);
+  roteiro.serie = r.serieDaCategoria(cfg, ideia.categoria);   // quem decide a série é o código, pela categoria
+  const usadas = r.fontesUsadas(checagem, fontes);
+  roteiro.descricao_final = r.montarDescricao(roteiro.descricao, usadas, roteiro.hashtags);
+  return {
+    id, criada_em: hoje, status: 'aguardando', tema: ideia.tema, categoria: ideia.categoria, nota: ideia.nota,
+    ideia, checagem, // "completo" fica guardado: a trava de números confere nele de novo quando você pede um ajuste
+    fontes: fontes.map(({ n, titulo, url, dominio, trecho, completo }) => ({ n, titulo, url, dominio, trecho, completo })),
+    roteiro, duracao_estimada: r.estimarDuracao(roteiro), alertas: r.travas(roteiro, fontes, cfg, evitar).concat(await revisar(cfg, roteiro, checagem)),
+    historico: [{ ts: hoje, acao: 'criada' }],
+  };
+}
+
 // ------------------------------------------------------------------ mensagem do Telegram
 function formatarPauta(p, ordem, total) {
   const k = p.roteiro;
@@ -165,7 +189,7 @@ async function principal() {
   const hoje = agora.toISOString();
   // As rodadas de 7h37 e 9h37 são "repescagem": só trabalham se a das 6h07 não entregou pautas.
   // Rodando pelo botão (Run workflow), FORCAR=true e sempre gera.
-  if (process.env.FORCAR !== 'true' && proximoNumero(agora) > 1) { c.log('já tem pautas de hoje; nada a fazer'); return; }
+  if (process.env.FORCAR !== 'true' && jaTemPautasDoDia(agora)) { c.log('já tem pautas de hoje; nada a fazer'); return; }
   let passo = 'ideias';
   try {
     // 1. ideias e triagem
@@ -200,20 +224,9 @@ async function principal() {
         continue;
       }
       passo = 'roteiro';
-      const evitar = recentes.slice(-2);
-      const roteiro = await escrever(cfg, ideia, checagem, '', evitar);
-      roteiro.serie = r.serieDaCategoria(cfg, ideia.categoria);   // quem decide a série é o código, pela categoria
-      recentes.push(roteiro.modelo);
-      const usadas = r.fontesUsadas(checagem, fontes);
-      roteiro.descricao_final = r.montarDescricao(roteiro.descricao, usadas, roteiro.hashtags);
-      const id = c.novoId(numero++, agora);
-      const pauta = {
-        id, criada_em: hoje, status: 'aguardando', tema: ideia.tema, categoria: ideia.categoria, nota: ideia.nota,
-        ideia, checagem, // "completo" fica guardado: a trava de números confere nele de novo quando você pede um ajuste
-        fontes: fontes.map(({ n, titulo, url, dominio, trecho, completo }) => ({ n, titulo, url, dominio, trecho, completo })),
-        roteiro, duracao_estimada: r.estimarDuracao(roteiro), alertas: r.travas(roteiro, fontes, cfg, evitar).concat(await revisar(cfg, roteiro, checagem)),
-        historico: [{ ts: hoje, acao: 'criada' }],
-      };
+      const pauta = await montarPauta(cfg, ideia, fontes, checagem, c.novoId(numero++, agora), hoje, recentes.slice(-2));
+      recentes.push(pauta.roteiro.modelo);
+      const id = pauta.id;
       c.salvarJson(path.join(c.ARQ.pautas, id + '.json'), pauta);
       prontas.push(pauta);
       c.acrescentarJsonl(c.ARQ.temas, Object.assign(registro, { id, fato: checagem.fato_corrigido, status: 'enviada' }));
@@ -243,4 +256,5 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { formatarPauta, BOTOES, escrever, revisar, assuntosUsados, sugestoesPendentes, proximoNumero };
+module.exports = { formatarPauta, BOTOES, escrever, revisar, assuntosUsados, sugestoesPendentes, proximoNumero, jaTemPautasDoDia,
+  pesquisarFontes, checar, montarPauta };
