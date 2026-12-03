@@ -191,5 +191,9 @@
     "pedido": "o coração do polvo",
     "origem": "telegram",
     "pedida_em": "2026-12-03T10:59:34.834Z"
-  }
+  },
+  "telegram_msg": 321,
+  "mensagens": [
+    321
+  ]
 }
