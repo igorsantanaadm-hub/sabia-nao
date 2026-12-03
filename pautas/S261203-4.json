@@ -231,7 +231,7 @@
     "versao": 1,
     "aprovado_em": "2026-12-03T12:04:11.068Z"
   },
-  "agendado": "2026-12-03T15:00:00.000Z",
+  "agendado": "2026-12-03T15:20:24.699Z",
   "buffer_auto": {
     "tiktok": {
       "id": "6b115b08366e19fadbbec74c",
@@ -245,5 +245,7 @@
       "conta": "Canal Sabia Não",
       "criado_em": "2026-12-03T12:05:29.941Z"
     }
-  }
+  },
+  "redes": {},
+  "falhas_publicacao": 1
 }
