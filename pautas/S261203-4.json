@@ -204,6 +204,14 @@
     {
       "ts": "2026-12-03T16:07:50.584Z",
       "acao": "youtube agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-03T22:00:50.483Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-03T22:00:56.576Z",
+      "acao": "publicado no facebook"
     }
   ],
   "telegram_msg": 324,
@@ -257,7 +265,16 @@
       "criado_em": "2026-12-03T16:07:50.584Z"
     }
   },
-  "redes": {},
-  "falhas_publicacao": 0,
-  "agendado": "2026-12-03T22:00:00.000Z"
+  "redes": {
+    "instagram": {
+      "id": "18085564862574328",
+      "permalink": "https://www.instagram.com/reel/DggJwnoO6-z/",
+      "quando": "2026-12-03T22:00:45+0000"
+    },
+    "facebook": {
+      "id": "1189620720151182",
+      "permalink": "",
+      "quando": "2026-12-03T22:00:56.576Z"
+    }
+  }
 }

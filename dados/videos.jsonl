@@ -132,3 +132,5 @@
 {"video_id":"S261202-1","data":"2026-12-03T16:34:09.219Z","status":"aprovado","titulo":"O pinguim que voa debaixo d'água","duracao":22.933333,"categoria":"animais"}
 {"video_id":"S261202-1","data":"2026-12-03T16:34:48.497Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-04T15:00:00.000Z","titulo":"O pinguim que voa debaixo d'água"}
 {"video_id":"S261202-1","data":"2026-12-03T16:34:49.614Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-04T15:00:00.000Z","titulo":"O pinguim que voa debaixo d'água"}
+{"video_id":"S261203-4","data":"2026-12-03T22:00:50.484Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DggJwnoO6-z/","agendada":true,"titulo":"Onde fica a parte mais quente da vela?"}
+{"video_id":"S261203-4","data":"2026-12-03T22:00:56.577Z","status":"publicado","rede":"facebook","url":"","agendada":true,"titulo":"Onde fica a parte mais quente da vela?"}
