@@ -1,7 +1,7 @@
 {
   "id": "S261203-2",
   "criada_em": "2026-12-03T11:24:03.985Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "O número de dentes dos caracóis",
   "categoria": "animais",
   "nota": 8.7,
@@ -167,10 +167,16 @@
     {
       "ts": "2026-12-03T11:24:03.985Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-03T11:51:05.616Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 322,
   "mensagens": [
     322
-  ]
+  ],
+  "aprovada_em": "2026-12-03T11:51:05.616Z",
+  "producao_pedida": "2026-12-03T11:51:05.616Z"
 }

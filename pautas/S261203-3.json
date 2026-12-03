@@ -1,7 +1,7 @@
 {
   "id": "S261203-3",
   "criada_em": "2026-12-03T11:24:03.985Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A baunilha e o seu ingrediente secreto na indústria",
   "categoria": "comida",
   "nota": 8.3,
@@ -155,10 +155,16 @@
     {
       "ts": "2026-12-03T11:24:03.985Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-03T11:51:06.942Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 323,
   "mensagens": [
     323
-  ]
+  ],
+  "aprovada_em": "2026-12-03T11:51:06.942Z",
+  "producao_pedida": "2026-12-03T11:51:06.942Z"
 }

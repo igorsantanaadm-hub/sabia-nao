@@ -1,7 +1,7 @@
 {
   "id": "S261203-4",
   "criada_em": "2026-12-03T11:24:03.985Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A temperatura das chamas das velas",
   "categoria": "ciência do cotidiano",
   "nota": 8.3,
@@ -168,10 +168,16 @@
     {
       "ts": "2026-12-03T11:24:03.985Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-03T11:51:07.843Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 324,
   "mensagens": [
     324
-  ]
+  ],
+  "aprovada_em": "2026-12-03T11:51:07.843Z",
+  "producao_pedida": "2026-12-03T11:51:07.843Z"
 }
