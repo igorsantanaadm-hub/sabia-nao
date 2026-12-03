@@ -1,0 +1,195 @@
+{
+  "id": "S261203-1",
+  "criada_em": "2026-12-03T10:59:34.834Z",
+  "status": "aguardando",
+  "tema": "O coração do polvo",
+  "categoria": "animais",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "O coração do polvo",
+    "categoria": "animais",
+    "fato": "O polvo tem três corações e o sangue dele é azul.",
+    "por_que_surpreende": "A maioria das pessoas não imagina que um animal possa ter mais de um coração, muito menos sangue de cor azul.",
+    "busca": "octopus three hearts blue blood",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9.3,
+    "origem": "você (encomenda)"
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O polvo tem três corações e o seu sangue é azul.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 6,
+        "primaria": false
+      },
+      {
+        "texto": "Dois corações, chamados branquiais, bombeiam o sangue através das brânquias, enquanto o terceiro, o coração sistêmico, circula o sangue para o resto do corpo.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 6,
+        "primaria": false
+      },
+      {
+        "texto": "O sangue é azul porque contém hemocianina, uma molécula à base de cobre que transporta oxigênio de forma eficiente em águas frias e com pouco oxigênio.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 6,
+        "primaria": false
+      },
+      {
+        "texto": "O coração sistêmico para de bater quando o polvo nada, razão pela qual esses animais preferem rastejar pelo fundo do oceano para conservar energia.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O polvo tem três corações e o seu sangue é azul.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "O fato central é amplamente confirmado por todas as fontes fornecidas, acompanhado de detalhes precisos sobre a função de cada coração e a química da hemocianina.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Octopuses Have Three Hearts and Blue Blood: Here’s Why | Triv Central",
+      "url": "https://trivcentral.com/octopus-hearts-three-blue-blood",
+      "dominio": "trivcentral.com",
+      "trecho": "Octopuses have three hearts: two branchial hearts pump blood through the gills, while one systemic heart circulates blood to the rest of the body. Their blood is blue because it contains hemocyanin, a copper-based molecule that transports oxygen more efficiently in cold, low-oxygen ocean waters than iron-based hemoglobin. The systemic heart stops beating when an octopus swims, which is why these animals prefer crawling along the ocean floor to conserve energy. [...] For octopuses, three hearts are essential because hemocyanin carries oxygen less efficiently than hemoglobin. The extra hearts compensate by maintaining higher blood pressure and circulation rates needed for survival. Can humans see octopus blood is blue? Yes, if an octopus is injured, its blood appears noticeably blue or bluish-clear. The color becomes more vivid when the hemocyanin is oxygenated, similar to how human blood ",
+      "completo": "General Science Entertainment Brain Teasers Play Now Our Team Editorial Policy ![Triv Central](https://trivcentral.com/ \"Triv Central\") Sign Up ![Triv Central](https://trivcentral.com/ \"Triv Central\") Brain Teasers Play Now Our Team Editorial Policy Sign Up Octopuses Have Three Hearts and Blue Blood: Here’s Why Octopuses Have Three Hearts and Blue Blood: Heres Why — Animals trivia by Triv Central Octopuses Have Three Hearts and Blue Blood: Here’s Why By Triv Central, Animals Desk — Published July 20, 2026 Table of Contents Key Takeaways Why Octopuses Three Hearts Evolved for Ocean Life The Science Behind Blue Blood How the Three-Heart System Affects Octopus Behavior Comparing Octopus Hearts to Other Marine Animals Other Remarkable Octopus Adaptations Frequently Asked Questions Beneath the waves, octopuses navigate their world with a circulatory system unlike almost any other creature on Earth. These intelligent animals possess not one, not two, but three hearts pumping through their boneless bodies. Even more remarkable: their blood runs blue. These aren’t quirks of evolution—they’re sophisticated adaptations that allow octopuses to thrive in diverse ocean habitats, from shallow coral reefs to the dark ocean floor. The anatomy of these fascinating creatures reveals how nature solves problems in unexpected ways. Every octopus species shares this three-heart system, a feature that directly connects to their survival needs and behavior in marine environments. Key Takeaways Octopuses have three hearts: two branchial hearts pump blood through the gills, while one systemic heart circulates blood to the rest of the body. Their blood is blue because it contains hemocyanin, a copper-based molecule that transports oxygen more efficiently in cold, low-oxygen ocean waters than iron-based hemoglobin. The systemic heart stops beating when an octopus swims, which is why these animals prefer crawling along the ocean floor to conserve energy. This unique circulatory system allows octopuses to survive in oxygen-poor environments where many other marine species would struggle. All octopus species share this three-heart anatomy, from the tiny Octopus wolfi to the giant Pacific octopus. Why Octopuses Three Hearts Evolved for Ocean Life The octopus circulatory system represents a masterclass in biological engineering. Two of the three hearts—called branchial hearts—sit near the gills. Their sole job is pushing deoxygenated blood through the gill tissues, where it picks up oxygen from seawater. This process demands significant pressure because gill capillaries offer considerable resistance to blood flow. The third heart, the systemic heart, takes over once blood leaves the gills. It pumps freshly oxygenated blood throughout the body, delivering oxygen to muscles, the brain, and organs. This division of labor makes the entire system remarkably efficient. But there’s a catch. When an octopus swims by jet propulsion—expelling water forcefully through its siphon—the systemic heart actually stops beating. Swimming exhausts these creatures quickly, which explains why octopuses prefer to crawl along rocks and the seafloor using their eight arms. Watch an octopus in the wild, and you’ll notice it swims only when absolutely necessary: escaping predators, hunting fast-moving prey, or crossing open water between hiding spots. The Science Behind Blue Blood The blue color of octopus blood comes from hemocyanin, a copper-containing protein that binds to oxygen molecules. Most vertebrates—including humans—use hemoglobin, an iron-based protein that makes blood red. But hemocyanin offers distinct advantages in the octopus habitat. Copper-based hemocyanin performs better than hemoglobin in cold water and low-oxygen conditions. Ocean depths often feature both. The protein remains stable and functional at near-freezing temperatures where hemoglobin becomes sluggish. This adaptation allows octopuses to inhabit frigid waters that would challenge warm-blooded creatures. H"
+    },
+    {
+      "n": 2,
+      "titulo": "Why Octopuses Have Three Hearts and Blue Blood | Trivia Oasis",
+      "url": "https://www.triviaoasis.com/octopus-hearts-three-blue-blood",
+      "dominio": "triviaoasis.com",
+      "trecho": "- Octopuses possess three hearts: two branchial hearts pump blood through the gills, while one systemic heart circulates it to the rest of the body. - Their blood is blue because it contains hemocyanin, a copper-based molecule that transports oxygen more efficiently than hemoglobin in cold, low-oxygen environments. - The systemic heart stops beating when an octopus swims, which is why these creatures prefer crawling along the ocean floor to conserve energy. [...] - Hemocyanin makes octopus blood roughly 40% less efficient at oxygen transport than human blood in warm conditions, but superior in frigid ocean waters. - This three-heart system supports the octopus’s active predator lifestyle and high metabolism despite living in challenging marine conditions. - Several other marine species, including squid and some snails, also evolved copper-based blue blood independently. [...] Octopus blo",
+      "completo": "Why Octopuses Have Three Hearts and Blue Blood By Trivia Daily, Animals Desk — Published July 26, 2026 Table of Contents Beneath the ocean’s surface swims one of nature’s most alien creatures. The octopus doesn’t just look otherworldly—its internal biology is equally bizarre. While humans pump red blood through a single four-chambered heart, octopuses three hearts circulate blue blood through their soft, boneless bodies. This isn’t science fiction. It’s an evolutionary solution to the unique challenges of living in cold, oxygen-poor ocean depths. The octopus cardiovascular system represents millions of years of adaptation to marine life. These remarkable creatures evolved a circulation strategy that would seem excessive in most animals but proves essential for their survival and hunting behavior in underwater habitats. Key Takeaways - Octopuses possess three hearts: two branchial hearts pump blood through the gills, while one systemic heart circulates it to the rest of the body. - Their blood is blue because it contains hemocyanin, a copper-based molecule that transports oxygen more efficiently than hemoglobin in cold, low-oxygen environments. - The systemic heart stops beating when an octopus swims, which is why these creatures prefer crawling along the ocean floor to conserve energy. - Hemocyanin makes octopus blood roughly 40% less efficient at oxygen transport than human blood in warm conditions, but superior in frigid ocean waters. - This three-heart system supports the octopus’s active predator lifestyle and high metabolism despite living in challenging marine conditions. - Several other marine species, including squid and some snails, also evolved copper-based blue blood independently. How the Three-Heart System Works in Octopuses The octopus circulatory system divides labor in a way no mammal does. Two peripheral hearts, called branchial hearts, sit near the gills. Each branchial heart receives deoxygenated blood from the body and pumps it through the gill tissue, where it picks up oxygen from seawater. This dedicated gill-pumping system ensures efficient gas exchange in an environment where oxygen is scarce. The third heart—the systemic heart—takes over from there. It receives freshly oxygenated blood from both gills and pumps it throughout the animal’s body, delivering oxygen to muscles, organs, and the remarkably complex nervous system. This central heart has three chambers, unlike the two-chambered branchial hearts. Here’s the catch: when an octopus swims by jet propulsion, squirting water through its siphon, the systemic heart stops beating. Swimming exhausts these creatures quickly because their body must function on reduced oxygen delivery. That’s why octopuses prefer to crawl along rocks and coral using their eight arms. Walking is simply more energy-efficient than swimming for an animal with this particular cardiovascular setup. The Science Behind Blue Blood Octopus blood looks like it belongs in a science fiction film, and the chemistry is equally fascinating. Instead of iron-based hemoglobin that makes human blood red, octopuses use hemocyanin, a copper-containing protein that turns blue when oxygenated. This isn’t merely a cosmetic difference—it’s a fundamental adaptation to marine life. Hemocyanin dissolves directly in blood plasma rather than being contained in cells like hemoglobin. In cold water with low oxygen levels, copper-based hemocyanin binds and releases oxygen more effectively than iron-based alternatives. The copper atoms in hemocyanin create a molecular structure particularly suited to the temperature and pressure conditions found in ocean habitats. The trade-off? Hemocyanin carries less oxygen per volume than hemoglobin in warm environments. An octopus transplanted to tropical surface waters would struggle more than one living in its natural cold-water habitat. Evolution shaped this blood chemistry for specific environmental conditions, not versatility. Comparing Cardiovascular Systems Across"
+    },
+    {
+      "n": 3,
+      "titulo": "Why Octopuses Have Three Hearts: The Biology Explained | Trivia Break",
+      "url": "https://www.triviabreak.net/octopus-hearts-three-biology",
+      "dominio": "triviabreak.net",
+      "trecho": "The three-heart system exists largely because of what flows through it. Octopus blood doesn’t use hemoglobin like human blood does. Instead, it contains hemocyanin, a copper-based molecule that binds to oxygen. This gives their blood a distinctive blue color when oxygenated, turning pale or almost colorless when deoxygenated. [...] - Octopuses have three hearts: two branchial hearts pump blood to the gills, while one systemic heart circulates blood throughout the body. - Their blood contains hemocyanin instead of hemoglobin, making it copper-based and blue rather than iron-based and red. - The systemic heart stops beating when an octopus swims, which is why they prefer crawling to conserve energy. [...] - This three-heart system is an adaptation to low-oxygen marine environments and the inefficiency of hemocyanin at transporting oxygen. - Octopuses have blue blood that becomes nearly col",
+      "completo": "Why Octopuses Have Three Hearts: The Biology Explained By Trivia Daily, Staff Writer — Published August 3, 2026 Table of Contents Octopuses are among the ocean’s most fascinating creatures, and one of their most surprising traits is hiding beneath their soft, boneless bodies. These intelligent invertebrates possess not one, not two, but three hearts—a biological feature that sounds like science fiction but serves a very real purpose. Understanding why octopuses three hearts evolved reveals an amazing story about adaptation, survival, and the challenges of life in marine environments. This curious cardiovascular system isn’t just evolutionary trivia. It’s a masterpiece of biological engineering that allows octopuses to thrive in oxygen-poor deep waters and maintain their active, predatory lifestyle. Each heart has a specific job, working in concert to keep these remarkable animals alive. Key Takeaways - Octopuses have three hearts: two branchial hearts pump blood to the gills, while one systemic heart circulates blood throughout the body. - Their blood contains hemocyanin instead of hemoglobin, making it copper-based and blue rather than iron-based and red. - The systemic heart stops beating when an octopus swims, which is why they prefer crawling to conserve energy. - This three-heart system is an adaptation to low-oxygen marine environments and the inefficiency of hemocyanin at transporting oxygen. - Octopuses have blue blood that becomes nearly colorless when deoxygenated. - Their cardiovascular system operates at relatively low pressure compared to vertebrates. How Octopuses Three Hearts Work Together The octopus cardiovascular system divides labor in an elegant way. Two smaller branchial hearts sit near the gills, one on each side of the body. These specialized hearts receive deoxygenated blood from the body and pump it through the gills, where it picks up oxygen from the surrounding water. Think of them as pre-processors, preparing blood for its journey through the rest of the body. The third heart, called the systemic heart, takes over from there. It receives newly oxygenated blood from the gills and pumps it throughout the octopus’s body, delivering oxygen to tissues and organs. This heart has three chambers—two atria and one ventricle—making it more complex than the branchial hearts. But here’s where things get interesting. When an octopus swims, the systemic heart actually stops beating. This phenomenon explains why octopuses prefer to crawl along the ocean floor rather than swim. Swimming exhausts them quickly because their primary heart isn’t functioning during the activity. They rely on the branchial hearts alone, which isn’t enough to sustain vigorous movement for long periods. The Blue Blood Connection The three-heart system exists largely because of what flows through it. Octopus blood doesn’t use hemoglobin like human blood does. Instead, it contains hemocyanin, a copper-based molecule that binds to oxygen. This gives their blood a distinctive blue color when oxygenated, turning pale or almost colorless when deoxygenated. Hemocyanin is less efficient at transporting oxygen than hemoglobin, especially in warm temperatures. However, it performs better in cold, low-oxygen environments—exactly where many octopus species live. The trade-off is that octopuses need a more powerful circulatory system to compensate for this inefficiency. Enter the three hearts. The copper in hemocyanin also makes octopus blood more viscous than human blood. This thickness requires extra pumping power, which the branchial hearts provide. Without these auxiliary hearts, the systemic heart alone couldn’t generate enough pressure to push the thick, oxygen-poor blood through the gills effectively. Evolutionary Advantages in Marine Environments This cardiovascular arrangement didn’t develop by accident. Octopuses evolved in environments where oxygen availability fluctuates dramatically. Deep ocean waters, rocky crevices, and tidal zones all p"
+    },
+    {
+      "n": 4,
+      "titulo": "Octopuses Have Three Hearts and Blue Blood | Trivia Cafe",
+      "url": "https://triviacafe.com/weird-facts/fact/octopuses-have-three-hearts-and-blue-blood",
+      "dominio": "triviacafe.com",
+      "trecho": "The blood being moved by this trio of hearts is just as unusual. Instead of the iron-based hemoglobin that makes our blood red, octopuses and other cephalopods use a copper-based protein called hemocyanin. This molecule is far more efficient at transporting oxygen in cold, low-oxygen conditions, giving the octopus a crucial survival advantage in the deep ocean environments it often inhabits. When deoxygenated, the blood is colorless, but once it binds with oxygen, the copper within the [...] The octopus's unique physiology is a remarkable adaptation to life in the ocean. The demanding task of pushing blood through the dense network of capillaries in the gills requires its own dedicated power source. That's why two of an octopus's hearts, known as branchial hearts, work exclusively to pump blood through the animal's gills to absorb oxygen from the water. The third, more powerful systemic ",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Did You Know an Octopus Has Three Hearts and Blue Blood? | UrduPoint",
+      "url": "https://www.urdupoint.com/did-you-know/en/octopus-three-hearts-blue-blood.html",
+      "dominio": "urdupoint.com",
+      "trecho": "According to Encyclopaedia Britannica, the three share the work between them. Two hearts, called \"branchial hearts\", do just one job: pumping blood through the gills, where it picks up oxygen. The third, main heart is called the \"systemic heart\". It pumps oxygen-rich blood to the rest of the octopus's body, its organs and the muscles of its eight arms, to keep them supplied with energy. [...] The octopus's other unusual feature is its blue blood. In our blood, the oxygen-carrying protein haemoglobin is iron-based, while octopus blood contains a copper-based protein, haemocyanin. Our iron-based blood turns red when it picks up oxygen, while the octopus's copper-based blood looks blue. What's the advantage? According to the Smithsonian, water on the seabed is very cold and low in oxygen, and in such a harsh environment haemocyanin delivers oxygen more efficiently. [...] “But the latter hea",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Octopus have 3 hearts nine brains and blue blood | The Fact Base",
+      "url": "https://thefactbase.com/octopus-have-3-hearts-nine-brains-and-blue-blood",
+      "dominio": "thefactbase.com",
+      "trecho": "Each of the branchial hearts pumps blood to a specific set of gills on either side of the octopus. After passing through the gills to pick up vital oxygen, the blood is then pumped to the systemic heart. From there, oxygen-enriched blood is distributed to the rest of the body, enabling the octopus to thrive in its oceanic habitat. [...] The secret lies in the octopus’s circulatory system. Instead of using hemoglobin to transport oxygen, like humans do, they employ a copper-rich protein called hemocyanin. When hemocyanin binds with oxygen, it turns blue, giving the octopus’s blood its distinctive color. This unique adaptation allows these incredible creatures to efficiently transport oxygen even in the cold and oxygen-deprived depths they call home. Credible Source: NOAA - National Oceanic and Atmospheric Administration [...] Octopus Heart Image Unlike humans and most other creatures on E",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "Um bicho com sangue azul e três corações.",
+    "gancho_tela": "Sangue azul e três corações",
+    "assunto_visual": "an octopus",
+    "gancho_imagem_prompt": "a close up of an octopus underwater with glowing blue blood",
+    "cenas": [
+      {
+        "fala": "O polvo tem três corações funcionando ao mesmo tempo.",
+        "tela": "Três corações",
+        "imagem_prompt": "an octopus with three glowing hearts inside its body underwater"
+      },
+      {
+        "fala": "Dois corações bombeiam o sangue pelas brânquias e o terceiro cuida do resto do corpo.",
+        "tela": "Dois nas brânquias",
+        "imagem_prompt": "an octopus showing the branchial hearts near its gills"
+      },
+      {
+        "fala": "O sangue dele é azul porque usa cobre para carregar oxigênio na água fria.",
+        "tela": "Sangue de cobre",
+        "imagem_prompt": "bright blue octopus blood flowing in a marine environment"
+      },
+      {
+        "fala": "Quando o polvo nada, o coração principal dele simplesmente para de bater.",
+        "tela": "Coração para",
+        "imagem_prompt": "an octopus swimming in the open ocean water"
+      },
+      {
+        "fala": "Por isso eles preferem rastejar no fundo do oceano para gastar menos energia.",
+        "tela": "Melhor rastejar",
+        "imagem_prompt": "an octopus crawling along the sandy ocean floor"
+      }
+    ],
+    "fechamento_fala": "Você teria três corações se pudesse?",
+    "fechamento_tela": "Três *corações*",
+    "titulo": "O polvo tem três corações e sangue azul",
+    "descricao": "O polvo tem três corações e o seu sangue é azul por causa de uma molécula à base de cobre.",
+    "pergunta": "Você teria três corações se pudesse? 👇",
+    "hashtags": [
+      "polvo",
+      "animais",
+      "oceano",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Bicho",
+    "descricao_final": "O polvo tem três corações e o seu sangue é azul por causa de uma molécula à base de cobre.\n\nFontes:\n• trivcentral.com — https://trivcentral.com/octopus-hearts-three-blue-blood\n• triviaoasis.com — https://www.triviaoasis.com/octopus-hearts-three-blue-blood\n• triviabreak.net — https://www.triviabreak.net/octopus-hearts-three-biology\n• triviacafe.com — https://triviacafe.com/weird-facts/fact/octopuses-have-three-hearts-and-blue-blood\n• urdupoint.com — https://www.urdupoint.com/did-you-know/en/octopus-three-hearts-blue-blood.html\n• thefactbase.com — https://thefactbase.com/octopus-have-3-hearts-nine-brains-and-blue-blood\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#polvo #animais #oceano #curiosidades"
+  },
+  "duracao_estimada": 32,
+  "alertas": [
+    "detalhe sem fonte: CENA 1: 'funcionando ao mesmo tempo'"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-03T10:59:34.834Z",
+      "acao": "criada"
+    }
+  ],
+  "encomenda": {
+    "pedido": "o coração do polvo",
+    "origem": "telegram",
+    "pedida_em": "2026-12-03T10:59:34.834Z"
+  }
+}
