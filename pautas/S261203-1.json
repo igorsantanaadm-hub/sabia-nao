@@ -1,7 +1,7 @@
 {
   "id": "S261203-1",
   "criada_em": "2026-12-03T10:59:34.834Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "O coração do polvo",
   "categoria": "animais",
   "nota": 9.3,
@@ -189,6 +189,10 @@
     {
       "ts": "2026-12-03T16:30:19.219Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-03T16:33:52.434Z",
+      "acao": "vídeo produzido"
     }
   ],
   "encomenda": {
@@ -198,8 +202,39 @@
   },
   "telegram_msg": 321,
   "mensagens": [
-    321
+    321,
+    351
   ],
   "aprovada_em": "2026-12-03T16:30:19.219Z",
-  "producao_pedida": "2026-12-03T16:30:19.219Z"
+  "producao_pedida": "2026-12-03T16:30:19.219Z",
+  "serie_numero": 6,
+  "video": {
+    "produzido_em": "2026-12-03T16:33:52.434Z",
+    "duracao": 34.366667,
+    "tamanho_mb": 7.2,
+    "file_id": "BAACAgEAAxkDAAIBX2sRme9CjqTbUIYp8jye8tNjH0apAAIBCQAChoiQRLthn_yNutZtPQQ",
+    "telegram_msg": 351,
+    "prompts": [
+      "a close up of an octopus underwater with glowing blue blood",
+      "an octopus with three glowing hearts inside its body underwater",
+      "an octopus showing the branchial hearts near its gills",
+      "bright blue octopus blood flowing in a marine environment",
+      "an octopus swimming in the open ocean water",
+      "an octopus crawling along the sandy ocean floor"
+    ],
+    "minutos_producao": 2.8,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-alegre.mp3",
+      "id": "propria-alegre",
+      "titulo": "Sabia Não? — alegre",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "ukulele com palmas (116 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
