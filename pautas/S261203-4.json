@@ -1,7 +1,7 @@
 {
   "id": "S261203-4",
   "criada_em": "2026-12-03T11:24:03.985Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A temperatura das chamas das velas",
   "categoria": "ciência do cotidiano",
   "nota": 8.3,
@@ -172,12 +172,46 @@
     {
       "ts": "2026-12-03T11:51:07.843Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-03T12:00:36.043Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 324,
   "mensagens": [
-    324
+    324,
+    331
   ],
   "aprovada_em": "2026-12-03T11:51:07.843Z",
-  "producao_pedida": "2026-12-03T11:51:07.843Z"
+  "producao_pedida": "2026-12-03T11:51:07.843Z",
+  "serie_numero": 4,
+  "video": {
+    "produzido_em": "2026-12-03T12:00:36.043Z",
+    "duracao": 27.066667,
+    "tamanho_mb": 4.7,
+    "file_id": "BAACAgEAAxkDAAIBS2sRWeMjvFyDvTHMRjyIbIECfhrTAAK-CAACBD2QRP5d8IavFjuYPQQ",
+    "telegram_msg": 331,
+    "prompts": [
+      "A close up of a burning candle with a clear flame in a dark room",
+      "A close up of the bright yellow tip of a candle flame",
+      "A close up of a burning candle focusing on the blue base",
+      "A close up of the blue zone at the bottom of a candle flame",
+      "A close up of a candle flame showing the interaction with air"
+    ],
+    "minutos_producao": 2.3,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-descoberta.mp3",
+      "id": "propria-descoberta",
+      "titulo": "Sabia Não? — descoberta",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
