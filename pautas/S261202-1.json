@@ -1,7 +1,7 @@
 {
   "id": "S261202-1",
   "criada_em": "2026-12-02T11:16:39.064Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A menor asa e o voo dos pinguins",
   "categoria": "animais",
   "nota": 9,
@@ -173,6 +173,10 @@
     {
       "ts": "2026-12-02T21:49:15.511Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-03T16:34:09.219Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 291,
@@ -211,6 +215,7 @@
     "problemas": [
       "curto demais: 22.9 s"
     ],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-03T16:34:09.219Z"
   }
 }
