@@ -1,7 +1,7 @@
 {
   "id": "S261203-1",
   "criada_em": "2026-12-03T10:59:34.834Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "O coração do polvo",
   "categoria": "animais",
   "nota": 9.3,
@@ -193,6 +193,10 @@
     {
       "ts": "2026-12-03T16:33:52.434Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-04T20:04:52.871Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "encomenda": {
@@ -235,6 +239,7 @@
       "adicionada_em": "2026-11-22T16:08:06.208Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-04T20:04:52.871Z"
   }
 }
