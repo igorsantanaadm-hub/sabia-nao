@@ -137,3 +137,4 @@
 {"video_id":"S261204-1","data":"2026-12-04T10:22:05.350Z","status":"aguardando_aprovacao","categoria":"corpo humano","duracao":29.2,"gancho":"Cristais de verdade moram na sua orelha!","titulo":"Cristais mágicos dentro da sua orelha","cenas":3,"imagens":4,"minutos_producao":1.9,"trilha":"propria-espaco.mp3"}
 {"video_id":"S261204-1","data":"2026-12-04T10:46:18.761Z","status":"aprovado","titulo":"Cristais mágicos dentro da sua orelha","duracao":29.2,"categoria":"corpo humano"}
 {"video_id":"S261204-2","data":"2026-12-04T12:14:15.851Z","status":"aguardando_aprovacao","categoria":"animais","duracao":34.866667,"gancho":"Por que cabras têm a pupila deitada?","titulo":"Por que a pupila da cabra é deitada?","cenas":4,"imagens":5,"minutos_producao":2.1,"trilha":"propria-curioso.mp3"}
+{"video_id":"S261204-2","data":"2026-12-04T12:15:23.354Z","status":"descartado"}
