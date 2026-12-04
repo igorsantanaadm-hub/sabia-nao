@@ -1,7 +1,7 @@
 {
   "id": "S261204-2",
   "criada_em": "2026-12-04T10:13:24.279Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "O formato dos olhos dos animais predadores vs presas",
   "categoria": "animais",
   "nota": 8.7,
@@ -162,12 +162,46 @@
     {
       "ts": "2026-12-04T12:11:25.673Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-04T12:14:15.851Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 360,
   "mensagens": [
-    360
+    360,
+    366
   ],
   "aprovada_em": "2026-12-04T12:11:25.673Z",
-  "producao_pedida": "2026-12-04T12:11:25.673Z"
+  "producao_pedida": "2026-12-04T12:11:25.673Z",
+  "serie_numero": 7,
+  "video": {
+    "produzido_em": "2026-12-04T12:14:15.851Z",
+    "duracao": 34.866667,
+    "tamanho_mb": 8,
+    "file_id": "BAACAgEAAxkDAAIBbmsSrpdnjInqw4fh4RaoPd1UsXZpAAJDHgAChoiYRDtQ-dGE43V4PQQ",
+    "telegram_msg": 366,
+    "prompts": [
+      "Close-up of a goat with distinct horizontal slit pupils looking at the camera",
+      "A goat and a sheep standing together in a grassy field looking around",
+      "A goat grazing in a wide green meadow with a wide panoramic lens perspective",
+      "An outdoor landscape view representing a very wide field of vision around a grazing animal",
+      "Close-up of a goat head lowering down to eat grass with visible horizontal pupil alignment"
+    ],
+    "minutos_producao": 2.1,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-curioso.mp3",
+      "id": "propria-curioso",
+      "titulo": "Sabia Não? — curioso",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "pizzicato na ponta dos pés + marimba (104 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.203Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
