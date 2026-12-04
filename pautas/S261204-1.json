@@ -1,7 +1,7 @@
 {
   "id": "S261204-1",
   "criada_em": "2026-12-04T10:13:24.279Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A orelha interna e o equilíbrio",
   "categoria": "corpo humano",
   "nota": 9.3,
@@ -162,12 +162,45 @@
     {
       "ts": "2026-12-04T10:19:27.057Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-04T10:22:05.349Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 359,
   "mensagens": [
-    359
+    359,
+    363
   ],
   "aprovada_em": "2026-12-04T10:19:27.057Z",
-  "producao_pedida": "2026-12-04T10:19:27.057Z"
+  "producao_pedida": "2026-12-04T10:19:27.057Z",
+  "serie_numero": 1,
+  "video": {
+    "produzido_em": "2026-12-04T10:22:05.349Z",
+    "duracao": 29.2,
+    "tamanho_mb": 5.6,
+    "file_id": "BAACAgEAAxkDAAIBa2sSlEzDHUOi5KRY5C_BbDPovWOeAAKvEQAChoiYRAQ-G0R9AY90PQQ",
+    "telegram_msg": 363,
+    "prompts": [
+      "A detailed medical illustration of the human inner ear with glowing calcium carbonate crystals",
+      "Microscopic view of calcium carbonate crystals resting on a gelatinous layer",
+      "Close-up of tiny sensory hair cells under a gel layer inside the ear",
+      "Anatomy diagram showing the utricle and saccule detecting linear movement"
+    ],
+    "minutos_producao": 1.9,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "versao": 1
+  }
 }
