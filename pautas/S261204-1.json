@@ -1,7 +1,7 @@
 {
   "id": "S261204-1",
   "criada_em": "2026-12-04T10:13:24.279Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A orelha interna e o equilíbrio",
   "categoria": "corpo humano",
   "nota": 9.3,
@@ -166,6 +166,10 @@
     {
       "ts": "2026-12-04T10:22:05.349Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-04T10:46:18.761Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 359,
@@ -201,6 +205,7 @@
       "adicionada_em": "2026-11-22T16:08:06.208Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-04T10:46:18.761Z"
   }
 }
