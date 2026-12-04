@@ -696,6 +696,41 @@ t('métricas: só posts dos últimos 30 dias; tenta uma por uma quando a Meta re
   assert.strictEqual(m.textoResumo([]), '');
 });
 
+t('métricas: TikTok e YouTube pelo Buffer (04/12) — só posts que já saíram; nomes do Buffer viram os da central', () => {
+  const m = require('./metricas');
+  const agora = new Date('2026-12-04T23:00:00Z');
+  const pautas = [
+    { id: 'A', buffer_auto: { tiktok: { id: 'b1', quando: '2026-12-03T22:00:00.000Z' }, youtube: { id: 'b2', quando: null, criado_em: '2026-12-04T12:00:00Z' } } },
+    { id: 'B', buffer_auto: { tiktok: { id: 'b3', quando: '2026-12-05T15:00:00.000Z' } } },   // ainda vai sair
+    { id: 'C', buffer_auto: { youtube: { id: 'b4', quando: '2026-10-01T15:00:00Z' } } },      // velho demais
+    { id: 'D', buffer_auto: { tiktok: { erro: 'falhou' } } },                                  // não foi agendado
+  ];
+  assert.deepStrictEqual(m.paraColetarBuffer(pautas, agora).map(i => i.pauta.id + i.rede + i.horas), ['Atiktok25', 'Ayoutube11']);
+  // nomes reais devolvidos pelo Buffer (vistos no Giro 60 em 04/12/2026)
+  const r = m.numerosBuffer([{ name: 'Reactions', value: 3 }, { name: 'Comments', value: 1 }, { name: 'Video Views', value: 142 },
+    { name: 'Shares', value: 2 }, { name: 'Reach', value: 90 }, { name: 'Avg. Watch Time (sec)', value: 12.34 }, { name: 'Eng. Rate', value: 2.8 }]);
+  assert.deepStrictEqual(r.numeros, { visualizacoes: 142, alcance: 90, curtidas: 3, comentarios: 1, compartilhamentos: 2, tempo_medio_s: 12.3 });
+  assert.strictEqual(r.bruto['Eng. Rate'], 2.8);
+  // o resumo do Telegram continua só com Instagram/Facebook e ignora linhas de erro
+  assert.strictEqual(m.textoResumo([{ video_id: 'A', rede: 'tiktok', idade_horas: 1, numeros: {} }, { video_id: 'A', rede: 'instagram', erro: 'x' }]), '');
+});
+
+// ================================================================== seguidores (04/12)
+const sg = require('./seguidores');
+t('seguidores: dia de Brasília, não grava duas vezes no mesmo dia, só aceita número de verdade', () => {
+  assert.strictEqual(sg.diaBR(new Date('2026-12-05T01:17:00Z')), '2026-12-04', '22h17 de Brasília ainda é o dia 04');
+  const linhas = [{ dia: '2026-12-04', rede: 'instagram', n: 10 }, { dia: '2026-12-03', rede: 'facebook', n: 5 }, { dia: '2026-12-04', rede: 'youtube', erro: 'x' }];
+  assert.deepStrictEqual([...sg.jaGravadas(linhas, '2026-12-04')], ['instagram']);
+  assert.deepStrictEqual([sg.numero(12), sg.numero('340'), sg.numero(0), sg.numero(null), sg.numero('abc'), sg.numero(-1), sg.numero(undefined)],
+    [12, 340, 0, null, null, null, null]);
+});
+t('seguidores: acha o canal do YouTube no Buffer pelo nome do config.yml', () => {
+  const canais = [{ service: 'tiktok', name: 'canal', serviceId: 't1' }, { service: 'youtube', name: 'Outro', serviceId: 'UCa' }, { service: 'youtube', name: 'Meu canal', serviceId: 'UCb' }];
+  assert.strictEqual(sg.canalYoutube(canais, 'Meu canal'), 'UCb');
+  assert.strictEqual(sg.canalYoutube(canais, 'Não existe'), '', 'com 2 canais e nome errado, não chuta');
+  assert.strictEqual(sg.canalYoutube([canais[1]], 'Nome velho'), 'UCa', 'com 1 canal só, usa ele');
+});
+
 t('modelos e séries: não repete modelo, número da série, título numerado, travas de fala e final', () => {
   const ps = [{ id: 'S261124-2', roteiro: { modelo: 'porque' } }, { id: 'S261124-10', roteiro: { modelo: 'mito' } },
     { id: 'S261125-1', roteiro: { modelo: 'escala' } }, { id: 'S261123-1', roteiro: {} }];

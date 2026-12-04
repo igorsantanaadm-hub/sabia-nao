@@ -13,3 +13,4 @@
 | Cloudflare Workers + Durable Objects (recepção dos cliques e agenda) | grátis (mesma conta das imagens) | 100 mil chamadas/dia; robô usa algumas dezenas | 20/11/2026 |
 | Buffer (YouTube e TikTok, agendamento manual com o lote de sábado) | Free | 3 canais, 10 posts na fila por canal; sem cartão | 21/11/2026 |
 | Openverse (trilhas e, desde 04/12, fotos de reserva em domínio público) | grátis, sem chave | limite anônimo por dia/minuto; trilhas ~10 buscas por semana + fotos só quando a IA erra (1–2 buscas e até 4 downloads por imagem) | 22/11/2026 |
+| YouTube Data API v3 (inscritos do canal, 1 consulta/dia, desde 04/12/2026) | grátis, sem cartão (chave YOUTUBE_API_KEY) | 10.000 unidades/dia | 04/12/2026 |

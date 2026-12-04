@@ -1,4 +1,6 @@
-// 📊 Robô Sabia Não? — MÉTRICAS (só leitura, API oficial da Meta). Roda todo dia antes do resumo das 21h37.
+// 📊 Robô Sabia Não? — MÉTRICAS (só leitura). Roda todo dia antes do resumo das 21h37.
+// Instagram e Facebook: API oficial da Meta. TikTok e YouTube: API do Buffer (04/12, como no Giro 60).
+// Também grava os seguidores de cada rede (robo/seguidores.js → dados/seguidores.jsonl).
 // Para cada vídeo publicado no Instagram/Facebook nos últimos 30 dias, lê os números e acrescenta
 // UMA linha por vídeo e por rede em dados/metricas.jsonl (só acrescenta, nunca apaga).
 // Cada linha leva também categoria, duração, modelo e série do roteiro, para comparar depois o que prende mais.
@@ -27,6 +29,75 @@ function paraColetar(pautas, agora = new Date(), dias = DIAS) {
     lista.push({ pauta: p, rede, id: post.id, horas: Math.round((agora - quando) / 3600000) });
   }
   return lista;
+}
+
+// posts agendados pelo Buffer (TikTok e YouTube) que já saíram há menos de DIAS dias (puro, testável)
+function paraColetarBuffer(pautas, agora = new Date(), dias = DIAS) {
+  const lista = [];
+  for (const p of pautas) for (const [rede, b] of Object.entries(p.buffer_auto || {})) {
+    if (!b || !b.id) continue;
+    const quando = Date.parse(b.quando || b.criado_em || '');
+    if (!quando || agora - quando > dias * 86400000 || quando > +agora) continue;
+    lista.push({ pauta: p, rede, id: String(b.id), horas: Math.round((agora - quando) / 3600000) });
+  }
+  return lista;
+}
+
+// Buffer: nomes "de tela" das métricas viram os nomes em português usados pela central (puro, testável)
+const NOMES_BUFFER = { visualizacoes: ['views', 'video views', 'plays'], alcance: ['reach'], curtidas: ['reactions', 'likes'],
+  comentarios: ['comments'], compartilhamentos: ['shares', 'reposts'], salvamentos: ['saves', 'favorites', 'bookmarks'] };
+function numerosBuffer(metricas) {
+  const bruto = {}, numeros = {};
+  for (const m of metricas || []) {
+    const nome = m && (m.name || m.type);
+    if (nome != null && Number.isFinite(Number(m.value))) bruto[String(nome)] = Number(m.value);
+  }
+  for (const [nosso, nomes] of Object.entries(NOMES_BUFFER)) {
+    const k = Object.keys(bruto).find(x => nomes.includes(x.toLowerCase()));
+    if (k) numeros[nosso] = bruto[k];
+  }
+  const seg = Object.keys(bruto).find(x => /avg.*watch.*sec|averagetimewatched/i.test(x.replace(/[ ._()]/g, '')));
+  if (seg && bruto[seg] > 0) numeros.tempo_medio_s = Math.round(bruto[seg] * 10) / 10;
+  return { bruto, numeros };
+}
+
+// lê no Buffer os números de um post. Sem "metricsUpdatedAt" o Buffer ainda não recebeu nada da rede (até ~24 h)
+async function lerBuffer(b, id) {
+  // o id vai escrito na consulta (só letras e números: conferido antes) para não depender do nome do tipo do GraphQL
+  if (!/^[A-Za-z0-9_-]+$/.test(id)) throw new Error('id de post do Buffer estranho: ' + id);
+  const consulta = campos => 'query { post(input: { id: "' + id + '" }) { id status metricsUpdatedAt metrics { ' + campos + ' } } }';
+  // nomes da documentação do Buffer; se a API recusar "type"/"unit", pede só o essencial (o que o Giro 60 já usa)
+  const d = await b.api(consulta('type name value unit')).catch(e => {
+    if (/Cannot query field/i.test(e.message)) return b.api(consulta('name value'));
+    throw e;
+  });
+  const p = d.post;
+  if (!p) throw new Error('o Buffer não achou o post ' + id);
+  if (p.status && !/sent|published/i.test(String(p.status))) throw new Error('post ainda não saiu no Buffer (status ' + p.status + ')');
+  if (!p.metricsUpdatedAt) throw new Error('o Buffer ainda não recebeu os números deste post');
+  return Object.assign(numerosBuffer(p.metrics), { atualizado: p.metricsUpdatedAt });
+}
+
+// TikTok e YouTube: uma linha por post, no mesmo formato do Giro 60 ({ ..., numeros: {...}, bruto: {...} } ou { ..., erro })
+async function coletarBuffer(pautas) {
+  const itens = paraColetarBuffer(pautas);
+  if (!itens.length) return 0;
+  if (!process.env.BUFFER_API_KEY) { c.log('Buffer: sem BUFFER_API_KEY, TikTok e YouTube ficam de fora'); return 0; }
+  const b = require('./buffer');
+  let gravados = 0;
+  for (const it of itens) {
+    const linha = registro(it, {});
+    try {
+      const r = await lerBuffer(b, it.id);
+      Object.assign(linha, { post: it.id, numeros: r.numeros, bruto: r.bruto, buffer_atualizado: r.atualizado });
+      gravados++;
+    } catch (e) {
+      linha.erro = String(e.message).slice(0, 300);
+    }
+    c.log('  ' + it.pauta.id + ' ' + it.rede + ': ' + (linha.erro ? 'sem números (' + linha.erro + ')' : JSON.stringify(linha.numeros)));
+    c.acrescentarJsonl(c.ARQ.metricas, linha);
+  }
+  return gravados;
 }
 
 // resposta de /insights → { metrica: valor }
@@ -61,7 +132,9 @@ function registro(item, valores, agora = new Date()) {
 const semPermissao = falhas => falhas.some(f => f.codigo === 10 || f.codigo === 200 || /permission/i.test(f.erro));
 
 // texto para o resumo diário: os 3 vídeos mais recentes, com a leitura mais nova de cada rede (puro, testável)
-function textoResumo(registros) {
+function textoResumo(todos) {
+  // só Instagram e Facebook (TikTok e YouTube vão para a aba Métricas da central) e sem as linhas de erro
+  const registros = (todos || []).filter(r => !r.erro && (r.rede === 'instagram' || r.rede === 'facebook'));
   if (!registros.length) return '';
   const ultimo = new Map();   // video|rede → registro mais novo
   for (const r of registros) {
@@ -85,6 +158,15 @@ async function principal() {
   const meta = require('./meta');
   const pautas = fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json'))
     .map(a => c.lerJson(path.join(c.ARQ.pautas, a), null)).filter(Boolean);
+  // TikTok e YouTube primeiro: um token da Meta vencido não pode impedir estes números
+  try { c.log('Buffer: ' + await coletarBuffer(pautas) + ' leitura(s) gravada(s)'); }
+  catch (e) { await c.avisarErro('métricas do Buffer (TikTok/YouTube)', e); }
+  // seguidores de cada rede (1 linha por rede e por dia em dados/seguidores.jsonl)
+  try {
+    const sg = await require('./seguidores').coletar();
+    const graves = sg.erros.filter(e => !/sem YOUTUBE_API_KEY/.test(e));   // chave do YouTube ainda não cadastrada: só no log
+    if (graves.length) await c.avisarErro('seguidores', new Error(graves.join('; ')));
+  } catch (e) { await c.avisarErro('seguidores', e); }
   const itens = paraColetar(pautas);
   c.log('Métricas: ' + itens.length + ' post(s) para ler');
   let faltaPermissao = false, gravados = 0;
@@ -117,4 +199,4 @@ async function principal() {
 }
 
 if (require.main === module) principal().catch(async e => { await c.avisarErro('métricas', e); process.exit(1); });
-module.exports = { paraColetar, juntar, lerInsights, registro, textoResumo, semPermissao, IG_METRICAS, FB_METRICAS };
+module.exports = { paraColetar, paraColetarBuffer, numerosBuffer, juntar, lerInsights, registro, textoResumo, semPermissao, IG_METRICAS, FB_METRICAS };
