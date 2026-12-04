@@ -1,7 +1,7 @@
 {
   "id": "S261204-2",
   "criada_em": "2026-12-04T10:13:24.279Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "O formato dos olhos dos animais predadores vs presas",
   "categoria": "animais",
   "nota": 8.7,
@@ -158,10 +158,16 @@
     {
       "ts": "2026-12-04T10:13:24.279Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-04T12:11:25.673Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 360,
   "mensagens": [
     360
-  ]
+  ],
+  "aprovada_em": "2026-12-04T12:11:25.673Z",
+  "producao_pedida": "2026-12-04T12:11:25.673Z"
 }
