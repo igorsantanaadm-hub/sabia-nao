@@ -103,15 +103,22 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // config.yml → legenda_palavra: true = karaokê (palavra por palavra); false = legenda em blocos, como antes
   const segs = quadrosAcumulados(calcularZoom(montarSegmentos(frases, c.lerConfig().legenda_palavra !== false)), video.FPS);
 
-  // 2. imagens: uma para o gancho e uma por cena (reaproveitadas se já existirem)
-  const prompts = [r.promptGancho(k)].concat((k.cenas || []).map(x => x.imagem_prompt));
+  // 2. imagens: uma para o gancho e uma por cena (reaproveitadas se já existirem).
+  // Cada imagem é conferida pelo Gemini e refeita se vier com bicho errado ou deformado (imagens.gerarConferida);
+  // se a IA não acertar, entra uma foto de banco em domínio público (Openverse), também conferida.
+  const prompts = [r.promptGancho(k)].concat((k.cenas || []).map(x => r.promptCena(k, x.imagem_prompt)));
   const imagens = [];
+  const avisosImagem = [];   // imagens que continuaram com defeito depois de todas as tentativas
+  const fotosBanco = [];     // fotos de banco que entraram no lugar da IA (guardadas na pauta, com o link)
   for (const [i, p] of prompts.entries()) {
     const destino = path.join(pasta, 'img' + i + '.jpg');
     const pronta = (opcoes.imagensProntas || {})[i];
     if (pronta && fs.existsSync(pronta)) { fs.copyFileSync(pronta, destino); imagens.push(destino); continue; }
     c.log('2/4 imagem ' + (i + 1) + '/' + prompts.length);
-    imagens.push(await im.gerarImagem(p, destino));
+    const feita = await im.gerarConferida(p, destino, { busca: k.assunto_visual });
+    imagens.push(feita.arquivo);
+    if (feita.foto) fotosBanco.push(Object.assign({ imagem: i ? 'cena ' + i : 'gancho' }, feita.foto));
+    if (feita.problemas.length) avisosImagem.push((i ? 'cena ' + i : 'gancho') + ': ' + feita.problemas.join(', '));
   }
   const imagemDoSegmento = s => s.tipo === 'gancho' ? imagens[0] : imagens[Math.min(s.cena + 1, imagens.length - 1)];
   const serie = k.serie && pauta.serie_numero ? k.serie + ' #' + pauta.serie_numero : '';
@@ -125,7 +132,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
     c.log('4/4 montagem');
     const trilha = opcoes.semTrilha ? null : video.acharTrilha();
     const mp4 = video.montarDeQuadros(q.padrao, narr.audios.map(a => a.destino), pasta, path.join(pasta, pauta.id + '.mp4'), trilha);
-    return { mp4, segs, frases, prompts, imagens, voz: narr.motor, trilha: trilha && trilha.info, montagem: 'animada',
+    return { mp4, segs, frases, prompts, imagens, avisosImagem, fotosBanco, voz: narr.motor, trilha: trilha && trilha.info, montagem: 'animada',
       checagem: video.conferir(mp4, c.lerConfig()) };
   }
 
@@ -143,7 +150,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
   c.log('4/4 montagem');
   const trilha = opcoes.semTrilha ? null : video.acharTrilha();
   const mp4 = video.montar(segs, narr.audios.map(a => a.destino), pasta, path.join(pasta, pauta.id + '.mp4'), trilha);
-  return { mp4, segs, frases, prompts, imagens, voz: narr.motor, trilha: trilha && trilha.info, checagem: video.conferir(mp4, c.lerConfig()) };
+  return { mp4, segs, frases, prompts, imagens, avisosImagem, fotosBanco, voz: narr.motor, trilha: trilha && trilha.info, checagem: video.conferir(mp4, c.lerConfig()) };
 }
 
 // ------------------------------------------------------------------ fila de produção
@@ -196,6 +203,8 @@ async function principal() {
       '⏱️ ' + res.checagem.duracao.toFixed(1) + ' s · ' + res.checagem.tamanho_mb + ' MB · feito em ' + minutos + ' min',
       '🎙️ Voz: ' + res.voz + (res.trilha ? ' · 🎵 ' + res.trilha.titulo : ' · sem trilha'),
       res.checagem.problemas.length ? '⚠️ ' + res.checagem.problemas.join(' · ') : '✅ Checagem técnica: tudo certo',
+      (res.avisosImagem || []).length ? '🖼️ Imagem ainda com defeito: ' + res.avisosImagem.join(' · ') + ' (troque respondendo "cena 2: ...")' : '',
+      (res.fotosBanco || []).length ? '📷 Foto de banco (domínio público) no lugar da IA: ' + res.fotosBanco.map(f => f.imagem).join(', ') : '',
       (pauta.alertas || []).length ? '⚠️ Da pauta: ' + pauta.alertas.join(' · ') : '',
       '', 'Para trocar uma imagem, responda esta mensagem: "cena 2: um micro-ondas antigo"'].filter(Boolean).join('\n');
     const msg = await c.telegramArquivo('sendVideo', { caption: legenda.slice(0, 1000), supports_streaming: true, width: v.LARGURA, height: v.ALTURA,
@@ -205,7 +214,7 @@ async function principal() {
     pauta.video = {
       produzido_em: new Date().toISOString(), duracao: res.checagem.duracao, tamanho_mb: res.checagem.tamanho_mb,
       file_id: msg.video && msg.video.file_id, telegram_msg: msg.message_id, prompts: res.prompts,
-      minutos_producao: Number(minutos), voz: res.voz, trilha: res.trilha || null, problemas: res.checagem.problemas, versao: (pauta.video ? pauta.video.versao : 0) + 1,
+      minutos_producao: Number(minutos), voz: res.voz, trilha: res.trilha || null, problemas: res.checagem.problemas, avisos_imagem: res.avisosImagem || [], fotos_banco: res.fotosBanco || [], versao: (pauta.video ? pauta.video.versao : 0) + 1,
     };
     (pauta.mensagens = pauta.mensagens || []).push(msg.message_id);
     (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'vídeo produzido' });

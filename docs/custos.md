@@ -3,7 +3,7 @@
 | Serviço | Plano | Limite grátis | Anotado em |
 |---|---|---|---|
 | Telegram (bot) | grátis | sem limite prático para 1 chat | 14/11/2026 |
-| Gemini (Google AI Studio) | grátis | cota por minuto e por dia do modelo; robô usa ~15–20 chamadas/dia | 14/11/2026 |
+| Gemini (Google AI Studio) | grátis | cota por minuto e por dia do modelo; robô usa ~15–20 chamadas/dia nas pautas + ~5–15 por vídeo na conferência das imagens, até ~45 no pior caso com 5 tentativas (04/12) | 14/11/2026 |
 | Tavily | Researcher (grátis) | 1.000 créditos/mês; robô usa ~5–10/dia (busca básica = 1) | 14/11/2026 |
 | GitHub Actions | grátis (repo privado) | 2.000 min/mês POR CONTA (soma com o Jararaca; acima disso os robôs param, sem cobrança). Pautas ~5 min/dia, cliques 9×~1 min/dia | 14/11/2026 |
 | Cloudflare Workers AI (FLUX.1-schnell) | grátis | cota diária de neurons; 1 imagem 1024×1024 por cena (medir) | 15/11/2026 |
@@ -12,4 +12,4 @@
 | Meta Graph API (Reels no Instagram e no Facebook) | grátis, app do Jararaca em modo de desenvolvimento | Instagram: até 50 publicações por 24 h por conta; robô usa ~1/dia | 20/11/2026 |
 | Cloudflare Workers + Durable Objects (recepção dos cliques e agenda) | grátis (mesma conta das imagens) | 100 mil chamadas/dia; robô usa algumas dezenas | 20/11/2026 |
 | Buffer (YouTube e TikTok, agendamento manual com o lote de sábado) | Free | 3 canais, 10 posts na fila por canal; sem cartão | 21/11/2026 |
-| Openverse (trilhas em domínio público) | grátis, sem chave | limite anônimo por dia/minuto; robô faz ~10 buscas por semana | 22/11/2026 |
+| Openverse (trilhas e, desde 04/12, fotos de reserva em domínio público) | grátis, sem chave | limite anônimo por dia/minuto; trilhas ~10 buscas por semana + fotos só quando a IA erra (1–2 buscas e até 4 downloads por imagem) | 22/11/2026 |

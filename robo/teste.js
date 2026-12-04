@@ -301,6 +301,51 @@ t('imagem do gancho: se a descrição esquecer o assunto, o código põe na fren
   assert.ok(r.promptGancho({ cenas: [{ imagem_prompt: 'an octopus' }] }).includes('octopus'));   // pauta antiga
 });
 
+t('imagem das cenas: bicho genérico ganha o nome do assunto (04/12: cavalo num vídeo de cabras)', () => {
+  const k = { assunto_visual: 'a goat with horizontal pupils' };
+  const vago = 'An outdoor landscape view representing a very wide field of vision around a grazing animal';
+  assert.ok(r.promptCena(k, vago).includes('The animal in this image is a goat with horizontal pupils'));
+  // já cita o assunto, ou não fala de bicho nenhum: fica como está
+  assert.strictEqual(r.promptCena(k, 'A goat grazing in a meadow'), 'A goat grazing in a meadow');
+  assert.strictEqual(r.promptCena(k, 'A wide green meadow at sunrise'), 'A wide green meadow at sunrise');
+  assert.strictEqual(r.promptCena({}, 'a creature in the dark'), 'a creature in the dark');   // pauta sem assunto_visual
+});
+
+t('conferência da imagem: só aprova quando a IA diz "aprovada" com todas as letras', () => {
+  const im = require('./imagens');
+  assert.deepStrictEqual(im.lerVeredito({ aprovada: true, problemas: [] }), { aprovada: true, problemas: [], busca: '' });
+  assert.deepStrictEqual(im.lerVeredito({ aprovada: false, problemas: ['cabra com duas cabeças'] }).problemas, ['cabra com duas cabeças']);
+  assert.strictEqual(im.lerVeredito({ aprovada: false, problemas: [] }).problemas.length, 1);   // reprovou sem dizer por quê
+  assert.strictEqual(im.lerVeredito(null).aprovada, false);
+  assert.strictEqual(im.lerVeredito({ aprovada: 'sim' }).aprovada, false);
+  assert.ok(im.ESTILO.includes('single head'), 'o estilo pede anatomia normal');
+  assert.strictEqual(im.lerVeredito({ aprovada: false, problemas: ['x'], busca_foto: ' goat! ' }).busca, 'goat');
+});
+
+t('fotos de banco: só domínio público, sem conteúdo adulto, formato comum e tamanho bom', () => {
+  const im = require('./imagens');
+  const boa = { url: 'https://x/a.jpg', license: 'cc0', filetype: 'jpg', width: 1200, height: 900 };
+  const lista = [boa,
+    Object.assign({}, boa, { license: 'by' }),             // pede crédito: fora
+    Object.assign({}, boa, { mature: true }),
+    Object.assign({}, boa, { filetype: 'gif', url: 'https://x/a.gif' }),
+    Object.assign({}, boa, { width: 400 }),
+    { url: 'https://x/b.png', license: 'PDM' }];            // sem tamanho informado e tipo pela extensão: serve
+  assert.deepStrictEqual(im.filtrarFotos(lista).map(f => f.url), ['https://x/a.jpg', 'https://x/b.png']);
+});
+
+t('revisor: descrições de imagem reescritas entram no roteiro (só cena que existe)', () => {
+  const k = { gancho_imagem_prompt: 'old', cenas: [{ imagem_prompt: 'a grazing animal' }, { imagem_prompt: 'two goats' }] };
+  const trocadas = r.aplicarImagensCorrigidas(k, [
+    { cena: 1, imagem_prompt: 'A single goat grazing in a meadow' },
+    { cena: 0, imagem_prompt: 'Close-up of a goat eye with a horizontal pupil' },
+    { cena: 9, imagem_prompt: 'cena que não existe aqui' }, { cena: 2, imagem_prompt: '' }]);
+  assert.deepStrictEqual(trocadas, ['cena 1', 'gancho']);
+  assert.strictEqual(k.cenas[0].imagem_prompt, 'A single goat grazing in a meadow');
+  assert.strictEqual(k.cenas[1].imagem_prompt, 'two goats');
+  assert.deepStrictEqual(r.aplicarImagensCorrigidas(k, undefined), []);
+});
+
 // ================================================================== Etapa 4: visual
 const v = require('./visual');
 t('visual: telas têm o texto, a imagem e o polvo certo; texto perigoso é neutralizado', () => {
@@ -754,4 +799,86 @@ t('montagem animada: cenas, trechos de legenda, palavras com tempo e polvo por c
   assert.ok(an.htmlFilme(f).includes('Arquivo Bicho #2'));
 });
 
-console.log('\n' + n + ' testes passaram.');
+// Testes que esperam (async): a conferência das imagens, com gerador e conferente de mentira (sem internet)
+async function testesAssincronos() {
+  const im = require('./imagens');
+  const ta = async (nome, f) => { await f(); n++; console.log('✅ ' + nome); };
+  const cfgImg = extra => Object.assign({}, cfg, { conferir_imagens: true, tentativas_imagem: 3, fotos_banco: false }, extra);
+  const falso = respostas => {
+    const pedidos = []; let i = 0;
+    return { pedidos, gerar: async (p, d) => { pedidos.push(p); return d; },
+      conferir: async () => { const r = respostas[i++]; if (r instanceof Error) throw r; return r; } };
+  };
+
+  await ta('imagem reprovada é gerada de novo, com reforço de anatomia, até passar', async () => {
+    im.CONFERENCIA.desligada = false;
+    const f = falso([{ aprovada: false, problemas: ['cabra com duas cabeças'] }, { aprovada: true, problemas: [] }]);
+    const res = await im.gerarConferida('a goat', 'x.jpg', { cfg: cfgImg(), gerar: f.gerar, conferir: f.conferir });
+    assert.strictEqual(res.tentativas, 2);
+    assert.deepStrictEqual(res.problemas, []);
+    assert.strictEqual(f.pedidos[0], 'a goat');
+    assert.strictEqual(f.pedidos[1], 'a goat' + im.REFORCO);
+  });
+  await ta('imagem que nunca passa: para nas tentativas do config e avisa o defeito', async () => {
+    im.CONFERENCIA.desligada = false;
+    const ruim = { aprovada: false, problemas: ['cavalo no lugar da cabra'] };
+    const f = falso([ruim, ruim, ruim, ruim]);
+    const res = await im.gerarConferida('a goat', 'x.jpg', { cfg: cfgImg(), gerar: f.gerar, conferir: f.conferir });
+    assert.strictEqual(f.pedidos.length, 3);
+    assert.deepStrictEqual(res.problemas, ['cavalo no lugar da cabra']);
+  });
+  await ta('conferência fora do ar (cota, internet): o vídeo segue e para de tentar conferir', async () => {
+    im.CONFERENCIA.desligada = false;
+    const f = falso([new Error('HTTP 429')]);
+    const res = await im.gerarConferida('a goat', 'x.jpg', { cfg: cfgImg(), gerar: f.gerar, conferir: f.conferir });
+    assert.deepStrictEqual(res.problemas, []);
+    assert.strictEqual(im.CONFERENCIA.desligada, true);
+    const f2 = falso([]);   // próxima imagem: nem chama a conferência
+    await im.gerarConferida('a sheep', 'y.jpg', { cfg: cfgImg(), gerar: f2.gerar, conferir: f2.conferir });
+    assert.strictEqual(f2.pedidos.length, 1);
+    im.CONFERENCIA.desligada = false;
+  });
+  await ta('conferir_imagens: false no config = gera uma vez e não confere', async () => {
+    const f = falso([]);
+    const res = await im.gerarConferida('a goat', 'x.jpg', { cfg: cfgImg({ conferir_imagens: false }), gerar: f.gerar, conferir: f.conferir });
+    assert.strictEqual(res.tentativas, 1);
+    assert.strictEqual(f.pedidos.length, 1);
+  });
+  await ta('IA não acertou: entra a foto de banco, buscada pelo termo da conferência e depois pelo assunto', async () => {
+    im.CONFERENCIA.desligada = false;
+    const ruim = { aprovada: false, problemas: ['cavalo no lugar da cabra'], busca: 'goat' };
+    const f = falso([ruim, ruim]);
+    const termos = [];
+    const banco = async termo => { termos.push(termo); return termo === 'a goat with horizontal pupils' ? { pagina: 'https://x/foto', licenca: 'cc0' } : null; };
+    const res = await im.gerarConferida('a goat', 'x.jpg', { cfg: cfgImg({ tentativas_imagem: 2, fotos_banco: true }),
+      busca: 'a goat with horizontal pupils', gerar: f.gerar, conferir: f.conferir, banco });
+    assert.deepStrictEqual(termos, ['goat', 'a goat with horizontal pupils']);
+    assert.deepStrictEqual(res.problemas, []);
+    assert.strictEqual(res.foto.licenca, 'cc0');
+  });
+  await ta('foto de banco: baixa, confere e só troca a imagem da IA se a foto passar', async () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sabia-foto-'));
+    try {
+      const destino = path.join(dir, 'img1.jpg');
+      fs.writeFileSync(destino, 'IMAGEM-DA-IA');
+      const achadas = [
+        { url: 'https://x/1.jpg', license: 'cc0', filetype: 'jpg', width: 1600, height: 1200, title: 'horse' },
+        { url: 'https://x/2.jpg', license: 'pdm', filetype: 'jpg', width: 1600, height: 1200, title: 'goat', creator: 'Fulano', foreign_landing_url: 'https://x/pag2' },
+      ];
+      const baixar = async (url, dest) => fs.writeFileSync(dest, 'FOTO ' + url);
+      const conferir = async arq => fs.readFileSync(arq, 'utf8').includes('2.jpg') ? { aprovada: true, problemas: [] } : { aprovada: false, problemas: ['cavalo'] };
+      const foto = await im.fotoDeBanco('goat', destino, 'a goat', cfg, { buscar: async () => achadas, baixar, conferir });
+      assert.strictEqual(foto.pagina, 'https://x/pag2');
+      assert.strictEqual(fs.readFileSync(destino, 'utf8'), 'FOTO https://x/2.jpg');
+      assert.ok(!fs.existsSync(destino + '.banco'), 'arquivo temporário apagado');
+      // nenhuma passa: a imagem da IA fica onde estava
+      fs.writeFileSync(destino, 'IMAGEM-DA-IA');
+      const nada = await im.fotoDeBanco('goat', destino, 'a goat', cfg, { buscar: async () => achadas.slice(0, 1), baixar, conferir });
+      assert.strictEqual(nada, null);
+      assert.strictEqual(fs.readFileSync(destino, 'utf8'), 'IMAGEM-DA-IA');
+    } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+  });
+}
+
+testesAssincronos().then(() => console.log('\n' + n + ' testes passaram.'))
+  .catch(e => { console.error('❌ ' + ((e && e.stack) || e)); process.exit(1); });

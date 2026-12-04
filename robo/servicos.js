@@ -9,10 +9,11 @@ const USO = { gemini: 0, tavily: 0 };
 // Pede uma resposta em JSON seguindo o "schema" (formato) informado.
 // Se o Google estiver sobrecarregado (503) ou no limite (429), tenta 3 vezes e depois passa para o modelo reserva do config.yml.
 // Obs.: a partir do Gemini 3.5 Flash-Lite o Google descontinuou o ajuste de "temperatura"; por isso ele não é mais enviado.
-async function gemini(cfg, sistema, pedido, schema, _temperatura, rotulo) {
+// anexos (opcional): imagens para a IA olhar junto com o pedido, ex.: [{ inlineData: { mimeType: 'image/jpeg', data: base64 } }]
+async function gemini(cfg, sistema, pedido, schema, _temperatura, rotulo, anexos) {
   const body = {
     systemInstruction: { parts: [{ text: sistema }] },
-    contents: [{ role: 'user', parts: [{ text: pedido }] }],
+    contents: [{ role: 'user', parts: [{ text: pedido }].concat(anexos || []) }],
     generationConfig: { responseMimeType: 'application/json', responseSchema: schema },
   };
   const modelos = [cfg.modelo, cfg.modelo_reserva].filter(Boolean);

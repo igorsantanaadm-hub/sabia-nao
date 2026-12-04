@@ -268,9 +268,37 @@ function promptGancho(roteiro) {
   return base;
 }
 
+// Imagem das cenas: o gerador (FLUX) não sabe qual é o bicho do vídeo. Se a descrição diz só "um animal",
+// "a creature" ou "a grazing animal", ele inventa um (em 04/12 saiu um cavalo num vídeo de cabras).
+// Então, quando a descrição fala de um bicho genérico e não cita o assunto, o código diz qual é.
+const BICHO_GENERICO = /\b(animal|animals|creature|creatures|beast|beasts|mammal|mammals|critter|critters)\b/;
+function promptCena(roteiro, prompt) {
+  const base = String(prompt || '').trim();
+  const assunto = String((roteiro && roteiro.assunto_visual) || '').trim();
+  // a palavra principal do assunto ("a goat with horizontal pupils" → "goat"; "the planet Venus" → "planet")
+  const chave = norm(assunto).split(' ').filter(w => w.length > 2 && !['the', 'and'].includes(w))[0];
+  if (!assunto || !chave || norm(base).includes(chave) || !BICHO_GENERICO.test(norm(base))) return base;
+  return base + '. The animal in this image is ' + assunto + ', no other kind of animal';
+}
+
+// O revisor devolve descrições de imagem reescritas: [{ cena: 0 (gancho) ou 1, 2…, imagem_prompt }].
+// O código só aceita cena que existe e texto de verdade. Devolve o que trocou (ex.: ["gancho", "cena 2"]).
+function aplicarImagensCorrigidas(roteiro, lista) {
+  const trocadas = [];
+  for (const item of Array.isArray(lista) ? lista : []) {
+    const n = Number(item && item.cena);
+    const texto = String((item && item.imagem_prompt) || '').trim();
+    if (!Number.isInteger(n) || texto.length < 8) continue;
+    if (n === 0) { roteiro.gancho_imagem_prompt = texto; trocadas.push('gancho'); continue; }
+    const cena = (roteiro.cenas || [])[n - 1];
+    if (cena) { cena.imagem_prompt = texto; trocadas.push('cena ' + n); }
+  }
+  return trocadas;
+}
+
 module.exports = {
   norm, palavras, host, naoConta, ehPrimaria, grupoSite, chaves, mesmoAssunto, escolherCandidatas,
-  STATUS, aplicarRegras, promptGancho, PALAVRAS_POR_SEG, estimarDuracao, numeros, travas, montarDescricao, fontesUsadas,
+  STATUS, aplicarRegras, promptGancho, promptCena, aplicarImagensCorrigidas, PALAVRAS_POR_SEG, estimarDuracao, numeros, travas, montarDescricao, fontesUsadas,
   legendaRede, hashtagsFinais, AVISO_IA,
   NOME_MODELO, MODELOS, GANCHO_MAX_PALAVRAS, modelosRecentes, serieDaCategoria, numeroDaSerie, tituloFinal,
 };

@@ -58,6 +58,10 @@ Estrutura:
   "a microwave oven with glowing waves inside"); quando fizer sentido, inclua o assunto_visual na cena;
   sem pessoas reais ou famosas, sem personagens conhecidos, sem marcas. Não escreva estilo, formato nem "no text":
   o sistema acrescenta isso sozinho.
+  O gerador de imagens não lê a fala: diga SEMPRE o nome exato do bicho ou objeto ("a goat", nunca "an animal",
+  "a grazing animal" ou "a creature"). Só mostre bichos e objetos que a fala daquela cena cita.
+  Um sujeito principal por imagem: o gerador funde bichos parecidos que ficam juntos (sai cabra de duas cabeças).
+  Se a fala cita dois bichos, mostre só um deles, ou os dois bem separados, lado a lado, de corpo inteiro, sem se encostar.
 - fechamento_fala: frase final curta. Varie, escolhendo UM destes jeitos:
   (a) loop: uma frase que emenda com o gancho, para o vídeo recomeçar sem parecer que acabou;
   (b) pergunta: uma pergunta pessoal que dá vontade de responder nos comentários;
@@ -81,8 +85,31 @@ const REVISAO = `Você é o revisor final do canal "Sabia Não?". Compare o ROTE
    "bolso da calça" e a afirmação só diz "bolso"; um número, data, lugar, cor ou nome que não aparece). Frases genéricas de
    estilo ("e você, sabia?", "incrível, né?") não contam. Se não houver nenhum, lista vazia.
 2. imagem_diferente: liste cada cena (pelo número) cuja descrição de imagem contradiz ou mostra outra coisa diferente
-   da fala/tela daquela cena. Se não houver, lista vazia.
+   da fala/tela daquela cena. Se não houver, lista vazia. Se você já corrigiu a imagem no item 3, não repita aqui.
+3. imagens_corrigidas: confira cada descrição de imagem (gancho = cena 0) como quem conhece geradores de imagem.
+   Reescreva (em inglês, mesma ideia, sem estilo nem "no text") só as que tiverem algum destes defeitos:
+   - bicho ou objeto sem nome exato ("an animal", "a grazing animal", "a creature", "a bird" quando a fala diz qual é);
+   - bicho, objeto ou pessoa que a fala daquela cena não cita (o gerador inventa: em vídeo de cabras saiu um cavalo);
+   - dois ou mais bichos parecidos juntos ou encostados (o gerador funde: saiu cabra de duas cabeças) → deixe um só,
+     ou os dois bem separados, lado a lado, de corpo inteiro;
+   - conceito abstrato que não dá para desenhar ("a wide field of vision") → troque por algo concreto que mostre a ideia;
+   - detalhe que o gerador costuma errar e que a cena não precisa (mãos, texto, números, muitos bichos).
+   Se todas estiverem boas, lista vazia.
 Seja rigoroso, mas não invente problema.`;
+
+// Conferência de cada imagem gerada (Gemini olhando a foto), antes de entrar no vídeo.
+const CONFERE_IMAGEM = `Você confere imagens geradas por IA para um vídeo de curiosidades. Vem a DESCRIÇÃO pedida e a IMAGEM.
+Reprove (aprovada = false) se acontecer qualquer um destes:
+- o bicho ou objeto principal da descrição não aparece, ou aparece outro no lugar (ex.: pediu cabra e veio cavalo);
+- aparece um bicho de outra espécie que a descrição não cita (bichos pequenos e distantes no fundo não contam);
+- anatomia errada: bicho com duas cabeças, corpos grudados ou fundidos, patas, olhos ou chifres a mais ou a menos,
+  cara deformada, pescoço emendado em outro bicho;
+- letras, palavras, números ou logotipos visíveis.
+Estilo de desenho, cores, enquadramento e pequenos detalhes que não mudam o sentido NÃO são motivo para reprovar.
+Em "problemas", escreva cada problema em português, curto (ex.: "cabra com duas cabeças"). Aprovada = lista vazia.
+A imagem pode ser desenho ou FOTO de verdade: as duas servem, desde que mostrem o que a descrição pede.
+Em "busca_foto", escreva de 1 a 3 palavras EM INGLÊS para achar uma foto real do sujeito principal da descrição num banco
+de fotos (ex.: "goat", "sheep flock", "microwave oven"). Só o sujeito, sem estilo nem adjetivos de desenho.`;
 
 // Pauta sob encomenda (/pauta ou "Run workflow"): o dono manda o assunto, a IA só arruma em UMA ideia checável.
 const ENCOMENDA = `Você é o pauteiro do canal "Sabia Não?", de Shorts de curiosidades em português do Brasil.
@@ -94,4 +121,4 @@ O dono do canal mandou uma PAUTA. Transforme essa pauta em UMA ideia, sem trocar
 - "busca": a melhor consulta para achar fontes confiáveis desse fato (pode ser em inglês, se as melhores fontes forem em inglês).
 - Notas de 0 a 10 como na rodada normal: surpresa, visual (dá para ilustrar sem pessoas reais) e checavel.`;
 
-module.exports = { IDEIAS, CHECAGEM, ROTEIRO, REVISAO, ENCOMENDA };
+module.exports = { IDEIAS, CHECAGEM, ROTEIRO, REVISAO, ENCOMENDA, CONFERE_IMAGEM };

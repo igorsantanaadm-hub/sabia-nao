@@ -117,11 +117,16 @@ async function escrever(cfg, ideia, checagem, extra, evitar = []) {
 // ------------------------------------------------------------------ 5. revisão do roteiro
 // Uma IA confere se o roteiro inventou detalhe que as fontes não dizem e se as imagens batem com a fala.
 // O resultado vira alerta ⚠️ na mensagem (quem decide é você).
+// O revisor também reescreve as descrições de imagem que o gerador costuma errar (bicho sem nome, bichos parecidos
+// colados, conceito abstrato): essas ele conserta direto no roteiro, sem alerta.
 async function revisar(cfg, roteiro, checagem) {
   const schema = { type: 'OBJECT', properties: {
     detalhes_sem_fonte: { type: 'ARRAY', items: { type: 'STRING' } },
     imagem_diferente: { type: 'ARRAY', items: { type: 'STRING' } },
-  }, required: ['detalhes_sem_fonte', 'imagem_diferente'] };
+    imagens_corrigidas: { type: 'ARRAY', items: { type: 'OBJECT', properties: {
+      cena: { type: 'INTEGER' }, imagem_prompt: { type: 'STRING' },
+    }, required: ['cena', 'imagem_prompt'] } },
+  }, required: ['detalhes_sem_fonte', 'imagem_diferente', 'imagens_corrigidas'] };
   const confirmadas = checagem.afirmacoes.filter(a => a.status === 'CONFIRMADO').map(a => '- ' + a.texto).join('\n');
   const k = roteiro;
   const texto = ['GANCHO: fala "' + k.gancho_fala + '" | tela "' + k.gancho_tela + '" | imagem: ' + k.gancho_imagem_prompt]
@@ -129,6 +134,8 @@ async function revisar(cfg, roteiro, checagem) {
     .concat(['FIM: "' + k.fechamento_fala + '"', 'TÍTULO: ' + k.titulo]).join('\n');
   try {
     const r2 = await s.gemini(cfg, P.REVISAO, 'AFIRMAÇÕES CONFIRMADAS:\n' + confirmadas + '\n\nROTEIRO:\n' + texto, schema, 0, 'Revisão');
+    const trocadas = r.aplicarImagensCorrigidas(roteiro, r2.imagens_corrigidas);
+    if (trocadas.length) c.log('revisor reescreveu a imagem de: ' + trocadas.join(', '));
     return (r2.detalhes_sem_fonte || []).map(d => 'detalhe sem fonte: ' + d)
       .concat((r2.imagem_diferente || []).map(d => 'imagem não bate com a fala: ' + d));
   } catch (e) {

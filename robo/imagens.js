@@ -1,12 +1,17 @@
 // 🖼️ Imagens geradas por IA: FLUX.1-schnell no Cloudflare Workers AI (cota grátis diária).
 // Sai uma imagem quadrada (1024×1024) em JPG. O estilo fixo é acrescentado pelo código, para todas as cenas combinarem.
+// Depois de pronta, a imagem é conferida pelo Gemini (gerarConferida, mais abaixo).
 const fs = require('fs');
 const path = require('path');
 const c = require('./comum');
 
 const MODELO = '@cf/black-forest-labs/flux-1-schnell';
+// O FLUX.1-schnell não aceita "prompt negativo" (lista do que NÃO pode aparecer): por isso a anatomia vai aqui, dita em positivo.
 const ESTILO = ', vibrant colorful digital illustration, soft lighting, clean simple composition, high detail, ' +
+  'anatomically correct animals with natural proportions, each animal with a single head, ' +
   'no text, no letters, no words, no logos, no watermark, no real people';
+// Na segunda tentativa em diante, reforça o que mais dá errado (bichos fundidos ou deformados)
+const REFORCO = '. Every animal is complete, clearly separate from the others, with correct natural anatomy';
 
 const USO = { imagens: 0 };
 
@@ -38,4 +43,117 @@ async function gerarImagem(prompt, destino, { seed, passos } = {}) {
   throw new Error('Cloudflare: ' + ultimo);
 }
 
-module.exports = { gerarImagem, USO, ESTILO };
+// ------------------------------------------------------------------ conferência da imagem
+// O Gemini (o mesmo da pauta, cota grátis) olha a imagem pronta e diz se ela bate com a descrição:
+// bicho certo, nenhum bicho a mais, anatomia normal, sem letras. Reprovou: gera de novo (até tentativas_imagem do config.yml).
+// Se a conferência não responder (cota, internet), o vídeo segue sem ela: melhor imagem sem conferir do que vídeo parado.
+const CONFERENCIA = { desligada: false };
+const SCHEMA_CONFERE = { type: 'OBJECT', properties: {
+  aprovada: { type: 'BOOLEAN' },
+  problemas: { type: 'ARRAY', items: { type: 'STRING' } },
+  busca_foto: { type: 'STRING' },
+}, required: ['aprovada', 'problemas', 'busca_foto'] };
+
+// Arruma a resposta da IA: só aprova se ela disse "aprovada" com todas as letras.
+// busca = 1 a 3 palavras em inglês para achar uma foto de verdade disso, se a IA não conseguir desenhar.
+function lerVeredito(resp) {
+  const problemas = (Array.isArray(resp && resp.problemas) ? resp.problemas : []).map(x => String(x).trim()).filter(Boolean);
+  const aprovada = !!resp && resp.aprovada === true;
+  const busca = String((resp && resp.busca_foto) || '').replace(/[^\p{L}\p{N} -]/gu, ' ').replace(/\s+/g, ' ').trim().slice(0, 60);
+  return { aprovada, problemas: aprovada ? [] : (problemas.length ? problemas : ['imagem reprovada pela conferência']), busca };
+}
+
+async function conferirImagem(arquivo, prompt, cfg, mime = 'image/jpeg') {
+  const s = require('./servicos');
+  const P = require('./prompts');
+  const foto = { inlineData: { mimeType: mime, data: fs.readFileSync(arquivo).toString('base64') } };
+  const resp = await s.gemini(cfg, P.CONFERE_IMAGEM, 'DESCRIÇÃO PEDIDA:\n' + prompt, SCHEMA_CONFERE, 0, 'Conferência da imagem', [foto]);
+  return lerVeredito(resp);
+}
+
+// ------------------------------------------------------------------ fotos de banco (reserva)
+// Quando a IA não acerta a imagem depois de todas as tentativas, o robô procura uma FOTO de verdade no Openverse
+// (o mesmo acervo aberto das trilhas: API oficial, grátis e sem chave). Só fotos em DOMÍNIO PÚBLICO (CC0 ou
+// "public domain mark"): uso comercial liberado e sem crédito obrigatório. A foto também passa pela conferência do Gemini.
+const LICENCAS_FOTO = ['cc0', 'pdm'];
+const TIPOS_FOTO = { jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png', webp: 'image/webp' };
+const tipoFoto = f => String(f.filetype || (String(f.url || '').match(/\.(jpe?g|png|webp)(?:\?|$)/i) || [])[1] || '').toLowerCase();
+
+// Quais resultados servem (puro, testável): domínio público, sem conteúdo adulto, formato de imagem comum, tamanho bom.
+function filtrarFotos(resultados) {
+  return (resultados || []).filter(f => f && f.url && LICENCAS_FOTO.includes(String(f.license || '').toLowerCase()) && !f.mature &&
+    TIPOS_FOTO[tipoFoto(f)] && !(Number(f.width) && Number(f.width) < 700) && !(Number(f.height) && Number(f.height) < 700));
+}
+
+async function buscarFotos(termo) {
+  const params = { q: termo, license: LICENCAS_FOTO.join(','), mature: 'false', page_size: '20' };
+  const r = await c.buscar('https://api.openverse.org/v1/images/?' + new URLSearchParams(params),
+    { headers: { 'user-agent': 'robo-sabia-nao (imagens de video)' } }, 60000);
+  if (!r.ok) throw new Error('Openverse: HTTP ' + r.status + ' ' + (await r.text()).slice(0, 150));
+  return (await r.json()).results || [];
+}
+
+async function baixarFoto(url, destino) {
+  const r = await c.buscar(url, { headers: { 'user-agent': 'robo-sabia-nao (imagens de video)' } }, 60000);
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  const dados = Buffer.from(await r.arrayBuffer());
+  if (dados.length < 20000 || dados.length > 15e6) throw new Error('tamanho estranho (' + dados.length + ' bytes)');
+  fs.writeFileSync(destino, dados);
+}
+
+// Procura, baixa e confere até 4 fotos. A primeira aprovada substitui a imagem da IA. Devolve os dados da foto, ou null.
+// buscar, baixar e conferir podem ser trocados nos testes.
+async function fotoDeBanco(termo, destino, prompt, cfg, { buscar = buscarFotos, baixar = baixarFoto, conferir = conferirImagem } = {}) {
+  if (!String(termo || '').trim()) return null;
+  const fotos = filtrarFotos(await buscar(termo)).slice(0, 4);
+  c.log('fotos de banco para "' + termo + '": ' + fotos.length + ' candidatas');
+  const tmp = destino + '.banco';
+  for (const f of fotos) {
+    try { await baixar(f.url, tmp); } catch (e) { c.log('foto não baixou (' + e.message + ')'); continue; }
+    const v = await conferir(tmp, prompt, cfg, TIPOS_FOTO[tipoFoto(f)]);
+    if (v.aprovada) {
+      fs.copyFileSync(tmp, destino); fs.rmSync(tmp, { force: true });
+      return { titulo: f.title || '', autor: f.creator || '', licenca: f.license, pagina: f.foreign_landing_url || f.url, acervo: f.source || '' };
+    }
+    c.log('foto reprovada: ' + v.problemas.join('; '));
+  }
+  fs.rmSync(tmp, { force: true });
+  return null;
+}
+
+// Gera a imagem e confere. Devolve { arquivo, tentativas, problemas, foto } (problemas vazio = imagem aprovada ou sem conferir;
+// foto = dados da foto de banco, quando ela entrou no lugar da IA). busca = termo de reserva para a foto (ex.: o assunto_visual).
+// gerar, conferir e banco podem ser trocados nos testes (rodam sem internet).
+async function gerarConferida(prompt, destino, { cfg, busca, gerar = gerarImagem, conferir = conferirImagem, banco = fotoDeBanco } = {}) {
+  cfg = cfg || c.lerConfig();
+  const usar = cfg.conferir_imagens !== false && !CONFERENCIA.desligada;
+  const max = usar ? Math.max(1, Math.min(8, Number(cfg.tentativas_imagem) || 3)) : 1;
+  let problemas = [];
+  let buscaFoto = '';
+  for (let t = 1; t <= max; t++) {
+    await gerar(t === 1 ? prompt : prompt + REFORCO, destino);
+    if (!usar || CONFERENCIA.desligada) return { arquivo: destino, tentativas: t, problemas: [] };
+    let v;
+    try { v = await conferir(destino, prompt, cfg); } catch (e) {
+      CONFERENCIA.desligada = true;   // não insiste nas próximas imagens deste vídeo
+      c.log('conferência das imagens indisponível (' + e.message + '): o vídeo segue sem ela');
+      return { arquivo: destino, tentativas: t, problemas: [] };
+    }
+    if (v.aprovada) return { arquivo: destino, tentativas: t, problemas: [] };
+    problemas = v.problemas;
+    buscaFoto = buscaFoto || v.busca;
+    c.log('imagem reprovada na tentativa ' + t + '/' + max + ': ' + problemas.join('; '));
+  }
+  // a IA não acertou: tenta uma foto de banco (config.yml → fotos_banco: false desliga)
+  if (cfg.fotos_banco !== false) {
+    for (const termo of [...new Set([buscaFoto, busca].filter(Boolean))]) {
+      try {
+        const foto = await banco(termo, destino, prompt, cfg, { conferir });
+        if (foto) { c.log('foto de banco no lugar da imagem da IA: ' + foto.pagina); return { arquivo: destino, tentativas: max, problemas: [], foto }; }
+      } catch (e) { c.log('fotos de banco indisponíveis (' + e.message + ')'); break; }
+    }
+  }
+  return { arquivo: destino, tentativas: max, problemas };   // fica a última da IA, com o aviso no Telegram
+}
+
+module.exports = { gerarImagem, gerarConferida, conferirImagem, lerVeredito, filtrarFotos, fotoDeBanco, USO, ESTILO, REFORCO, CONFERENCIA };
