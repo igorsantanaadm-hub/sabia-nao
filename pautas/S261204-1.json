@@ -1,0 +1,167 @@
+{
+  "id": "S261204-1",
+  "criada_em": "2026-12-04T10:13:24.279Z",
+  "status": "aguardando",
+  "tema": "A orelha interna e o equilíbrio",
+  "categoria": "corpo humano",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "A orelha interna e o equilíbrio",
+    "categoria": "corpo humano",
+    "fato": "Dentro da nossa orelha interna existem pequenos cristais de carbonato de cálcio chamados otólitos que flutuam em líquido e estimulam pelos sensoriais para informar ao cérebro exatamente onde é 'para cima'.",
+    "por_que_surpreende": "Mostra que temos literalmente pedras minúsculas flutuando dentro da nossa cabeça para nos manter em pé.",
+    "busca": "otoliths calcium carbonate ear crystals balance human body",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Dentro da nossa orelha interna existem pequenos cristais de carbonato de cálcio chamados otólitos que estimulam pelos sensoriais para informar ao cérebro sobre a gravidade, posição e movimento.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "Os otólitos estão localizados em estruturas chamadas utrículo e sáculo, que ajudam a detectar movimentos lineares e aceleração.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "O movimento dos cristais ocorre devido à gravidade ou aceleração, fazendo com que células ciliadas (pelos sensoriais) sob a camada gelatinosa se inclinem e enviem sinais ao cérebro.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Dentro da orelha interna existem pequenos cristais de carbonato de cálcio chamados otólitos que repousam em uma camada gelatinosa e estimulam células sensoriais ciliadas, informando ao cérebro sobre a gravidade, a posição da cabeça e o movimento linear.",
+    "ressalvas": "O fato original diz que eles flutuam em líquido, mas as fontes explicam que eles ficam embutidos ou repousam sobre uma camada gelatinosa (embora respondam a forças e movimentos no líquido/sistema vestibular).",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente respaldado pelas fontes científicas fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Otoliths: The Tiny Ear Crystals That Keep You Balanced -",
+      "url": "https://techstrech.com/otoliths-tiny-ear-crystals",
+      "dominio": "techstrech.com",
+      "trecho": "They are tiny crystals made mostly of calcium carbonate. Imagine very small grains of sand so small you can’t see them without special equipment. They rest inside a jelly-like layer in your inner ear, and even though they don’t look like much, they act as little sensors that help you feel movement. Your body has two main patches of these crystals. They sit on top of very thin hair-like cells that react whenever the crystals shift. It’s a delicate little system, but it’s incredibly smart. [...] sudden dizziness spinning sensation feeling unsteady nausea dizziness triggered by simple movements This sounds scary, but it’s actually one of the most common balance problems—and usually one of the easiest to fix. A trained doctor or physical therapist can guide the crystals back to their proper spot with simple head movements. A Few Interesting Otolith Facts [...] This process happens constantly",
+      "completo": "Skip to content January 2, 2026 Home Health Otoliths: The Tiny Ear Crystals That Keep You Balanced Health Otoliths: The Tiny Ear Crystals That Keep You Balanced Marc Berman December 7, 2025 If you’ve ever wondered how your body knows which way is up or how you can walk without falling over there’s a tiny part of your inner ear you’ve probably never heard of: otoliths . These little crystals are so small you’d never notice them, yet they quietly help you stay balanced all day long. Most people focus on the eardrum or the cochlea when they think about the ear, but otoliths are just as important. In fact, you rely on them every time you take a step, turn your head, or stand up from a chair. In this guide, I’ll walk you through what that are, how they work, and why they matter using simple, beginner-friendly language. What Are Otoliths? They are tiny crystals made mostly of calcium carbonate . Imagine very small grains of sand so small you can’t see them without special equipment. They rest inside a jelly-like layer in your inner ear, and even though they don’t look like much, they act as little sensors that help you feel movement. Your body has two main patches of these crystals. They sit on top of very thin hair-like cells that react whenever the crystals shift. It’s a delicate little system, but it’s incredibly smart. Where Do You Find Otoliths in the Body? Otoliths sit in two small chambers inside the inner ear: 1. The Utricle This one helps with side to side and forward/backward movements. Think about the feeling you get when a car starts moving or stops suddenly that’s the utricle at work. 2. The Saccule This one helps you detect up and down movements. If you’ve ever had that funny “ drop ” feeling in your stomach on an elevator, the saccule is responsible. Together these structures help your brain understand what your body is doing at any moment. How Do Otoliths Work? (The Super Simple Version) Let’s break this down as simply as possible: 1. You move your head. 2. The otolith crystals slide a little because of gravity or acceleration. 3. Tiny hair-like cells underneath them bend . 4. These hairs send a message to your brain . 5. Your brain figures out the direction and speed of your movement. This process happens constantly, almost like a built-in motion detector. You never feel the crystals moving, but your brain depends on them. Why Are Otoliths Important? Even if you never notice them, your otolith help with many important things: 1. They Keep You Balanced Every time you stand, walk, turn, or tilt your head, otoliths send information that helps your brain keep you steady. 2. They Help You Sense Gravity They tell your brain which direction is “down,” even when your eyes are closed. 3. They Keep Your Vision Steady When you move your head, your otoliths help your eyes adjust so the world doesn’t look blurry or shaky. 4. They Guide Everyday Movements Things like bending over, tying your shoes, or looking up at the sky all rely on signals from your otoliths. Otoliths in Animals and Science People aren’t the only ones with that Fish, for example, have much larger otoliths, and scientists study them all the time. Otoliths in Fish Fish otoliths grow in layers, like rings on a tree. Because of that, scientists can look at these layers and learn: how old the fish was where it lived what the water was like what it ate This helps researchers understand oceans and fish populations better. Otoliths in Space Research NASA also studies otoliths because they behave differently in zero gravity . Without gravity pulling on the crystals, astronauts can feel disoriented, which helps scientists learn more about balance disorders. Common Problems Caused by Otoliths Sometimes a few otolith crystals move into the wrong part of the ear. When that happens, you may experience BPPV (Benign Paroxysmal Positional Vertigo) . Symptoms of BPPV sudden dizziness spinning sensation feeling unsteady nausea dizziness triggered by simple movements This sounds "
+    },
+    {
+      "n": 2,
+      "titulo": "Anatomy of the Otoliths",
+      "url": "https://dizziness-and-balance.com/anatomy/ear/otoliths.html",
+      "dominio": "dizziness-and-balance.com",
+      "trecho": "Conclusion In summary, otoliths, whether called otoconia, ear rocks, or stones, are essential calcium carbonate structures in the utricle and saccule of the vestibule, crucial for sensing balance and motion. Their delicate composition and function may be influenced by systemic factors such as Vit-D levels, highlighting their complex biological importance in maintaining our sense of equilibrium. [...] Chemically, otoliths are composed primarily of calcium carbonate crystals. These crystals are typically calcitic in structure, and they are embedded within a gelatinous layer. This layer, along with the otoliths, rests atop specialized sensory hair cells. The crystalline nature of these \"ear rocks\" gives them significant mass, making them responsive to gravitational pull and inertial forces. Location within the Inner Ear [...] Emerging research suggests a potential link between the health an",
+      "completo": "The intricate system of human balance relies on remarkable microscopic structures within the inner ear, known as otoliths. Often referred to colloquially as otoconia , ear rocks , or stones , these tiny formations play a crucial role in our perception of gravity and linear motion. Composition and Structure Chemically, otoliths are composed primarily of calcium carbonate crystals. These crystals are typically calcitic in structure, and they are embedded within a gelatinous layer. This layer, along with the otoliths, rests atop specialized sensory hair cells. The crystalline nature of these \"ear rocks\" gives them significant mass, making them responsive to gravitational pull and inertial forces. Location within the Inner Ear Otoliths are found in two key structures within the inner ear's vestibule : the utricle and the saccule . These two sacs, known collectively as the otolith organs, are positioned perpendicular to each other, allowing them to detect movements in different planes. - The utricle primarily senses horizontal linear accelerations, such as moving forward or backward, and detects static head tilts. - The saccule is more sensitive to vertical linear accelerations, like moving up and down in an elevator, and also responds to gravity. When the head moves, the inertia of the heavier otoliths causes them to shift relative to the underlying gelatinous layer. This movement bends the cilia (tiny hair-like projections) of the sensory hair cells. The bending of these cilia transduces mechanical energy into electrical signals, which are then transmitted via the vestibular nerve to the brain, providing essential information about head position and motion. The Role of Vit-D in Otolith Health Emerging research suggests a potential link between the health and proper formation of otoliths and various physiological factors, including the availability of Vit-D (Vitamin D). Vitamin D plays a vital role in calcium metabolism, which is directly relevant to the formation and maintenance of the calcium carbonate crystals that constitute otoliths. Deficiencies in Vit-D could theoretically impact otolith integrity, potentially contributing to conditions where these \"ear rocks\" become dislodged or improperly formed, affecting balance and potentially leading to vestibular disorders. Maintaining adequate Vit-D levels may therefore be important for the structural integrity and optimal function of these critical balance sensors. Conclusion In summary, otoliths, whether called otoconia, ear rocks, or stones, are essential calcium carbonate structures in the utricle and saccule of the vestibule, crucial for sensing balance and motion. Their delicate composition and function may be influenced by systemic factors such as Vit-D levels, highlighting their complex biological importance in maintaining our sense of equilibrium."
+    },
+    {
+      "n": 3,
+      "titulo": "Otolith | anatomy | Britannica",
+      "url": "https://www.britannica.com/science/otolith",
+      "dominio": "britannica.com",
+      "trecho": "sense of balance; inner earIn vertebrates the utricular maculae in the inner ear contain an otolithic membrane and otoconia (particles of calcium carbonate) that bend hair cells in the direction of gravity. This response to gravitational pull helps animals maintain their sense of balance. [...] Otoliths, also known as \"ear stones,\" are calcareous concretions found within the inner ear of vertebrates. These structures are part of the vestibular system, which is crucial for maintaining balance and postural equilibrium. Specifically, otoliths are located in the utricle and saccule, which are gravity receptors within the vestibule of the inner ear.123 [...] - human ear/ Vestibule …rhombohedral crystals, referred to as otoconia or statoconia, which consist of calcium carbonate in the form of calcite. These crystalline particles, which range in length from 1 to 20 μm (1 μm = 0.000039 inch), ar",
+      "completo": "otolith Quick Summary Diagram showing how the maculae in the inner ear respond to gravity for balance. One panel illustrates upright hair cells when the head is upright, and another shows tilted hair cells when the head bends forward, helping maintain static equilibrium. sense of balance; inner earIn vertebrates the utricular maculae in the inner ear contain an otolithic membrane and otoconia (particles of calcium carbonate) that bend hair cells in the direction of gravity. This response to gravitational pull helps animals maintain their sense of balance. Otoliths, also known as \"ear stones,\" are calcareous concretions found within the inner ear of vertebrates. These structures are part of the vestibular system, which is crucial for maintaining balance and postural equilibrium. Specifically, otoliths are located in the utricle and saccule, which are gravity receptors within the vestibule of the inner ear.123 These gravity receptors are stimulated by shearing forces between the otolithic membrane and the cilia of hair cells beneath it. The otolithic membrane is covered with tiny crystals of calcite (otoconia) that add weight, increasing the shearing forces when the head tilts. This mechanism allows the body to sense changes in the position of the head relative to gravity and linear acceleration, playing a vital role in maintaining an upright posture.23 using AI. AI can make mistakes, so verify using Britannica articles. Ask Britannica AI about this topic Britannica doesn't have a full article on this topic, so we've curated a list of our relevant coverage. - inner ear/ Equilibrium …particles of calcium carbonate, called otoliths. Motions of the head cause the otoliths to pull on the hair cells, stimulating another auditory nerve branch, the vestibular nerve, which signals the position of the head with respect to the rest of the body. Read More …particles of calcium carbonate, called otoliths. Motions of the head cause the otoliths to pull on the hair cells, stimulating another auditory nerve branch, the vestibular nerve, which signals the position of the head with respect to the rest of the body. Read Moredistribution of frequencies along the basilar membrane of the cochlea - human sensory reception/ Vestibular sense (equilibrium) …particles of calcium carbonate, called otoliths, that weigh against the hairs. Unusual stimulation of the vestibular receptors and semicircular canals can cause sensory distortions in visual and motor activity. The resulting discord between visual and motor responses and the external space (as aboard a ship in rough waters) often leads… Read More …particles of calcium carbonate, called otoliths, that weigh against the hairs. Unusual stimulation of the vestibular receptors and semicircular canals can cause sensory distortions in visual and motor activity. The resulting discord between visual and motor responses and the external space (as aboard a ship in rough waters) often leads… Read Moresensory reception - human ear/ Detection of linear acceleration: static equilibrium The otolithic membrane is covered with a mass of minute crystals of calcite (otoconia), which add to the membrane’s weight and increase the shearing forces set up in response to a slight displacement when the head is tilted. The hair bundles of the macular hair cells… Read More The otolithic membrane is covered with a mass of minute crystals of calcite (otoconia), which add to the membrane’s weight and increase the shearing forces set up in response to a slight displacement when the head is tilted. The hair bundles of the macular hair cells… Read Morehuman ear <!--THE END-- - human ear/ Vestibule …rhombohedral crystals, referred to as otoconia or statoconia, which consist of calcium carbonate in the form of calcite. These crystalline particles, which range in length from 1 to 20 μm (1 μm = 0.000039 inch), are much denser than the membrane—their specific gravity is almost three times that of the… Read More …rhombohedral crystals, refe"
+    },
+    {
+      "n": 4,
+      "titulo": "Carbonates in and on the ear — Science Learning Hub",
+      "url": "https://www.sciencelearn.org.nz/resources/476-carbonates-in-and-on-the-ear",
+      "dominio": "sciencelearn.org.nz",
+      "trecho": "Calcium carbonate crystals present in the inner ear play a key role in our sense of balance and movement. Although found in very small amounts, they literally keep us on the straight and narrow. Pearl, a calcium carbonate gemstone produced by a marine mollusc, is often used to adorn the body. Its colour and lustre have for centuries been used to enhance and complement the body beautiful. Calcium carbonate otoliths coloured scanning electron micrograph Calcium carbonate otoliths [...] Not all parts of the inner ear in humans are about hearing. Situated in the vestibular organ of the inner ear are two large sacs called the utricle and saccule. On the inside walls of these sacs is a bed of specialised sensory cells called hair cells. A gel-like substance sits on top of these cells, and embedded within the gel are crystals of calcium carbonate. The crystals are called otoliths, which literal",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Otoliths Definition - Intro to Psychology Key Term | Fiveable",
+      "url": "https://fiveable.me/key-terms/intro-psychology/otoliths",
+      "dominio": "fiveable.me",
+      "trecho": "🥸intro to psychology review Written by the Fiveable Content Team • Last updated September 2025 Written by the Fiveable Content Team • Last updated September 2025 Definition Otoliths are small, calcium-carbonate crystals found in the inner ear of vertebrates, including humans. They play a crucial role in the body's sense of balance and motion detection, contributing to the perception of gravity and linear acceleration. 5 Must Know Facts For Your Next Test [...] + Otoliths are small, calcium-carbonate crystals found in the inner ear that play a crucial role in the vestibular system's ability to detect linear acceleration and the direction of gravity. The movement of otoliths within the saccule and utricle, the two otolith organs, stimulates hair cells that transmit information about head position and motion to the brain. This input from the otolith system, combined with other sensory cues",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Ear crystals: What they are and how they can cause dizziness - Sanford Health News",
+      "url": "https://news.sanfordhealth.org/ear-nose-throat/ear-crystals-dizziness",
+      "dominio": "news.sanfordhealth.org",
+      "trecho": "While they’re tiny, these calcium carbonate substances are actually the cause of most dizziness that audiologist Jessica Hagg, Au.D., C.C.C.-A., sees at the Sanford Health Ear, Nose and Throat Clinic. In our ears is a branch that houses hearing and an off-branch that houses balance. Within that balance branch, we have tiny crystals in a gelatin area. These ear crystals are supposed to stay home on this gelatin area. But when they get dislodged, the person may feel dizzy.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "Cristais de verdade moram na sua orelha!",
+    "gancho_tela": "Cristais na orelha",
+    "assunto_visual": "the human inner ear",
+    "gancho_imagem_prompt": "A detailed medical illustration of the human inner ear with glowing calcium carbonate crystals",
+    "cenas": [
+      {
+        "fala": "Dentro da nossa orelha interna existem pequenos cristais de carbonato de cálcio chamados otólitos.",
+        "tela": "Otólitos",
+        "imagem_prompt": "Microscopic view of calcium carbonate crystals resting on a gelatinous layer"
+      },
+      {
+        "fala": "Eles repousam em uma camada gelatinosa e estimulam células sensoriais ciliadas.",
+        "tela": "Células ciliadas",
+        "imagem_prompt": "Close-up of tiny sensory hair cells under a gel layer inside the ear"
+      },
+      {
+        "fala": "Isso informa ao cérebro sobre a gravidade, a posição da cabeça e o movimento linear.",
+        "tela": "Gravidade e movimento",
+        "imagem_prompt": "Anatomy diagram showing the utricle and saccule detecting linear movement"
+      }
+    ],
+    "fechamento_fala": "Você sabia que seu corpo tem cristais que ajudam você a se equilibrar?",
+    "fechamento_tela": "Equilíbrio perfeito",
+    "titulo": "Cristais mágicos dentro da sua orelha",
+    "descricao": "Dentro da nossa orelha interna existem pequenos cristais chamados otólitos que informam o cérebro sobre a gravidade e o movimento.",
+    "pergunta": "Você já teve vertigem ou tontura? 👇",
+    "hashtags": [
+      "corpo",
+      "biologia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Corpo",
+    "descricao_final": "Dentro da nossa orelha interna existem pequenos cristais chamados otólitos que informam o cérebro sobre a gravidade e o movimento.\n\nFontes:\n• techstrech.com — https://techstrech.com/otoliths-tiny-ear-crystals\n• dizziness-and-balance.com — https://dizziness-and-balance.com/anatomy/ear/otoliths.html\n• britannica.com — https://www.britannica.com/science/otolith\n• sciencelearn.org.nz — https://www.sciencelearn.org.nz/resources/476-carbonates-in-and-on-the-ear\n• fiveable.me — https://fiveable.me/key-terms/intro-psychology/otoliths\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#corpo #biologia #curiosidades"
+  },
+  "duracao_estimada": 26,
+  "alertas": [
+    "final batido (\"E você, sabia?\"): use loop, pergunta ou bônus",
+    "detalhe sem fonte: TÍTULO: Cristais mágicos dentro da sua orelha"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-04T10:13:24.279Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 359,
+  "mensagens": [
+    359
+  ]
+}

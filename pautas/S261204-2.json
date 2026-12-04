@@ -1,0 +1,167 @@
+{
+  "id": "S261204-2",
+  "criada_em": "2026-12-04T10:13:24.279Z",
+  "status": "aguardando",
+  "tema": "O formato dos olhos dos animais predadores vs presas",
+  "categoria": "animais",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "O formato dos olhos dos animais predadores vs presas",
+    "categoria": "animais",
+    "fato": "Quase todos os animais terrestres com pupilas horizontais na forma de fenda (como cabras e ovelhas) são presas e precisam de um campo de visão panorâmico de quase 360 graus para ver predadores sem virar a cabeça.",
+    "por_que_surpreende": "Mostra que a física da visão desses animais evoluiu perfeitamente para a sobrevivência em pastagens abertas.",
+    "busca": "goat horizontal pupils slit predator prey vision science",
+    "nota_surpresa": 8,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Animais terrestres com pupilas horizontais na forma de fenda, como cabras e ovelhas, são presas e precisam de um campo de visão panorâmico para ver predadores sem virar a cabeça.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5,
+          6
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "O campo de visão panorâmico proporcionado pelas pupilas horizontais abrange de 320 a 340 graus.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "Esses animais possuem a capacidade de rotacionar os olhos em até 50 graus quando abaixam a cabeça para pastar, mantendo a pupila alinhada ao horizonte.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          6
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Animais terrestres com pupilas horizontais na forma de fenda (como cabras e ovelhas) são presas e precisam de um campo de visão panorâmico (que varia de 320 a 340 graus) para ver predadores sem virar a cabeça, contando também com a rotação dos olhos em até 50 graus para manter o alinhamento com o horizonte ao abaixar a cabeça.",
+    "ressalvas": "O texto original usa o termo 'quase todos os animais terrestres', mas as fontes destacam que o padrão se aplica a animais de pastejo/herbívoros específicos (como ungulados, cabras, ovelhas, cavalos e antílopes), sem quantificar o total de espécies terrestres.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente respaldado pelas fontes científicas citadas, que confirmam a relação entre pupilas horizontais, condição de presa e a necessidade de visão panorâmica ampla.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Why Are Goats’ Eyes Horizontal? The Science of Survival - ScienceInsights",
+      "url": "https://scienceinsights.org/why-are-goats-eyes-horizontal-the-science-of-survival",
+      "dominio": "scienceinsights.org",
+      "trecho": "This specialized optical design provides a clear, focused image along the horizon line, which is where predators typically approach. The horizontal slit is highly effective at managing light exposure from different directions. The narrow vertical dimension significantly reduces bright, potentially dazzling light entering from the sky above and below during the day. By filtering out this vertical glare, the pupil maintains sharp visual acuity on the ground, allowing the goat to see the terrain [...] The wide, horizontal field of view is directly linked to the goat’s ecological niche as a prey animal that grazes in open habitats. This nearly all-around vision allows the goat to continuously monitor its surroundings for movement without needing to turn its head frequently. Since predators generally approach along the ground, the horizontal pupil’s optimization for the ground plane is a powe",
+      "completo": "The distinctive, elongated, horizontal pupil of a goat is a powerful evolutionary adaptation rooted entirely in its survival strategy. This unique eye geometry directly relates to the goat’s position as a grazing prey animal, providing a specialized visual system fine-tuned for scanning open fields for danger. The pupil’s shape and orientation offer optical advantages that significantly enhance the animal’s ability to detect threats and navigate its terrain. The Unique Anatomy of the Goat Eye The goat’s pupil is often described as rectangular, but it is technically an extremely elongated horizontal slit. This slit-like aperture can widen dramatically in low light conditions, allowing the goat to take in a large amount of light for better night vision. The eye structure includes a mechanism known as cyclovergence, which maintains the pupil’s alignment with the horizon regardless of the head’s position. When a goat lowers its head to graze, its eyeballs rotate up to 50 degrees in opposite directions within the socket. This rotation ensures the horizontal pupil remains parallel to the ground, preserving the panoramic view while the animal is focused on eating. Optical Physics: Maximizing the Panoramic View The horizontal orientation of the pupil acts as a biological wide-angle lens, fundamentally altering how light enters the eye. This elongated aperture maximizes light collection across the horizontal plane, resulting in an impressive panoramic field of view that spans 320 to 340 degrees. In contrast, the vision of humans with circular pupils typically covers only about 160 to 210 degrees. The shape also influences image quality, creating sharp focus for horizontal contours. This specialized optical design provides a clear, focused image along the horizon line, which is where predators typically approach. The horizontal slit is highly effective at managing light exposure from different directions. The narrow vertical dimension significantly reduces bright, potentially dazzling light entering from the sky above and below during the day. By filtering out this vertical glare, the pupil maintains sharp visual acuity on the ground, allowing the goat to see the terrain and potential threats clearly. How Horizontal Pupils Aid Predator Detection and Escape The wide, horizontal field of view is directly linked to the goat’s ecological niche as a prey animal that grazes in open habitats. This nearly all-around vision allows the goat to continuously monitor its surroundings for movement without needing to turn its head frequently. Since predators generally approach along the ground, the horizontal pupil’s optimization for the ground plane is a powerful early warning system. The enhanced focus on horizontal contours makes even subtle movements along the periphery immediately noticeable. The ability of the eye to rotate and keep the pupil level with the horizon is crucial for maintaining this advantage, particularly when the goat is vulnerable while feeding. If the pupil were to tilt, the wide-angle view would be lost and replaced with a narrow vertical one, creating blind spots that a predator could exploit. Once a threat is detected, the horizontal pupil also aids in the escape phase. The sharp focus on the ground plane helps the goat gauge distances and navigate uneven terrain at high speed, ensuring it can run quickly and jump over obstacles with precision. Contrasting Pupil Shapes in the Animal Kingdom The horizontal pupil of the goat is one of three major pupil shapes found across the animal kingdom, each tailored to a specific ecological role. Unlike the horizontal slit of prey animals, nocturnal ambush predators, such as domestic cats and some snakes, often possess vertical slit pupils. This vertical orientation creates an astigmatic depth of field, which helps these hunters accurately gauge the distance to their targets before striking. This mechanism is particularly effective for animals that hunt close to the ground. The third maj"
+    },
+    {
+      "n": 2,
+      "titulo": "Study Shows Why Goat Eyes Have Horizontal Pupils",
+      "url": "https://www.slashgear.com/study-shows-why-goat-eyes-have-horizontal-pupils-10396255",
+      "dominio": "slashgear.com",
+      "trecho": "Back then it was suggested that \"slit-shaped\" pupils allowed for a greater range in light entering the eye as well as \"different musculature.\" The study Banks has performed is the first to explore why slit-shaped eyes are one orientation or the other. \"The first key visual requirement for these animals is to detect approaching predators,\" said Banks, \"which usually come from the ground, so they need to see panoramically on the ground with minimal blind spots.\" [...] Meanwhile it was found that the closer to the ground a predatory animal was on the regular, the more slit-like their eyes tended to be. Larger cats like lions and tigers have round eyes, while tiny kitties have slits. Cats with slit eyes apparently use these slits to accurately gauge distance. These creatures have a binocular sort of vision, with far more focus on the subjects directly in front of them rather than in peripher",
+      "completo": "Study Shows Why Goat Eyes Have Horizontal Pupils This week a study has been published which shows why 214 land animals have certain types of eyes. Goats, for example, have horizontal pupils, while cats have pupils that are largely vertical. It would seem that the biggest trends are in whether a creature is a meat-eating predator or not. While vertical and circular pupils belong largely to those creatures that hunt, horizontal pupils tend to sit inside the sockets of plant-eaters. To explain why the study was done, vision scientist Martin Banks, a UC Berkeley professor of optometry, suggests the following: \"For species that are active both night and day, like domestic cats,\" said Banks, \"slit pupils provide the dynamic range needed to help them see in dim light yet not get blinded by the midday sun.\" \"However, this hypothesis does not explain why slits are either vertical or horizontal,\" said Banks. \"Why don't we see diagonal slits? This study is the first attempt to explain why orientation matters.\" Banks worked with the United Kingdom's Durham University, building upon the work of Gordon Walls, a UC Berkeley professor of optometry. Back in 1942, Walls published a study by the name of The Vertebrate Eye and Its Adaptive Radiation. Back then it was suggested that \"slit-shaped\" pupils allowed for a greater range in light entering the eye as well as \"different musculature.\" The study Banks has performed is the first to explore why slit-shaped eyes are one orientation or the other. \"The first key visual requirement for these animals is to detect approaching predators,\" said Banks, \"which usually come from the ground, so they need to see panoramically on the ground with minimal blind spots.\" Banks also suggested that once the animal spots a predator, their eyes must be able to see as wide as possible to spot what's ahead of them (for animals with eyes on the sides of their heads), as well as what's beside them so that they might run fast, but also turn quick. Perhaps the strangest key to this sort of eye-centric defensive functionality is the eye's ability to rotate. Did you know that many grazing animals' eyes are able to rotate in their sockets? According to Banks and study co-author Gordon Love, professor of physics at Durham University, animals like sheep, goats, and horses are able to rotate their eyes in their sockets up to 50 degrees. This rotation is helpful in maintaining a wide horizontal sight range while the animal has its head down and grazing. Meanwhile it was found that the closer to the ground a predatory animal was on the regular, the more slit-like their eyes tended to be. Larger cats like lions and tigers have round eyes, while tiny kitties have slits. Cats with slit eyes apparently use these slits to accurately gauge distance. These creatures have a binocular sort of vision, with far more focus on the subjects directly in front of them rather than in peripheral vision. For more information, have a peek at our first look at the differences between predator and pray or dive deeper in with the study \"Blur and Disparity Are Complementary Cues to Depth\" as published by Science Direct by authors Robert T. Held, Emily A. Cooper, and Martin S. Banks. This paper can be found with code doi:10.1016/j.cub.2012.01.033."
+    },
+    {
+      "n": 3,
+      "titulo": "Is There An Evolutionary Advantage To Different Shapes Of Eye Pupils? » ScienceABC",
+      "url": "https://www.scienceabc.com/nature/is-there-an-evolutionary-advantage-to-different-shapes-of-eye-pupils",
+      "dominio": "scienceabc.com",
+      "trecho": "Different pupil shapes reflect an animal’s ecological niche. Horizontal slit pupils in grazing prey (sheep, goats, deer, horses) give a panoramic 320–340 degree field of view and stay level with the ground even when the head is lowered. Vertical slit pupils in small ambush predators (domestic cats, foxes, vipers, crocodiles) maximise vertical defocus blur for accurate close-range distance judgement, as Banks et al. showed in Science Advances (2015). Round pupils in tall, active hunters [...] Most grazing or herbivorous animals, including deer, goats, and sheep, have almost square or rectangular slit pupils, and are also normally the animals that are preyed upon. They mostly have laterally placed eyes (on the sides of their head), which gives them panoramic vision. These rectangular pupils, along with the lateral placement of their eyes, gives these animals about a 320- to 340-degree fiel",
+      "completo": "Table of Contents (click to expand) Different pupil shapes reflect an animal’s ecological niche. Horizontal slit pupils in grazing prey (sheep, goats, deer, horses) give a panoramic 320–340 degree field of view and stay level with the ground even when the head is lowered. Vertical slit pupils in small ambush predators (domestic cats, foxes, vipers, crocodiles) maximise vertical defocus blur for accurate close-range distance judgement, as Banks et al. showed in Science Advances (2015). Round pupils in tall, active hunters (lions, tigers, wolves, dogs, humans) are versatile in changing light, with less need for the specialised depth cues that slit pupils provide. Have you ever wondered how the Eye of Sauron, the bad guy from the popular Lord of the Rings movie franchise, could extend his gaze over all of Middle Earth and create such havoc? It may have been because of that sinister, slit-shaped pupil of the flaming eye! I’m sure that the creators used the slit pupil for aesthetic purposes or to personify evil, but in reality, creatures on this planet have different pupil shapes for more reasons than aesthetics. uy1io The common shape categories of eye pupils in the animal kingdom include circular, vertical and horizontal. An ecological advantage could be the reason why different shapes of pupils exist. Humans, birds, and big cats like lions, tigers and cougars have circular pupils, whereas smaller cats, snakes, and crocodiles have vertical slit pupils. Grazing animals, such as cattle, sheep and goats have horizontal slit pupils. To understand what advantage the shapes of pupils pose for an animal, we first need to understand the basic function of pupils. Alila Medical Media/shutterstock.com The Pupil Chronicles At the center of your eye is a colored globe called the iris . The black hole right at the center of the iris is called the pupil . The pupil takes in light, which helps to form an image on the retina at the back of the eye. The pupil and iris contract and expand in order to control the amount of light that falls on the retina. Under different lighting conditions, the pupil adjusts itself to maintain visibility. For example, in low lighting, the pupil expands to let in more light. Some animals are nocturnal, like owls, others are awake only during the day, and some are active both day and night, like cats. One reason that animals have different shaped pupils is to be able to see at their preferred time of day. However, it seems that controlling illumination levels is not the only reason for the difference in shape. source: www.tumblr.com Another reason for modified shapes of pupils in different species is pure survival advantage. According to whether an animal is a predator or a prey, they need a visual system that aids them in their foraging activities. Each pupil shape has different attributes related to these two domains: illumination and ecological niche. Circular Pupils David Darga/ shutterstock.com These are the normal circular holes we commonly see in the center of human irises. Since humans are typically daytime creatures and are not commonly exposed to the dark for extended periods, it is enough for us to have pupils that dilate and contract, allowing us to see at both bright and relatively low illumination levels. The minimal diameter of the human pupil is 2 to 4 mm, while the maximal diameter (dilation) is 3 to 8 mm. Other animals with circular pupils are also mostly predators, such as tigers, wolves, and dogs, who tend to hunt in low light conditions, but predominantly during the day. Also, these animals are preyed upon by other animals, so their visual systems do not need to be adapted to help them flee. The pupils of these animals, although circular, are still more powerful than human eyes, as they can contract and dilate more drastically than in humans. Healthy human pupils are uniformly round; the rare exceptions are medical conditions such as coloboma (a developmental gap in the iris that gives a keyhole s"
+    },
+    {
+      "n": 4,
+      "titulo": "Goats Have Rectangular Pupils? | Snopes.com",
+      "url": "https://www.snopes.com/fact-check/goats-rectangular-pupils",
+      "dominio": "snopes.com",
+      "trecho": "A 2015 study at the University of California, Berkeley, concluded that the evolutionary choice between vertical and horizontal slit pupils comes down to whether you are predator or prey. Predatory animals with vertical slit pupils, like cats and many snakes, can maintain sharp focus across the horizontal field of view and more accurately judge distance to their prey. [...] Horizontal slit pupils, on the other hand, sacrifice image sharpness at the left and right edges in return for wider peripheral vision. This gives prey animals such as horses and sheep a better chance of spotting predators. [...] Similarly, a BBC Science Focus article referenced a 2015 study from the University of California, Berkeley, which found that the evolution of vertical versus horizontal slit pupils is closely linked to whether an animal is a predator or prey:",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Why goats have really weird rectangular pupils",
+      "url": "https://www.zmescience.com/feature-post/natural-sciences/animals/mammals/goat-rectangular-pupils",
+      "dominio": "zmescience.com",
+      "trecho": "What they eventually found was that pupil shape is linked to the ecological niche or role of the animal. The general pattern they’ve found is that predators generally have vertical slit pupils because these help them judge distance better, making it easier to pounce on prey. Meanwhile, herbivores — which are the target of carnivores — have rectangular slit pupils as a line of defense, offering them a broader field of vision. [...] Yes, goats’ pupils can adjust their shape. In bright light, the pupils constrict into thin, horizontal slits, while in darkness or dim lighting, they dilate, becoming wider rectangles to capture more available light. Can rectangular pupils be found in other animals? Yes, several other species have independently evolved rectangular or slit-shaped pupils, including certain ungulates like sheep and horses, as well as predators like domestic cats and foxes. [...] T",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "The eyes have it: What pupils reveal about predators and prey - CSMonitor.com",
+      "url": "https://www.csmonitor.com/Science/2015/0808/The-eyes-have-it-What-pupils-reveal-about-predators-and-prey",
+      "dominio": "csmonitor.com",
+      "trecho": "For instance, animals with pupils that are vertically elongated, like domestic cats and geckos, are more likely to be ambush predators – hunters active day and night who use stealth, not strength or speed, to overcome their prey. Animals with horizontally elongated pupils, such as goats and sheep, are likely to be plant-eating prey animals, the researchers found. Circular pupils, found in humans and birds, provide good all-around vision and are linked to animals that chase down their prey. [...] \"To check this out, I spent hours at the Oakland Zoo, often surrounded by school kids on field trips, to observe the different animals,\" said Banks. \"Sure enough, when goats, antelope and other grazing prey animals put their head down to eat, their eyes rotated to maintain the pupils’ horizontal alignment with the ground.\"",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Por que cabras têm a pupila deitada?",
+    "gancho_tela": "Visão deitada",
+    "assunto_visual": "a goat with horizontal pupils",
+    "gancho_imagem_prompt": "Close-up of a goat with distinct horizontal slit pupils looking at the camera",
+    "cenas": [
+      {
+        "fala": "Animais terrestres que são presas, como cabras e ovelhas, têm pupilas horizontais em forma de fenda.",
+        "tela": "Cabras e ovelhas",
+        "imagem_prompt": "A goat and a sheep standing together in a grassy field looking around"
+      },
+      {
+        "fala": "Eles precisam de um campo de visão panorâmico para ver predadores sem precisar virar a cabeça.",
+        "tela": "Visão panorâmica",
+        "imagem_prompt": "A goat grazing in a wide green meadow with a wide panoramic lens perspective"
+      },
+      {
+        "fala": "Esse campo de visão enorme abrange de trezentos e vinte a trezentos e quarenta graus.",
+        "tela": "320 a 340 graus",
+        "imagem_prompt": "An outdoor landscape view representing a very wide field of vision around a grazing animal"
+      },
+      {
+        "fala": "E quando abaixam a cabeça para pastar, os olhos giram em até cinquenta graus para continuar alinhados ao horizonte.",
+        "tela": "Olhos que giram",
+        "imagem_prompt": "Close-up of a goat head lowering down to eat grass with visible horizontal pupil alignment"
+      }
+    ],
+    "fechamento_fala": "Você já tinha reparado nos olhos desses animais?",
+    "fechamento_tela": "Reparou nisso?",
+    "titulo": "Por que a pupila da cabra é deitada?",
+    "descricao": "Cabras e ovelhas têm pupilas horizontais para conseguir um campo de visão de até trezentos e quarenta graus e ver predadores.",
+    "pergunta": "Você já tinha reparado nos olhos das cabras? 👇",
+    "hashtags": [
+      "cabra",
+      "ovelha",
+      "animais",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Bicho",
+    "descricao_final": "Cabras e ovelhas têm pupilas horizontais para conseguir um campo de visão de até trezentos e quarenta graus e ver predadores.\n\nFontes:\n• scienceinsights.org — https://scienceinsights.org/why-are-goats-eyes-horizontal-the-science-of-survival\n• slashgear.com — https://www.slashgear.com/study-shows-why-goat-eyes-have-horizontal-pupils-10396255\n• scienceabc.com — https://www.scienceabc.com/nature/is-there-an-evolutionary-advantage-to-different-shapes-of-eye-pupils\n• zmescience.com — https://www.zmescience.com/feature-post/natural-sciences/animals/mammals/goat-rectangular-pupils\n• csmonitor.com — https://www.csmonitor.com/Science/2015/0808/The-eyes-have-it-What-pupils-reveal-about-predators-and-prey\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#cabra #ovelha #animais #curiosidades"
+  },
+  "duracao_estimada": 34,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-04T10:13:24.279Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 360,
+  "mensagens": [
+    360
+  ]
+}
