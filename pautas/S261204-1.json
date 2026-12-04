@@ -1,7 +1,7 @@
 {
   "id": "S261204-1",
   "criada_em": "2026-12-04T10:13:24.279Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A orelha interna e o equilíbrio",
   "categoria": "corpo humano",
   "nota": 9.3,
@@ -158,10 +158,16 @@
     {
       "ts": "2026-12-04T10:13:24.279Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-04T10:19:27.057Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 359,
   "mensagens": [
     359
-  ]
+  ],
+  "aprovada_em": "2026-12-04T10:19:27.057Z",
+  "producao_pedida": "2026-12-04T10:19:27.057Z"
 }
