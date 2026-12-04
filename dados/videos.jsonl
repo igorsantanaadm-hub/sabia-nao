@@ -147,3 +147,5 @@
 {"video_id":"S261203-1","data":"2026-12-04T20:05:45.674Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-04T22:00:00.000Z","titulo":"O polvo tem três corações e sangue azul"}
 {"video_id":"S261203-1","data":"2026-12-04T20:06:10.138Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-05T22:00:00.000Z","titulo":"O polvo tem três corações e sangue azul"}
 {"video_id":"S261203-1","data":"2026-12-04T20:06:11.151Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-05T22:00:00.000Z","titulo":"O polvo tem três corações e sangue azul"}
+{"video_id":"S261203-2","data":"2026-12-04T22:00:49.172Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/Dgiujh1TGP_/","agendada":true,"titulo":"O caracol que tem mais de 25 mil dentes!"}
+{"video_id":"S261203-2","data":"2026-12-04T22:00:58.752Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/28875635578798641/","agendada":true,"titulo":"O caracol que tem mais de 25 mil dentes!"}
