@@ -143,3 +143,5 @@
 {"video_id":"S261202-1","data":"2026-12-04T15:00:48.534Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/Dgh-fhnh5Y4/","agendada":true,"titulo":"O pinguim que voa debaixo d'água"}
 {"video_id":"S261202-1","data":"2026-12-04T15:00:56.335Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1220674927598682/","agendada":true,"titulo":"O pinguim que voa debaixo d'água"}
 {"video_id":"S261203-1","data":"2026-12-04T20:04:52.871Z","status":"aprovado","titulo":"O polvo tem três corações e sangue azul","duracao":34.366667,"categoria":"animais"}
+{"video_id":"S261203-1","data":"2026-12-04T20:05:44.649Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-04T22:00:00.000Z","titulo":"O polvo tem três corações e sangue azul"}
+{"video_id":"S261203-1","data":"2026-12-04T20:05:45.674Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-04T22:00:00.000Z","titulo":"O polvo tem três corações e sangue azul"}
