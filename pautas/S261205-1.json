@@ -1,0 +1,192 @@
+{
+  "id": "S261205-1",
+  "criada_em": "2026-12-05T09:57:27.218Z",
+  "status": "aguardando",
+  "tema": "A cor da pele dos ursos polares",
+  "categoria": "animais",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "A cor da pele dos ursos polares",
+    "categoria": "animais",
+    "fato": "Por baixo de toda a pelagem branca e espessa que aparenta ser translúcida, a pele de um urso polar é na verdade totalmente preta.",
+    "por_que_surpreende": "Desafia a imagem fofinha e totalmente branca que temos do animal, mostrando que a pele preta ajuda a absorver o calor do sol.",
+    "busca": "polar bear skin color black",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "sugestao_do_dono": false,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A pele de um urso polar é totalmente preta por baixo de sua pelagem.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 7,
+        "primaria": false
+      },
+      {
+        "texto": "A pelagem do urso polar aparenta ser branca, mas na verdade é translúcida e sem pigmento.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4,
+          6,
+          7
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "Os filhotes de urso polar nascem com a pele rosa, que se torna preta por volta dos 3 a 4 meses de idade.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          4,
+          5
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "A cor preta da pele ajuda na absorção de calor e na proteção contra raios ultravioleta.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Por baixo de sua pelagem espessa e translúcida (que aparenta ser branca), a pele de um urso polar é preta.",
+    "ressalvas": "O fato de que os pelos funcionariam como cabos de fibra óptica para direcionar a luz solar até a pele é citado por algumas fontes como um mito ou ideia contestada por cientistas.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a pele preta e a pelagem translúcida/aparentemente branca está fartamente comprovado pelas fontes.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Why Do Polar Bears Have Black Skin? - What Color Is A Polar Bears? - SciQuest",
+      "url": "https://sciquest.org/why-do-polar-bears-have-black-skin-polar-bears-skin-facts",
+      "dominio": "sciquest.org",
+      "trecho": "Polar bears have jet-black color skin rich in melanin. It is a crucial adaptation to survive in the Arctic. Their dark color skin absorbs and retains more heat and keeps them warm in the frigid Arctic habitat. Objects of the black color absorb all wavelengths of light and convert them into heat rather than reflecting. The black skin of polar bears serves as a built-in solar panel, which allows them to harness as much heat as possible from the sun. [...] Additionally, their melanin-rich dark skin may also provide them protection from the harmful UV rays of the sun. Camouflage Polar bears have hollow and translucent (semi-transparent) fur rather than white. Translucent objects allow a small amount of light to reflect and absorb the rest. The black skin and the translucent hollow fur of polar bears provide them with excellent camouflage in their habitat. [...] The polar bear is a well-known",
+      "completo": "The polar bear is a well-known bear species that roams the ice sheets of the Arctic and swims in the coastal waters of that region. Polar bears look white like snow, but it is a surprising fact that they have jet-black skin beneath their white fur. Having black skin is one of the several adaptations that allow a polar bear to maintain a steady 37℃ body temperature in the Arctic cold at -50℃. Here, we gathered information about why polar bears have black skin, what the black skin enables them to do, and why polar bears are white. Polar bear size comparison to its cubs Why Do Polar Bears Have Black Skin Polar bears have jet-black color skin rich in melanin. It is a crucial adaptation to survive in the Arctic. Their dark color skin absorbs and retains more heat and keeps them warm in the frigid Arctic habitat. Objects of the black color absorb all wavelengths of light and convert them into heat rather than reflecting. The black skin of polar bears serves as a built-in solar panel, which allows them to harness as much heat as possible from the sun. Moreover, it has been found that melanin-rich skin provides better protection against the ultraviolet rays of the sun. Polar bears are more exposed to sunlight because, in their environment, sunlight intensifies when it bounces off the sea ice, snow, and water. So their melanin-rich black skin possibly provides them protection from the harmful UV rays of the sun. polar bear and cub in mud Additionally, the white fur and black skin of polar bears provide camouflage when they are swimming underwater or hunting on broken ice. They either blend in with the ice or the darkness of the ocean and are less visible to their prey. Also Read: How many polar bears are left in the world? What Does The Black Skin Enable Polar Bears To Do? The black skin of polar bears is one of the several important adaptations to survive in the harsh Arctic climate. It serves the following two main purposes: Absorb more sunlight The black skin of polar bears helps them to absorb and retain more sunlight. The light is then converted to heat and keeps them warm. It is believed that their hollow translucent fur acts like fiber-optic cables and directs light to their skin surface. Additionally, their melanin-rich dark skin may also provide them protection from the harmful UV rays of the sun. Camouflage Polar bears have hollow and translucent (semi-transparent) fur rather than white. Translucent objects allow a small amount of light to reflect and absorb the rest. The black skin and the translucent hollow fur of polar bears provide them with excellent camouflage in their habitat. They appear white like snow and look like a drift of snow when sleeping. On a cloudy day, they appear slightly gray. Underwater, they blend in with scattered ice or dark water of the ocean depending on the light availability. Why Are Polar Bears White? Polar bears look white because of their translucent fur. They have jet-black color skin and a 1 to 2-inch (2.5 to 5 cm) thick coat of fur. Their fur is composed of two layers; a wooly, dense, insulating layer of under-hair and a relatively thin, hollow, and stiff layer of guard hair. The length of guard hair may be as much as 6 inches (15 cm). Polar bears molt their fur each year, in May or June. The guard hairs are translucent (semi-transparent) and tube-like hollow in structure. When light strikes this translucent hair, all the wavelengths of light bounce off and they look white. The shaft of each hair in their fur is transparent and pigment-free, so it can not absorb any wavelength from the sunlight and reflect all the light. That is why they look white like snow. Polar bear on ice On cloudy days, a polar bear may look slightly gray. At the time of sunset, they can look reddish-orange. Sometimes, oil from their prey stains the fur of polar bears and they look yellow. Stains of dust and clay in the Arctic tundra sometimes give them a light-brown appearance. Captive individuals are known to turn g"
+    },
+    {
+      "n": 2,
+      "titulo": "The Hidden Truth: What Color Is a Polar Bear’s Skin?",
+      "url": "https://coder.hotdocs.ca/polar-bear-biology",
+      "dominio": "coder.hotdocs.ca",
+      "trecho": "At its core, the question what color is a polar bear’s skin is a gateway to understanding how Arctic mammals adapt to extreme conditions. The bear’s skin isn’t white—it’s a deep black, a color that seems counterintuitive given its snowy habitat. This pigmentation isn’t random; it’s the result of high concentrations of eumelanin, the same pigment responsible for dark hair in humans. The black skin serves as a thermal regulator, absorbing sunlight to keep the bear warm in the frigid Arctic. When [...] A: No, the skin remains consistently black throughout the bear’s life. However, the fur’s appearance can vary slightly due to wear, dirt, or algae growth in warmer months, sometimes giving it a yellowish or brownish tint. Cubs are born with white fur but develop the same black skin structure as adults. Seasonal changes in fur thickness (growing denser in winter) can make the bear look slightl",
+      "completo": "Skip to content Hotdocs The Hidden Truth: What Color Is a Polar Bear’s Skin? Published The Arctic’s most iconic predator is often assumed to be pure white—a ghostly silhouette against the snow. Yet beneath that snowy coat lies a secret so fundamental it reshapes our understanding of evolution, survival, and even climate adaptation. The question what color is a polar bear’s skin isn’t just a curiosity; it’s a biological paradox that challenges perception. What appears as pristine whiteness is, in reality, a sophisticated illusion—one where black skin plays a pivotal role in an environment where temperatures plummet to -40°C (-40°F) and sunlight is scarce for months. This deception isn’t accidental; it’s the result of millions of years of refinement, where every layer of a polar bear’s anatomy serves a purpose far beyond aesthetics. The misconception stems from a human-centric view of color: we see white fur and assume the underlying skin must match. But nature rarely operates on human logic. The truth about what color is a polar bear’s skin reveals a masterclass in thermal regulation, predator evasion, and metabolic efficiency. Scientists who study Arctic wildlife have long known that a polar bear’s epidermis is a deep, almost jet-black—so dark that it absorbs sunlight like a solar panel, even when buried under thick fur. This adaptation isn’t just about survival; it’s about thriving in one of Earth’s harshest climates. The contrast between the bear’s black skin and its white fur isn’t a mistake; it’s a survival strategy honed over millennia, where every hue serves a function we’re only beginning to fully grasp. What makes this revelation even more striking is how rarely it’s discussed in mainstream conversations about polar bears. Documentaries often focus on their size, hunting techniques, or the threats posed by climate change—yet the very foundation of their existence, the color of their skin, remains an overlooked marvel. The answer to what color is a polar bear’s skin isn’t just black; it’s a testament to nature’s ingenuity in solving problems we might never have considered. From the molecular level of melanin production to the macroscopic implications for energy conservation, this single detail encapsulates why polar bears are one of the most resilient species on the planet. The Complete Overview of What Color Is a Polar Bear’s Skin At its core, the question what color is a polar bear’s skin is a gateway to understanding how Arctic mammals adapt to extreme conditions. The bear’s skin isn’t white—it’s a deep black, a color that seems counterintuitive given its snowy habitat. This pigmentation isn’t random; it’s the result of high concentrations of eumelanin , the same pigment responsible for dark hair in humans. The black skin serves as a thermal regulator , absorbing sunlight to keep the bear warm in the frigid Arctic. When sunlight hits the fur, much of it is reflected (which is why the bear appears white), but the black skin beneath traps heat, creating a microclimate that maintains the bear’s core temperature. Without this adaptation, polar bears would struggle to survive in an environment where energy conservation is critical. The visual illusion created by the bear’s fur is a form of countershading , a camouflage technique used by many Arctic species. From above, the white fur blends seamlessly with snow and ice, making the bear nearly invisible to prey. From below, the darker underbelly (also influenced by the black skin) helps the bear remain hidden when viewed against the darker water or ice. This dual-layered camouflage is essential for both hunting and evading predators. The answer to what color is a polar bear’s skin thus isn’t just about pigmentation—it’s about a multifunctional survival system that integrates color, texture, and physiology into a single, cohesive strategy. Historical Background and Evolution The evolution of the polar bear’s black skin is deeply tied to its ancestry and the shifting climates"
+    },
+    {
+      "n": 3,
+      "titulo": "What Color Skin Do Polar Bears Have? Black, Not White",
+      "url": "https://zooologist.com/what-color-skin-do-polar-bears-have",
+      "dominio": "zooologist.com",
+      "trecho": "Polar bears have black skin. Their fur only looks white: each hair is clear, with no colour of its own, and scatters light, says Polar Bears International. You can see the black skin on a bear’s nose, lips and foot pads. Cubs are born with pink skin that turns black at 3–4 months old. A polar bear whose fur looks white, with its black nose showing the dark skin underneath [...] Polar bear colours, part by part --- Body part Colour Source Skin (adult) Black Polar Bears International; Hinterland Who’s Who Skin (newborn cub) Pink, turning black at 3–4 months Polar Bears International Nose, lips and foot pads Black: the places where you can see the skin Polar Bears International Tongue Pink at birth; in adults, anything from pink to mottled blue-black to black Polar Bears International [...] Do polar bears have pink skin? Only as newborn cubs. Cubs are born with pink skin, pink noses and pin",
+      "completo": "Polar bears have black skin. Their fur only looks white: each hair is clear, with no colour of its own, and scatters light, says Polar Bears International. You can see the black skin on a bear’s nose, lips and foot pads. Cubs are born with pink skin that turns black at 3–4 months old. A polar bear whose fur looks white, with its black nose showing the dark skin underneath So a polar bear is really a black animal in a see-through coat. Here is why the skin is dark, why the fur still looks white, and why some bears turn yellow or even green. Polar bear colours, part by part --- --- --- Body part Colour Source Skin (adult) Black Polar Bears International; Hinterland Who’s Who Skin (newborn cub) Pink, turning black at 3–4 months Polar Bears International Nose, lips and foot pads Black: the places where you can see the skin Polar Bears International Tongue Pink at birth; in adults, anything from pink to mottled blue-black to black Polar Bears International Each hair Clear, with no pigment Polar Bears International Whole coat Looks white or yellowish Alaska Department of Fish and Game Claws Brownish Hinterland Who’s Who Why do polar bears have black skin? Scientists are not completely sure, but there are two leading ideas. Polar Bears International staff scientist Thea Bechshoft explains both in a 2021 article, Why do polar bears have black skin? - Heat. Dark colours absorb heat better than light ones. Black skin may soak up a little warmth from the sun. - Sun protection. Dark skin likely protects the bear from harmful ultraviolet (UV) light. Arctic summers bring 24-hour daylight, and snow and ice bounce sunlight back up at the bear. Both ideas may be true at once. Hinterland Who’s Who describes the polar bear as having see-through hair and black skin to absorb and keep body heat. What black skin does not do is heat the bear by itself. As you will see below, the fur and fat do most of that work. What colour is a polar bear cub’s skin? Pink. A newborn cub has pink skin showing through a short, white fuzz, and even its nose and foot pads are pink. At 3–4 months old, around the time the family leaves the snow den, the pink skin turns black, says Polar Bears International. The tongue changes too. Cubs are born with pink tongues that become blotched with black after a few months. Adult tongues vary a lot: some stay mostly pink, some are so blotchy they look blue, and some are almost all black. For more on how cubs grow, see the polar bear life cycle. Close view of a polar bear's head, where the black skin shows on the nose and lips If the skin is black, why does a polar bear look white? Because of how the hairs handle light. A polar bear has two layers of fur: a dense underfur and longer guard hairs on top. Each guard hair is pigment-free and transparent, with a hollow core, says Polar Bears International. The hair and its core scatter visible light in every direction. When all the colours of sunlight bounce back to your eye mixed together, you see white. Snow works the same way. A single ice crystal is clear, but a pile of them looks white because each crystal scatters the light. A polar bear’s coat is like a pile of clear straws. The white look is useful. WWF says the thick white coat and fat layer give insulation and camouflage (WWF-UK). On snow and ice, a pale bear is harder for a seal to spot. Our guide to what polar bears eat explains how bears hunt seals from the ice. Is polar bear fur hollow? The outer guard hairs are. San Diego Zoo Wildlife Alliance describes them as clear, hollow tubes filled with air. The air helps with insulation, like the air trapped inside a puffy winter jacket. Myth: polar bear hairs carry sunlight to the skin You may read that polar bear hairs work like fibre-optic cables, piping sunlight down to the black skin to warm it. This idea spread in the 1970s. It is wrong. In 1998, physicist Daniel Koon measured how much light actually travels down a single polar bear hair. Less than 0.001% of red light made it "
+    },
+    {
+      "n": 4,
+      "titulo": "What Color is a Polar Bear? [The Answer is Not What You Think]",
+      "url": "https://polarguidebook.com/what-colour-is-a-polar-bear",
+      "dominio": "polarguidebook.com",
+      "trecho": "Polar bears have black skin with no white pigment at all, this is evident when you look at them with an infrared camera. However, the structure of their fur makes them appear white. Black skin is an evolved trait as other bear species, including grizzly bears, have pink skin. Polar bear cubs have pink skin for up to five months after birth, but this will turn black as they mature. [...] You can often see the black skin protruding through scars around their muzzles caused by fighting4 (source: Polar Bear, M. Fee, 2019). Scientists are still unsure why the polar bear has black skin. It was originally thought that the black skin was part of a thermal radiation effect that would help polar bears absorb heat from the UV light of the sun. [...] Polar bears are not white, they have black skin and two layers of translucent, hollow fur. However, they appear white because their fur reflects the wh",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Why Is Polar Bear Skin Black Underneath Its Fur? - ScienceInsights",
+      "url": "https://scienceinsights.org/why-is-polar-bear-skin-black-underneath-its-fur",
+      "dominio": "scienceinsights.org",
+      "trecho": "At 3 to 4 months, about when they leave the maternity den, the skin turns black.1Polar Bears International. Why Do Polar Bears Have Black Skin? That lines up with the cubs’ first exposure to bright Arctic sun. Inside a snow den, cubs get almost no sunlight, so making pigment early would bring no benefit. Once outside, they face the same reflected glare as adults. On a young cub, black shows first on the nose, lips and foot pads, while the thickening coat hides the rest of the skin. [...] Under its white-looking coat, a polar bear’s skin is black, and you can see it on the nose, lips and foot pads. The dark skin is probably less about soaking up sunshine than about protection, much like a built-in layer of sunscreen.1Polar Bears International. Why Do Polar Bears Have Black Skin? The famous story that the hairs pipe sunlight down to the skin turns out to be mostly a myth.2PubMed. Is polar ",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Polar Bear Facts: Black Skin, Sea Ice, Seal Hunting & Cubs",
+      "url": "https://plumptonparkzoo.org/mammals/polar-bear",
+      "dominio": "plumptonparkzoo.org",
+      "trecho": "Learn About the Polar Bear A polar bear’s skin is black. The polar bear lives around the top of the world, in the Arctic regions of Canada, Alaska, Greenland, Russia and Norway. It spends much of its life on sea ice over shallow coastal waters, where it hunts seals. Its fur is not truly white. The hairs have no pigment and are translucent; they look whitest just after the bear molts and can turn yellowish in summer. Underneath, a polar bear’s nose and skin are black.",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "10 Amazing Polar Bear Facts | WWF",
+      "url": "https://www.worldwildlife.org/resources/facts/why-do-polar-bears-have-white-fur-and-10-other-polar-bear-facts",
+      "dominio": "worldwildlife.org",
+      "trecho": "1. Why do polar bears have white fur? Polar bears have white fur so that they can camouflage into their environment. Their coat is so well camouflaged in Arctic environments that it can sometimes pass as a snow drift. Interestingly, the polar bear’s coat has no white pigment; in fact, a polar bear’s skin is black, and its hairs are hollow. They have a thick layer of body fat, which keeps them warm while swimming, and a double-layered coat that insulates them from the cold Arctic air.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "mito",
+    "gancho_fala": "O urso polar não é branco.",
+    "gancho_tela": "Pelagem translúcida",
+    "assunto_visual": "a polar bear",
+    "gancho_imagem_prompt": "A close-up of a polar bear standing against a snowy background",
+    "cenas": [
+      {
+        "fala": "Você acha que a pelagem dele é branca. Na verdade, ela é translúcida e sem pigmento.",
+        "tela": "Pelos sem pigmento",
+        "imagem_prompt": "A close-up of polar bear fur showing translucent strands"
+      },
+      {
+        "fala": "Por baixo de toda essa pelagem espessa, a pele de um urso polar é totalmente preta.",
+        "tela": "Pele preta",
+        "imagem_prompt": "A polar bear with its black skin visible beneath the fur"
+      },
+      {
+        "fala": "Os filhotes nascem com a pele rosa. Ela só fica preta por volta dos três a quatro meses de idade.",
+        "tela": "Mudança de cor",
+        "imagem_prompt": "A newborn polar bear cub with pink skin lying on snow"
+      },
+      {
+        "fala": "Essa cor preta da pele ajuda na absorção de calor e na proteção contra raios ultravioleta.",
+        "tela": "Proteção e calor",
+        "imagem_prompt": "A polar bear walking on a glacier under bright sunlight"
+      }
+    ],
+    "fechamento_fala": "E olha que o urso polar não...",
+    "fechamento_tela": "Surpreendente",
+    "titulo": "A verdadeira cor do urso polar",
+    "descricao": "Por baixo da pelagem translúcida e que parece branca, a pele de um urso polar é totalmente preta.",
+    "pergunta": "Você sabia dessa curiosidade sobre o urso polar? 👇",
+    "hashtags": [
+      "urso",
+      "polar",
+      "curiosidades",
+      "animais"
+    ],
+    "produto": "",
+    "serie": "Arquivo Bicho",
+    "descricao_final": "Por baixo da pelagem translúcida e que parece branca, a pele de um urso polar é totalmente preta.\n\nFontes:\n• sciquest.org — https://sciquest.org/why-do-polar-bears-have-black-skin-polar-bears-skin-facts\n• coder.hotdocs.ca — https://coder.hotdocs.ca/polar-bear-biology\n• zooologist.com — https://zooologist.com/what-color-skin-do-polar-bears-have\n• polarguidebook.com — https://polarguidebook.com/what-colour-is-a-polar-bear\n• scienceinsights.org — https://scienceinsights.org/why-is-polar-bear-skin-black-underneath-its-fur\n• plumptonparkzoo.org — https://plumptonparkzoo.org/mammals/polar-bear\n• worldwildlife.org — https://www.worldwildlife.org/resources/facts/why-do-polar-bears-have-white-fur-and-10-other-polar-bear-facts\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#urso #polar #curiosidades #animais"
+  },
+  "duracao_estimada": 34,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-05T09:57:27.218Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 383,
+  "mensagens": [
+    383
+  ]
+}

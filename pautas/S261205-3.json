@@ -1,0 +1,164 @@
+{
+  "id": "S261205-3",
+  "criada_em": "2026-12-05T09:57:27.218Z",
+  "status": "aguardando",
+  "tema": "A origem do fósforo de segurança",
+  "categoria": "objetos do dia a dia",
+  "nota": 8,
+  "ideia": {
+    "tema": "A origem do fósforo de segurança",
+    "categoria": "objetos do dia a dia",
+    "fato": "Os fósforos modernos que só acende na lixa da caixinha (fósforos de segurança) foram inventados na Suécia em 1844, substituindo o fósforo branco altamente tóxico e instável.",
+    "por_que_surpreende": "Mostra como um objeto tão comum em cozinhas exigiu séculos de química para parar de causar doenças graves e incêndios acidentais.",
+    "busca": "invention of safety match sweden 1844",
+    "nota_surpresa": 7,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "sugestao_do_dono": false,
+    "nota": 8
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Os fósforos de segurança que acendem na lixa da caixinha foram inventados na Suécia em 1844 pelo químico Gustaf Erik Pasch.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "A invenção substituiu o fósforo branco (ou amarelo) que era altamente tóxico, instável e causava graves problemas de saúde aos trabalhadores.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "A solução de Pasch consistiu em separar os componentes: retirou o fósforo da cabeça do fósforo e colocou o fósforo vermelho na superfície de fricção da caixa.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "independentes": 4,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Os fósforos de segurança que acendem na lixa da caixinha foram inventados na Suécia em 1844 pelo químico Gustaf Erik Pasch, substituindo os fósforos anteriores que usavam fósforo branco, altamente tóxico e instável.",
+    "ressalvas": "Embora Pasch tenha patenteado e inventado o conceito em 1844, os irmãos Lundström foram fundamentais para refiná-lo, patentear versões posteriores e comercializar em larga escala anos mais tarde.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente respaldado por múltiplas fontes históricas e científicas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Safety match: an innovation from Sweden",
+      "url": "https://superscout.co/innovation/safety-match",
+      "dominio": "superscout.co",
+      "trecho": "How it began In 1844 the Swedish chemist Gustaf Erik Pasch separated the components needed for ignition between the box and the match stick, and the first safety match was patented on October 30, 1844. Johan Edvard Lundström developed Pasch's idea further and patented his version in 1852. He and his younger brother Carl Frans, an entrepreneur, had opened a match factory in Jönköping in 1844 and 1845, and manufacturing of safety matches began there in 1853. Before it existed [...] Pasch removed the white phosphorus from the match and put red phosphorus, which is less flammable, into a striking surface on the outside of the box. The Jönköping match head was made of stibnite, gum, starch and potassium chlorate on a stick of aspen dipped in sulfur, and later in wax or paraffin. The match lights only when the head is rubbed against the phosphorus surface. The Lundström brothers also introduce",
+      "completo": "How it began In 1844 the Swedish chemist Gustaf Erik Pasch separated the components needed for ignition between the box and the match stick, and the first safety match was patented on October 30, 1844. Johan Edvard Lundström developed Pasch's idea further and patented his version in 1852. He and his younger brother Carl Frans, an entrepreneur, had opened a match factory in Jönköping in 1844 and 1845, and manufacturing of safety matches began there in 1853. Before it existed Friction matches appeared in the 19th century once it was found that certain chemicals ignite when rubbed. Early matches used white, also called yellow, phosphorus in the head. It was poisonous, the matches could ignite by themselves, and factory workers developed phosphorus poisoning. How it works Pasch removed the white phosphorus from the match and put red phosphorus, which is less flammable, into a striking surface on the outside of the box. The Jönköping match head was made of stibnite, gum, starch and potassium chlorate on a stick of aspen dipped in sulfur, and later in wax or paraffin. The match lights only when the head is rubbed against the phosphorus surface. The Lundström brothers also introduced the matchbox with an inner drawer and an outer sleeve whose sides carry the striking surface. How it spread The Jönköping matches were a success at the 1855 World Expo in Paris, where the brothers received a silver medal for making matches without workers developing phosphorus poisoning. Safety matches were expensive to produce and became known throughout the world only from 1868. Alexander Lagerman, who joined the factory in 1870, built machines to make and fill boxes, and in 1892 a complete automated match machine. The factory went from about 4,000 boxes a year at the start to more than seven million a year by 1896. What lasted Pasch, Lundström and Lagerman laid the foundations of the Swedish match industry, which consolidated in the early 20th century into Svenska Tändsticksaktiebolaget, later Swedish Match. The inner box and outer sleeve design is still in use. Safety matches are still called Swedish matches in several languages, such as allumettes suédoises in French and Schwedenhölzer in German."
+    },
+    {
+      "n": 2,
+      "titulo": "Inventing Fire - Scottish Rite Masonic Museum & Library",
+      "url": "https://www.srmml.org/inventing-fire",
+      "dominio": "srmml.org",
+      "trecho": "In 1844, Swedish professor Gustaf Erik Pasch (1788-1862) invented the safety match. Swedish inventor and industrialist Johan Edvard (1815-1888) and his brother, Carl Frans Lundström (1823-1917), later refined and patented Pasch’s invention. They commercially manufactured non-phosphorus safety matches, similar to matches used today. The brothers opened a match factory in Jönköping, Sweden, in 1844 and debuted the safety matches to the public at the World Exhibition in Paris in 1855. The",
+      "completo": "Monday–Friday 9AM - 4PM, Open Some Saturdays: See Schedule Inventing Fire Home » Blog » Inventing Fire SHARE In 1844, Swedish professor Gustaf Erik Pasch (1788-1862) invented the safety match. Swedish inventor and industrialist Johan Edvard (1815-1888) and his brother, Carl Frans Lundström (1823-1917), later refined and patented Pasch’s invention. They commercially manufactured non-phosphorus safety matches, similar to matches used today. The brothers opened a match factory in Jönköping, Sweden, in 1844 and debuted the safety matches to the public at the World Exhibition in Paris in 1855. The non-phosphorus matches with a separate striking feature proved safer than the earlier iterations of friction matches, first used in the late 1820s. The majority of match manufacturers were headquartered in Sweden in the late 1800s, but there were also a number of factories in the United States and other parts of Europe. In the U.S., businessman Ohio Columbus Barber (1841-1920) founded the Diamond Match Company in Akron, Ohio, in 1881. The Diamond Company was the largest manufacturer of matches in the United States in the late 1800s and is still active today. The Museum owns a number of match boxes manufactured in Europe and the United States. These manufacturers include the Tidaholm Match Company, now known as Swedish Match, the Diamond Match Company, and Three Stars Safety Match. Early match packaging was simple and usually only included a factory name and sometimes instructions for use. Later boxes not only illustrate the different brand names but also eye-catching designs printed on the front and back. As matches gained popularity, businesses began to also use the packaging as a tool for inexpensive advertising and marketing. Match boxes featured illustrations related to food, liquor, beauty products, historical events, and even political propaganda. Match books enjoyed peak popularity in the 1940s and 1950s. Sales of matchbooks declined, as disposable lighters became more common and as numerous anti-smoking campaigns discouraged people from smoking. — Tidaholm Safety Matches, 1860-1940. Tidaholm Match Company, Tidaholm, Sweden. Gift of George Ehrenfried, 89.7.10. Photograph by David Bohl. Sport Safety Matches, 1860-1940. Sport Safety Matches, Finland. Gift of George Ehrenried, 89.7.9. Photograph by David Bohl. Safety Matches, 1860-1940. The Diamond Match Company, Ohio. Gift of George Ehrenfried, 89.7.14-15. Photograph by David Bohl. Post Details Explore Visitor Information 33 Marrett Road Lexington, MA 02421 Monday through Friday from 9:00am to 4:00pm. Open Certain Saturdays 9:00am to 4:00pm See schedule for more information FROM THE BLOG New to the Collection: A Skull for the Unsuperstitious FROM THE BLOG Newly Acquired: Three 1824 Certificates issued to General Lafayette and his son, George Washington Lafayette FROM THE BLOG Daguerreotype Portraits of two Pearsall Siblings Plan Your Visit Learn & Explore Exhibitions Become a Member SRMML Logo Support Our Mission Visit Explore Events & Rentals Location & Hours 33 Marrett Road Lexington, Massachusetts 02421 Museum closed on 11/11 for holiday The museum will be closed on Wednesday, November 11 in observance of Veterans Day. We look forward to welcoming you back on Thursday, November 12!"
+    },
+    {
+      "n": 3,
+      "titulo": "Match Museum",
+      "url": "https://grokipedia.com/page/match_museum",
+      "dominio": "grokipedia.com",
+      "trecho": "The origins of match production in Jönköping can be traced to the mid-19th century, when Swedish chemist Gustaf Erik Pasch invented the safety match in 1844, patenting a design that replaced the highly toxic yellow phosphorus—previously used in match heads—with non-toxic red phosphorus applied to the striking surface of the box. This innovation addressed severe health risks associated with earlier matches, though initial production costs proved prohibitive, limiting early adoption. Pasch's [...] adoption. Pasch's first safety matches were manufactured on October 1, 1844, marking a pivotal shift toward safer fire-starting technology. In 1844–1845, brothers Johan Edvard Lundström, a chemist, and Carl Frans Lundström, an entrepreneur, established a match factory in Jönköping, initially producing phosphorus-based matches before focusing on safety variants. Johan refined Pasch's design for co",
+      "completo": "Match Museum The Match Museum , known in Swedish as Tändsticksmuseet , is a specialized institution in Jönköping, Sweden, dedicated to preserving and exhibiting the history of the match industry, from its local origins in the mid-19th century to its global expansion.[1] Housed in the city's original wooden match factory building from 1848, the museum highlights the pivotal role of Jönköping—once home to one-third of its population working in match production—as the cradle of Sweden's dominant match manufacturing sector.[2] Key exhibits include machinery and tools that revolutionized match production, such as the safety match invented by Gustaf Erik Pasch in the 1840s, which replaced toxic white phosphorus with safer red phosphorus to prevent worker poisonings that had previously claimed lives, including children.[2] The collection features thousands of matchboxes and artistic labels depicting historical figures like Mahatma Gandhi and Joseph Stalin, alongside everyday designs that evolved from simple stamps to intricate advertisements reflecting societal changes.[1][2] A central narrative revolves around Ivar Kreuger, the \"Match King,\" who in the 1920s consolidated Swedish factories into the Swedish Match Company, creating a near-monopoly on global production before his empire's collapse in a 1932 financial scandal.[2] The museum also addresses social aspects, such as harsh factory conditions, child labor, and the Matchstick Workers’ Home, which illustrates family life during the industry's peak when around 2,000 people were employed locally.[2] Iconic cultural elements, like Einar Nerman's 1936 \"Solstickepojken\" (Matchstick Boy) label, underscore the industry's charitable contributions, raising over 100 million kronor for aid.[2] Today, while Sweden's match factories have dwindled, production continues sustainably in places like Vetlanda using aspen wood, and the museum offers guided tours, films in English and Swedish, and a shop with match-related souvenirs, emphasizing the blend of industrial innovation, craftsmanship, and historical impact.[1][2] History Origins of Match Production in Jönköping The origins of match production in Jönköping can be traced to the mid-19th century, when Swedish chemist Gustaf Erik Pasch invented the safety match in 1844, patenting a design that replaced the highly toxic yellow phosphorus—previously used in match heads—with non-toxic red phosphorus applied to the striking surface of the box.[3] This innovation addressed severe health risks associated with earlier matches, though initial production costs proved prohibitive, limiting early adoption.[4] Pasch's first safety matches were manufactured on October 1, 1844, marking a pivotal shift toward safer fire-starting technology.[3] In 1844–1845, brothers Johan Edvard Lundström, a chemist, and Carl Frans Lundström, an entrepreneur, established a match factory in Jönköping, initially producing phosphorus-based matches before focusing on safety variants.[4] Johan refined Pasch's design for commercial scalability after the patent expired, incorporating innovations like wax or paraffin dipping to reduce sulfur odor and developing the modern matchbox with a red phosphorus striking strip.[4] Their product earned international acclaim at the 1855 Paris World Exposition, receiving a silver medal for enabling production without exposing workers to phosphorus necrosis, a disfiguring condition prevalent in the industry.[4] By 1848, the brothers constructed their first dedicated factory building along Lake Vättern, solidifying Jönköping's role as an industrial center.[5] This transition from hazardous yellow phosphorus matches—banned for domestic sale in Sweden from July 1, 1901, with export production ceasing by 1920—underscored the move to safer methods.[6] The industry rapidly expanded, with over 150 match factories established across Sweden by the late 19th century, Jönköping emerging as the primary hub due to its factories' mechanization innovations, su"
+    },
+    {
+      "n": 4,
+      "titulo": "The invention of safety matches - Sharing Sweden",
+      "url": "https://sharingsweden.se/materials/the-invention-of-safety-matches",
+      "dominio": "sharingsweden.se",
+      "trecho": "💡!! Enter Swedish chemist Gustaf Erik Pasch, whose invention would come to change fire safety forever in 1844. That’s when he introduced matches that would not self-ignite. 🧠 Pasch’s solution was to remove the white phosphorus from the match and instead incorporate red phosphorus – not quite as flammable – into a striking surface on the outside of the matchbox. His innovation laid the foundation for matches as we know them today. [...] matches were invented, but these were far from safe. They contained white phosphorous – an extremely flammable substance that brought the risk of ignition by simple air contact. White phosphorous is also health hazardous.\" }, { \"type\": \"paragraph\", \"anchorId\": \"\", \"children\": \"💡!! Enter Swedish chemist Gustaf Erik Pasch, whose invention would come to change fire safety forever in 1844. That’s when he introduced matches that would not self-ignite.\" }, { ",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "The Match : from danger to safety – John Walker, inventor of the Friction Match",
+      "url": "https://phillumeny.com/johnwalker/on-line-exhibition-chapter-6",
+      "dominio": "phillumeny.com",
+      "trecho": "The early matches could ignite if they accidentally rubbed together, and there are many reports of people whose clothes caught fire when a box of matches ‘spontaneously’ ignited in their pocket. In 1844 Gustaf Pasch patented a Safety Match in Sweden which used red phosphorous not white. The match would only ignite on a special striking surface coated with red phosphorus, and had no phosphorous on the match head. Another key person in the development of Safety Matches was Anton Schrötter. [...] At the Great Exhibition of 1851 in London we know that William Albright exhibited red phosphorus, and we know that the Lundström brothers from Sweden came to the exhibition and obtained a sample of it. They had opened a match factory at Jönköping in 1844-45 and on returning home they set to work making matches using red phosphorus instead of white.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Por que o palito só pega fogo na caixinha?",
+    "gancho_tela": "O segredo do palito",
+    "assunto_visual": "a safety matchbox",
+    "gancho_imagem_prompt": "a safety matchbox with matches on a wooden table, macro shot",
+    "cenas": [
+      {
+        "fala": "Eles foram inventados na Suécia em mil oitocentos e quarenta e quatro pelo químico Gustaf Erik Pasch.",
+        "tela": "Suécia, 1844",
+        "imagem_prompt": "a vintage wooden matchbox on a rustic table in Sweden"
+      },
+      {
+        "fala": "Antes disso, usavam fósforo branco, que era altamente tóxico e instável e fazia mal para a saúde dos trabalhadores.",
+        "tela": "Perigo antigo",
+        "imagem_prompt": "white chemical powder on a table next to old matches"
+      },
+      {
+        "fala": "A solução dele foi separar os componentes, tirando o fósforo da cabeça do palito.",
+        "tela": "Separar os componentes",
+        "imagem_prompt": "a single matchstick lying next to a matchbox"
+      },
+      {
+        "fala": "Ele colocou o fósforo vermelho bem na superfície de fricção da caixinha.",
+        "tela": "Fósforo vermelho na lixa",
+        "imagem_prompt": "the striking strip of a matchbox showing texture in close-up"
+      }
+    ],
+    "fechamento_fala": "É por isso que o atrito certo faz a mágica acontecer.",
+    "fechamento_tela": "Mágica do *atrito*",
+    "titulo": "Quem inventou o fósforo de segurança?",
+    "descricao": "Os fósforos de segurança que acendem na lixa foram inventados na Suécia em 1844 pelo químico Gustaf Erik Pasch, substituindo o tóxico fósforo branco.",
+    "pergunta": "Você sabia quem tinha inventado isso? 👇",
+    "hashtags": [
+      "fosforo",
+      "invencoes",
+      "historia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Origem",
+    "descricao_final": "Os fósforos de segurança que acendem na lixa foram inventados na Suécia em 1844 pelo químico Gustaf Erik Pasch, substituindo o tóxico fósforo branco.\n\nFontes:\n• superscout.co — https://superscout.co/innovation/safety-match\n• srmml.org — https://www.srmml.org/inventing-fire\n• grokipedia.com — https://grokipedia.com/page/match_museum\n• sharingsweden.se — https://sharingsweden.se/materials/the-invention-of-safety-matches\n• phillumeny.com — https://phillumeny.com/johnwalker/on-line-exhibition-chapter-6\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#fosforo #invencoes #historia #curiosidades"
+  },
+  "duracao_estimada": 34,
+  "alertas": [
+    "gancho longo (9 palavras; o limite é 3 s, umas 8 palavras)"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-05T09:57:27.218Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 385,
+  "mensagens": [
+    385
+  ]
+}

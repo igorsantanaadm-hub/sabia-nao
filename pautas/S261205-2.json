@@ -1,0 +1,164 @@
+{
+  "id": "S261205-2",
+  "criada_em": "2026-12-05T09:57:27.218Z",
+  "status": "aguardando",
+  "tema": "O osso que não se conecta a nenhum outro",
+  "categoria": "corpo humano",
+  "nota": 9,
+  "ideia": {
+    "tema": "O osso que não se conecta a nenhum outro",
+    "categoria": "corpo humano",
+    "fato": "O osso hioide, localizado na garganta humana, é o único osso do esqueleto que não se articula com nenhum outro, estando suspenso apenas por músculos e ligamentos.",
+    "por_que_surpreende": "Desafia o que aprendemos sobre esqueletos rígidos, sendo fundamental para a fala e a deglutição.",
+    "busca": "hyoid bone does not connect to other bones",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "sugestao_do_dono": false,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O osso hioide, localizado na garganta humana, não se articula diretamente com nenhum outro osso, estando suspenso por músculos e ligamentos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "independentes": 5,
+        "primaria": true
+      },
+      {
+        "texto": "Ele está suspenso a partir dos processos estiloides dos ossos temporais por meio dos ligamentos estiloídeos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          4
+        ],
+        "independentes": 2,
+        "primaria": true
+      },
+      {
+        "texto": "O osso hioide tem o formato de U ou de ferradura e serve como ponto de fixação para a língua e músculos da cavidade oral, laringe e faringe.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O osso hioide, localizado na garganta humana, não se articula diretamente com nenhum outro osso do esqueleto, estando suspenso apenas por músculos e ligamentos.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "Todas as afirmações centrais e detalhes de suporte sobre a suspensão por ligamentos e localização estão amplamente confirmados pelas fontes científicas fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Hyoid Bone - Physiopedia",
+      "url": "https://www.physio-pedia.com/Hyoid_Bone",
+      "dominio": "physio-pedia.com",
+      "trecho": "The hyoid has no direct articulation with other bones; it is only connected distantly to other bones by muscles or ligaments.[\\[1\\]]( cite note-1). The hyoid serves as an attachment structure for the tongue and muscles on the floor of the oral cavity above, the larynx below, and the epiglottis and pharynx behind.[\\[2\\]]( cite note-:0-2) It is suspended from the styloid processes of the temporal bones by the stylohyoid ligaments.[\\[3\\]]( cite note-3) It aids in tongue movement and deglutition.",
+      "completo": "Hyoid Bone Description Locaion of the hyoid bone in a 3d animation The hyoid bone is a horseshoe-shaped structure located at the root of the tongue in the anterior neck between the lower jaw and the largest cartilage of the larynx - the thyroid cartilage. The hyoid has no direct articulation with other bones; it is only connected distantly to other bones by muscles or ligaments.[\\[1\\]]( cite note-1). The hyoid serves as an attachment structure for the tongue and muscles on the floor of the oral cavity above, the larynx below, and the epiglottis and pharynx behind.[\\[2\\]]( cite note-:0-2) It is suspended from the styloid processes of the temporal bones by the stylohyoid ligaments.[\\[3\\]]( cite note-3) It aids in tongue movement and deglutition. Structure The hyoid is an irregular bone composed of a body, a pair of greater horns (greater cornua) and a pair of lesser horns( lesser cornua): Body – the central part of the bone. It provides origin and insertion to some muscles. Greater horn – projects posteriorly, superiorly, and laterally from each end of the body. It acts as a site of attachment for numerous neck muscles. Lesser horn – small projections from the superior aspect of the hyoid bone, near the origin of the greater horn. The stylohyoid ligament is attached to the apex of each horn. Muscle attachments The hyoid bone has many muscles attached to it.[\\[4\\]]( cite note-4) Oral Cavity and Pharynx - Middle pharyngeal constrictor - Hyoglossus - Genioglossus Suprahyoid - Digastric - Stylohyoid - Geniohyoid - Mylohyoid <!--THE END-- - Thyrohyoid - Omohyoid - Sternohyoid Ligament Attachments Three main ligaments attach to the hyoid bone. - Stylohyoid ligament - Thyrohyoid membrane - Hyoepiglottic ligament For more on the hyoid bone, see the video below Clinical relevance Fractures of the hyoid are relatively rare due to it's position below the mandible. However, they are characteristically associated with strangulation. They can also occur as a result of trauma, presenting with pain in speaking, odynophagia and dyspnoea. The hyoid plays an integral role in the upper airway the movement and depression of the hyoid have been implicated in obstructive sleep apnea.[\\[6\\]]( cite note-6) References 1. ↑ Kenhub GmbH. Hyoid bone: Anatomy and function Kenhub. Available from: https://www.kenhub.com/en/library/anatomy/hyoid-bone (accessed 22 April 2022). 2. ↑ The Hyoid Bone - Structure - Attachments - TeachMeAnatomy. Available from: https://teachmeanatomy.info/neck/bones/hyoid-bone/ (accessed 22 April 2022). 3. ↑ Keith LM, Arthur FD, Anne A. Clinically oriented anatomy. 8. Philadelphia. Lippincott Williams and Wilkins. 2017. 4. ↑ Shaw SM, Martino R. The Normal Swallow. Otolaryngologic Clinics of North America. 2013; 46(6), 937–956. 5. ↑ Nexus Medical Media. HYOID BONE AND HYOID MUSCLES. Available from: http://www.youtube.com/watch?v= QRiSwFgfQS8\\[last accessed 30/12/2024] 6. ↑ Sforza, Emilia et al. Upper Airway Collapsibility and Cephalometric Variables in Patients with Obstructive Sleep Apnea . American Journal of Respiratory and Critical Care Medicine. 2000; 161(2): 347–352."
+    },
+    {
+      "n": 2,
+      "titulo": "Hyoid bone | Description, Anatomy, & Function | Britannica",
+      "url": "https://www.britannica.com/science/hyoid-bone",
+      "dominio": "britannica.com",
+      "trecho": "hyoid bone is a U-shaped bone at the base of the tongue, between the lower jaw and voice box, that serves as an attachment for the tongue and other oral cavity muscles. It consists of a body and two pairs of horns called the greater and lesser cornua. The hyoid doesn't connect to other bones. The body forms the central part of the U-shape, while the greater cornua make up the U's limbs, and the lesser cornua are small projections where the body and greater cornua join. The hyoglossus muscles [...] hyoid bone is a U-shaped bone in the front of the neck, at the root of the tongue, between the lower jaw and the voice box. It consists of a body, greater cornua, and lesser cornua and serves as an attachment for the tongue and oral cavity muscles. The hyoid bone doesn't connect to other bones and facilitates mastication, swallowing, and voice production. During swallowing, the hyoid bone, tong",
+      "completo": "Related Topics: bone tongue lesser cornua greater cornua Preferred Source tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews. verified Cite Illustration of the human hyoid bone showing its body, greater horns, and lesser horns, alongside a diagram of its location in the neck above the thyroid cartilage and trachea. hyoid bone - What is the hyoid bone? The hyoid bone is a U-shaped bone in the front of the neck, at the root of the tongue, between the lower jaw and the voice box. It consists of a body, greater cornua, and lesser cornua and serves as an attachment for the tongue and oral cavity muscles. The hyoid bone doesn't connect to other bones and facilitates mastication, swallowing, and voice production. During swallowing, the hyoid bone, tongue, and larynx move upward rapidly.2 Britannica SourcesCreated from Britannica articlesusing AI. AI can make mistakes, so verify using Britannica articles. - Where is the hyoid bone located in the body? The hyoid bone is in the front of the neck, at the tongue's base, between the lower jaw and the voice box (larynx). Its primary job is to hold the tongue in place. The hyoid doesn't connect to any other bones. The hyoid is U-shaped and consists of a body, greater horns, and lesser horns. When swallowing, the hyoid bone, tongue, and larynx move upward rapidly. 2 Britannica SourcesCreated from Britannica articlesusing AI. AI can make mistakes, so verify using Britannica articles. - What does the hyoid bone look like? The hyoid bone is a U-shaped bone at the base of the tongue, between the lower jaw and voice box, that serves as an attachment for the tongue and other oral cavity muscles. It consists of a body and two pairs of horns called the greater and lesser cornua. The hyoid doesn't connect to other bones. The body forms the central part of the U-shape, while the greater cornua make up the U's limbs, and the lesser cornua are small projections where the body and greater cornua join. The hyoglossus muscles originate from the greater cornua and body, while the geniohyoid muscles connect to the body of the hyoid.3 Britannica SourcesCreated from Britannica articlesusing AI. AI can make mistakes, so verify using Britannica articles. - How is the hyoid bone different from other bones in the body? The hyoid bone, found at the base of the tongue in the front of the neck, differs significantly from other bones in the body because it has no articulation with other bones. The hyoid is U-shaped and serves primarily as an attachment structure for the tongue and muscles in the oral cavity. This positioning and lack of direct connection to other bones gives it a unique anchoring function, crucial for mastication, swallowing, and voice production.3 Britannica SourcesCreated from Britannica articlesusing AI. AI can make mistakes, so verify using Britannica articles. - What is the function of the hyoid bone? The primary function of the hyoid bone is to act as an attachment point for the tongue and for muscles in the floor of the oral cavity. The hyoid bone is U-shaped and is located at the base of the tongue in the front of the neck, between the lower jaw and the voice box. The hyoid bone is made up of a body, a pair of larger horns (greater cornua), and a pair of smaller horns (lesser cornua). The hyoid bone plays an important role in voice production, mastication, and swallowing. The hyoglossus muscles originate on each side from the whole length of the greater cornua and also from the body of the hyoid. The hyoid bone anchors them when they contract to depress the tongue and widen the oral cavity. 3 Britannica SourcesCreated from Britannica articlesusing AI. AI can make mistakes, so verify using Britannica articles. - How does the hyoid bone help with speaking and swallowing? The hyoid bone is a U-shaped bone at the base of the tongue, between the lower jaw and voice box. It serves as an attachment for the tongue and other oral"
+    },
+    {
+      "n": 3,
+      "titulo": "Hyoid bone Facts for Kids",
+      "url": "https://kids.kiddle.co/Hyoid_bone",
+      "dominio": "kids.kiddle.co",
+      "trecho": "What makes the hyoid bone so unique? Unlike almost every other bone in your body, it doesn't directly connect to any other bones! Instead, it's held in place by muscles and tough tissues called ligaments. These muscles pull on the hyoid bone from the front, back, and bottom. This special setup helps your tongue move and allows you to swallow food and drinks. The hyoid bone also provides a place for muscles of your mouth, tongue, and throat to attach. [...] The lesser horns are smaller and shaped like tiny cones. They are attached to the points where the body and the greater horns meet. These small horns are connected to the main bone by tough, flexible tissue. Sometimes, as people get older, these connections can become solid bone. The tip of each lesser horn is where a ligament called the stylohyoid ligament attaches.",
+      "completo": "Kiddle encyclopediaarticles (including the article images and facts) can be freely used under Attribution-ShareAlikelicense, unless stated otherwise. Cite this article: Hyoid bone Facts for Kids. Kiddle Encyclopedia. --- --- Bone: Hyoid --- --- 712 Hyoid Bone.jpg The hyoid bone , present at the front of the neck, has a body and two sets of horns Latin os hyoideum Precursor Second and third branchial arch The hyoid bone is a special bone found in the front of your neck, right between your chin and your voice box (larynx). It's shaped a bit like a horseshoe. When you're resting, it sits between your jawbone and the third bone in your neck (a cervical vertebra). What makes the hyoid bone so unique? Unlike almost every other bone in your body, it doesn't directly connect to any other bones! Instead, it's held in place by muscles and tough tissues called ligaments. These muscles pull on the hyoid bone from the front, back, and bottom. This special setup helps your tongue move and allows you to swallow food and drinks. The hyoid bone also provides a place for muscles of your mouth, tongue, and throat to attach. Its name comes from an ancient Greek word, hyoeides , which means \"shaped like the letter upsilon (υ)\". The hyoid bone is considered an irregular bone because it doesn't have a simple shape like a long bone or a flat bone. It has a main central part called the body . From the body, two pairs of parts stick out, like horns on an animal. These are called the greater horns and the lesser horns . The body is the central and largest part of the hyoid bone. The \"horns\" are two sections of bone that stick out from each side of the hyoid body. The greater horns are the larger pair. They extend backward from the outer edges of the body. They are somewhat flat and get narrower towards their ends. Many important muscles attach to these horns, including those that help you move your tongue and swallow. The lesser horns are smaller and shaped like tiny cones. They are attached to the points where the body and the greater horns meet. These small horns are connected to the main bone by tough, flexible tissue. Sometimes, as people get older, these connections can become solid bone. The tip of each lesser horn is where a ligament called the stylohyoid ligament attaches. The hyoid bone starts to form from special structures in a developing baby called pharyngeal arches. The second pharyngeal arch helps form the lesser horns and the upper part of the hyoid body. The third pharyngeal arch forms the greater horns and the lower part of the body. The hyoid bone hardens (ossifies) from six different spots. The greater horns start to harden first, even before birth. The body hardens shortly after, and the lesser horns harden during the first year or two after a baby is born. For a long time, the connections between the body and the greater horns are flexible, made of connective tissue. But usually, by middle age, these connections become solid bone. The hyoid bone gets its blood supply from the lingual artery. This artery runs down from your tongue to the greater horns of the bone, bringing it the nutrients and oxygen it needs. The hyoid bone is found in many mammals, not just humans. It plays a big role in allowing a wide range of movements for your tongue, throat (pharynx), and voice box (larynx). By holding these parts in place, it helps you make many different sounds and speak. Scientists once thought that the position of the hyoid bone was the main reason humans could speak so well. However, we now know that other animals, like Neanderthals, also had a similar hyoid bone, suggesting they might have had speech abilities too. Recent studies also show that the hyoid bone is very important for swallowing. It's believed that this bone developed in mammals along with the ability for babies to drink milk from their mothers. Many muscles attach to the hyoid bone, helping it perform its important jobs. These muscles are grouped by whether they are above "
+    },
+    {
+      "n": 4,
+      "titulo": "Hyoid Bone - an overview",
+      "url": "https://sciencedirect.com/topics/veterinary-science-and-veterinary-medicine/hyoid-bone",
+      "dominio": "sciencedirect.com",
+      "trecho": "The hyoid bone is located in the neck and can be palpated immediately above the thyroid cartilage (the protuberance on the anterior surface of the neck). It is the only bone in the body that does not articulate with another bone. Instead, it is suspended from the tips of the styloid processes of the temporal bones by the stylohyoid ligaments. The hyoid gives attachment to a variety of muscles and ligaments that connect it to the cranium, mandible, tongue, larynx, pharynx, sternum, and [...] The hyoid bone is defined as a U-shaped bone located in the neck that does not articulate with any other bone and is suspended by ligaments from the temporal bones. It provides attachment for various muscles and ligaments connecting it to structures such as the tongue, larynx, and mandible. AI generated definition based on:Human Osteology (Third Edition), 2012 How useful is this definition? [...] The ",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Hyoid Bone – Location, Functions, Anatomy, & Labeled Diagram",
+      "url": "https://www.theskeletalsystem.net/skull-bones/hyoid-bone.html",
+      "dominio": "theskeletalsystem.net",
+      "trecho": "Articulations The hyoid bone does not articulate with any other bone directly. Instead, it is connected to adjacent bones by muscular and ligamentous attachments. Attachments Here is a list of the muscles and ligaments that the hyoid bone attaches to. Muscles Several muscles originate from and insert into the hyoid bone. They are as follows: I. Muscles originating from the hyoid bone [...] It is one of the most unique bones in the human body as it does not directly articulate with any other bone, having only muscular, ligamentous, and cartilaginous attachments. Due to this, it is referred to as a free-floating or sesamoid bone. Where is the Hyoid Bone Located [...] The bone is located in the mid-neck region, between the mandible and the thyroid cartilage, anterior to the pharynx and epiglottis at the level of the third cervical vertebra (C3). It remains suspended from the tips of the sty",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "Existe um osso solto na sua garganta.",
+    "gancho_tela": "Osso solto!",
+    "assunto_visual": "the hyoid bone",
+    "gancho_imagem_prompt": "A close-up 3D medical illustration of a human neck showing the hyoid bone floating",
+    "cenas": [
+      {
+        "fala": "O osso hioide fica na garganta humana e tem o formato de uma ferradura.",
+        "tela": "Formato de ferradura",
+        "imagem_prompt": "An isolated horseshoe-shaped hyoid bone on a clean background"
+      },
+      {
+        "fala": "Ele não se articula diretamente com nenhum outro osso de todo o esqueleto.",
+        "tela": "Sem ligar a outros ossos",
+        "imagem_prompt": "The hyoid bone floating independently without touching any other skeletal bones"
+      },
+      {
+        "fala": "Ele fica suspenso apenas por músculos e ligamentos.",
+        "tela": "Suspenso por músculos",
+        "imagem_prompt": "The hyoid bone connected only by muscles and ligaments in the throat"
+      },
+      {
+        "fala": "Ele se liga aos processos estiloides dos ossos temporais por meio dos ligamentos estiloídeos.",
+        "tela": "Ligamentos estiloídeos",
+        "imagem_prompt": "The hyoid bone connected to the temporal bones by stylohyoid ligaments"
+      },
+      {
+        "fala": "Ele serve como ponto de fixação para a língua e músculos da cavidade oral, laringe e faringe.",
+        "tela": "Fixa a língua",
+        "imagem_prompt": "The hyoid bone acting as an anchor for the tongue and throat muscles"
+      }
+    ],
+    "fechamento_fala": "Já imaginou ter um osso que não encosta em nenhum outro?",
+    "fechamento_tela": "Sem *contato*!",
+    "titulo": "O osso solto na sua garganta",
+    "descricao": "O osso hioide na garganta humana não se articula diretamente com nenhum outro osso do esqueleto.",
+    "pergunta": "Você sabia que tinha um osso solto na garganta? 👇",
+    "hashtags": [
+      "corpo",
+      "anatomia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Corpo",
+    "descricao_final": "O osso hioide na garganta humana não se articula diretamente com nenhum outro osso do esqueleto.\n\nFontes:\n• physio-pedia.com — https://www.physio-pedia.com/Hyoid_Bone\n• britannica.com — https://www.britannica.com/science/hyoid-bone\n• kids.kiddle.co — https://kids.kiddle.co/Hyoid_bone\n• sciencedirect.com — https://sciencedirect.com/topics/veterinary-science-and-veterinary-medicine/hyoid-bone\n• theskeletalsystem.net — https://www.theskeletalsystem.net/skull-bones/hyoid-bone.html\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#corpo #anatomia #curiosidades"
+  },
+  "duracao_estimada": 35,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-05T09:57:27.218Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 384,
+  "mensagens": [
+    384
+  ]
+}
