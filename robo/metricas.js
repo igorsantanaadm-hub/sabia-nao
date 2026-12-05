@@ -1,5 +1,6 @@
 // 📊 Robô Sabia Não? — MÉTRICAS (só leitura). Roda todo dia antes do resumo das 21h37.
-// Instagram e Facebook: API oficial da Meta. TikTok e YouTube: API do Buffer (04/12, como no Giro 60).
+// Instagram e Facebook: API oficial da Meta. TikTok e YouTube: API do Buffer (04/12, como no Giro 60);
+// YouTube com reserva direto na YouTube Data API (05/12, robo/youtube.js).
 // Também grava os seguidores de cada rede (robo/seguidores.js → dados/seguidores.jsonl).
 // Para cada vídeo publicado no Instagram/Facebook nos últimos 30 dias, lê os números e acrescenta
 // UMA linha por vídeo e por rede em dados/metricas.jsonl (só acrescenta, nunca apaga).
@@ -15,8 +16,26 @@ const c = require('./comum');
 const DIAS = 30;   // depois de 30 dias o número quase não muda: para de ler
 const IG_METRICAS = ['views', 'reach', 'likes', 'comments', 'shares', 'saved', 'total_interactions',
   'ig_reels_avg_watch_time', 'ig_reels_video_view_total_time'];
+// 05/12: + reações por tipo e "ações sociais" (comentários e compartilhamentos). Só precisam de read_insights,
+// que o token já tem; viram likes/comments/shares na linha (facebookSociais), nomes que a central entende.
 const FB_METRICAS = ['blue_reels_play_count', 'fb_reels_total_plays', 'post_impressions_unique',
-  'post_video_avg_time_watched', 'post_video_view_time', 'post_video_social_actions'];
+  'post_video_avg_time_watched', 'post_video_view_time', 'post_video_social_actions', 'post_video_likes_by_reaction_type'];
+
+// Facebook: as duas métricas "de objeto" viram números simples (puro, testável).
+// post_video_likes_by_reaction_type = { REACTION_LIKE: 3, REACTION_LOVE: 1 } → likes = 4
+// post_video_social_actions = { SHARE: 2, COMMENT: 5 } → shares = 2, comments = 5 ({} = ninguém comentou nem compartilhou)
+function facebookSociais(valores) {
+  const out = {};
+  const soma = (o, filtro) => Object.entries(o).filter(([k]) => filtro(k)).reduce((t, [, v]) => t + (Number(v) || 0), 0);
+  const reacoes = valores && valores.post_video_likes_by_reaction_type;
+  if (reacoes && typeof reacoes === 'object') out.likes = soma(reacoes, () => true);
+  const acoes = valores && valores.post_video_social_actions;
+  if (acoes && typeof acoes === 'object') {
+    out.comments = soma(acoes, k => /comment/i.test(k));
+    out.shares = soma(acoes, k => /share/i.test(k));
+  }
+  return out;
+}
 
 // pautas com post no Instagram/Facebook publicado há menos de DIAS dias (puro, testável)
 function paraColetar(pautas, agora = new Date(), dias = DIAS) {
@@ -38,7 +57,7 @@ function paraColetarBuffer(pautas, agora = new Date(), dias = DIAS) {
     if (!b || !b.id) continue;
     const quando = Date.parse(b.quando || b.criado_em || '');
     if (!quando || agora - quando > dias * 86400000 || quando > +agora) continue;
-    lista.push({ pauta: p, rede, id: String(b.id), horas: Math.round((agora - quando) / 3600000) });
+    lista.push({ pauta: p, rede, id: String(b.id), horas: Math.round((agora - quando) / 3600000), quando: new Date(quando).toISOString() });
   }
   return lista;
 }
@@ -79,11 +98,13 @@ async function lerBuffer(b, id) {
 }
 
 // TikTok e YouTube: uma linha por post, no mesmo formato do Giro 60 ({ ..., numeros: {...}, bruto: {...} } ou { ..., erro })
+// YouTube: se o Buffer falhar, pergunta direto ao YouTube (robo/youtube.js, 05/12) e marca fonte: "youtube"
 async function coletarBuffer(pautas) {
   const itens = paraColetarBuffer(pautas);
   if (!itens.length) return 0;
   if (!process.env.BUFFER_API_KEY) { c.log('Buffer: sem BUFFER_API_KEY, TikTok e YouTube ficam de fora'); return 0; }
   const b = require('./buffer');
+  const cfg = c.lerConfig();
   let gravados = 0;
   for (const it of itens) {
     const linha = registro(it, {});
@@ -93,6 +114,14 @@ async function coletarBuffer(pautas) {
       gravados++;
     } catch (e) {
       linha.erro = String(e.message).slice(0, 300);
+      if (it.rede === 'youtube' && process.env.YOUTUBE_API_KEY) {
+        try {
+          const y = await require('./youtube').numerosDoVideo(cfg, it.quando);
+          delete linha.erro;
+          Object.assign(linha, { post: it.id, numeros: y.numeros, bruto: y.bruto, fonte: 'youtube', youtube_video: y.video });
+          gravados++;
+        } catch (e2) { linha.erro += ' | direto no YouTube: ' + String(e2.message).slice(0, 200); }
+      }
     }
     c.log('  ' + it.pauta.id + ' ' + it.rede + ': ' + (linha.erro ? 'sem números (' + linha.erro + ')' : JSON.stringify(linha.numeros)));
     c.acrescentarJsonl(c.ARQ.metricas, linha);
@@ -183,6 +212,7 @@ async function principal() {
         falhas = r.falhas;
       } else {
         ({ valores, falhas } = await lerInsights(meta.api, '/' + it.id + '/video_insights', FB_METRICAS));
+        Object.assign(valores, facebookSociais(valores));
       }
       if (semPermissao(falhas)) faltaPermissao = true;
       if (Object.keys(valores).length) { c.acrescentarJsonl(c.ARQ.metricas, registro(it, valores)); gravados++; }
@@ -199,4 +229,4 @@ async function principal() {
 }
 
 if (require.main === module) principal().catch(async e => { await c.avisarErro('métricas', e); process.exit(1); });
-module.exports = { paraColetar, paraColetarBuffer, numerosBuffer, juntar, lerInsights, registro, textoResumo, semPermissao, IG_METRICAS, FB_METRICAS };
+module.exports = { paraColetar, paraColetarBuffer, numerosBuffer, facebookSociais, juntar, lerInsights, registro, textoResumo, semPermissao, IG_METRICAS, FB_METRICAS };
