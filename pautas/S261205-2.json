@@ -1,7 +1,7 @@
 {
   "id": "S261205-2",
   "criada_em": "2026-12-05T09:57:27.218Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "O osso que não se conecta a nenhum outro",
   "categoria": "corpo humano",
   "nota": 9,
@@ -155,10 +155,16 @@
     {
       "ts": "2026-12-05T09:57:27.218Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-05T10:26:45.685Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 384,
   "mensagens": [
     384
-  ]
+  ],
+  "aprovada_em": "2026-12-05T10:26:45.685Z",
+  "producao_pedida": "2026-12-05T10:26:45.685Z"
 }

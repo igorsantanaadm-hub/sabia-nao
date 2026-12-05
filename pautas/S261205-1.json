@@ -1,7 +1,7 @@
 {
   "id": "S261205-1",
   "criada_em": "2026-12-05T09:57:27.218Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A cor da pele dos ursos polares",
   "categoria": "animais",
   "nota": 9.3,
@@ -183,10 +183,16 @@
     {
       "ts": "2026-12-05T09:57:27.218Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-05T10:26:44.468Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 383,
   "mensagens": [
     383
-  ]
+  ],
+  "aprovada_em": "2026-12-05T10:26:44.468Z",
+  "producao_pedida": "2026-12-05T10:26:44.468Z"
 }
