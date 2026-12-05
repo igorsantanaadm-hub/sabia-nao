@@ -1,7 +1,7 @@
 {
   "id": "S261205-1",
   "criada_em": "2026-12-05T09:57:27.218Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A cor da pele dos ursos polares",
   "categoria": "animais",
   "nota": 9.3,
@@ -191,6 +191,10 @@
     {
       "ts": "2026-12-05T10:31:37.371Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-05T10:47:05.319Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 383,
@@ -229,6 +233,7 @@
     "problemas": [],
     "avisos_imagem": [],
     "fotos_banco": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-05T10:47:05.319Z"
   }
 }
