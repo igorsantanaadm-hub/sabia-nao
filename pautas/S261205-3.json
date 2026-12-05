@@ -163,6 +163,14 @@
     {
       "ts": "2026-12-05T11:00:20.558Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-05T11:02:11.562Z",
+      "acao": "refazer vídeo"
+    },
+    {
+      "ts": "2026-12-05T11:02:13.030Z",
+      "acao": "refazer vídeo"
     }
   ],
   "telegram_msg": 385,
@@ -171,7 +179,7 @@
     396
   ],
   "aprovada_em": "2026-12-05T10:48:29.929Z",
-  "producao_pedida": "2026-12-05T10:48:29.929Z",
+  "producao_pedida": "2026-12-05T11:02:13.030Z",
   "serie_numero": 4,
   "video": {
     "produzido_em": "2026-12-05T11:00:20.558Z",
