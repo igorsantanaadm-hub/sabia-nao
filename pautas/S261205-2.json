@@ -1,7 +1,7 @@
 {
   "id": "S261205-2",
   "criada_em": "2026-12-05T09:57:27.218Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "O osso que não se conecta a nenhum outro",
   "categoria": "corpo humano",
   "nota": 9,
@@ -159,12 +159,52 @@
     {
       "ts": "2026-12-05T10:26:45.685Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-05T10:46:45.844Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 384,
   "mensagens": [
-    384
+    384,
+    390
   ],
   "aprovada_em": "2026-12-05T10:26:45.685Z",
-  "producao_pedida": "2026-12-05T10:26:45.685Z"
+  "producao_pedida": "2026-12-05T10:26:45.685Z",
+  "serie_numero": 2,
+  "video": {
+    "produzido_em": "2026-12-05T10:46:45.844Z",
+    "duracao": 35.333333,
+    "tamanho_mb": 5.8,
+    "file_id": "BAACAgEAAxkDAAIBhmsT65Vfy2HlW4REEunSzJQ9NWf1AAJECwAC74KgRI-gicZ2f0G3PQQ",
+    "telegram_msg": 390,
+    "prompts": [
+      "A close-up 3D medical illustration of a human neck showing the hyoid bone floating",
+      "An isolated horseshoe-shaped hyoid bone on a clean background",
+      "The hyoid bone floating independently without touching any other skeletal bones",
+      "The hyoid bone connected only by muscles and ligaments in the throat",
+      "The hyoid bone connected to the temporal bones by stylohyoid ligaments",
+      "The hyoid bone acting as an anchor for the tongue and throat muscles"
+    ],
+    "minutos_producao": 14.4,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-saltitante.mp3",
+      "id": "propria-saltitante",
+      "titulo": "Sabia Não? — saltitante",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [
+      "gancho: anatomia incorreta do osso hioide e presenca de pequenos cranios flutuantes",
+      "cena 2: nao mostra o osso hioide isolado, mostra cranios"
+    ],
+    "fotos_banco": [],
+    "versao": 1
+  }
 }
