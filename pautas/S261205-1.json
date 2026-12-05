@@ -1,7 +1,7 @@
 {
   "id": "S261205-1",
   "criada_em": "2026-12-05T09:57:27.218Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A cor da pele dos ursos polares",
   "categoria": "animais",
   "nota": 9.3,
@@ -187,12 +187,48 @@
     {
       "ts": "2026-12-05T10:26:44.468Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-05T10:31:37.371Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 383,
   "mensagens": [
-    383
+    383,
+    389
   ],
   "aprovada_em": "2026-12-05T10:26:44.468Z",
-  "producao_pedida": "2026-12-05T10:26:44.468Z"
+  "producao_pedida": "2026-12-05T10:26:44.468Z",
+  "serie_numero": 8,
+  "video": {
+    "produzido_em": "2026-12-05T10:31:37.371Z",
+    "duracao": 31.533333,
+    "tamanho_mb": 6.4,
+    "file_id": "BAACAgEAAxkDAAIBhWsT6AiuGWru2nVkw3KzNPK-iqZzAAJBCwAC74KgRIsPQztLtTP7PQQ",
+    "telegram_msg": 389,
+    "prompts": [
+      "A close-up of a polar bear standing against a snowy background",
+      "A close-up of polar bear fur showing translucent strands",
+      "A polar bear with its black skin visible beneath the fur",
+      "A newborn polar bear cub with pink skin lying on snow",
+      "A polar bear walking on a glacier under bright sunlight"
+    ],
+    "minutos_producao": 4.2,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-descoberta.mp3",
+      "id": "propria-descoberta",
+      "titulo": "Sabia Não? — descoberta",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [],
+    "fotos_banco": [],
+    "versao": 1
+  }
 }
