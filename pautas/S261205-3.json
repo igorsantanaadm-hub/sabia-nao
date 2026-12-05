@@ -1,7 +1,7 @@
 {
   "id": "S261205-3",
   "criada_em": "2026-12-05T09:57:27.218Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A origem do fósforo de segurança",
   "categoria": "objetos do dia a dia",
   "nota": 8,
@@ -155,10 +155,16 @@
     {
       "ts": "2026-12-05T09:57:27.218Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-05T10:48:29.929Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 385,
   "mensagens": [
     385
-  ]
+  ],
+  "aprovada_em": "2026-12-05T10:48:29.929Z",
+  "producao_pedida": "2026-12-05T10:48:29.929Z"
 }

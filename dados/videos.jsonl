@@ -153,3 +153,5 @@
 {"video_id":"S261205-2","data":"2026-12-05T10:46:45.844Z","status":"aguardando_aprovacao","categoria":"corpo humano","duracao":35.333333,"gancho":"Existe um osso solto na sua garganta.","titulo":"O osso solto na sua garganta","cenas":5,"imagens":6,"minutos_producao":14.4,"trilha":"propria-saltitante.mp3"}
 {"video_id":"S261205-1","data":"2026-12-05T10:47:05.319Z","status":"aprovado","titulo":"A verdadeira cor do urso polar","duracao":31.533333,"categoria":"animais"}
 {"video_id":"S261205-2","data":"2026-12-05T10:47:50.879Z","status":"aprovado","titulo":"O osso solto na sua garganta","duracao":35.333333,"categoria":"corpo humano"}
+{"video_id":"S261205-1","data":"2026-12-05T10:48:34.341Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-06T15:00:00.000Z","titulo":"A verdadeira cor do urso polar"}
+{"video_id":"S261205-1","data":"2026-12-05T10:48:35.005Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-06T15:00:00.000Z","titulo":"A verdadeira cor do urso polar"}
