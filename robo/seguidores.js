@@ -53,9 +53,9 @@ async function instagramEFacebook() {
   return out;
 }
 
-async function youtube(cfg) {
-  const chave = String(process.env.YOUTUBE_API_KEY || '').trim();
-  if (!chave) throw new Error('sem YOUTUBE_API_KEY (chave grátis da YouTube Data API; veja docs/youtube.md)');
+// id do canal do YouTube: config.yml → youtube_canal_id ou, sem ele, pelo nome do canal no Buffer
+// (também usado pelas métricas por vídeo: robo/youtube.js)
+async function idCanalYoutube(cfg) {
   let id = String(cfg.youtube_canal_id || '').trim();
   if (!id) {
     const nome = String((cfg.buffer_auto || {}).youtube || '').trim();
@@ -70,6 +70,13 @@ async function youtube(cfg) {
     id = canalYoutube(lista, nome);
     if (!id) throw new Error('não achei o canal "' + nome + '" do YouTube no Buffer');
   }
+  return id;
+}
+
+async function youtube(cfg) {
+  const chave = String(process.env.YOUTUBE_API_KEY || '').trim();
+  if (!chave) throw new Error('sem YOUTUBE_API_KEY (chave grátis da YouTube Data API; veja docs/youtube.md)');
+  const id = await idCanalYoutube(cfg);
   const url = 'https://www.googleapis.com/youtube/v3/channels?part=statistics&id=' + encodeURIComponent(id) + '&key=' + encodeURIComponent(chave);
   const r = await c.buscar(url, {}, 30000);
   const j = await r.json().catch(() => ({}));
@@ -110,4 +117,4 @@ if (require.main === module) {
   coletar().then(r => { if (!r.gravadas.length && r.erros.length) throw new Error(r.erros.join('; ')); })
     .catch(async e => { await c.avisarErro('seguidores', e); process.exit(1); });
 }
-module.exports = { coletar, diaBR, jaGravadas, numero, canalYoutube, ARQ };
+module.exports = { coletar, diaBR, jaGravadas, numero, canalYoutube, idCanalYoutube, ARQ };
