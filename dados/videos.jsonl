@@ -158,3 +158,5 @@
 {"video_id":"S261205-3","data":"2026-12-05T11:00:20.559Z","status":"aguardando_aprovacao","categoria":"objetos do dia a dia","duracao":34.966667,"gancho":"Por que o palito só pega fogo na caixinha?","titulo":"Quem inventou o fósforo de segurança?","cenas":4,"imagens":5,"minutos_producao":11.1,"trilha":"propria-alegre.mp3"}
 {"video_id":"S261130-2","data":"2026-12-05T12:17:40.112Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-07T15:00:00.000Z","titulo":"Quem inventou o papel higiênico perfurado?"}
 {"video_id":"S261130-2","data":"2026-12-05T12:17:40.778Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-07T15:00:00.000Z","titulo":"Quem inventou o papel higiênico perfurado?"}
+{"video_id":"S261201-3","data":"2026-12-05T12:18:54.899Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-08T15:00:00.000Z","titulo":"Neve que cai do céu em Plutão"}
+{"video_id":"S261201-3","data":"2026-12-05T12:18:55.543Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-08T15:00:00.000Z","titulo":"Neve que cai do céu em Plutão"}
