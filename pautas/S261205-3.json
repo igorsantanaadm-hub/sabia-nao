@@ -1,7 +1,7 @@
 {
   "id": "S261205-3",
   "criada_em": "2026-12-05T09:57:27.218Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "A origem do fósforo de segurança",
   "categoria": "objetos do dia a dia",
   "nota": 8,
@@ -159,12 +159,69 @@
     {
       "ts": "2026-12-05T10:48:29.929Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-05T11:00:20.558Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 385,
   "mensagens": [
-    385
+    385,
+    396
   ],
   "aprovada_em": "2026-12-05T10:48:29.929Z",
-  "producao_pedida": "2026-12-05T10:48:29.929Z"
+  "producao_pedida": "2026-12-05T10:48:29.929Z",
+  "serie_numero": 4,
+  "video": {
+    "produzido_em": "2026-12-05T11:00:20.558Z",
+    "duracao": 34.966667,
+    "tamanho_mb": 8.3,
+    "file_id": "BAACAgEAAxkDAAIBjGsT7sQAATXUW2NrQ8ABNFB2-WmHYAACRgsAAu-CoET6cfCQscw9zj0E",
+    "telegram_msg": 396,
+    "prompts": [
+      "a safety matchbox with matches on a wooden table, macro shot",
+      "a vintage wooden matchbox on a rustic table in Sweden",
+      "white chemical powder on a table next to old matches",
+      "a single matchstick lying next to a matchbox",
+      "the striking strip of a matchbox showing texture in close-up"
+    ],
+    "minutos_producao": 11.1,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-alegre.mp3",
+      "id": "propria-alegre",
+      "titulo": "Sabia Não? — alegre",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "ukulele com palmas (116 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [
+      "cena 2: aparecem bichos estranhos que a descrição não cita, anatomia incorreta dos animais",
+      "cena 3: aparece um bicho de outra espécie que a descrição não cita, muitos animais presentes que nao foram pedidos",
+      "cena 4: o objeto principal da descrição não aparece, aparecem bichos estranhos no lugar do riscador de fósforo"
+    ],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "Wooden match stick background",
+        "autor": "",
+        "licenca": "cc0",
+        "pagina": "https://www.rawpixel.com/image/6035023/photo-image-background-aesthetic-public-domain",
+        "acervo": "rawpixel"
+      },
+      {
+        "imagem": "cena 1",
+        "titulo": "Wooden match stick background",
+        "autor": "",
+        "licenca": "cc0",
+        "pagina": "https://www.rawpixel.com/image/6035023/photo-image-background-aesthetic-public-domain",
+        "acervo": "rawpixel"
+      }
+    ],
+    "versao": 1
+  }
 }
