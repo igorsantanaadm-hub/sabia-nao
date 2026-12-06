@@ -1,7 +1,7 @@
 {
   "id": "S261206-2",
   "criada_em": "2026-12-06T09:56:00.149Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A velocidade das garras do louva-a-deus",
   "categoria": "animais",
   "nota": 8.7,
@@ -159,10 +159,16 @@
     {
       "ts": "2026-12-06T09:56:00.149Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-06T13:29:00.599Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 431,
   "mensagens": [
     431
-  ]
+  ],
+  "aprovada_em": "2026-12-06T13:29:00.599Z",
+  "producao_pedida": "2026-12-06T13:29:00.599Z"
 }

@@ -1,7 +1,7 @@
 {
   "id": "S261206-1",
   "criada_em": "2026-12-06T09:56:00.149Z",
-  "status": "aguardando",
+  "status": "descartada",
   "tema": "O formato dos ovos de aves marinhas",
   "categoria": "animais",
   "nota": 9.3,
@@ -171,6 +171,10 @@
     {
       "ts": "2026-12-06T09:56:00.149Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-06T13:28:59.126Z",
+      "acao": "descartada"
     }
   ],
   "telegram_msg": 430,
