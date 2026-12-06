@@ -1,7 +1,7 @@
 {
   "id": "S261127-2",
   "criada_em": "2026-11-27T10:10:19.587Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "O som mais silencioso do mundo",
   "categoria": "ciência do cotidiano",
   "nota": 9.3,
@@ -172,12 +172,54 @@
     {
       "ts": "2026-12-06T02:03:21.550Z",
       "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-06T13:49:20.151Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 205,
   "mensagens": [
-    205
+    205,
+    437
   ],
   "aprovada_em": "2026-12-06T02:03:21.550Z",
-  "producao_pedida": "2026-12-06T02:03:21.550Z"
+  "producao_pedida": "2026-12-06T02:03:21.550Z",
+  "serie_numero": 5,
+  "video": {
+    "produzido_em": "2026-12-06T13:49:20.151Z",
+    "duracao": 36.166667,
+    "tamanho_mb": 8.1,
+    "file_id": "BAACAgEAAxkDAAIBtWsVZ9-dsOyExfwu0aJnuL2Kviw-AAJRCgAC74KoRF5f8L8M7_EiPQQ",
+    "telegram_msg": 437,
+    "prompts": [
+      "An empty soundproof room with acoustic foam walls, brightly lit, highly detailed",
+      "The exterior door of a specialized acoustic test laboratory with thick steel construction",
+      "Interior walls covered in wedge shaped fiberglass acoustic wedges absorbing sound",
+      "Close up of acoustic foam panels inside a completely silent dark room",
+      "A person sitting alone inside a futuristic silent white anechoic chamber"
+    ],
+    "minutos_producao": 8.2,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-descoberta.mp3",
+      "id": "propria-descoberta",
+      "titulo": "Sabia Não? — descoberta",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [
+      "gancho: sala cheia de bichos estranhos em vez de vazia",
+      "cena 1: o objeto principal nao aparece, aparecem bichos misturados que nao foram citados",
+      "cena 2: paredes lisas em vez de cunhas acústicas, aparecem vários animais não citados",
+      "cena 3: aparecem bichos de várias espécies que a descrição não cita, anatomia errada de vários animais",
+      "cena 4: a pessoa nao esta sozinha, ha varios animais ao redor"
+    ],
+    "fotos_banco": [],
+    "versao": 1
+  }
 }
