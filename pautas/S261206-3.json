@@ -1,0 +1,187 @@
+{
+  "id": "S261206-3",
+  "criada_em": "2026-12-06T09:56:00.149Z",
+  "status": "aguardando",
+  "tema": "A primeira vacina e a varíola",
+  "categoria": "história",
+  "nota": 8,
+  "ideia": {
+    "tema": "A primeira vacina e a varíola",
+    "categoria": "história",
+    "fato": "O médico Edward Jenner desenvolveu a primeira vacina em 1796 usando fluido de pústulas de vacas com a doença da vaccinia, dando origem à própria palavra 'vacina'.",
+    "por_que_surpreende": "Conecta diretamente a etimologia da palavra vacina ao gado bovino e a um experimento pioneiro na Inglaterra rural.",
+    "busca": "Edward Jenner smallpox vaccine 1796 history",
+    "nota_surpresa": 7,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "nota": 8
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O médico Edward Jenner desenvolveu a primeira vacina em 1796 usando fluido de pústulas de vacas com a doença da vaccinia, dando origem à própria palavra 'vacina'.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "Jenner realizou o experimento em maio de 1796 usando matéria de lesões de cowpox de uma leiteira chamada Sarah Nelmes para inoculá-lo em um menino de oito anos chamado James Phipps.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          5
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "O nome do procedimento foi derivado da palavra em latim para vaca, vacca.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          4,
+          7
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "Posteriormente, em julho de 1796, Jenner inoculou o menino com matéria de varíola humana e nenhuma doença se desenvolveu.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          4,
+          5
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O médico Edward Jenner realizou um experimento crucial em 1796 utilizando matéria de cowpox (varíola bovina) para vacinar um garoto, demonstrando imunidade contra a varíola humana, o que deu origem ao termo derivado do latim 'vacca'.",
+    "ressalvas": "Embora Jenner seja amplamente celebrado como pioneiro, fontes secundárias mencionam registros de que agricultores locais (como Benjamin Jesty) já haviam feito práticas semelhantes antes dele.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente respaldado pelas fontes fornecidas, com comprovação detalhada das datas, nomes e etimologia.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Jenner Develops Smallpox Vaccination | History | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/history/jenner-develops-smallpox-vaccination",
+      "dominio": "ebsco.com",
+      "trecho": "In May 1796, Jenner conducted a pivotal experiment by vaccinating an eight-year-old boy, James Phipps, with cowpox material, followed by exposure to smallpox, which resulted in no adverse reaction. Despite initial skepticism and resistance from the medical community, Jenner published his findings, demonstrating the effectiveness of vaccination. Over time, his methods gained acceptance, leading to widespread vaccination efforts not only in Britain but also internationally. [...] hand into two small incisions on the boy’s arm. A week later, Phipps developed the symptoms of cowpox, including infected sores, chills, head and body aches, and loss of appetite. The child recovered quickly, and, on July 1, 1796, Jenner variolated Phipps using fluid from smallpox pustules, and he had no reaction. Jenner inoculated the boy several more times in this manner with the same results. [...] hand into tw",
+      "completo": "RESEARCH STARTER Jenner Develops Smallpox Vaccination Edward Jenner's development of the smallpox vaccination in the late 18th century marked a significant breakthrough in medical science and preventive medicine. At the time, smallpox was a leading cause of death in England, and existing treatments were largely ineffective. Jenner built upon the practice of variolation, which involved inoculating patients with smallpox material, but aimed to find a safer alternative. He discovered that individuals who had contracted cowpox, a milder disease, exhibited immunity to smallpox. In May 1796, Jenner conducted a pivotal experiment by vaccinating an eight-year-old boy, James Phipps, with cowpox material, followed by exposure to smallpox, which resulted in no adverse reaction. Despite initial skepticism and resistance from the medical community, Jenner published his findings, demonstrating the effectiveness of vaccination. Over time, his methods gained acceptance, leading to widespread vaccination efforts not only in Britain but also internationally. Jenner's work laid the groundwork for modern immunology and contributed to the eventual eradication of smallpox, culminating in the World Health Organization's successful eradication campaign declared in 1980. His legacy continues to influence vaccine development for various diseases, underscoring the importance of vaccination in public health. Authored by: Carter, Jack 1 of 4 Published in: 2023 2 of 4 3 of 4 Cowpox to COVID: History of vaccination in the immunocompromised host.; Inoculation Theory as Rhetorical Strategy in The Evidence at Large (1805).; THE EUREKA THEORY OF HISTORY IS WRONG: THE REAL REASON AMERICAN PROGRESS HAS STALLED.; The Great Inoculator: The Untold Story of Daniel Sutton and his Medical Revolution, Gavin Weightman. 4 of 4 Full article DATE 1796-1798 English physician Edward Jenner was the first person to establish the scientific legitimacy of smallpox vaccinations through his experiments and research publications. His campaign to popularize the procedure led to its worldwide use and effectively protected millions from the often fatal disease. LOCALE Berkeley, Gloucestershire, England Key Figures - Edward Jenner (1749-1823), English physician - Lady Mary Wortley Montagu (1689-1792), writer and wife of Britain’s ambassador to the Ottoman Empire, who observed the practice of variolation and helped introduce it into England - James Phipps (1788-1808), first person to be vaccinated by Edward Jenner - Benjamin Jesty (1736-1816), English farmer who vaccinated his family against smallpox in 1774 - William Woodville (1752-1805), head of the London Smallpox and Inoculation Hospital - George Pearson (1751-1828), a physician at St. George’s Hospital in London Summary of Event In eighteenth century England, smallpox was a leading cause of death, and traditional methods of treating it were largely ineffective. The practice of variolation was introduced to England from the Ottoman Empire in 1721 by Mary Wortley Montagu and gained general acceptance after some successful trials. This procedure involved inoculating patients with pus from smallpox sores in the hope of giving them a mild case of the disease and future immunity. However, the risks of a patient developing a serious, possibly lethal, case of smallpox and even creating an epidemic were significant, and there was a clear need for a safer and more effective method of protection from the disease. Edward Jenner, a physician in Berkeley, England, in the county of Gloucestershire, began variolating patients using a refined procedure developed by Robert Sutton in 1768. Jenner found that his patients who had previously contracted cowpox, a relatively mild disease, did not react to the smallpox virus. This finding was consistent with the conventional wisdom in rural areas that cowpox conferred an immunity to smallpox, which had been supported in reports to the Medical Society of London in the mid-1760’s by several physicians, inclu"
+    },
+    {
+      "n": 2,
+      "titulo": "Edward Jenner | History | Research Starters | EBSCOhost",
+      "url": "https://www.ebsco.com/research-starters/history/edward-jenner",
+      "dominio": "ebsco.com",
+      "trecho": "In 1796, Jenner conducted the first vaccination using cowpox serum on eight-year-old James Phipps, successfully demonstrating that this method conferred immunity to smallpox. His subsequent publication of his findings, despite initial resistance from the scientific community, laid the groundwork for vaccination practices worldwide. Jenner's work not only led to the eventual eradication of smallpox but also established foundational practices in immunology. He is often celebrated not just for his [...] On May 14, 1796, Jenner performed the first vaccination with cowpox serum on eight-year-old James Phipps, using material obtained from a pustule on the hand of Sarah Nelmes, a milkmaid who had contracted cowpox. Subsequently, Phipps was inoculated with smallpox material, but the disease did not develop in the boy. In 1798, Jenner continued his experiments with cowpox vaccine, convinced that ",
+      "completo": "RESEARCH STARTER Edward Jenner Edward Jenner was an English physician from Berkeley, born in 1749, known primarily for his pioneering work in the development of the smallpox vaccine. Originally trained as a surgeon, Jenner's interest in natural science led him to study under prominent figures, including the renowned surgeon John Hunter. His medical career began in Gloucestershire, where he established a successful practice. Jenner's major contribution to medicine emerged in the late 18th century when he observed that milkmaids who contracted cowpox seemed immune to smallpox, a deadly disease that caused significant suffering and death across Europe. In 1796, Jenner conducted the first vaccination using cowpox serum on eight-year-old James Phipps, successfully demonstrating that this method conferred immunity to smallpox. His subsequent publication of his findings, despite initial resistance from the scientific community, laid the groundwork for vaccination practices worldwide. Jenner's work not only led to the eventual eradication of smallpox but also established foundational practices in immunology. He is often celebrated not just for his scientific contributions, but also for his ethical decision to share his discoveries freely, prioritizing public health over personal profit. Jenner passed away in 1823, leaving a lasting legacy in medicine and public health. Authored by: Dranguet, Charles A. 1 of 4 Published in: 2024 2 of 4 3 of 4 Full article Often called the father of immunology for his discovery that vaccination is a preventive measure against smallpox, Jenner pioneered the concept of using a modified form of a disease to produce immunity. Early Life Edward Jenner was born into an upper-middle-class family in Berkeley, England. His mother was the daughter of a clergyman, Henry Head; his father was the Reverend Stephen Jenner, a graduate of Oxford and the Anglican rector of Berkeley. Edward was the third and youngest son. His two older brothers, Stephen and Henry, became clergymen. He had three younger sisters, Mary, Sarah, and Ann; the youngest, Ann, was married to a clergyman. In 1754, Edward’s father died. Stephen took over as rector at Berkeley and became head of the family, supervising the education of his younger brothers and sisters. When he was about eight years old, Edward was sent to school at Wotton-under-Edge, a village near Berkeley, under the tutorship of the Reverend Mr. Clissold. Later, he was sent to Cirencester to study with another scholarly but rigidly strict clergyman, Dr. Charles Washbourn. The young Jenner was instructed in religion, history, Greek, and Latin but was most interested in reading books on scientific topics and collecting bird nests, dormouse nests, insects, and fossils in the hills and meadows surrounding the school. In 1762, at age thirteen, Jenner was sent to Sodbury, about 15 miles from Berkeley, as an apprentice to Daniel Ludlow, a surgeon trained in London and competent in his profession. During the first several years he spent with Ludlow, the youth studied books on anatomy, helped the surgeon with simple operations, and dissected animals to improve his knowledge of anatomy. By the time he was eighteen, Jenner had acquired the skills that enabled him to assist Ludlow in more complicated surgical procedures and even to treat patients himself. Life’s Work By 1770, Edward Jenner had learned all that Ludlow could teach him. His mentor suggested that this young man of stocky build, medium height, blond hair, and heavy-lidded blue eyes, with a wide mouth and blunt nose, go to London and study with one of the most eminent surgeons of the day, John Hunter. Hunter was known throughout Europe for his treatment of aneurysms and gunshot wounds and for his descriptions of collateral circulation and the distribution of the olfactory nerve. Jenner studied anatomy and surgery with Hunter at St. George’s Hospital for two years and also worked in Hunter’s dissecting room preparing specimens for di"
+    },
+    {
+      "n": 3,
+      "titulo": "Smallpox | Definition, History, Vaccine, & Facts | Britannica",
+      "url": "https://www.britannica.com/science/smallpox",
+      "dominio": "britannica.com",
+      "trecho": "A much safer procedure was developed by Edward Jenner, a physician in Gloucestershire, England. In 1796 Jenner deliberately infected a small boy with variolae vaccinae, or cowpox, a bovine version of smallpox. The boy suffered only a mild noncontagious reaction and then showed no reaction to a subsequent inoculation with variola major. The superiority of vaccination, as this technique came to be known, was immediately recognized. During the 19th century, vaccination programs, many of them",
+      "completo": "Also called: variola major Preferred Source tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews. verified Cite Smallpox vaccination Smallpox vaccinationEdward Jenner vaccinating his child against smallpox; colored engraving. smallpox What causes smallpox? Does the smallpox virus still exist? What was the mortality rate of smallpox? Could a person be reinfected with smallpox? When did the last known case of smallpox occur? Is monkeypox related to smallpox? News • Newly discovered gut viruses offer clues to the origins of the smallpox virus family• Nov. 19, 2026, 1:08 PM ET (Phys.org) smallpox , acute infectious disease that begins with a high fever, headache, and back pain and then proceeds to an eruption on the skin that leaves the face and limbs covered with cratered pockmarks, or pox. For centuries smallpox was one of the world’s most-dreaded plagues, killing as many as 30 percent of its victims, most of them children. Those who survived were permanently immune to a second infection, but they faced a lifetime of disfigurement and in some cases blindness. But smallpox was also one of the first diseases to be controlled by a vaccine, particularly following the great experiments of English physician Edward Jenner in 1796. In 1967 the World Health Organization (WHO) began a global vaccination program against smallpox, and in 1980 the disease was officially declared eradicated. Smallpox is caused by infection with variola major, a virus of the family Poxviridae. (A less-virulent form of smallpox, called alastrim, is caused by a closely related virus known as variola minor.) There are no natural animal carriers nor natural propagation of variola outside the human body. History The video thumbnail image shows a historical painting of George Washington and Revolutionary troops in the winter. See all videos for this article The history of smallpox is uncertain. Genetic analyses of viral DNA isolated from a mummified child who had been interred in a church in Lithuania suggest that variola virus had evolved by at least the 17th century. It is likely, however, that the virus was circulating in human populations much earlier, based on the recovery of variola virus DNA from teeth and bones of human remains dated to 600–1050 that were uncovered in the region of modern-day Denmark and Russia. Prior to that discovery, the disease had been thought by some scholars to have arisen among settled agricultural populations in Mesopotamia as early as the 5th millennium bce and in the Nile River valley in the 3rd millennium bce, though evidence for those events was lacking. Around 570, Bishop Marius of Avicentum (near Lausanne, Switzerland) introduced the Latin term variola (meaning “pox” or “pustule”). The English term pox was used to describe various eruptive diseases, including a pox disease that came to be known as smallpox. In the 16th century, variola became popularly known as the “small pox,” to distinguish it from syphilis (the “Great Pox”). By that time the “small pox” seems to have succeeded plague as the most-feared pestilence in Europe. A huge pandemic reached from Europe to the Middle East in 1614, and epidemics arose regularly in Europe throughout the 17th and 18th centuries. There were frequent outbreaks in the American colonies and in British India as well. Introduced to the Americas by European conquerors and settlers, smallpox decimated native populations from the Plains Indians of Canada and the United States to the Aztecs of Mexico and the Araucanians of Chile. The Australian Aboriginals also suffered large losses from the disease in the 19th century. Though medical science had not yet grasped the concept of infectious organisms such as viruses, it was understood that smallpox was somehow a contagious disease and that its victims had to be separated from the general populace. Little could be done for the victims. The first edition of the Encyclopædia Britan"
+    },
+    {
+      "n": 4,
+      "titulo": "Jenner's 1796 smallpox vaccine: why a farmer got there first",
+      "url": "https://www.factsmate.com/fact/edward-jenner-first-vaccination-1796",
+      "dominio": "factsmate.com",
+      "trecho": "Jenner’s contribution was different. He tested the idea deliberately, challenged his subject with real smallpox, and published the method, turning a piece of farmyard lore into medicine that others could check and copy. Recognition was slow. The Royal Society rejected his short paper in 1797, so in 1798 he published his Inquiry privately as a small booklet. Rumours spread that vaccination would turn people into cows, but by 1801 wider testing had shown that it worked. [...] Phipps was briefly unwell, then recovered. In July 1796 Jenner deliberately inoculated him with matter from a human smallpox sore, and no disease followed. He named the procedure after the Latin word for cow, vacca, the root of “vaccine”. Was Jenner the first to vaccinate? [...] 2 World Health Organization government Two months later, in July 1796, Jenner took matter from a human smallpox sore and inoculated Phipps wi",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Edward Jenner | English Surgeon & Vaccine Pioneer | Britannica",
+      "url": "http://www.britannica.com/biography/Edward-Jenner",
+      "dominio": "britannica.com",
+      "trecho": "The story of the great breakthrough is well known. In May 1796 Jenner found a young dairymaid, Sarah Nelmes, who had fresh cowpox lesions on her hand. On May 14, using matter from Sarah’s lesions, he inoculated an eight-year-old boy, James Phipps, who had never had smallpox. Phipps became slightly ill over the course of the next 9 days but was well on the 10th. On July 1 Jenner inoculated the boy again, this time with smallpox matter. No disease developed; protection was complete. In 1798 [...] In May 1796, Jenner inoculated James Phipps, an eight-year-old boy who had never had smallpox, with matter from fresh cowpox lesions on the hand of Sarah Nelmes, a young dairymaid. Phipps became slightly ill but recovered. In July 1796, Jenner inoculated the boy again, this time with smallpox matter. No disease developed, showing protection was complete. Jenner called this process vaccination, fro",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Edward Jenner, FRS FRCPE | History of Vaccines",
+      "url": "https://historyofvaccines.org/history/edward-jenner-frs-frcpe/overview",
+      "dominio": "historyofvaccines.org",
+      "trecho": "In May 1796, a British physician named Edward Jenner tested his hypothesis that direct inoculation of a person with the much milder and less deadly cowpox would render that person immune to smallpox. Jenner based this theory on his observations of milkmaids. Those milkmaids who had acquired cowpox through their contact with cows were immune to smallpox even when exposed multiple times to the deadly disease. There is also ample evidence that Jenner had studied the findings of other researchers",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Edward Jenner Smallpox Vaccine History - CSIR NET LIFE SCIENCE COACHING | NTA NET LIFE SCIENCE | CSIR LIFE SCIENCE",
+      "url": "https://www.letstalkacademy.com/immunization-principle-edward-jenner-explained",
+      "dominio": "letstalkacademy.com",
+      "trecho": "In 1796, Jenner inoculated 8-year-old James Phipps with cowpox pus, then exposed him to smallpox—Phipps remained immune. Published as “Inquiry into the Cause and Effects of the Variolae Vaccinae” (1798), this established vaccination as deliberate immunization using related milder pathogens. Jenner’s work coined “vaccine” from Latin vacca (cow), proving cross-protection between cowpox and smallpox. Why Not the Other Options? Option (B) Elie Metchnikoff [...] Immunization works by introducing a harmless antigen (like weakened virus) to trigger protective antibodies and memory cells without causing disease. Jenner’s 1796 cowpox vaccination demonstrated this: milkmaids exposed to cowpox resisted smallpox. This active immunity concept revolutionized medicine, reducing smallpox deaths from millions annually to zero by 1980 (eradicated). Correct Answer: (A) Edward Jenner",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "historinha",
+    "gancho_fala": "Tudo começou com uma leiteira e uma vaca.",
+    "gancho_tela": "A origem da vacina",
+    "assunto_visual": "a dairy cow",
+    "gancho_imagem_prompt": "A dairy cow standing in a green pasture",
+    "cenas": [
+      {
+        "fala": "Em maio de dezessete noventa e seis, o médico Edward Jenner pegou matéria de lesões de cowpox de uma leiteira chamada Sarah Nelmes.",
+        "tela": "1796: Sarah Nelmes",
+        "imagem_prompt": "A milkmaid working on a farm next to a dairy cow"
+      },
+      {
+        "fala": "Ele usou esse fluido para inocular um menino de oito anos chamado James Phipps.",
+        "tela": "Menino de oito anos",
+        "imagem_prompt": "An eight year old boy sitting on a wooden chair indoors"
+      },
+      {
+        "fala": "Em julho daquele ano, Jenner inoculou o menino com matéria de varíola humana, e nenhuma doença se desenvolveu.",
+        "tela": "Nenhuma doença",
+        "imagem_prompt": "A medical glass vial on a wooden table in an old room"
+      },
+      {
+        "fala": "O sucesso veio da vaccinia, dando origem ao nome do procedimento derivado da palavra em latim para vaca, vacca.",
+        "tela": "A palavra vacca",
+        "imagem_prompt": "An old blank parchment paper on a wooden table with a quill pen"
+      }
+    ],
+    "fechamento_fala": "Já imaginou salvar o mundo usando leite de vaca?",
+    "fechamento_tela": "Salvar o mundo",
+    "titulo": "Como a vaca deu origem à primeira vacina da história",
+    "descricao": "Em 1796, o médico Edward Jenner usou fluido de vacas para criar a primeira vacina e proteger contra a varíola.",
+    "pergunta": "Você sabia que a palavra vacina vem de vaca? 👇",
+    "hashtags": [
+      "historia",
+      "ciencia",
+      "vacina",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Passado",
+    "descricao_final": "Em 1796, o médico Edward Jenner usou fluido de vacas para criar a primeira vacina e proteger contra a varíola.\n\nFontes:\n• ebsco.com — https://www.ebsco.com/research-starters/history/jenner-develops-smallpox-vaccination\n• ebsco.com — https://www.ebsco.com/research-starters/history/edward-jenner\n• britannica.com — https://www.britannica.com/science/smallpox\n• factsmate.com — https://www.factsmate.com/fact/edward-jenner-first-vaccination-1796\n• britannica.com — http://www.britannica.com/biography/Edward-Jenner\n• historyofvaccines.org — https://historyofvaccines.org/history/edward-jenner-frs-frcpe/overview\n• letstalkacademy.com — https://www.letstalkacademy.com/immunization-principle-edward-jenner-explained\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#historia #ciencia #vacina #curiosidades"
+  },
+  "duracao_estimada": 38,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-06T09:56:00.149Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 432,
+  "mensagens": [
+    432
+  ]
+}

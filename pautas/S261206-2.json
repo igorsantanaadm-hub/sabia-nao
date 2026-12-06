@@ -1,0 +1,168 @@
+{
+  "id": "S261206-2",
+  "criada_em": "2026-12-06T09:56:00.149Z",
+  "status": "aguardando",
+  "tema": "A velocidade das garras do louva-a-deus",
+  "categoria": "animais",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "A velocidade das garras do louva-a-deus",
+    "categoria": "animais",
+    "fato": "O ataque de predação do louva-a-deus é um dos movimentos mais rápidos do reino animal, completando o bote em apenas cem milissegundos.",
+    "por_que_surpreende": "É tão veloz que o inseto precisa capturar suas presas usando velocidade supersônica para os reflexos da presa.",
+    "busca": "praying mantis strike speed milliseconds",
+    "nota_surpresa": 8,
+    "nota_visual": 9,
+    "nota_checavel": 9,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O ataque de predação do louva-a-deus é um dos movimentos mais rápidos do reino animal e seu bote pode durar de 50 a 100 milissegundos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Estudos publicados no Journal of Experimental Biology mostram que alguns botes podem durar entre 60 e 290 milissegundos, variando conforme a velocidade da presa.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          5,
+          6
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "O segredo para essa velocidade está na estrutura muscular, que armazena energia nos membros como um arco puxado ou mola carregada antes de soltar o bote.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          3
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O ataque de predação do louva-a-deus é um dos movimentos mais rápidos do reino animal, completando o bote geralmente em intervalos que variam de 50 a 100 milissegundos (podendo chegar a 290 milissegundos dependendo da presa).",
+    "ressalvas": "A afirmação original cravava rigidamente o tempo em 'cem milissegundos', mas as fontes mostram uma faixa de variação (50 a 70 ms, 60 a 100 ms, ou até 290 ms).",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a velocidade impressionante do bote do louva-a-deus está amplamente confirmado pelas fontes, necessitando apenas de ajuste na faixa de tempo para refletir a precisão científica.",
+    "ajustes": [
+      "rebaixei \"O segredo para essa velocidade está na estrutura m…\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Praying Mantis Facts: Habitat, Diet & Threats | WARN",
+      "url": "https://worldanimalrescuenetwork.org/wildlife-guides/praying-mantis",
+      "dominio": "worldanimalrescuenetwork.org",
+      "trecho": "Mantises are ambush predators of the order Mantodea, named for the folded raptorial forelegs that give them a prayerful posture. They are the only insects with true stereoscopic vision — genuine depth perception used to judge a strike — and among very few that can rotate the head to look behind without moving the body. The strike itself takes around 50–70 milliseconds, far faster than the human eye can follow. Spined forelegs snap shut and hold the prey while the mantis eats it alive, usually [...] - Mantises are the only insects with true stereoscopic vision, used to judge striking distance. - The strike takes around 50–70 milliseconds — too fast to follow by eye. - Many species have a single ultrasound-sensitive ear in the middle of the thorax to detect hunting bats. - Sexual cannibalism is real but far from universal and is much commoner in captivity than in the wild. - Females lay eg",
+      "completo": "Wildlife Guide · Tropical and temperate regions worldwide & Richest in the tropics; several species widely traded as pets Praying Mantis Order Mantodea — roughly 2,400 described species in about 460 genera An ambush predator with 3D vision, a head that turns 180°, and forelegs built as a trap. Green praying mantis perched alert on a stem AI-generated educational wildlife portrait — World Animal Rescue Network · AI visualisation, not a photograph In brief Praying mantises are ambush-predator insects of the order Mantodea — about 2,400 species — with stereoscopic 3D vision, a head that rotates roughly 180 degrees, and spined forelegs that snap shut on prey in around 50–70 milliseconds. Also in Animals A to Z · Animals that start with P By WARN Research & Conservation Team · Last updated Mantises are ambush predators of the order Mantodea, named for the folded raptorial forelegs that give them a prayerful posture. They are the only insects with true stereoscopic vision — genuine depth perception used to judge a strike — and among very few that can rotate the head to look behind without moving the body. The strike itself takes around 50–70 milliseconds, far faster than the human eye can follow. Spined forelegs snap shut and hold the prey while the mantis eats it alive, usually head first. The rest of the animal is built for not being seen: leaf mimics, flower mimics, bark mimics and stick mimics have all evolved within the order. ~2,400 Described mantis species worldwide 50–70 ms Duration of a predatory strike ~180° Head rotation without moving the body 1 Ear, positioned mid-thorax, tuned to bat ultrasound Figures sourced from IUCN Red List, GBIF — Mantodea . Praying Mantis: Quick Facts Vital statistics and key facts about the Praying Mantis --- --- Described species ~2,400 Vision True stereoscopic 3D — unique among insects Strike speed ~50–70 milliseconds Hearing Single mid-thoracic ear tuned to bat ultrasound Development Incomplete metamorphosis — no pupal stage Eggs Laid in a hardened foam case (ootheca) Scientific Classification Scientific classification of the Praying Mantis --- --- Kingdom Animalia Phylum Arthropoda Class Insecta Superorder Dictyoptera Order Mantodea Families 29 families, including Mantidae and Hymenopodidae Conservation Status IUCN Status Varies by species — order page Population Not applicable at order level Trend Unknown for most species; narrow-range tropical species vulnerable to habitat loss Assessed Assessed species-by-species; the great majority are unassessed CITES Not listed Most mantis species have never been formally assessed. Habitat loss is the main pressure on narrow-range tropical species; the pet trade is largely supplied by captive breeding. Notable fact A mantis flying at night that hears a bat's echolocation call folds into a steep spiral dive — an evasive manoeuvre triggered by a single ear in the middle of its chest. Key Facts: Praying Mantis - Mantises are the only insects with true stereoscopic vision, used to judge striking distance. - The strike takes around 50–70 milliseconds — too fast to follow by eye. - Many species have a single ultrasound-sensitive ear in the middle of the thorax to detect hunting bats. - Sexual cannibalism is real but far from universal and is much commoner in captivity than in the wild. - Females lay eggs in a foam case (ootheca) that hardens to protect them over winter. - Mantises are generalist predators — they eat pest and beneficial insects alike, so they are poor targeted pest control. Built to ambush A mantis hunts by staying still. Camouflage does most of the work — species mimic leaves, twigs, bark, lichen and, in the orchid mantis, flowers convincingly enough to attract pollinators directly to the predator. When prey moves into range, the mantis judges distance with stereoscopic vision and strikes. The forelegs are femur-and-tibia traps lined with spines that interlock as they close. Because the strike outruns most escape reflexes, capture rates are"
+    },
+    {
+      "n": 2,
+      "titulo": "The Science Behind Praying Mantis Striking Angles and Timing",
+      "url": "https://martialskill.com/blog/northern-seven-star-praying-mantis/the-science-behind-praying-mantis-striking-angles-and-timing",
+      "dominio": "martialskill.com",
+      "trecho": "Metric Value Unit Description ------ Strike Speed 20 milliseconds Time taken from initiation to completion of the strike Strike Angle 45 degrees Optimal angle of foreleg movement for successful prey capture Foreleg Acceleration 500 m/s² Acceleration of the mantis foreleg during the strike Reaction Time 30 milliseconds Time taken to detect prey and initiate strike",
+      "completo": "The Science Behind Praying Mantis Striking Angles and Timing Title: The Praying Mantis: Mastering the Art of Striking Angles in Martial Arts Meta Description: Explore the fascinating world of the Praying Mantis style in martial arts. Learn about striking angles, timing, biomechanics, and how these elements can enhance your self-defense skills. Focus KW: Praying Mantis martial arts The Praying Mantis style of martial arts is a unique and captivating discipline that draws inspiration from the natural world. Named after the insect known for its distinctive posture and striking abilities, this martial art emphasizes the importance of angles in combat. Practitioners learn to move fluidly and strike with precision, mimicking the way a mantis captures its prey. The beauty of this style lies not only in its effectiveness but also in its philosophy, which encourages students to be adaptable and aware of their surroundings. In the Praying Mantis system, striking angles are paramount. Unlike many traditional martial arts that focus on direct attacks, this style teaches students to approach their opponents from unexpected angles. This unpredictability can create openings for effective strikes while minimizing the risk of counterattacks. By mastering these angles, practitioners can develop a deeper understanding of movement and timing, which are essential components of successful martial arts techniques. In exploring the fascinating mechanics of the praying mantis and its striking angles and timing, readers may find it insightful to delve into a related article that discusses the broader implications of these predatory techniques in martial arts. This article highlights how the principles observed in the praying mantis can be applied to enhance human movement and combat strategies. For more information, you can read the full article at Martial Skill Newsletter. The Importance of Timing in Praying Mantis Strikes Timing is a critical element in any martial art, but it takes on a special significance in the Praying Mantis style. The ability to strike at precisely the right moment can mean the difference between landing a successful hit and leaving oneself vulnerable to an opponent’s counterattack. In this discipline, students learn to cultivate a keen sense of timing through rigorous training and practice. This involves not only understanding their own movements but also anticipating the actions of their opponents. Practitioners often engage in drills that emphasize timing, such as sparring sessions where they must react quickly to their partner’s movements. This training helps them develop an instinct for when to strike and when to hold back. The goal is to create a seamless flow of movement that allows for quick adjustments based on the dynamics of the fight. As students progress, they become more adept at recognizing patterns in their opponents’ behavior, enabling them to exploit openings with precision timing. The Science of Combat: How Praying Mantises Utilize Striking Angles Praying Mantis Striking The Praying Mantis style is not just an art form; it is also rooted in the science of combat. The way a mantis strikes is a testament to its evolutionary adaptations, which have honed its ability to capture prey efficiently. In martial arts, understanding these principles can enhance a student’s effectiveness in combat situations. By studying the mechanics behind striking angles, practitioners can learn to apply these concepts to their own techniques. One key aspect of this science is the concept of leverage. When a mantis strikes, it uses its body weight and positioning to maximize the impact of its attack. Similarly, martial artists can learn to position themselves advantageously to generate more power behind their strikes. This involves not only physical strength but also an understanding of body mechanics and movement dynamics. By applying these principles, students can improve their striking capabilities and become more formidable oppone"
+    },
+    {
+      "n": 3,
+      "titulo": "Praying Mantis Strength: Small but Mighty - Hidabroot",
+      "url": "https://www.hidabroot.com/article/17821",
+      "dominio": "hidabroot.com",
+      "trecho": "Scientific research has revealed how this is possible. The mantis attacks using its raptorial legs, which snap forward at speeds of up to twenty three meters per second. This is about fifty times faster than the blink of a human eye. Studies published in the Journal of Experimental Biology showed that these movements last only sixty to one hundred milliseconds, less than a tenth of a second. This makes the mantis the fastest striking insect ever recorded. [...] In some larger species, such as Tenodera sinensis, documented cases show mantises capturing small birds, including hummingbirds. These attacks involve a precise strike to the head, delivered in a fraction of a second. Fearless Even Against Dangerous Prey The praying mantis does not shy away from enemies that appear far more dangerous. Wasps, armed with stingers, would seem like a poor choice of prey. Yet the mantis uses its speed ",
+      "completo": "1 Praying Mantis Strength: Small but Mighty How strong is the praying mantis? Small but huge in power, it strikes with lightning speed and perfect accuracy. Meet a tiny hunter that rules its world. - Yosef Yabece - Updated The extraordinary praying mantis is a tiny warrior among insects, known for its unparalleled agility and precision, making it an impressive predator.The extraordinary praying mantis is a tiny warrior among insects, known for its unparalleled agility and precision, making it an impressive predator. The camel is famously known as the ship of the desert. It can race across vast stretches of dry land, reaching speeds of up to sixty five kilometers per hour, and survive long journeys without water. But the camel has an unexpected counterpart, one that carries a similar title in Hebrew. The praying mantis, called Tefillah , may be tiny, but it is a powerful vessel in its own right. Despite its small size, it demonstrates strength, speed, and precision that seem almost unbelievable. The mantis gets its name from its posture. Before striking, it raises its two front legs in a position that resembles prayer. What follows that quiet moment is one of the fastest and most precise attacks found in nature. A Tiny Predator With Enormous Power Among the most astonishing creatures in the natural world, the praying mantis stands out as a miniature war machine. Its true marvel lies in its attack speed, which turns it into a highly effective and intimidating hunter. Scientific research has revealed how this is possible. The mantis attacks using its raptorial legs, which snap forward at speeds of up to twenty three meters per second. This is about fifty times faster than the blink of a human eye. Studies published in the Journal of Experimental Biology showed that these movements last only sixty to one hundred milliseconds, less than a tenth of a second. This makes the mantis the fastest striking insect ever recorded. The secret lies in its muscle structure. Instead of relying on constant muscle contraction, the mantis stores energy in its limbs, much like a drawn bow or a loaded spring. When released, that stored energy delivers a powerful and nearly unstoppable strike. Precision as Important as Speed Speed alone is not enough. What makes the mantis truly remarkable is its accuracy. The mantis has large, forward facing eyes that provide stereoscopic vision, allowing it to see the world in three dimensions. This enables it to calculate distance with astonishing precision. Research conducted at Newcastle University in 2018 demonstrated that the mantis can track both the speed and location of its prey while moving. This allows it to catch fast flying insects such as flies, as well as larger and more dangerous prey. In some larger species, such as Tenodera sinensis , documented cases show mantises capturing small birds, including hummingbirds. These attacks involve a precise strike to the head, delivered in a fraction of a second. Fearless Even Against Dangerous Prey The praying mantis does not shy away from enemies that appear far more dangerous. Wasps, armed with stingers, would seem like a poor choice of prey. Yet the mantis uses its speed to its advantage. By striking before the wasp can react, the mantis is able to stun it instantly. There are recorded observations of mantises disabling a wasp with a single blow and then consuming it while it is still alive. This ability to overcome well armed opponents highlights the effectiveness of speed combined with timing. Power Without Waste What adds to the mantis’s wonder is its efficiency. Its movements are not only fast but also economical. The mantis does not waste energy on unnecessary motion. Its strike is strong enough to paralyze small lizards or break the delicate bones of its prey. Every movement serves a purpose. The mantis is a perfectly balanced system, combining strength, speed, and intelligence in a compact form. A Lesson From a Small Creature The praying mantis offers a"
+    },
+    {
+      "n": 4,
+      "titulo": "Praying Mantis Diets: Uncover Their Predatory Menu!",
+      "url": "https://www.ondemandpestcontrol.com?p=55771",
+      "dominio": "ondemandpestcontrol.com",
+      "trecho": "The mantis is an ambush predator. It waits motionless on a plant stem or leaf, blending in perfectly with its surroundings. When an unsuspecting insect wanders within range, the mantis strikes with raptorial forelegs in a fraction of a second. Scientists have clocked this strike at 50 to 70 milliseconds — faster than a human blink. [...] These ambush predators rely on camouflage and lightning-fast reflexes to capture prey, striking in as little as 50 to 70 milliseconds. While mantises eat many pest species, they also consume beneficial insects like bees and butterflies, so they are not a perfect biological control solution.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "How Strong Is a Praying Mantis? Analyzing Their Power - Biology Insights",
+      "url": "https://biologyinsights.com/how-strong-is-a-praying-mantis-analyzing-their-power",
+      "dominio": "biologyinsights.com",
+      "trecho": "The primary tool in the mantis’s arsenal is its pair of raptorial forelegs, highly specialized appendages designed for seizing prey. These forelegs move with astonishing speed, striking targets so rapidly that the action is often imperceptible. The duration of a mantis strike, specifically the tibial extension, can occur in as little as 60 to 290 milliseconds, showcasing their lightning-fast reflexes. Once prey is ensnared, the mantis applies a powerful, vice-like grip.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "High-speed video shows every second of a praying mantis's lethal strike | Live Science",
+      "url": "https://www.livescience.com/mantis-strikes-deadly-precision-video.html",
+      "dominio": "livescience.com",
+      "trecho": "Huge variation The researchers then reviewed and analyzed the slow-motion footage. They found that the speed of the strikes varied greatly, with some taking just 60 milliseconds (a millisecond is one-thousandth of a second), and some lasting nearly five times as long, up to 290 milliseconds. The speed of the mantises' strikes changed in response to the speed of the moving prey, according to the study. [...] Though these strikes are completed in microseconds, the long-armed predators calibrate their attacks even more quickly than that, adjusting to prey's speed and movements; praying mantises can even halt mistimed attacks mid-strike, scientists reported in a new study. Related: Lunch on the wing: Mantises snack on birds (photos)",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "O bote desse bicho é veloz demais.",
+    "gancho_tela": "Bote relâmpago",
+    "assunto_visual": "a praying mantis",
+    "gancho_imagem_prompt": "A close-up of a praying mantis waiting on a green leaf",
+    "cenas": [
+      {
+        "fala": "O ataque de predação do louva-a-deus é um dos movimentos mais rápidos do reino animal.",
+        "tela": "Movimento ultra rápido",
+        "imagem_prompt": "A praying mantis in striking pose on a green leaf"
+      },
+      {
+        "fala": "O bote desse bicho pode durar de cinquenta a cem milissegundos.",
+        "tela": "50 a 100 ms",
+        "imagem_prompt": "A praying mantis extending its front legs rapidly"
+      },
+      {
+        "fala": "Estudos publicados no Journal of Experimental Biology mostram que alguns botes podem durar entre sessenta e duzentos e noventa milissegundos.",
+        "tela": "Até 290 ms",
+        "imagem_prompt": "A praying mantis catching a flying insect in mid-air"
+      },
+      {
+        "fala": "Essa velocidade varia conforme a rapidez da presa.",
+        "tela": "Depende da presa",
+        "imagem_prompt": "A praying mantis perched on a stem watching closely"
+      }
+    ],
+    "fechamento_fala": "Já viu esse bote acontecer ao vivo?",
+    "fechamento_tela": "Já viu isso?",
+    "titulo": "O bote relâmpago do louva-a-deus",
+    "descricao": "O ataque de predação do louva-a-deus é um dos movimentos mais rápidos do reino animal, durando entre cinquenta e duzentos e noventa milissegundos.",
+    "pergunta": "Já viu um louva-a-deus caçando? 👇",
+    "hashtags": [
+      "louvaadeus",
+      "insetos",
+      "curiosidades",
+      "animais"
+    ],
+    "produto": "",
+    "serie": "Arquivo Bicho",
+    "descricao_final": "O ataque de predação do louva-a-deus é um dos movimentos mais rápidos do reino animal, durando entre cinquenta e duzentos e noventa milissegundos.\n\nFontes:\n• worldanimalrescuenetwork.org — https://worldanimalrescuenetwork.org/wildlife-guides/praying-mantis\n• hidabroot.com — https://www.hidabroot.com/article/17821\n• ondemandpestcontrol.com — https://www.ondemandpestcontrol.com?p=55771\n• biologyinsights.com — https://biologyinsights.com/how-strong-is-a-praying-mantis-analyzing-their-power\n• livescience.com — https://www.livescience.com/mantis-strikes-deadly-precision-video.html\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#louvaadeus #insetos #curiosidades #animais"
+  },
+  "duracao_estimada": 29,
+  "alertas": [
+    "o número 100 da tela não aparece nas fontes: confira"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-06T09:56:00.149Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 431,
+  "mensagens": [
+    431
+  ]
+}

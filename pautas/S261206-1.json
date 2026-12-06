@@ -1,0 +1,180 @@
+{
+  "id": "S261206-1",
+  "criada_em": "2026-12-06T09:56:00.149Z",
+  "status": "aguardando",
+  "tema": "O formato dos ovos de aves marinhas",
+  "categoria": "animais",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "O formato dos ovos de aves marinhas",
+    "categoria": "animais",
+    "fato": "Muitas aves marinhas que botam ovos em penhascos íngremes possuem ovos com formato fortemente cônico ou piriforme.",
+    "por_que_surpreende": "Isso faz com que, se o ovo for empurrado acidentalmente, ele gire em círculos em vez de rolar penhasco abaixo.",
+    "busca": "seabird egg shape pointy cliff rolling adaptation",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Aves marinhas que botam ovos em penhascos íngremes, como os guilhotas (ou murres), possuem ovos com formato fortemente piriforme ou em formato de pera.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 6,
+        "primaria": true
+      },
+      {
+        "texto": "Antigamente acreditava-se que esse formato em pera fazia o ovo rolar em um círculo apertado para evitar que caísse do penhasco.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 5,
+        "primaria": true
+      },
+      {
+        "texto": "No entanto, estudos recentes mostraram que a teoria do rolamento circular é incorreta e que o formato pontiagudo ajuda a dar maior estabilidade em encostas íngremes, impedindo que o ovo escorregue inicialmente.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          6
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Muitas aves marinhas que botam ovos em penhascos íngremes possuem ovos com formato piriforme (em pera), sendo que estudos recentes refutaram a antiga crença de que esse formato serve para o ovo rolar em círculos e evitar quedas, provando que a ponta aumenta a estabilidade do ovo em encostas íngremes.",
+    "ressalvas": "O fato é verdadeiro para aves específicas como os guilhotas (murres), mas a justificativa funcional tradicional (rolamento em círculo) foi desacreditada por pesquisas recentes em favor da maior estabilidade por contato na encosta.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente confirmado pelas fontes, com a nuance importante sobre a correção científica do motivo do formato do ovo.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Interesting Seabird Facts | Blogs | Nick Richards",
+      "url": "https://nickrich.co.uk/pages/blogs/interesting-seabird-facts.html",
+      "dominio": "nickrich.co.uk",
+      "trecho": "it was thought that the pyriform (pear-shaped) egg shape meant the egg would roll in a circle without falling off the cliff. However, this was disproven by a study which showed that the pointed shape prevents the egg from slipping and moving in the first place on steep angles. Guillemot eggs are more stable by being so pointed! [...] Another interesting thing about the guillemot (there are many many interesting things, but I’m limiting myself) is their egg shape. If you think of chicken eggs, they’re not oval but pointed at one end. Because of this shape, if you tried to roll the egg around, you’d notice it goes in a circle. Guillemot eggs (I recommend looking pictures up online) are much more pointed, and when rolled, turn in a much tighter circle. With most guillemot nest sites being on tight cliff ledges, it was thought",
+      "completo": "Interesting Seabird Facts A few interesting facts and observations I have come across. These were originally the descriptions on my instagram posts (found here ), but I thought I would collect them into a single blog post. A guillemot comes into land into the colony on top of a sea stack. Incoming! A guillemot comes into land on top of a sea stack Rathlin island is home to the largest guillemot colony in the UK and Ireland, with over 150,000 individuals. With so many birds, real estate on the sea stacks are limited. If you think your house is small, think again; guillemots are one of the most densely breeding bird species in the world with records of 70 nest sites per square meter. Another interesting thing about the guillemot (there are many many interesting things, but I’m limiting myself) is their egg shape. If you think of chicken eggs, they’re not oval but pointed at one end. Because of this shape, if you tried to roll the egg around, you’d notice it goes in a circle. Guillemot eggs (I recommend looking pictures up online) are much more pointed, and when rolled, turn in a much tighter circle. With most guillemot nest sites being on tight cliff ledges, it was thought that the pyriform (pear-shaped) egg shape meant the egg would roll in a circle without falling off the cliff. However, this was disproven by a study which showed that the pointed shape prevents the egg from slipping and moving in the first place on steep angles. Guillemot eggs are more stable by being so pointed! A guillemot in flight A very distinguished gentle-bird with their 'monocle' These incredible birds lay their eggs directly on the rock ledges, some only inches wide, with their chicks having natural instincts to stay away from the cliff ledges. At only 3 weeks old, still unable to fly, they fling themselves off their nest, some up to 80m high, into the sea below, where the father stays with them for weeks teaching them to hunt. This particular guillemot is a bridled form as you can see with the white 'monocle' around the eye. It is thought that this white mark is the physical representation of a gene which makes the guillemot more acclimatised to the cold. The further north you go, the higher the chance a guillemot will be of the bridled form. A fulmar in flight One of my all time favourite birds Fulmars can smell dimethyl-sulphate, the chemical scent given off from phytoplankton being fed on by krill. Expecting the krill to be fed on by fish, the fulmar can use this chemical scent to find prey whilst out at sea. Sadly, decaying plastic gives off the same scent so these precious birds are prone to consuming plastic and microplastics. Two kittiwakes in a mid-air scrap Fighting tooth and nail beak and claw The kittiwakes are generally the loudest residents of the cliffs. They are always calling to one another that they’re hungry or their neighbour is too close, and who knows what else. These two in the picture, for whatever reason, got particularly annoyed with each other and decided to take to the skies to settle their dispute. They were squawking angrily, occasionally going in for a physical attack, whilst spiralling around each other slowly descending towards the waves below. Eventually, as they were nearing a watery end to their argument, they broke off from each other and went their separate ways. Did one of them ‘win’? Who knows. A Razorbill in flight Catching the wind! With high winds that regularly batter the cliffs, seabirds, such as this razorbill, are often blown higher up than normal. This allows the public at the viewing platform, 70m above the sea, to get a perfect view of these birds as they gracefully control themselves in the turbulence. It also gives the perfect opportunity to get close-up photos of them in flight! Written on 2nd Mar 2024"
+    },
+    {
+      "n": 2,
+      "titulo": "Shape of the Egg: The Physics of Nature’s Perfect Vessel [The Engineering Secret] - Biennialsandeducation.org",
+      "url": "https://biennialsandeducation.org/physics-of-egg-shape-evolution",
+      "dominio": "biennialsandeducation.org",
+      "trecho": "This physical strength is paired with an evolutionary trait that prevents the egg from rolling out of reach. Evolutionary Roll Control and Survival Key Takeaway: Pointed eggs (pyriform) are an evolutionary adaptation for cliff-nesting birds, designed to roll in a tight circle rather than off a ledge. This geometry serves as a vital insurance policy for species nesting in high-risk environments. [...] The most extreme version of this geometry is the pyriform shape. Common in cliff-dwelling birds like guillemots, this pear-like structure is a masterpiece of evolutionary roll-control. Because of its extreme asymmetry, a nudged egg will spin in a tight circle rather than tumbling off a precipice into the sea. [...] Instead of rolling linearly toward the cliff's edge, the egg spins on its axis, tracking a tight arc that keeps it anchored to the ledge. This rotational physics keeps the embryo ",
+      "completo": "B Biennialsandeducation.org Toggle sidebar General Information Shape of the Egg: The Physics of Nature’s Perfect Vessel [The Engineering Secret] · 12 minutes read Table of Contents The shape of the egg is not a biological accident; it is a masterclass in structural engineering and evolutionary survival. While often dismissed as a simple oval, the precise geometry—known as an ovoid—balances the need for extreme strength against external pressure with the necessity of remaining in the nest. Nature has solved complex physics problems using nothing but calcium carbonate, creating a vessel that is both incredibly fragile and remarkably resilient. This structural perfection begins with the unique geometry that defines avian reproduction. Diagram explaining the structural load distribution and evolutionary biology of different egg shapes. Image taken from the YouTube channel The Project Rewildling Sapiens , from the video titled The Evolution of the Egg: How Flying Changed Everything . The Geometry of the Egg Key Takeaway: Egg shape is defined by four distinct geometric parameters that balance volume and stability. Understanding these curves explains why eggs are categorized by their asymmetry. Nature does not use a compass and ruler to achieve perfection. Instead, it utilizes avian geometry to solve complex survival equations through physical form. While common perception simplifies the egg to a \"prolate spheroid,\" biological reality is far more nuanced. The geometry of an egg is the direct result of volume optimization and structural integrity requirements. By deviating from a perfect sphere, the egg provides sufficient internal space for embryonic development while ensuring the shell can be successfully passed through the avian pelvic canal. This morphological shift creates the distinct asymmetry that defines the ovoid form. Shape Profile Geometric Description --- --- Circular Highly symmetrical; provides the highest volume-to-surface area ratio. Elliptical A prolate spheroid with two identical poles and centered mass. Ovoid Asymmetrical with one blunt pole and one tapered end. Pyriform Extreme pear-shaped asymmetry designed for roll-path control. Defining the Ovoid The ovoid is the quintessential compromise between a sphere and a cylinder. It maximizes internal volume relative to the amount of calcium carbonate required for the shell. This specific curvature prevents the egg from rolling in a straight line, a critical evolution for ground-nesting species that must keep their clutch localized. In many species, the shift from a prolate spheroid to a classic ovoid is dictated by the internal pressure of the oviduct. The muscular walls of the bird’s reproductive system apply uneven pressure during the calcification process, resulting in the characteristic blunt and pointed poles. Mathematical Asymmetry The most extreme version of this geometry is the pyriform shape. Common in cliff-dwelling birds like guillemots, this pear-like structure is a masterpiece of evolutionary roll-control. Because of its extreme asymmetry , a nudged egg will spin in a tight circle rather than tumbling off a precipice into the sea. By adjusting the curvature at each end, nature ensures that even the most precarious nesting sites remain viable. This geometry is not an aesthetic byproduct but a calculated engineering solution to environmental stressors and the physical limitations of the parent bird. Beyond mere measurements, the physical durability of this shape allows it to withstand significant external forces. Structural Integrity and the Dome Effect Key Takeaway: The egg’s arch-like structure translates vertical pressure into horizontal tension, protecting the embryo from the weight of the brooding parent. This mechanical efficiency is why an egg is nearly impossible to crush when squeezed from its ends. Nature utilizes the arch principle to maximize the compressive strength of a seemingly fragile material. While an eggshell is comprised primarily of bri"
+    },
+    {
+      "n": 3,
+      "titulo": "The point of a murre egg - Seabird Youth Network",
+      "url": "https://seabirdyouth.org/the-point-of-the-shape-of-a-murre-egg",
+      "dominio": "seabirdyouth.org",
+      "trecho": "The well-established explanation for the unique shape of the murre egg has been that eggs roll in an arc to prevent them from falling off narrow cliff ledges. However, the rolling arc of a murre egg is usually much wider than the breeding site, so this theory doesn’t hold. Other ideas discussed have been that a pointy egg is stronger, and that this shape keeps the blunt end of the egg above the muck on the cliff edge. [...] Students tested the hypothesis of egg strength during Seabird Camp 2018 on St. Paul Island. Campers also made their own murre eggs out of paper mache (above photo). Birkhead and colleagues have now come up with a new and very compelling hypothesis: Pointy eggs are more stable on sloping cliffs because more of the egg is in contact with the cliff.",
+      "completo": "Tim Birkhead and colleagues have spent the last 6 years examining different hypotheses (possible explanations) for why common murre (also known as the common guillemot in the Atlantic) eggs have their unique pointy shape. This story is a great example of how our scientific understanding continues to expand if we question what we see and don’t just accept commonly assumed theories. The well-established explanation for the unique shape of the murre egg has been that eggs roll in an arc to prevent them from falling off narrow cliff ledges. However, the rolling arc of a murre egg is usually much wider than the breeding site, so this theory doesn’t hold. Other ideas discussed have been that a pointy egg is stronger, and that this shape keeps the blunt end of the egg above the muck on the cliff edge. Students tested the hypothesis of egg strength during Seabird Camp 2018 on St. Paul Island. Campers also made their own murre eggs out of paper mache (above photo). Birkhead and colleagues have now come up with a new and very compelling hypothesis: Pointy eggs are more stable on sloping cliffs because more of the egg is in contact with the cliff. Murres are colonial species, and usually breed in large dense groups as a way of defending eggs and chicks against aerial predators such as gulls. High-density nesting requires high flexibility in choice of breeding site, and many murre parents have to incubate their egg on extremely precarious cliff slopes. Imagine passing incubation duties over to your mate, shuffling the egg between legs, with the ocean roaring 60 meters below! Razorbills also nest on high cliffs, but are less social and can be more choosy about their nest site. In comparison to the murre, the razorbill egg is rounder and much less stable on sloping cliffs. Check out this great video from Skomer Island (Wales) that describes these recent findings."
+    },
+    {
+      "n": 4,
+      "titulo": "Nice Egg, but What’s the Point? | Hakai Magazine",
+      "url": "https://hakaimagazine.com/news/nice-egg-whats-point",
+      "dominio": "hakaimagazine.com",
+      "trecho": "Their observations gave rise to a popular theory: guillemots’ odd egg shape evolved as a way to avoid a watery demise. The eggs are so aggressively pointed, scientists thought they would roll in a tight arc. Consequently, most disturbed eggs would veer away from the cliff edge and return to a position of relative safety. [...] For nearly two centuries, scientists have tried to explain the pear like shape of the guillemot’s egg. These seabirds, which are also known as common murres, breed on incredibly narrow cliff ledges, and don’t bother with nests. It was long assumed the eggs were in constant peril of rolling into the sea—an assumption “confirmed” in the 1950s by Lew Belopol’skii and members of his Soviet research team, who merrily fired guns at a colony to observe the ensuing carnage. [...] Nice Egg, but What’s the Point? Scientists have a new explanation for why guillemots lay such ",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Nice Egg, but What’s the Point? | Hakai Magazine",
+      "url": "https://hakaimagazine.com?p=16968",
+      "dominio": "hakaimagazine.com",
+      "trecho": "Their observations gave rise to a popular theory: guillemots’ odd egg shape evolved as a way to avoid a watery demise. The eggs are so aggressively pointed, scientists thought they would roll in a tight arc. Consequently, most disturbed eggs would veer away from the cliff edge and return to a position of relative safety. [...] For nearly two centuries, scientists have tried to explain the pear like shape of the guillemot’s egg. These seabirds, which are also known as common murres, breed on incredibly narrow cliff ledges, and don’t bother with nests. It was long assumed the eggs were in constant peril of rolling into the sea—an assumption “confirmed” in the 1950s by Lew Belopol’skii and members of his Soviet research team, who merrily fired guns at a colony to observe the ensuing carnage.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Egg mythbuster—why some eggs are pear shaped",
+      "url": "https://phys.org/news/2017-03-egg-mythbusterwhy-eggs-pear.html",
+      "dominio": "phys.org",
+      "trecho": "Working together with his students and colleagues at Sheffield, their studies have shown that neither the spinning-like-a-top nor rolling-in-an-arc ideas are tenable. Instead the pointed shape may be a particularly strong design that protects the egg from damage in the event that its mother or father, while incubating, is hit by a passing bird on the busy cliff ledge. [...] Collectors believed that guillemot eggs evolved to be pear shaped to prevent them from rolling off the ledges on which guillemots typically breed. There were two ideas. The first was that the eggs were pointy so that it allowed them to rotate or spin like a top on their side if they were knocked or blown in the wind. The second was that the shape allowed the egg to roll in an arc - a curved line - to avoid falling off the cliff edge. [...] Professor Birkhead said: \"The myth about guillemot eggs being pointy to allow t",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Egg shape in the Common Guillemot Uria aalge and Brunnich’s Guillemot U. lomvia: not a rolling matter?",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/112880/1/TRB%20et%20all%20G%20eggs%202.pdf",
+      "dominio": "eprints.whiterose.ac.uk",
+      "trecho": "U. lomvia, the pyriform (pear-shaped) shape of their single egg has long been considered an adaption to minimise the risk of rolling off the narrow cliff ledges on which these species typically breed (MacGillivray 1852; Belopol’skii [...] Abstract The adaptive significance of avian egg shape is poorly understood, and has been studied only in those species producing pyriform (pear-shaped, or pointed) eggs: waders and guillemots (murres) Uria spp., albeit to a limited extent. In the latter, it is widely believed that the pyriform shape has evolved to minimise their likelihood of rolling off a cliff ledge: the idea being that the more pointed the egg, the narrower the arc in which it rolls, and the less likely it is it will fall [...] egg’s rolling trajectory—would therefore predict (1) that in both guillemot species, larger (i.e. heavier) eggs will be more pyriform or pointed in shape, and",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "mito",
+    "gancho_fala": "O formato do ovo de ave marinha...",
+    "gancho_tela": "Ovo em pera",
+    "assunto_visual": "a murre bird egg",
+    "gancho_imagem_prompt": "a pear shaped seabird egg resting on a rocky cliff",
+    "cenas": [
+      {
+        "fala": "Guilhotas botam ovos em penhascos íngremes e com um formato fortemente piriforme, parecendo uma pera.",
+        "tela": "Formato de pera",
+        "imagem_prompt": "a murre bird egg on a steep rocky cliff"
+      },
+      {
+        "fala": "Antigamente todo mundo achava que esse formato fazia o ovo rolar em círculo para evitar que caísse.",
+        "tela": "Rolamento em círculo",
+        "imagem_prompt": "an egg rolling in a tight circle on stone"
+      },
+      {
+        "fala": "Errado. Estudos recentes mostraram que essa teoria do rolamento circular está incorreta.",
+        "tela": "Teoria incorreta",
+        "imagem_prompt": "a seabird egg resting on a rock with a blurry background"
+      },
+      {
+        "fala": "O formato pontiagudo na verdade dá maior estabilidade em encostas íngremes, impedindo que o ovo escorregue.",
+        "tela": "Maior estabilidade",
+        "imagem_prompt": "a pointed seabird egg stable on a steep slope"
+      }
+    ],
+    "fechamento_fala": "Já imaginou um ovo que não escorrega?",
+    "fechamento_tela": "Não escorrega",
+    "titulo": "O formato do ovo de ave marinha",
+    "descricao": "Estudos recentes provaram que o formato em pera dos ovos em penhascos não serve para rolar em círculos, mas sim para dar estabilidade.",
+    "pergunta": "Você conhecia essa curiosidade sobre os ovos? 👇",
+    "hashtags": [
+      "aves",
+      "biologia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Bicho",
+    "descricao_final": "Estudos recentes provaram que o formato em pera dos ovos em penhascos não serve para rolar em círculos, mas sim para dar estabilidade.\n\nFontes:\n• nickrich.co.uk — https://nickrich.co.uk/pages/blogs/interesting-seabird-facts.html\n• biennialsandeducation.org — https://biennialsandeducation.org/physics-of-egg-shape-evolution\n• seabirdyouth.org — https://seabirdyouth.org/the-point-of-the-shape-of-a-murre-egg\n• hakaimagazine.com — https://hakaimagazine.com/news/nice-egg-whats-point\n• hakaimagazine.com — https://hakaimagazine.com?p=16968\n• phys.org — https://phys.org/news/2017-03-egg-mythbusterwhy-eggs-pear.html\n• eprints.whiterose.ac.uk — https://eprints.whiterose.ac.uk/id/eprint/112880/1/TRB%20et%20all%20G%20eggs%202.pdf\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#aves #biologia #curiosidades"
+  },
+  "duracao_estimada": 31,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-06T09:56:00.149Z",
+      "acao": "criada"
+    }
+  ],
+  "telegram_msg": 430,
+  "mensagens": [
+    430
+  ]
+}
