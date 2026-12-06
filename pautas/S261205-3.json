@@ -171,22 +171,27 @@
     {
       "ts": "2026-12-05T11:02:13.030Z",
       "acao": "refazer vídeo"
+    },
+    {
+      "ts": "2026-12-06T13:40:30.312Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 385,
   "mensagens": [
     385,
-    396
+    396,
+    436
   ],
   "aprovada_em": "2026-12-05T10:48:29.929Z",
   "producao_pedida": "2026-12-05T11:02:13.030Z",
   "serie_numero": 4,
   "video": {
-    "produzido_em": "2026-12-05T11:00:20.558Z",
-    "duracao": 34.966667,
-    "tamanho_mb": 8.3,
-    "file_id": "BAACAgEAAxkDAAIBjGsT7sQAATXUW2NrQ8ABNFB2-WmHYAACRgsAAu-CoET6cfCQscw9zj0E",
-    "telegram_msg": 396,
+    "produzido_em": "2026-12-06T13:40:30.312Z",
+    "duracao": 36.9,
+    "tamanho_mb": 8.5,
+    "file_id": "BAACAgEAAxkDAAIBtGsVZc3xRH9lWUfWrPp-v6ve-iYUAAJPCgAC74KoRIu6BM5l8BK5PQQ",
+    "telegram_msg": 436,
     "prompts": [
       "a safety matchbox with matches on a wooden table, macro shot",
       "a vintage wooden matchbox on a rustic table in Sweden",
@@ -194,33 +199,26 @@
       "a single matchstick lying next to a matchbox",
       "the striking strip of a matchbox showing texture in close-up"
     ],
-    "minutos_producao": 11.1,
+    "minutos_producao": 10.8,
     "voz": "Gemini (Kore)",
     "trilha": {
-      "arquivo": "propria-alegre.mp3",
-      "id": "propria-alegre",
-      "titulo": "Sabia Não? — alegre",
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
       "autor": "Robô Sabia Não? (ferramentas/compor.py)",
       "licenca": "propria",
       "fonte": "composta por código, sem direito autoral de terceiros",
-      "descricao": "ukulele com palmas (116 bpm)",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
       "adicionada_em": "2026-11-22T16:08:06.208Z"
     },
     "problemas": [],
     "avisos_imagem": [
-      "cena 2: aparecem bichos estranhos que a descrição não cita, anatomia incorreta dos animais",
-      "cena 3: aparece um bicho de outra espécie que a descrição não cita, muitos animais presentes que nao foram pedidos",
-      "cena 4: o objeto principal da descrição não aparece, aparecem bichos estranhos no lugar do riscador de fósforo"
+      "gancho: aparece um bicho de outra espécie que a descrição não cita, muitos animais de brinquedo ao redor da caixa de fósforos",
+      "cena 2: presenca de bichos nao solicitados na descricao, bichos estranhos deformados",
+      "cena 3: aparecem dois palitos em vez de um, aparecem animais de brinquedo que a descrição não cita",
+      "cena 4: o objeto principal da descrição não aparece, letras visíveis"
     ],
     "fotos_banco": [
-      {
-        "imagem": "gancho",
-        "titulo": "Wooden match stick background",
-        "autor": "",
-        "licenca": "cc0",
-        "pagina": "https://www.rawpixel.com/image/6035023/photo-image-background-aesthetic-public-domain",
-        "acervo": "rawpixel"
-      },
       {
         "imagem": "cena 1",
         "titulo": "Wooden match stick background",
@@ -230,6 +228,6 @@
         "acervo": "rawpixel"
       }
     ],
-    "versao": 1
+    "versao": 2
   }
 }
