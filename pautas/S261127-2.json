@@ -1,7 +1,7 @@
 {
   "id": "S261127-2",
   "criada_em": "2026-11-27T10:10:19.587Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "O som mais silencioso do mundo",
   "categoria": "ciência do cotidiano",
   "nota": 9.3,
@@ -168,10 +168,16 @@
     {
       "ts": "2026-11-27T10:10:19.587Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-06T02:03:21.550Z",
+      "acao": "aprovada"
     }
   ],
   "telegram_msg": 205,
   "mensagens": [
     205
-  ]
+  ],
+  "aprovada_em": "2026-12-06T02:03:21.550Z",
+  "producao_pedida": "2026-12-06T02:03:21.550Z"
 }
