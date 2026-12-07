@@ -74,6 +74,16 @@ async function montar() {
     // você pediu, então o robô não barra assunto repetido: só avisa
     if (pautas.assuntosUsados(cfg).some(u => r.mesmoAssunto(ideia.tema + ' ' + ideia.fato, u)))
       pauta.alertas.unshift('assunto parecido com um que já saiu nos últimos dias');
+    // agente revisor (config.yml → revisor). No modo "sozinho" a decisão fica anotada (revisor_decidir) e quem a
+    // aplica é a rodada dos cliques (grupo "sabia-dados"): este workflow não grava em dados/ junto com os outros.
+    const rv = require('./revisor');
+    if (rv.modo(cfg) !== 'desligado') {
+      passo = 'revisor';
+      let d;
+      try { d = await rv.revisarPauta(cfg, pauta); } catch (e) { c.log('revisor quebrou: ' + e.message); d = rv.decidirSemRevisor(pauta, cfg); }
+      pauta.revisor = Object.assign(pauta.revisor || {}, { decisao: d.acao, motivos: d.motivos, avisos: d.avisos || [] });
+      if (rv.modo(cfg) === 'sozinho') pauta.revisor_decidir = d.acao;
+    }
     c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
     c.log('pauta ' + pauta.id + ' gravada; vai para o Telegram depois de salvar no GitHub');
   } catch (e) {
@@ -87,10 +97,20 @@ async function enviar() {
   const pendentes = fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json'))
     .map(a => c.lerJson(path.join(c.ARQ.pautas, a), null))
     .filter(p => p && p.encomenda && !(p.mensagens || []).length && p.status === 'aguardando');
+  const rv = require('./revisor');
+  const m = rv.modo(c.lerConfig());
+  let chamarCliques = false;
   for (const p of pendentes) {
     try {
-      const texto = '📝 PAUTA SOB ENCOMENDA — você pediu: "' + p.encomenda.pedido.slice(0, 200) + '"\n\n' + pautas.formatarPauta(p, 1, 1);
-      const ids = await c.telegram(texto, pautas.BOTOES(p.id));
+      const pedido = '📝 PAUTA SOB ENCOMENDA — você pediu: "' + p.encomenda.pedido.slice(0, 200) + '"';
+      const d = p.revisor && p.revisor.decisao ? { acao: p.revisor.decisao, motivos: p.revisor.motivos || [], avisos: p.revisor.avisos || [] } : null;
+      let ids;
+      if (p.revisor_decidir) {
+        // sozinho: mensagem curta, sem botões; a rodada dos cliques aplica a decisão e chama a produção
+        ids = await c.telegram(pedido + '\n' + p.id + ' · ' + p.roteiro.titulo + '\n' + rv.textoDecisao(d, 'sozinho') +
+          (p.revisor_decidir === 'aprovar' ? '\n🎬 A produção do vídeo começa em instantes.' : ''));
+        chamarCliques = true;
+      } else ids = await c.telegram(pedido + '\n\n' + pautas.formatarPauta(p, 1, 1) + (d && m === 'sombra' ? '\n\n' + rv.textoDecisao(d, m) : ''), pautas.BOTOES(p.id));
       p.telegram_msg = ids[ids.length - 1];
       p.mensagens = ids;
       c.salvarJson(path.join(c.ARQ.pautas, p.id + '.json'), p);
@@ -100,6 +120,8 @@ async function enviar() {
       process.exitCode = 1;
     }
   }
+  // decisão do editor: quem aplica são os cliques (se a chamada falhar, a rodada de segurança de 3 em 3 h aplica)
+  if (chamarCliques && !(await c.dispararWorkflow('cliques.yml', {}))) c.log('não consegui chamar os cliques: fica para a rodada de segurança');
 }
 
 if (require.main === module) (process.argv.includes('--enviar') ? enviar() : montar());

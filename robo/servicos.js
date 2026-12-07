@@ -78,4 +78,38 @@ async function pesquisar(consulta) {
   }));
 }
 
-module.exports = { USO, gemini, pesquisar };
+// ------------------------------------------------------------------ arquivos para o Gemini (o revisor ASSISTE o vídeo)
+// Copiado do Giro 60 (07/12/2026). Sobe o MP4 pela File API do Gemini (grátis, mesma chave), espera o Google processar
+// e devolve a "parte" para mandar junto do pedido. O arquivo some sozinho em 48 h; o revisor apaga logo depois de usar.
+const BASE_GEMINI = 'https://generativelanguage.googleapis.com';
+async function enviarArquivo(arquivo, mime, nome) {
+  const fs = require('fs');
+  const dados = fs.readFileSync(arquivo);
+  const chave = c.segredo('GEMINI_API_KEY');
+  // 1. avisa o tamanho e recebe o endereço de envio
+  const ini = await c.buscar(BASE_GEMINI + '/upload/v1beta/files', { method: 'POST', headers: { 'x-goog-api-key': chave,
+    'X-Goog-Upload-Protocol': 'resumable', 'X-Goog-Upload-Command': 'start', 'X-Goog-Upload-Header-Content-Length': String(dados.length),
+    'X-Goog-Upload-Header-Content-Type': mime, 'content-type': 'application/json' }, body: JSON.stringify({ file: { display_name: nome } }) }, 60000);
+  const destino = ini.headers.get('x-goog-upload-url');
+  if (!ini.ok || !destino) throw new Error('envio do arquivo ao Gemini: HTTP ' + ini.status + ' ' + (await ini.text()).slice(0, 200));
+  // 2. manda o arquivo inteiro
+  const env = await c.buscar(destino, { method: 'POST', headers: { 'X-Goog-Upload-Offset': '0', 'X-Goog-Upload-Command': 'upload, finalize' }, body: dados }, 240000);
+  if (!env.ok) throw new Error('envio do arquivo ao Gemini: HTTP ' + env.status + ' ' + (await env.text()).slice(0, 200));
+  let f = (await env.json()).file;
+  // 3. o Google precisa "processar" o vídeo antes de a IA poder assistir (uns segundos a 1 minuto)
+  for (let t = 0; f && f.state === 'PROCESSING' && t < 40; t++) {
+    await c.dormir(5000);
+    const r2 = await c.buscar(BASE_GEMINI + '/v1beta/' + f.name, { headers: { 'x-goog-api-key': chave } }, 30000);
+    if (r2.ok) f = await r2.json();
+  }
+  if (!f || f.state !== 'ACTIVE') throw new Error('o Gemini não terminou de processar o vídeo (' + (f ? f.state : 'sem resposta') + ')');
+  return { uri: f.uri, mime: f.mimeType || mime, name: f.name };
+}
+// a "parte" que vai junto do pedido ao Gemini (anexos da função gemini)
+const parteArquivo = a => ({ file_data: { mime_type: a.mime, file_uri: a.uri } });
+async function apagarArquivo(a) {
+  try { await c.buscar(BASE_GEMINI + '/v1beta/' + a.name, { method: 'DELETE', headers: { 'x-goog-api-key': c.segredo('GEMINI_API_KEY') } }, 30000); }
+  catch (e) { c.log('não apaguei o arquivo do Gemini (some sozinho em 48 h): ' + e.message); }
+}
+
+module.exports = { USO, gemini, pesquisar, enviarArquivo, apagarArquivo, parteArquivo };

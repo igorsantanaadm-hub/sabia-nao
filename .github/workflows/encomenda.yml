@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: write         # para salvar a pauta no repositório
+  actions: write          # o editor (revisor: sozinho) decide e chama os cliques, que aplicam a decisão
 
 # Grupo próprio: o pedido nunca é cancelado por um clique que chegue enquanto ele espera.
 # Ele só cria um arquivo novo (pautas/<id>.json), então não briga com os outros robôs na hora de salvar.
@@ -37,6 +38,7 @@ jobs:
       # o texto entra por variável (nunca colado direto no comando), para nenhum caractere virar comando
       PAUTA: ${{ inputs.pauta }}
       ORIGEM: ${{ inputs.origem }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - name: Baixar o código (sempre a versão mais nova)
         uses: actions/checkout@v4

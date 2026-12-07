@@ -1,6 +1,6 @@
 // 🤔 Robô Sabia Não? — PAUTAS DO DIA (Etapa 2)
 // Todo dia de manhã: ideias → triagem → pesquisa → checagem → roteiro → travas → Telegram.
-// Nada é publicado: as pautas só chegam para você aprovar.
+// Com o revisor em modo "sozinho" (config.yml), o editor aprova ou descarta; senão, as pautas chegam para você aprovar.
 const fs = require('fs');
 const path = require('path');
 const c = require('./comum');
@@ -159,6 +159,21 @@ async function montarPauta(cfg, ideia, fontes, checagem, id, hoje, evitar = []) 
   };
 }
 
+// Reescreve o roteiro com um pedido de ajuste (botões ✏️, resposta do dono ou correção pedida pelo revisor)
+// e roda de novo as travas e a revisão. Não manda nada no Telegram.
+async function refazerRoteiro(cfg, pauta, instrucao) {
+  const novo = await escrever(cfg, pauta.ideia, pauta.checagem,
+    'ROTEIRO ATUAL (JSON):\n' + JSON.stringify(pauta.roteiro) + '\n\nPEDIDO DE AJUSTE DO DONO DO CANAL: ' + instrucao +
+    '\nMantenha todas as regras (só o fato checado, números por extenso na fala).');
+  novo.descricao_final = r.montarDescricao(novo.descricao, r.fontesUsadas(pauta.checagem, pauta.fontes), novo.hashtags);
+  novo.serie = pauta.roteiro.serie || r.serieDaCategoria(cfg, pauta.categoria);   // a série é do código, não da IA
+  pauta.roteiro = novo;
+  pauta.versao = (pauta.versao || 1) + 1;
+  pauta.duracao_estimada = r.estimarDuracao(novo);
+  pauta.alertas = r.travas(novo, pauta.fontes, cfg).concat(await revisar(cfg, novo, pauta.checagem));
+  (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'ajuste: ' + instrucao.slice(0, 120) });
+}
+
 // ------------------------------------------------------------------ mensagem do Telegram
 function formatarPauta(p, ordem, total) {
   const k = p.roteiro;
@@ -188,6 +203,61 @@ function formatarPauta(p, ordem, total) {
   return l.join('\n');
 }
 const { BOTOES } = require('./cliques');
+
+// ------------------------------------------------------------------ revisor + Telegram
+// desligado: manda cada pauta com os botões, como sempre.
+// sombra: manda cada pauta com os botões e com o que o editor faria (você decide).
+// sozinho: o editor decide (aprova até "revisor_por_rodada", guarda o resto, descarta o que tem problema)
+//          e manda UMA mensagem curta, sem botões. Devolve true se aprovou alguma (aí a produção é chamada).
+async function entregar(cfg, prontas) {
+  const rv = require('./revisor');
+  const k = require('./cliques');
+  const modoRev = rv.modo(cfg);
+  const salvar = p => c.salvarJson(path.join(c.ARQ.pautas, p.id + '.json'), p);
+  const lista = [];
+  for (const p of prontas) {
+    let decisao = null;
+    if (modoRev !== 'desligado') {
+      // se o revisor quebrar (IA fora do ar), decide pelas travas do código: a pauta não fica esperando ninguém
+      try { decisao = await rv.revisarPauta(cfg, p); }
+      catch (e) { c.log('revisor quebrou: ' + e.message); decisao = rv.decidirSemRevisor(p, cfg); }
+      salvar(p);
+    }
+    lista.push({ pauta: p, decisao });
+  }
+  if (modoRev !== 'sozinho') {
+    for (const [i, x] of lista.entries()) {
+      const ids = await c.telegram(formatarPauta(x.pauta, i + 1, lista.length) + (x.decisao ? '\n\n' + rv.textoDecisao(x.decisao, modoRev) : ''), BOTOES(x.pauta.id));
+      x.pauta.telegram_msg = ids[ids.length - 1];
+      x.pauta.mensagens = ids;
+      salvar(x.pauta);
+      await c.dormir(1200);
+    }
+    return false;
+  }
+  // sozinho: o mesmo caminho dos botões (✅ / 💾 / 🗑), feito pelo editor
+  const guardar = rv.excedentes(lista, Number(cfg.revisor_por_rodada) || 0);
+  const linhas = ['🤖 Editor — pautas de ' + c.dataBR()];
+  let aprovadas = 0;
+  for (const { pauta, decisao } of lista) {
+    const acao = decisao.acao !== 'aprovar' ? 'de' : guardar.includes(pauta.id) ? 'gu' : 'ap';
+    const res = k.aplicarAcao(pauta, acao, c.horaBR(), new Date().toISOString());
+    if (!res.salvar) { linhas.push('⚠️ ' + pauta.id + ': ' + res.aviso); continue; }
+    for (const reg of res.registros || []) {
+      if (acao === 'de' && reg.arquivo === 'temas') reg.dados.motivo = 'editor: ' + decisao.motivos.join(' · ').slice(0, 200);
+      c.acrescentarJsonl(c.ARQ[reg.arquivo], reg.dados);
+    }
+    pauta.historico.push({ ts: new Date().toISOString(), acao: { ap: 'aprovada', gu: 'guardada', de: 'descartada' }[acao] + ' pelo agente revisor' });
+    salvar(pauta);
+    const nome = pauta.id + ' · ' + pauta.roteiro.titulo;
+    if (acao === 'ap') { aprovadas++; linhas.push('✅ ' + nome + ((decisao.avisos || []).length ? '\n   ℹ️ ' + decisao.avisos.join(' · ').slice(0, 200) : '')); }
+    if (acao === 'gu') linhas.push('💾 ' + nome + ' (guardada: limite de ' + cfg.revisor_por_rodada + ' por rodada; /guardadas)');
+    if (acao === 'de') linhas.push('🗑 ' + pauta.id + ' · ' + pauta.tema + ': ' + decisao.motivos.join(' · ').slice(0, 200));
+  }
+  if (aprovadas) linhas.push('🎬 Produção dos vídeos pedida. O editor confere cada vídeo e ele entra na agenda (10h e 19h).');
+  await c.telegram(linhas.join('\n'));
+  return aprovadas > 0;
+}
 
 // ------------------------------------------------------------------ principal
 async function principal() {
@@ -245,15 +315,16 @@ async function principal() {
       await c.telegram('🤔 Sabia Não? — ' + c.dataBR() + '\nHoje nenhuma ideia passou na checagem (todas sem fonte suficiente). ' +
         'Nada foi perdido: os motivos ficaram em dados/temas.jsonl. Amanhã o robô tenta de novo.');
     }
-    for (const [i, p] of prontas.entries()) {
-      const ids = await c.telegram(formatarPauta(p, i + 1, prontas.length), BOTOES(p.id));
-      p.telegram_msg = ids[ids.length - 1];
-      p.mensagens = ids;
-      c.salvarJson(path.join(c.ARQ.pautas, p.id + '.json'), p);
-      await c.dormir(1200);
+    // 6. agente revisor (config.yml → revisor) e Telegram
+    passo = 'revisor';
+    if (await entregar(cfg, prontas)) {
+      // a produção espera esta rodada salvar no repositório (mesmo grupo "sabia-dados") e então começa
+      if (!(await c.dispararWorkflow('producao.yml', {})))
+        await c.avisarErro('revisor — chamar a produção', 'o editor aprovou pautas, mas não consegui começar a produção. ' +
+          'Abra a aba Actions, escolha "Produzir vídeo" e clique em "Run workflow". (A rede de segurança dos cliques também chama em até 3 h.)');
     }
-    await c.telegram('📊 Uso desta rodada: ' + s.USO.gemini + ' chamadas à IA' + (s.USO.reserva ? ' (' + s.USO.reserva + ' no modelo reserva)' : '') +
-      ' · ' + s.USO.tavily + ' créditos da Tavily (de 1.000 por mês).');
+    // uso da IA e da Tavily: só no log (a mensagem "📊 Uso desta rodada" saiu em 07/12, a pedido do Igor)
+    c.log('uso: ' + s.USO.gemini + ' chamadas à IA' + (s.USO.reserva ? ' (' + s.USO.reserva + ' no modelo reserva)' : '') + ' · ' + s.USO.tavily + ' créditos da Tavily');
     c.log('fim: ' + prontas.length + ' pautas enviadas');
   } catch (e) {
     const repescagem = c.partesBR().hora < 9 ? '\n🔁 Repescagem automática às 7h37 e 9h37 (se ainda não tiver pautas).' : '';
@@ -263,5 +334,5 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { formatarPauta, BOTOES, escrever, revisar, assuntosUsados, sugestoesPendentes, proximoNumero, jaTemPautasDoDia,
+module.exports = { formatarPauta, BOTOES, entregar, escrever, revisar, refazerRoteiro, assuntosUsados, sugestoesPendentes, proximoNumero, jaTemPautasDoDia,
   pesquisarFontes, checar, montarPauta };

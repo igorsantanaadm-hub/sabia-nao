@@ -9,6 +9,7 @@ on:
 
 permissions:
   contents: write         # para salvar as pautas e a memória no repositório
+  actions: write          # o editor (revisor: sozinho) aprova e já chama a produção do vídeo
 
 concurrency:
   group: sabia-dados
@@ -43,6 +44,7 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           FORCAR: ${{ github.event_name == 'workflow_dispatch' }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # para chamar a produção quando o editor aprova
         run: node robo/pautas.js
 
       - name: Salvar pautas e memória

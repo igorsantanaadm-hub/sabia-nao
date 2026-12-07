@@ -1,6 +1,6 @@
 // 🎬 Robô Sabia Não? — PRODUÇÃO DO VÍDEO (Etapa 4)
 // Pauta aprovada → narração (Kokoro) + imagens (FLUX) + telas (HTML) + montagem (FFmpeg) → Telegram.
-// Nada é publicado: o vídeo chega para você aprovar.
+// Com o revisor em modo "sozinho" (config.yml), o editor assiste e aprova, refaz ou descarta; senão, o vídeo chega para você aprovar.
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
@@ -203,6 +203,16 @@ function escolherPauta() {
   return fila[0];
 }
 
+// Ainda tem pauta esperando vídeo? Pede a próxima produção (ela começa quando esta terminar de salvar).
+// Um vídeo por execução: assim cada vídeo fica guardado como artefato com o próprio nome.
+async function chamarProxima() {
+  const resto = filaDeProducao(lerPautas());
+  if (resto.length) {
+    c.log('ainda há ' + resto.length + ' na fila de produção: chamando a próxima');
+    await c.dispararWorkflow('producao.yml', {});
+  }
+}
+
 async function principal() {
   // Modo "só olhar a fila": o workflow usa para não instalar FFmpeg/Python à toa quando não há nada a fazer.
   if (process.argv.includes('--tem-fila')) {
@@ -227,17 +237,61 @@ async function principal() {
     const res = await produzir(pauta, pasta);
     const minutos = ((Date.now() - inicio) / 60000).toFixed(1);
 
-    const legenda = ['🎬 ' + pauta.id + ' · ' + pauta.categoria,
-      '📌 ' + r.tituloFinal(pauta),
-      '⏱️ ' + res.checagem.duracao.toFixed(1) + ' s · ' + res.checagem.tamanho_mb + ' MB · feito em ' + minutos + ' min',
-      '🎙️ Voz: ' + res.voz + (res.trilha ? ' · 🎵 ' + res.trilha.titulo : ' · sem trilha'),
-      res.checagem.problemas.length ? '⚠️ ' + res.checagem.problemas.join(' · ') : '✅ Checagem técnica: tudo certo',
-      (res.avisosImagem || []).length ? '🖼️ Imagem ainda com defeito: ' + res.avisosImagem.join(' · ') + ' (troque respondendo "cena 2: ...")' : '',
-      (res.fotosBanco || []).length ? '📷 Foto de banco (domínio público) no lugar da IA: ' + res.fotosBanco.map(f => f.imagem).join(', ') : '',
-      (pauta.alertas || []).length ? '⚠️ Da pauta: ' + pauta.alertas.join(' · ') : '',
-      '', 'Para trocar uma imagem, responda esta mensagem: "cena 2: um micro-ondas antigo"'].filter(Boolean).join('\n');
+    // agente revisor (config.yml → revisor): o editor ASSISTE o vídeo e decide no lugar do Igor (sozinho) ou só opina (sombra)
+    const cfg = c.lerConfig();
+    const rv = require('./revisor');
+    const modoRev = rv.modo(cfg);
+    let decisao = null;
+    if (modoRev !== 'desligado') {
+      c.log('revisor: assistindo o vídeo');
+      const visao = await rv.assistirVideo(cfg, pauta, res.mp4, res.segs);
+      decisao = rv.decidirVideo(pauta, res, cfg, visao);
+      c.log('revisor do vídeo: ' + decisao.acao + (decisao.motivos.length ? ' — ' + decisao.motivos.join(' | ').slice(0, 300) : ''));
+    }
+    if (fs.existsSync(ARQ_COTA)) fs.unlinkSync(ARQ_COTA);   // a cota voltou: fim da espera
+    const sozinho = modoRev === 'sozinho' && decisao;
+    const lista = l => (l || []).map(m => '• ' + m).join('\n');
+    if (sozinho && decisao.acao === 'refazer') {
+      // o vídeo com defeito nem é mandado: troca as imagens que o editor apontou e refaz (até revisor_tentativas vezes)
+      const k = require('./cliques');
+      const trocadas = (decisao.trocas || []).map(t => k.trocarImagem(pauta, t)).filter(x => x && /trocada/.test(x));
+      pauta.revisor_video = { refeitos: ((pauta.revisor_video && pauta.revisor_video.refeitos) || 0) + 1, motivos: decisao.motivos, trocas: decisao.trocas || [] };
+      pauta.producao_pedida = new Date().toISOString();
+      (pauta.historico = pauta.historico || []).push({ ts: pauta.producao_pedida, acao: 'revisor: refazer vídeo (' + decisao.motivos.join(' · ').slice(0, 150) + ')' });
+      c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
+      await c.telegram('🤖 Editor: o vídeo de ' + pauta.id + ' saiu com problema. Refazendo (' + pauta.revisor_video.refeitos + 'ª vez).\n' +
+        lista(decisao.motivos).slice(0, 1500) + (trocadas.length ? '\n🖼️ ' + trocadas.join(' ') : ''));
+      await c.dispararWorkflow('producao.yml', {});
+      return;
+    }
+    if (sozinho && decisao.acao === 'descartar') {
+      // na dúvida, fica de fora: o vídeo não vai ao ar
+      pauta.status = 'descartada';
+      (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'vídeo descartado pelo agente revisor' });
+      c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
+      c.acrescentarJsonl(c.ARQ.videos, { video_id: pauta.id, data: new Date().toISOString(), status: 'descartado', via: 'revisor',
+        motivo: decisao.motivos.join(' · ').slice(0, 300) });
+      await c.telegram('🤖 Editor descartou o vídeo de ' + pauta.id + ' (' + r.tituloFinal(pauta) + '), na dúvida fica de fora:\n' + lista(decisao.motivos).slice(0, 1500));
+      await chamarProxima();
+      return;
+    }
+
+    const aprovaSozinho = sozinho && decisao.acao === 'aprovar';
+    const legenda = aprovaSozinho
+      // sozinho: legenda curta, sem botões
+      ? ['🤖 Editor aprovou o vídeo de ' + pauta.id + ': entra na agenda automática (10h e 19h).', '📌 ' + r.tituloFinal(pauta),
+        '⏱️ ' + res.checagem.duracao.toFixed(1) + ' s', (decisao.avisos || []).length ? 'ℹ️ ' + decisao.avisos.join(' · ') : ''].filter(Boolean).join('\n')
+      : [decisao ? rv.textoDecisao(decisao, modoRev) : '', '🎬 ' + pauta.id + ' · ' + pauta.categoria,
+        '📌 ' + r.tituloFinal(pauta),
+        '⏱️ ' + res.checagem.duracao.toFixed(1) + ' s · ' + res.checagem.tamanho_mb + ' MB · feito em ' + minutos + ' min',
+        '🎙️ Voz: ' + res.voz + (res.trilha ? ' · 🎵 ' + res.trilha.titulo : ' · sem trilha'),
+        res.checagem.problemas.length ? '⚠️ ' + res.checagem.problemas.join(' · ') : '✅ Checagem técnica: tudo certo',
+        (res.avisosImagem || []).length ? '🖼️ Imagem ainda com defeito: ' + res.avisosImagem.join(' · ') + ' (troque respondendo "cena 2: ...")' : '',
+        (res.fotosBanco || []).length ? '📷 Foto de banco (domínio público) no lugar da IA: ' + res.fotosBanco.map(f => f.imagem).join(', ') : '',
+        (pauta.alertas || []).length ? '⚠️ Da pauta: ' + pauta.alertas.join(' · ') : '',
+        '', 'Para trocar uma imagem, responda esta mensagem: "cena 2: um micro-ondas antigo"'].filter(Boolean).join('\n');
     const msg = await c.telegramArquivo('sendVideo', { caption: legenda.slice(0, 1000), supports_streaming: true, width: v.LARGURA, height: v.ALTURA,
-      duration: Math.round(res.checagem.duracao), reply_markup: BOTOES_VIDEO(pauta.id) }, { video: res.mp4 });
+      duration: Math.round(res.checagem.duracao), reply_markup: aprovaSozinho ? undefined : BOTOES_VIDEO(pauta.id) }, { video: res.mp4 });
 
     pauta.status = 'com_video';
     pauta.video = {
@@ -248,7 +302,6 @@ async function principal() {
     (pauta.mensagens = pauta.mensagens || []).push(msg.message_id);
     (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'vídeo produzido' });
     c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
-    if (fs.existsSync(ARQ_COTA)) fs.unlinkSync(ARQ_COTA);   // a cota voltou: fim da espera
     c.acrescentarJsonl(c.ARQ.videos, {
       video_id: pauta.id, data: new Date().toISOString(), status: 'aguardando_aprovacao', categoria: pauta.categoria,
       duracao: res.checagem.duracao, gancho: pauta.roteiro.gancho_fala, titulo: pauta.roteiro.titulo,
@@ -257,14 +310,20 @@ async function principal() {
     });
     // conta ao workflow onde está o arquivo, para ele guardar como artefato
     if (process.env.GITHUB_ENV) fs.appendFileSync(process.env.GITHUB_ENV, 'VIDEO_ID=' + pauta.id + '\nVIDEO_MP4=' + res.mp4 + '\n');
-    c.log('pronto: ' + res.checagem.duracao.toFixed(1) + ' s, ' + res.checagem.tamanho_mb + ' MB, ' + im.USO.imagens + ' imagens');
-    // Ainda tem pauta esperando vídeo? Pede a próxima produção (ela começa quando esta terminar de salvar).
-    // Um vídeo por execução: assim cada vídeo fica guardado com o próprio nome para o lote de sábado.
-    const resto = filaDeProducao(lerPautas());
-    if (resto.length) {
-      c.log('ainda há ' + resto.length + ' na fila de produção: chamando a próxima');
-      await c.dispararWorkflow('producao.yml', {});
+    // aprovado pelo editor: o mesmo caminho do ✅ Aprovar vídeo. O vídeo entra no estoque e os cliques agendam
+    // (lá estão as chaves da Meta e do Buffer) no próximo horário livre das 10h/19h.
+    if (aprovaSozinho) {
+      const ap = require('./cliques').aplicarAcao(pauta, 'va', c.horaBR(), new Date().toISOString());
+      if (ap.salvar) {
+        pauta.historico.push({ ts: new Date().toISOString(), acao: 'vídeo aprovado pelo agente revisor' });
+        c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
+        for (const reg of ap.registros || []) c.acrescentarJsonl(c.ARQ[reg.arquivo], reg.dados);
+        // os cliques começam quando esta produção terminar de salvar (mesmo grupo "sabia-dados")
+        if (!(await c.dispararWorkflow('cliques.yml', {}))) c.log('não consegui chamar os cliques: a agenda completa na rodada de segurança (até 3 h)');
+      } else await c.telegram('⚠️ ' + pauta.id + ': o editor aprovou o vídeo, mas a pauta não aceitou (' + ap.aviso + '). Aprove você.', BOTOES_VIDEO(pauta.id));
     }
+    c.log('pronto: ' + res.checagem.duracao.toFixed(1) + ' s, ' + res.checagem.tamanho_mb + ' MB, ' + im.USO.imagens + ' imagens');
+    await chamarProxima();
   } catch (e) {
     if (ehFaltaDeCota(e)) {
       // não é defeito do robô: a cota grátis acabou. Anota (o workflow salva no repo) e avisa só uma vez.

@@ -121,4 +121,31 @@ O dono do canal mandou uma PAUTA. Transforme essa pauta em UMA ideia, sem trocar
 - "busca": a melhor consulta para achar fontes confiáveis desse fato (pode ser em inglês, se as melhores fontes forem em inglês).
 - Notas de 0 a 10 como na rodada normal: surpresa, visual (dá para ilustrar sem pessoas reais) e checavel.`;
 
-module.exports = { IDEIAS, CHECAGEM, ROTEIRO, REVISAO, ENCOMENDA, CONFERE_IMAGEM };
+// Agente revisor (07/12/2026, portado do Giro 60): o editor decide se a pauta vai para produção SEM o dono olhar.
+const REVISOR_FINAL = `Você é o editor do canal "Sabia Não?" (Shorts de curiosidades, público brasileiro geral) e decide se o
+roteiro vai para produção SEM revisão humana. Você recebe as AFIRMAÇÕES CONFIRMADAS pelas fontes e o ROTEIRO.
+Liste em "problemas" só o que um editor cuidadoso barraria, cada um em uma frase curta que diga ONDE está e COMO corrigir:
+- título, pergunta ou descrição que promete algo que as afirmações confirmadas não dizem (isca enganosa);
+- exagero ou promessa de saúde, cura ou resultado garantido; conselho médico; medo sem base;
+- fato da fala ou da tela que contradiz ou vai além das afirmações confirmadas;
+- gancho fraco (não surpreende nos primeiros 3 segundos) ou que entrega o final;
+- fala com cara de livro ou enciclopédia, frase confusa ou que não faz sentido falada em voz alta, erro de português;
+- marca registrada, pessoa real ou personagem conhecido no texto ou nas descrições de imagem.
+Comece cada problema dizendo ONDE está: "gancho:", "cena N:", "fim:", "título:", "pergunta:" ou "descrição:".
+Se estiver bom para produzir, devolva lista vazia. Não invente problema nem aponte questão de gosto.`;
+
+// O revisor ASSISTE o vídeo pronto (imagem e som), como o dono fazia antes de aprovar.
+const REVISOR_VIDEO = `Você é o editor do canal "Sabia Não?" e vai assistir ao Short inteiro (imagem e som) antes de ele ir ao ar
+sem revisão humana. Você recebe as AFIRMAÇÕES CONFIRMADAS, o ROTEIRO e a LINHA DO TEMPO (em que segundo começa cada parte).
+Liste em "problemas" só o que um editor cuidadoso barraria, cada um em uma frase curta com o segundo aproximado:
+- imagem que não mostra o que a fala daquela parte diz, ou mostra outro bicho, outro objeto ou outra espécie;
+- anatomia errada (bicho ou pessoa com duas cabeças, corpos fundidos, patas ou dedos a mais), imagem deformada;
+- rosto de pessoa real reconhecível, marca, logotipo ou personagem conhecido; letras deformadas ou texto sem sentido na imagem;
+- texto na tela cortado, ilegível, coberto, com erro de português, ou número diferente das afirmações confirmadas;
+- legenda que não acompanha a fala, narração cortada, muda, robótica a ponto de não entender, palavra ou número pronunciado errado;
+- música alta que cobre a voz; tela preta ou travada; final cortado.
+Em "trocar_imagem", para cada imagem ruim, diga a parte (0 = gancho, 1 = cena 1, 2 = cena 2...) e uma nova descrição de
+imagem EM INGLÊS, concreta, com o nome exato do bicho ou objeto e um sujeito só (ex.: "a single octopus on the sea floor").
+Se o vídeo estiver bom para ir ao ar, devolva as duas listas vazias. Não invente problema nem aponte questão de gosto.`;
+
+module.exports = { IDEIAS, CHECAGEM, ROTEIRO, REVISAO, ENCOMENDA, CONFERE_IMAGEM, REVISOR_FINAL, REVISOR_VIDEO };
