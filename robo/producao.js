@@ -166,6 +166,29 @@ function filaDeProducao(pautas) {
   return pautas.filter(precisaVideo).sort((a, b) => String(a.producao_pedida || a.aprovada_em || a.id)
     .localeCompare(String(b.producao_pedida || b.aprovada_em || b.id)));
 }
+// ------------------------------------------------------------------ cota de imagens esgotada (correção de 07/12)
+// Quando a Cloudflare diz "acabou a cota" (HTTP 429), o robô anota em dados/cota_imagens.json e
+// ninguém chama a produção de novo durante algumas horas (config: pausa_cota_imagens_horas).
+// Antes, cada leitura dos cliques chamava a produção, que falhava em 1 minuto e mandava outro aviso:
+// foram 19 tentativas inúteis entre 05/12 e 07/12.
+const ARQ_COTA = path.join(c.RAIZ, 'dados', 'cota_imagens.json');
+const ehFaltaDeCota = e => /Cloudflare: HTTP 429/.test(String(e && e.message || e));
+
+// a pausa ainda vale? devolve a hora em que termina (Date) ou null
+function pausaDaCota(estado, agora, horas) {
+  if (!estado || !estado.esgotada_em) return null;
+  const fim = Date.parse(estado.esgotada_em) + (horas || 4) * 3600000;
+  return fim > agora ? new Date(fim) : null;
+}
+function cotaPausada(agora = Date.now()) {
+  return pausaDaCota(c.lerJson(ARQ_COTA, null), agora, c.lerConfig().pausa_cota_imagens_horas);
+}
+// grava a falta de cota; diz se é preciso avisar no Telegram (só 1 aviso a cada 24 h)
+function marcarCota(estado, agoraIso) {
+  const avisar = !estado || !estado.avisado_em || Date.parse(agoraIso) - Date.parse(estado.avisado_em) >= 24 * 3600000;
+  return { novo: { esgotada_em: agoraIso, avisado_em: avisar ? agoraIso : estado.avisado_em }, avisar };
+}
+
 function lerPautas() {
   if (!fs.existsSync(c.ARQ.pautas)) return [];
   return fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json')).sort()
@@ -183,7 +206,13 @@ function escolherPauta() {
 async function principal() {
   // Modo "só olhar a fila": o workflow usa para não instalar FFmpeg/Python à toa quando não há nada a fazer.
   if (process.argv.includes('--tem-fila')) {
-    const tem = (process.env.PAUTA || '').trim() || filaDeProducao(lerPautas()).length ? 'sim' : 'nao';
+    let tem = (process.env.PAUTA || '').trim() || filaDeProducao(lerPautas()).length ? 'sim' : 'nao';
+    // cota de imagens esgotada há pouco: nem tenta (quem pede uma pauta pelo "Run workflow" passa mesmo assim)
+    const pausa = cotaPausada();
+    if (tem === 'sim' && pausa && !(process.env.PAUTA || '').trim()) {
+      c.log('cota de imagens da Cloudflare esgotada: produção em espera até ' + c.horaBR(pausa));
+      tem = 'nao';
+    }
     c.log('fila de produção: ' + tem);
     if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, 'tem=' + tem + '\n');
     return;
@@ -219,6 +248,7 @@ async function principal() {
     (pauta.mensagens = pauta.mensagens || []).push(msg.message_id);
     (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'vídeo produzido' });
     c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
+    if (fs.existsSync(ARQ_COTA)) fs.unlinkSync(ARQ_COTA);   // a cota voltou: fim da espera
     c.acrescentarJsonl(c.ARQ.videos, {
       video_id: pauta.id, data: new Date().toISOString(), status: 'aguardando_aprovacao', categoria: pauta.categoria,
       duracao: res.checagem.duracao, gancho: pauta.roteiro.gancho_fala, titulo: pauta.roteiro.titulo,
@@ -236,10 +266,23 @@ async function principal() {
       await c.dispararWorkflow('producao.yml', {});
     }
   } catch (e) {
-    await c.avisarErro('produção do vídeo' + (pauta ? ' (' + pauta.id + ')' : ''), e);
+    if (ehFaltaDeCota(e)) {
+      // não é defeito do robô: a cota grátis acabou. Anota (o workflow salva no repo) e avisa só uma vez.
+      const { novo, avisar } = marcarCota(c.lerJson(ARQ_COTA, null), new Date().toISOString());
+      c.salvarJson(ARQ_COTA, novo);
+      const horas = c.lerConfig().pausa_cota_imagens_horas || 4;
+      c.log('cota de imagens esgotada: ' + (avisar ? 'avisando no Telegram' : 'já avisado, sem nova mensagem'));
+      if (avisar) await c.telegram('🖼️ Acabou a cota grátis de imagens da Cloudflare.\n' +
+        (pauta ? 'O vídeo ' + pauta.id + ' ficou em espera. ' : '') +
+        'O robô tenta de novo sozinho a cada ' + horas + ' h (a cota volta em até 24 h). Você não precisa fazer nada.')
+        .catch(x => c.log('não consegui avisar no Telegram: ' + x.message));
+    } else {
+      await c.avisarErro('produção do vídeo' + (pauta ? ' (' + pauta.id + ')' : ''), e);
+    }
     process.exit(1);
   }
 }
 
 if (require.main === module) principal();
-module.exports = { montarFrases, montarBlocos, montarSegmentos, quadrosAcumulados, calcularZoom, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO };
+module.exports = { montarFrases, montarBlocos, montarSegmentos, quadrosAcumulados, calcularZoom, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO,
+  pausaDaCota, cotaPausada, marcarCota, ehFaltaDeCota };

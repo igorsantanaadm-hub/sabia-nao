@@ -37,7 +37,7 @@ async function gerarImagem(prompt, destino, { seed, passos } = {}) {
     }
     ultimo = 'HTTP ' + r.status + ' ' + String(await r.text()).slice(0, 200);
     if (r.status === 401 || r.status === 403) throw new Error('Cloudflare: ' + ultimo + ' → confira os segredos CF_API_TOKEN e CF_ACCOUNT_ID');
-    if (r.status === 429) throw new Error('Cloudflare: ' + ultimo + ' → acabou a cota grátis de hoje (volta amanhã)');
+    if (r.status === 429) throw new Error('Cloudflare: ' + ultimo + ' → acabou a cota grátis de imagens (volta em até 24 h)');
     await c.dormir(5000 * t);
   }
   throw new Error('Cloudflare: ' + ultimo);

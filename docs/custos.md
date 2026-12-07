@@ -6,7 +6,7 @@
 | Gemini (Google AI Studio) | grátis | cota por minuto e por dia do modelo; robô usa ~15–20 chamadas/dia nas pautas + ~5–15 por vídeo na conferência das imagens, até ~45 no pior caso com 5 tentativas (04/12) | 14/11/2026 |
 | Tavily | Researcher (grátis) | 1.000 créditos/mês; robô usa ~5–10/dia (busca básica = 1) | 14/11/2026 |
 | GitHub Actions | grátis (repo privado) | 2.000 min/mês POR CONTA (soma com o Jararaca; acima disso os robôs param, sem cobrança). Pautas ~5 min/dia, cliques 9×~1 min/dia | 14/11/2026 |
-| Cloudflare Workers AI (FLUX.1-schnell) | grátis | cota diária de neurons; 1 imagem 1024×1024 por cena (medir) | 15/11/2026 |
+| Cloudflare Workers AI (FLUX.1-schnell) | grátis | 10.000 neurons por dia; em 06/12 3 vídeos com até 5 tentativas por imagem esgotaram a cota. Desde 07/12: até 2 tentativas e pausa de 4 h ao esgotar | 15/11/2026 |
 | Kokoro-82M (voz reserva) | grátis | roda no servidor do Actions; modelo completo (fp32) de 310 MB guardado em cache | 20/11/2026 |
 | Gemini TTS (voz principal, gemini-3.1-flash-tts-preview) | grátis, mesma chave do Gemini | cota não publicada pelo Google (relatos de ~10 pedidos/dia); robô usa 1 pedido por vídeo; se acabar, usa o Kokoro | 20/11/2026 |
 | Meta Graph API (Reels no Instagram e no Facebook) | grátis, app do Jararaca em modo de desenvolvimento | Instagram: até 50 publicações por 24 h por conta; robô usa ~1/dia | 20/11/2026 |

@@ -496,6 +496,27 @@ t('produção: fila pega aprovadas sem vídeo e pedidos de refazer; nada se perd
   assert.ok(pr.precisaVideo(p2), 'refazer deveria pôr a pauta de volta na fila');
 });
 
+t('cota de imagens esgotada: produção espera algumas horas e avisa uma vez só (07/12)', () => {
+  const pr = require('./producao');
+  // reconhece o erro da Cloudflare
+  assert.ok(pr.ehFaltaDeCota(new Error('Cloudflare: HTTP 429 {"errors":[...]} → acabou a cota')));
+  assert.ok(!pr.ehFaltaDeCota(new Error('Cloudflare: HTTP 500 erro interno')));
+  // a pausa vale por N horas a partir da última falta de cota
+  const est = { esgotada_em: '2026-12-07T00:35:00Z', avisado_em: '2026-12-07T00:35:00Z' };
+  assert.ok(pr.pausaDaCota(est, Date.parse('2026-12-07T03:00:00Z'), 4), 'deveria estar em espera');
+  assert.strictEqual(pr.pausaDaCota(est, Date.parse('2026-12-07T05:00:00Z'), 4), null);
+  assert.strictEqual(pr.pausaDaCota(null, Date.now(), 4), null);
+  // 1ª falta: avisa. Nova tentativa 4 h depois, ainda sem cota: não repete o aviso
+  const a = pr.marcarCota(null, '2026-12-07T00:35:00Z');
+  assert.ok(a.avisar);
+  const b = pr.marcarCota(a.novo, '2026-12-07T04:40:00Z');
+  assert.ok(!b.avisar);
+  assert.strictEqual(b.novo.esgotada_em, '2026-12-07T04:40:00Z');
+  assert.strictEqual(b.novo.avisado_em, '2026-12-07T00:35:00Z');
+  // mais de 24 h sem cota: avisa de novo
+  assert.ok(pr.marcarCota(b.novo, '2026-12-08T01:00:00Z').avisar);
+});
+
 t('resumo diário: avisa quando uma pauta aprovada ficou sem vídeo', () => {
   const travada = Object.assign(pautaTeste(), { id: 'S261115-4', status: 'aprovada', aprovada_em: '2026-11-18T10:00:00Z' });
   assert.ok(rt.resumo([travada], cfg, new Date('2026-11-18T23:00:00Z')).includes('S261115-4'));

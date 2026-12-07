@@ -52,3 +52,8 @@
 - YouTube: novo `robo/youtube.js`. Quando o Buffer falha (ex.: VARzeiro "Post not found"), pergunta direto à YouTube Data API (mesma chave grátis dos inscritos, 3 unidades por rodada) e acha o vídeo pelo horário de publicação (até 3 h). Linha marcada com `fonte: "youtube"`.
 - `seguidores.js` passou a exportar `idCanalYoutube` (mesma lógica de antes). Testes novos sem internet.
 - Ficam de fora: seguidores do TikTok (API oficial exige aprovação do app) e do X (API agora é paga por uso).
+
+## 07/12/2026 — vídeos parados: cota de imagens da Cloudflare esgotada
+- Logs do Actions: 19 produções falharam de 05/12 19h a 06/12 21h34 com "HTTP 429 … daily free allocation of 10,000 neurons". S261206-3 (vacina) ficou aprovada sem vídeo. Causa: cada imagem reprovada pelo Gemini era refeita até 5 vezes; 3 vídeos seguidos esgotavam o dia. Pelos horários, a cota parece voltar ~24 h depois, não à meia-noite (não confirmado).
+- config.yml: tentativas_imagem 5 → 2 (depois disso entra a foto de banco). Novo pausa_cota_imagens_horas: 4.
+- Na falta de cota, producao.js grava dados/cota_imagens.json e avisa 1 vez no Telegram (de novo só após 24 h); --tem-fila e a rede de segurança dos cliques não chamam a produção durante a pausa. Vídeo pronto apaga o arquivo. Teste novo (78 no Actions).
