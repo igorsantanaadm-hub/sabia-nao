@@ -1,7 +1,7 @@
 {
   "id": "S261114-1",
   "criada_em": "2026-11-14T14:32:26.559Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "Água na Terra e no Espaço",
   "categoria": "ciência do cotidiano",
   "nota": 9.7,
@@ -105,9 +105,67 @@
     {
       "ts": "2026-12-07T13:59:51.715Z",
       "acao": "(aprovação em lote pedida pelo dono em 07/12)"
+    },
+    {
+      "ts": "2026-12-07T14:13:08.238Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 6,
   "aprovada_em": "2026-12-07T13:59:51.711Z",
-  "producao_pedida": "2026-12-07T13:59:51.711Z"
+  "producao_pedida": "2026-12-07T13:59:51.711Z",
+  "serie_numero": null,
+  "video": {
+    "produzido_em": "2026-12-07T14:13:08.238Z",
+    "duracao": 24.533333,
+    "tamanho_mb": 5.9,
+    "file_id": "BAACAgEAAxkDAAIBxGsWvvP9GGAhv3Oi-JzztOTLfRUTAAKmCAACy0-5RB3R27amH_uXPQQ",
+    "telegram_msg": 452,
+    "prompts": [
+      "vivid illustration of a massive cosmic water vapor cloud in deep space, cinematic lighting, vertical",
+      "vivid illustration of a massive cosmic water vapor cloud in deep space, cinematic lighting, vertical",
+      "vivid illustration of a glowing quasar in the distant universe, cinematic lighting, vertical",
+      "vivid illustration comparing ocean water volume to a massive space cloud, cinematic lighting, vertical"
+    ],
+    "minutos_producao": 6.7,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-descoberta.mp3",
+      "id": "propria-descoberta",
+      "titulo": "Sabia Não? — descoberta",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [
+      "curto demais: 24.5 s"
+    ],
+    "avisos_imagem": [
+      "cena 2: aparecem animais que a descricao nao cita"
+    ],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "Released to Public: Artist's Conception of Fledgling Solar System (NASA)",
+        "autor": "pingnews.com",
+        "licenca": "pdm",
+        "pagina": "https://www.flickr.com/photos/39735679@N00/2074668653",
+        "acervo": "flickr"
+      },
+      {
+        "imagem": "cena 1",
+        "titulo": "Released to Public: Artist's Conception of Fledgling Solar System (NASA)",
+        "autor": "pingnews.com",
+        "licenca": "pdm",
+        "pagina": "https://www.flickr.com/photos/39735679@N00/2074668653",
+        "acervo": "flickr"
+      }
+    ],
+    "versao": 1
+  },
+  "mensagens": [
+    452
+  ]
 }
