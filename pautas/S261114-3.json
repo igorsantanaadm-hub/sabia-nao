@@ -1,7 +1,7 @@
 {
   "id": "S261114-3",
   "criada_em": "2026-11-14T14:32:26.559Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "Tempo em Vênus",
   "categoria": "espaço",
   "nota": 9,
@@ -142,9 +142,52 @@
     {
       "ts": "2026-12-07T13:59:51.733Z",
       "acao": "(aprovação em lote pedida pelo dono em 07/12)"
+    },
+    {
+      "ts": "2026-12-07T14:40:26.518Z",
+      "acao": "vídeo produzido"
     }
   ],
   "telegram_msg": 8,
   "aprovada_em": "2026-12-07T13:59:51.733Z",
-  "producao_pedida": "2026-12-07T13:59:51.733Z"
+  "producao_pedida": "2026-12-07T13:59:51.733Z",
+  "serie_numero": null,
+  "video": {
+    "produzido_em": "2026-12-07T14:40:26.517Z",
+    "duracao": 21,
+    "tamanho_mb": 5,
+    "file_id": "BAACAgEAAxkDAAIBxmsWxVoSVqiqy8bVkNs5-rOMrMhYAAKrCAACy0-5RD9ICVcKFCTiPQQ",
+    "telegram_msg": 454,
+    "prompts": [
+      "Vertical vivid illustration of the planet Venus in deep space with cinematic lighting, no text, no logos",
+      "Vertical vivid illustration of the planet Venus in deep space with cinematic lighting, no text, no logos",
+      "Vertical vivid illustration of a desolate rocky landscape on Venus under a glowing toxic yellow sky, cinematic lighting, no text",
+      "Vertical vivid illustration of Venus orbiting the bright Sun in the distance, cinematic lighting, no text"
+    ],
+    "minutos_producao": 23.5,
+    "voz": "Kokoro (reserva: Gemini (voz): resposta sem áudio)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [
+      "curto demais: 21.0 s"
+    ],
+    "avisos_imagem": [
+      "gancho: animais não citados na descrição",
+      "cena 1: aparecem animais espaciais que a descrição não cita",
+      "cena 3: aparecem animais que a descrição não cita, anatomia errada de animais com corpos fundidos"
+    ],
+    "fotos_banco": [],
+    "versao": 1
+  },
+  "mensagens": [
+    454
+  ]
 }
