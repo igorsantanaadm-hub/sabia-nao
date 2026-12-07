@@ -1,7 +1,7 @@
 {
   "id": "S261115-2",
   "criada_em": "2026-11-15T14:09:09.893Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A validade do mel",
   "categoria": "comida",
   "nota": 9,
@@ -135,6 +135,10 @@
     {
       "ts": "2026-12-07T15:07:46.106Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-07T15:20:26.978Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 15,
@@ -194,6 +198,7 @@
         "acervo": "stocksnap"
       }
     ],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-07T15:20:26.978Z"
   }
 }

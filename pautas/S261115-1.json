@@ -1,7 +1,7 @@
 {
   "id": "S261115-1",
   "criada_em": "2026-11-15T14:09:09.893Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "O Rio Amazonas e o deserto do Saara",
   "categoria": "Brasil",
   "nota": 9.7,
@@ -144,6 +144,10 @@
     {
       "ts": "2026-12-07T14:50:50.885Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-07T15:20:26.307Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 14,
@@ -201,6 +205,7 @@
         "acervo": "inaturalist"
       }
     ],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-07T15:20:26.307Z"
   }
 }

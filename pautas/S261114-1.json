@@ -1,7 +1,7 @@
 {
   "id": "S261114-1",
   "criada_em": "2026-11-14T14:32:26.559Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "Água na Terra e no Espaço",
   "categoria": "ciência do cotidiano",
   "nota": 9.7,
@@ -109,6 +109,10 @@
     {
       "ts": "2026-12-07T14:13:08.238Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-07T15:20:23.261Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 6,
@@ -163,7 +167,8 @@
         "acervo": "flickr"
       }
     ],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-07T15:20:23.261Z"
   },
   "mensagens": [
     452

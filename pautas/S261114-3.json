@@ -1,7 +1,7 @@
 {
   "id": "S261114-3",
   "criada_em": "2026-11-14T14:32:26.559Z",
-  "status": "com_video",
+  "status": "descartada",
   "tema": "Tempo em Vênus",
   "categoria": "espaço",
   "nota": 9,
@@ -146,6 +146,10 @@
     {
       "ts": "2026-12-07T14:40:26.518Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-07T15:20:25.496Z",
+      "acao": "vídeo descartado"
     }
   ],
   "telegram_msg": 8,
