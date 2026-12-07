@@ -1,7 +1,7 @@
 {
   "id": "S261206-3",
   "criada_em": "2026-12-06T09:56:00.149Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A primeira vacina e a varíola",
   "categoria": "história",
   "nota": 8,
@@ -186,6 +186,10 @@
     {
       "ts": "2026-12-07T11:34:17.167Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-07T11:35:21.427Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 432,
@@ -226,6 +230,7 @@
       "cena 3: aparecem bichos estranhos que a descrição não cita, bicho principal dentro do vidro tem anatomia errada"
     ],
     "fotos_banco": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-07T11:35:21.427Z"
   }
 }
