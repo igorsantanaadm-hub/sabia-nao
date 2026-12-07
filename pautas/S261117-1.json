@@ -1,7 +1,7 @@
 {
   "id": "S261117-1",
   "criada_em": "2026-11-17T13:47:22.141Z",
-  "status": "aprovada",
+  "status": "com_video",
   "tema": "O coração das baratas",
   "categoria": "animais",
   "nota": 9,
@@ -113,8 +113,49 @@
     {
       "ts": "2026-12-07T13:59:51.788Z",
       "acao": "(aprovação em lote pedida pelo dono em 07/12)"
+    },
+    {
+      "ts": "2026-12-07T15:14:05.910Z",
+      "acao": "vídeo produzido"
     }
   ],
   "aprovada_em": "2026-12-07T13:59:51.788Z",
-  "producao_pedida": "2026-12-07T13:59:51.788Z"
+  "producao_pedida": "2026-12-07T13:59:51.788Z",
+  "serie_numero": null,
+  "video": {
+    "produzido_em": "2026-12-07T15:14:05.910Z",
+    "duracao": 14.9,
+    "tamanho_mb": 3.1,
+    "file_id": "BAACAgEAAxkDAAIByWsWzT3dkGQkvVMmbf5j9IurZvVyAAKzCAACy0-5RO8et7VS88H3PQQ",
+    "telegram_msg": 457,
+    "prompts": [
+      "A close-up of a cockroach against a dark background, highly detailed and realistic",
+      "A cockroach without a head on a plain surface, sharp focus, macro shot",
+      "A cockroach next to water drops on the floor, realistic lighting"
+    ],
+    "minutos_producao": 5.5,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-curioso.mp3",
+      "id": "propria-curioso",
+      "titulo": "Sabia Não? — curioso",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "pizzicato na ponta dos pés + marimba (104 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.203Z"
+    },
+    "problemas": [
+      "curto demais: 14.9 s"
+    ],
+    "avisos_imagem": [
+      "cena 1: barata tem cabeca",
+      "cena 2: aparecem varias baratas em vez de uma"
+    ],
+    "fotos_banco": [],
+    "versao": 1
+  },
+  "mensagens": [
+    457
+  ]
 }
