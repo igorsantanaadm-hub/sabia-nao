@@ -1,7 +1,7 @@
 {
   "id": "S261128-3",
   "criada_em": "2026-11-28T11:01:13.325Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A antiguidade do jogo de xadrez",
   "categoria": "história",
   "nota": 8.7,
@@ -152,10 +152,20 @@
     {
       "ts": "2026-11-28T11:01:13.325Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.898Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.898Z",
+      "acao": "(aprovação em lote pedida pelo dono em 07/12)"
     }
   ],
   "telegram_msg": 222,
   "mensagens": [
     222
-  ]
+  ],
+  "aprovada_em": "2026-12-07T13:59:51.898Z",
+  "producao_pedida": "2026-12-07T13:59:51.898Z"
 }

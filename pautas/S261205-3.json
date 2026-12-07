@@ -1,7 +1,7 @@
 {
   "id": "S261205-3",
   "criada_em": "2026-12-05T09:57:27.218Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A origem do fósforo de segurança",
   "categoria": "objetos do dia a dia",
   "nota": 8,
@@ -175,6 +175,14 @@
     {
       "ts": "2026-12-06T13:40:30.312Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.963Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.963Z",
+      "acao": "(aprovação em lote pedida pelo dono em 07/12)"
     }
   ],
   "telegram_msg": 385,
@@ -228,6 +236,7 @@
         "acervo": "rawpixel"
       }
     ],
-    "versao": 2
+    "versao": 2,
+    "aprovado_em": "2026-12-07T13:59:51.963Z"
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "S261121-2",
   "criada_em": "2026-11-21T09:49:37.844Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A menor distância entre os EUA e a Rússia",
   "categoria": "história",
   "nota": 9,
@@ -145,10 +145,20 @@
     {
       "ts": "2026-11-21T09:49:37.844Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.825Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.825Z",
+      "acao": "(aprovação em lote pedida pelo dono em 07/12)"
     }
   ],
   "telegram_msg": 86,
   "mensagens": [
     86
-  ]
+  ],
+  "aprovada_em": "2026-12-07T13:59:51.825Z",
+  "producao_pedida": "2026-12-07T13:59:51.825Z"
 }

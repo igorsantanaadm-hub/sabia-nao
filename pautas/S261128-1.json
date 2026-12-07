@@ -1,7 +1,7 @@
 {
   "id": "S261128-1",
   "criada_em": "2026-11-28T09:54:57.044Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A primeira webcam da história",
   "categoria": "objetos do dia a dia",
   "nota": 9,
@@ -167,6 +167,14 @@
     {
       "ts": "2026-11-28T10:42:14.691Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.888Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.888Z",
+      "acao": "(aprovação em lote pedida pelo dono em 07/12)"
     }
   ],
   "telegram_msg": 216,
@@ -203,6 +211,7 @@
       "adicionada_em": "2026-11-22T16:08:06.208Z"
     },
     "problemas": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-07T13:59:51.888Z"
   }
 }

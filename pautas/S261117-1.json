@@ -1,7 +1,7 @@
 {
   "id": "S261117-1",
   "criada_em": "2026-11-17T13:47:22.141Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "O coração das baratas",
   "categoria": "animais",
   "nota": 9,
@@ -105,6 +105,16 @@
     {
       "ts": "2026-11-17T13:47:22.141Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.788Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.788Z",
+      "acao": "(aprovação em lote pedida pelo dono em 07/12)"
     }
-  ]
+  ],
+  "aprovada_em": "2026-12-07T13:59:51.788Z",
+  "producao_pedida": "2026-12-07T13:59:51.788Z"
 }

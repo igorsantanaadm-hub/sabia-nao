@@ -1,7 +1,7 @@
 {
   "id": "S261116-1",
   "criada_em": "2026-11-16T10:41:27.040Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A ilha da Queimada Grande",
   "categoria": "Brasil",
   "nota": 9.3,
@@ -145,6 +145,14 @@
     {
       "ts": "2026-11-20T02:07:39.156Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.779Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.779Z",
+      "acao": "(aprovação em lote pedida pelo dono em 07/12)"
     }
   ],
   "telegram_msg": 48,
@@ -170,6 +178,7 @@
     "problemas": [
       "curto demais: 17.7 s"
     ],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-07T13:59:51.779Z"
   }
 }

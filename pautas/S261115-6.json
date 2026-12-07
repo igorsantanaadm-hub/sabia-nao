@@ -1,7 +1,7 @@
 {
   "id": "S261115-6",
   "criada_em": "2026-11-15T15:25:37.111Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A origem do salto alto",
   "categoria": "história",
   "nota": 9.3,
@@ -108,6 +108,14 @@
     {
       "ts": "2026-11-20T01:59:55.171Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.774Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.775Z",
+      "acao": "(aprovação em lote pedida pelo dono em 07/12)"
     }
   ],
   "telegram_msg": 41,
@@ -132,6 +140,7 @@
     "problemas": [
       "curto demais: 13.9 s"
     ],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-07T13:59:51.774Z"
   }
 }

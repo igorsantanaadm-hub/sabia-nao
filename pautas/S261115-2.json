@@ -1,7 +1,7 @@
 {
   "id": "S261115-2",
   "criada_em": "2026-11-15T14:09:09.893Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A validade do mel",
   "categoria": "comida",
   "nota": 9,
@@ -123,10 +123,20 @@
     {
       "ts": "2026-11-15T14:09:09.893Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.746Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.746Z",
+      "acao": "(aprovação em lote pedida pelo dono em 07/12)"
     }
   ],
   "telegram_msg": 15,
   "mensagens": [
     15
-  ]
+  ],
+  "aprovada_em": "2026-12-07T13:59:51.746Z",
+  "producao_pedida": "2026-12-07T13:59:51.746Z"
 }

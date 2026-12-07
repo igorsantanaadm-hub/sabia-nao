@@ -1,7 +1,7 @@
 {
   "id": "S261119-1",
   "criada_em": "2026-11-19T10:08:31.175Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "A fruta que não é baga",
   "categoria": "comida",
   "nota": 9,
@@ -132,10 +132,20 @@
     {
       "ts": "2026-11-19T10:08:31.175Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.803Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.803Z",
+      "acao": "(aprovação em lote pedida pelo dono em 07/12)"
     }
   ],
   "telegram_msg": 66,
   "mensagens": [
     66
-  ]
+  ],
+  "aprovada_em": "2026-12-07T13:59:51.803Z",
+  "producao_pedida": "2026-12-07T13:59:51.803Z"
 }

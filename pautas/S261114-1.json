@@ -1,7 +1,7 @@
 {
   "id": "S261114-1",
   "criada_em": "2026-11-14T14:32:26.559Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "Água na Terra e no Espaço",
   "categoria": "ciência do cotidiano",
   "nota": 9.7,
@@ -97,7 +97,17 @@
     {
       "ts": "2026-11-14T14:32:26.559Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.711Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.715Z",
+      "acao": "(aprovação em lote pedida pelo dono em 07/12)"
     }
   ],
-  "telegram_msg": 6
+  "telegram_msg": 6,
+  "aprovada_em": "2026-12-07T13:59:51.711Z",
+  "producao_pedida": "2026-12-07T13:59:51.711Z"
 }

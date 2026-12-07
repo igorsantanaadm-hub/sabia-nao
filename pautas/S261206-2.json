@@ -1,7 +1,7 @@
 {
   "id": "S261206-2",
   "criada_em": "2026-12-06T09:56:00.149Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A velocidade das garras do louva-a-deus",
   "categoria": "animais",
   "nota": 8.7,
@@ -167,6 +167,14 @@
     {
       "ts": "2026-12-06T13:59:20.839Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.969Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.969Z",
+      "acao": "(aprovação em lote pedida pelo dono em 07/12)"
     }
   ],
   "telegram_msg": 431,
@@ -208,6 +216,7 @@
       "cena 3: bicho estranho deformado na parte inferior, anatomia incorreta do louva-a-deus"
     ],
     "fotos_banco": [],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-07T13:59:51.969Z"
   }
 }

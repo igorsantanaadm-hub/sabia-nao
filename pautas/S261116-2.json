@@ -1,7 +1,7 @@
 {
   "id": "S261116-2",
   "criada_em": "2026-11-16T10:41:27.040Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "O sono dos golfinhos",
   "categoria": "animais",
   "nota": 9,
@@ -146,6 +146,14 @@
     {
       "ts": "2026-11-20T02:05:45.127Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.784Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.784Z",
+      "acao": "(aprovação em lote pedida pelo dono em 07/12)"
     }
   ],
   "telegram_msg": 49,
@@ -170,6 +178,7 @@
     "problemas": [
       "curto demais: 14.8 s"
     ],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-07T13:59:51.784Z"
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "S261114-3",
   "criada_em": "2026-11-14T14:32:26.559Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "Tempo em Vênus",
   "categoria": "espaço",
   "nota": 9,
@@ -134,7 +134,17 @@
     {
       "ts": "2026-11-14T14:32:26.559Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.733Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.733Z",
+      "acao": "(aprovação em lote pedida pelo dono em 07/12)"
     }
   ],
-  "telegram_msg": 8
+  "telegram_msg": 8,
+  "aprovada_em": "2026-12-07T13:59:51.733Z",
+  "producao_pedida": "2026-12-07T13:59:51.733Z"
 }

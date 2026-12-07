@@ -1,7 +1,7 @@
 {
   "id": "S261115-4",
   "criada_em": "2026-11-15T15:25:37.111Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "Chuvas de diamantes em Júpiter e Saturno",
   "categoria": "espaço",
   "nota": 9.7,
@@ -138,6 +138,14 @@
     {
       "ts": "2026-11-20T02:04:22.709Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.758Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.765Z",
+      "acao": "(aprovação em lote pedida pelo dono em 07/12)"
     }
   ],
   "telegram_msg": 39,
@@ -162,6 +170,7 @@
     "problemas": [
       "curto demais: 18.1 s"
     ],
-    "versao": 1
+    "versao": 1,
+    "aprovado_em": "2026-12-07T13:59:51.758Z"
   }
 }

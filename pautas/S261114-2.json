@@ -1,7 +1,7 @@
 {
   "id": "S261114-2",
   "criada_em": "2026-11-14T14:32:26.559Z",
-  "status": "aguardando",
+  "status": "aprovada",
   "tema": "Polvos e o paladar",
   "categoria": "animais",
   "nota": 9,
@@ -121,7 +121,17 @@
     {
       "ts": "2026-11-14T14:32:26.559Z",
       "acao": "criada"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.726Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-07T13:59:51.726Z",
+      "acao": "(aprovação em lote pedida pelo dono em 07/12)"
     }
   ],
-  "telegram_msg": 7
+  "telegram_msg": 7,
+  "aprovada_em": "2026-12-07T13:59:51.726Z",
+  "producao_pedida": "2026-12-07T13:59:51.726Z"
 }
