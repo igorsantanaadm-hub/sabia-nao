@@ -1,7 +1,7 @@
 {
   "id": "S261125-3",
   "criada_em": "2026-11-25T10:14:39.100Z",
-  "status": "com_video",
+  "status": "video_aprovado",
   "tema": "A respiração dos golfinhos",
   "categoria": "animais",
   "nota": 8.7,
@@ -156,6 +156,10 @@
     {
       "ts": "2026-12-07T11:29:15.382Z",
       "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-07T11:34:36.809Z",
+      "acao": "vídeo aprovado"
     }
   ],
   "telegram_msg": 178,
@@ -204,7 +208,8 @@
         "acervo": "flickr"
       }
     ],
-    "versao": 2
+    "versao": 2,
+    "aprovado_em": "2026-12-07T11:34:36.809Z"
   },
   "serie_numero": null
 }
