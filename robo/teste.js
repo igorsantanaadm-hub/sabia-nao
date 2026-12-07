@@ -496,6 +496,22 @@ t('produção: fila pega aprovadas sem vídeo e pedidos de refazer; nada se perd
   assert.ok(pr.precisaVideo(p2), 'refazer deveria pôr a pauta de volta na fila');
 });
 
+t('imagens: usa a conta só do Sabia quando os 2 segredos novos existem; senão, a antiga (07/12)', () => {
+  const im = require('./imagens');
+  const nova = im.contaImagens({ CF_IMAGENS_ACCOUNT_ID: 'contaNova', CF_IMAGENS_TOKEN: 'tokNovo', CF_ACCOUNT_ID: 'velha', CF_API_TOKEN: 'tokVelho' });
+  assert.strictEqual(nova.conta, 'contaNova'); assert.strictEqual(nova.token, 'tokNovo');
+  // só um dos dois segredos novos: não arrisca, fica na conta antiga
+  const salvo = { a: process.env.CF_ACCOUNT_ID, b: process.env.CF_API_TOKEN };
+  process.env.CF_ACCOUNT_ID = 'velha'; process.env.CF_API_TOKEN = 'tokVelho';
+  try {
+    const velha = im.contaImagens({ CF_IMAGENS_ACCOUNT_ID: 'contaNova' });
+    assert.strictEqual(velha.conta, 'velha'); assert.strictEqual(velha.token, 'tokVelho');
+  } finally {
+    if (salvo.a === undefined) delete process.env.CF_ACCOUNT_ID; else process.env.CF_ACCOUNT_ID = salvo.a;
+    if (salvo.b === undefined) delete process.env.CF_API_TOKEN; else process.env.CF_API_TOKEN = salvo.b;
+  }
+});
+
 t('cota de imagens esgotada: produção espera algumas horas e avisa uma vez só (07/12)', () => {
   const pr = require('./producao');
   // reconhece o erro da Cloudflare

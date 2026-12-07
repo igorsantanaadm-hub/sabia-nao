@@ -39,6 +39,7 @@ Robô que produz 1 Short de curiosidades por dia (YouTube, Instagram, Facebook),
 - `GEMINI_API_KEY`: chave do Google AI Studio
 - `TAVILY_API_KEY`: chave da Tavily (começa com `tvly-`)
 - `CF_ACCOUNT_ID` e `CF_API_TOKEN`: Cloudflare Workers AI (imagens)
+- `CF_IMAGENS_ACCOUNT_ID` e `CF_IMAGENS_TOKEN` (opcionais, desde 07/12): conta da Cloudflare só do Sabia para as imagens. Se existirem, as imagens saem dela; a recepção dos cliques continua na conta antiga
 
 ## Como é a semana
 

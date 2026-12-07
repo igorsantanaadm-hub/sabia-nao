@@ -71,6 +71,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_IMAGENS_ACCOUNT_ID: ${{ secrets.CF_IMAGENS_ACCOUNT_ID }}   # conta só do Sabia para imagens (07/12); vazio = usa a conta antiga
+          CF_IMAGENS_TOKEN: ${{ secrets.CF_IMAGENS_TOKEN }}
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PAUTA: ${{ inputs.pauta }}

@@ -15,16 +15,28 @@ const REFORCO = '. Every animal is complete, clearly separate from the others, w
 
 const USO = { imagens: 0 };
 
+// Conta da Cloudflare para as imagens (07/12): a conta antiga é dividida com E Você?, Giro 60 e Varzeiro,
+// e a cota grátis de 10 mil neurons/dia acabava antes do vídeo do Sabia. Se existirem os segredos
+// CF_IMAGENS_ACCOUNT_ID e CF_IMAGENS_TOKEN (conta só do Sabia), usa eles; senão, a conta antiga.
+// A recepção dos cliques continua na conta antiga (CF_ACCOUNT_ID + CF_WORKERS_TOKEN).
+function contaImagens(env = process.env) {
+  if (env.CF_IMAGENS_ACCOUNT_ID && env.CF_IMAGENS_TOKEN)
+    return { conta: env.CF_IMAGENS_ACCOUNT_ID, token: env.CF_IMAGENS_TOKEN, nome: 'conta só do Sabia', segredos: 'CF_IMAGENS_TOKEN e CF_IMAGENS_ACCOUNT_ID' };
+  return { conta: c.segredo('CF_ACCOUNT_ID'), token: c.segredo('CF_API_TOKEN'), nome: 'conta dividida', segredos: 'CF_API_TOKEN e CF_ACCOUNT_ID' };
+}
+
 async function gerarImagem(prompt, destino, { seed, passos } = {}) {
   passos = passos || c.lerConfig().passos_imagem || 4;
-  const url = 'https://api.cloudflare.com/client/v4/accounts/' + c.segredo('CF_ACCOUNT_ID') + '/ai/run/' + MODELO;
+  const cf = contaImagens();
+  if (!USO.imagens) c.log('imagens na Cloudflare: ' + cf.nome);
+  const url = 'https://api.cloudflare.com/client/v4/accounts/' + cf.conta + '/ai/run/' + MODELO;
   const corpo = { prompt: String(prompt).slice(0, 1700) + ESTILO, steps: passos };
   if (seed) corpo.seed = seed;
   let ultimo = '';
   for (let t = 1; t <= 3; t++) {
     USO.imagens++;
     const r = await c.buscar(url, {
-      method: 'POST', headers: { authorization: 'Bearer ' + c.segredo('CF_API_TOKEN'), 'content-type': 'application/json' },
+      method: 'POST', headers: { authorization: 'Bearer ' + cf.token, 'content-type': 'application/json' },
       body: JSON.stringify(corpo),
     }, 120000).catch(e => ({ ok: false, status: 0, text: async () => e.message }));
     if (r.ok) {
@@ -36,7 +48,7 @@ async function gerarImagem(prompt, destino, { seed, passos } = {}) {
       return destino;
     }
     ultimo = 'HTTP ' + r.status + ' ' + String(await r.text()).slice(0, 200);
-    if (r.status === 401 || r.status === 403) throw new Error('Cloudflare: ' + ultimo + ' → confira os segredos CF_API_TOKEN e CF_ACCOUNT_ID');
+    if (r.status === 401 || r.status === 403) throw new Error('Cloudflare: ' + ultimo + ' → confira os segredos ' + cf.segredos);
     if (r.status === 429) throw new Error('Cloudflare: ' + ultimo + ' → acabou a cota grátis de imagens (volta em até 24 h)');
     await c.dormir(5000 * t);
   }
@@ -156,4 +168,4 @@ async function gerarConferida(prompt, destino, { cfg, busca, gerar = gerarImagem
   return { arquivo: destino, tentativas: max, problemas };   // fica a última da IA, com o aviso no Telegram
 }
 
-module.exports = { gerarImagem, gerarConferida, conferirImagem, lerVeredito, filtrarFotos, fotoDeBanco, USO, ESTILO, REFORCO, CONFERENCIA };
+module.exports = { contaImagens, gerarImagem, gerarConferida, conferirImagem, lerVeredito, filtrarFotos, fotoDeBanco, USO, ESTILO, REFORCO, CONFERENCIA };
