@@ -50,14 +50,8 @@ function novoId(numero, data = new Date()) {
 }
 const ID_VALIDO = /^S\d{6}-\d+$/;
 
-// Horário de publicação do dia (vem do config.yml, campo "horarios")
+// Nomes dos dias da semana (os horários de publicação agora são as edições 10h e 19h: agenda.edicoes)
 const DIAS = ['domingo', 'segunda', 'terca', 'quarta', 'quinta', 'sexta', 'sabado'];
-function horarioDoDia(cfg, data = new Date()) {
-  const dia = DIAS[partesBR(data).semana];
-  const h = cfg.horarios && cfg.horarios[dia];
-  if (!h) throw new Error('config.yml sem horário para ' + dia);
-  return String(h);
-}
 
 // ------------------------------------------------------------------ arquivos de dados
 // JSONL = uma linha JSON por registro. Só acrescenta, nunca apaga (o git guarda o histórico).
@@ -198,7 +192,7 @@ async function avisarErro(passo, erro) {
 module.exports = {
   RAIZ, FUSO, ARQ, ID_VALIDO, DIAS,
   log, dormir, segredo, buscar, lerConfig,
-  partesBR, dataBR, horaBR, novoId, horarioDoDia,
+  partesBR, dataBR, horaBR, novoId,
   acrescentarJsonl, lerJsonl, lerJson, salvarJson,
   dividirMensagem, chamarTelegram, telegram, telegramArquivo, telegramFotos, dispararWorkflow, avisarErro,
 };

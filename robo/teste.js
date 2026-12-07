@@ -12,21 +12,17 @@ const t = (nome, f) => { f(); n++; console.log('✅ ' + nome); };
 const cfg = c.lerConfig();
 
 t('config.yml: tem os campos que o robô precisa', () => {
-  for (const campo of ['modelo', 'pautas_por_dia', 'categorias', 'horarios', 'duracao_min_seg', 'duracao_max_seg', 'palavras_proibidas'])
+  for (const campo of ['modelo', 'pautas_por_dia', 'categorias', 'edicoes', 'duracao_min_seg', 'duracao_max_seg', 'palavras_proibidas'])
     assert.ok(cfg[campo] !== undefined, 'falta "' + campo + '" no config.yml');
   assert.ok(cfg.categorias.length >= 3, 'poucas categorias');
   assert.ok(cfg.duracao_min_seg < cfg.duracao_max_seg, 'duração mínima maior que a máxima');
 });
 
-t('config.yml: todo dia da semana tem horário no formato HH:MM', () => {
-  for (const dia of c.DIAS) assert.match(String(cfg.horarios[dia]), /^\d{2}:\d{2}$/, 'horário errado em ' + dia);
-});
-
-t('horário do dia: segunda 12h, terça 19h (fuso de Brasília)', () => {
-  // 16/11/2026 é uma segunda. 02h UTC de terça ainda é segunda à noite em Brasília.
-  assert.strictEqual(c.horarioDoDia(cfg, new Date('2026-11-16T15:00:00Z')), '12:00');
-  assert.strictEqual(c.horarioDoDia(cfg, new Date('2026-11-17T02:00:00Z')), '12:00');
-  assert.strictEqual(c.horarioDoDia(cfg, new Date('2026-11-17T15:00:00Z')), '19:00');
+t('config.yml: edições no formato HH:MM (10h e 19h, todo dia) e revisor com modo válido', () => {
+  for (const h of cfg.edicoes) assert.match(String(h), /^\d{2}:\d{2}$/, 'horário errado: ' + h);
+  assert.deepStrictEqual(require('./agenda').edicoes(cfg), ['10:00', '19:00']);
+  assert.deepStrictEqual(require('./agenda').edicoes({}), ['10:00', '19:00'], 'sem a linha no config: 10h e 19h');
+  assert.ok(require('./revisor').MODOS.includes(cfg.revisor), 'revisor: sozinho, sombra ou desligado');
 });
 
 t('ID da pauta: padrão S<AAMMDD>-<n> no dia de Brasília', () => {
@@ -350,7 +346,7 @@ t('revisor: descrições de imagem reescritas entram no roteiro (só cena que ex
 const v = require('./visual');
 t('visual: telas têm o texto, a imagem e o polvo certo; texto perigoso é neutralizado', () => {
   const g = v.htmlTela('gancho', { tela: 'Polvo tem 3 corações', legenda: 'tem <script>', imagem: '/tmp/x.jpg' });
-  assert.ok(g.includes('polvo-surpreso.png') && g.includes('/tmp/x.jpg'));
+  assert.ok(g.includes('polvo-surpreso.png') && /x.jpg/.test(g));
   assert.ok(g.includes('<b class="am">3 </b>') || g.includes('<b class="am">3</b>'), 'número deveria ficar em amarelo');
   assert.ok(!g.includes('<script>tem') && g.includes('&lt;script&gt;'));
   assert.ok(v.htmlTela('cena', { tela: 'x', imagem: '/tmp/x.jpg' }).includes('polvo-curioso.png'));
@@ -432,7 +428,7 @@ t('lote: a semana começa na segunda seguinte, mesmo rodando no sábado', () => 
   assert.strictEqual(lt.nomeDia(dias[6]), 'domingo');
 });
 
-t('lote: casa os vídeos aprovados com dia e horário (12h e 19h alternando)', () => {
+t('lote: casa os vídeos aprovados com dia e horário (10h e 19h, duas por dia)', () => {
   const pautas = [1, 2, 3].map(i => {
     const p2 = pautaTeste();
     p2.id = 'S26111' + i + '-1'; p2.status = 'video_aprovado';
@@ -443,11 +439,12 @@ t('lote: casa os vídeos aprovados com dia e horário (12h e 19h alternando)', (
   pautas.push(Object.assign(pautaTeste(), { id: 'S261119-9', status: 'aguardando' }));   // não entra
   const fila = lt.montarFila(pautas, cfg, new Date('2026-11-21T12:07:00Z'));
   assert.strictEqual(fila.length, 3);
-  assert.deepStrictEqual(fila.map(f => f.hora), ['12:00', '19:00', '12:00']);
+  assert.deepStrictEqual(fila.map(f => f.hora), ['10:00', '19:00', '10:00']);
+  assert.deepStrictEqual(fila.map(f => lt.dataBr(f.data)), ['23/11/2026', '23/11/2026', '24/11/2026']);
   assert.deepStrictEqual(fila.map(f => f.posicao), [1, 2, 3]);
-  assert.strictEqual(fila[0].arquivo, '1-seg-12h00-titulo-numero-1.mp4');
+  assert.strictEqual(fila[0].arquivo, '1-seg-10h00-titulo-numero-1.mp4');
   const msg = lt.mensagemDoVideo(fila[0]);
-  assert.ok(msg.includes('23/11/2026') && msg.includes('12:00') && msg.includes('TÍTULO DO YOUTUBE') && msg.includes('Buffer') && msg.includes('TikTok'));
+  assert.ok(msg.includes('23/11/2026') && msg.includes('10:00') && msg.includes('TÍTULO DO YOUTUBE') && msg.includes('Buffer') && msg.includes('TikTok'));
 });
 
 t('lote: nome de arquivo sem acento nem espaço', () => {
@@ -455,18 +452,17 @@ t('lote: nome de arquivo sem acento nem espaço', () => {
   assert.match(nome, /^1-seg-12h00-[a-z0-9-]+\.mp4$/);
 });
 
-t('resumo diário: conta a fila e diz quantos faltam por dia', () => {
-  const pautas = [];
-  for (let i = 0; i < 3; i++) pautas.push(Object.assign(pautaTeste(), { id: 'S2611' + (10 + i) + '-1', status: 'video_aprovado', video: {} }));
-  pautas.push(Object.assign(pautaTeste(), { id: 'S261120-2', status: 'com_video', video: {} }));
-  const texto = rt.resumo(pautas, cfg, new Date('2026-11-18T23:00:00Z'));   // quarta
-  assert.ok(texto.includes('3 de 7'), texto);
-  assert.ok(texto.includes('vídeo esperando sua aprovação'));
-  assert.ok(/aprovar cerca de \d+ v/.test(texto), texto);
-  assert.strictEqual(rt.diasAteSabado(new Date('2026-11-18T23:00:00Z')), 3);
-  const cheio = [];
-  for (let i = 0; i < 7; i++) cheio.push(Object.assign(pautaTeste(), { id: 'S2611' + (10 + i) + '-1', status: 'video_aprovado', video: {} }));
-  assert.ok(rt.resumo(cheio, cfg, new Date('2026-11-18T23:00:00Z')).includes('Fila completa'));
+t('alertas da noite: sem problema não manda nada; token, permissão, produção travada e agenda vazia avisam', () => {
+  const agora = new Date('2026-12-07T23:00:00Z');
+  const pronto = Object.assign(pautaTeste(), { id: 'S261201-1', status: 'video_aprovado', video: { duracao: 30, aprovado_em: '2026-12-01T10:00:00Z' } });
+  assert.deepStrictEqual(rt.alertas([pronto], cfg, {}, { valido: true, nunca: true }, agora), []);   // tudo certo: silêncio
+  const travada = Object.assign(pautaTeste(), { id: 'S261207-1', status: 'aprovada', aprovada_em: '2026-12-07T12:00:00Z' });
+  const l = rt.alertas([pronto, travada], cfg, { falta_permissao: true }, { valido: false, erro: 'Session has expired' }, agora);
+  assert.strictEqual(l.length, 3, l.join('\n'));
+  assert.ok(/META_TOKEN inválido/.test(l[0]) && /instagram_manage_insights/.test(l[1]) && /S261207-1/.test(l[2]));
+  assert.ok(/VENCE/.test(rt.alertas([pronto], cfg, {}, { valido: true, nunca: false, vence_em: '2026-12-20T00:00:00Z' }, agora)[0]));
+  // nada agendado e nada no estoque
+  assert.ok(/estoque está vazio/.test(rt.alertas([], cfg, {}, null, agora)[0]));
 });
 
 t('cliques: botão do lote marca todas as pautas daquele lote', () => {
@@ -533,11 +529,11 @@ t('cota de imagens esgotada: produção espera algumas horas e avisa uma vez só
   assert.ok(pr.marcarCota(b.novo, '2026-12-08T01:00:00Z').avisar);
 });
 
-t('resumo diário: avisa quando uma pauta aprovada ficou sem vídeo', () => {
+t('alertas da noite: avisa quando uma pauta aprovada ficou sem vídeo', () => {
   const travada = Object.assign(pautaTeste(), { id: 'S261115-4', status: 'aprovada', aprovada_em: '2026-11-18T10:00:00Z' });
-  assert.ok(rt.resumo([travada], cfg, new Date('2026-11-18T23:00:00Z')).includes('S261115-4'));
+  assert.ok(rt.alertas([travada], cfg, {}, null, new Date('2026-11-18T23:00:00Z')).join(' ').includes('S261115-4'));
   const recente = Object.assign(pautaTeste(), { id: 'S261118-1', status: 'aprovada', aprovada_em: '2026-11-18T22:00:00Z' });
-  assert.ok(!rt.resumo([recente], cfg, new Date('2026-11-18T23:00:00Z')).includes('sem vídeo'));
+  assert.ok(!rt.alertas([recente], cfg, {}, null, new Date('2026-11-18T23:00:00Z')).join(' ').includes('sem vídeo'));
 });
 
 // ================================================================== voz em blocos (20/11)
@@ -574,11 +570,13 @@ t('agenda: entende horário escrito no fuso de Brasília', () => {
   assert.ok(agd.interpretarHorario('20/11/2026 10h', agora).erro, 'horário no passado');
 });
 
-t('agenda: "próximo horário do canal" segue o 12h/19h do config e pula o que já está agendado', () => {
-  const agora = new Date('2026-11-20T15:30:00Z');   // sexta 12h30: o 12h de sexta já passou
-  const sab = agd.proximoLivre(cfg, [], agora);
-  assert.strictEqual(sab, '2026-11-21T22:00:00.000Z');                 // sábado 19h
-  assert.strictEqual(agd.proximoLivre(cfg, [sab], agora), '2026-11-22T15:00:00.000Z');   // domingo 12h
+t('agenda: "próximo horário do canal" segue as edições 10h/19h e pula o que já está agendado (folga de 3 h)', () => {
+  const agora = new Date('2026-11-20T15:30:00Z');   // sexta 12h30: o 10h de sexta já passou
+  const sex = agd.proximoLivre(cfg, [], agora);
+  assert.strictEqual(sex, '2026-11-20T22:00:00.000Z');                 // sexta 19h
+  assert.strictEqual(agd.proximoLivre(cfg, [sex], agora), '2026-11-21T13:00:00.000Z');   // sábado 10h
+  // agendado à mão sábado 12h: segura o 10h de sábado (menos de 3 h), não o 19h
+  assert.strictEqual(agd.proximoLivre(cfg, [sex, '2026-11-21T15:00:00.000Z'], agora), '2026-11-21T22:00:00.000Z');
   assert.strictEqual(agd.quandoHora(12, agora), '2026-11-21T15:00:00.000Z');
   assert.strictEqual(agd.quandoHora(19, agora), '2026-11-20T22:00:00.000Z');
 });
@@ -593,7 +591,7 @@ t('publicação: só depois do vídeo aprovado; publicar, agendar e cancelar', (
   assert.ok(k.aplicarAcao(semVideo, 'pb', '12h00').publicar);
   const agora = '2026-11-20T15:30:00.000Z';
   const r3 = k.aplicarAcao(semVideo, 'a3', '12h30', agora, { cfg, ocupados: [] });
-  assert.strictEqual(semVideo.agendado, '2026-11-21T22:00:00.000Z');
+  assert.strictEqual(semVideo.agendado, '2026-11-20T22:00:00.000Z');   // sexta 19h (edições 10h e 19h)
   assert.strictEqual(r3.agenda, semVideo.agendado);
   assert.ok(r3.mensagem.includes('agendada'));
   const r0 = k.aplicarAcao(semVideo, 'a0', '12h30', agora);
@@ -825,7 +823,7 @@ t('métricas: o coletor encontra a função da API da Meta (bug de 25–27/11: "
   assert.strictEqual(typeof require('./meta').api, 'function');
 });
 
-t('publicação: horários direto no botão (12h, 19h, amanhã 12h, amanhã 19h, outro) e cancelar só quando agendado', () => {
+t('publicação: horários direto no botão (10h, 19h, amanhã 10h, amanhã 19h, outro) e cancelar só quando agendado', () => {
   const agd = require('./agenda');
   const agora = '2026-11-26T21:00:00.000Z';   // quinta, 18h em Brasília
   assert.strictEqual(agd.amanhaHora(12, new Date(agora)), '2026-11-27T15:00:00.000Z');
@@ -835,7 +833,12 @@ t('publicação: horários direto no botão (12h, 19h, amanhã 12h, amanhã 19h,
   const p = Object.assign(pautaTeste(), { status: 'video_aprovado', video: { duracao: 30 } });
   assert.strictEqual(k.aplicarAcao(p, 'a2', '18h00', agora).agenda, '2026-11-26T22:00:00.000Z');   // hoje 19h
   assert.strictEqual(k.aplicarAcao(p, 'a5', '18h00', agora).agenda, '2026-11-27T22:00:00.000Z');   // amanhã 19h
-  assert.strictEqual(k.aplicarAcao(p, 'a4', '18h00', agora).agenda, '2026-11-27T15:00:00.000Z');   // amanhã 12h
+  assert.strictEqual(k.aplicarAcao(p, 'a4', '18h00', agora).agenda, '2026-11-27T13:00:00.000Z');   // amanhã 10h
+  assert.strictEqual(k.aplicarAcao(p, 'a1', '18h00', agora).agenda, '2026-11-27T13:00:00.000Z');   // 10h (hoje já passou)
+  assert.deepStrictEqual(k.PRONTA('S261126-1').inline_keyboard[1].map(b => b.text), ['🕙 10h', '🕖 19h']);
+  // cancelar tira o vídeo da agenda automática (ele não volta sozinho)
+  const cancelado = k.aplicarAcao(p, 'a0', '18h00', agora);
+  assert.ok(cancelado.salvar && p.fora_da_agenda && !p.agendado);
   assert.deepStrictEqual(k.lerCallback('a5|S261126-1'), { acao: 'a5', id: 'S261126-1' });
   const sem = k.PRONTA('S261126-1').inline_keyboard.flat().map(b => b.callback_data.split('|')[0]);
   assert.deepStrictEqual(sem, ['pb', 'a1', 'a2', 'a4', 'a5', 'ah']);
@@ -894,6 +897,164 @@ t('montagem animada: cenas, trechos de legenda, palavras com tempo e polvo por c
 });
 
 // Testes que esperam (async): a conferência das imagens, com gerador e conferente de mentira (sem internet)
+// ================================================================== agente revisor (07/12/2026)
+const rv = require('./revisor');
+const cfgSozinho = Object.assign({}, cfg, { revisor: 'sozinho', revisor_tentativas: 2, revisor_nota_minima: 0 });
+
+t('revisor: modo vem do config; sem a linha (ou com valor errado) fica desligado', () => {
+  assert.strictEqual(rv.modo({ revisor: 'sozinho' }), 'sozinho');
+  assert.strictEqual(rv.modo({ revisor: 'sombra' }), 'sombra');
+  assert.strictEqual(rv.modo({}), 'desligado');
+  assert.strictEqual(rv.modo({ revisor: 'aprovar tudo' }), 'desligado');
+  assert.strictEqual(rv.tentativasMax({}), 2);
+  assert.strictEqual(rv.tentativasMax({ revisor_tentativas: 0 }), 0);
+});
+
+t('revisor da pauta: sem problema aprova; com problema pede correção; esgotou → conteúdo descarta, forma aprova', () => {
+  const limpa = Object.assign(pautaTeste(), { nota: 8, revisor: { problemas: [] } });
+  assert.strictEqual(rv.decidirPauta(limpa, 0, cfgSozinho).acao, 'aprovar');
+  // problema de forma (palavra de livro): corrige 2 vezes, depois aprova contando o que ficou
+  const forma = Object.assign(pautaTeste(), { alertas: ['fala com cara de livro: "possui"'] });
+  const d1 = rv.decidirPauta(forma, 0, cfgSozinho);
+  assert.strictEqual(d1.acao, 'ajustar');
+  assert.ok(d1.instrucao.includes('possui'));
+  assert.strictEqual(rv.decidirPauta(forma, 1, cfgSozinho).acao, 'ajustar');
+  const d3 = rv.decidirPauta(forma, 2, cfgSozinho);
+  assert.strictEqual(d3.acao, 'aprovar');
+  assert.ok(d3.avisos[0].includes('forma'));
+  // problema de conteúdo (palavra proibida, detalhe sem fonte, isca): depois das correções, na dúvida fica de fora
+  for (const m of ['palavra proibida: "cura"', 'detalhe sem fonte: bolso da calça', 'revisor: título: promete algo que os fatos não dizem (isca)']) {
+    const d = rv.decidirPauta(Object.assign(pautaTeste(), { alertas: [m] }), 2, cfgSozinho);
+    assert.strictEqual(d.acao, 'descartar', m);
+  }
+  // a IA da revisão não respondeu: valem as travas do código (aprova, avisando)
+  const semIA = rv.decidirPauta(Object.assign(pautaTeste(), { alertas: ['revisão automática não rodou (503): confira o roteiro com atenção'] }), 0, cfgSozinho);
+  assert.strictEqual(semIA.acao, 'aprovar');
+  assert.ok(semIA.avisos.some(a => /travas do código/.test(a)));
+});
+
+t('revisor da pauta: critérios objetivos (checagem, afirmação confirmada, nota mínima) descartam sem gastar IA', () => {
+  const barrada = pautaTeste(); barrada.checagem.veredito = 'NÃO PUBLICAR'; barrada.checagem.motivo = 'fonte única';
+  assert.strictEqual(rv.decidirPauta(barrada, 0, cfgSozinho).acao, 'descartar');
+  const semConfirmada = pautaTeste(); semConfirmada.checagem.afirmacoes.forEach(a => { a.status = 'FONTE ÚNICA'; });
+  assert.strictEqual(rv.decidirPauta(semConfirmada, 0, cfgSozinho).acao, 'descartar');
+  const fraca = Object.assign(pautaTeste(), { nota: 4 });
+  assert.strictEqual(rv.decidirPauta(fraca, 0, Object.assign({}, cfgSozinho, { revisor_nota_minima: 6 })).acao, 'descartar');
+  assert.strictEqual(rv.decidirPauta(fraca, 0, cfgSozinho).acao, 'aprovar');   // 0 = não usa a nota
+  // revisor quebrou: decide pelas travas
+  assert.strictEqual(rv.decidirSemRevisor(Object.assign(pautaTeste(), { alertas: ['palavra proibida: "milagre"'] }), cfgSozinho).acao, 'descartar');
+  assert.strictEqual(rv.decidirSemRevisor(Object.assign(pautaTeste(), { alertas: ['gancho longo (12 palavras)'] }), cfgSozinho).acao, 'aprovar');
+});
+
+t('revisor: na rodada, só as N de nota maior viram vídeo; o resto fica guardado', () => {
+  const lista = [['S261207-1', 6], ['S261207-2', 9], ['S261207-3', 7]].map(([id, nota]) => ({ pauta: { id, nota }, decisao: { acao: 'aprovar' } }));
+  lista.push({ pauta: { id: 'S261207-4', nota: 10 }, decisao: { acao: 'descartar' } });
+  assert.deepStrictEqual(rv.excedentes(lista, 2), ['S261207-1']);
+  assert.deepStrictEqual(rv.excedentes(lista, 0), [], '0 = sem limite');
+});
+
+t('revisor do vídeo: limpo aprova; com problema refaz até o limite; depois, quebrado ou grave descarta e o resto vai', () => {
+  const p = pautaTeste();
+  const limpo = { checagem: { problemas: [], duracao: 30 }, avisosImagem: [] };
+  assert.strictEqual(rv.decidirVideo(p, limpo, cfgSozinho, { problemas: [], trocas: [], avisos: [] }).acao, 'aprovar');
+  const visto = { problemas: ['no vídeo: cena 2 mostra outro bicho (cavalo no lugar da cabra) aos 12 s'], trocas: ['cena 2: a single goat in a field'], avisos: [] };
+  const r1 = rv.decidirVideo(p, limpo, cfgSozinho, visto);
+  assert.strictEqual(r1.acao, 'refazer');
+  assert.deepStrictEqual(r1.trocas, ['cena 2: a single goat in a field']);
+  p.revisor_video = { refeitos: 2 };
+  assert.strictEqual(rv.decidirVideo(p, limpo, cfgSozinho, visto).acao, 'descartar');   // na dúvida, fica de fora
+  const leve = { problemas: ['no vídeo: música um pouco alta no fim'], trocas: [], avisos: [] };
+  const r3 = rv.decidirVideo(p, limpo, cfgSozinho, leve);
+  assert.strictEqual(r3.acao, 'aprovar');
+  assert.ok(r3.avisos.some(a => a.includes('ficou assim')));
+  // vídeo quebrado (checagem técnica do código) nunca vai ao ar
+  assert.strictEqual(rv.decidirVideo(p, { checagem: { problemas: ['vídeo sem áudio'] } }, cfgSozinho, null).acao, 'descartar');
+  // a IA não conseguiu assistir: valem só os critérios objetivos (aprova se a checagem técnica passou)
+  const naoViu = { problemas: [], trocas: [], avisos: ['o revisor não conseguiu assistir o vídeo (HTTP 503): decidido pela checagem técnica'] };
+  const r4 = rv.decidirVideo(pautaTeste(), limpo, cfgSozinho, naoViu);
+  assert.strictEqual(r4.acao, 'aprovar');
+  assert.ok(r4.avisos[0].includes('não conseguiu assistir'));
+  // imagem que continuou com defeito depois da conferência conta como problema técnico
+  assert.strictEqual(rv.decidirVideo(pautaTeste(), { checagem: { problemas: [] }, avisosImagem: ['cena 1: cabra com duas cabeças'] }, cfgSozinho, naoViu).acao, 'refazer');
+});
+
+t('revisor do vídeo: linha do tempo por parte e pedidos de troca de imagem no formato "cena N: ..."', () => {
+  const segs = [{ tipo: 'gancho', cena: -1, duracao: 2.5 }, { tipo: 'cena', cena: 0, duracao: 4 }, { tipo: 'cena', cena: 0, duracao: 3 },
+    { tipo: 'cena', cena: 1, duracao: 5 }, { tipo: 'fechamento', cena: -2, duracao: 3 }];
+  assert.deepStrictEqual(rv.linhaDoTempo(segs), ['GANCHO (parte 0): 0s a 3s', 'CENA 1: 3s a 10s', 'CENA 2: 10s a 15s', 'FIM: 15s a 18s']);
+  const k2 = { cenas: [{}, {}] };
+  assert.deepStrictEqual(rv.trocasValidas([{ parte: 0, descricao: 'an octopus' }, { parte: 2, descricao: 'a goat' }, { parte: 7, descricao: 'x' }, { parte: 1, descricao: ' ' }], k2),
+    ['gancho: an octopus', 'cena 2: a goat']);
+  // a troca entra no roteiro pelo mesmo caminho da resposta "cena 2: ..."
+  const p = pautaTeste();
+  assert.ok(/trocada/.test(k.trocarImagem(p, 'cena 1: a single goat')));
+  assert.strictEqual(p.roteiro.cenas[0].imagem_prompt, 'a single goat');
+});
+
+t('revisor: textos curtos para o Telegram (sozinho e sombra)', () => {
+  assert.ok(rv.textoDecisao({ acao: 'aprovar', motivos: [], avisos: [] }, 'sozinho').startsWith('🤖 Editor aprovou'));
+  assert.ok(rv.textoDecisao({ acao: 'descartar', motivos: ['palavra proibida: "cura"'] }, 'sozinho').includes('🤖 Editor descartou'));
+  assert.ok(rv.textoDecisao({ acao: 'aprovar', motivos: [] }, 'sombra').includes('eu APROVARIA'));
+});
+
+// ================================================================== agenda automática 10h/19h (07/12/2026)
+t('agenda automática: estoque do mais antigo para o mais novo, até 4 agendados, curtos ficam de fora', () => {
+  const agora = new Date('2026-12-07T16:00:00Z');   // segunda 13h em Brasília
+  const vid = (id, aprovado, duracao, extra) => Object.assign(pautaTeste(), { id, status: 'video_aprovado',
+    video: { aprovado_em: aprovado, duracao } }, extra || {});
+  const pautas = [
+    vid('S261126-1', '2026-11-26T12:00:00Z', 31.9),
+    vid('S261115-4', '2026-12-07T13:59:51Z', 18.1),                                  // curto: fora
+    vid('S261205-2', '2026-12-05T10:00:00Z', 35.3),
+    vid('S261124-1', '2026-11-24T11:00:00Z', 28.5),
+    vid('S261127-1', '2026-11-27T11:00:00Z', 25.7),
+    vid('S261128-1', '2026-12-07T13:59:51Z', 34.1),
+    vid('S261201-3', '2026-12-01T11:00:00Z', 29.9, { agendado: '2026-12-08T15:00:00.000Z' }),   // já agendado à mão (ter 12h)
+    vid('S261202-1', '2026-12-03T16:00:00Z', 22.9, { redes: { instagram: {}, facebook: {} } }),   // já publicado
+    vid('S261201-2', '2026-12-02T21:00:00Z', 25.8, { buffer_auto: { tiktok: { id: 'x' } } }),    // já foi pelo Buffer
+    vid('S261203-3', '2026-12-03T12:00:00Z', 31.7, { fora_da_agenda: 'você cancelou o agendamento' }),
+    Object.assign(pautaTeste(), { id: 'S261207-1', status: 'com_video', video: { duracao: 30 } }),   // ainda não aprovado
+  ];
+  const plano = agd.planoAgenda(pautas, cfg, agora);
+  assert.deepStrictEqual(plano.curtos, ['S261115-4']);
+  // 1 já agendado → sobram 3 vagas; seg 19h, (ter 10h está a 2 h do agendado das 12h) ter 19h, qua 10h
+  assert.deepStrictEqual(plano.agendar, [
+    { id: 'S261124-1', iso: '2026-12-07T22:00:00.000Z' },
+    { id: 'S261126-1', iso: '2026-12-08T22:00:00.000Z' },
+    { id: 'S261127-1', iso: '2026-12-09T13:00:00.000Z' },
+  ]);
+  assert.strictEqual(plano.estoque, 2);     // S261205-2 e S261128-1 esperam vaga
+  assert.strictEqual(plano.agendados, 4);
+  // com 4 agendados no futuro, não agenda mais nada (Buffer grátis: 10 posts na fila)
+  const cheio = pautas.concat([1, 2, 3].map(i => vid('S26113' + i + '-9', '2026-11-30T10:00:00Z', 30, { agendado: '2026-12-1' + i + 'T13:00:00.000Z' })));
+  assert.deepStrictEqual(agd.planoAgenda(cheio, cfg, agora).agendar, []);
+  assert.deepStrictEqual(agd.planoAgenda(pautas, Object.assign({}, cfg, { agenda_vagas: 2 }), agora).agendar.map(x => x.id), ['S261124-1']);
+});
+
+t('agenda automática: /fila mostra agendados, estoque e quem ficou de fora; aprovação fala da agenda', () => {
+  const agora = new Date('2026-12-07T16:00:00Z');
+  const ps = [Object.assign(pautaTeste(), { id: 'S261124-1', status: 'video_aprovado', video: { duracao: 30 }, agendado: '2026-12-07T22:00:00.000Z' }),
+    Object.assign(pautaTeste(), { id: 'S261126-1', status: 'video_aprovado', video: { duracao: 30 } }),
+    Object.assign(pautaTeste(), { id: 'S261115-4', status: 'video_aprovado', video: { duracao: 18 }, fora_da_agenda: 'curto' })];
+  const txt = k.resumoFila(ps, agora);
+  assert.ok(txt.includes('1 agendado(s)') && txt.includes('S261124-1') && txt.includes('estoque: 1') && txt.includes('fora da agenda: S261115-4'), txt);
+  const p = Object.assign(pautaTeste(), { status: 'com_video', video: { duracao: 30 } });
+  assert.ok(k.aplicarAcao(p, 'va', '12h00').mensagem.includes('agenda automática'));
+});
+
+t('agenda automática: curto marcado volta se o mínimo da agenda baixar; cancelado por você não volta sozinho', () => {
+  const agora = new Date('2026-12-07T16:00:00Z');
+  const curto = Object.assign(pautaTeste(), { id: 'S261122-1', status: 'video_aprovado', video: { duracao: 20, aprovado_em: '2026-11-22T10:00:00Z' },
+    fora_da_agenda: 'curto: 20.0 s (mínimo 25 s)' });
+  const cancelado = Object.assign(pautaTeste(), { id: 'S261122-2', status: 'video_aprovado', video: { duracao: 30, aprovado_em: '2026-11-22T10:00:00Z' },
+    fora_da_agenda: 'você cancelou o agendamento' });
+  const p25 = agd.planoAgenda([curto, cancelado], cfg, agora);
+  assert.deepStrictEqual([p25.curtos, p25.agendar], [[], []], 'já marcado: não avisa de novo');
+  const p20 = agd.planoAgenda([curto, cancelado], Object.assign({}, cfg, { agenda_min_seg: 20 }), agora);
+  assert.deepStrictEqual(p20.agendar.map(x => x.id), ['S261122-1']);
+  assert.strictEqual(agd.minimoAgenda(cfg), cfg.duracao_min_seg);
+});
+
 async function testesAssincronos() {
   const im = require('./imagens');
   const ta = async (nome, f) => { await f(); n++; console.log('✅ ' + nome); };

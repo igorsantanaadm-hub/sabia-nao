@@ -8,7 +8,7 @@ async function principal() {
     '👋 Olá, sou o Robô Sabia Não?',
     '',
     'Se esta mensagem chegou, o Telegram está configurado certo.',
-    '📅 Hoje: ' + c.dataBR() + ' — horário de publicação do dia: ' + c.horarioDoDia(cfg),
+    '📅 Hoje: ' + c.dataBR() + ' — publicação todo dia às ' + require('./agenda').edicoes(cfg).join(' e '),
     '🗂️ Categorias: ' + (cfg.categorias || []).join(', '),
     '',
     'Próximo passo: Etapa 2 (pautas).',

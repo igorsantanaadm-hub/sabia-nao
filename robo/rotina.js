@@ -1,50 +1,33 @@
-// 🗓️ Robô Sabia Não? — RESUMO DIÁRIO (21h37)
-// Conta como está a fila, avisa se vai faltar vídeo para o lote de sábado e lembra do que está parado.
+// 🗓️ Robô Sabia Não? — ALERTAS DA NOITE (21h37)
+// Até 07/12/2026 mandava todo dia o "🌙 Resumo" (fila, métricas, token). A pedido do Igor o resumo saiu:
+// agora a rodada da noite só grava as métricas (passo anterior do workflow, robo/metricas.js) e manda mensagem
+// SÓ quando há problema: META_TOKEN inválido ou vencendo, falta de permissão de insights, produção travada,
+// agenda vazia (nada agendado e nada no estoque).
 const fs = require('fs');
 const path = require('path');
 const c = require('./comum');
 
-const ESTADOS = [
-  ['aguardando', '🕐', 'esperando sua decisão'],
-  ['guardada', '💾', 'guardadas'],
-  ['aprovada', '⏳', 'em produção de vídeo'],
-  ['com_video', '🎬', 'vídeo esperando sua aprovação'],
-  ['video_aprovado', '✅', 'prontos para o lote'],
-  ['no_lote', '📦', 'no lote desta semana'],
-];
-
-// Quantos dias faltam para o próximo sábado (dia do lote)
-function diasAteSabado(agora = new Date()) {
-  return (6 - c.partesBR(agora).semana + 7) % 7;
-}
-
-function resumo(pautas, cfg, agora = new Date()) {
-  const conta = e => pautas.filter(p => p.status === e).length;
-  const prontos = conta('video_aprovado');
-  const alvo = Math.min(7, cfg.fila_alvo || 9);
-  const faltam = diasAteSabado(agora);
-  const l = ['🌙 Resumo de ' + c.dataBR(agora)];
-  for (const [estado, icone, texto] of ESTADOS) { const n = conta(estado); if (n) l.push(icone + ' ' + n + ' ' + texto); }
-  l.push('');
-  l.push('📦 Fila para o lote: ' + prontos + ' de ' + alvo + (faltam ? ' · faltam ' + faltam + ' dia(s) para o lote' : ' · o lote sai hoje'));
-  if (prontos < alvo) {
-    const porDia = faltam > 0 ? Math.ceil((alvo - prontos) / faltam) : alvo - prontos;
-    l.push(prontos === 0
-      ? '👉 Nenhum vídeo pronto ainda. Aprove as pautas da manhã para a produção começar.'
-      : '👉 Para fechar o lote: aprovar cerca de ' + porDia + ' vídeo(s) por dia até sábado.');
-  } else l.push('🎉 Fila completa para o lote de sábado.');
+// Lista de problemas (puro, testável). Vazia = nada a dizer, nenhuma mensagem.
+// aviso = dados/metricas_aviso.json (gravado pelas métricas); validade = resultado de meta.validadeToken() ou null
+function alertas(pautas, cfg, aviso = {}, validade = null, agora = new Date()) {
+  const ag = require('./agenda');
+  const l = [];
+  // token da Meta: inválido, ou com data para vencer (o certo é "nunca expira": venceu em 22/11 e 03/12 sem ninguém perceber)
+  if (validade && (!validade.valido || !validade.nunca)) l.push(require('./meta').textoValidade(validade));
+  if (aviso && aviso.falta_permissao) l.push('⚠️ Métricas sem visualizações e tempo assistido: falta dar ao META_TOKEN as permissões ' +
+    'instagram_manage_insights e read_insights (docs/meta.md, passo 3).');
   // pauta aprovada há mais de 3 horas sem vídeo = a produção travou ou foi cancelada pelo GitHub
   const travadas = pautas.filter(p => p.status === 'aprovada' && !p.video && p.aprovada_em &&
     agora - Date.parse(p.aprovada_em) > 3 * 3600000).map(p => p.id);
   if (travadas.length) l.push('⚠️ Aprovadas há mais de 3 h e ainda sem vídeo: ' + travadas.join(', ') +
     '. Abra a aba Actions → "Produzir vídeo" → "Run workflow" (deixe o campo vazio: ele faz a fila toda, um por vez).');
-  // Instagram e Facebook: o que está agendado
-  const agendados = pautas.filter(p => p.agendado).sort((a, b) => String(a.agendado).localeCompare(String(b.agendado)));
-  if (agendados.length) l.push('📲 ' + agendados.length + ' agendado(s) no Instagram/Facebook · próximo: ' +
-    agendados[0].id + ' em ' + require('./agenda').diaHoraBR(agendados[0].agendado));
-  const paradas = pautas.filter(p => p.status === 'aguardando').length;
-  if (paradas >= 6) l.push('⚠️ ' + paradas + ' pautas esperando decisão: use 🗑 nas que não quer, para o robô não repetir o assunto.');
-  return l.join('\n');
+  // agenda automática sem nada para publicar
+  if (cfg.agenda_automatica !== false) {
+    const agendados = pautas.filter(p => p.agendado && Date.parse(p.agendado) > agora.getTime()).length;
+    if (!agendados && !ag.planoAgenda(pautas, cfg, agora).agendar.length)
+      l.push('⚠️ Nenhum vídeo agendado e o estoque está vazio: nada vai ao ar nas próximas edições (' + ag.edicoes(cfg).join(' e ') + ').');
+  }
+  return l;
 }
 
 async function principal() {
@@ -52,27 +35,17 @@ async function principal() {
     const pautas = fs.existsSync(c.ARQ.pautas)
       ? fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json')).map(a => c.lerJson(path.join(c.ARQ.pautas, a), null)).filter(Boolean)
       : [];
-    let texto = resumo(pautas, c.lerConfig());
-    // métricas lidas pelo passo anterior do workflow (robo/metricas.js)
-    const m = require('./metricas');
-    const tm = m.textoResumo(c.lerJsonl(c.ARQ.metricas));
-    if (tm) texto += '\n\n' + tm;
     const aviso = c.lerJson(path.join(c.RAIZ, 'dados', 'metricas_aviso.json'), {});
-    if (aviso.falta_permissao) texto += '\n⚠️ Sem visualizações e tempo assistido: falta dar ao META_TOKEN as permissões ' +
-      'instagram_manage_insights e read_insights (docs/meta.md, passo 3).';
-    // confere todo dia se o token da Meta ainda vale (venceu em 22/11 sem ninguém perceber até a publicação falhar)
-    if (process.env.META_TOKEN) {
-      const meta = require('./meta');
-      const v = await meta.validadeToken();
-      const perto = v.valido && !v.nunca && Date.parse(v.vence_em) - Date.now() < 7 * 86400000;
-      if (!v.valido || perto || (v.valido && !v.nunca)) texto += '\n\n' + meta.textoValidade(v);
-    }
-    await c.telegram(texto);
+    // confere todo dia se o token da Meta ainda vale
+    const validade = process.env.META_TOKEN ? await require('./meta').validadeToken() : null;
+    const lista = alertas(pautas, c.lerConfig(), aviso, validade);
+    if (!lista.length) { c.log('nada a avisar'); return; }
+    await c.telegram('🔔 Sabia Não? — alerta de ' + c.dataBR() + '\n' + lista.join('\n\n'));
   } catch (e) {
-    await c.avisarErro('resumo diário', e);
+    await c.avisarErro('alertas da noite', e);
     process.exit(1);
   }
 }
 
 if (require.main === module) principal();
-module.exports = { resumo, diasAteSabado };
+module.exports = { alertas };

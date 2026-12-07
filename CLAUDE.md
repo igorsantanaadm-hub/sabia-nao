@@ -2,7 +2,8 @@
 
 ## O que é este repositório
 Robô que produz 1 Short de curiosidades por dia para o canal **Sabia Não?** (YouTube, Instagram, Facebook).
-Feito 100% com IA: sem rosto, sem voz humana, sem edição manual. O Igor só aprova pelo Telegram.
+Feito 100% com IA: sem rosto, sem voz humana, sem edição manual. Desde 07/12/2026 o agente revisor (`robo/revisor.js`)
+aprova pautas e vídeos no lugar do Igor (`config.yml → revisor`) e o robô publica sozinho às 10h e às 19h.
 Fase atual: **validação de um canal só**. Não adicione multi-canal nem recursos "para o futuro".
 
 Documento de referência: `docs/roteiro.md` (etapas de construção) e `docs/fluxo.md` (fluxo completo).
@@ -19,7 +20,9 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 3. **A operação não usa a API da Anthropic.** IA da operação: Gemini (reserva: Groq).
 4. **Segredos só no GitHub Secrets.** Nunca escreva uma chave em arquivo, log ou commit. Nunca imprima variáveis de ambiente.
 5. **Testes rodam sem chaves nem internet** (`npm test`). Todo workflow roda os testes antes; se falhar, o robô não roda.
-6. **Nada é publicado sem aprovação humana** no Telegram.
+6. **Nada é publicado sem aprovação** — do Igor ou do agente revisor (`config.yml → revisor`, decisão do Igor em 07/12/2026).
+   No modo `sozinho` o editor decide por regras de código (checagem, nota, travas, palavras proibidas/de livro, checagem
+   técnica do vídeo) com a IA só apontando problemas; **na dúvida, fica de fora**. Em `sombra`/`desligado` vale o clique do Igor.
 7. **Originalidade:** nunca copiar roteiro de outro criador. O termômetro de tendências só inspira tema.
 
 ## Regras de conteúdo (checadas por código, não só por prompt)
@@ -40,13 +43,18 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
   - `dados/memoria.json` (anti-repetição), `pautas/<id>.json`, `telegram_offset.json`
 - **MP4 nunca no repo.** Fica no Telegram (`file_id`) e, no lote semanal, como artefato do Actions.
 - Node 22. Dependências mínimas. FFmpeg pela linha de comando. Playwright para cenas (e para gerar PDF no futuro).
-- `config.yml` editável pelo site do GitHub: categorias, nº de pautas, horários, palavras proibidas, modelo da IA.
+- `config.yml` editável pelo site do GitHub: categorias, nº de pautas, edições (10h/19h), agenda, revisor, palavras proibidas, modelo da IA.
+- **Agente revisor** (`robo/revisor.js`, portado do Giro 60): pautas (`pautas.js`/`encomenda.js`), vídeo (`producao.js`, o
+  Gemini assiste o MP4; sem reserva Groq aqui). **Agenda automática** (`agenda.planoAgenda` + `cliques.completarAgenda`).
 
 ## Convenções
 - Fuso: `America/Sao_Paulo`. Cron em UTC e **fora da hora cheia** (ex.: `7 9 * * *` = 6h07).
 - IDs: pauta `S<AAMMDD>-<n>` (ex.: `S261120-2`); vídeo = mesmo id da pauta.
-- Horários de publicação: 12h e 19h alternando dia a dia (seg 12h, ter 19h…).
+- Horários de publicação: duas edições por dia, todo dia, **10h e 19h** (`config.yml → edicoes`, desde 07/12; antes 12h/19h
+  alternando). O estoque de vídeos aprovados é agendado do mais antigo para o mais novo, até `agenda_vagas` à frente.
 - Erros: avisar no Telegram com o nome do passo que falhou. Nunca falhar em silêncio.
+- **Mensagens enxutas (07/12):** nada de "deu certo" (sem "🚀 no ar", "📊 Uso desta rodada", resumo noturno, "Lote… nada a
+  fazer"). Telegram é para decisões e alertas; sucesso fica no log do Actions.
 - **Quem guarda é o código, não a IA:** registros são escritos por código; a IA só propõe, checa e escreve.
 
 ## Diário de bordo (obrigatório)

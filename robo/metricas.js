@@ -1,4 +1,4 @@
-// 📊 Robô Sabia Não? — MÉTRICAS (só leitura). Roda todo dia antes do resumo das 21h37.
+// 📊 Robô Sabia Não? — MÉTRICAS (só leitura). Roda todo dia às 21h37, antes dos alertas da noite (rotina.js).
 // Instagram e Facebook: API oficial da Meta. TikTok e YouTube: API do Buffer (04/12, como no Giro 60);
 // YouTube com reserva direto na YouTube Data API (05/12, robo/youtube.js).
 // Também grava os seguidores de cada rede (robo/seguidores.js → dados/seguidores.jsonl).
@@ -217,7 +217,7 @@ async function principal() {
       if (semPermissao(falhas)) faltaPermissao = true;
       if (Object.keys(valores).length) { c.acrescentarJsonl(c.ARQ.metricas, registro(it, valores)); gravados++; }
     } catch (e) {
-      if (e.codigo === 190) throw e;   // token vencido: o resumo diário já avisa; aqui para
+      if (e.codigo === 190) throw e;   // token vencido: vira aviso de erro (e os alertas da noite também avisam)
       c.log('  ' + it.pauta.id + ' ' + it.rede + ': ' + e.message);
     }
   }

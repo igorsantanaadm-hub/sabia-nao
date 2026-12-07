@@ -1,8 +1,8 @@
-name: Resumo diário
+name: Métricas e alertas (noite)
 
 on:
   schedule:
-    - cron: '37 0 * * *'   # 21h37 de Brasília
+    - cron: '37 0 * * *'   # 21h37 de Brasília. Grava as métricas; mensagem só se houver problema (o resumo diário saiu em 07/12)
   workflow_dispatch:
 
 permissions:
@@ -21,7 +21,7 @@ jobs:
       - run: npm test
 
       # lê os números de Instagram e Facebook (Meta), TikTok e YouTube (Buffer) e os seguidores (só leitura).
-      # Se falhar, avisa no Telegram e o resumo sai mesmo assim.
+      # Se falhar, avisa no Telegram e os alertas saem mesmo assim.
       - name: Ler métricas
         continue-on-error: true
         env:
@@ -32,7 +32,7 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}   # seguidores do YouTube (chave grátis; sem ela, só pula)
         run: node robo/metricas.js
 
-      - name: Mandar o resumo
+      - name: Alertas (token da Meta, permissões, produção travada, agenda vazia) — só se houver problema
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

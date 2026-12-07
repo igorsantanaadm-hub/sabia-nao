@@ -1,4 +1,4 @@
-// 🕗 Agenda de publicação (Instagram e Facebook) — regras puras, sem internet (dá para testar).
+// 🕗 Agenda de publicação (edições 10h/19h e agenda automática do estoque) — regras puras, sem internet (dá para testar).
 // Baseado no Robô Jararaca. Fuso de Brasília: UTC−3 o ano todo (o Brasil não tem mais horário de verão).
 const c = require('./comum');
 
@@ -22,19 +22,67 @@ function amanhaHora(hora, agora = new Date()) {
   return new Date(emBR(p.ano, p.mes, p.dia, hora, 0).getTime() + 86400000).toISOString();
 }
 
-// Próximo horário do canal (config.yml → horarios: 12h e 19h alternando por dia da semana)
-// que ainda não tem outro vídeo agendado. Assim o teste 12h × 19h continua valendo.
+// Edições do canal (decisão de 07/12/2026): duas por dia, todo dia, 10h e 19h (config.yml → edicoes).
+// Antes era um horário por dia da semana (12h e 19h alternando).
+function edicoes(cfg) {
+  const lista = (Array.isArray(cfg.edicoes) && cfg.edicoes.length ? cfg.edicoes : ['10:00', '19:00'])
+    .map(h => String(h).trim()).filter(h => /^\d{1,2}:\d{2}$/.test(h));
+  return (lista.length ? lista : ['10:00', '19:00']).sort((a, b) => minutos(a) - minutos(b));
+}
+const minutos = h => { const [a, b] = h.split(':').map(Number); return a * 60 + b; };
+const horaDe = h => Number(String(h).split(':')[0]);
+
+// um horário "colado" num vídeo já agendado (menos de 3 h) conta como ocupado: assim um agendamento à mão às 12h
+// segura a edição das 10h do mesmo dia, e dois vídeos não saem quase juntos
+const FOLGA_MS = 3 * 3600000;
+
+// Próximo horário de edição (10h ou 19h) que ainda não tem vídeo agendado perto dele.
 function proximoLivre(cfg, ocupados = [], agora = new Date()) {
-  const usados = new Set(ocupados.map(iso => new Date(iso).toISOString()));
+  const usados = ocupados.map(iso => Date.parse(iso)).filter(Number.isFinite);
   const p = c.partesBR(agora);
   for (let i = 0; i <= MAX_DIAS; i++) {
     const base = new Date(Date.UTC(p.ano, p.mes - 1, p.dia) + i * 86400000);
-    const nome = c.DIAS[base.getUTCDay()];
-    const [h, m] = String((cfg.horarios || {})[nome] || '12:00').split(':').map(Number);
-    const d = emBR(base.getUTCFullYear(), base.getUTCMonth() + 1, base.getUTCDate(), h, m || 0);
-    if (d.getTime() > agora.getTime() + 10 * 60000 && !usados.has(d.toISOString())) return d.toISOString();
+    for (const h of edicoes(cfg)) {
+      const [hh, mm] = h.split(':').map(Number);
+      const d = emBR(base.getUTCFullYear(), base.getUTCMonth() + 1, base.getUTCDate(), hh, mm);
+      if (d.getTime() > agora.getTime() + 10 * 60000 && !usados.some(u => Math.abs(u - d.getTime()) < FOLGA_MS)) return d.toISOString();
+    }
   }
   return null;
+}
+
+// ------------------------------------------------------------------ agenda automática (estoque → 10h/19h)
+// ESTOQUE = vídeos aprovados que ainda não foram para nenhuma rede e não estão agendados.
+// Ficam de fora: já publicado em alguma rede (Instagram, Facebook) ou já mandado ao Buffer (YouTube/TikTok),
+// e os marcados com "fora_da_agenda" por você (cancelou o agendamento). Os curtos também ficam de fora, mas pela
+// duração de agora (a marca "curto" serve só para avisar 1 vez): baixando o mínimo no config.yml, eles voltam.
+const jaSaiu = p => Object.keys(p.redes || {}).length > 0 || Object.keys(p.buffer_auto || {}).length > 0 || !!p.buffer;
+const noEstoque = p => p.status === 'video_aprovado' && !!p.video && !p.agendado && !jaSaiu(p) &&
+  !(p.fora_da_agenda && !/^curto/.test(p.fora_da_agenda));
+// mínimo da agenda: config.yml → agenda_min_seg (vazio = duracao_min_seg, o mínimo dos vídeos novos)
+const minimoAgenda = cfg => Number(cfg.agenda_min_seg != null && cfg.agenda_min_seg !== '' ? cfg.agenda_min_seg : cfg.duracao_min_seg) || 0;
+const curto = (p, cfg) => Number(p.video && p.video.duracao) < minimoAgenda(cfg);
+const ordemAprovacao = (a, b) => String(a.video.aprovado_em || a.id).localeCompare(String(b.video.aprovado_em || b.id)) || a.id.localeCompare(b.id);
+
+// O que a agenda automática faz agora (puro, testável):
+//   curtos: vídeos do estoque abaixo do mínimo ainda não marcados (ficam de fora; marcar e avisar 1 vez)
+//   agendar: [{ id, iso }] — do mais antigo aprovado para o mais novo, no próximo horário livre,
+//            até ter "agenda_vagas" vídeos agendados no futuro (o Buffer grátis aceita só 10 posts na fila)
+//   estoque: quantos sobram esperando vaga
+function planoAgenda(pautas, cfg, agora = new Date()) {
+  const futuros = pautas.filter(p => p.agendado && Date.parse(p.agendado) > agora.getTime()).map(p => p.agendado);
+  const candidatos = pautas.filter(noEstoque);
+  const curtos = candidatos.filter(p => curto(p, cfg) && !p.fora_da_agenda).map(p => p.id);
+  const fila = candidatos.filter(p => !curto(p, cfg)).sort(ordemAprovacao);
+  const vagas = Math.max(0, (Number(cfg.agenda_vagas) || 4) - futuros.length);
+  const ocupados = futuros.slice(), agendar = [];
+  for (const p of fila.slice(0, vagas)) {
+    const iso = proximoLivre(cfg, ocupados, agora);
+    if (!iso) break;
+    agendar.push({ id: p.id, iso });
+    ocupados.push(iso);
+  }
+  return { curtos, agendar, estoque: fila.length - agendar.length, agendados: futuros.length + agendar.length };
 }
 
 // Horário escrito: "19h", "19:30", "hoje 21h", "amanhã 8h", "sex 18h30", "22/11 9h", "22/11/2026 09:00".
@@ -81,4 +129,5 @@ function interpretarHorario(texto, agora = new Date()) {
 const diaHoraBR = iso => new Intl.DateTimeFormat('pt-BR', { timeZone: c.FUSO, weekday: 'short', day: '2-digit', month: '2-digit',
   hour: '2-digit', minute: '2-digit' }).format(new Date(iso));
 
-module.exports = { quandoHora, amanhaHora, proximoLivre, interpretarHorario, diaHoraBR, MAX_DIAS };
+module.exports = { quandoHora, amanhaHora, proximoLivre, interpretarHorario, diaHoraBR, MAX_DIAS,
+  edicoes, horaDe, noEstoque, jaSaiu, curto, minimoAgenda, planoAgenda };

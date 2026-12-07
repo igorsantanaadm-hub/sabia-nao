@@ -76,13 +76,15 @@ Se der erro "não achei o endereço do Worker": abra **Workers & Pages** uma vez
 ---
 
 ## Como fica no dia a dia
-- Vídeo chega → **✅ Aprovar vídeo** → vem a legenda exata e os botões de horário direto (desde 26/11, como no Jararaca):
-  **📤 Publicar agora** · 🕛 12h · 🕖 19h (hoje; se já passou, amanhã) · 🌅 amanhã 12h · 🌆 amanhã 19h ·
-  ⌨️ Outro dia/horário ("sex 18h30", "22/11 9h"). Depois de agendar, aparece ✖️ Cancelar agendamento.
+- Desde 07/12 a publicação é automática: todo vídeo aprovado entra num estoque e o robô agenda sozinho as edições
+  das **10h e 19h**, do mais antigo para o mais novo (até 4 agendados por vez). Sem precisar tocar em nada.
+- Para escolher na mão, os botões do vídeo continuam: **📤 Publicar agora** · 🕙 10h · 🕖 19h (hoje; se já passou,
+  amanhã) · 🌅 amanhã 10h · 🌆 amanhã 19h · ⌨️ Outro dia/horário ("sex 18h30", "22/11 9h"). Depois de agendar,
+  aparece ✖️ Cancelar agendamento (o vídeo cancelado sai da agenda automática).
 - O mesmo horário vale para o YouTube e o TikTok (pelo Buffer).
-- No minuto marcado, a Cloudflare acorda o robô e ele publica nas duas redes. Chega "🚀 no ar" com os links.
-- Se a publicação falhar, ele tenta de novo em 20 min (até 3 vezes) e avisa.
-- O resumo das 21h37 mostra quantos estão agendados.
+- No minuto marcado, a Cloudflare acorda o robô e ele publica nas duas redes. Deu certo: sem mensagem (o "🚀 no ar"
+  saiu em 07/12). Alguma rede falhou: chega um ⚠️ dizendo qual, e ele tenta de novo em 20 min (até 3 vezes).
+- O /fila mostra quantos estão agendados e quantos estão no estoque.
 - Se o robô estiver produzindo um vídeo na hora marcada, a publicação espera ele terminar (alguns minutos).
 - A legenda leva as fontes e "Vídeo feito com IA". Na primeira publicação, confira no app se a Meta mostrou o
   rótulo "Informações de IA"; se não, dá para marcar à mão no post.

@@ -2,6 +2,12 @@
 
 Base: padrão do Robô Jararaca (GitHub Actions + Telegram + JSON no repo). Ordem de construção em `docs/roteiro.md`.
 
+> **Atualização de 07/12/2026** (vale mais que o desenho original abaixo): o **agente revisor** (`robo/revisor.js`,
+> `config.yml → revisor: sozinho`) aprova ou descarta pautas e vídeos sem o Igor; a publicação é **automática todo dia
+> às 10h e às 19h** (`config.yml → edicoes`), do estoque de vídeos aprovados, do mais antigo para o mais novo; o
+> resumo das 21h37 virou só **alerta quando há problema** (as métricas continuam sendo gravadas). O lote de sábado
+> só manda algo se houver rede no pacote manual (`buffer_manual`).
+
 ## Decisões fechadas
 - Canal em validação: **Sabia Não?** (curiosidades), voz Kokoro pf_dora, 1 vídeo por dia.
 - Plataformas: **YouTube + Instagram + Facebook**. TikTok depois de confirmar o modo rascunho da API.

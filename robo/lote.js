@@ -39,12 +39,13 @@ function montarFila(pautas, cfg, agora = new Date()) {
   // rede de segurança: só o que você NÃO agendou no Buffer durante a semana
   const prontos = pautas.filter(p => p.status === 'video_aprovado' && p.video && !p.buffer)
     .sort((a, b) => String(a.video.aprovado_em || a.id).localeCompare(String(b.video.aprovado_em || b.id)));
+  // duas edições por dia (config.yml → edicoes: 10h e 19h): os 7 vídeos ocupam as edições a partir de segunda
   const dias = semanaSeguinte(agora);
-  return prontos.slice(0, 7).map((p, i) => ({
-    pauta: p, posicao: i + 1, data: dias[i],
-    hora: String(cfg.horarios[nomeDia(dias[i])]),
-    arquivo: nomeArquivo(i + 1, dias[i], String(cfg.horarios[nomeDia(dias[i])]), p.roteiro.titulo),
-  }));
+  const ed = require('./agenda').edicoes(cfg);
+  return prontos.slice(0, 7).map((p, i) => {
+    const data = dias[Math.floor(i / ed.length)], hora = ed[i % ed.length];
+    return { pauta: p, posicao: i + 1, data, hora, arquivo: nomeArquivo(i + 1, data, hora, p.roteiro.titulo) };
+  });
 }
 
 // ------------------------------------------------------------------ busca o MP4 guardado na produção
@@ -112,16 +113,16 @@ async function principal() {
     const agora = new Date();
     const pautas = fs.readdirSync(c.ARQ.pautas).filter(a => a.endsWith('.json'))
       .map(a => c.lerJson(path.join(c.ARQ.pautas, a), null)).filter(Boolean);
-    // sem nenhuma rede no pacote manual (tudo vai sozinho pelo Buffer), o lote não tem o que entregar
+    // sem nenhuma rede no pacote manual (tudo vai sozinho pelo Buffer), o lote não tem o que entregar.
+    // Sem mensagem: o "📦 Lote da semana… Nada a fazer" saiu em 07/12, a pedido do Igor (fica só no log).
     if (Array.isArray(cfg.buffer_manual) && !cfg.buffer_manual.length) {
-      await c.telegram('📦 Lote da semana — ' + c.dataBR() + '\nNada a fazer: as redes do Buffer estão no automático (config.yml → buffer_auto).');
+      c.log('lote: nada a fazer (as redes do Buffer estão no automático: config.yml → buffer_auto)');
       return;
     }
     const fila = montarFila(pautas, cfg, agora);
 
     if (!fila.length) {
-      await c.telegram('📦 Lote da semana — ' + c.dataBR() + '\nNada pendente para o YouTube e o TikTok: ' +
-        'os vídeos aprovados já foram agendados no Buffer durante a semana (ou não há vídeo aprovado).');
+      c.log('lote: nada pendente para o YouTube e o TikTok');
       return;
     }
 

@@ -74,17 +74,24 @@ pausa_cota_imagens_horas: 4       # acabou a cota da Cloudflare: o robô espera 
 fotos_banco: true                 # se a IA não acertar, procura uma foto em domínio público no Openverse (grátis, sem chave)
 
 # ---------------------------------------------------------------- publicação
-# Horário de cada dia da semana (teste A/B: alternando 12h e 19h)
-horarios:
-  segunda: "12:00"
-  terca: "19:00"
-  quarta: "12:00"
-  quinta: "19:00"
-  sexta: "12:00"
-  sabado: "19:00"
-  domingo: "12:00"
+# Edições do canal (decisão de 07/12): duas por dia, TODO dia, às 10h e às 19h (antes: 12h/19h alternando por dia).
+edicoes:
+  - "10:00"
+  - "19:00"
+# Agenda automática: os vídeos aprovados formam um ESTOQUE e o robô agenda sozinho o próximo horário livre,
+# do mais antigo aprovado para o mais novo. Vídeo mais curto que agenda_min_seg fica de fora (avisado 1 vez).
+agenda_automatica: true           # false = só agenda quando você toca nos botões do vídeo
+agenda_vagas: 4                   # quantas publicações ficam agendadas à frente (o Buffer grátis aceita 10 posts na fila por canal)
+agenda_min_seg:                   # vazio = usa duracao_min_seg (25). Ex.: 20 deixa entrar os vídeos de 20-24 s de novembro
 
-fila_alvo: 9                      # 7 para o lote semanal + 2 de segurança
+# ---------------------------------------------------------------- agente revisor (o editor do canal)
+# sozinho  = o robô aprova/descarta pautas e vídeos sem você (mensagens curtas, sem botões de aprovação)
+# sombra   = ele só diz o que faria; você continua decidindo pelos botões
+# desligado = como antes de 07/12 (você aprova tudo)
+revisor: sozinho
+revisor_tentativas: 2             # quantas correções do roteiro e quantas vezes refazer o vídeo antes de decidir
+revisor_por_rodada: 2             # quantas pautas da rodada das 6h07 viram vídeo no máximo (as outras ficam guardadas)
+revisor_nota_minima: 0            # nota da ideia (0 a 10) abaixo da qual o editor descarta; 0 = não usa
 
 # Buffer (YouTube e TikTok). O Instagram e o Facebook o robô publica direto, sem Buffer.
 # buffer_auto: rede → NOME da conta como aparece no "Teste do Buffer". O robô agenda sozinho, no mesmo horário

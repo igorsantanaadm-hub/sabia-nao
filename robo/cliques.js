@@ -3,7 +3,8 @@
 // Botões: ✅ Aprovar · ✏️ Ajustar (novo gancho, mais curto, instrução livre) · 💾 Guardar · 🗑 Descartar
 // Comandos: /tema <assunto> · /guardadas · /fila · /ajuda
 // Responder a mensagem de uma pauta com um texto = pedir um ajuste livre no roteiro.
-// Vídeo aprovado → 📤 Publicar agora · 🕗 Agendar (Instagram e Facebook, pela API oficial da Meta).
+// Vídeo aprovado → entra no estoque e a agenda automática publica às 10h/19h; ou 📤 Publicar agora · horários na mão.
+// Também aplica as decisões do agente revisor nas pautas sob encomenda (revisor_decidir).
 // Com a recepção da Cloudflare instalada (cloudflare/endereco.txt), roda na hora do clique e lê a fila de lá.
 const fs = require('fs');
 const os = require('os');
@@ -67,20 +68,23 @@ const SUBMENU = id => ({ inline_keyboard: [
 ] });
 const SEM_BOTOES = { inline_keyboard: [] };
 // vídeo aprovado: publicar agora ou já escolher o horário (como no Jararaca), sem passar por "🕗 Agendar".
-// "12h"/"19h" = hoje (se a hora já passou, vira amanhã). Com agendamento feito, aparece "Cancelar".
-const PRONTA = (id, agendado) => ({ inline_keyboard: [
+// Os dois horários são as edições do canal (config.yml → edicoes: 10h e 19h desde 07/12).
+// "10h"/"19h" = hoje (se a hora já passou, vira amanhã). Com agendamento feito, aparece "Cancelar".
+// Sem tocar em nada, o vídeo entra sozinho na agenda automática (completarAgenda).
+const EDICOES = () => { const e = ag.edicoes(c.lerConfig()); return [ag.horaDe(e[0]), ag.horaDe(e[e.length - 1])]; };
+const PRONTA = (id, agendado) => { const [h1, h2] = EDICOES(); return { inline_keyboard: [
   [{ text: '📤 Publicar agora', callback_data: 'pb|' + id }],
-  [{ text: '🕛 12h', callback_data: 'a1|' + id }, { text: '🕖 19h', callback_data: 'a2|' + id }],
-  [{ text: '🌅 amanhã 12h', callback_data: 'a4|' + id }, { text: '🌆 amanhã 19h', callback_data: 'a5|' + id }],
+  [{ text: '🕙 ' + h1 + 'h', callback_data: 'a1|' + id }, { text: '🕖 ' + h2 + 'h', callback_data: 'a2|' + id }],
+  [{ text: '🌅 amanhã ' + h1 + 'h', callback_data: 'a4|' + id }, { text: '🌆 amanhã ' + h2 + 'h', callback_data: 'a5|' + id }],
   [{ text: '⌨️ Outro dia/horário', callback_data: 'ah|' + id }]]
-  .concat(agendado ? [[{ text: '✖️ Cancelar agendamento', callback_data: 'a0|' + id }]] : []) });
+  .concat(agendado ? [[{ text: '✖️ Cancelar agendamento', callback_data: 'a0|' + id }]] : []) }; };
 // pacote do Buffer (YouTube e TikTok): confirmar que agendou
 const BUFFER = id => ({ inline_keyboard: [[{ text: '✅ Agendado no Buffer', callback_data: 'bf|' + id }]] });
 // menu antigo (só para mensagens de antes de 26/11 que ainda têm o botão "🕗 Agendar")
 // rotuloLivre: o próximo horário do canal ainda livre (ex.: "qui., 26/11, 19:00")
 const AGENDA = (id, rotuloLivre) => ({ inline_keyboard: [
   [{ text: '📅 ' + (rotuloLivre || 'próximo horário do canal'), callback_data: 'a3|' + id }],
-  [{ text: '🕛 12h', callback_data: 'a1|' + id }, { text: '🕖 19h', callback_data: 'a2|' + id }, { text: '⌨️ Outro', callback_data: 'ah|' + id }],
+  [{ text: '🕙 ' + EDICOES()[0] + 'h', callback_data: 'a1|' + id }, { text: '🕖 ' + EDICOES()[1] + 'h', callback_data: 'a2|' + id }, { text: '⌨️ Outro', callback_data: 'ah|' + id }],
   [{ text: '✖️ Cancelar agendamento', callback_data: 'a0|' + id }, { text: '↩️ Voltar', callback_data: 'pv|' + id }]] });
 
 // ------------------------------------------------------------------ publicação: quando pode
@@ -137,12 +141,16 @@ function acaoPublicar(pauta, acao, agora, ctx = {}) {
   if (acao === 'a0') {
     if (!pauta.agendado) return { botoes: 'pronta', aviso: 'não havia agendamento' };
     delete pauta.agendado; (pauta.historico = pauta.historico || []).push({ ts: agora, acao: 'agendamento cancelado' });
-    return { salvar: true, botoes: 'pronta', agenda: null, mensagem: '✖️ Agendamento de ' + pauta.id + ' cancelado.' };
+    // você cancelou: a agenda automática não põe este vídeo de volta sozinha (para publicar, escolha um horário)
+    pauta.fora_da_agenda = 'você cancelou o agendamento';
+    return { salvar: true, botoes: 'pronta', agenda: null, mensagem: '✖️ Agendamento de ' + pauta.id + ' cancelado. ' +
+      'Ele sai da agenda automática; para publicar, escolha um horário nos botões.' };
   }
-  if (acao === 'a1') return agendar(pauta, ag.quandoHora(12, quando), agora);
-  if (acao === 'a2') return agendar(pauta, ag.quandoHora(19, quando), agora);
-  if (acao === 'a4') return agendar(pauta, ag.amanhaHora(12, quando), agora);
-  if (acao === 'a5') return agendar(pauta, ag.amanhaHora(19, quando), agora);
+  const [h1, h2] = EDICOES();
+  if (acao === 'a1') return agendar(pauta, ag.quandoHora(h1, quando), agora);
+  if (acao === 'a2') return agendar(pauta, ag.quandoHora(h2, quando), agora);
+  if (acao === 'a4') return agendar(pauta, ag.amanhaHora(h1, quando), agora);
+  if (acao === 'a5') return agendar(pauta, ag.amanhaHora(h2, quando), agora);
   if (acao === 'a3') {
     const iso = ag.proximoLivre(ctx.cfg || {}, ctx.ocupados || [], quando);
     return iso ? agendar(pauta, iso, agora) : { aviso: 'não achei horário livre nos próximos 60 dias' };
@@ -187,7 +195,8 @@ function aplicarAcao(pauta, acao, hora, agora = new Date().toISOString(), ctx = 
       pauta.status = 'video_aprovado'; pauta.video.aprovado_em = agora; marca('vídeo aprovado');
       return { salvar: true, botoes: 'nenhum', botoesMensagem: 'pronta',
         mensagem: '✅ Vídeo de ' + pauta.id + ' aprovado às ' + hora + '.\n\n' +
-          '📲 Publicar agora ou agendar? (Instagram e Facebook direto; YouTube e TikTok pelo Buffer, no mesmo horário)\n\n' +
+          '🗓️ Ele entra sozinho na agenda automática (' + ag.edicoes(c.lerConfig()).join(' e ') + ', do mais antigo aprovado para o mais novo). ' +
+          'Se quiser outro horário, escolha abaixo (Instagram e Facebook direto; YouTube e TikTok pelo Buffer, no mesmo horário).\n\n' +
           '✍️ LEGENDA DO INSTAGRAM E DO FACEBOOK (vai assim; YouTube e TikTok têm a versão de cada rede):\n' + require('./meta').legendaDaPauta(pauta),
         registros: [{ arquivo: 'videos', dados: { video_id: pauta.id, data: agora, status: 'aprovado', titulo: pauta.roteiro.titulo,
           duracao: pauta.video.duracao, categoria: pauta.categoria } }] };
@@ -257,20 +266,31 @@ function trocarImagem(pauta, texto) {
 }
 
 // Resumo da fila (comando /fila e mensagem depois de aprovar)
-function resumoFila(pautas) {
+function resumoFila(pautas, agora = new Date(), cfg = c.lerConfig()) {
   const conta = s => pautas.filter(p => p.status === s).length;
-  return '📦 Fila: ' + conta('aprovada') + ' aprovada(s) esperando vídeo · ' + conta('guardada') + ' guardada(s) · ' + conta('aguardando') + ' esperando sua decisão.';
+  const agendados = pautas.filter(p => p.agendado && Date.parse(p.agendado) > agora.getTime()).sort((a, b) => a.agendado.localeCompare(b.agendado));
+  const estoque = pautas.filter(p => ag.noEstoque(p) && !ag.curto(p, cfg));
+  const fora = pautas.filter(p => p.status === 'video_aprovado' && p.video && !p.agendado && !ag.jaSaiu(p) &&
+    (ag.curto(p, cfg) || (p.fora_da_agenda && !/^curto/.test(p.fora_da_agenda)))).map(p => p.id);
+  return '📦 Fila: ' + conta('aprovada') + ' aprovada(s) esperando vídeo · ' + conta('guardada') + ' guardada(s) · ' + conta('aguardando') + ' esperando sua decisão.\n' +
+    '🗓️ Agenda: ' + agendados.length + ' agendado(s)' + (agendados.length ? ' (próximo: ' + agendados[0].id + ', ' + ag.diaHoraBR(agendados[0].agendado) + ')' : '') +
+    ' · estoque: ' + estoque.length + ' vídeo(s)' + (fora.length ? ' · fora da agenda: ' + fora.join(', ') : '') + '.';
 }
 
 const AJUDA = ['🤖 Comandos do Robô Sabia Não?',
   '/pauta <assunto> — o robô faz uma pauta com esse assunto AGORA (ex.: /pauta o coração do polvo)',
   '/tema <assunto> — sugere um tema para as próximas pautas (ex.: /tema por que o mar é salgado)',
   '/guardadas — mostra as pautas guardadas, com os botões de novo',
-  '/fila — quantas pautas estão aprovadas, guardadas e esperando',
+  '/fila — pautas aprovadas, guardadas e esperando; vídeos agendados e o estoque',
   '/ajuda — esta lista',
   '',
+  '🗓️ Publicação: todo dia às 10h e às 19h, sozinha. Os vídeos aprovados formam um estoque e o robô agenda',
+  'o próximo horário livre, do mais antigo para o mais novo (até 4 agendados por vez). Vídeo mais curto que o',
+  'mínimo do config.yml fica de fora. Os botões de horário do vídeo continuam valendo para escolher na mão.',
+  '🤖 Editor: com "revisor: sozinho" no config.yml, o robô aprova ou descarta pautas e vídeos sem você.',
+  '',
   'Para ajustar um roteiro com suas palavras: responda a mensagem da pauta.',
-  'O robô lê o Telegram de 2 em 2 horas (7h às 23h).'].join('\n');
+  'Os cliques chegam na hora (recepção da Cloudflare); a rodada de segurança roda de 3 em 3 horas.'].join('\n');
 
 // ------------------------------------------------------------------ Telegram
 async function botoesNaMensagem(msgId, botoes) {
@@ -285,17 +305,8 @@ async function responderClique(cbId, texto) {
 
 // Reescreve o roteiro (novo gancho, mais curto ou instrução livre) e manda a versão nova
 async function reescrever(cfg, pauta, instrucao) {
-  const { escrever, revisar, formatarPauta } = require('./pautas');
-  const novo = await escrever(cfg, pauta.ideia, pauta.checagem,
-    'ROTEIRO ATUAL (JSON):\n' + JSON.stringify(pauta.roteiro) + '\n\nPEDIDO DE AJUSTE DO DONO DO CANAL: ' + instrucao +
-    '\nMantenha todas as regras (só o fato checado, números por extenso na fala).');
-  novo.descricao_final = r.montarDescricao(novo.descricao, r.fontesUsadas(pauta.checagem, pauta.fontes), novo.hashtags);
-  novo.serie = pauta.roteiro.serie || r.serieDaCategoria(cfg, pauta.categoria);   // a série é do código, não da IA
-  pauta.roteiro = novo;
-  pauta.versao = (pauta.versao || 1) + 1;
-  pauta.duracao_estimada = r.estimarDuracao(novo);
-  pauta.alertas = r.travas(novo, pauta.fontes, cfg).concat(await revisar(cfg, novo, pauta.checagem));
-  (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'ajuste: ' + instrucao.slice(0, 120) });
+  const { refazerRoteiro, formatarPauta } = require('./pautas');
+  await refazerRoteiro(cfg, pauta, instrucao);
   await botoesNaMensagem(pauta.telegram_msg, SEM_BOTOES);   // a versão antiga perde os botões
   const ids = await c.telegram('✏️ VERSÃO ' + pauta.versao + '\n' + formatarPauta(pauta, 1, 1), BOTOES(pauta.id));
   pauta.mensagens = (pauta.mensagens || []).concat(pauta.telegram_msg ? [pauta.telegram_msg] : [], ids);
@@ -330,9 +341,10 @@ async function publicarPauta(pauta, agendada) {
 
   const links = ['instagram', 'facebook'].filter(x => pauta.redes[x]).map(x => (x === 'instagram' ? '📸 ' : '📘 ') + (pauta.redes[x].permalink || 'publicado'));
   if (!erros.length) {
+    // deu tudo certo: sem mensagem (o "🚀 no ar" saiu em 07/12, a pedido do Igor). Só falha vira aviso.
     delete pauta.agendado; delete pauta.falhas_publicacao;
     salvarPauta(pauta);
-    await c.telegram('🚀 ' + pauta.id + ' no ar' + (agendada ? ' (agendada)' : '') + '!\n' + links.join('\n'));
+    c.log(pauta.id + ' no ar: ' + links.join(' '));
     return;
   }
   // deu erro: agendada tenta de novo em 20 min (até 3 vezes); "publicar agora" devolve os botões
@@ -350,16 +362,17 @@ async function publicarPauta(pauta, agendada) {
 
 // Pacote do Buffer: texto + MP4 original (documento, sem recompressão) + botão "✅ Agendado no Buffer".
 // Se já está no Buffer e o horário mudou, só avisa para ajustar lá.
-async function pacoteBuffer(pauta, quandoIso) {
+// silencioso: deu certo, não manda mensagem (agenda automática); falha sempre avisa.
+async function pacoteBuffer(pauta, quandoIso, silencioso = false) {
   const cfg = c.lerConfig();
   const b = require('./buffer');
   const auto = process.env.BUFFER_API_KEY ? b.redesAutomaticas(cfg) : [];
   const manuais = (cfg.buffer_manual || []).filter(r => !auto.some(a => a.servico === r));
   if (auto.length) {
-    try { await bufferAutomatico(pauta, quandoIso, auto); }
+    try { await bufferAutomatico(pauta, quandoIso, auto, silencioso); }
     catch (e) {
       // o automático falhou: não deixa o vídeo sem TikTok — manda o pacote manual dessas redes
-      await c.telegram('⚠️ ' + pauta.id + ': não consegui agendar sozinho no Buffer (' + e.message.slice(0, 200) + '). Segue o pacote para agendar à mão.');
+      await c.telegram('⚠️ ' + pauta.id + ': o Buffer (YouTube/TikTok) falhou (' + e.message.slice(0, 200) + '). Segue o pacote para agendar à mão.');
       auto.forEach(a => manuais.includes(a.servico) || manuais.push(a.servico));
     }
   }
@@ -368,7 +381,7 @@ async function pacoteBuffer(pauta, quandoIso) {
 
 // Agenda sozinho pelo Buffer (API): guarda o vídeo na Cloudflare (link público) e cria um post por rede.
 // Horário mudou: apaga o post antigo no Buffer e cria outro. quandoIso = null → publica agora.
-async function bufferAutomatico(pauta, quandoIso, auto) {
+async function bufferAutomatico(pauta, quandoIso, auto, silencioso = false) {
   const b = require('./buffer');
   pauta.buffer_auto = pauta.buffer_auto || {};
   const pendentes = [];
@@ -400,7 +413,7 @@ async function bufferAutomatico(pauta, quandoIso, auto) {
     }
     salvarPauta(pauta);
     const redes = feitos.map(r => r === 'tiktok' ? 'TikTok' : r === 'youtube' ? 'YouTube' : r).join(' e ');
-    await c.telegram('📲 ' + pauta.id + ': ' + redes + (quandoIso ? ' agendado pelo Buffer para ' + ag.diaHoraBR(quandoIso) : ' publicando agora pelo Buffer') +
+    if (!silencioso) await c.telegram('📲 ' + pauta.id + ': ' + redes + (quandoIso ? ' agendado pelo Buffer para ' + ag.diaHoraBR(quandoIso) : ' publicando agora pelo Buffer') +
       ', com a marcação de conteúdo feito com IA.');
   } finally { fs.rmSync(pasta, { recursive: true, force: true }); }
 }
@@ -444,6 +457,65 @@ async function agendadasVencidas() {
       try { await publicarPauta(p, true); } catch (e) { await c.avisarErro('publicar ' + p.id, e); process.exitCode = 1; }
     }
   }
+}
+
+// ------------------------------------------------------------------ agenda automática (07/12/2026)
+// Todo dia às 10h e às 19h (config.yml → edicoes) sai um vídeo do ESTOQUE (aprovados que ainda não foram ao ar
+// nem estão agendados), do mais antigo aprovado para o mais novo. O robô mantém só as próximas "agenda_vagas"
+// publicações agendadas (o Buffer grátis aceita 10 posts na fila por canal) e completa a cada rodada.
+// Vídeos mais curtos que duracao_min_seg ficam de fora (marcados com "fora_da_agenda" e avisados 1 vez).
+async function completarAgenda(cfg) {
+  if (cfg.agenda_automatica === false) return;
+  const todas = todasPautas();
+  const plano = ag.planoAgenda(todas, cfg);
+  const porId = id => todas.find(p => p.id === id);
+  if (plano.curtos.length) {
+    const nomes = [];
+    for (const id of plano.curtos) {
+      const p = porId(id);
+      p.fora_da_agenda = 'curto: ' + Number(p.video.duracao).toFixed(1) + ' s (mínimo ' + ag.minimoAgenda(cfg) + ' s)';
+      (p.historico = p.historico || []).push({ ts: new Date().toISOString(), acao: 'fora da agenda automática: ' + p.fora_da_agenda });
+      salvarPauta(p);
+      nomes.push(p.id + ' (' + Number(p.video.duracao).toFixed(0) + ' s)');
+    }
+    await c.telegram('ℹ️ Fora da agenda automática, por serem mais curtos que ' + ag.minimoAgenda(cfg) + ' s: ' + nomes.join(', ') +
+      '. Para publicar algum, use os botões de horário do vídeo (ou baixe agenda_min_seg no config.yml).');
+  }
+  const feitos = [];
+  for (const { id, iso } of plano.agendar) {
+    const p = porId(id);
+    try {
+      agendar(p, iso, new Date().toISOString());
+      (p.historico = p.historico || []).push({ ts: new Date().toISOString(), acao: 'agenda automática' });
+      salvarPauta(p);
+      await avisarAgenda(p.id, p.agendado);
+      await pacoteBuffer(p, p.agendado, true);   // YouTube e TikTok no mesmo horário; falha avisa
+      feitos.push('• ' + ag.diaHoraBR(iso) + ' — ' + p.id + ' · ' + p.roteiro.titulo);
+    } catch (e) { await c.avisarErro('agenda automática — ' + id, e); process.exitCode = 1; }
+  }
+  if (feitos.length) await c.telegram('🗓️ Agenda automática:\n' + feitos.join('\n') + '\n📦 No estoque: ' + plano.estoque + ' vídeo(s).');
+  c.log('agenda automática: ' + feitos.length + ' agendado(s), ' + plano.estoque + ' no estoque');
+}
+
+// Decisões do editor anotadas pela pauta sob encomenda (revisor_decidir): aplica aqui, no grupo "sabia-dados".
+// Devolve true se aprovou alguma (aí a produção é chamada).
+function decisoesDoRevisor(agora = new Date().toISOString()) {
+  let produzir = false;
+  for (const p of todasPautas()) {
+    if (!p.revisor_decidir) continue;
+    const acao = p.revisor_decidir === 'aprovar' ? 'ap' : 'de';
+    delete p.revisor_decidir;
+    if (p.status !== 'aguardando') { salvarPauta(p); continue; }   // você já decidiu antes: vale o seu clique
+    const res = aplicarAcao(p, acao, c.horaBR(), agora);
+    for (const reg of res.registros || []) {
+      if (acao === 'de' && reg.arquivo === 'temas') reg.dados.motivo = 'editor: ' + ((p.revisor && p.revisor.motivos) || []).join(' · ').slice(0, 200);
+      c.acrescentarJsonl(c.ARQ[reg.arquivo], reg.dados);
+    }
+    (p.historico = p.historico || []).push({ ts: agora, acao: (acao === 'ap' ? 'aprovada' : 'descartada') + ' pelo agente revisor' });
+    salvarPauta(p);
+    if (res.produzir) produzir = true;
+  }
+  return produzir;
 }
 
 // a produção está rodando ou na fila do GitHub? (para não pedir de novo à toa)
@@ -610,8 +682,14 @@ async function principal() {
     }
   }
 
+  // decisões do editor nas pautas sob encomenda
+  if (decisoesDoRevisor()) produzir = true;
+
   // publicações agendadas cujo horário chegou
   await agendadasVencidas();
+
+  // agenda automática: completa as próximas vagas das 10h e 19h com o estoque
+  try { await completarAgenda(cfg); } catch (e) { await c.avisarErro('agenda automática', e); process.exitCode = 1; }
 
   // pede a produção dos vídeos (ela começa depois que esta leitura salvar tudo no repositório).
   // Rede de segurança: se há pauta esperando vídeo e nenhuma produção rodando (o GitHub cancelou), pede de novo.
@@ -660,4 +738,4 @@ if (require.main === module) {
     .catch(async e => { await c.avisarErro('cliques', e); process.exit(1); });
 }
 module.exports = { lerCallback, lerComando, aplicarAcao, trocarImagem, registroFato, resumoFila, pautaDaMensagem, lerHorarioEscrito,
-  motivoNaoPublica, textoBuffer, principal, confirmar, BOTOES, SUBMENU, PRONTA, AGENDA, BUFFER };
+  motivoNaoPublica, textoBuffer, principal, confirmar, completarAgenda, decisoesDoRevisor, BOTOES, SUBMENU, PRONTA, AGENDA, BUFFER };
