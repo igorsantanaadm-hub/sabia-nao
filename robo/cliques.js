@@ -478,8 +478,8 @@ async function completarAgenda(cfg) {
       salvarPauta(p);
       nomes.push(p.id + ' (' + Number(p.video.duracao).toFixed(0) + ' s)');
     }
-    await c.telegram('ℹ️ Fora da agenda automática, por serem mais curtos que ' + ag.minimoAgenda(cfg) + ' s: ' + nomes.join(', ') +
-      '. Para publicar algum, use os botões de horário do vídeo (ou baixe agenda_min_seg no config.yml).');
+    // 08/12/2026: sem mensagem no Telegram (o dono não quer avisos da agenda automática); fica no log e no /fila
+    c.log('fora da agenda automática, mais curtos que ' + ag.minimoAgenda(cfg) + ' s: ' + nomes.join(', '));
   }
   const feitos = [];
   for (const { id, iso } of plano.agendar) {
@@ -493,8 +493,8 @@ async function completarAgenda(cfg) {
       feitos.push('• ' + ag.diaHoraBR(iso) + ' — ' + p.id + ' · ' + p.roteiro.titulo);
     } catch (e) { await c.avisarErro('agenda automática — ' + id, e); process.exitCode = 1; }
   }
-  if (feitos.length) await c.telegram('🗓️ Agenda automática:\n' + feitos.join('\n') + '\n📦 No estoque: ' + plano.estoque + ' vídeo(s).');
-  c.log('agenda automática: ' + feitos.length + ' agendado(s), ' + plano.estoque + ' no estoque');
+  // 08/12/2026: agendar deu certo → só log (o dono vê a agenda no /fila); falha continua avisando
+  c.log('agenda automática: ' + feitos.length + ' agendado(s), ' + plano.estoque + ' no estoque' + (feitos.length ? '\n' + feitos.join('\n') : ''));
 }
 
 // Decisões do editor anotadas pela pauta sob encomenda (revisor_decidir): aplica aqui, no grupo "sabia-dados".
