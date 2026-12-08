@@ -153,6 +153,10 @@
     {
       "ts": "2026-12-07T13:59:51.825Z",
       "acao": "(aprovação em lote pedida pelo dono em 07/12)"
+    },
+    {
+      "ts": "2026-12-08T19:42:44.646Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: presença de letras e palavras visíveis, bichos estranhos que não constam na descrição · imagem com d)"
     }
   ],
   "telegram_msg": 86,
@@ -160,5 +164,22 @@
     86
   ],
   "aprovada_em": "2026-12-07T13:59:51.825Z",
-  "producao_pedida": "2026-12-07T13:59:51.825Z"
+  "producao_pedida": "2026-12-08T19:42:44.646Z",
+  "serie_numero": null,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: cena 1: presença de letras e palavras visíveis, bichos estranhos que não constam na descrição",
+      "imagem com defeito depois da conferência: cena 3: relogios com numeros e ponteiros visiveis",
+      "imagem com defeito depois da conferência: cena 4: aparecem animais estranhos nao citados na descricao, falta a outra ilha rochosa",
+      "no vídeo: A cena 0 mostra texto na tela diferente do roteiro inicial.",
+      "no vídeo: A cena 1 apresenta animais deformados e palavras sem sentido no mapa.",
+      "no vídeo: A cena 3 mostra texto na tela com número diferente da narração."
+    ],
+    "trocas": [
+      "gancho: Two rocky islands separated by a narrow ocean channel in the Bering Strait",
+      "cena 1: A map showing the Bering Strait between Alaska and Siberia with the Diomede Islands highlighted",
+      "cena 3: Two island landmasses with different clock symbols floating above them"
+    ]
+  }
 }
