@@ -126,6 +126,10 @@
     {
       "ts": "2026-12-07T13:59:51.819Z",
       "acao": "(aprovação em lote pedida pelo dono em 07/12)"
+    },
+    {
+      "ts": "2026-12-08T19:28:59.024Z",
+      "acao": "revisor: refazer vídeo (curto demais: 15.9 s · imagem com defeito depois da conferência: gancho: aparecem diversos animais que a descrição não cita · imagem com defeito depoi)"
     }
   ],
   "telegram_msg": 85,
@@ -133,5 +137,19 @@
     85
   ],
   "aprovada_em": "2026-12-07T13:59:51.819Z",
-  "producao_pedida": "2026-12-07T13:59:51.819Z"
+  "producao_pedida": "2026-12-08T19:28:59.024Z",
+  "serie_numero": null,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "curto demais: 15.9 s",
+      "imagem com defeito depois da conferência: gancho: aparecem diversos animais que a descrição não cita",
+      "imagem com defeito depois da conferência: cena 1: presenca de varios animais nao citados na descricao",
+      "no vídeo: No gancho e na cena 1, a imagem de fundo exibe animais aleatórios incorretos nas bordas da Terra."
+    ],
+    "trocas": [
+      "gancho: A glowing sphere representing the inner core of the Earth with intense orange and yellow light",
+      "cena 1: A cross section of the Earth showing the glowing inner core at the center"
+    ]
+  }
 }
