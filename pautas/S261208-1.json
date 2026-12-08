@@ -1,0 +1,192 @@
+{
+  "id": "S261208-1",
+  "criada_em": "2026-12-08T21:17:42.564Z",
+  "status": "aprovada",
+  "tema": "A lua que parece uma esponja de banho",
+  "categoria": "espaço",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "A lua que parece uma esponja de banho",
+    "categoria": "espaço",
+    "fato": "Hiperion, uma das luas do planeta Saturno, tem uma superfície extremamente porosa e caótica, fazendo com que sua densidade seja tão baixa que ela flutuaria na água se houvesse uma banheira grande o suficiente.",
+    "por_que_surpreende": "A imagem mental de uma lua inteira flutuando na água é altamente contraintuitiva e fascinante.",
+    "busca": "Saturn moon Hyperion density sponge water",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Hiperion, uma das luas de Saturno, possui uma superfície extremamente porosa com uma densidade baixa de cerca de 0,54 g/cm3, o que equivale a pouco mais da metade da densidade da água.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "independentes": 5,
+        "primaria": true
+      },
+      {
+        "texto": "A baixa densidade e a alta porosidade (com vazios internos que compõem de 40 a mais de 40 por cento de seu volume) explicam sua aparência esponjosa e o fato de seu interior ser um amontoado frouxo de blocos de gelo e rocha.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          5,
+          6
+        ],
+        "independentes": 4,
+        "primaria": true
+      },
+      {
+        "texto": "A lua apresenta uma rotação caótica devido a uma ressonância orbital com Titã e ao seu formato irregular.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Hiperion, uma das luas do planeta Saturno, tem uma superfície extremamente porosa e uma densidade de cerca de 0,54 g/cm3, o que é pouco mais da metade da densidade da água.",
+    "ressalvas": "As fontes não mencionam explicitamente o cenário hipotético de 'flutuar em uma banheira', embora confirmem que sua densidade é menor que a da água.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a porosidade e a densidade menor que a da água está amplamente confirmado pelas fontes científicas fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Hyperion -- The Spongy Tumbling Moon of Saturn",
+      "url": "https://www.globalsecurity.org/space/intro/sol/hyperion.htm",
+      "dominio": "globalsecurity.org",
+      "trecho": "Tracking of Cassini's trajectory during the flyby yielded a mass of 5.62 x 1018 kg and a bulk density of just 0.54 g/cm3—little more than half the density of water. This confirms that Hyperion is not a solid chunk of ice, but an extremely porous 'rubble pile', with internal voids and empty space accounting for 40 to 45 percent of its total volume. [...] Parameter Metric US / Notes --- --- --- Mass 5.62 x 1018 kg 1.239 x 1019 lb Mean density 0.544 g/cm3 (porous rubble pile, 42% void) 34.0 lb/cu ft Surface gravity 0.020 m/s2 (0.002 g) 0.065 ft/s^2 Rotation Chaotic rotation (tumbling, no fixed period) Chaotic Albedo (geometric) 0.30 0.30",
+      "completo": "Home &gt; Space &gt; The Solar System &gt; Saturn &gt; Hyperion Natural satellite of Saturn Dedicated Cartography: Hyperion Maps Page Solar System Maps Directory Hyperion is the largest highly irregular, non-spherical natural satellite in the Solar System, discovered by William and George Bond and independently by William Lassell in September 1848. Measuring 360 by 266 by 205 kilometers (224 by 165 by 127 miles), Hyperion orbits Saturn at a mean distance of 1.48 million kilometers (920,000 miles) in 21.3 days. Unlike virtually all other large moons, which are tidally locked with one hemisphere permanently facing their primary planet, Hyperion rotates chaotically: its spin axis wobbles unpredictably, its rotation period changes continuously, and it tumbles freely through space. Its visual appearance is equally extraordinary: high-resolution images from the Cassini spacecraft revealed a deeply pitted, cellular, sponge-like surface texture with crater floors lined with dark organic deposits. Hyperion's chaotic rotation is the consequence of a gravitational tug-of-war. Hyperion is locked in a 4:3 mean-motion orbital resonance with Titan, the massive king of the Saturnian moons. Because Hyperion's orbit is moderately eccentric (0.123) and its physical shape is highly non-spherical (asymmetric triaxial ellipsoid), the gravitational torques exerted on it by Saturn and Titan vary wildly along its orbit. This drives the moon into a state of chaotic rotation: its orientation in space and the length of its day cannot be predicted more than a few weeks in advance. Cassini flew within 500 kilometers of Hyperion in September 2005, obtaining breathtaking images of its surface. Rather than the broad, bowl-shaped craters typical of rocky worlds, Hyperion is covered by sharp-edged, honeycomb-like crater pits. The crater floors are filled with a dark, reddish hydrocarbon material, contrasting with bright water-ice crater rims. Tracking of Cassini's trajectory during the flyby yielded a mass of 5.62 x 1018 kg and a bulk density of just 0.54 g/cm3—little more than half the density of water. This confirms that Hyperion is not a solid chunk of ice, but an extremely porous 'rubble pile', with internal voids and empty space accounting for 40 to 45 percent of its total volume. When meteoroids strike Hyperion, they do not excavate material laterally; instead, they compress the porous icy matrix downward like a bullet striking foam rubber, creating deep, un-collapsed pits with minimal ejecta blankets. During its close flyby, Cassini detected a beam of energetic electrons emanating from Hyperion, demonstrating that the moon carries a strong electrostatic surface charge—up to -200 volts—generated as it interacts with Saturn's magnetosphere. Planetary dynamicists believe Hyperion is the remnant fragment of a larger proto-satellite that was catastrophically shattered by a comet collision billions of years ago. Official crater names are drawn from solar and mythological deities, including Helios, Selene, and Meri. Cartographic Maps and Global Mosaics: High-resolution controlled photomosaics, digital elevation models (DEMs), and polar projections for this world are cataloged on our dedicated Hyperion Maps Page , featuring 250px browse thumbnails and direct links to full-resolution NASA/USGS master files in /images/ . Parameter Metric US / Notes --- --- --- Dimensions 360.2 x 266.0 x 205.4 km 223.8 x 165.3 x 127.6 mi Mean diameter 270.0 km 167.8 mi Orbital semi-major axis 1,481,100 km 920,310 mi Orbital period 21.277 days 21.277 days Orbital eccentricity 0.123 0.123 Orbital inclination 0.568° to Saturn equator 0.568° Mass 5.62 x 1018 kg 1.239 x 1019 lb Mean density 0.544 g/cm3 (porous rubble pile, 42% void) 34.0 lb/cu ft Surface gravity 0.020 m/s2 (0.002 g) 0.065 ft/s^2 Rotation Chaotic rotation (tumbling, no fixed period) Chaotic Albedo (geometric) 0.30 0.30"
+    },
+    {
+      "n": 2,
+      "titulo": "Hyperion Moon Of Saturn: Size, Surface, Rotation And Other Facts",
+      "url": "https://www.scienceabc.com/nature/universe/hyperion-moon-of-saturn-size-surface-rotation-nasa-facts.html",
+      "dominio": "scienceabc.com",
+      "trecho": "Hyperion (Saturn VII) is one of Saturn’s moons and the largest known irregular (non-spherical) moon in the Solar System, measuring roughly 360 × 266 × 205 km. It tumbles in chaotic rotation rather than the steady spin most moons have, has a famously spongy, deeply pitted surface, and a density of only ~0.54 g/cm³, just over half that of water. Astronomers think it’s a leftover fragment of a larger moon shattered in an ancient collision. [...] Can Chunks Of Hyperion Be Used As A Bath Sponge? Although it appears to have the exact same consistency as your favourite loofah, Hyperion is far from a sponge. It’s slightly more than half as dense as water. Frozen methane or carbon dioxide are rumoured to be the reason for its porous appearance. It is primarily composed of high amounts of water ice and small quantities of solid rock, though the precise composition remains a mystery. [...] Hyperion",
+      "completo": "Hyperion (Saturn VII) is one of Saturn’s moons and the largest known irregular (non-spherical) moon in the Solar System , measuring roughly 360 × 266 × 205 km. It tumbles in chaotic rotation rather than the steady spin most moons have, has a famously spongy, deeply pitted surface, and a density of only ~0.54 g/cm³, just over half that of water. Astronomers think it’s a leftover fragment of a larger moon shattered in an ancient collision. The intricate choreography of Saturn’s numerous moons perfectly portrays the beauty of the physical laws governing our universe. The elaborate system of Saturn’s 274 confirmed moons (as of March 2025, after astronomers using the Canada-France-Hawaii Telescope added 128 new ones to the count) forms a complex interconnection of gravitational resonances that perturbs each other’s orbit and constantly sculpts Saturn’s rings. The massive amount of gravity imparted by this colossal planet disrupts the moons, heating some of them to the point of possibly supporting life if there’s a chance for existence beneath their surface. Among them, is the star of the show, or better, “moon of the show”- Hyperion, also known as Saturn VII. moons-of-saturn Hyperion – The Potato-shaped Satellite Of Saturn Hyperion, unlike the other spherical satellites, is a potato-shaped satellite. Astronomers speculate that Hyperion is, in fact, a leftover part of a larger moon that was hit by something enormous. As the dust from the collision settled, nearby fragments of rocks and debris coalesced under gravity to form Hyperion. But why does it look like a potato and not a sphere? This is probably because the fragments of rocks that combined didn’t have enough mass to exert a considerable amount of gravitational pull (which is why other massive bodies to be spherical), which led to the formation of an irregular shape, basically a culmination of separate rocks, rather than a single structure. Hyperion is the largest known non-spherical moon in the solar system. Owing to its highly irregular shape and resonance with Titan, Hyperion does not spin around a single fixed axis. It tumbles end-over-end in what astronomers call chaotic rotation , meaning its orientation in space is genuinely unpredictable from one orbit to the next. Hyperion is, in fact, the largest body in the Solar System known to be in chaotic rotation. Animation of Hyperion orbit around Saturn This moon follows an eccentric (non-circular) orbit around Saturn. Being in close proximity to Titan, Saturn’s largest moon, the two speed up and slow down as the distance between them shifts, as a result of gravity. The vast distance from Saturn and close 4:3 orbital resonance with Titan has kept Hyperion from becoming tidally locked. Its orbit around Saturn takes about 21.3 days ; its spin period is variable, but on average works out to roughly 13 days. Discovery Of Hyperion This rather peculiar moon was first discovered in 1848 by two independent groups of astronomers, beginning with William and George Bond. English astronomer William Lassell spotted the moon two days after his fellow American father-and-son duo did. All three men were credited with the discovery. John Herschel, an English polymath and astronomer, displaying a modicum of creativity, suggested that the moons of Saturn be named in accordance with the mythical brothers and sisters of Kronus—the equivalent of the Roman god Saturn in Greek mythology. Greek god The name “Hyperion” is derived from the Greek god Hyperion (the God who watches over all). Hyperion was the son of Uranus and Gaia, a brother of Kronus and the husband of Thea. The children of Hyperion and Thea include Helios (Sun), Eos (Dawn) and Selene (Moon). Can Chunks Of Hyperion Be Used As A Bath Sponge? Although it appears to have the exact same consistency as your favourite loofah, Hyperion is far from a sponge. It’s slightly more than half as dense as water. Frozen methane or carbon dioxide are rumoured to be the reason for its porous appearance. "
+    },
+    {
+      "n": 3,
+      "titulo": "Saturn's Sponge-Like, Non-Spherical Moon, Hyperion | Solar System Moons | Space",
+      "url": "https://www.labroots.com/trending/space/24542/saturn-s-sponge-like-non-spherical-moon-hyperion-solar-system-moons-2",
+      "dominio": "labroots.com",
+      "trecho": "As stated, Hyperion might be mistaken for not being a moon since it’s shaped like a potato measuring 255 x 163 x 137 miles (410 x 260 x 220 kilometers) on three axes. It is currently hypothesized that Hyperion was formed from a number of small ice and rock objects, but lacked the gravity to form a sphere. The density of Hyperion is just over half the density of water, which is hypothesized to be due to gaps, also known as porosity, within its ice-rock composition of greater than 40 percent.",
+      "completo": "Saturn's moon, Hyperion (Credit: NASA/JPL-Caltech/Space Science Institute) Labroots recently explored one of Jupiter’s Galilean Moons, Ganymede, to include its unique surface features and possible interior ocean. Here we will venture back out to Saturn and examine an even more unique world. A world that doesn’t even look like a world at all, because it’s not even shaped like one. This is Saturn’s moon, Hyperion, and if one were to look at it, they might not even believe it’s a moon at all. Hyperion was discovered by William Lassell in 1848, with William Cranch Bond and George Phillips Bond also discovering it in 1848, and all three men share credit for the moon’s discovery. Hyperion didn’t get its time in the spotlight until it was visited up-close by NASA’s Cassini spacecraft a handful of times between 2005 and 2015. As stated, Hyperion might be mistaken for not being a moon since it’s shaped like a potato measuring 255 x 163 x 137 miles (410 x 260 x 220 kilometers) on three axes. It is currently hypothesized that Hyperion was formed from a number of small ice and rock objects, but lacked the gravity to form a sphere. The density of Hyperion is just over half the density of water, which is hypothesized to be due to gaps, also known as porosity, within its ice-rock composition of greater than 40 percent. Aside from its potato shape, Hyperion also exhibits many very bright and very deep craters with their brightness possibly being attributed to their water ice composition. The extreme depth of the craters could also be attributed to the aforementioned lack of gravity. This means when an object strikes Hyperion, none of the material falls back to the surface and almost entirely escapes back out into space. As there are currently no missions scheduled to re-visit this unique world, scientists will continue to ask questions about this unique world, with hopes we might visit it again, someday. As always, keep doing science & keep looking up!"
+    },
+    {
+      "n": 4,
+      "titulo": "Saturn's moon: a dirty sponge : Nature News",
+      "url": "https://www.nature.com/news/2007/070702/full/news070702-11.html",
+      "dominio": "nature.com",
+      "trecho": "Saturn's moon: a dirty sponge Advertisement Hyperion's density — worked out by Thomas to be 544 kilograms per cubic metre, which is low for a moon — indicates that the object is spongy all the way through. \"The low density of Hyperion ensures that much of its interior is porous,\" says Dale Cruikshank, from the NASA Ames Research Center in Moffett Field, California.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Hyperion | Saturn’s Moon, Irregular Shape & Orbit | Britannica",
+      "url": "https://www.britannica.com/EBchecked/topic/279603/Hyperion",
+      "dominio": "britannica.com",
+      "trecho": "Hyperion HyperionSaturn's impact-scarred moon Hyperion, in a photograph taken by the Cassini spacecraft during a close approach on September 26, 2005. Hyperion's interior may be a loose agglomeration of ice blocks interspersed with voids, which would account for its low mean density (half that of water ice) and would explain its unusual “spongy” appearance in Cassini images. [...] Hyperion Hyperion has a reddish hue that resembles the colour of the enigmatic dark areas on the more distant moon Iapetus; the two moons could thus harbour similar organic and carbon-rich material. Hyperion’s mean density is only about half that of water ice, suggesting that the moon’s interior may be a loose agglomeration of ice blocks interspersed with voids.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Detection of a strongly negative surface potential at Saturn's moon Hyperion",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4459206",
+      "dominio": "pmc.ncbi.nlm.nih.gov",
+      "trecho": "Detection of a strongly negative surface potential at Saturn's moon Hyperion 1 Introduction Hyperion is a highly irregular outer moon of Saturn, with dimensions of 180 × 133 × 103 km and a mean radius of 133 ± 8 km. It has a low mean density, indicating that it may consist primarily of water ice with an unusually high degree of porosity ( 40%), resulting in its characteristic “sponge-like” appearance [Thomas et al., 2007].",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "escala",
+    "gancho_fala": "Uma lua inteira que boiaria na água.",
+    "gancho_tela": "Lua boiando na água",
+    "assunto_visual": "the moon Hyperion",
+    "gancho_imagem_prompt": "the moon Hyperion floating on the surface of a giant water bath",
+    "cenas": [
+      {
+        "fala": "Hiperion é uma das luas de Saturno e tem uma superfície muito porosa.",
+        "tela": "Lua de Saturno porosa",
+        "imagem_prompt": "the moon Hyperion showing a very porous and cratered surface in space"
+      },
+      {
+        "fala": "A densidade é de cerca de zero ponto cinquenta e quatro gramas por centímetro cúbico.",
+        "tela": "Densidade de 0,54 g por cm3",
+        "imagem_prompt": "scientific measurements floating next to the moon Hyperion in space"
+      },
+      {
+        "fala": "Isso é pouco mais da metade da densidade da água.",
+        "tela": "Metade da densidade da água",
+        "imagem_prompt": "the moon Hyperion placed side by side with a body of water showing scale"
+      },
+      {
+        "fala": "Os vazios internos compõem de quarenta a mais de quarenta por cento do volume.",
+        "tela": "Mais de 40% de vazios",
+        "imagem_prompt": "a cutaway diagram of the moon Hyperion revealing internal empty spaces and sponge-like structure"
+      }
+    ],
+    "fechamento_fala": "Por isso ela é um amontoado frouxo de blocos de gelo e rocha.",
+    "fechamento_tela": "Blocos de gelo e rocha",
+    "titulo": "A lua que tem a metade da densidade da água",
+    "descricao": "Hiperion, lua de Saturno, tem densidade de cerca de 0,54 g/cm3 e porosidade de mais de quarenta por cento.",
+    "pergunta": "Você imaginava uma lua assim? 👇",
+    "hashtags": [
+      "saturno",
+      "lua",
+      "espaco",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "Hiperion, lua de Saturno, tem densidade de cerca de 0,54 g/cm3 e porosidade de mais de quarenta por cento.\n\nFontes:\n• globalsecurity.org — https://www.globalsecurity.org/space/intro/sol/hyperion.htm\n• scienceabc.com — https://www.scienceabc.com/nature/universe/hyperion-moon-of-saturn-size-surface-rotation-nasa-facts.html\n• labroots.com — https://www.labroots.com/trending/space/24542/saturn-s-sponge-like-non-spherical-moon-hyperion-solar-system-moons-2\n• nature.com — https://www.nature.com/news/2007/070702/full/news070702-11.html\n• britannica.com — https://www.britannica.com/EBchecked/topic/279603/Hyperion\n• pmc.ncbi.nlm.nih.gov — https://pmc.ncbi.nlm.nih.gov/articles/PMC4459206\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#saturno #lua #espaco #curiosidades",
+    "serie": "Arquivo Cósmico"
+  },
+  "duracao_estimada": 30,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-08T21:17:42.564Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-08T21:20:04.895Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- revisor: c"
+    },
+    {
+      "ts": "2026-12-08T21:20:23.448Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-08T21:21:27.847Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-08T21:21:27.848Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 1,
+    "em": "2026-12-08T21:20:23.448Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-08T21:21:27.847Z",
+  "producao_pedida": "2026-12-08T21:21:27.847Z"
+}

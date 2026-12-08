@@ -1,0 +1,201 @@
+{
+  "id": "S261208-2",
+  "criada_em": "2026-12-08T21:17:42.564Z",
+  "status": "aprovada",
+  "tema": "O congelamento das Cataratas do Niágara",
+  "categoria": "ciência do cotidiano",
+  "nota": 9,
+  "ideia": {
+    "tema": "O congelamento das Cataratas do Niágara",
+    "categoria": "ciência do cotidiano",
+    "fato": "As Cataratas do Niágara já congelaram parcialmente em invernos rigorosos, como em 1911 e 2014, formando impressionantes esculturas de gelo natural.",
+    "por_que_surpreende": "A ideia de uma cachoeira monumental de água corrente parar e virar gelo sólido desafia a imaginação da maioria das pessoas.",
+    "busca": "Niagara Falls frozen history facts",
+    "nota_surpresa": 8,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "As Cataratas do Niágara já congelaram parcialmente em invernos rigorosos, como em 1911 e 2014.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          4,
+          6
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "O congelamento parcial forma esculturas de gelo espetaculares na região.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          3
+        ],
+        "independentes": 1,
+        "primaria": false
+      },
+      {
+        "texto": "Em 2014, as formações de gelo incomuns foram registradas devido a temperaturas extremamente baixas em torno de -30 °C decorrentes de um vórtice polar.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          5
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "As Cataratas do Niágara já congelaram parcialmente em invernos rigorosos, como em 1911 e 2014, formando impressionantes formações de gelo.",
+    "ressalvas": "O termo 'esculturas de gelo natural' é um exagero poético leve, pois as fontes usam 'formaçōes de gelo' e 'imagens espectaculares', mas o sentido central é amplamente respaldado.",
+    "veredito": "PASSA",
+    "motivo": "O fato central é verdadeiro e atestado por múltiplas fontes, que confirmam o congelamento parcial em anos específicos como 1911 e 2014.",
+    "ajustes": [
+      "rebaixei \"O congelamento parcial forma esculturas de gelo es…\" (só 1 site independente, sem fonte primária)",
+      "rebaixei \"Em 2014, as formações de gelo incomuns foram regis…\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Niagara Falls Facts for Kids",
+      "url": "https://kids.kiddle.co/Niagara_Falls",
+      "dominio": "kids.kiddle.co",
+      "trecho": "Niagara Falls facts for kids A Look Back at Niagara's History It's also about controlling development to protect its natural beauty. Before the late 1900s, part of Horseshoe Falls was in the United States. In 1955, land was filled in to create Terrapin Point. In the early 1980s, more land was filled, and dams were built. This pushed water away from Terrapin Point. About 120 m (400 ft) of Horseshoe Falls was removed. Today, most sources say Horseshoe Falls is almost entirely in Canada. The river and falls completely froze only once, on March 29, 1848. [...] No water flowed for almost 40 hours. Power plants stopped working. In 1912, American Falls froze completely, but the other two kept flowing. The falls often get icy in winter, but they don't usually freeze solid. In some years, a thick \"ice bridge\" formed at the base of the falls. People used to cross the river on it before bridges wer",
+      "completo": "Niagara Falls facts for kids Quick facts for kids Niagara Falls High view of Niagara Falls as viewed from the Canadian side of the river. The image includes American Falls, Bridal Veil Falls, Bridal Veil Falls, and Horseshoe Falls. Niagara Falls seen from the Canadian side of the river, including three individual falls (from left to right): American Falls, Bridal Veil Falls, and Horseshoe Falls. Lua error in Module:Location\\ map at line 420: attempt to index field 'wikibase' (a nil value). LocationNiagara River into the Niagara Gorge on the border of New York in the United States and Ontario in Canada Coordinates 43°04′48″N 79°04′29″W / 43.0799°N 79.0747°W Type Cataract Total height167 ft (51 m) Number of drops3 WatercourseNiagara River Average flow rate 85,000 cu ft/s (2,400 m3/s) Niagara Falls is a group of three amazing waterfalls. They are located at the southern end of the Niagara Gorge. These falls sit right on the border between Ontario, Canada, and New York, United States. The biggest of the three falls is called Horseshoe Falls. It's also known as the Canadian Falls because it stretches across the border. The two smaller falls, American Falls and Bridal Veil Falls, are entirely within the United States. Bridal Veil Falls is separated from Horseshoe Falls by Goat Island. It's also separated from American Falls by Luna Island. Both of these islands are in New York. The Niagara River creates these falls. This river flows from Lake Erie into Lake Ontario. Together, the Niagara Falls have the highest water flow of any waterfall in North America. This is true for falls that drop more than 50 m (164 ft). During busy daytime hours, over 168,000 m3 (5.9 million cu ft) of water rushes over the falls every minute! Horseshoe Falls is the most powerful waterfall in North America because of its huge water flow. Niagara Falls is famous for its incredible beauty. It's also a very important source of hydroelectric power. People have worked hard since the 1800s to balance tourism, business, and power generation. The falls are about 27 km (17 mi) northwest of Buffalo, New York. They are also 69 km (43 mi) southeast of Toronto. They sit between the cities of Niagara Falls, Ontario, and Niagara Falls, New York. Niagara Falls formed when huge glaciers melted about 10,000 years ago. Water from the newly formed Great Lakes then carved a path through the Niagara Escarpment on its way to the Atlantic Ocean. What Makes the Falls Special? Canadian Horseshoe Falls with city of Niagara Falls, Ontario in background Horseshoe Fallswith the city of Niagara Falls, Ontario, in the background. The Horseshoe Falls is taller and wider than the others. It is about 57 m (187 ft) high. The American Falls is between 21 and 30 m (69 and 98 ft) high. This height difference is because of large rocks at its base. Horseshoe Falls is about 790 m (2,592 ft) wide. The American Falls is 320 m (1,050 ft) wide. The total distance across all the falls is 1,039 m (3,409 ft). The most water ever recorded flowing over Horseshoe Falls was 6,370 m3/s (225,000 cu ft/s). On average, about 2,400 m3/s (85,000 cu ft/s) flows each year. The amount of water changes with the level of Lake Erie. It usually flows fastest in late spring or early summer. During summer days, at least 2,800 m3/s (99,000 cu ft/s) of water goes over the falls. About 90% of this water flows over Horseshoe Falls. The rest is sent to power plants and then over American Falls and Bridal Veil Falls. This is done using a special dam called the International Control Dam. It has gates that can be moved upstream from Horseshoe Falls. American Falls Niagara Falls USA from Skylon Tower on 2002-05-28 At night and during winter, when fewer tourists visit, the water flow is cut in half. It drops to a minimum of 1,400 cubic metres per second (49,000 cu ft/s). The amount of water diverted is controlled by a treaty from 1950. The International Niagara Board of Control manages this. The water in Niagara Falls looks green. Thi"
+    },
+    {
+      "n": 2,
+      "titulo": "Do the falls freeze? Niagara Falls winter facts",
+      "url": "https://www.niagarafalls-trip.com/guides/do-the-falls-freeze",
+      "dominio": "niagarafalls-trip.com",
+      "trecho": "Do the falls freeze? The truth about Niagara winters The short answer: never, except for 30 hours in 1848 The Niagara River — and with it the Horseshoe Falls, the American Falls, and the Bridal Veil Falls — has never frozen completely in recorded history. There is exactly one documented case of the flow stopping, and it happened in March 1848, for about 30 hours, for a reason that had almost nothing to do with cold weather at the falls themselves. [...] The ice bridge is not the falls freezing Phenomenon What it is Does the flow stop? Where it happens --- --- --- --- March 1848 ice jam Wind-driven lake ice blocked the river’s source at Buffalo Yes, for about 30 hours Upstream, at the outlet of Lake Erie Ice bridge Broken ice and frozen mist piling up in the gorge No, flow continues underneath Downstream, in the gorge below the falls ”Frozen falls” (the myth) Not a documented event N/A Do",
+      "completo": "Skip to content NiagaraFalls Trip 🇬🇧 EN 🇫🇷 FR 🇩🇪 DE 🇪🇸 ES 🇵🇹 PT 🇮🇹 IT 🇳🇱 NL 🇵🇱 PL Plan your trip Do the falls freeze? The truth about Niagara winters Season by season Do the falls freeze? The truth about Niagara winters Quick Answer Do the Niagara Falls ever freeze completely? No. The only recorded stoppage was in March 1848, when an ice jam far upstream blocked the Niagara River's flow for roughly 30 hours — not a freeze of the falls themselves. In an ordinary cold winter, ice builds up around the edges and base while treaty-regulated water keeps moving over the crest, day and night, all season. The short answer: never, except for 30 hours in 1848 Search “do the falls freeze” and you’ll find both extremes: confident claims that Niagara Falls freezes solid every winter, and equally confident claims that it never has and never could. The honest answer sits in between, and it’s more interesting than either version. The Niagara River — and with it the Horseshoe Falls, the American Falls, and the Bridal Veil Falls — has never frozen completely in recorded history. There is exactly one documented case of the flow stopping, and it happened in March 1848, for about 30 hours, for a reason that had almost nothing to do with cold weather at the falls themselves. Everything else you’ve seen — the photos of thick ice along the shoreline, the phrase “ice bridge,” the stories of people walking across the river below the falls a century ago — describes something real, but it is not the falls freezing. It’s ice forming on the surface of the water downstream, while the falls keep moving underneath and around it. This page draws that line clearly, because it’s the single most common misunderstanding about Niagara in winter. If you want to see what winter ice at the falls actually looks like today, or plan a visit around what’s open in the cold months, those are separate, more detailed guides: Niagara Falls ice formations and what’s open and closed by season. This page is narrower on purpose — it’s here to answer one question and correct one persistent myth. What happened in March 1848 In mid-March 1848, a strong wind shifted the ice covering Lake Erie and pushed it toward the mouth of the Niagara River, near present-day Buffalo and Fort Erie. The wind-driven ice jammed at the head of the river, effectively acting as a temporary dam across the outlet of the lake. With the source blocked, the flow reaching the falls dropped to a trickle and, in places, essentially stopped for roughly 30 hours. Accounts from the time describe an eerie scene: exposed riverbed, silence where the roar of the falls should have been, and people walking out onto ground that is normally under fast-moving water. Mills and factories that depended on the river for power shut down. It was, by every account, a genuinely strange event — and it remains the only time in the historical record that the flow over the falls has stopped. It’s worth being precise about the mechanism, because it explains why this hasn’t happened again. The 1848 stoppage wasn’t caused by the falls freezing, or by cold air, or by ice forming at the crest. It was caused by wind pushing lake ice into a jam far upstream, blocking the source before the water ever reached the falls. That is a matter of wind direction and ice conditions on Lake Erie on a particular day — not a predictable seasonal event, and not something that scales up with an especially cold winter. Cold winters happen every year; an 1848-style ice jam has happened once. The ice bridge is not the falls freezing The phenomenon most people are actually picturing when they ask “do the falls freeze” is the ice bridge — and it’s worth explaining clearly, because it’s real, it’s dramatic, and it’s completely different from the flow stopping. In a cold winter, broken ice from upstream, along with frozen spray and mist thrown up by the falls themselves, accumulates in the gorge below the Horseshoe Falls and the American side. Over we"
+    },
+    {
+      "n": 3,
+      "titulo": "Frozen Niagara Falls Attracted Victorian Crowds - Racing Nellie Bly",
+      "url": "https://racingnelliebly.com/natural-wonders/frozen-niagara-falls-attracted-victorian-crowds",
+      "dominio": "racingnelliebly.com",
+      "trecho": "Frozen Niagara Falls attracted adventurous crowds through the 19th and early 20th century. To be precise, the Falls and river froze enough to completely stop the outpour of water only once, on March 29, 1848. Another near-freeze occurred in 1912 when the American Falls Froze. On years when the temperature reaches below zero for many days, the falls freeze partially. This occurred in 1906 and 1912. Whether fully or partially frozen Niagara Falls yields spectacular images. [...] Frozen Niagara Falls, 1911. Image: Rare Historical Photos.com. Frozen Niagara Falls, 1902. Image: Rare Historical Photos.com. Frozen Niagara Falls, 1911. Image: Rare Historical Photos.com. Frozen Niagara Falls, 1883. Image: Rare Historical Photos.com. The Freeze of March 29, 1848 On March 29, 1848, millions of tons of ice became lodged, forming an enormous ice dam at the source of the Niagara River on the eastern s",
+      "completo": "Frozen Niagara Falls attracted adventurous crowds through the 19th and early 20th century. To be precise, the Falls and river froze enough to completely stop the outpour of water only once, on March 29, 1848. Another near-freeze occurred in 1912 when the American Falls Froze. On years when the temperature reaches below zero for many days, the falls freeze partially. This occurred in 1906 and 1912. Whether fully or partially frozen Niagara Falls yields spectacular images. Frozen Niagara Falls, 1911. Image: Rare Historical Photos.com. Frozen Niagara Falls, 1902. Image: Rare Historical Photos.com. Frozen Niagara Falls, 1911. Image: Rare Historical Photos.com. Frozen Niagara Falls, 1883. Image: Rare Historical Photos.com. The Freeze of March 29, 1848 On March 29, 1848, millions of tons of ice became lodged, forming an enormous ice dam at the source of the Niagara River on the eastern shore of Lake Erie. According to the Library of Congress: “Just after midnight, the thunderous sound of water surging over the great falls at Niagara came to a halt as the flow of water became severely restricted due to the ice jam. The eerie silence persisted throughout the day and into the next evening…” A bridge of ice formed and a few brave souls walked or rode horses across the river. Thirty long silent hours later the waters of Lake Erie broke through the blockage and the frozen Niagara Falls resumed business as usual. Frozen Niagara Falls, 1917. Image: Library of Congress. Frozen Niagara Falls. Image: Rare Historical Photos.com. Frozen Niagara Falls, 1860. Image:Baldwin Collection of Canadiana. Frozen Niagara Falls, 1916. Image: Rare Historical Photos.com. Frozen Niagara Falls, 1850. Image: Rare Historical Photos.com. Frozen Niagara Falls, 1903. Image: Rare Historical Photos.com. The Ice Bridge Beckons Brave Adventurers The ice bridge often forms when the area has several days of sub-zero temperatures. According to Niagara Parks this happens during a mild spell followed by a strong southeast wind. Ice breaks up and travels down the Niagara River to the falls. “This wet ice is then forced up out of the water below the Falls where it freezes into a huge mass, taking the appearance of a glacier; with the potential of building up to an incredible height of ten stories!” By the 1880s, improvements in transportation allowed people to explore the natural wonders of America. Yellowstone became the first national park in 1871. Spectacles including Glacier Point and Yosemite’s Firefall became favorite destinations. Preservationists’ efforts were rewarded on April 30, 1885, when Governor David B. Hill signed legislation creating the Niagara Reservation, New York’s first state park. Also in the 1880s people flocked to the frozen Niagara ice bridge. “…it became a popular pastime to gather on the ice for entertainment and to enjoy refreshments served out of outdoor huts set up on the frozen surface. This continued until 1912, when an unfortunate mishap during a particularly mild spell led three people to their deaths, ending the era of public access onto the ice bridge.” (Niagara Parks) Frozen Niagara Falls, 1912. Image: Rare Historical Photos.com. Frozen Niagara Falls. Image: Rare Historical Photos.com. Frozen Niagara Falls, 1895. Image: Rare Historical Photos.com. Frozen Niagara Falls. Image: Rare Historical Photos.com. Frozen Niagara Falls. Image: Toronto Star Archive. A Valuable Source Of Hydroelectric Power The first commercial hydroelectric power plant was built at Niagara Fall in 1879. In 1893 Westinghouse Electric designed a large AC system for Niagara Falls. It was activated on August 26, 1895. Niagara Falls was the final victory of Tesla’s Polyphase Alternating Current (AC) Electricity, which is today lighting the entire globe. To ensure there will be no interruptions of power, authorities installed steel ice-cutters to prevent total freezing. Daredevils Attracted Huge Crowds Niagara Falls and its dramatic rapids had been the site of extreme stunts"
+    },
+    {
+      "n": 4,
+      "titulo": "The fascinating history (and science) of the freezing of Niagara Falls",
+      "url": "https://www.zmescience.com/science/physics/frozen-niagara-science-repubz",
+      "dominio": "zmescience.com",
+      "trecho": "Why Niagara sometimes appears to freeze Cold frozen Niagara Falls during winter, showcasing ice formations and icy landscapes. The one time a part of Niagara completely froze The only time the river and falls actually froze was on March 29, 1848. This was still not technically a full freeze — it was an ice jam that blocked the flow of the river for around 40 hours. Waterwheels stopped, and mills and factories shut down for having no power. [...] It’s not uncommon for Niagara to freeze partially. During some winters, the ice sheet got as thick as 40 to 100 feet (12 to 30 m), though that thickness was not reached since 1954. The ice bridge of 1841 was said to be over 100 feet thick, though this was not proven. The years 1885, 1902, 1906, 1911, 1932, 1936, 2014, 2017 and 2019 are noted for partial freezing of the falls. [...] Climate change and the future of a frozen Niagara Historically, N",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Niagara Falls History: From Ice Age to Iconic Landmark",
+      "url": "https://www.superprof.ca/blog/discovering-niagara-falls-history",
+      "dominio": "superprof.ca",
+      "trecho": "Niagara Falls a Wonder of the World: Explore the Top History Facts Niagara Falls Timeline 1950 Canada and the United States signed the Niagara River Treaty to maintain the flow and integrity of the natural phenomenon. 1969 The US Army Corps of Engineers interrupted the water flow at American Falls for several months to study erosion. This allowed scientists to examine the falls' geological structure. 2014 On January 21, 2014, unusual ice formations were recorded at the falls due to extremely low temperatures (around -30 °C). [...] The Frozen Niagara Falls Although the last known freezing of Niagara Falls was in 1848, there are some reports that on January 21, 2014, unusual ice formations were recorded at the falls due to extremely low temperatures (temperatures of -30 °C). The polar vortex had transformed the region into a winter wonderland as the record temperatures had iced over parts ",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Does Niagara Falls Freeze? Has Niagara Falls Frozen?",
+      "url": "https://www.worldatlas.com/articles/does-niagara-falls-freeze-has-niagara-falls-frozen.html",
+      "dominio": "worldatlas.com",
+      "trecho": "Does Niagara Falls Freeze? Has Niagara Falls Frozen? Can Niagara Falls Freeze? The only time that there was total freezing of both the falls and river was back on March 29, 1848. On that day, there was an ice jam on the river that made it possible for complete freezing. Aside from that, the falls have partially frozen a few times in the 1900s (such as 1906 and 1911) as well as the 2000s such as 2014, 2017, and most recently in 2019. Aside from 1848, the only other time it came close to complete freezing was back in 1912 when the American Falls froze. [...] However, some water trickled from the falls while the other two were running normally. 1848 Freeze As stated earlier, the falls have only frozen completely once in the past. The freezing back then was made possible by a special condition, that is, the accumulation of ice on Lake Erie. The resulting ice formed a dam that stopped the flo",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Facts About Niagara Falls",
+      "url": "https://www.niagarafallslive.com/Facts_about_Niagara_Falls.htm",
+      "dominio": "niagarafallslive.com",
+      "trecho": "Facts About Niagara Falls Until 1912 visitors were allowed to walk out on the ice bridge and view the Falls from below! February 24th of 1888 the local newspaper reported that at least 20,000 people watched or tobogganed on the ice. Shanties selling liquor, photographs and curiosities abounded. On February 4th 1912 the ice bridge broke up and three tourists lives were lost. There can also be a great deal of “mini-icebergs” which flow down the Niagara River from frozen Lake Erie. [...] HOWEVER…. The flow of water was stopped completely over both falls on March 29th 1848 due to an ice jam in the upper river for several hours. This is the only known time to have occurred. The Falls did not actually freeze over, but the flow was stopped to the point where people actually walked out and recovered artifacts from the riverbed! Frozen Niagara Falls 1848 Interesting facts about Niagara Falls",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "mito",
+    "gancho_fala": "Acha que a água das quedas nunca para?",
+    "gancho_tela": "Água sempre líquida?",
+    "assunto_visual": "Niagara Falls",
+    "gancho_imagem_prompt": "Niagara Falls flowing normally with water and mist",
+    "cenas": [
+      {
+        "fala": "Errado. As Cataratas do Niágara já congelaram parcialmente.",
+        "tela": "Parcialmente congeladas",
+        "imagem_prompt": "Niagara Falls partially frozen with large chunks of ice and snow"
+      },
+      {
+        "fala": "Isso acontece em invernos rigorosos, quando o frio é muito forte na região.",
+        "tela": "Invernos rigorosos",
+        "imagem_prompt": "Niagara Falls surrounded by heavy snow and frozen mist"
+      },
+      {
+        "fala": "Esse fenômeno impressionante foi registrado em mil novecentos e onze e também em dois mil e quatorze.",
+        "tela": "1911 e 2014",
+        "imagem_prompt": "Niagara Falls with massive ice formations near the water"
+      },
+      {
+        "fala": "O gelo forma estruturas incríveis que mudam totalmente a paisagem das quedas.",
+        "tela": "Formações de gelo",
+        "imagem_prompt": "Niagara Falls showing massive ice walls and frozen structures"
+      }
+    ],
+    "fechamento_fala": "Já imaginou ver essa maravilha de gelo ao vivo?",
+    "fechamento_tela": "Vislumbre de *gelo*",
+    "titulo": "As Cataratas do Niágara já congelaram?",
+    "descricao": "As Cataratas do Niágara já congelaram parcialmente em invernos rigorosos como em 1911 e 2014, formando impressionantes formações de gelo.",
+    "pergunta": "Você teria coragem de visitar as quedas no frio? 👇",
+    "hashtags": [
+      "niagara",
+      "gelo",
+      "inverno",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "As Cataratas do Niágara já congelaram parcialmente em invernos rigorosos como em 1911 e 2014, formando impressionantes formações de gelo.\n\nFontes:\n• racingnelliebly.com — https://racingnelliebly.com/natural-wonders/frozen-niagara-falls-attracted-victorian-crowds\n• zmescience.com — https://www.zmescience.com/science/physics/frozen-niagara-science-repubz\n• worldatlas.com — https://www.worldatlas.com/articles/does-niagara-falls-freeze-has-niagara-falls-frozen.html\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#niagara #gelo #inverno #curiosidades",
+    "serie": "Arquivo Ciência"
+  },
+  "duracao_estimada": 28,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-08T21:17:42.564Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-08T21:20:47.246Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- duração es"
+    },
+    {
+      "ts": "2026-12-08T21:21:15.930Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- duração es"
+    },
+    {
+      "ts": "2026-12-08T21:21:27.846Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-08T21:21:27.848Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-08T21:21:27.849Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 2,
+    "em": "2026-12-08T21:21:27.846Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-08T21:21:27.848Z",
+  "producao_pedida": "2026-12-08T21:21:27.848Z"
+}
