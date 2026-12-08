@@ -1,7 +1,7 @@
 {
   "id": "S261115-6",
   "criada_em": "2026-11-15T15:25:37.111Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "A origem do salto alto",
   "categoria": "história",
   "nota": 9.3,
@@ -120,6 +120,10 @@
     {
       "ts": "2026-12-08T04:35:14.272Z",
       "acao": "fora da agenda automática: curto: 13.9 s (mínimo 25 s)"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 41,
@@ -128,24 +132,27 @@
     70
   ],
   "aprovada_em": "2026-11-16T01:59:18.560Z",
-  "video": {
-    "produzido_em": "2026-11-20T01:59:55.171Z",
-    "duracao": 13.866667,
-    "tamanho_mb": 2.9,
-    "file_id": "BAACAgEAAxkDAANGav-pmt2NKGZlkK4BElLrUcNMIX8AAuUIAAIvMAABRPgzomPjksTLPQQ",
-    "telegram_msg": 70,
-    "prompts": [
-      "Ancient Persian high heel shoes displayed on a wooden table",
-      "A pair of ancient Persian high heel shoes next to a leather horse stirrup",
-      "A Persian horse rider wearing high heel shoes while riding a horse",
-      "Close up of a boot heel locked securely into a metal horse stirrup"
-    ],
-    "minutos_producao": 0.6,
-    "problemas": [
-      "curto demais: 13.9 s"
-    ],
-    "versao": 1,
-    "aprovado_em": "2026-12-07T13:59:51.774Z"
-  },
-  "fora_da_agenda": "curto: 13.9 s (mínimo 25 s)"
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-11-20T01:59:55.171Z",
+      "duracao": 13.866667,
+      "tamanho_mb": 2.9,
+      "file_id": "BAACAgEAAxkDAANGav-pmt2NKGZlkK4BElLrUcNMIX8AAuUIAAIvMAABRPgzomPjksTLPQQ",
+      "telegram_msg": 70,
+      "prompts": [
+        "Ancient Persian high heel shoes displayed on a wooden table",
+        "A pair of ancient Persian high heel shoes next to a leather horse stirrup",
+        "A Persian horse rider wearing high heel shoes while riding a horse",
+        "Close up of a boot heel locked securely into a metal horse stirrup"
+      ],
+      "minutos_producao": 0.6,
+      "problemas": [
+        "curto demais: 13.9 s"
+      ],
+      "versao": 1,
+      "aprovado_em": "2026-12-07T13:59:51.774Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

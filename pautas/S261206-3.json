@@ -1,7 +1,7 @@
 {
   "id": "S261206-3",
   "criada_em": "2026-12-06T09:56:00.149Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "A primeira vacina e a varíola",
   "categoria": "história",
   "nota": 8,
@@ -190,6 +190,10 @@
     {
       "ts": "2026-12-07T11:35:21.427Z",
       "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 432,
@@ -200,37 +204,41 @@
   "aprovada_em": "2026-12-06T15:00:14.927Z",
   "producao_pedida": "2026-12-06T15:00:14.927Z",
   "serie_numero": 2,
-  "video": {
-    "produzido_em": "2026-12-07T11:34:17.167Z",
-    "duracao": 39.166667,
-    "tamanho_mb": 8.2,
-    "file_id": "BAACAgEAAxkDAAIBwWsWmbjReadVQqjIQrexleidTXjlAAKXCAACy0-5RNYHq58DqhZUPQQ",
-    "telegram_msg": 449,
-    "prompts": [
-      "A dairy cow standing in a green pasture",
-      "A milkmaid working on a farm next to a dairy cow",
-      "An eight year old boy sitting on a wooden chair indoors",
-      "A medical glass vial on a wooden table in an old room",
-      "An old blank parchment paper on a wooden table with a quill pen"
-    ],
-    "minutos_producao": 4.2,
-    "voz": "Gemini (Kore)",
-    "trilha": {
-      "arquivo": "propria-alegre.mp3",
-      "id": "propria-alegre",
-      "titulo": "Sabia Não? — alegre",
-      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
-      "licenca": "propria",
-      "fonte": "composta por código, sem direito autoral de terceiros",
-      "descricao": "ukulele com palmas (116 bpm)",
-      "adicionada_em": "2026-11-22T16:08:06.208Z"
-    },
-    "problemas": [],
-    "avisos_imagem": [
-      "cena 3: aparecem bichos estranhos que a descrição não cita, bicho principal dentro do vidro tem anatomia errada"
-    ],
-    "fotos_banco": [],
-    "versao": 1,
-    "aprovado_em": "2026-12-07T11:35:21.427Z"
-  }
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-12-07T11:34:17.167Z",
+      "duracao": 39.166667,
+      "tamanho_mb": 8.2,
+      "file_id": "BAACAgEAAxkDAAIBwWsWmbjReadVQqjIQrexleidTXjlAAKXCAACy0-5RNYHq58DqhZUPQQ",
+      "telegram_msg": 449,
+      "prompts": [
+        "A dairy cow standing in a green pasture",
+        "A milkmaid working on a farm next to a dairy cow",
+        "An eight year old boy sitting on a wooden chair indoors",
+        "A medical glass vial on a wooden table in an old room",
+        "An old blank parchment paper on a wooden table with a quill pen"
+      ],
+      "minutos_producao": 4.2,
+      "voz": "Gemini (Kore)",
+      "trilha": {
+        "arquivo": "propria-alegre.mp3",
+        "id": "propria-alegre",
+        "titulo": "Sabia Não? — alegre",
+        "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+        "licenca": "propria",
+        "fonte": "composta por código, sem direito autoral de terceiros",
+        "descricao": "ukulele com palmas (116 bpm)",
+        "adicionada_em": "2026-11-22T16:08:06.208Z"
+      },
+      "problemas": [],
+      "avisos_imagem": [
+        "cena 3: aparecem bichos estranhos que a descrição não cita, bicho principal dentro do vidro tem anatomia errada"
+      ],
+      "fotos_banco": [],
+      "versao": 1,
+      "aprovado_em": "2026-12-07T11:35:21.427Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

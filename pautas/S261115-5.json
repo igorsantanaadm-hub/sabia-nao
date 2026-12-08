@@ -1,7 +1,7 @@
 {
   "id": "S261115-5",
   "criada_em": "2026-11-15T15:25:37.111Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "Árvores e comunicação subterrânea",
   "categoria": "ciência do cotidiano",
   "nota": 9.3,
@@ -151,6 +151,10 @@
     {
       "ts": "2026-12-08T04:35:14.272Z",
       "acao": "fora da agenda automática: curto: 14.7 s (mínimo 25 s)"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 40,
@@ -159,24 +163,27 @@
     71
   ],
   "aprovada_em": "2026-11-16T01:59:20.910Z",
-  "video": {
-    "produzido_em": "2026-11-20T02:02:53.435Z",
-    "duracao": 14.666667,
-    "tamanho_mb": 3.4,
-    "file_id": "BAACAgEAAxkDAANHav-qTRhL12I3Q-5o4uIuX6Pf5TEAAucIAAIvMAABRORhHQUn7mLdPQQ",
-    "telegram_msg": 71,
-    "prompts": [
-      "A dense green forest with glowing lines underground connecting the tree roots",
-      "Two tall trees in a forest with visible roots growing deep into the soil",
-      "Microscopic view of underground fungi threads wrapping around tree roots in the dirt",
-      "A close-up of mushrooms growing near the base of a tree in the forest soil"
-    ],
-    "minutos_producao": 2.3,
-    "problemas": [
-      "curto demais: 14.7 s"
-    ],
-    "versao": 1,
-    "aprovado_em": "2026-12-07T13:59:51.770Z"
-  },
-  "fora_da_agenda": "curto: 14.7 s (mínimo 25 s)"
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-11-20T02:02:53.435Z",
+      "duracao": 14.666667,
+      "tamanho_mb": 3.4,
+      "file_id": "BAACAgEAAxkDAANHav-qTRhL12I3Q-5o4uIuX6Pf5TEAAucIAAIvMAABRORhHQUn7mLdPQQ",
+      "telegram_msg": 71,
+      "prompts": [
+        "A dense green forest with glowing lines underground connecting the tree roots",
+        "Two tall trees in a forest with visible roots growing deep into the soil",
+        "Microscopic view of underground fungi threads wrapping around tree roots in the dirt",
+        "A close-up of mushrooms growing near the base of a tree in the forest soil"
+      ],
+      "minutos_producao": 2.3,
+      "problemas": [
+        "curto demais: 14.7 s"
+      ],
+      "versao": 1,
+      "aprovado_em": "2026-12-07T13:59:51.770Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

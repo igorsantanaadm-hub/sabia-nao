@@ -157,14 +157,46 @@ async function produzir(pauta, pasta, opcoes = {}) {
 // Uma pauta precisa de vídeo quando foi aprovada e ainda não tem vídeo, ou quando você pediu para
 // refazer (🔁 ou "cena 2: ...") depois do último vídeo. O pedido fica gravado na pauta (producao_pedida),
 // então nenhum clique se perde mesmo que o GitHub cancele uma execução.
-function precisaVideo(p) {
+function precisaVideo(p, agora = Date.now()) {
   if (!p || !['aprovada', 'com_video'].includes(p.status)) return false;
+  if (p.proxima_tentativa && Date.parse(p.proxima_tentativa) > agora) return false;   // falhou há pouco: espera um pouco
   if (p.status === 'aprovada' && !p.video) return true;
   return !!p.producao_pedida && (!p.video || String(p.video.produzido_em || '') < String(p.producao_pedida));
 }
-function filaDeProducao(pautas) {
-  return pautas.filter(precisaVideo).sort((a, b) => String(a.producao_pedida || a.aprovada_em || a.id)
+// cfg (opcional) liga o limite do estoque (08/12): com estoque_max vídeos prontos esperando horário, não produz mais.
+// Produzir além do que a agenda usa só gastava a cota de imagens (chegou a 26 vídeos parados) e fazia o vídeo do dia falhar.
+// Vídeo que o editor mandou refazer continua (já estava em produção).
+function filaDeProducao(pautas, cfg) {
+  const fila = pautas.filter(p => precisaVideo(p)).sort((a, b) => String(a.producao_pedida || a.aprovada_em || a.id)
     .localeCompare(String(b.producao_pedida || b.aprovada_em || b.id)));
+  if (!estoqueCheio(pautas, cfg)) return fila;
+  return fila.filter(p => p.revisor_video);
+}
+function estoqueCheio(pautas, cfg) {
+  const max = Number(cfg && cfg.estoque_max);
+  if (!(max > 0)) return false;
+  const ag = require('./agenda');   // curto nunca entra na agenda: não conta como estoque
+  return pautas.filter(p => ag.noEstoque(p) && !ag.curto(p, cfg)).length >= max;
+}
+
+// ------------------------------------------------------------------ tentativa que falhou (08/12, pedido do Igor)
+// Não manda mensagem: anota na pauta e tenta de novo daqui a espera_falha_horas. Depois de falhas_producao_max
+// falhas seguidas, a pauta vai para as guardadas (não é descartada: dá para aprovar de novo pelo /guardadas).
+// Puro, testável. Devolve { desistiu }.
+function registrarFalha(pauta, erro, cfg, agora = new Date()) {
+  const max = Number(cfg && cfg.falhas_producao_max) || 3;
+  const horas = Number(cfg && cfg.espera_falha_horas) || 1;
+  pauta.falhas_producao = (pauta.falhas_producao || 0) + 1;
+  pauta.ultimo_erro_producao = String(erro && erro.message || erro).slice(0, 300);
+  (pauta.historico = pauta.historico || []).push({ ts: agora.toISOString(), acao: 'produção falhou (' + pauta.falhas_producao + 'ª vez): ' + pauta.ultimo_erro_producao.slice(0, 120) });
+  if (pauta.falhas_producao >= max) {
+    pauta.status = 'guardada';
+    delete pauta.proxima_tentativa;
+    pauta.historico.push({ ts: agora.toISOString(), acao: 'guardada depois de ' + max + ' falhas na produção' });
+    return { desistiu: true };
+  }
+  pauta.proxima_tentativa = new Date(agora.getTime() + horas * 3600000).toISOString();
+  return { desistiu: false };
 }
 // ------------------------------------------------------------------ cota de imagens esgotada (correção de 07/12)
 // Quando a Cloudflare diz "acabou a cota" (HTTP 429), o robô anota em dados/cota_imagens.json e
@@ -198,15 +230,14 @@ function escolherPauta() {
   const pedida = (process.env.PAUTA || '').trim();
   const todas = lerPautas();
   if (pedida) { const p = todas.find(x => x.id === pedida); if (!p) throw new Error('pauta ' + pedida + ' não existe'); return p; }
-  const fila = filaDeProducao(todas);
-  if (!fila.length) throw new Error('nenhuma pauta aprovada esperando vídeo');
-  return fila[0];
+  const fila = filaDeProducao(todas, c.lerConfig());
+  return fila[0] || null;   // nada a fazer (fila vazia, estoque cheio ou esperando depois de uma falha)
 }
 
 // Ainda tem pauta esperando vídeo? Pede a próxima produção (ela começa quando esta terminar de salvar).
 // Um vídeo por execução: assim cada vídeo fica guardado como artefato com o próprio nome.
 async function chamarProxima() {
-  const resto = filaDeProducao(lerPautas());
+  const resto = filaDeProducao(lerPautas(), c.lerConfig());
   if (resto.length) {
     c.log('ainda há ' + resto.length + ' na fila de produção: chamando a próxima');
     await c.dispararWorkflow('producao.yml', {});
@@ -216,7 +247,7 @@ async function chamarProxima() {
 async function principal() {
   // Modo "só olhar a fila": o workflow usa para não instalar FFmpeg/Python à toa quando não há nada a fazer.
   if (process.argv.includes('--tem-fila')) {
-    let tem = (process.env.PAUTA || '').trim() || filaDeProducao(lerPautas()).length ? 'sim' : 'nao';
+    let tem = (process.env.PAUTA || '').trim() || filaDeProducao(lerPautas(), c.lerConfig()).length ? 'sim' : 'nao';
     // cota de imagens esgotada há pouco: nem tenta (quem pede uma pauta pelo "Run workflow" passa mesmo assim)
     const pausa = cotaPausada();
     if (tem === 'sim' && pausa && !(process.env.PAUTA || '').trim()) {
@@ -230,6 +261,7 @@ async function principal() {
   let pauta;
   try {
     pauta = escolherPauta();
+    if (!pauta) { c.log('nada para produzir agora (fila vazia, estoque cheio ou esperando depois de uma falha)'); return; }
     const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'video-'));
     pauta.serie_numero = r.numeroDaSerie(lerPautas(), pauta);   // "Arquivo Bicho #4": o número é dado aqui, na produção
     c.log('produzindo ' + pauta.id + ' — ' + pauta.tema + (pauta.serie_numero ? ' (' + pauta.roteiro.serie + ' #' + pauta.serie_numero + ')' : ''));
@@ -259,8 +291,8 @@ async function principal() {
       pauta.producao_pedida = new Date().toISOString();
       (pauta.historico = pauta.historico || []).push({ ts: pauta.producao_pedida, acao: 'revisor: refazer vídeo (' + decisao.motivos.join(' · ').slice(0, 150) + ')' });
       c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
-      await c.telegram('🤖 Editor: o vídeo de ' + pauta.id + ' saiu com problema. Refazendo (' + pauta.revisor_video.refeitos + 'ª vez).\n' +
-        lista(decisao.motivos).slice(0, 1500) + (trocadas.length ? '\n🖼️ ' + trocadas.join(' ') : ''));
+      // 08/12: sem mensagem de "saiu com problema, refazendo" (o Igor não quer aviso de tentativa); fica no log
+      c.log('refazendo ' + pauta.id + ' (' + pauta.revisor_video.refeitos + 'ª vez)' + (trocadas.length ? ': ' + trocadas.join(' ') : ''));
       await c.dispararWorkflow('producao.yml', {});
       return;
     }
@@ -294,6 +326,7 @@ async function principal() {
       duration: Math.round(res.checagem.duracao), reply_markup: aprovaSozinho ? undefined : BOTOES_VIDEO(pauta.id) }, { video: res.mp4 });
 
     pauta.status = 'com_video';
+    delete pauta.falhas_producao; delete pauta.proxima_tentativa; delete pauta.ultimo_erro_producao;
     pauta.video = {
       produzido_em: new Date().toISOString(), duracao: res.checagem.duracao, tamanho_mb: res.checagem.tamanho_mb,
       file_id: msg.video && msg.video.file_id, telegram_msg: msg.message_id, prompts: res.prompts,
@@ -330,19 +363,28 @@ async function principal() {
       const { novo, avisar } = marcarCota(c.lerJson(ARQ_COTA, null), new Date().toISOString());
       c.salvarJson(ARQ_COTA, novo);
       const horas = c.lerConfig().pausa_cota_imagens_horas || 4;
-      c.log('cota de imagens esgotada (' + String(e.message).slice(0, 200) + '): ' + (avisar ? 'avisando no Telegram' : 'já avisado, sem nova mensagem'));
-      if (avisar) await c.telegram('🖼️ Acabou a cota grátis de imagens da Cloudflare.\n' +
-        (pauta ? 'O vídeo ' + pauta.id + ' ficou em espera. ' : '') +
-        'O robô tenta de novo sozinho a cada ' + horas + ' h (a cota volta em até 24 h). Você não precisa fazer nada.')
-        .catch(x => c.log('não consegui avisar no Telegram: ' + x.message));
+      // 08/12: sem mensagem no Telegram (o Igor não quer aviso de tentativa); o robô tenta de novo sozinho
+      c.log('cota de imagens esgotada (' + String(e.message).slice(0, 200) + '): produção em espera por ' + horas + ' h');
       // não é defeito: termina sem ❌ no Actions (o passo de salvar grava a espera no repositório)
       process.exit(0);
     }
-    await c.avisarErro('produção do vídeo' + (pauta ? ' (' + pauta.id + ')' : ''), e);
+    if (pauta && pauta.id) {
+      // tentativa que falhou: anota e tenta de novo mais tarde, sem mensagem (o erro fica no log do Actions)
+      const arq = path.join(c.ARQ.pautas, pauta.id + '.json');
+      const fresca = c.lerJson(arq, null) || pauta;   // a versão salva, sem o que a produção mexeu no meio
+      const { desistiu } = registrarFalha(fresca, e, c.lerConfig());
+      c.salvarJson(arq, fresca);
+      if (desistiu) c.acrescentarJsonl(c.ARQ.temas, { data: new Date().toISOString(), id: fresca.id, tema: fresca.tema, categoria: fresca.categoria,
+        fato: (fresca.checagem || {}).fato_corrigido, status: 'guardada', motivo: 'produção falhou ' + fresca.falhas_producao + ' vezes' });
+      c.log('produção de ' + fresca.id + ' falhou (' + fresca.falhas_producao + 'ª vez): ' + fresca.ultimo_erro_producao +
+        (desistiu ? ' → guardada (aprove de novo pelo /guardadas)' : ' → tenta de novo depois de ' + c.horaBR(new Date(fresca.proxima_tentativa))));
+      process.exit(0);
+    }
+    await c.avisarErro('produção do vídeo', e);
     process.exit(1);
   }
 }
 
 if (require.main === module) principal();
-module.exports = { montarFrases, montarBlocos, montarSegmentos, quadrosAcumulados, calcularZoom, produzir, precisaVideo, filaDeProducao, BOTOES_VIDEO,
+module.exports = { montarFrases, montarBlocos, montarSegmentos, quadrosAcumulados, calcularZoom, produzir, precisaVideo, filaDeProducao, estoqueCheio, registrarFalha, BOTOES_VIDEO,
   pausaDaCota, cotaPausada, marcarCota, ehFaltaDeCota };

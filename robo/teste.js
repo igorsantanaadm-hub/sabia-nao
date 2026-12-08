@@ -508,6 +508,38 @@ t('imagens: usa a conta só do Sabia quando os 2 segredos novos existem; senão,
   }
 });
 
+t('estoque cheio: não produz mais vídeo; refazer continua (08/12)', () => {
+  const pr = require('./producao');
+  const pronto = id => ({ id, status: 'video_aprovado', video: { duracao: 30 } });
+  const esperando = { id: 'S261208-1', status: 'aprovada' };
+  const refazendo = { id: 'S261208-2', status: 'aprovada', revisor_video: { refeitos: 1 } };
+  const cfgE = { estoque_max: 2, agenda_min_seg: 10 };
+  assert.deepStrictEqual(pr.filaDeProducao([pronto('a'), esperando], cfgE).map(p => p.id), ['S261208-1']);
+  assert.deepStrictEqual(pr.filaDeProducao([pronto('a'), pronto('b'), esperando, refazendo], cfgE).map(p => p.id), ['S261208-2']);
+  // curto não entra na agenda, então não conta como estoque
+  const curto = Object.assign(pronto('c'), { video: { duracao: 5 } });
+  assert.deepStrictEqual(pr.filaDeProducao([pronto('a'), curto, esperando], cfgE).map(p => p.id), ['S261208-1']);
+  // sem config ou estoque_max 0: sem limite
+  assert.strictEqual(pr.filaDeProducao([pronto('a'), pronto('b'), esperando]).length, 1);
+  assert.strictEqual(pr.filaDeProducao([pronto('a'), pronto('b'), esperando], { estoque_max: 0 }).length, 1);
+});
+
+t('produção que falhou: sem aviso, tenta de novo depois e, na 3ª falha, guarda a pauta (08/12)', () => {
+  const pr = require('./producao');
+  const p = { id: 'S261208-3', status: 'aprovada' };
+  const agora = new Date('2026-12-08T12:00:00Z');
+  const cfgF = { falhas_producao_max: 3, espera_falha_horas: 1 };
+  assert.deepStrictEqual(pr.registrarFalha(p, new Error('Cloudflare: HTTP 500'), cfgF, agora), { desistiu: false });
+  assert.strictEqual(p.proxima_tentativa, '2026-12-08T13:00:00.000Z');
+  assert.ok(!pr.precisaVideo(p, Date.parse('2026-12-08T12:30:00Z')), 'espera antes de tentar de novo');
+  assert.ok(pr.precisaVideo(p, Date.parse('2026-12-08T13:01:00Z')));
+  pr.registrarFalha(p, new Error('x'), cfgF, agora);
+  assert.deepStrictEqual(pr.registrarFalha(p, new Error('y'), cfgF, agora), { desistiu: true });
+  assert.strictEqual(p.status, 'guardada');
+  assert.strictEqual(p.falhas_producao, 3);
+  assert.ok(!pr.precisaVideo(p));
+});
+
 t('cota de imagens esgotada: produção espera algumas horas e avisa uma vez só (07/12)', () => {
   const pr = require('./producao');
   // reconhece o erro da Cloudflare

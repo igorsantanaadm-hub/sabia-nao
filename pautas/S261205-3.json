@@ -1,7 +1,7 @@
 {
   "id": "S261205-3",
   "criada_em": "2026-12-05T09:57:27.218Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "A origem do fósforo de segurança",
   "categoria": "objetos do dia a dia",
   "nota": 8,
@@ -183,6 +183,10 @@
     {
       "ts": "2026-12-07T13:59:51.963Z",
       "acao": "(aprovação em lote pedida pelo dono em 07/12)"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 385,
@@ -194,49 +198,53 @@
   "aprovada_em": "2026-12-05T10:48:29.929Z",
   "producao_pedida": "2026-12-05T11:02:13.030Z",
   "serie_numero": 4,
-  "video": {
-    "produzido_em": "2026-12-06T13:40:30.312Z",
-    "duracao": 36.9,
-    "tamanho_mb": 8.5,
-    "file_id": "BAACAgEAAxkDAAIBtGsVZc3xRH9lWUfWrPp-v6ve-iYUAAJPCgAC74KoRIu6BM5l8BK5PQQ",
-    "telegram_msg": 436,
-    "prompts": [
-      "a safety matchbox with matches on a wooden table, macro shot",
-      "a vintage wooden matchbox on a rustic table in Sweden",
-      "white chemical powder on a table next to old matches",
-      "a single matchstick lying next to a matchbox",
-      "the striking strip of a matchbox showing texture in close-up"
-    ],
-    "minutos_producao": 10.8,
-    "voz": "Gemini (Kore)",
-    "trilha": {
-      "arquivo": "propria-espaco.mp3",
-      "id": "propria-espaco",
-      "titulo": "Sabia Não? — espaco",
-      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
-      "licenca": "propria",
-      "fonte": "composta por código, sem direito autoral de terceiros",
-      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
-      "adicionada_em": "2026-11-22T16:08:06.208Z"
-    },
-    "problemas": [],
-    "avisos_imagem": [
-      "gancho: aparece um bicho de outra espécie que a descrição não cita, muitos animais de brinquedo ao redor da caixa de fósforos",
-      "cena 2: presenca de bichos nao solicitados na descricao, bichos estranhos deformados",
-      "cena 3: aparecem dois palitos em vez de um, aparecem animais de brinquedo que a descrição não cita",
-      "cena 4: o objeto principal da descrição não aparece, letras visíveis"
-    ],
-    "fotos_banco": [
-      {
-        "imagem": "cena 1",
-        "titulo": "Wooden match stick background",
-        "autor": "",
-        "licenca": "cc0",
-        "pagina": "https://www.rawpixel.com/image/6035023/photo-image-background-aesthetic-public-domain",
-        "acervo": "rawpixel"
-      }
-    ],
-    "versao": 2,
-    "aprovado_em": "2026-12-07T13:59:51.963Z"
-  }
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-12-06T13:40:30.312Z",
+      "duracao": 36.9,
+      "tamanho_mb": 8.5,
+      "file_id": "BAACAgEAAxkDAAIBtGsVZc3xRH9lWUfWrPp-v6ve-iYUAAJPCgAC74KoRIu6BM5l8BK5PQQ",
+      "telegram_msg": 436,
+      "prompts": [
+        "a safety matchbox with matches on a wooden table, macro shot",
+        "a vintage wooden matchbox on a rustic table in Sweden",
+        "white chemical powder on a table next to old matches",
+        "a single matchstick lying next to a matchbox",
+        "the striking strip of a matchbox showing texture in close-up"
+      ],
+      "minutos_producao": 10.8,
+      "voz": "Gemini (Kore)",
+      "trilha": {
+        "arquivo": "propria-espaco.mp3",
+        "id": "propria-espaco",
+        "titulo": "Sabia Não? — espaco",
+        "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+        "licenca": "propria",
+        "fonte": "composta por código, sem direito autoral de terceiros",
+        "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+        "adicionada_em": "2026-11-22T16:08:06.208Z"
+      },
+      "problemas": [],
+      "avisos_imagem": [
+        "gancho: aparece um bicho de outra espécie que a descrição não cita, muitos animais de brinquedo ao redor da caixa de fósforos",
+        "cena 2: presenca de bichos nao solicitados na descricao, bichos estranhos deformados",
+        "cena 3: aparecem dois palitos em vez de um, aparecem animais de brinquedo que a descrição não cita",
+        "cena 4: o objeto principal da descrição não aparece, letras visíveis"
+      ],
+      "fotos_banco": [
+        {
+          "imagem": "cena 1",
+          "titulo": "Wooden match stick background",
+          "autor": "",
+          "licenca": "cc0",
+          "pagina": "https://www.rawpixel.com/image/6035023/photo-image-background-aesthetic-public-domain",
+          "acervo": "rawpixel"
+        }
+      ],
+      "versao": 2,
+      "aprovado_em": "2026-12-07T13:59:51.963Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

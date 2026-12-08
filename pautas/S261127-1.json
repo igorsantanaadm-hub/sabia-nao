@@ -1,7 +1,7 @@
 {
   "id": "S261127-1",
   "criada_em": "2026-11-27T10:10:19.587Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "A idade dos tubarões e as árvores",
   "categoria": "animais",
   "nota": 9.3,
@@ -150,6 +150,10 @@
     {
       "ts": "2026-11-27T11:46:18.937Z",
       "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 204,
@@ -160,32 +164,36 @@
   "aprovada_em": "2026-11-27T11:17:04.711Z",
   "producao_pedida": "2026-11-27T11:17:04.711Z",
   "serie_numero": 2,
-  "video": {
-    "produzido_em": "2026-11-27T11:18:55.396Z",
-    "duracao": 25.7,
-    "tamanho_mb": 5.1,
-    "file_id": "BAACAgEAAxkDAAPSawlnHr7EO5bLsm0x6e2GiWFrMjUAAksHAAJ4kUhEQ8123Exzvu49BA",
-    "telegram_msg": 210,
-    "prompts": [
-      "A shark swimming in deep blue ocean water, highly detailed",
-      "An ancient shark swimming in a primordial ocean with glowing coral reefs",
-      "A prehistoric forest with giant ferns and ancient trees near a shoreline",
-      "The planet Saturn with bright rings shining in deep space"
-    ],
-    "minutos_producao": 1.1,
-    "voz": "Gemini (Kore)",
-    "trilha": {
-      "arquivo": "propria-espaco.mp3",
-      "id": "propria-espaco",
-      "titulo": "Sabia Não? — espaco",
-      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
-      "licenca": "propria",
-      "fonte": "composta por código, sem direito autoral de terceiros",
-      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
-      "adicionada_em": "2026-11-22T16:08:06.208Z"
-    },
-    "problemas": [],
-    "versao": 1,
-    "aprovado_em": "2026-11-27T11:46:18.937Z"
-  }
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-11-27T11:18:55.396Z",
+      "duracao": 25.7,
+      "tamanho_mb": 5.1,
+      "file_id": "BAACAgEAAxkDAAPSawlnHr7EO5bLsm0x6e2GiWFrMjUAAksHAAJ4kUhEQ8123Exzvu49BA",
+      "telegram_msg": 210,
+      "prompts": [
+        "A shark swimming in deep blue ocean water, highly detailed",
+        "An ancient shark swimming in a primordial ocean with glowing coral reefs",
+        "A prehistoric forest with giant ferns and ancient trees near a shoreline",
+        "The planet Saturn with bright rings shining in deep space"
+      ],
+      "minutos_producao": 1.1,
+      "voz": "Gemini (Kore)",
+      "trilha": {
+        "arquivo": "propria-espaco.mp3",
+        "id": "propria-espaco",
+        "titulo": "Sabia Não? — espaco",
+        "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+        "licenca": "propria",
+        "fonte": "composta por código, sem direito autoral de terceiros",
+        "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+        "adicionada_em": "2026-11-22T16:08:06.208Z"
+      },
+      "problemas": [],
+      "versao": 1,
+      "aprovado_em": "2026-11-27T11:46:18.937Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

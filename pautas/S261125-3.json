@@ -1,7 +1,7 @@
 {
   "id": "S261125-3",
   "criada_em": "2026-11-25T10:14:39.100Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "A respiração dos golfinhos",
   "categoria": "animais",
   "nota": 8.7,
@@ -164,6 +164,10 @@
     {
       "ts": "2026-12-08T04:35:14.275Z",
       "acao": "fora da agenda automática: curto: 21.1 s (mínimo 25 s)"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 178,
@@ -174,47 +178,50 @@
   ],
   "aprovada_em": "2026-11-25T11:03:07.858Z",
   "producao_pedida": "2026-11-25T11:03:07.858Z",
-  "video": {
-    "produzido_em": "2026-12-07T11:29:15.382Z",
-    "duracao": 21.133333,
-    "tamanho_mb": 4.5,
-    "file_id": "BAACAgEAAxkDAAIBwGsWmIrlFktT9A5DcGv41eETG-wtAAKWCAACy0-5RPMlFL-InRwWPQQ",
-    "telegram_msg": 448,
-    "prompts": [
-      "A close up of a bottlenose dolphin swimming near the surface of blue ocean water",
-      "A bottlenose dolphin breaking the water surface to breathe through its blowhole",
-      "A bottlenose dolphin underwater with a medical context representation",
-      "A bottlenose dolphin resting underwater in a calm ocean environment"
-    ],
-    "minutos_producao": 5.3,
-    "voz": "Gemini (Kore)",
-    "trilha": {
-      "arquivo": "propria-curioso.mp3",
-      "id": "propria-curioso",
-      "titulo": "Sabia Não? — curioso",
-      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
-      "licenca": "propria",
-      "fonte": "composta por código, sem direito autoral de terceiros",
-      "descricao": "pizzicato na ponta dos pés + marimba (104 bpm)",
-      "adicionada_em": "2026-11-22T16:08:06.203Z"
-    },
-    "problemas": [
-      "curto demais: 21.1 s"
-    ],
-    "avisos_imagem": [],
-    "fotos_banco": [
-      {
-        "imagem": "cena 1",
-        "titulo": "Bottlenose dolphin breaching near Ramp 63",
-        "autor": "CapeHatterasNPS",
-        "licenca": "pdm",
-        "pagina": "https://www.flickr.com/photos/106602675@N05/51504467490",
-        "acervo": "flickr"
-      }
-    ],
-    "versao": 2,
-    "aprovado_em": "2026-12-07T11:34:36.809Z"
-  },
   "serie_numero": null,
-  "fora_da_agenda": "curto: 21.1 s (mínimo 25 s)"
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-12-07T11:29:15.382Z",
+      "duracao": 21.133333,
+      "tamanho_mb": 4.5,
+      "file_id": "BAACAgEAAxkDAAIBwGsWmIrlFktT9A5DcGv41eETG-wtAAKWCAACy0-5RPMlFL-InRwWPQQ",
+      "telegram_msg": 448,
+      "prompts": [
+        "A close up of a bottlenose dolphin swimming near the surface of blue ocean water",
+        "A bottlenose dolphin breaking the water surface to breathe through its blowhole",
+        "A bottlenose dolphin underwater with a medical context representation",
+        "A bottlenose dolphin resting underwater in a calm ocean environment"
+      ],
+      "minutos_producao": 5.3,
+      "voz": "Gemini (Kore)",
+      "trilha": {
+        "arquivo": "propria-curioso.mp3",
+        "id": "propria-curioso",
+        "titulo": "Sabia Não? — curioso",
+        "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+        "licenca": "propria",
+        "fonte": "composta por código, sem direito autoral de terceiros",
+        "descricao": "pizzicato na ponta dos pés + marimba (104 bpm)",
+        "adicionada_em": "2026-11-22T16:08:06.203Z"
+      },
+      "problemas": [
+        "curto demais: 21.1 s"
+      ],
+      "avisos_imagem": [],
+      "fotos_banco": [
+        {
+          "imagem": "cena 1",
+          "titulo": "Bottlenose dolphin breaching near Ramp 63",
+          "autor": "CapeHatterasNPS",
+          "licenca": "pdm",
+          "pagina": "https://www.flickr.com/photos/106602675@N05/51504467490",
+          "acervo": "flickr"
+        }
+      ],
+      "versao": 2,
+      "aprovado_em": "2026-12-07T11:34:36.809Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

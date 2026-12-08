@@ -1,7 +1,7 @@
 {
   "id": "S261122-1",
   "criada_em": "2026-11-22T09:49:21.212Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "A cor dos ossos dos tubarões",
   "categoria": "animais",
   "nota": 8.7,
@@ -183,6 +183,10 @@
     {
       "ts": "2026-12-08T04:35:14.274Z",
       "acao": "fora da agenda automática: curto: 20.0 s (mínimo 25 s)"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 124,
@@ -192,27 +196,30 @@
   ],
   "aprovada_em": "2026-11-22T10:04:02.922Z",
   "producao_pedida": "2026-11-22T10:04:02.922Z",
-  "video": {
-    "produzido_em": "2026-11-22T10:05:57.395Z",
-    "duracao": 19.966667,
-    "tamanho_mb": 3.8,
-    "file_id": "BAACAgEAAxkDAAOBawK-hD21rD_MiJ7yvkN3r_IW9c0AAo8HAAJPQRlENOT31v-4rPE9BA",
-    "telegram_msg": 129,
-    "prompts": [
-      "A detailed shark skeleton made of cartilage displayed against a plain background",
-      "A shark swimming in clear blue ocean water showing its silhouette",
-      "A close up view of flexible cartilage texture inside a shark",
-      "A shark skull showing calcified areas for durability"
-    ],
-    "minutos_producao": 1.1,
-    "voz": "Gemini (Kore)",
-    "problemas": [
-      "curto demais: 20.0 s"
-    ],
-    "versao": 1,
-    "aprovado_em": "2026-11-22T10:08:06.289Z"
-  },
   "redes": {},
   "falhas_publicacao": 0,
-  "fora_da_agenda": "curto: 20.0 s (mínimo 25 s)"
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-11-22T10:05:57.395Z",
+      "duracao": 19.966667,
+      "tamanho_mb": 3.8,
+      "file_id": "BAACAgEAAxkDAAOBawK-hD21rD_MiJ7yvkN3r_IW9c0AAo8HAAJPQRlENOT31v-4rPE9BA",
+      "telegram_msg": 129,
+      "prompts": [
+        "A detailed shark skeleton made of cartilage displayed against a plain background",
+        "A shark swimming in clear blue ocean water showing its silhouette",
+        "A close up view of flexible cartilage texture inside a shark",
+        "A shark skull showing calcified areas for durability"
+      ],
+      "minutos_producao": 1.1,
+      "voz": "Gemini (Kore)",
+      "problemas": [
+        "curto demais: 20.0 s"
+      ],
+      "versao": 1,
+      "aprovado_em": "2026-11-22T10:08:06.289Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

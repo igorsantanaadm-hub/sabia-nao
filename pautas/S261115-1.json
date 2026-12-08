@@ -1,7 +1,7 @@
 {
   "id": "S261115-1",
   "criada_em": "2026-11-15T14:09:09.893Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "O Rio Amazonas e o deserto do Saara",
   "categoria": "Brasil",
   "nota": 9.7,
@@ -148,6 +148,10 @@
     {
       "ts": "2026-12-07T15:20:26.307Z",
       "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 14,
@@ -158,54 +162,58 @@
   "aprovada_em": "2026-12-07T13:59:51.740Z",
   "producao_pedida": "2026-12-07T13:59:51.740Z",
   "serie_numero": null,
-  "video": {
-    "produzido_em": "2026-12-07T14:50:50.885Z",
-    "duracao": 34.2,
-    "tamanho_mb": 9.3,
-    "file_id": "BAACAgEAAxkDAAIBx2sWx8rxX-fbNXSCz4OSy69rB_-uAAKuCAACy0-5RHd6r_zBwBJIPQQ",
-    "telegram_msg": 455,
-    "prompts": [
-      "Vertical vivid illustration of mineral dust storm blowing across the ocean, cinematic lighting, no text",
-      "Vertical vivid illustration of mineral dust storm blowing across the ocean, cinematic lighting, no text",
-      "Vertical vivid illustration of Sahara desert landscape with wind blowing sand into the sky, cinematic lighting, no text",
-      "Vertical vivid illustration of the Amazon rainforest canopy viewed from above, sunlight rays, cinematic lighting, no text",
-      "Vertical vivid illustration of deep Amazon river winding through dense green jungle, cinematic lighting, no text"
-    ],
-    "minutos_producao": 9.2,
-    "voz": "Gemini (Kore)",
-    "trilha": {
-      "arquivo": "propria-alegre.mp3",
-      "id": "propria-alegre",
-      "titulo": "Sabia Não? — alegre",
-      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
-      "licenca": "propria",
-      "fonte": "composta por código, sem direito autoral de terceiros",
-      "descricao": "ukulele com palmas (116 bpm)",
-      "adicionada_em": "2026-11-22T16:08:06.208Z"
-    },
-    "problemas": [],
-    "avisos_imagem": [
-      "gancho: aparecem peixes e baleias que a descrição não cita"
-    ],
-    "fotos_banco": [
-      {
-        "imagem": "cena 1",
-        "titulo": "Released to Public: Alaska Dust Storm by Jeff Schmaltz, MODIS Rapid Response Team, Goddard Space Flight Center (NASA)",
-        "autor": "pingnews.com",
-        "licenca": "pdm",
-        "pagina": "https://www.flickr.com/photos/39735679@N00/291701103",
-        "acervo": "flickr"
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-12-07T14:50:50.885Z",
+      "duracao": 34.2,
+      "tamanho_mb": 9.3,
+      "file_id": "BAACAgEAAxkDAAIBx2sWx8rxX-fbNXSCz4OSy69rB_-uAAKuCAACy0-5RHd6r_zBwBJIPQQ",
+      "telegram_msg": 455,
+      "prompts": [
+        "Vertical vivid illustration of mineral dust storm blowing across the ocean, cinematic lighting, no text",
+        "Vertical vivid illustration of mineral dust storm blowing across the ocean, cinematic lighting, no text",
+        "Vertical vivid illustration of Sahara desert landscape with wind blowing sand into the sky, cinematic lighting, no text",
+        "Vertical vivid illustration of the Amazon rainforest canopy viewed from above, sunlight rays, cinematic lighting, no text",
+        "Vertical vivid illustration of deep Amazon river winding through dense green jungle, cinematic lighting, no text"
+      ],
+      "minutos_producao": 9.2,
+      "voz": "Gemini (Kore)",
+      "trilha": {
+        "arquivo": "propria-alegre.mp3",
+        "id": "propria-alegre",
+        "titulo": "Sabia Não? — alegre",
+        "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+        "licenca": "propria",
+        "fonte": "composta por código, sem direito autoral de terceiros",
+        "descricao": "ukulele com palmas (116 bpm)",
+        "adicionada_em": "2026-11-22T16:08:06.208Z"
       },
-      {
-        "imagem": "cena 4",
-        "titulo": "amazon river dolphin, boto, boutu, pink river dolphin",
-        "autor": "Oliver Angus",
-        "licenca": "cc0",
-        "pagina": "https://www.inaturalist.org/photos/61558095",
-        "acervo": "inaturalist"
-      }
-    ],
-    "versao": 1,
-    "aprovado_em": "2026-12-07T15:20:26.307Z"
-  }
+      "problemas": [],
+      "avisos_imagem": [
+        "gancho: aparecem peixes e baleias que a descrição não cita"
+      ],
+      "fotos_banco": [
+        {
+          "imagem": "cena 1",
+          "titulo": "Released to Public: Alaska Dust Storm by Jeff Schmaltz, MODIS Rapid Response Team, Goddard Space Flight Center (NASA)",
+          "autor": "pingnews.com",
+          "licenca": "pdm",
+          "pagina": "https://www.flickr.com/photos/39735679@N00/291701103",
+          "acervo": "flickr"
+        },
+        {
+          "imagem": "cena 4",
+          "titulo": "amazon river dolphin, boto, boutu, pink river dolphin",
+          "autor": "Oliver Angus",
+          "licenca": "cc0",
+          "pagina": "https://www.inaturalist.org/photos/61558095",
+          "acervo": "inaturalist"
+        }
+      ],
+      "versao": 1,
+      "aprovado_em": "2026-12-07T15:20:26.307Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

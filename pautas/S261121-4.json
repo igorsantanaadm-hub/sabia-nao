@@ -1,7 +1,7 @@
 {
   "id": "S261121-4",
   "criada_em": "2026-11-21T23:38:32.818Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "A cor original dos flamingos",
   "categoria": "animais",
   "nota": 9.3,
@@ -164,6 +164,10 @@
     {
       "ts": "2026-12-08T04:35:14.274Z",
       "acao": "fora da agenda automática: curto: 15.5 s (mínimo 25 s)"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 101,
@@ -173,26 +177,29 @@
   ],
   "aprovada_em": "2026-11-21T23:42:20.322Z",
   "producao_pedida": "2026-11-21T23:42:20.322Z",
-  "video": {
-    "produzido_em": "2026-11-21T23:44:17.602Z",
-    "duracao": 15.533333,
-    "tamanho_mb": 3.2,
-    "file_id": "BAACAgEAAxkDAANtawIs0eK4MO3qqqPVntVZh6bvIwoAAgEKAAJPQRFEbVNsm1JbR1g9BA",
-    "telegram_msg": 109,
-    "prompts": [
-      "A close-up of a fluffy gray baby flamingo standing near a lake",
-      "A fluffy newborn flamingo with gray and white feathers standing in a nest",
-      "A pink flamingo eating algae and small crustaceans in shallow water"
-    ],
-    "minutos_producao": 1.3,
-    "voz": "Gemini (Kore)",
-    "problemas": [
-      "curto demais: 15.5 s"
-    ],
-    "versao": 1,
-    "aprovado_em": "2026-11-21T23:48:08.367Z"
-  },
   "redes": {},
   "falhas_publicacao": 0,
-  "fora_da_agenda": "curto: 15.5 s (mínimo 25 s)"
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-11-21T23:44:17.602Z",
+      "duracao": 15.533333,
+      "tamanho_mb": 3.2,
+      "file_id": "BAACAgEAAxkDAANtawIs0eK4MO3qqqPVntVZh6bvIwoAAgEKAAJPQRFEbVNsm1JbR1g9BA",
+      "telegram_msg": 109,
+      "prompts": [
+        "A close-up of a fluffy gray baby flamingo standing near a lake",
+        "A fluffy newborn flamingo with gray and white feathers standing in a nest",
+        "A pink flamingo eating algae and small crustaceans in shallow water"
+      ],
+      "minutos_producao": 1.3,
+      "voz": "Gemini (Kore)",
+      "problemas": [
+        "curto demais: 15.5 s"
+      ],
+      "versao": 1,
+      "aprovado_em": "2026-11-21T23:48:08.367Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "S261123-1",
   "criada_em": "2026-11-23T10:14:44.285Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "O maior organismo vivo da Terra",
   "categoria": "animais",
   "nota": 9,
@@ -164,6 +164,10 @@
     {
       "ts": "2026-12-08T04:35:14.275Z",
       "acao": "fora da agenda automática: curto: 21.1 s (mínimo 25 s)"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 148,
@@ -173,34 +177,37 @@
   ],
   "aprovada_em": "2026-11-23T10:37:20.404Z",
   "producao_pedida": "2026-11-23T10:37:20.404Z",
-  "video": {
-    "produzido_em": "2026-11-23T10:39:20.650Z",
-    "duracao": 21.066667,
-    "tamanho_mb": 4.6,
-    "file_id": "BAACAgEAAxkDAAOZawQX2BDD3fVdwri3DJQ4HI55TKEAApgJAAIHKSBEBW1EDcsvD9c9BA",
-    "telegram_msg": 153,
-    "prompts": [
-      "A giant underground fungus covering a vast dark subterranean area.",
-      "A giant underground fungus growing beneath the soil in Oregon.",
-      "Close up of the underground fungus species Armillaria ostoyae in the US.",
-      "A lush forest landscape in the state of Oregon, USA, hiding the underground fungus.",
-      "A map showing a vast area of more than 9 square kilometers covered by the giant underground fungus."
-    ],
-    "minutos_producao": 1.2,
-    "voz": "Gemini (Kore)",
-    "trilha": {
-      "arquivo": "propria-espaco.mp3",
-      "id": "propria-espaco",
-      "titulo": "Sabia Não? — espaco",
-      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
-      "licenca": "propria",
-      "fonte": "composta por código, sem direito autoral de terceiros",
-      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
-      "adicionada_em": "2026-11-22T16:08:06.208Z"
-    },
-    "problemas": [],
-    "versao": 1,
-    "aprovado_em": "2026-11-23T10:43:30.805Z"
-  },
-  "fora_da_agenda": "curto: 21.1 s (mínimo 25 s)"
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-11-23T10:39:20.650Z",
+      "duracao": 21.066667,
+      "tamanho_mb": 4.6,
+      "file_id": "BAACAgEAAxkDAAOZawQX2BDD3fVdwri3DJQ4HI55TKEAApgJAAIHKSBEBW1EDcsvD9c9BA",
+      "telegram_msg": 153,
+      "prompts": [
+        "A giant underground fungus covering a vast dark subterranean area.",
+        "A giant underground fungus growing beneath the soil in Oregon.",
+        "Close up of the underground fungus species Armillaria ostoyae in the US.",
+        "A lush forest landscape in the state of Oregon, USA, hiding the underground fungus.",
+        "A map showing a vast area of more than 9 square kilometers covered by the giant underground fungus."
+      ],
+      "minutos_producao": 1.2,
+      "voz": "Gemini (Kore)",
+      "trilha": {
+        "arquivo": "propria-espaco.mp3",
+        "id": "propria-espaco",
+        "titulo": "Sabia Não? — espaco",
+        "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+        "licenca": "propria",
+        "fonte": "composta por código, sem direito autoral de terceiros",
+        "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+        "adicionada_em": "2026-11-22T16:08:06.208Z"
+      },
+      "problemas": [],
+      "versao": 1,
+      "aprovado_em": "2026-11-23T10:43:30.805Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

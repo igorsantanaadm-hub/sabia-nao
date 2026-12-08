@@ -1,7 +1,7 @@
 {
   "id": "S261115-2",
   "criada_em": "2026-11-15T14:09:09.893Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "A validade do mel",
   "categoria": "comida",
   "nota": 9,
@@ -143,6 +143,10 @@
     {
       "ts": "2026-12-08T04:35:14.272Z",
       "acao": "fora da agenda automática: curto: 22.9 s (mínimo 25 s)"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 15,
@@ -153,57 +157,60 @@
   "aprovada_em": "2026-12-07T13:59:51.746Z",
   "producao_pedida": "2026-12-07T13:59:51.746Z",
   "serie_numero": null,
-  "video": {
-    "produzido_em": "2026-12-07T15:07:46.106Z",
-    "duracao": 22.9,
-    "tamanho_mb": 4.8,
-    "file_id": "BAACAgEAAxkDAAIByGsWy8GIY16Nrz_cSQ66tt2REQXvAAKxCAACy0-5RPE2g0bBdFGGPQQ",
-    "telegram_msg": 456,
-    "prompts": [
-      "A golden jar of pure honey with wooden dipper, vertical, vivid illustration, cinematic lighting, no text",
-      "A golden jar of pure honey with wooden dipper, vertical, vivid illustration, cinematic lighting, no text",
-      "Ancient Egyptian tomb interior with old pottery jars, mystical lighting, vertical, vivid illustration, no text",
-      "A sealed glass jar of honey on a stone table, vertical, vivid illustration, cinematic lighting, no text"
-    ],
-    "minutos_producao": 8.7,
-    "voz": "Gemini (Kore)",
-    "trilha": {
-      "arquivo": "propria-descoberta.mp3",
-      "id": "propria-descoberta",
-      "titulo": "Sabia Não? — descoberta",
-      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
-      "licenca": "propria",
-      "fonte": "composta por código, sem direito autoral de terceiros",
-      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
-      "adicionada_em": "2026-11-22T16:08:06.208Z"
-    },
-    "problemas": [
-      "curto demais: 22.9 s"
-    ],
-    "avisos_imagem": [
-      "cena 2: aparece bicho de outra especie nao citada na descricao",
-      "cena 3: aparece um bicho de outra espécie que a descrição não cita"
-    ],
-    "fotos_banco": [
-      {
-        "imagem": "gancho",
-        "titulo": "Honey Jars",
-        "autor": "Krzysztof%20Puszczy%u0144ski",
-        "licenca": "cc0",
-        "pagina": "https://stocksnap.io/photo/honey-jars-97LJAKWL36",
-        "acervo": "stocksnap"
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-12-07T15:07:46.106Z",
+      "duracao": 22.9,
+      "tamanho_mb": 4.8,
+      "file_id": "BAACAgEAAxkDAAIByGsWy8GIY16Nrz_cSQ66tt2REQXvAAKxCAACy0-5RPE2g0bBdFGGPQQ",
+      "telegram_msg": 456,
+      "prompts": [
+        "A golden jar of pure honey with wooden dipper, vertical, vivid illustration, cinematic lighting, no text",
+        "A golden jar of pure honey with wooden dipper, vertical, vivid illustration, cinematic lighting, no text",
+        "Ancient Egyptian tomb interior with old pottery jars, mystical lighting, vertical, vivid illustration, no text",
+        "A sealed glass jar of honey on a stone table, vertical, vivid illustration, cinematic lighting, no text"
+      ],
+      "minutos_producao": 8.7,
+      "voz": "Gemini (Kore)",
+      "trilha": {
+        "arquivo": "propria-descoberta.mp3",
+        "id": "propria-descoberta",
+        "titulo": "Sabia Não? — descoberta",
+        "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+        "licenca": "propria",
+        "fonte": "composta por código, sem direito autoral de terceiros",
+        "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+        "adicionada_em": "2026-11-22T16:08:06.208Z"
       },
-      {
-        "imagem": "cena 1",
-        "titulo": "Honey Jars",
-        "autor": "Krzysztof%20Puszczy%u0144ski",
-        "licenca": "cc0",
-        "pagina": "https://stocksnap.io/photo/honey-jars-97LJAKWL36",
-        "acervo": "stocksnap"
-      }
-    ],
-    "versao": 1,
-    "aprovado_em": "2026-12-07T15:20:26.978Z"
-  },
-  "fora_da_agenda": "curto: 22.9 s (mínimo 25 s)"
+      "problemas": [
+        "curto demais: 22.9 s"
+      ],
+      "avisos_imagem": [
+        "cena 2: aparece bicho de outra especie nao citada na descricao",
+        "cena 3: aparece um bicho de outra espécie que a descrição não cita"
+      ],
+      "fotos_banco": [
+        {
+          "imagem": "gancho",
+          "titulo": "Honey Jars",
+          "autor": "Krzysztof%20Puszczy%u0144ski",
+          "licenca": "cc0",
+          "pagina": "https://stocksnap.io/photo/honey-jars-97LJAKWL36",
+          "acervo": "stocksnap"
+        },
+        {
+          "imagem": "cena 1",
+          "titulo": "Honey Jars",
+          "autor": "Krzysztof%20Puszczy%u0144ski",
+          "licenca": "cc0",
+          "pagina": "https://stocksnap.io/photo/honey-jars-97LJAKWL36",
+          "acervo": "stocksnap"
+        }
+      ],
+      "versao": 1,
+      "aprovado_em": "2026-12-07T15:20:26.978Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

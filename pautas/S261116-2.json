@@ -1,7 +1,7 @@
 {
   "id": "S261116-2",
   "criada_em": "2026-11-16T10:41:27.040Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "O sono dos golfinhos",
   "categoria": "animais",
   "nota": 9,
@@ -158,6 +158,10 @@
     {
       "ts": "2026-12-08T04:35:14.273Z",
       "acao": "fora da agenda automática: curto: 14.8 s (mínimo 25 s)"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 49,
@@ -166,24 +170,27 @@
     73
   ],
   "aprovada_em": "2026-11-16T17:54:49.713Z",
-  "video": {
-    "produzido_em": "2026-11-20T02:05:45.127Z",
-    "duracao": 14.8,
-    "tamanho_mb": 3.2,
-    "file_id": "BAACAgEAAxkDAANJav-q-F_lCHgoLZEl6LQlRDFJYZcAAuoIAAIvMAABRLc2LzAdF2BmPQQ",
-    "telegram_msg": 73,
-    "prompts": [
-      "A close-up of a dolphin swimming in clear blue ocean water with one eye clearly open and alert.",
-      "A dolphin swimming underwater with a glowing graphic effect over half of its head representing brain activity.",
-      "A close-up of a dolphin's head showing one open eye watching the surrounding water.",
-      "A dolphin smoothly gliding forward through the ocean waves while resting."
-    ],
-    "minutos_producao": 0.7,
-    "problemas": [
-      "curto demais: 14.8 s"
-    ],
-    "versao": 1,
-    "aprovado_em": "2026-12-07T13:59:51.784Z"
-  },
-  "fora_da_agenda": "curto: 14.8 s (mínimo 25 s)"
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-11-20T02:05:45.127Z",
+      "duracao": 14.8,
+      "tamanho_mb": 3.2,
+      "file_id": "BAACAgEAAxkDAANJav-q-F_lCHgoLZEl6LQlRDFJYZcAAuoIAAIvMAABRLc2LzAdF2BmPQQ",
+      "telegram_msg": 73,
+      "prompts": [
+        "A close-up of a dolphin swimming in clear blue ocean water with one eye clearly open and alert.",
+        "A dolphin swimming underwater with a glowing graphic effect over half of its head representing brain activity.",
+        "A close-up of a dolphin's head showing one open eye watching the surrounding water.",
+        "A dolphin smoothly gliding forward through the ocean waves while resting."
+      ],
+      "minutos_producao": 0.7,
+      "problemas": [
+        "curto demais: 14.8 s"
+      ],
+      "versao": 1,
+      "aprovado_em": "2026-12-07T13:59:51.784Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

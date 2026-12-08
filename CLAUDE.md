@@ -52,7 +52,10 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 - IDs: pauta `S<AAMMDD>-<n>` (ex.: `S261120-2`); vídeo = mesmo id da pauta.
 - Horários de publicação: duas edições por dia, todo dia, **10h e 19h** (`config.yml → edicoes`, desde 07/12; antes 12h/19h
   alternando). O estoque de vídeos aprovados é agendado do mais antigo para o mais novo, até `agenda_vagas` à frente.
-- Erros: avisar no Telegram com o nome do passo que falhou. Nunca falhar em silêncio.
+- Erros: avisar no Telegram com o nome do passo que falhou. Exceção (pedido do Igor, 08/12): **tentativa de produção que
+  falhou não manda mensagem** (nem cota esgotada, nem "refazendo"); a pauta espera `espera_falha_horas` e tenta de novo, e
+  depois de `falhas_producao_max` falhas vai para /guardadas. O erro fica no log do Actions e no histórico da pauta.
+- Produção limitada ao estoque (`estoque_max`, 08/12): não produzir vídeo que a agenda não vai usar (gasta a cota de imagens).
 - **Mensagens enxutas (07/12):** nada de "deu certo" (sem "🚀 no ar", "📊 Uso desta rodada", resumo noturno, "Lote… nada a
   fazer"). Telegram é para decisões e alertas; sucesso fica no log do Actions.
 - **Quem guarda é o código, não a IA:** registros são escritos por código; a IA só propõe, checa e escreve.

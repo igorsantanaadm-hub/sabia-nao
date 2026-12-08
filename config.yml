@@ -70,7 +70,11 @@ velocidade_voz: 1.05              # velocidade do Kokoro (1.0 = normal)
 passos_imagem: 4                  # qualidade/custo das imagens (4 = padrão do modelo; 8 = máximo, gasta o dobro)
 conferir_imagens: true            # o Gemini olha cada imagem e manda refazer se vier bicho errado ou deformado (false = não confere)
 tentativas_imagem: 2              # quantas vezes no máximo cada imagem é gerada até passar na conferência (1 a 8). Cada tentativa gasta cota da Cloudflare: com 5, 3 vídeos esgotavam o dia (06/12)
-pausa_cota_imagens_horas: 4       # acabou a cota da Cloudflare: o robô espera estas horas antes de tentar o vídeo de novo (e avisa só uma vez)
+pausa_cota_imagens_horas: 4       # acabou a cota da Cloudflare: o robô espera estas horas antes de tentar o vídeo de novo (sem mensagem)
+estoque_max: 3                    # 08/12: com 3 vídeos prontos esperando horário, o robô para de produzir (as pautas aprovadas esperam a vez).
+                                  # Antes produzia tudo: 26 vídeos parados e a cota de imagens acabando antes do vídeo do dia. 0 = sem limite
+falhas_producao_max: 3            # 08/12: falhou a produção, o robô tenta de novo sem avisar; depois de 3 falhas a pauta vai para /guardadas
+espera_falha_horas: 1             # quanto tempo espera entre uma tentativa que falhou e a próxima
 fotos_banco: true                 # se a IA não acertar, procura uma foto em domínio público no Openverse (grátis, sem chave)
 
 # ---------------------------------------------------------------- publicação

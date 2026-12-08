@@ -1,7 +1,7 @@
 {
   "id": "S261203-3",
   "criada_em": "2026-12-03T11:24:03.985Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "A baunilha e o seu ingrediente secreto na indústria",
   "categoria": "comida",
   "nota": 8.3,
@@ -167,6 +167,10 @@
     {
       "ts": "2026-12-03T12:04:12.035Z",
       "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 323,
@@ -177,32 +181,36 @@
   "aprovada_em": "2026-12-03T11:51:06.942Z",
   "producao_pedida": "2026-12-03T11:51:06.942Z",
   "serie_numero": 3,
-  "video": {
-    "produzido_em": "2026-12-03T11:57:39.016Z",
-    "duracao": 31.7,
-    "tamanho_mb": 5.6,
-    "file_id": "BAACAgEAAxkDAAIBSmsRWTIOFx1c3MC3-FwoUsjLOkRoAAK9CAACBD2QRGFSlNOkx7IsPQQ",
-    "telegram_msg": 330,
-    "prompts": [
-      "A close-up of a dark brown vanilla bean next to a small glass bottle of extract on a wooden table.",
-      "A microscopic view simulation of a chemical structure glowing near a vanilla pod on a dark background.",
-      "A dropper bottle of perfume and a glass jar with yellow food flavoring on a clean surface.",
-      "Industrial chemical glassware and pipelines in a laboratory setting with amber liquid."
-    ],
-    "minutos_producao": 2,
-    "voz": "Gemini (Kore)",
-    "trilha": {
-      "arquivo": "propria-saltitante.mp3",
-      "id": "propria-saltitante",
-      "titulo": "Sabia Não? — saltitante",
-      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
-      "licenca": "propria",
-      "fonte": "composta por código, sem direito autoral de terceiros",
-      "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
-      "adicionada_em": "2026-11-22T16:08:06.208Z"
-    },
-    "problemas": [],
-    "versao": 1,
-    "aprovado_em": "2026-12-03T12:04:12.035Z"
-  }
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-12-03T11:57:39.016Z",
+      "duracao": 31.7,
+      "tamanho_mb": 5.6,
+      "file_id": "BAACAgEAAxkDAAIBSmsRWTIOFx1c3MC3-FwoUsjLOkRoAAK9CAACBD2QRGFSlNOkx7IsPQQ",
+      "telegram_msg": 330,
+      "prompts": [
+        "A close-up of a dark brown vanilla bean next to a small glass bottle of extract on a wooden table.",
+        "A microscopic view simulation of a chemical structure glowing near a vanilla pod on a dark background.",
+        "A dropper bottle of perfume and a glass jar with yellow food flavoring on a clean surface.",
+        "Industrial chemical glassware and pipelines in a laboratory setting with amber liquid."
+      ],
+      "minutos_producao": 2,
+      "voz": "Gemini (Kore)",
+      "trilha": {
+        "arquivo": "propria-saltitante.mp3",
+        "id": "propria-saltitante",
+        "titulo": "Sabia Não? — saltitante",
+        "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+        "licenca": "propria",
+        "fonte": "composta por código, sem direito autoral de terceiros",
+        "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
+        "adicionada_em": "2026-11-22T16:08:06.208Z"
+      },
+      "problemas": [],
+      "versao": 1,
+      "aprovado_em": "2026-12-03T12:04:12.035Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

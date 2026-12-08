@@ -1,7 +1,7 @@
 {
   "id": "S261115-4",
   "criada_em": "2026-11-15T15:25:37.111Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "Chuvas de diamantes em Júpiter e Saturno",
   "categoria": "espaço",
   "nota": 9.7,
@@ -150,6 +150,10 @@
     {
       "ts": "2026-12-08T04:35:14.272Z",
       "acao": "fora da agenda automática: curto: 18.1 s (mínimo 25 s)"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 39,
@@ -158,24 +162,27 @@
     72
   ],
   "aprovada_em": "2026-11-16T01:59:23.086Z",
-  "video": {
-    "produzido_em": "2026-11-20T02:04:22.709Z",
-    "duracao": 18.1,
-    "tamanho_mb": 3.6,
-    "file_id": "BAACAgEAAxkDAANIav-qplaeaOc2Xl1jT0VnSQzcBpcAAugIAAIvMAABRDUMYpdAxBfjPQQ",
-    "telegram_msg": 72,
-    "prompts": [
-      "The planet Saturn with its rings, glowing brightly in deep space",
-      "The giant planet Jupiter showing its swirling gas storms",
-      "Lightning storms flashing inside a thick alien gas atmosphere",
-      "Solid shiny diamonds falling through clouds on the planet Saturn"
-    ],
-    "minutos_producao": 0.8,
-    "problemas": [
-      "curto demais: 18.1 s"
-    ],
-    "versao": 1,
-    "aprovado_em": "2026-12-07T13:59:51.758Z"
-  },
-  "fora_da_agenda": "curto: 18.1 s (mínimo 25 s)"
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-11-20T02:04:22.709Z",
+      "duracao": 18.1,
+      "tamanho_mb": 3.6,
+      "file_id": "BAACAgEAAxkDAANIav-qplaeaOc2Xl1jT0VnSQzcBpcAAugIAAIvMAABRDUMYpdAxBfjPQQ",
+      "telegram_msg": 72,
+      "prompts": [
+        "The planet Saturn with its rings, glowing brightly in deep space",
+        "The giant planet Jupiter showing its swirling gas storms",
+        "Lightning storms flashing inside a thick alien gas atmosphere",
+        "Solid shiny diamonds falling through clouds on the planet Saturn"
+      ],
+      "minutos_producao": 0.8,
+      "problemas": [
+        "curto demais: 18.1 s"
+      ],
+      "versao": 1,
+      "aprovado_em": "2026-12-07T13:59:51.758Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

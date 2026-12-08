@@ -1,7 +1,7 @@
 {
   "id": "S261125-1",
   "criada_em": "2026-11-25T10:14:39.100Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "O gosto nas patas das borboletas",
   "categoria": "animais",
   "nota": 9,
@@ -156,6 +156,10 @@
     {
       "ts": "2026-12-08T04:35:14.275Z",
       "acao": "fora da agenda automática: curto: 21.7 s (mínimo 25 s)"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 176,
@@ -165,33 +169,36 @@
   ],
   "aprovada_em": "2026-11-25T11:03:06.554Z",
   "producao_pedida": "2026-11-25T11:03:06.554Z",
-  "video": {
-    "produzido_em": "2026-11-25T11:05:59.475Z",
-    "duracao": 21.666667,
-    "tamanho_mb": 4.5,
-    "file_id": "BAACAgEAAxkDAAO2awbBFvH5TmB4QpeQE7XDHn32jHIAAiYKAAL6rjBEBudMbkoS6IY9BA",
-    "telegram_msg": 182,
-    "prompts": [
-      "A close up of a butterfly resting on a green plant leaf",
-      "A butterfly standing on a green leaf with a macro view of its legs showing sensors",
-      "A butterfly touching a green plant leaf with its feet",
-      "A butterfly landing gently on top of a green plant leaf"
-    ],
-    "minutos_producao": 2.2,
-    "voz": "Gemini (Kore)",
-    "trilha": {
-      "arquivo": "propria-espaco.mp3",
-      "id": "propria-espaco",
-      "titulo": "Sabia Não? — espaco",
-      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
-      "licenca": "propria",
-      "fonte": "composta por código, sem direito autoral de terceiros",
-      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
-      "adicionada_em": "2026-11-22T16:08:06.208Z"
-    },
-    "problemas": [],
-    "versao": 1,
-    "aprovado_em": "2026-11-25T11:08:08.451Z"
-  },
-  "fora_da_agenda": "curto: 21.7 s (mínimo 25 s)"
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-11-25T11:05:59.475Z",
+      "duracao": 21.666667,
+      "tamanho_mb": 4.5,
+      "file_id": "BAACAgEAAxkDAAO2awbBFvH5TmB4QpeQE7XDHn32jHIAAiYKAAL6rjBEBudMbkoS6IY9BA",
+      "telegram_msg": 182,
+      "prompts": [
+        "A close up of a butterfly resting on a green plant leaf",
+        "A butterfly standing on a green leaf with a macro view of its legs showing sensors",
+        "A butterfly touching a green plant leaf with its feet",
+        "A butterfly landing gently on top of a green plant leaf"
+      ],
+      "minutos_producao": 2.2,
+      "voz": "Gemini (Kore)",
+      "trilha": {
+        "arquivo": "propria-espaco.mp3",
+        "id": "propria-espaco",
+        "titulo": "Sabia Não? — espaco",
+        "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+        "licenca": "propria",
+        "fonte": "composta por código, sem direito autoral de terceiros",
+        "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+        "adicionada_em": "2026-11-22T16:08:06.208Z"
+      },
+      "problemas": [],
+      "versao": 1,
+      "aprovado_em": "2026-11-25T11:08:08.451Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

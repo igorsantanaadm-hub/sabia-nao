@@ -1,7 +1,7 @@
 {
   "id": "S261127-3",
   "criada_em": "2026-11-27T10:10:19.587Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "A origem do café",
   "categoria": "comida",
   "nota": 8.7,
@@ -163,6 +163,10 @@
     {
       "ts": "2026-11-27T11:45:39.280Z",
       "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 206,
@@ -173,33 +177,37 @@
   "aprovada_em": "2026-11-27T11:17:06.086Z",
   "producao_pedida": "2026-11-27T11:17:06.086Z",
   "serie_numero": 1,
-  "video": {
-    "produzido_em": "2026-11-27T11:20:58.247Z",
-    "duracao": 36.566667,
-    "tamanho_mb": 8,
-    "file_id": "BAACAgEAAxkDAAPTawlnmWv6q7iukF3z7ASvQZ-tEosAAkwHAAJ4kUhErdtDtZVWIZ89BA",
-    "telegram_msg": 211,
-    "prompts": [
-      "coffee beans and a bush with red coffee cherries in a lush green landscape",
-      "a goat eating red coffee cherries from a bush in Ethiopia",
-      "an old paper document with handwritten notes and a cup of coffee",
-      "nomadic people in a natural landscape",
-      "small energy balls made of coffee fruits and fat on a wooden board"
-    ],
-    "minutos_producao": 1.3,
-    "voz": "Gemini (Kore)",
-    "trilha": {
-      "arquivo": "propria-saltitante.mp3",
-      "id": "propria-saltitante",
-      "titulo": "Sabia Não? — saltitante",
-      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
-      "licenca": "propria",
-      "fonte": "composta por código, sem direito autoral de terceiros",
-      "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
-      "adicionada_em": "2026-11-22T16:08:06.208Z"
-    },
-    "problemas": [],
-    "versao": 1,
-    "aprovado_em": "2026-11-27T11:45:39.280Z"
-  }
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-11-27T11:20:58.247Z",
+      "duracao": 36.566667,
+      "tamanho_mb": 8,
+      "file_id": "BAACAgEAAxkDAAPTawlnmWv6q7iukF3z7ASvQZ-tEosAAkwHAAJ4kUhErdtDtZVWIZ89BA",
+      "telegram_msg": 211,
+      "prompts": [
+        "coffee beans and a bush with red coffee cherries in a lush green landscape",
+        "a goat eating red coffee cherries from a bush in Ethiopia",
+        "an old paper document with handwritten notes and a cup of coffee",
+        "nomadic people in a natural landscape",
+        "small energy balls made of coffee fruits and fat on a wooden board"
+      ],
+      "minutos_producao": 1.3,
+      "voz": "Gemini (Kore)",
+      "trilha": {
+        "arquivo": "propria-saltitante.mp3",
+        "id": "propria-saltitante",
+        "titulo": "Sabia Não? — saltitante",
+        "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+        "licenca": "propria",
+        "fonte": "composta por código, sem direito autoral de terceiros",
+        "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
+        "adicionada_em": "2026-11-22T16:08:06.208Z"
+      },
+      "problemas": [],
+      "versao": 1,
+      "aprovado_em": "2026-11-27T11:45:39.280Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

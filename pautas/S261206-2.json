@@ -1,7 +1,7 @@
 {
   "id": "S261206-2",
   "criada_em": "2026-12-06T09:56:00.149Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "A velocidade das garras do louva-a-deus",
   "categoria": "animais",
   "nota": 8.7,
@@ -175,6 +175,10 @@
     {
       "ts": "2026-12-07T13:59:51.969Z",
       "acao": "(aprovação em lote pedida pelo dono em 07/12)"
+    },
+    {
+      "ts": "2026-12-08T16:25:04.055Z",
+      "acao": "vídeo descartado (estoque limpo a pedido do Igor); pauta guardada"
     }
   ],
   "telegram_msg": 431,
@@ -185,38 +189,42 @@
   "aprovada_em": "2026-12-06T13:29:00.599Z",
   "producao_pedida": "2026-12-06T13:29:00.599Z",
   "serie_numero": 9,
-  "video": {
-    "produzido_em": "2026-12-06T13:59:20.839Z",
-    "duracao": 26.766667,
-    "tamanho_mb": 5.4,
-    "file_id": "BAACAgEAAxkDAAIBtmsVajiB27ZnKPB_cP4opG2o7TvGAAJTCgAC74KoRLzwqxHNylfDPQQ",
-    "telegram_msg": 438,
-    "prompts": [
-      "A close-up of a praying mantis waiting on a green leaf",
-      "A praying mantis in striking pose on a green leaf",
-      "A praying mantis extending its front legs rapidly",
-      "A praying mantis catching a flying insect in mid-air",
-      "A praying mantis perched on a stem watching closely"
-    ],
-    "minutos_producao": 9.3,
-    "voz": "Kokoro (reserva: This operation was aborted)",
-    "trilha": {
-      "arquivo": "propria-saltitante.mp3",
-      "id": "propria-saltitante",
-      "titulo": "Sabia Não? — saltitante",
-      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
-      "licenca": "propria",
-      "fonte": "composta por código, sem direito autoral de terceiros",
-      "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
-      "adicionada_em": "2026-11-22T16:08:06.208Z"
-    },
-    "problemas": [],
-    "avisos_imagem": [
-      "cena 1: aparece um bicho de outra especie que a descricao nao cita",
-      "cena 3: bicho estranho deformado na parte inferior, anatomia incorreta do louva-a-deus"
-    ],
-    "fotos_banco": [],
-    "versao": 1,
-    "aprovado_em": "2026-12-07T13:59:51.969Z"
-  }
+  "videos_descartados": [
+    {
+      "produzido_em": "2026-12-06T13:59:20.839Z",
+      "duracao": 26.766667,
+      "tamanho_mb": 5.4,
+      "file_id": "BAACAgEAAxkDAAIBtmsVajiB27ZnKPB_cP4opG2o7TvGAAJTCgAC74KoRLzwqxHNylfDPQQ",
+      "telegram_msg": 438,
+      "prompts": [
+        "A close-up of a praying mantis waiting on a green leaf",
+        "A praying mantis in striking pose on a green leaf",
+        "A praying mantis extending its front legs rapidly",
+        "A praying mantis catching a flying insect in mid-air",
+        "A praying mantis perched on a stem watching closely"
+      ],
+      "minutos_producao": 9.3,
+      "voz": "Kokoro (reserva: This operation was aborted)",
+      "trilha": {
+        "arquivo": "propria-saltitante.mp3",
+        "id": "propria-saltitante",
+        "titulo": "Sabia Não? — saltitante",
+        "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+        "licenca": "propria",
+        "fonte": "composta por código, sem direito autoral de terceiros",
+        "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
+        "adicionada_em": "2026-11-22T16:08:06.208Z"
+      },
+      "problemas": [],
+      "avisos_imagem": [
+        "cena 1: aparece um bicho de outra especie que a descricao nao cita",
+        "cena 3: bicho estranho deformado na parte inferior, anatomia incorreta do louva-a-deus"
+      ],
+      "fotos_banco": [],
+      "versao": 1,
+      "aprovado_em": "2026-12-07T13:59:51.969Z",
+      "descartado_em": "2026-12-08T16:25:04.055Z",
+      "motivo": "estoque limpo a pedido do Igor"
+    }
+  ]
 }

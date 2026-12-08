@@ -70,3 +70,8 @@
 - S261119-1 (morango) caiu porque o filtro da Cloudflare barrou "morango cortado ao meio" como impróprio (código 8007). Agora, descrição barrada → tenta uma descrição simples do assunto do vídeo → foto de banco; se nada servir, erro claro pedindo "cena N: ...".
 - "Cota esgotada" na conta só do Sabia às 01h36 sem nenhum vídeo antes no dia: provavelmente 429 de servidor cheio, não de cota (o log não guardava a resposta). Agora só o código 4006 (cota do dia) pausa a produção; o 3040 espera 30 s e tenta de novo. O log passa a mostrar a resposta da Cloudflare.
 - Cota esgotada de verdade não deixa mais ❌ no Actions (já avisa no Telegram e tenta sozinho). 90 testes.
+
+## 08/12/2026 — menos falha na produção, sem aviso de tentativa e estoque limpo (pedido do Igor)
+- Causa das falhas de 05-07/12: o robô produzia todo vídeo aprovado (26 parados no estoque) e a cota grátis de imagens da Cloudflare acabava. Agora `estoque_max: 3`: com 3 vídeos prontos sem horário, as pautas aprovadas esperam a vez.
+- Tentativa que falhou não manda mais mensagem (nem cota, nem "refazendo"): espera `espera_falha_horas` e tenta de novo; na 3ª falha (`falhas_producao_max`) a pauta vai para /guardadas. Erro no log e no histórico da pauta.
+- Estoque limpo: os 26 vídeos aprovados sem horário foram descartados e as pautas viraram "guardada" (vídeo antigo em `videos_descartados`). Os 4 já agendados ficaram. 92 testes.

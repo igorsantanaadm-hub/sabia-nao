@@ -694,13 +694,12 @@ async function principal() {
   // pede a produção dos vídeos (ela começa depois que esta leitura salvar tudo no repositório).
   // Rede de segurança: se há pauta esperando vídeo e nenhuma produção rodando (o GitHub cancelou), pede de novo.
   const pr = require('./producao');
-  const fila = pr.filaDeProducao(todasPautas());
+  const fila = pr.filaDeProducao(todasPautas(), cfg);
   const pausa = pr.cotaPausada();
   if (pausa && (produzir || fila.length)) {
     // cota de imagens da Cloudflare esgotada há pouco: não adianta chamar (falharia em 1 minuto)
     c.log('cota de imagens esgotada: produção em espera até ' + c.horaBR(pausa));
-    if (produzir) await c.telegram('🖼️ A cota grátis de imagens da Cloudflare acabou. O vídeo fica na fila e o robô ' +
-      'tenta de novo sozinho depois das ' + c.horaBR(pausa) + '.');
+    // 08/12: sem mensagem (o Igor não quer aviso de tentativa); o robô tenta de novo sozinho
   } else if (produzir || (fila.length && !(await producaoRodando()))) {
     if (!produzir) c.log('há ' + fila.length + ' pauta(s) esperando vídeo e nenhuma produção rodando: chamando');
     if (!(await c.dispararWorkflow('producao.yml', {})))
