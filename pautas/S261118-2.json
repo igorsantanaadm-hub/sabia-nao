@@ -124,6 +124,10 @@
     {
       "ts": "2026-12-07T13:59:51.798Z",
       "acao": "(aprovação em lote pedida pelo dono em 07/12)"
+    },
+    {
+      "ts": "2026-12-08T15:22:57.400Z",
+      "acao": "revisor: refazer vídeo (curto demais: 24.1 s · imagem com defeito depois da conferência: gancho: presenca de animais bizarros ao fundo que nao foram pedidos, falta de papel ·)"
     }
   ],
   "telegram_msg": 61,
@@ -131,5 +135,19 @@
     61
   ],
   "aprovada_em": "2026-12-07T13:59:51.798Z",
-  "producao_pedida": "2026-12-07T13:59:51.798Z"
+  "producao_pedida": "2026-12-08T15:22:57.400Z",
+  "serie_numero": null,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "curto demais: 24.1 s",
+      "imagem com defeito depois da conferência: gancho: presenca de animais bizarros ao fundo que nao foram pedidos, falta de papel",
+      "imagem com defeito depois da conferência: cena 1: aparecem bichos não citados na descrição",
+      "imagem com defeito depois da conferência: cena 2: presenca de animais estranhos nao citados na descricao, bichos com anatomia errada e fundidos",
+      "imagem com defeito depois da conferência: cena 3: aparecem bichos estranhos que a descrição não cita",
+      "imagem com defeito depois da conferência: cena 4: aparece bichos não citados na descrição",
+      "no vídeo: No segundo 2, o texto na tela diz 1748 mas o áudio fala 1770."
+    ],
+    "trocas": []
+  }
 }
