@@ -160,6 +160,10 @@
     {
       "ts": "2026-11-21T23:55:46.128Z",
       "acao": "agendado para 2026-11-22T15:00:00.000Z"
+    },
+    {
+      "ts": "2026-12-08T04:35:14.274Z",
+      "acao": "fora da agenda automática: curto: 15.5 s (mínimo 25 s)"
     }
   ],
   "telegram_msg": 101,
@@ -189,5 +193,6 @@
     "aprovado_em": "2026-11-21T23:48:08.367Z"
   },
   "redes": {},
-  "falhas_publicacao": 0
+  "falhas_publicacao": 0,
+  "fora_da_agenda": "curto: 15.5 s (mínimo 25 s)"
 }

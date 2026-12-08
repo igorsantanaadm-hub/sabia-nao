@@ -146,6 +146,10 @@
     {
       "ts": "2026-12-07T13:59:51.765Z",
       "acao": "(aprovação em lote pedida pelo dono em 07/12)"
+    },
+    {
+      "ts": "2026-12-08T04:35:14.272Z",
+      "acao": "fora da agenda automática: curto: 18.1 s (mínimo 25 s)"
     }
   ],
   "telegram_msg": 39,
@@ -172,5 +176,6 @@
     ],
     "versao": 1,
     "aprovado_em": "2026-12-07T13:59:51.758Z"
-  }
+  },
+  "fora_da_agenda": "curto: 18.1 s (mínimo 25 s)"
 }

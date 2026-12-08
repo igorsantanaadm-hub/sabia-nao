@@ -121,6 +121,10 @@
     {
       "ts": "2026-12-07T15:20:27.653Z",
       "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-08T04:35:14.273Z",
+      "acao": "fora da agenda automática: curto: 14.9 s (mínimo 25 s)"
     }
   ],
   "aprovada_em": "2026-12-07T13:59:51.788Z",
@@ -162,5 +166,6 @@
   },
   "mensagens": [
     457
-  ]
+  ],
+  "fora_da_agenda": "curto: 14.9 s (mínimo 25 s)"
 }

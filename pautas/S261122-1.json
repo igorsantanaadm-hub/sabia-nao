@@ -179,6 +179,10 @@
     {
       "ts": "2026-11-22T10:08:06.289Z",
       "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-08T04:35:14.274Z",
+      "acao": "fora da agenda automática: curto: 20.0 s (mínimo 25 s)"
     }
   ],
   "telegram_msg": 124,
@@ -209,5 +213,6 @@
     "aprovado_em": "2026-11-22T10:08:06.289Z"
   },
   "redes": {},
-  "falhas_publicacao": 0
+  "falhas_publicacao": 0,
+  "fora_da_agenda": "curto: 20.0 s (mínimo 25 s)"
 }
