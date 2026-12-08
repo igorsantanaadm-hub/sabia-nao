@@ -330,14 +330,15 @@ async function principal() {
       const { novo, avisar } = marcarCota(c.lerJson(ARQ_COTA, null), new Date().toISOString());
       c.salvarJson(ARQ_COTA, novo);
       const horas = c.lerConfig().pausa_cota_imagens_horas || 4;
-      c.log('cota de imagens esgotada: ' + (avisar ? 'avisando no Telegram' : 'já avisado, sem nova mensagem'));
+      c.log('cota de imagens esgotada (' + String(e.message).slice(0, 200) + '): ' + (avisar ? 'avisando no Telegram' : 'já avisado, sem nova mensagem'));
       if (avisar) await c.telegram('🖼️ Acabou a cota grátis de imagens da Cloudflare.\n' +
         (pauta ? 'O vídeo ' + pauta.id + ' ficou em espera. ' : '') +
         'O robô tenta de novo sozinho a cada ' + horas + ' h (a cota volta em até 24 h). Você não precisa fazer nada.')
         .catch(x => c.log('não consegui avisar no Telegram: ' + x.message));
-    } else {
-      await c.avisarErro('produção do vídeo' + (pauta ? ' (' + pauta.id + ')' : ''), e);
+      // não é defeito: termina sem ❌ no Actions (o passo de salvar grava a espera no repositório)
+      process.exit(0);
     }
+    await c.avisarErro('produção do vídeo' + (pauta ? ' (' + pauta.id + ')' : ''), e);
     process.exit(1);
   }
 }

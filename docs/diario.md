@@ -65,3 +65,8 @@
 - Publicação automática todo dia às 10h e 19h (`edicoes`, no lugar de `horarios` por dia da semana). Estoque = vídeos aprovados sem rede e sem agendamento; o robô agenda o próximo horário livre (folga de 3 h de agendamentos à mão), do mais antigo aprovado ao mais novo, até `agenda_vagas: 4` à frente (Buffer grátis: 10 por canal), usando o despertador do Worker e o Buffer automático. Curtos (< `agenda_min_seg`, vazio = 25 s) ficam de fora: no estoque de hoje são 12 (não 5: os de 20-24 s de novembro também caem). Cancelar um agendamento tira o vídeo da agenda automática.
 - Saíram: "🚀 no ar", "📊 Uso desta rodada", o resumo das 21h37 (vira alerta só com problema: token da Meta, permissão, produção travada, agenda vazia; as métricas continuam gravadas) e o "📦 Lote… nada a fazer". Falha de rede continua com ⚠️.
 - Teste do visual que falhava só no Windows (caminho /tmp) corrigido. 88 testes.
+
+## 08/12/2026 — erros da produção de vídeo (imagens da Cloudflare)
+- S261119-1 (morango) caiu porque o filtro da Cloudflare barrou "morango cortado ao meio" como impróprio (código 8007). Agora, descrição barrada → tenta uma descrição simples do assunto do vídeo → foto de banco; se nada servir, erro claro pedindo "cena N: ...".
+- "Cota esgotada" na conta só do Sabia às 01h36 sem nenhum vídeo antes no dia: provavelmente 429 de servidor cheio, não de cota (o log não guardava a resposta). Agora só o código 4006 (cota do dia) pausa a produção; o 3040 espera 30 s e tenta de novo. O log passa a mostrar a resposta da Cloudflare.
+- Cota esgotada de verdade não deixa mais ❌ no Actions (já avisa no Telegram e tenta sozinho). 90 testes.

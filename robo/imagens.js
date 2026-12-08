@@ -25,6 +25,10 @@ function contaImagens(env = process.env) {
   return { conta: c.segredo('CF_ACCOUNT_ID'), token: c.segredo('CF_API_TOKEN'), nome: 'conta dividida', segredos: 'CF_API_TOKEN e CF_ACCOUNT_ID' };
 }
 
+// respostas da Cloudflare (texto do corpo do erro)
+const ehCotaDoDia = texto => /"code"\s*:\s*4006|daily free allocation|neurons/i.test(String(texto));
+const ehBarradaComoImpropria = texto => /"code"\s*:\s*8007|NSFW/i.test(String(texto));
+
 async function gerarImagem(prompt, destino, { seed, passos } = {}) {
   passos = passos || c.lerConfig().passos_imagem || 4;
   const cf = contaImagens();
@@ -47,12 +51,17 @@ async function gerarImagem(prompt, destino, { seed, passos } = {}) {
       fs.writeFileSync(destino, Buffer.from(b64, 'base64'));
       return destino;
     }
-    ultimo = 'HTTP ' + r.status + ' ' + String(await r.text()).slice(0, 200);
+    const texto = String(await r.text());
+    ultimo = 'HTTP ' + r.status + ' ' + texto.slice(0, 200);
     if (r.status === 401 || r.status === 403) throw new Error('Cloudflare: ' + ultimo + ' → confira os segredos ' + cf.segredos);
-    if (r.status === 429) throw new Error('Cloudflare: ' + ultimo + ' → acabou a cota grátis de imagens (volta em até 24 h)');
-    await c.dormir(5000 * t);
+    // 08/12: o filtro da Cloudflare às vezes barra descrição inocente ("morango cortado ao meio") como imprópria.
+    // Não adianta repetir o mesmo texto: quem chamou troca a descrição ou usa foto de banco.
+    if (ehBarradaComoImpropria(texto)) { const e = new Error('Cloudflare: ' + ultimo); e.impropria = true; throw e; }
+    // 429 é de dois tipos: cota do dia acabou (código 4006) ou servidor cheio no momento (3040). Só o primeiro é cota.
+    if (r.status === 429 && ehCotaDoDia(texto)) throw new Error('Cloudflare: ' + ultimo + ' → acabou a cota grátis de imagens (volta em até 24 h)');
+    await c.dormir((r.status === 429 ? 30000 : 5000) * t);
   }
-  throw new Error('Cloudflare: ' + ultimo);
+  throw new Error('Cloudflare: sem resposta boa em 3 tentativas (' + ultimo + ')');
 }
 
 // ------------------------------------------------------------------ conferência da imagem
@@ -136,14 +145,27 @@ async function fotoDeBanco(termo, destino, prompt, cfg, { buscar = buscarFotos, 
 // Gera a imagem e confere. Devolve { arquivo, tentativas, problemas, foto } (problemas vazio = imagem aprovada ou sem conferir;
 // foto = dados da foto de banco, quando ela entrou no lugar da IA). busca = termo de reserva para a foto (ex.: o assunto_visual).
 // gerar, conferir e banco podem ser trocados nos testes (rodam sem internet).
+// descrição curta e neutra a partir do assunto do vídeo (usada quando o filtro barra a descrição da cena)
+const descricaoSimples = assunto => 'A friendly educational illustration about ' + String(assunto || '').trim();
+
 async function gerarConferida(prompt, destino, { cfg, busca, gerar = gerarImagem, conferir = conferirImagem, banco = fotoDeBanco } = {}) {
   cfg = cfg || c.lerConfig();
   const usar = cfg.conferir_imagens !== false && !CONFERENCIA.desligada;
   const max = usar ? Math.max(1, Math.min(8, Number(cfg.tentativas_imagem) || 3)) : 1;
   let problemas = [];
   let buscaFoto = '';
+  let gerou = false;
+  let barrada = false;   // o filtro da Cloudflare barrou a descrição: tenta uma descrição simples e depois a foto de banco
   for (let t = 1; t <= max; t++) {
-    await gerar(t === 1 ? prompt : prompt + REFORCO, destino);
+    try {
+      await gerar(barrada ? descricaoSimples(busca) : (t === 1 ? prompt : prompt + REFORCO), destino);
+      gerou = true;
+    } catch (e) {
+      if (!e.impropria) throw e;
+      c.log('descrição barrada pelo filtro da Cloudflare (tentativa ' + t + '): ' + e.message.slice(0, 160));
+      if (barrada || !String(busca || '').trim()) { barrada = true; problemas = ['o filtro da Cloudflare barrou a descrição']; break; }
+      barrada = true; continue;
+    }
     if (!usar || CONFERENCIA.desligada) return { arquivo: destino, tentativas: t, problemas: [] };
     let v;
     try { v = await conferir(destino, prompt, cfg); } catch (e) {
@@ -165,7 +187,8 @@ async function gerarConferida(prompt, destino, { cfg, busca, gerar = gerarImagem
       } catch (e) { c.log('fotos de banco indisponíveis (' + e.message + ')'); break; }
     }
   }
+  if (!gerou) throw new Error('imagem barrada pelo filtro da Cloudflare e sem foto de banco que sirva: troque a cena respondendo "cena N: ..." (' + prompt.slice(0, 80) + ')');
   return { arquivo: destino, tentativas: max, problemas };   // fica a última da IA, com o aviso no Telegram
 }
 
-module.exports = { contaImagens, gerarImagem, gerarConferida, conferirImagem, lerVeredito, filtrarFotos, fotoDeBanco, USO, ESTILO, REFORCO, CONFERENCIA };
+module.exports = { ehCotaDoDia, ehBarradaComoImpropria, descricaoSimples, contaImagens, gerarImagem, gerarConferida, conferirImagem, lerVeredito, filtrarFotos, fotoDeBanco, USO, ESTILO, REFORCO, CONFERENCIA };

@@ -1095,6 +1095,28 @@ async function testesAssincronos() {
     assert.strictEqual(f2.pedidos.length, 1);
     im.CONFERENCIA.desligada = false;
   });
+  await ta('descrição barrada pelo filtro da Cloudflare (morango, 08/12): tenta descrição simples do assunto', async () => {
+    im.CONFERENCIA.desligada = false;
+    const pedidos = [];
+    const barrar = () => { const e = new Error('Cloudflare: HTTP 400 NSFW'); e.impropria = true; return e; };
+    const gerar = async (p, d) => { pedidos.push(p); if (pedidos.length === 1) throw barrar(); return d; };
+    const res = await im.gerarConferida('a strawberry cut in half', 'x.jpg', { cfg: cfgImg(), busca: 'strawberry', gerar, conferir: async () => ({ aprovada: true, problemas: [] }) });
+    assert.deepStrictEqual(res.problemas, []);
+    assert.strictEqual(pedidos[1], im.descricaoSimples('strawberry'));
+    // barrada de novo e sem foto de banco: erro claro (não fica vídeo sem imagem)
+    const sempre = async p => { throw barrar(); };
+    await assert.rejects(im.gerarConferida('a strawberry', 'x.jpg', { cfg: cfgImg(), busca: 'strawberry', gerar: sempre }), /filtro da Cloudflare/);
+    // com foto de banco que sirva: usa a foto
+    const foto = { pagina: 'https://exemplo/foto' };
+    const r2 = await im.gerarConferida('a strawberry', 'x.jpg', { cfg: cfgImg({ fotos_banco: true }), busca: 'strawberry', gerar: sempre, banco: async () => foto });
+    assert.strictEqual(r2.foto, foto);
+  });
+  await ta('erros da Cloudflare: cota do dia (4006) é diferente de servidor cheio (3040) e de filtro (8007)', async () => {
+    assert.ok(im.ehCotaDoDia('{"errors":[{"message":"you have used up your daily free allocation of 10,000 neurons","code":4006}]}'));
+    assert.ok(!im.ehCotaDoDia('{"errors":[{"message":"Capacity temporarily exceeded","code":3040}]}'));
+    assert.ok(im.ehBarradaComoImpropria('{"errors":[{"message":"AiError: Input prompt contains NSFW content.","code":8007}]}'));
+    assert.ok(!im.ehBarradaComoImpropria('{"errors":[{"code":3040}]}'));
+  });
   await ta('conferir_imagens: false no config = gera uma vez e não confere', async () => {
     const f = falso([]);
     const res = await im.gerarConferida('a goat', 'x.jpg', { cfg: cfgImg({ conferir_imagens: false }), gerar: f.gerar, conferir: f.conferir });
