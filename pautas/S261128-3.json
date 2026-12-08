@@ -116,7 +116,7 @@
       {
         "fala": "Ele surgiu na Índia por volta do século seis depois de Cristo.",
         "tela": "Século VI na Índia",
-        "imagem_prompt": "An old Indian map and ancient artifacts representing the sixth century"
+        "imagem_prompt": "An ancient map of India from the sixth century showing old trade routes"
       },
       {
         "fala": "O jogo simulava as quatro divisões do exército indiano.",
@@ -160,6 +160,10 @@
     {
       "ts": "2026-12-07T13:59:51.898Z",
       "acao": "(aprovação em lote pedida pelo dono em 07/12)"
+    },
+    {
+      "ts": "2026-12-08T19:58:41.422Z",
+      "acao": "revisor: refazer vídeo (curto demais: 22.7 s · imagem com defeito depois da conferência: cena 2: letras e palavras visíveis, mapa contém animais estranhos em vez de artefatos)"
     }
   ],
   "telegram_msg": 222,
@@ -167,5 +171,18 @@
     222
   ],
   "aprovada_em": "2026-12-07T13:59:51.898Z",
-  "producao_pedida": "2026-12-07T13:59:51.898Z"
+  "producao_pedida": "2026-12-08T19:58:41.422Z",
+  "serie_numero": 3,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "curto demais: 22.7 s",
+      "imagem com defeito depois da conferência: cena 2: letras e palavras visíveis, mapa contém animais estranhos em vez de artefatos",
+      "imagem com defeito depois da conferência: cena 3: aparece um animal estranho sem rider e formato incorreto",
+      "no vídeo: A cena 2 mostra um mapa com animais em vez de representar a Índia no século VI d.C."
+    ],
+    "trocas": [
+      "cena 2: An ancient map of India from the sixth century showing old trade routes"
+    ]
+  }
 }
