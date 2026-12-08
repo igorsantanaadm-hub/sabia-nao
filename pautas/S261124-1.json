@@ -220,7 +220,7 @@
     "versao": 1,
     "aprovado_em": "2026-11-24T11:24:56.791Z"
   },
-  "agendado": "2026-12-08T22:21:05.435Z",
+  "agendado": "2026-12-08T22:41:58.343Z",
   "buffer_auto": {
     "tiktok": {
       "id": "6b1789052b7208a761478b0a",
@@ -242,5 +242,5 @@
       "quando": "2026-12-08T22:01:05.433Z"
     }
   },
-  "falhas_publicacao": 1
+  "falhas_publicacao": 2
 }
