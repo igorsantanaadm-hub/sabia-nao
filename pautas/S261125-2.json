@@ -153,6 +153,10 @@
     {
       "ts": "2026-12-07T13:59:51.859Z",
       "acao": "(aprovação em lote pedida pelo dono em 07/12)"
+    },
+    {
+      "ts": "2026-12-08T19:50:10.077Z",
+      "acao": "revisor: refazer vídeo (curto demais: 16.7 s · no vídeo: No segundo 2, a imagem mostra um inseto amarelo parecido com uma vespa ou abelha em vez de um grilo.)"
     }
   ],
   "telegram_msg": 177,
@@ -160,5 +164,16 @@
     177
   ],
   "aprovada_em": "2026-12-07T13:59:51.859Z",
-  "producao_pedida": "2026-12-07T13:59:51.859Z"
+  "producao_pedida": "2026-12-08T19:50:10.077Z",
+  "serie_numero": null,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "curto demais: 16.7 s",
+      "no vídeo: No segundo 2, a imagem mostra um inseto amarelo parecido com uma vespa ou abelha em vez de um grilo."
+    ],
+    "trocas": [
+      "cena 1: A detailed close up of a cricket head from the front with no visible ears"
+    ]
+  }
 }
