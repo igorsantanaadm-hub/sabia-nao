@@ -998,6 +998,8 @@ t('revisor: textos curtos para o Telegram (sozinho e sombra)', () => {
 });
 
 // ================================================================== agenda automática 10h/19h (07/12/2026)
+// os testes da agenda usam o mínimo padrão (duracao_min_seg), qualquer que seja o agenda_min_seg do config.yml
+const cfgAgenda = Object.assign({}, cfg, { agenda_min_seg: '' });
 t('agenda automática: estoque do mais antigo para o mais novo, até 4 agendados, curtos ficam de fora', () => {
   const agora = new Date('2026-12-07T16:00:00Z');   // segunda 13h em Brasília
   const vid = (id, aprovado, duracao, extra) => Object.assign(pautaTeste(), { id, status: 'video_aprovado',
@@ -1015,7 +1017,7 @@ t('agenda automática: estoque do mais antigo para o mais novo, até 4 agendados
     vid('S261203-3', '2026-12-03T12:00:00Z', 31.7, { fora_da_agenda: 'você cancelou o agendamento' }),
     Object.assign(pautaTeste(), { id: 'S261207-1', status: 'com_video', video: { duracao: 30 } }),   // ainda não aprovado
   ];
-  const plano = agd.planoAgenda(pautas, cfg, agora);
+  const plano = agd.planoAgenda(pautas, cfgAgenda, agora);
   assert.deepStrictEqual(plano.curtos, ['S261115-4']);
   // 1 já agendado → sobram 3 vagas; seg 19h, (ter 10h está a 2 h do agendado das 12h) ter 19h, qua 10h
   assert.deepStrictEqual(plano.agendar, [
@@ -1027,15 +1029,15 @@ t('agenda automática: estoque do mais antigo para o mais novo, até 4 agendados
   assert.strictEqual(plano.agendados, 4);
   // com 4 agendados no futuro, não agenda mais nada (Buffer grátis: 10 posts na fila)
   const cheio = pautas.concat([1, 2, 3].map(i => vid('S26113' + i + '-9', '2026-11-30T10:00:00Z', 30, { agendado: '2026-12-1' + i + 'T13:00:00.000Z' })));
-  assert.deepStrictEqual(agd.planoAgenda(cheio, cfg, agora).agendar, []);
-  assert.deepStrictEqual(agd.planoAgenda(pautas, Object.assign({}, cfg, { agenda_vagas: 2 }), agora).agendar.map(x => x.id), ['S261124-1']);
+  assert.deepStrictEqual(agd.planoAgenda(cheio, cfgAgenda, agora).agendar, []);
+  assert.deepStrictEqual(agd.planoAgenda(pautas, Object.assign({}, cfgAgenda, { agenda_vagas: 2 }), agora).agendar.map(x => x.id), ['S261124-1']);
 });
 
 t('agenda automática: /fila mostra agendados, estoque e quem ficou de fora; aprovação fala da agenda', () => {
   const agora = new Date('2026-12-07T16:00:00Z');
   const ps = [Object.assign(pautaTeste(), { id: 'S261124-1', status: 'video_aprovado', video: { duracao: 30 }, agendado: '2026-12-07T22:00:00.000Z' }),
     Object.assign(pautaTeste(), { id: 'S261126-1', status: 'video_aprovado', video: { duracao: 30 } }),
-    Object.assign(pautaTeste(), { id: 'S261115-4', status: 'video_aprovado', video: { duracao: 18 }, fora_da_agenda: 'curto' })];
+    Object.assign(pautaTeste(), { id: 'S261115-4', status: 'video_aprovado', video: { duracao: 5 }, fora_da_agenda: 'curto' })];   // 5 s: curto com qualquer agenda_min_seg do config.yml
   const txt = k.resumoFila(ps, agora);
   assert.ok(txt.includes('1 agendado(s)') && txt.includes('S261124-1') && txt.includes('estoque: 1') && txt.includes('fora da agenda: S261115-4'), txt);
   const p = Object.assign(pautaTeste(), { status: 'com_video', video: { duracao: 30 } });
@@ -1048,11 +1050,11 @@ t('agenda automática: curto marcado volta se o mínimo da agenda baixar; cancel
     fora_da_agenda: 'curto: 20.0 s (mínimo 25 s)' });
   const cancelado = Object.assign(pautaTeste(), { id: 'S261122-2', status: 'video_aprovado', video: { duracao: 30, aprovado_em: '2026-11-22T10:00:00Z' },
     fora_da_agenda: 'você cancelou o agendamento' });
-  const p25 = agd.planoAgenda([curto, cancelado], cfg, agora);
+  const p25 = agd.planoAgenda([curto, cancelado], cfgAgenda, agora);
   assert.deepStrictEqual([p25.curtos, p25.agendar], [[], []], 'já marcado: não avisa de novo');
-  const p20 = agd.planoAgenda([curto, cancelado], Object.assign({}, cfg, { agenda_min_seg: 20 }), agora);
+  const p20 = agd.planoAgenda([curto, cancelado], Object.assign({}, cfgAgenda, { agenda_min_seg: 20 }), agora);
   assert.deepStrictEqual(p20.agendar.map(x => x.id), ['S261122-1']);
-  assert.strictEqual(agd.minimoAgenda(cfg), cfg.duracao_min_seg);
+  assert.strictEqual(agd.minimoAgenda(cfgAgenda), cfgAgenda.duracao_min_seg);
 });
 
 async function testesAssincronos() {

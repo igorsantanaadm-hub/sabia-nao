@@ -82,7 +82,7 @@ edicoes:
 # do mais antigo aprovado para o mais novo. Vídeo mais curto que agenda_min_seg fica de fora (avisado 1 vez).
 agenda_automatica: true           # false = só agenda quando você toca nos botões do vídeo
 agenda_vagas: 4                   # quantas publicações ficam agendadas à frente (o Buffer grátis aceita 10 posts na fila por canal)
-agenda_min_seg:                   # vazio = usa duracao_min_seg (25). Ex.: 20 deixa entrar os vídeos de 20-24 s de novembro
+agenda_min_seg: 10                # 08/12/2026: o Igor pediu para todos os vídeos aprovados entrarem na fila (os de nov. têm 14-24 s); vazio = duracao_min_seg (25)
 
 # ---------------------------------------------------------------- agente revisor (o editor do canal)
 # sozinho  = o robô aprova/descarta pautas e vídeos sem você (mensagens curtas, sem botões de aprovação)
