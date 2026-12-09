@@ -111,6 +111,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
   const imagens = [];
   const avisosImagem = [];   // imagens que continuaram com defeito depois de todas as tentativas
   const fotosBanco = [];     // fotos de banco que entraram no lugar da IA (guardadas na pauta, com o link)
+  const fotosUsadas = new Set();   // 09/12: a mesma foto real não aparece duas vezes no vídeo
   for (const [i, p] of prompts.entries()) {
     const destino = path.join(pasta, 'img' + i + '.jpg');
     const pronta = (opcoes.imagensProntas || {})[i];
@@ -125,7 +126,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
       continue;
     }
     c.log('2/4 imagem ' + (i + 1) + '/' + prompts.length);
-    const feita = await im.gerarConferida(p, destino, { busca: k.assunto_visual });
+    const feita = await im.gerarConferida(p, destino, { busca: k.assunto_visual, evitar: fotosUsadas });
     imagens.push(feita.arquivo);
     if (feita.foto) fotosBanco.push(Object.assign({ imagem: i ? 'cena ' + i : 'gancho' }, feita.foto));
     if (feita.problemas.length) avisosImagem.push((i ? 'cena ' + i : 'gancho') + ': ' + feita.problemas.join(', '));

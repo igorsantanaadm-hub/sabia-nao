@@ -246,6 +246,9 @@ function legendaRede(pauta, rede) {
   linhas.push('');
   if (rede === 'youtube') { linhas.push('Fontes:'); for (const f of fontes) linhas.push('• ' + f.dominio + ' — ' + f.url); }
   else linhas.push('Fontes: ' + fontes.map(f => f.dominio.replace(/^www\./, '')).join(', '));
+  // 09/12: fotos reais com licença CC BY / CC BY-SA pedem crédito do autor
+  const creditos = require('./fotos').creditosDaLegenda((pauta.video && pauta.video.fotos_banco) || []);
+  if (creditos.length) linhas.push('', 'Imagens: ' + creditos.join(' · '));
   linhas.push('', AVISO_IA, '', hashtagsFinais(k.hashtags).join(' '));
   let texto = linhas.join('\n');
   if (rede === 'youtube') texto = texto.replace(/[<>]/g, '');   // o YouTube recusa descrição com < ou >

@@ -105,6 +105,8 @@ Reprove (aprovada = false) se acontecer qualquer um destes:
 - anatomia errada: bicho com duas cabeças, corpos grudados ou fundidos, patas, olhos ou chifres a mais ou a menos,
   cara deformada, pescoço emendado em outro bicho;
 - letras, palavras, números ou logotipos visíveis.
+- FOTO com o rosto de uma pessoa de verdade aparecendo, marca de água ou foto de produto com marca (o canal não mostra pessoas reais nem marcas);
+- FOTO que não mostra o que a CENA descreve (ex.: a cena pede o bicho comendo e a foto mostra só a paisagem).
 Estilo de desenho, cores, enquadramento e pequenos detalhes que não mudam o sentido NÃO são motivo para reprovar.
 Em "problemas", escreva cada problema em português, curto (ex.: "cabra com duas cabeças"). Aprovada = lista vazia.
 A imagem pode ser desenho ou FOTO de verdade: as duas servem, desde que mostrem o que a descrição pede.

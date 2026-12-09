@@ -77,6 +77,12 @@ estoque_max: 3                    # 08/12: com 3 vídeos prontos esperando horá
 falhas_producao_max: 3            # 08/12: falhou a produção, o robô tenta de novo sem avisar; depois de 3 falhas a pauta vai para /guardadas
 espera_falha_horas: 1             # quanto tempo espera entre uma tentativa que falhou e a próxima
 fotos_banco: true                 # se a IA não acertar, procura uma foto em domínio público no Openverse (grátis, sem chave)
+# 09/12/2026 (pedido do Igor): FOTO REAL PRIMEIRO. Para cada imagem, procura uma foto de verdade nos bancos grátis,
+# o Gemini confere se ela mostra o que a cena pede, e só usa IA (FLUX) se nenhuma servir. false = volta a ser só IA.
+foto_primeiro: true
+ordem_fotos: [wikimedia, pixabay, openverse]   # pixabay só entra com o segredo PIXABAY_API_KEY (grátis)
+licencas_foto: [pd, by, by-sa]     # pd = domínio público/CC0. by e by-sa pedem crédito: vai na legenda ("Imagens: ..."). Nunca NC nem ND
+fotos_conferencias: 4              # no máximo X fotos conferidas por imagem (cada uma é 1 pedido ao Gemini); depois disso, IA
 
 # ---------------------------------------------------------------- publicação
 # Edições do canal (decisão de 07/12): duas por dia, TODO dia, às 10h e às 19h (antes: 12h/19h alternando por dia).

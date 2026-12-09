@@ -14,3 +14,5 @@
 | Buffer (YouTube e TikTok, agendamento manual com o lote de sábado) | Free | 3 canais, 10 posts na fila por canal; sem cartão | 21/11/2026 |
 | Openverse (trilhas e, desde 04/12, fotos de reserva em domínio público) | grátis, sem chave | limite anônimo por dia/minuto; trilhas ~10 buscas por semana + fotos só quando a IA erra (1–2 buscas e até 4 downloads por imagem) | 22/11/2026 |
 | YouTube Data API v3 (inscritos do canal, 1 consulta/dia, desde 04/12/2026) | grátis, sem cartão (chave YOUTUBE_API_KEY) | 10.000 unidades/dia | 04/12/2026 |
+| Fotos reais (09/12): Wikimedia Commons e Openverse | grátis, sem chave | Openverse ~1.000 pedidos/dia; Wikimedia sem limite prático para esse uso | 09/12/2026 |
+| Pixabay (fotos) | grátis, chave PIXABAY_API_KEY (opcional; a mesma do Giro 60) | 100 pedidos/minuto | 09/12/2026 |

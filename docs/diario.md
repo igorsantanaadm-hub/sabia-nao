@@ -81,3 +81,9 @@
 - `video.conferir`: o mínimo agora é `agenda_min_seg` (10 s, decisão do Igor de 08/12), não mais 25 s.
 - `revisor.decidirVideo`: problema só de arquivo (curto, sem áudio...) não refaz (decide já). Refazer só quando há imagem para trocar.
 - Novo `robo/acervo.js` (trazido do Giro 60): imagem aprovada fica no cache do Actions (`.acervo/`, `acervo_dias: 3`); o refazer reaproveita e só gera a trocada ou a com defeito. Defeito visto sem indicar a cena → gera todas. 94 testes.
+
+## 09/12/2026 — foto real primeiro (pedido do Igor)
+- Em 31 vídeos nenhuma foto de banco tinha entrado: a reserva (Openverse, só domínio público, mínimo 700 px nos dois lados) quase nunca achava. Toda imagem era de IA, com bicho deformado, refazer e cota esgotada.
+- Novo `robo/fotos.js` (bancos do Giro 60): para cada imagem, procura antes uma foto em Wikimedia Commons, Pixabay (só com PIXABAY_API_KEY) e Openverse; o Gemini confere contra a descrição da cena (até `fotos_conferencias: 4`); nenhuma serviu → IA, como antes. A mesma foto não repete no vídeo.
+- Licenças: domínio público, CC BY e CC BY-SA (`licencas_foto`); as CC BY entram com crédito na legenda ("Imagens: …"). Conferência: reprova foto com rosto de pessoa real, marca de água ou marca. `foto_primeiro: false` volta a ser só IA.
+- Teste real: 5 de 6 assuntos acharam foto (Hyperion e polvo no Wikimedia, urso-polar, morango e grilo no Openverse). 99 testes.

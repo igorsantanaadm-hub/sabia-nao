@@ -1123,7 +1123,7 @@ t('agenda automática: curto marcado volta se o mínimo da agenda baixar; cancel
 async function testesAssincronos() {
   const im = require('./imagens');
   const ta = async (nome, f) => { await f(); n++; console.log('✅ ' + nome); };
-  const cfgImg = extra => Object.assign({}, cfg, { conferir_imagens: true, tentativas_imagem: 3, fotos_banco: false }, extra);
+  const cfgImg = extra => Object.assign({}, cfg, { conferir_imagens: true, tentativas_imagem: 3, fotos_banco: false, foto_primeiro: false }, extra);
   const falso = respostas => {
     const pedidos = []; let i = 0;
     return { pedidos, gerar: async (p, d) => { pedidos.push(p); return d; },
@@ -1222,5 +1222,77 @@ async function testesAssincronos() {
   });
 }
 
-testesAssincronos().then(() => console.log('\n' + n + ' testes passaram.'))
+// ------------------------------------------------------------------ foto real primeiro (09/12)
+async function testesFotos() {
+  const ft = require('./fotos');
+  const im = require('./imagens');
+  const ta = async (nome, f) => { await f(); n++; console.log('✅ ' + nome); };
+  t('fotos: licenças livres (domínio público, CC BY, CC BY-SA); NC e ND nunca', () => {
+    assert.strictEqual(ft.tipoLicenca('cc0'), 'pd');
+    assert.strictEqual(ft.tipoLicenca('Public domain'), 'pd');
+    assert.strictEqual(ft.tipoLicenca('CC BY-SA 4.0'), 'by-sa');
+    assert.strictEqual(ft.tipoLicenca('cc-by-2.0'), 'by');
+    assert.strictEqual(ft.tipoLicenca('CC BY-NC 2.0'), null);
+    assert.strictEqual(ft.tipoLicenca('by-nd'), null);
+    assert.ok(!ft.licencaAceita('CC BY-SA 4.0', { licencas_foto: ['pd'] }), 'config pode aceitar só domínio público');
+    assert.strictEqual(ft.nomeLicenca('cc-by-sa-4.0'), 'CC BY-SA 4.0');
+    assert.deepStrictEqual(ft.creditosDaLegenda([{ licenca: 'CC BY 2.0', credito: 'Ana / CC BY 2.0' }, { licenca: 'CC0', credito: 'x' },
+      { licenca: 'CC BY 2.0', credito: 'Ana / CC BY 2.0' }]), ['Ana / CC BY 2.0'], 'só CC BY pede crédito, sem repetir');
+  });
+  t('fotos: termos de busca e etiqueta que fala do assunto', () => {
+    assert.deepStrictEqual(ft.termosDeBusca('the moon Hyperion'), ['moon Hyperion']);
+    assert.deepStrictEqual(ft.termosDeBusca('a giant polar bear cub'), ['polar bear cub', 'polar bear']);
+    assert.ok(ft.combina('Polar bears on ice', 'polar bear'));
+    assert.ok(!ft.combina('Brown horse in field', 'goat'));
+  });
+  await ta('fotos: confere cada candidata, pula a reprovada e a já usada no vídeo, e para no limite', async () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sabia-fotos-'));
+    try {
+      const bancos = {
+        wikimedia: async () => [{ id: 'w1', url: 'https://w/1.jpg', licenca: 'CC BY 2.0', credito: 'Ana / CC BY 2.0' }, { id: 'w2', url: 'https://w/2.jpg', licenca: 'CC0', credito: 'Bia / CC0' }],
+        openverse: async () => { throw new Error('fora do ar'); },
+      };
+      const baixarFn = async (url, dest) => { fs.writeFileSync(dest, 'FOTO ' + url); return true; };
+      const conferidas = [];
+      const conferir = async arq => { const u = fs.readFileSync(arq, 'utf8'); conferidas.push(u); return u.includes('2.jpg') ? { aprovada: true, problemas: [] } : { aprovada: false, problemas: ['cavalo'] }; };
+      const cfgF = { ordem_fotos: ['openverse', 'wikimedia'], fotos_conferencias: 4 };
+      const destino = path.join(dir, 'img1.jpg');
+      const evitar = new Set();
+      const r = await ft.fotoConferida('goat', destino, 'a goat', cfgF, { conferir, evitar, bancos, baixarFn });
+      assert.strictEqual(fs.readFileSync(destino, 'utf8'), 'FOTO https://w/2.jpg');
+      assert.strictEqual(r.foto.acervo, 'wikimedia');
+      assert.strictEqual(conferidas.length, 2, 'banco fora do ar não derruba; reprovada pula');
+      // próxima imagem do mesmo vídeo: as duas já foram vistas, não repete
+      assert.strictEqual(await ft.fotoConferida('goat', destino, 'a goat', cfgF, { conferir, evitar, bancos, baixarFn }), null);
+      // limite de conferências
+      const nunca = async () => ({ aprovada: false, problemas: ['x'] });
+      assert.strictEqual(await ft.fotoConferida('goat', destino, 'a goat', { ordem_fotos: ['wikimedia'], fotos_conferencias: 1 }, { conferir: nunca, bancos, baixarFn }), null);
+    } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+  });
+  await ta('foto real primeiro: com foto aprovada a IA nem é chamada; sem foto, segue com a IA', async () => {
+    im.CONFERENCIA.desligada = false;
+    const cfgF = Object.assign({}, cfg, { conferir_imagens: true, tentativas_imagem: 2, fotos_banco: false, foto_primeiro: true });
+    let geradas = 0;
+    const gerar = async (p, d) => { geradas++; return d; };
+    const ok = async () => ({ aprovada: true, problemas: [] });
+    const foto = { credito: 'Ana / CC BY 2.0', licenca: 'CC BY 2.0' };
+    const r1 = await im.gerarConferida('a goat', 'x.jpg', { cfg: cfgF, busca: 'goat', gerar, conferir: ok, fotoReal: async () => ({ arquivo: 'x.jpg', foto }) });
+    assert.strictEqual(r1.foto, foto);
+    assert.strictEqual(geradas, 0, 'não gastou cota de imagem');
+    const r2 = await im.gerarConferida('a goat flying', 'x.jpg', { cfg: cfgF, busca: 'goat', gerar, conferir: ok, fotoReal: async () => null });
+    assert.strictEqual(geradas, 1);
+    assert.ok(!r2.foto);
+    // conferência fora do ar na busca de foto: segue com a IA sem conferir
+    const r3 = await im.gerarConferida('a goat', 'x.jpg', { cfg: cfgF, busca: 'goat', gerar, conferir: ok, fotoReal: async () => { throw new Error('HTTP 429'); } });
+    assert.deepStrictEqual(r3.problemas, []);
+    im.CONFERENCIA.desligada = false;
+  });
+  t('legenda: crédito das fotos CC BY entra em "Imagens:"', () => {
+    const p = pautaTeste();
+    p.video = { fotos_banco: [{ licenca: 'CC BY-SA 4.0', credito: 'Ana / CC BY-SA 4.0' }] };
+    if (p.checagem && p.fontes) assert.ok(r.legendaRede(p, 'instagram').includes('Imagens: Ana / CC BY-SA 4.0'));
+  });
+}
+
+testesAssincronos().then(testesFotos).then(() => console.log('\n' + n + ' testes passaram.'))
   .catch(e => { console.error('❌ ' + ((e && e.stack) || e)); process.exit(1); });

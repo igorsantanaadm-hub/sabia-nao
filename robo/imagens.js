@@ -148,9 +148,20 @@ async function fotoDeBanco(termo, destino, prompt, cfg, { buscar = buscarFotos, 
 // descrição curta e neutra a partir do assunto do vídeo (usada quando o filtro barra a descrição da cena)
 const descricaoSimples = assunto => 'A friendly educational illustration about ' + String(assunto || '').trim();
 
-async function gerarConferida(prompt, destino, { cfg, busca, gerar = gerarImagem, conferir = conferirImagem, banco = fotoDeBanco } = {}) {
+async function gerarConferida(prompt, destino, { cfg, busca, gerar = gerarImagem, conferir = conferirImagem, banco = fotoDeBanco,
+  fotoReal = require('./fotos').fotoConferida, evitar = new Set() } = {}) {
   cfg = cfg || c.lerConfig();
   const usar = cfg.conferir_imagens !== false && !CONFERENCIA.desligada;
+  // 09/12: FOTO REAL PRIMEIRO (config.yml → foto_primeiro). Só com a conferência ligada: foto sem conferir pode ser qualquer coisa.
+  if (usar && cfg.foto_primeiro !== false && String(busca || '').trim()) {
+    try {
+      const achada = await fotoReal(busca, destino, prompt, cfg, { conferir, evitar });
+      if (achada) return { arquivo: achada.arquivo, tentativas: 0, problemas: [], foto: achada.foto };
+    } catch (e) {
+      CONFERENCIA.desligada = true;   // a conferência falhou: sem ela, nem foto nem refazer (segue com a IA sem conferir)
+      c.log('conferência indisponível na busca de foto (' + e.message + '): segue com a IA');
+    }
+  }
   const max = usar ? Math.max(1, Math.min(8, Number(cfg.tentativas_imagem) || 3)) : 1;
   let problemas = [];
   let buscaFoto = '';

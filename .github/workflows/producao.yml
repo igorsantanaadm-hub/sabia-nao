@@ -79,6 +79,7 @@ jobs:
         if: steps.fila.outputs.tem == 'sim'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}   # 09/12: fotos reais do Pixabay (opcional, grátis); sem ele, Wikimedia e Openverse
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           CF_IMAGENS_ACCOUNT_ID: ${{ secrets.CF_IMAGENS_ACCOUNT_ID }}   # conta só do Sabia para imagens (07/12); vazio = usa a conta antiga
