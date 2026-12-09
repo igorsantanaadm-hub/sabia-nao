@@ -179,6 +179,10 @@
     {
       "ts": "2026-12-09T14:00:00.000Z",
       "acao": "fila reajustada (09/12, pedido do Igor): vai na frente"
+    },
+    {
+      "ts": "2026-12-09T21:47:04.698Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: o objeto principal lua Hyperion nao aparece, apareceram peixes que nao foram descritos · imagem com )"
     }
   ],
   "revisor": {
@@ -192,5 +196,24 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-08T21:21:27.847Z",
-  "producao_pedida": "2026-12-08T00:00:00.000Z"
+  "producao_pedida": "2026-12-09T21:47:04.698Z",
+  "serie_numero": 4,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: gancho: o objeto principal lua Hyperion nao aparece, apareceram peixes que nao foram descritos",
+      "imagem com defeito depois da conferência: cena 2: medicoes cientificas nao aparecem, aparecem animais no lugar das medicoes",
+      "imagem com defeito depois da conferência: cena 3: lua Hyperion não aparece, existem letras e palavras visíveis, bicho principal não aparece",
+      "imagem com defeito depois da conferência: cena 4: aparecem peixes que nao foram citados na descricao",
+      "no vídeo: A cena 2 mostra animais marinhos flutuando no espaço com o segundo aproximado 10s.",
+      "no vídeo: A cena 3 mostra animais terrestres e marinhos juntos à beira da água com o segundo aproximado 15s.",
+      "no vídeo: A cena 4 mostra peixes e crustáceos ao redor de um buraco na estrutura com o segundo aproximado 19s."
+    ],
+    "trocas": [
+      "cena 2: scientific measurements floating next to the moon Hyperion in space",
+      "cena 3: the moon Hyperion placed side by side with a body of water showing scale",
+      "cena 4: a cutaway diagram of the moon Hyperion revealing internal empty spaces and sponge-like structure"
+    ],
+    "sem_acervo": false
+  }
 }
