@@ -192,6 +192,10 @@
     {
       "ts": "2026-12-09T21:54:41.279Z",
       "acao": "revisor: refazer vídeo (no vídeo: A imagem do segundo 13 mostra anos errados na tela (1510 e 1592).)"
+    },
+    {
+      "ts": "2026-12-09T23:09:24.454Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Texto na tela mostra 1864 e 1964 errado no segundo 13, enquanto a fala diz 1911 e 2014.)"
     }
   ],
   "revisor": {
@@ -205,16 +209,14 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-08T21:21:27.848Z",
-  "producao_pedida": "2026-12-09T21:54:41.279Z",
+  "producao_pedida": "2026-12-09T23:09:24.454Z",
   "serie_numero": 6,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "no vídeo: A imagem do segundo 13 mostra anos errados na tela (1510 e 1592)."
+      "no vídeo: Texto na tela mostra 1864 e 1964 errado no segundo 13, enquanto a fala diz 1911 e 2014."
     ],
-    "trocas": [
-      "cena 3: Niagara Falls with massive ice formations near the water"
-    ],
-    "sem_acervo": false
+    "trocas": [],
+    "sem_acervo": true
   }
 }
