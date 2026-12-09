@@ -75,3 +75,9 @@
 - Causa das falhas de 05-07/12: o robô produzia todo vídeo aprovado (26 parados no estoque) e a cota grátis de imagens da Cloudflare acabava. Agora `estoque_max: 3`: com 3 vídeos prontos sem horário, as pautas aprovadas esperam a vez.
 - Tentativa que falhou não manda mais mensagem (nem cota, nem "refazendo"): espera `espera_falha_horas` e tenta de novo; na 3ª falha (`falhas_producao_max`) a pauta vai para /guardadas. Erro no log e no histórico da pauta.
 - Estoque limpo: os 26 vídeos aprovados sem horário foram descartados e as pautas viraram "guardada" (vídeo antigo em `videos_descartados`). Os 4 já agendados ficaram. 92 testes.
+
+## 09/12/2026 — produção parada: o revisor refazia vídeo curto e regerava todas as imagens
+- 08/12 à tarde: 8 vídeos feitos e todos mandados refazer pelo revisor ("curto demais" e imagem com defeito); cada refazer gerava TODAS as imagens e a cota da Cloudflare (conta só do Sabia) acabou. Nenhum vídeo pronto desde então; o estoque acabava no post de 09/12 19h.
+- `video.conferir`: o mínimo agora é `agenda_min_seg` (10 s, decisão do Igor de 08/12), não mais 25 s.
+- `revisor.decidirVideo`: problema só de arquivo (curto, sem áudio...) não refaz (decide já). Refazer só quando há imagem para trocar.
+- Novo `robo/acervo.js` (trazido do Giro 60): imagem aprovada fica no cache do Actions (`.acervo/`, `acervo_dias: 3`); o refazer reaproveita e só gera a trocada ou a com defeito. Defeito visto sem indicar a cena → gera todas. 94 testes.

@@ -105,7 +105,10 @@ function conferir(arquivo, cfg) {
   if (!video) problemas.push('vídeo sem imagem');
   else if (video.width !== v.LARGURA || video.height !== v.ALTURA) problemas.push('tamanho ' + video.width + 'x' + video.height + ' (deveria ser ' + v.LARGURA + 'x' + v.ALTURA + ')');
   if (!audio) problemas.push('vídeo sem áudio');
-  if (dur < cfg.duracao_min_seg) problemas.push('curto demais: ' + dur.toFixed(1) + ' s');
+  // 09/12: o mínimo é o da agenda (agenda_min_seg, decisão do Igor em 08/12: os vídeos de 14-24 s entram na fila).
+  // Antes valia duracao_min_seg (25) e o revisor mandava refazer vídeo curto, o que não muda a duração e só gastava cota.
+  const minimo = Number(cfg.agenda_min_seg) > 0 ? Math.min(Number(cfg.agenda_min_seg), cfg.duracao_min_seg) : cfg.duracao_min_seg;
+  if (dur < minimo) problemas.push('curto demais: ' + dur.toFixed(1) + ' s');
   if (dur > cfg.duracao_max_seg + 5) problemas.push('longo demais: ' + dur.toFixed(1) + ' s');
   if (mb > 45) problemas.push('arquivo grande: ' + mb.toFixed(1) + ' MB (o bot do Telegram envia até 50 MB)');
   return { problemas, duracao: dur, tamanho_mb: Number(mb.toFixed(1)) };

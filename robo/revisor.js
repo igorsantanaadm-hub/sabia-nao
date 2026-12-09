@@ -82,11 +82,21 @@ function decidirVideo(pauta, res, cfg, visao = null) {
   const motivos = tecnicos.concat(vistos);
   if (!motivos.length) return { acao: 'aprovar', motivos: [], avisos };
   const refeitos = (pauta.revisor_video && pauta.revisor_video.refeitos) || 0;
-  if (refeitos < tentativasMax(cfg)) return { acao: 'refazer', motivos, trocas: (visao && visao.trocas) || [] };
+  // 09/12: refazer só troca IMAGENS. Se todos os problemas são do arquivo (curto, longo, sem áudio...), refazer daria o
+  // mesmo vídeo e só gastaria a cota de imagens: decide já (em 08/12, 8 refazer seguidos esgotaram a cota do dia).
+  const soArquivo = motivos.every(m => QUEBRADO.test(m) && !vistos.includes(m));
+  if (!soArquivo && refeitos < tentativasMax(cfg)) return { acao: 'refazer', motivos, trocas: (visao && visao.trocas) || [] };
   // esgotou: na dúvida, fica de fora
   const graves = motivos.filter(m => QUEBRADO.test(m) || (vistos.includes(m) && GRAVE_VIDEO.test(m)));
   if (graves.length) return { acao: 'descartar', motivos: graves };
   return { acao: 'aprovar', motivos: [], avisos: avisos.concat(motivos.map(m => 'ficou assim: ' + m)) };
+}
+
+// O revisor viu defeito assistindo, mas não disse qual imagem trocar: o refazer não pode reaproveitar
+// as imagens guardadas no acervo (não dá para saber qual está ruim). Puro, testável.
+function precisaTodasImagens(decisao) {
+  const vistos = ((decisao && decisao.motivos) || []).filter(m => /^no vídeo:/.test(m));
+  return vistos.length > 0 && !((decisao && decisao.trocas) || []).length;
 }
 
 // Em que segundo começa cada parte do vídeo (puro, testável): ajuda a IA a saber de qual cena é cada imagem
@@ -186,5 +196,5 @@ function textoDecisao(d, m) {
   return '🤖 Editor: ' + d.acao + '\n' + lista(d.motivos);
 }
 
-module.exports = { MODOS, modo, GRAVE, tentativasMax, decidirPauta, decidirSemRevisor, excedentes, decidirVideo, linhaDoTempo,
+module.exports = { precisaTodasImagens, MODOS, modo, GRAVE, tentativasMax, decidirPauta, decidirSemRevisor, excedentes, decidirVideo, linhaDoTempo,
   trocasValidas, assistirVideo, leituraFinal, revisarPauta, textoDecisao };

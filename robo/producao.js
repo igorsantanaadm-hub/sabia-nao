@@ -10,6 +10,7 @@ const im = require('./imagens');
 const v = require('./visual');
 const voz = require('./voz');
 const video = require('./video');
+const acervo = require('./acervo');
 
 const BOTOES_VIDEO = id => ({ inline_keyboard: [
   [{ text: '✅ Aprovar vídeo', callback_data: 'va|' + id }],
@@ -114,11 +115,21 @@ async function produzir(pauta, pasta, opcoes = {}) {
     const destino = path.join(pasta, 'img' + i + '.jpg');
     const pronta = (opcoes.imagensProntas || {})[i];
     if (pronta && fs.existsSync(pronta)) { fs.copyFileSync(pronta, destino); imagens.push(destino); continue; }
+    // acervo (09/12): imagem já aprovada desta pauta com a mesma descrição é reaproveitada (não gasta cota)
+    const chave = acervo.chave(i, p);
+    const guardada = !opcoes.semAcervo && acervo.ler(pauta.id, chave, destino);
+    if (guardada) {
+      c.log('2/4 imagem ' + (i + 1) + '/' + prompts.length + ': do acervo');
+      imagens.push(guardada.arquivo);
+      if (guardada.foto) fotosBanco.push(Object.assign({ imagem: i ? 'cena ' + i : 'gancho' }, guardada.foto));
+      continue;
+    }
     c.log('2/4 imagem ' + (i + 1) + '/' + prompts.length);
     const feita = await im.gerarConferida(p, destino, { busca: k.assunto_visual });
     imagens.push(feita.arquivo);
     if (feita.foto) fotosBanco.push(Object.assign({ imagem: i ? 'cena ' + i : 'gancho' }, feita.foto));
     if (feita.problemas.length) avisosImagem.push((i ? 'cena ' + i : 'gancho') + ': ' + feita.problemas.join(', '));
+    else acervo.guardar(pauta.id, chave, feita.arquivo, feita.foto ? { foto: feita.foto } : {});   // só a aprovada fica guardada
   }
   const imagemDoSegmento = s => s.tipo === 'gancho' ? imagens[0] : imagens[Math.min(s.cena + 1, imagens.length - 1)];
   const serie = k.serie && pauta.serie_numero ? k.serie + ' #' + pauta.serie_numero : '';
@@ -266,7 +277,9 @@ async function principal() {
     pauta.serie_numero = r.numeroDaSerie(lerPautas(), pauta);   // "Arquivo Bicho #4": o número é dado aqui, na produção
     c.log('produzindo ' + pauta.id + ' — ' + pauta.tema + (pauta.serie_numero ? ' (' + pauta.roteiro.serie + ' #' + pauta.serie_numero + ')' : ''));
     const inicio = Date.now();
-    const res = await produzir(pauta, pasta);
+    acervo.limpar(Number(c.lerConfig().acervo_dias) || 3);
+    // o revisor viu defeito no vídeo sem dizer qual imagem trocar: não dá para saber qual guardada está ruim, gera todas
+    const res = await produzir(pauta, pasta, { semAcervo: !!(pauta.revisor_video && pauta.revisor_video.sem_acervo) });
     const minutos = ((Date.now() - inicio) / 60000).toFixed(1);
 
     // agente revisor (config.yml → revisor): o editor ASSISTE o vídeo e decide no lugar do Igor (sozinho) ou só opina (sombra)
@@ -287,7 +300,8 @@ async function principal() {
       // o vídeo com defeito nem é mandado: troca as imagens que o editor apontou e refaz (até revisor_tentativas vezes)
       const k = require('./cliques');
       const trocadas = (decisao.trocas || []).map(t => k.trocarImagem(pauta, t)).filter(x => x && /trocada/.test(x));
-      pauta.revisor_video = { refeitos: ((pauta.revisor_video && pauta.revisor_video.refeitos) || 0) + 1, motivos: decisao.motivos, trocas: decisao.trocas || [] };
+      pauta.revisor_video = { refeitos: ((pauta.revisor_video && pauta.revisor_video.refeitos) || 0) + 1, motivos: decisao.motivos, trocas: decisao.trocas || [],
+        sem_acervo: rv.precisaTodasImagens(decisao) };
       pauta.producao_pedida = new Date().toISOString();
       (pauta.historico = pauta.historico || []).push({ ts: pauta.producao_pedida, acao: 'revisor: refazer vídeo (' + decisao.motivos.join(' · ').slice(0, 150) + ')' });
       c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);

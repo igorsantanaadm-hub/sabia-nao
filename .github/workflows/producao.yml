@@ -57,6 +57,16 @@ jobs:
           path: .kokoro
           key: kokoro-v1.0-fp32
 
+      # Acervo das imagens aprovadas (09/12/2026, igual ao Giro 60): o "refazer vídeo" reaproveita as imagens que passaram
+      # na conferência e só gera as trocadas. Fica no cache do GitHub (grátis, some sozinho depois de 7 dias sem uso).
+      - name: Trazer o acervo de imagens aprovadas
+        if: steps.fila.outputs.tem == 'sim'
+        uses: actions/cache/restore@v4
+        with:
+          path: .acervo
+          key: acervo-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: acervo-
+
       - name: Instalar o FFmpeg (montagem do vídeo)
         if: steps.fila.outputs.tem == 'sim'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
@@ -78,6 +88,17 @@ jobs:
           PAUTA: ${{ inputs.pauta }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node robo/producao.js
+
+      - name: Guardar o acervo de imagens aprovadas
+        if: always() && steps.fila.outputs.tem == 'sim'
+        run: mkdir -p .acervo && touch .acervo/.mantem
+
+      - name: Salvar o acervo no cache
+        if: always() && steps.fila.outputs.tem == 'sim'
+        uses: actions/cache/save@v4
+        with:
+          path: .acervo
+          key: acervo-${{ github.run_id }}-${{ github.run_attempt }}
 
       - name: Guardar o vídeo original (para o lote do YouTube)
         if: success() && env.VIDEO_ID != ''

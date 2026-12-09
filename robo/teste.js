@@ -1010,6 +1010,37 @@ t('revisor do vídeo: limpo aprova; com problema refaz até o limite; depois, qu
   assert.strictEqual(rv.decidirVideo(pautaTeste(), { checagem: { problemas: [] }, avisosImagem: ['cena 1: cabra com duas cabeças'] }, cfgSozinho, naoViu).acao, 'refazer');
 });
 
+t('revisor do vídeo (09/12): problema só de arquivo não refaz (refazer não muda a duração e gasta a cota)', () => {
+  // curto demais sozinho: decide já, sem refazer (antes refazia 2 vezes e esgotava a cota de imagens)
+  assert.strictEqual(rv.decidirVideo(pautaTeste(), { checagem: { problemas: ['curto demais: 15.9 s'] }, avisosImagem: [] }, cfgSozinho, null).acao, 'descartar');
+  // curto + imagem com defeito: refaz (a imagem pode melhorar)
+  assert.strictEqual(rv.decidirVideo(pautaTeste(), { checagem: { problemas: ['curto demais: 15.9 s'] }, avisosImagem: ['cena 1: patas extras'] }, cfgSozinho, null).acao, 'refazer');
+  // defeito visto sem dizer qual imagem trocar: o refazer não usa o acervo
+  assert.strictEqual(rv.precisaTodasImagens({ motivos: ['no vídeo: inseto amarelo no lugar do grilo'], trocas: [] }), true);
+  assert.strictEqual(rv.precisaTodasImagens({ motivos: ['no vídeo: inseto amarelo'], trocas: ['cena 1: a cricket'] }), false);
+  assert.strictEqual(rv.precisaTodasImagens({ motivos: ['imagem com defeito depois da conferência: cena 1: patas'], trocas: [] }), false);
+});
+
+t('acervo (09/12): imagem aprovada é guardada por pauta + descrição e volta no refazer', () => {
+  const ac = require('./acervo');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sabia-acervo-'));
+  try {
+    const img = path.join(dir, 'img1.jpg');
+    fs.writeFileSync(img, 'IMAGEM');
+    const k = ac.chave(1, 'a goat in a field');
+    assert.notStrictEqual(k, ac.chave(1, 'a single goat'), 'descrição nova = chave nova');
+    assert.notStrictEqual(k, ac.chave(2, 'a goat in a field'), 'outra posição = chave nova');
+    const pasta = path.join(dir, 'acervo');
+    assert.ok(ac.guardar('S261208-1', k, img, { foto: { licenca: 'cc0' } }, pasta));
+    const destino = path.join(dir, 'saida', 'img1.jpg');
+    const lida = ac.ler('S261208-1', k, destino, pasta);
+    assert.strictEqual(fs.readFileSync(destino, 'utf8'), 'IMAGEM');
+    assert.strictEqual(lida.foto.licenca, 'cc0');
+    assert.strictEqual(ac.ler('S261208-1', ac.chave(1, 'outra'), destino, pasta), null);
+    assert.strictEqual(ac.limpar(3, Date.now() + 4 * 86400000, pasta), 1);
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
 t('revisor do vídeo: linha do tempo por parte e pedidos de troca de imagem no formato "cena N: ..."', () => {
   const segs = [{ tipo: 'gancho', cena: -1, duracao: 2.5 }, { tipo: 'cena', cena: 0, duracao: 4 }, { tipo: 'cena', cena: 0, duracao: 3 },
     { tipo: 'cena', cena: 1, duracao: 5 }, { tipo: 'fechamento', cena: -2, duracao: 3 }];
