@@ -123,6 +123,10 @@
     {
       "ts": "2026-12-09T14:00:00.000Z",
       "acao": "fila reajustada (09/12, pedido do Igor): tentativas de refazer zeradas (regras novas da produção)"
+    },
+    {
+      "ts": "2026-12-09T22:03:23.241Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 3: lontras com anatomia errada parecendo focas, cientista montado em animal gigante)"
     }
   ],
   "telegram_msg": 60,
@@ -130,6 +134,14 @@
     60
   ],
   "aprovada_em": "2026-12-07T13:59:51.793Z",
-  "producao_pedida": "2026-12-08T15:09:18.637Z",
-  "serie_numero": null
+  "producao_pedida": "2026-12-09T22:03:23.241Z",
+  "serie_numero": null,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: cena 3: lontras com anatomia errada parecendo focas, cientista montado em animal gigante"
+    ],
+    "trocas": [],
+    "sem_acervo": false
+  }
 }
