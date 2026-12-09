@@ -161,6 +161,10 @@
     {
       "ts": "2026-12-09T14:00:00.000Z",
       "acao": "fila reajustada (09/12, pedido do Igor): tentativas de refazer zeradas (regras novas da produção)"
+    },
+    {
+      "ts": "2026-12-09T22:46:13.499Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: presenca de letras e palavras, presenca de animais aleatorios)"
     }
   ],
   "telegram_msg": 86,
@@ -168,6 +172,14 @@
     86
   ],
   "aprovada_em": "2026-12-07T13:59:51.825Z",
-  "producao_pedida": "2026-12-08T19:42:44.646Z",
-  "serie_numero": null
+  "producao_pedida": "2026-12-09T22:46:13.499Z",
+  "serie_numero": null,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: cena 1: presenca de letras e palavras, presenca de animais aleatorios"
+    ],
+    "trocas": [],
+    "sem_acervo": false
+  }
 }
