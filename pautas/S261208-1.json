@@ -183,6 +183,10 @@
     {
       "ts": "2026-12-09T21:47:04.698Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: o objeto principal lua Hyperion nao aparece, apareceram peixes que nao foram descritos · imagem com )"
+    },
+    {
+      "ts": "2026-12-09T23:06:15.126Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: a lua Hyperion nao aparece, mostra apenas uma lua cheia normal e peixes · imagem com defeito depois )"
     }
   ],
   "revisor": {
@@ -196,18 +200,18 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-08T21:21:27.847Z",
-  "producao_pedida": "2026-12-09T21:47:04.698Z",
+  "producao_pedida": "2026-12-09T23:06:15.126Z",
   "serie_numero": 4,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "imagem com defeito depois da conferência: gancho: o objeto principal lua Hyperion nao aparece, apareceram peixes que nao foram descritos",
-      "imagem com defeito depois da conferência: cena 2: medicoes cientificas nao aparecem, aparecem animais no lugar das medicoes",
-      "imagem com defeito depois da conferência: cena 3: lua Hyperion não aparece, existem letras e palavras visíveis, bicho principal não aparece",
-      "imagem com defeito depois da conferência: cena 4: aparecem peixes que nao foram citados na descricao",
-      "no vídeo: A cena 2 mostra animais marinhos flutuando no espaço com o segundo aproximado 10s.",
-      "no vídeo: A cena 3 mostra animais terrestres e marinhos juntos à beira da água com o segundo aproximado 15s.",
-      "no vídeo: A cena 4 mostra peixes e crustáceos ao redor de um buraco na estrutura com o segundo aproximado 19s."
+      "imagem com defeito depois da conferência: gancho: a lua Hyperion nao aparece, mostra apenas uma lua cheia normal e peixes",
+      "imagem com defeito depois da conferência: cena 2: medicoes scientificas nao aparecem, aparecem varios animais estranhos no lugar das medicoes",
+      "imagem com defeito depois da conferência: cena 3: a lua Hyperion nao aparece, aparecem varios animais que a descricao nao cita",
+      "imagem com defeito depois da conferência: cena 4: aparece bichos que a descrição não cita dentro da lua",
+      "no vídeo: Cena 2 mostra animais estranhos gerados por IA flutuando no espaço em vez da lua.",
+      "no vídeo: Cena 3 mostra animais deformados e quimeras estranhas em vez da lua e água.",
+      "no vídeo: Cena 4 mostra peixes estranhos dentro de cavidades na lua."
     ],
     "trocas": [
       "cena 2: scientific measurements floating next to the moon Hyperion in space",
