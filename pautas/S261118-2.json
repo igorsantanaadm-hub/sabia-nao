@@ -77,7 +77,7 @@
       {
         "fala": "Antes de mil setecentos e setenta, a borracha de apagar ainda não existia.",
         "tela": "Antes de 1770",
-        "imagem_prompt": "An old paper with pencil marks and a piece of bread"
+        "imagem_prompt": "An old calendar showing the year 1770 with a piece of bread"
       },
       {
         "fala": "Para apagar marcas de lápis no papel, as pessoas usavam miolo de pão.",
@@ -92,7 +92,7 @@
       {
         "fala": "Esse pão macio também foi usado no Japão para a mesma finalidade.",
         "tela": "Usado no Japão",
-        "imagem_prompt": "A soft piece of bread on a desk with a traditional Japanese brush and paper"
+        "imagem_prompt": "A piece of soft bread on a desk with traditional Japanese calligraphy paper"
       }
     ],
     "fechamento_fala": "E você, sabia dessa?",
@@ -132,6 +132,10 @@
     {
       "ts": "2026-12-09T14:00:00.000Z",
       "acao": "fila reajustada (09/12, pedido do Igor): tentativas de refazer zeradas (regras novas da produção)"
+    },
+    {
+      "ts": "2026-12-09T22:19:49.439Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: presenca de varios animais estranhos nao solicitados · imagem com defeito depois da conferência: cen)"
     }
   ],
   "telegram_msg": 61,
@@ -139,6 +143,21 @@
     61
   ],
   "aprovada_em": "2026-12-07T13:59:51.798Z",
-  "producao_pedida": "2026-12-08T15:22:57.400Z",
-  "serie_numero": null
+  "producao_pedida": "2026-12-09T22:19:49.439Z",
+  "serie_numero": null,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: cena 1: presenca de varios animais estranhos nao solicitados",
+      "imagem com defeito depois da conferência: cena 2: o bicho ou objeto principal da descrição não aparece, ou aparece outro no lugar, aparece um bicho de outra espécie que a descrição não cita, FOTO com o rosto de uma pessoa de verdade aparecendo",
+      "imagem com defeito depois da conferência: cena 4: aparecem bichos que a descrição não cita, pao com rosto desenhado",
+      "no vídeo: A imagem da parte 1 mostra animais desenhados que não correspondem à época ou ao tema de 1770.",
+      "no vídeo: A imagem da parte 4 mostra animais estranhos que não combinam com a menção ao Japão."
+    ],
+    "trocas": [
+      "cena 1: An old calendar showing the year 1770 with a piece of bread",
+      "cena 4: A piece of soft bread on a desk with traditional Japanese calligraphy paper"
+    ],
+    "sem_acervo": false
+  }
 }
