@@ -144,6 +144,10 @@
     {
       "ts": "2026-12-08T19:11:25.509Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: aparecem vários morangos em vez de apenas um · imagem com defeito depois da conferência: cena 3: ban)"
+    },
+    {
+      "ts": "2026-12-09T14:00:00.000Z",
+      "acao": "fila reajustada (09/12, pedido do Igor): tentativas de refazer zeradas (regras novas da produção)"
     }
   ],
   "telegram_msg": 66,
@@ -152,17 +156,5 @@
   ],
   "aprovada_em": "2026-12-07T13:59:51.803Z",
   "producao_pedida": "2026-12-08T19:11:25.509Z",
-  "serie_numero": null,
-  "revisor_video": {
-    "refeitos": 1,
-    "motivos": [
-      "imagem com defeito depois da conferência: gancho: aparecem vários morangos em vez de apenas um",
-      "imagem com defeito depois da conferência: cena 3: banana nao aparece, aparece morango e animais no lugar da banana, presenca de letras e palavras na imagem",
-      "no vídeo: A imagem da parte 3 mostra um morango em vez de uma banana conforme o roteiro.",
-      "no vídeo: Texto sem sentido e ilegível no topo da tela na parte 3."
-    ],
-    "trocas": [
-      "cena 3: A single yellow banana on a clean white background"
-    ]
-  }
+  "serie_numero": null
 }

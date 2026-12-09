@@ -175,6 +175,10 @@
     {
       "ts": "2026-12-08T21:21:27.848Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-09T14:00:00.000Z",
+      "acao": "fila reajustada (09/12, pedido do Igor): vai na frente"
     }
   ],
   "revisor": {
@@ -188,5 +192,5 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-08T21:21:27.847Z",
-  "producao_pedida": "2026-12-08T21:21:27.847Z"
+  "producao_pedida": "2026-12-08T00:00:00.000Z"
 }

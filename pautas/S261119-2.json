@@ -148,6 +148,10 @@
     {
       "ts": "2026-12-08T19:21:36.475Z",
       "acao": "revisor: refazer vídeo (curto demais: 24.9 s · imagem com defeito depois da conferência: cena 2: anatomia deformada e patas extras)"
+    },
+    {
+      "ts": "2026-12-09T14:00:00.000Z",
+      "acao": "fila reajustada (09/12, pedido do Igor): tentativas de refazer zeradas (regras novas da produção)"
     }
   ],
   "telegram_msg": 67,
@@ -156,13 +160,5 @@
   ],
   "aprovada_em": "2026-12-07T13:59:51.808Z",
   "producao_pedida": "2026-12-08T19:21:36.475Z",
-  "serie_numero": null,
-  "revisor_video": {
-    "refeitos": 1,
-    "motivos": [
-      "curto demais: 24.9 s",
-      "imagem com defeito depois da conferência: cena 2: anatomia deformada e patas extras"
-    ],
-    "trocas": []
-  }
+  "serie_numero": null
 }
