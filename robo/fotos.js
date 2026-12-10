@@ -8,6 +8,9 @@
 //   wikimedia = Wikimedia Commons (sem chave). Muitas fotos de bichos, plantas, planetas, corpo humano.
 //   pixabay   = Pixabay (chave grátis PIXABAY_API_KEY; sem a chave, fica de fora). Licença do Pixabay: uso livre.
 //   openverse = Openverse (sem chave; 1.000 pedidos/dia).
+//   nasa      = NASA Image Library (sem chave, 10/12/2026). Espaço, planetas, luas, Terra vista de cima. Material da NASA
+//               não tem direito autoral (conta como domínio público); foto de terceiros (ESA, agências de notícia,
+//               "copyright") fica de fora.
 // Licenças aceitas (config.yml → licencas_foto): domínio público (CC0, PDM), CC BY e CC BY-SA. Nunca NC nem ND.
 // CC BY e CC BY-SA exigem crédito: vai na legenda das redes ("Imagens: …", regras.legendaRede).
 // Nunca derruba o vídeo: sem nada que sirva, devolve null e a cena usa IA, como antes.
@@ -116,9 +119,39 @@ async function openverse(termo, cfg) {
       pagina: x.foreign_landing_url || '' }));
 }
 
-const BANCOS = { wikimedia, pixabay, openverse };
+// NASA Image Library (images-api.nasa.gov, sem chave). Cada item: data[0] = { nasa_id, title, keywords, description,
+// center, photographer, secondary_creator } e links[0].href = miniatura (…~thumb.jpg). Tamanhos: ~medium.jpg e ~large.jpg.
+// Foto de terceiros não é domínio público: sai quem cita copyright, ©, ESA, Getty, AP, Reuters ou AFP.
+const TERCEIROS = /copyright|©|\besa\b|getty|associated press|\bap photo|reuters|\bafp\b/i;
+function lerNasa(json, termo, cfg) {
+  if (!licencaAceita('pd', cfg)) return [];
+  const itens = ((json && json.collection) || {}).items || [];
+  const lista = [];
+  for (const it of itens) {
+    const d = (it.data || [])[0] || {};
+    const link = ((it.links || []).find(l => /~(thumb|small|medium)\.jpg$/i.test(l.href || '')) || {}).href;
+    if (!d.nasa_id || d.media_type !== 'image' || !link) continue;
+    const autor = [d.photographer, d.secondary_creator].filter(Boolean).join(' ');
+    if (TERCEIROS.test(autor + ' ' + (d.description || '').slice(0, 2000))) continue;
+    const titulo = semHtml(d.title);
+    if (!combina(titulo + ' ' + (d.keywords || []).join(' '), termo)) continue;
+    lista.push({ id: 'nasa:' + d.nasa_id, banco: 'nasa', url: link.replace(/~\w+\.jpg$/i, '~large.jpg'),
+      miniatura: link.replace(/~\w+\.jpg$/i, '~medium.jpg'), titulo, licenca: 'domínio público (NASA)',
+      credito: credito('NASA' + (d.center ? ' ' + d.center : ''), 'domínio público'),
+      pagina: 'https://images.nasa.gov/details/' + encodeURIComponent(d.nasa_id) });
+  }
+  return lista;
+}
+async function nasa(termo, cfg) {
+  const r = await c.buscar('https://images-api.nasa.gov/search?media_type=image&page_size=20&q=' + encodeURIComponent(termo),
+    { headers: UA }, 30000);
+  if (!r.ok) throw new Error('NASA HTTP ' + r.status);
+  return lerNasa(await r.json(), termo, cfg);
+}
+
+const BANCOS = { wikimedia, pixabay, openverse, nasa };
 const disponivel = nome => !!BANCOS[nome] && (nome !== 'pixabay' || !!process.env.PIXABAY_API_KEY);
-const ordemDosBancos = cfg => ((cfg && cfg.ordem_fotos) || ['wikimedia', 'pixabay', 'openverse']).filter(disponivel);
+const ordemDosBancos = cfg => ((cfg && cfg.ordem_fotos) || ['wikimedia', 'nasa', 'pixabay', 'openverse']).filter(disponivel);
 
 async function baixar(url, destino, maxMB = 25) {
   const r = await c.buscar(url, { headers: UA }, 60000).catch(() => null);
@@ -141,7 +174,7 @@ const mimeDe = url => /\.png(\?|$)/i.test(url) ? 'image/png' : /\.webp(\?|$)/i.t
 async function fotoConferida(assunto, destino, prompt, cfg, { conferir, evitar = new Set(), bancos = BANCOS, baixarFn = baixar } = {}) {
   const max = Number(cfg && cfg.fotos_conferencias) || 4;
   let feitas = 0;
-  const ordem = ((cfg && cfg.ordem_fotos) || ['wikimedia', 'pixabay', 'openverse']).filter(n => bancos === BANCOS ? disponivel(n) : !!bancos[n]);
+  const ordem = ((cfg && cfg.ordem_fotos) || ['wikimedia', 'nasa', 'pixabay', 'openverse']).filter(n => bancos === BANCOS ? disponivel(n) : !!bancos[n]);
   for (const termo of termosDeBusca(assunto)) {
     for (const nome of ordem) {
       let lista;
@@ -172,5 +205,5 @@ function creditosDaLegenda(fotos) {
   return [...new Set(lista)];
 }
 
-module.exports = { fotoConferida, creditosDaLegenda, termosDeBusca, combina, tipoLicenca, licencaAceita, nomeLicenca, credito,
+module.exports = { fotoConferida, creditosDaLegenda, lerNasa, termosDeBusca, combina, tipoLicenca, licencaAceita, nomeLicenca, credito,
   ordemDosBancos, BANCOS, USO };

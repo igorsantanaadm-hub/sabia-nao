@@ -104,3 +104,10 @@
 - Em 05-09/12 a cota de imagens acabava e a Central mostrava tudo verde (a falha por cota não marca ❌ no Actions de propósito). Agora o robô grava `dados/cotas.json` (formato em `central/docs/formatos.md` → "Vigia de riscos") e a Central avisa antes.
 - Novo `robo/cotas.js`: conta imagens (neurons, 58 por imagem, limite 10 mil/dia), Gemini texto e voz (pedidos), Tavily (créditos/mês) e Pixabay; anota `esgotada_em` quando o serviço diz que acabou (Cloudflare 4006, Google "PerDay", Tavily 432). Grava sozinho no fim de cada rodada; o commit já existente (`git add dados`) leva junto.
 - `producao`: vídeo montado zera as falhas; toda falha soma em `falhas_seguidas`, inclusive cota esgotada. "conta" é um apelido (serviço + 6 letras embaralhadas da chave), nunca a chave. `dados/cota_imagens.json` continua igual. 104 testes.
+
+## 10/12/2026 — cota da Cloudflare: a IA punha bicho em toda imagem
+- 09/12 18h35–20h09: 12 vídeos feitos e o revisor mandou refazer todos ("lua Hyperion com peixes", "medições com animais"). Cada um gerava ~5 imagens de IA: a cota de 10 mil neurons acabou e hoje não saiu vídeo.
+- Causa: o estilo colado em toda descrição dizia "anatomically correct animals... single head"; o FLUX desenha o que lê. Agora fala de "subjects" e nunca cita animais (teste novo). 102 testes.
+- Cloudflare de imagens nos robôs: Sabia, Giro 60 e Varzeiro (CF_IMAGENS_* opcional) e E Você? (conta antiga); Central só Pages/Workers.
+- (2ª parte, pedido do Igor) A regra também entrou na criação das descrições (prompts.ROTEIRO e REVISAO): cena sem bicho na fala não tem palavra de bicho; nada de montagem impossível ("lua numa banheira") nem coisa abstrata ("medições científicas"), para a foto real ter chance.
+- Novo banco de fotos: NASA Image Library (sem chave; `ordem_fotos: [wikimedia, nasa, pixabay, openverse]`). Só domínio público da NASA; foto de terceiros (ESA, agência, copyright) fica de fora. Pexels fora (API indisponível para o Igor). Não testado ao vivo daqui (a rede desta sessão bloqueia a NASA). 104 testes.

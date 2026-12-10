@@ -316,6 +316,8 @@ t('conferência da imagem: só aprova quando a IA diz "aprovada" com todas as le
   assert.strictEqual(im.lerVeredito(null).aprovada, false);
   assert.strictEqual(im.lerVeredito({ aprovada: 'sim' }).aprovada, false);
   assert.ok(im.ESTILO.includes('single head'), 'o estilo pede anatomia normal');
+  // 10/12: citar "animals" no estilo fazia o FLUX pôr bicho em toda cena (lua com peixes) → refazer e cota esgotada
+  assert.ok(!/animal/i.test(im.ESTILO + im.REFORCO), 'estilo e reforço não podem citar animais');
   assert.strictEqual(im.lerVeredito({ aprovada: false, problemas: ['x'], busca_foto: ' goat! ' }).busca, 'goat');
 });
 
@@ -875,6 +877,30 @@ t('Buffer: post que já saiu não é reenviado pelo 📤 (S261126-3 repetido no 
   assert.ok(jaSaiuNoBuffer({ id: 'x', quando: null }, agora));
   assert.ok(!jaSaiuNoBuffer({ id: 'x', quando: '2026-12-10T22:00:00.000Z' }, agora));
   assert.ok(!jaSaiuNoBuffer(undefined, agora));
+});
+
+t('fotos: NASA Image Library (10/12) — domínio público, sem foto de terceiros, só o que combina com o termo', () => {
+  const f = require('./fotos');
+  const item = (id, title, extra = {}) => ({ data: [Object.assign({ nasa_id: id, media_type: 'image', title, keywords: ['Saturn'],
+    center: 'JPL', description: 'Cassini view' }, extra)], links: [{ href: 'https://images-assets.nasa.gov/image/' + id + '/' + id + '~thumb.jpg' }] });
+  const json = { collection: { items: [
+    item('PIA1', 'Hyperion moon of Saturn'),
+    item('PIA2', 'Hyperion close-up', { description: 'Image copyright ESA' }),       // terceiros: fora
+    item('PIA3', 'Mars rover'),                                                      // não combina com o termo: fora
+    item('PIA4', 'Hyperion video', { media_type: 'video' }),                         // não é imagem: fora
+  ] } };
+  const lista = f.lerNasa(json, 'Hyperion', { licencas_foto: ['pd', 'by'] });
+  assert.deepStrictEqual(lista.map(x => x.id), ['nasa:PIA1']);
+  assert.ok(lista[0].url.endsWith('PIA1~large.jpg') && lista[0].miniatura.endsWith('PIA1~medium.jpg'));
+  assert.strictEqual(f.tipoLicenca('pd'), 'pd');
+  assert.deepStrictEqual(f.lerNasa(json, 'Hyperion', { licencas_foto: ['by'] }), [], 'sem domínio público aceito, a NASA fica de fora');
+  assert.ok(f.BANCOS.nasa && f.ordemDosBancos({}).includes('nasa'));
+});
+
+t('roteiro: cena sem bicho não cita bicho nem pede montagem impossível (10/12, lua com peixes)', () => {
+  const p = require('./prompts');
+  assert.ok(p.ROTEIRO.includes('NENHUMA palavra de bicho') && p.ROTEIRO.includes('FOTO de verdade'));
+  assert.ok(p.REVISAO.includes('montagem impossível'));
 });
 
 t('métricas: o coletor encontra a função da API da Meta (bug de 25–27/11: "meta.api is not a function")', () => {

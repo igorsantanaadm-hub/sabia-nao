@@ -60,6 +60,11 @@ Estrutura:
   o sistema acrescenta isso sozinho.
   O gerador de imagens não lê a fala: diga SEMPRE o nome exato do bicho ou objeto ("a goat", nunca "an animal",
   "a grazing animal" ou "a creature"). Só mostre bichos e objetos que a fala daquela cena cita.
+  Cena sem bicho na fala: a descrição não tem NENHUMA palavra de bicho ("animal", "creature", "wildlife", "fish"...),
+  porque o gerador desenha tudo o que lê (pediu a lua Hyperion e saiu lua com peixes).
+  Descreva algo que poderia existir numa FOTO de verdade (o robô procura foto antes de usar IA): "the moon Hyperion
+  seen from space", nunca montagem impossível ("Hyperion floating in a bathtub") nem coisa abstrata ("scientific
+  measurements", "a cutaway diagram"). Para mostrar tamanho, ponha as duas coisas lado a lado, bem separadas.
   Um sujeito principal por imagem: o gerador funde bichos parecidos que ficam juntos (sai cabra de duas cabeças).
   Se a fala cita dois bichos, mostre só um deles, ou os dois bem separados, lado a lado, de corpo inteiro, sem se encostar.
 - fechamento_fala: frase final curta. Varie, escolhendo UM destes jeitos:
@@ -90,6 +95,9 @@ const REVISAO = `Você é o revisor final do canal "Sabia Não?". Compare o ROTE
    Reescreva (em inglês, mesma ideia, sem estilo nem "no text") só as que tiverem algum destes defeitos:
    - bicho ou objeto sem nome exato ("an animal", "a grazing animal", "a creature", "a bird" quando a fala diz qual é);
    - bicho, objeto ou pessoa que a fala daquela cena não cita (o gerador inventa: em vídeo de cabras saiu um cavalo);
+   - cena sem bicho na fala, mas com palavra de bicho na descrição ("animal", "creature", "fish") → tire a palavra;
+   - montagem impossível ou coisa que não existe em foto ("a moon floating in a bathtub", "scientific measurements",
+     "a cutaway diagram") → troque por algo que existe de verdade e mostra a ideia;
    - dois ou mais bichos parecidos juntos ou encostados (o gerador funde: saiu cabra de duas cabeças) → deixe um só,
      ou os dois bem separados, lado a lado, de corpo inteiro;
    - conceito abstrato que não dá para desenhar ("a wide field of vision") → troque por algo concreto que mostre a ideia;

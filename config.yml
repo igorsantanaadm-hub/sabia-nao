@@ -80,7 +80,7 @@ fotos_banco: true                 # se a IA não acertar, procura uma foto em do
 # 09/12/2026 (pedido do Igor): FOTO REAL PRIMEIRO. Para cada imagem, procura uma foto de verdade nos bancos grátis,
 # o Gemini confere se ela mostra o que a cena pede, e só usa IA (FLUX) se nenhuma servir. false = volta a ser só IA.
 foto_primeiro: true
-ordem_fotos: [wikimedia, pixabay, openverse]   # pixabay só entra com o segredo PIXABAY_API_KEY (grátis)
+ordem_fotos: [wikimedia, nasa, pixabay, openverse]   # pixabay só entra com o segredo PIXABAY_API_KEY (grátis); nasa = NASA Image Library (sem chave, 10/12)
 licencas_foto: [pd, by, by-sa]     # pd = domínio público/CC0. by e by-sa pedem crédito: vai na legenda ("Imagens: ..."). Nunca NC nem ND
 fotos_conferencias: 4              # no máximo X fotos conferidas por imagem (cada uma é 1 pedido ao Gemini); depois disso, IA
 

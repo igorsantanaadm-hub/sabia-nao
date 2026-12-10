@@ -8,11 +8,15 @@ const cotas = require('./cotas');   // anota o gasto da cota grátis em dados/co
 
 const MODELO = '@cf/black-forest-labs/flux-1-schnell';
 // O FLUX.1-schnell não aceita "prompt negativo" (lista do que NÃO pode aparecer): por isso a anatomia vai aqui, dita em positivo.
+// 10/12/2026: o estilo NÃO cita mais "animals". O FLUX desenha tudo o que lê: com "anatomically correct animals"
+// no fim de toda descrição, punha bichos em cena sem bicho (lua Hyperion com peixes, núcleo da Terra com animais).
+// O revisor reprovava e mandava refazer: em 09/12 foram 12 vídeos refeitos seguidos e a cota da Cloudflare acabou.
+// "subject" (o que a cena descreve) pede anatomia normal sem convidar bicho novo.
 const ESTILO = ', vibrant colorful digital illustration, soft lighting, clean simple composition, high detail, ' +
-  'anatomically correct animals with natural proportions, each animal with a single head, ' +
+  'only the subjects described and nothing else, each subject complete with natural proportions and a single head, ' +
   'no text, no letters, no words, no logos, no watermark, no real people';
-// Na segunda tentativa em diante, reforça o que mais dá errado (bichos fundidos ou deformados)
-const REFORCO = '. Every animal is complete, clearly separate from the others, with correct natural anatomy';
+// Na segunda tentativa em diante, reforça o que mais dá errado (bichos fundidos ou deformados), sem citar animais
+const REFORCO = '. Only the subjects described, each one complete, clearly separate from the others, with correct natural anatomy';
 
 const USO = { imagens: 0 };
 
