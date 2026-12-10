@@ -105,3 +105,5 @@
 - 09/12 18h35–20h09: 12 vídeos feitos e o revisor mandou refazer todos ("lua Hyperion com peixes", "medições com animais"). Cada um gerava ~5 imagens de IA: a cota de 10 mil neurons acabou e hoje não saiu vídeo.
 - Causa: o estilo colado em toda descrição dizia "anatomically correct animals... single head"; o FLUX desenha o que lê. Agora fala de "subjects" e nunca cita animais (teste novo). 102 testes.
 - Cloudflare de imagens nos robôs: Sabia, Giro 60 e Varzeiro (CF_IMAGENS_* opcional) e E Você? (conta antiga); Central só Pages/Workers.
+- (2ª parte, pedido do Igor) A regra também entrou na criação das descrições (prompts.ROTEIRO e REVISAO): cena sem bicho na fala não tem palavra de bicho; nada de montagem impossível ("lua numa banheira") nem coisa abstrata ("medições científicas"), para a foto real ter chance.
+- Novo banco de fotos: NASA Image Library (sem chave; `ordem_fotos: [wikimedia, nasa, pixabay, openverse]`). Só domínio público da NASA; foto de terceiros (ESA, agência, copyright) fica de fora. Pexels fora (API indisponível para o Igor). Não testado ao vivo daqui (a rede desta sessão bloqueia a NASA). 104 testes.

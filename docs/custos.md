@@ -16,3 +16,4 @@
 | YouTube Data API v3 (inscritos do canal, 1 consulta/dia, desde 04/12/2026) | grátis, sem cartão (chave YOUTUBE_API_KEY) | 10.000 unidades/dia | 04/12/2026 |
 | Fotos reais (09/12): Wikimedia Commons e Openverse | grátis, sem chave | Openverse ~1.000 pedidos/dia; Wikimedia sem limite prático para esse uso | 09/12/2026 |
 | Pixabay (fotos) | grátis, chave PIXABAY_API_KEY (opcional; a mesma do Giro 60) | 100 pedidos/minuto | 09/12/2026 |
+| NASA Image Library (fotos de espaço, 10/12) | grátis, sem chave nem conta | sem limite publicado; robô faz no máximo 2 buscas por imagem | 10/12/2026 |
