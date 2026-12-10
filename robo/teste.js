@@ -860,6 +860,13 @@ t('Meta: erro do envio do vídeo mostra o tipo do rupload (ProcessingFailedError
   assert.strictEqual(typeof m.linkDoVideoFacebook, 'function');
 });
 
+t('produção publica o que passou da hora antes de produzir (post de 09/12 19h cancelado na fila)', () => {
+  const yml = fs.readFileSync(path.join(__dirname, '..', '.github', 'workflows', 'producao.yml'), 'utf8');
+  const pub = yml.indexOf('node robo/cliques.js --vencidos'), fila = yml.indexOf('node robo/producao.js --tem-fila');
+  assert.ok(pub > 0 && pub < fila, 'o passo de publicar vencidos precisa vir antes de olhar a fila');
+  assert.ok(fs.readFileSync(path.join(__dirname, 'cliques.js'), 'utf8').includes("'--vencidos'"));
+});
+
 t('métricas: o coletor encontra a função da API da Meta (bug de 25–27/11: "meta.api is not a function")', () => {
   assert.strictEqual(typeof require('./meta').api, 'function');
 });

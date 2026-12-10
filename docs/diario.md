@@ -92,3 +92,7 @@
 - O post das 19h de 09/12 saiu só às 11h49 de 10/12: o disparo das 22h00 UTC ficou na fila atrás das produções e o GitHub o cancelou (só 1 execução espera por grupo `sabia-dados`). Não corrigido aqui: fica anotado.
 - Facebook publicou; o envio do MP4 ao Instagram (rupload) falhou 3 vezes com ProcessingFailedError. Os 22 Reels anteriores foram pelo mesmo código; causa da Meta não confirmada.
 - Plano B em `cliques.publicarPauta`: se o Instagram falhar e o Facebook já estiver no ar, o Instagram baixa o vídeo pelo link do Reel do Facebook (`video_url`, API oficial). O log agora guarda o tipo do erro e o status do contêiner. 100 testes.
+
+## 10/12/2026 — publicação cancelada na fila do GitHub (pedido do Igor)
+- Causa: o grupo `sabia-dados` deixa só 1 execução esperando. Cada produção chama a próxima ao terminar, e essa chamada cancela a publicação que esperava (09/12 22h00 UTC; também em 06, 07 e 08/12).
+- Agora a produção, antes de olhar a fila, roda `node robo/cliques.js --vencidos` e publica os agendamentos que já passaram da hora (atraso máximo ≈ 1 produção, ~6 min). Falha nesse passo não para a produção. 101 testes.

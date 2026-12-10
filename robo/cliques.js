@@ -751,8 +751,16 @@ async function confirmar() {
   c.log('cliques confirmados até ' + ate);
 }
 
+// node robo/cliques.js --vencidos: só publica o que já passou da hora (chamado pela produção, 10/12/2026).
+// Motivo: o GitHub deixa só 1 execução esperando a vez no grupo "sabia-dados". Quando a produção chama a próxima
+// produção, essa chamada nova CANCELA a publicação que estava esperando (o post das 19h de 09/12 saiu só às 11h49
+// do dia seguinte). Como a produção sempre roda depois, ela mesma publica o que ficou para trás antes de começar.
+async function soVencidas() {
+  await agendadasVencidas();
+}
+
 if (require.main === module) {
-  (process.argv.includes('--confirmar') ? confirmar() : principal())
+  (process.argv.includes('--confirmar') ? confirmar() : process.argv.includes('--vencidos') ? soVencidas() : principal())
     .catch(async e => { await c.avisarErro('cliques', e); process.exit(1); });
 }
 module.exports = { lerCallback, lerComando, aplicarAcao, trocarImagem, registroFato, resumoFila, pautaDaMensagem, lerHorarioEscrito,
