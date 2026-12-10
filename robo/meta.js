@@ -31,8 +31,17 @@ async function enviarArquivo(url, arquivo, tk) {
   const r = await c.buscar(url, { method: 'POST', body: dados,
     headers: { authorization: 'OAuth ' + tk, offset: '0', file_size: String(dados.length), 'content-type': 'application/octet-stream' } }, 300000);
   const j = await r.json().catch(() => ({}));
-  if (!r.ok || j.error) throw new Error('Meta (envio do vídeo): ' + ((j.error && j.error.message) || j.debug_info && j.debug_info.message || 'HTTP ' + r.status));
+  if (!r.ok || j.error || j.debug_info) throw new Error(erroDoEnvio(j, r.status));
   return j;
+}
+
+// texto do erro do envio do MP4 (pura, testável). O rupload da Meta responde num formato próprio:
+// { debug_info: { type: 'ProcessingFailedError', message: 'Request processing failed', retriable: false } }
+// O tipo e o "retriable" vão para a mensagem: ajudam a descobrir a causa no log (nunca leva o token).
+function erroDoEnvio(j, status) {
+  const d = (j && j.debug_info) || {}, e = (j && j.error) || {};
+  const extra = [d.type, d.retriable === false ? 'sem repetição' : d.retriable === true ? 'pode repetir' : '', 'HTTP ' + status].filter(Boolean).join(', ');
+  return 'Meta (envio do vídeo): ' + (e.message || d.message || 'falhou') + ' (' + extra + ')';
 }
 
 // ------------------------------------------------------------------ contas
@@ -66,16 +75,45 @@ async function publicarInstagram(arquivo, legenda) {
   const ja = await jaNoInstagram(legenda);
   if (ja) { c.log('Instagram: já estava no ar (' + ja.permalink + ')'); return Object.assign(ja, { repetido: true }); }
   const cont = await api('/' + ig + '/media', { media_type: 'REELS', upload_type: 'resumable', caption: legenda, share_to_feed: 'true' }, 'POST');
-  await enviarArquivo(cont.uri || 'https://rupload.facebook.com/ig-api-upload/' + VERSAO + '/' + cont.id, arquivo, token());
-  // a Meta processa o vídeo: pode levar 1 a 3 minutos
+  try {
+    await enviarArquivo(cont.uri || 'https://rupload.facebook.com/ig-api-upload/' + VERSAO + '/' + cont.id, arquivo, token());
+  } catch (e) {
+    // o status do contêiner às vezes explica melhor o motivo da recusa: vai junto para o log
+    const s = await api('/' + cont.id, { fields: 'status_code,status' }).catch(() => ({}));
+    if (s.status) e.message += ' · contêiner: ' + s.status;
+    throw e;
+  }
+  return esperarEPublicar(cont.id);
+}
+
+// Plano B (10/12): o envio do arquivo ao Instagram falhou, mas o vídeo já está no Facebook.
+// O Instagram baixa o MESMO vídeo pelo link oficial do Reel da Página (campo "source" da API) — sem reenviar nada.
+async function publicarInstagramPorLink(url, legenda) {
+  const { ig } = await contas();
+  const ja = await jaNoInstagram(legenda);
+  if (ja) return Object.assign(ja, { repetido: true });
+  const cont = await api('/' + ig + '/media', { media_type: 'REELS', video_url: url, caption: legenda, share_to_feed: 'true' }, 'POST');
+  return esperarEPublicar(cont.id);
+}
+
+// link do arquivo MP4 de um vídeo da Página (endereço temporário da Meta, serve para o Instagram baixar)
+async function linkDoVideoFacebook(videoId) {
+  const r = await api('/' + videoId, { fields: 'source' });
+  if (!r.source) throw new Error('a Meta não devolveu o link do vídeo do Facebook');
+  return r.source;
+}
+
+// a Meta processa o vídeo (1 a 3 minutos) e só então publica
+async function esperarEPublicar(contId) {
+  const { ig } = await contas();
   for (let i = 1; ; i++) {
-    const s = await api('/' + cont.id, { fields: 'status_code,status' });
+    const s = await api('/' + contId, { fields: 'status_code,status' });
     if (s.status_code === 'FINISHED') break;
     if (s.status_code === 'ERROR' || s.status_code === 'EXPIRED') throw new Error('o Instagram recusou o vídeo: ' + (s.status || s.status_code));
     if (i >= 60) throw new Error('o Instagram não terminou de processar o vídeo em 5 minutos');
     await c.dormir(5000);
   }
-  const pub = await api('/' + ig + '/media_publish', { creation_id: cont.id }, 'POST');
+  const pub = await api('/' + ig + '/media_publish', { creation_id: contId }, 'POST');
   const d = await api('/' + pub.id, { fields: 'permalink,timestamp' }).catch(() => ({}));
   c.log('Instagram publicado: ' + pub.id + ' ' + (d.permalink || ''));
   return { id: pub.id, permalink: d.permalink || '', quando: d.timestamp || new Date().toISOString() };
@@ -155,4 +193,4 @@ function textoValidade(v) {
     'Ele foi tirado de um token curto: refaça a partir do passo "Estender token de acesso" (docs/meta.md) e confira que fique "Nunca".';
 }
 
-module.exports = { api, validadeToken, textoValidade, publicarInstagram, publicarFacebook, jaNoInstagram, legendaDaPauta, mesmaLegenda, contas };
+module.exports = { api, validadeToken, textoValidade, publicarInstagram, publicarInstagramPorLink, linkDoVideoFacebook, erroDoEnvio, publicarFacebook, jaNoInstagram, legendaDaPauta, mesmaLegenda, contas };

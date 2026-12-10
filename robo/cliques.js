@@ -334,7 +334,26 @@ async function publicarPauta(pauta, agendada) {
         salvarPauta(pauta);
         c.acrescentarJsonl(c.ARQ.videos, { video_id: pauta.id, data: new Date().toISOString(), status: 'publicado', rede,
           url: pauta.redes[rede].permalink || '', agendada: !!agendada, titulo: pauta.roteiro.titulo });
-      } catch (e) { erros.push(rede + ': ' + e.message.slice(0, 300)); }
+      } catch (e) {
+        c.log(rede + ' falhou: ' + e.message);
+        erros.push(rede + ': ' + e.message.slice(0, 300));
+      }
+    }
+    // Plano B (10/12, S261126-3): o envio do arquivo ao Instagram falhou 3 vezes ("Request processing failed")
+    // e o Facebook aceitou o mesmo vídeo. Então o Instagram busca o vídeo pelo link do Reel que já está no Facebook.
+    if (!pauta.redes.instagram && pauta.redes.facebook && pauta.redes.facebook.id) {
+      try {
+        const url = await meta.linkDoVideoFacebook(pauta.redes.facebook.id);
+        pauta.redes.instagram = await meta.publicarInstagramPorLink(url, legenda);
+        (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'publicado no instagram (pelo link do Facebook)' });
+        salvarPauta(pauta);
+        c.acrescentarJsonl(c.ARQ.videos, { video_id: pauta.id, data: new Date().toISOString(), status: 'publicado', rede: 'instagram',
+          url: pauta.redes.instagram.permalink || '', agendada: !!agendada, titulo: pauta.roteiro.titulo });
+        erros.splice(0, erros.length, ...erros.filter(x => !x.startsWith('instagram:')));
+      } catch (e) {
+        c.log('instagram pelo link do Facebook falhou: ' + e.message);
+        erros.push('instagram (plano B, pelo link do Facebook): ' + e.message.slice(0, 200));
+      }
     }
   } catch (e) { erros.push('vídeo: ' + e.message.slice(0, 300)); }
   finally { fs.rmSync(pasta, { recursive: true, force: true }); }
