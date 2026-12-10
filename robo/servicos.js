@@ -1,6 +1,8 @@
 // 🌐 Serviços externos: Gemini (IA) e Tavily (busca). Aqui sim usa internet e as chaves.
 const c = require('./comum');
 const r = require('./regras');
+const cotas = require('./cotas');   // anota o gasto das cotas grátis em dados/cotas.json (a Central lê)
+const contaGemini = () => cotas.apelido('gemini', process.env.GEMINI_API_KEY);
 
 // Contador de uso (aparece no resumo do Telegram, para acompanhar a cota grátis)
 const USO = { gemini: 0, tavily: 0 };
@@ -30,6 +32,7 @@ async function gemini(cfg, sistema, pedido, schema, _temperatura, rotulo, anexos
         }, 240000);
       } catch (e) { ultimo = modelo + ': sem conexão ou tempo esgotado (' + e.message + ')'; await c.dormir(20000 * t); continue; }
       if (resp.ok) {
+        cotas.contar('gemini', 1, contaGemini());
         const j = await resp.json();
         const cand = (j.candidates || [])[0];
         const texto = cand && cand.content ? (cand.content.parts || []).map(p => p.text || '').join('') : '';
@@ -41,6 +44,7 @@ async function gemini(cfg, sistema, pedido, schema, _temperatura, rotulo, anexos
         }
       }
       ultimo = modelo + ': HTTP ' + resp.status + ' ' + (await resp.text()).slice(0, 300);
+      if (resp.status === 429 && cotas.ehCotaDiariaGoogle(ultimo)) cotas.esgotou('gemini', contaGemini());   // acabou a cota do dia
       if (resp.status === 400 || resp.status === 403) {
         if (/API key|API_KEY|PERMISSION_DENIED/i.test(ultimo)) throw new Error(rotulo + ': ' + ultimo + ' → confira o segredo GEMINI_API_KEY');
         break;   // pedido recusado por este modelo: tenta o reserva
@@ -66,8 +70,10 @@ async function pesquisar(consulta) {
     method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + c.segredo('TAVILY_API_KEY') },
     body: JSON.stringify({ query: q, topic: 'general', search_depth: 'basic', max_results: 8, include_answer: false, include_raw_content: true }),
   }, 90000);
+  cotas.contar('tavily', 1, cotas.apelido('tavily', process.env.TAVILY_API_KEY));
   if (!resp.ok) {
     const txt = (await resp.text()).slice(0, 200);
+    if (resp.status === 432) cotas.esgotou('tavily', cotas.apelido('tavily', process.env.TAVILY_API_KEY));   // 432 = acabou o plano do mês
     throw new Error('Tavily: HTTP ' + resp.status + ' ' + txt + (resp.status === 401 ? ' → confira o segredo TAVILY_API_KEY' : '') +
       (resp.status === 432 || resp.status === 429 ? ' → acabou a cota do mês da Tavily' : ''));
   }

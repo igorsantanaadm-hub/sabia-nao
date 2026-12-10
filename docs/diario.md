@@ -100,3 +100,7 @@
 ## 10/12/2026 — 📤 repetiu TikTok e YouTube do S261126-3
 - O 📤 publicou o Instagram normalmente (o plano B nem foi usado: a falha da Meta era passageira). Mas também apagou no Buffer os posts de TikTok/YouTube de 09/12 19h, que já tinham saído, e mandou de novo "agora": vídeo provavelmente repetido nas duas redes (conferir e apagar à mão).
 - `cliques.jaSaiuNoBuffer`: post do Buffer com horário passado (ou "agora") conta como publicado; o 📤 e o reagendar não apagam nem reenviam. 102 testes.
+## 10/12/2026 — vigia de riscos: o robô anota as próprias cotas em `dados/cotas.json`
+- Em 05-09/12 a cota de imagens acabava e a Central mostrava tudo verde (a falha por cota não marca ❌ no Actions de propósito). Agora o robô grava `dados/cotas.json` (formato em `central/docs/formatos.md` → "Vigia de riscos") e a Central avisa antes.
+- Novo `robo/cotas.js`: conta imagens (neurons, 58 por imagem, limite 10 mil/dia), Gemini texto e voz (pedidos), Tavily (créditos/mês) e Pixabay; anota `esgotada_em` quando o serviço diz que acabou (Cloudflare 4006, Google "PerDay", Tavily 432). Grava sozinho no fim de cada rodada; o commit já existente (`git add dados`) leva junto.
+- `producao`: vídeo montado zera as falhas; toda falha soma em `falhas_seguidas`, inclusive cota esgotada. "conta" é um apelido (serviço + 6 letras embaralhadas da chave), nunca a chave. `dados/cota_imagens.json` continua igual. 104 testes.
