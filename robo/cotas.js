@@ -21,8 +21,10 @@ const COTAS = {
   gemini: { nome: 'Texto (Gemini)', unidade: 'pedidos', limite: null, zera: 'pacifico' },
   voz: { nome: 'Voz (Gemini TTS)', unidade: 'pedidos', limite: null, zera: 'pacifico' },
   tavily: { nome: 'Busca (Tavily)', unidade: 'créditos', limite: 1000, zera: 'mes' },
+  groq: { nome: 'IA reserva (Groq)', unidade: 'pedidos', limite: 1000, zera: null },   // 1.000 por dia em cada modelo (dez/2026)
   pixabay: { nome: 'Fotos (Pixabay)', unidade: 'pedidos', limite: null, zera: null },
 };
+// Este arquivo é igual no Sabia, Giro 60, VARzeiro e E Você? (mesmo motor): cota que o robô não usa nunca aparece no arquivo.
 
 const CONFIG = { arquivo: path.join(c.RAIZ, 'dados', 'cotas.json'), ligado: true };   // os testes desligam
 const USO = {};            // o que ESTA rodada usou: { imagens: { usado, esgotada_em, conta }, ... }
@@ -42,6 +44,10 @@ const neuronsFlux = passos => Math.round(4.8 * 4 + 9.6 * (Number(passos) || 4));
 // A resposta "429" do Google é de dois tipos: limite por minuto (passa sozinho) ou cota do DIA acabou.
 // Só o segundo conta como esgotada (a mensagem traz "PerDay" ou "per_day").
 const ehCotaDiariaGoogle = texto => /per_?day|per day/i.test(String(texto));
+// Cloudflare: 429 com código 4006 = acabou a cota do dia (o 3040 é só servidor cheio)
+const ehCotaDiariaCloudflare = texto => /"code"\s*:\s*4006|daily free allocation/i.test(String(texto));
+// Groq: 429 que fala do limite por dia (RPD = pedidos, TPD = tokens); o por minuto passa sozinho
+const ehCotaDiariaGroq = texto => /per day|\(RPD\)|\(TPD\)/i.test(String(texto));
 
 function ganchoDeSaida() {
   if (ganchoPosto) return;
@@ -127,4 +133,4 @@ function salvar(agora = new Date()) {
   } catch (e) { console.log('cotas: não consegui gravar dados/cotas.json (' + e.message + ')'); return null; }
 }
 
-module.exports = { COTAS, CONFIG, USO, apelido, neuronsFlux, ehCotaDiariaGoogle, contar, esgotou, producao, zeraEm, limparErro, mesclar, salvar };
+module.exports = { COTAS, CONFIG, USO, apelido, neuronsFlux, ehCotaDiariaGoogle, ehCotaDiariaCloudflare, ehCotaDiariaGroq, contar, esgotou, producao, zeraEm, limparErro, mesclar, salvar };
