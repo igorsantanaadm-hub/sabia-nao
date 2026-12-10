@@ -398,6 +398,13 @@ async function pacoteBuffer(pauta, quandoIso, silencioso = false) {
   if (manuais.length) await pacoteManual(pauta, quandoIso, manuais);
 }
 
+// o post do Buffer já foi publicado? (pura, testável) Publicar agora (quando = null) ou horário que já passou.
+function jaSaiuNoBuffer(atual, agora = Date.now()) {
+  if (!atual || !atual.id) return false;
+  if (!atual.quando) return true;
+  return Date.parse(atual.quando) <= agora;
+}
+
 // Agenda sozinho pelo Buffer (API): guarda o vídeo na Cloudflare (link público) e cria um post por rede.
 // Horário mudou: apaga o post antigo no Buffer e cria outro. quandoIso = null → publica agora.
 async function bufferAutomatico(pauta, quandoIso, auto, silencioso = false) {
@@ -407,6 +414,9 @@ async function bufferAutomatico(pauta, quandoIso, auto, silencioso = false) {
   for (const a of auto) {
     const atual = pauta.buffer_auto[a.servico];
     if (atual && quandoIso && atual.quando === quandoIso) continue;              // já está agendado nesse horário
+    // já saiu pelo Buffer (horário passou ou foi "agora"): não apaga nem manda de novo (10/12: o 📤 do S261126-3
+    // reenviou TikTok e YouTube que já tinham ido ao ar em 09/12 19h → vídeo repetido nas duas redes)
+    if (jaSaiuNoBuffer(atual)) { c.log(a.servico + ': já saiu pelo Buffer em ' + (atual.quando || atual.criado_em) + ', não repete'); continue; }
     if (atual && atual.id) { try { await b.apagarPost(atual.id); } catch (e) { c.log('não apaguei o post antigo ' + atual.id + ': ' + e.message); } }
     delete pauta.buffer_auto[a.servico];
     pendentes.push(a);
@@ -764,4 +774,4 @@ if (require.main === module) {
     .catch(async e => { await c.avisarErro('cliques', e); process.exit(1); });
 }
 module.exports = { lerCallback, lerComando, aplicarAcao, trocarImagem, registroFato, resumoFila, pautaDaMensagem, lerHorarioEscrito,
-  motivoNaoPublica, textoBuffer, principal, confirmar, completarAgenda, decisoesDoRevisor, BOTOES, SUBMENU, PRONTA, AGENDA, BUFFER };
+  motivoNaoPublica, textoBuffer, jaSaiuNoBuffer, principal, confirmar, completarAgenda, decisoesDoRevisor, BOTOES, SUBMENU, PRONTA, AGENDA, BUFFER };

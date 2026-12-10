@@ -96,3 +96,7 @@
 ## 10/12/2026 — publicação cancelada na fila do GitHub (pedido do Igor)
 - Causa: o grupo `sabia-dados` deixa só 1 execução esperando. Cada produção chama a próxima ao terminar, e essa chamada cancela a publicação que esperava (09/12 22h00 UTC; também em 06, 07 e 08/12).
 - Agora a produção, antes de olhar a fila, roda `node robo/cliques.js --vencidos` e publica os agendamentos que já passaram da hora (atraso máximo ≈ 1 produção, ~6 min). Falha nesse passo não para a produção. 101 testes.
+
+## 10/12/2026 — 📤 repetiu TikTok e YouTube do S261126-3
+- O 📤 publicou o Instagram normalmente (o plano B nem foi usado: a falha da Meta era passageira). Mas também apagou no Buffer os posts de TikTok/YouTube de 09/12 19h, que já tinham saído, e mandou de novo "agora": vídeo provavelmente repetido nas duas redes (conferir e apagar à mão).
+- `cliques.jaSaiuNoBuffer`: post do Buffer com horário passado (ou "agora") conta como publicado; o 📤 e o reagendar não apagam nem reenviam. 102 testes.
