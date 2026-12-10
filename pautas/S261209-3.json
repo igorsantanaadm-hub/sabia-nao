@@ -1,0 +1,175 @@
+{
+  "id": "S261209-3",
+  "criada_em": "2026-12-09T23:59:57.131Z",
+  "status": "guardada",
+  "tema": "O peso da atmosfera terrestre",
+  "categoria": "ciência do cotidiano",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "O peso da atmosfera terrestre",
+    "categoria": "ciência do cotidiano",
+    "fato": "A atmosfera da Terra exerce uma pressão constante sobre nós e pesa no total cerca de 5,15 quatrilhões de toneladas.",
+    "por_que_surpreende": "Revela que vivemos no fundo de um 'oceano' de ar invisível que tem um peso monumental.",
+    "busca": "total mass of earth atmosphere weight",
+    "nota_surpresa": 8,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A atmosfera da Terra pesa no total cerca de 5,15 quatrilhões de toneladas.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          4
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "A atmosfera exerce uma pressão constante sobre nós.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          2
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "A atmosfera da Terra exerce pressão sobre nós e pesa no total cerca de 5,15 quatrilhões de toneladas (ou cerca de 5,148 × 10^18 kg).",
+    "ressalvas": "O termo \"constante\" pode variar ligeiramente ao longo do ano devido a mudanças sazonais, como variações de vapor de água.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre o peso aproximado da atmosfera (5,15 quatrilhões de toneladas) está explicitamente confirmado por fontes confiáveis como o NCAR citado nas referências.",
+    "ajustes": [
+      "rebaixei \"A atmosfera exerce uma pressão constante sobre nós…\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "How Much Does Earth’s Atmosphere Weigh? | Britannica",
+      "url": "https://www.britannica.com/story/how-much-does-earths-atmosphere-weigh",
+      "dominio": "britannica.com",
+      "trecho": "How much does Earth’s atmosphere weigh? In 1798 British physicist Henry Cavendish became the first person to accurately determine the mass of Earth. His painstakingly conducted experiment calculated the density of Earth and thus the value of G, the universal gravitational constant first proposed by Isaac Newton in 1687. While mass and weight are not interchangeable (weight is variable, while mass is constant), Cavendish’s “weighing the world” experiment yielded a result of approximately 6 sextillion tons. [...] The total mass of Earth’s atmosphere is about 5.5 quadrillion tons, or roughly one millionth of Earth’s mass. Earth’s atmosphere extends from its ocean, land, and ice-covered surface outward into space, and its density is greatest close to the surface, because the gravitational attraction of the planet pulls the gases and aerosols (microscopic suspended particles of dust, soot, sm",
+      "completo": "Related Topics: Atmosphere Preferred Source tells Google you trust our content, so our articles show up more often in your Google Search, Discover feed, and AI Overviews. verified Cite The Moon from space The Moon from spaceA quarter moon can be seen in this oblique view of the Earth's horizon and airglow in a photograph taken from the Space Shuttle Columbia, January 26, 2003. How much does Earth’s atmosphere weigh? In 1798 British physicist Henry Cavendish became the first person to accurately determine the mass of Earth. His painstakingly conducted experiment calculated the density of Earth and thus the value of G , the universal gravitational constant first proposed by Isaac Newton in 1687. While mass and weight are not interchangeable (weight is variable, while mass is constant), Cavendish’s “weighing the world” experiment yielded a result of approximately 6 sextillion tons. The total mass of Earth’s atmosphere is about 5.5 quadrillion tons, or roughly one millionth of Earth’s mass. Earth’s atmosphere extends from its ocean, land, and ice-covered surface outward into space, and its density is greatest close to the surface, because the gravitational attraction of the planet pulls the gases and aerosols (microscopic suspended particles of dust, soot, smoke, or chemicals) inward. Air is heavier (and thus easier to breathe) at sea level, since the air molecules sit close together, compressed by the weight of air from above. As elevation increases, however, air molecules spread farther apart, and the air becomes lighter."
+    },
+    {
+      "n": 2,
+      "titulo": "Earth's Atmosphere Weighs 5.5 Quadrillion Tons",
+      "url": "https://funfactz.com/science/the-earths-atmosphere-weighs-about-5-5-quadrillion-tons",
+      "dominio": "funfactz.com",
+      "trecho": "The Earth's atmosphere weighs about 5.5 quadrillion tons. Earth's Atmosphere Weighs 5.5 Quadrillion Tons Right now, you're sitting at the bottom of an invisible ocean. The air pressing down on you from every direction—from the edge of space down to sea level—has a combined weight of about 5.5 quadrillion tons. That's 5,500,000,000,000,000 tons of nitrogen, oxygen, water vapor, and trace gases creating the protective bubble that makes life on Earth possible. [...] To put that in perspective, the entire atmosphere weighs roughly one millionth of Earth's total mass. If you could somehow scoop up all that air and weigh it, you'd need a scale capable of measuring 5.1480×1018 kilograms, according to the American National Center for Atmospheric Research. [...] How Do We Know What Air Weighs? Here's what makes this calculation fascinating: the number isn't constant. The atmosphere's total mass f",
+      "completo": "The Earth's atmosphere weighs about 5.5 quadrillion tons. Earth's Atmosphere Weighs 5.5 Quadrillion Tons Right now, you're sitting at the bottom of an invisible ocean. The air pressing down on you from every direction—from the edge of space down to sea level—has a combined weight of about 5.5 quadrillion tons. That's 5,500,000,000,000,000 tons of nitrogen, oxygen, water vapor, and trace gases creating the protective bubble that makes life on Earth possible. To put that in perspective, the entire atmosphere weighs roughly one millionth of Earth's total mass. If you could somehow scoop up all that air and weigh it, you'd need a scale capable of measuring 5.1480×1018 kilograms, according to the American National Center for Atmospheric Research. How Do We Know What Air Weighs? Scientists didn't haul the sky onto a giant scale. Instead, they used atmospheric pressure. Every square inch of Earth's surface has a column of air above it pressing down with about 14.7 pounds of force at sea level. Multiply that by every square inch of the planet's surface, and you get roughly 5.5 quadrillion tons. Here's what makes this calculation fascinating: the number isn't constant . The atmosphere's total mass fluctuates by about 1.2 to 1.5 trillion kilograms annually, mostly due to seasonal changes in water vapor. When humidity is high worldwide, the atmosphere gains weight. During drier periods, it loses some. Where Does All That Weight Go? The atmosphere isn't evenly distributed. Most of it hugs close to Earth's surface: - 75% of atmospheric mass sits within 11 kilometers (about 36,000 feet) of the surface - 99% of the atmosphere exists below 30 kilometers altitude - The remaining 1% spreads thin across hundreds of kilometers toward space This means when you're on a commercial flight at cruising altitude, you're already above a quarter of Earth's entire atmosphere. Why Don't We Feel Crushed? With thousands of pounds of air pressing on every square inch of your body, you should feel like you're at the bottom of the ocean, right? You don't notice because air pressure pushes equally in all directions —up, down, and sideways. Your body has also evolved with internal pressure that pushes back, creating equilibrium. The only time you notice atmospheric weight is when pressure changes rapidly: your ears pop on airplanes, weather shifts trigger headaches, or you climb a mountain and find yourself gasping for breath as the air thins out. A Lightweight Giant Despite weighing quadrillions of tons, the atmosphere is remarkably light compared to the planet it surrounds. Earth itself weighs about 5.972 × 1024 kilograms—making the atmosphere a mere rounding error in planetary scales. Yet this thin shell of gas, representing just 0.0001% of Earth's mass, is what stands between us and the vacuum of space. It burns up meteors, blocks deadly radiation, regulates temperature, and provides every breath you take. Not bad for something you can't even see. Enjoyed this fact? 133 people loved this Get a new fact every morning. A fascinating fact in your inbox every morning. Free. Unsubscribe anytime. Frequently Asked Questions How much does Earth's atmosphere weigh? How do scientists measure the weight of the atmosphere? Why don't we feel the weight of the atmosphere crushing us? Where is most of Earth's atmosphere located? Does the atmosphere's weight ever change? Verified Fact This fact has been reviewed and verified against original sources. Show verification details The atmospheric mass is scientifically accurate. The American National Center for Atmospheric Research cites 5.1480×10^18 kg (approximately 5.15 quadrillion metric tons). The range of 5-5. Related Topics More from Science & Space View all Science & Space →"
+    },
+    {
+      "n": 3,
+      "titulo": "Why aren't we crushed by the weight of Earth's atmosphere? | Live Science",
+      "url": "https://www.livescience.com/planet-earth/why-arent-we-crushed-by-the-weight-of-earths-atmosphere",
+      "dominio": "livescience.com",
+      "trecho": "Why aren't we crushed by the weight of Earth's atmosphere? Air is lighter than our bodies, but all those miles of air in the atmosphere amount to a lot of weight. \"The total mass of Earth's atmosphere is 5.1 billion billion kilograms, or 11.24 billion billion pounds,\" Broccoli told Live Science. When it comes to a cylindrical column of air that is 1 foot (0.3 meters) in diameter, \"its mass is 1,663 pounds \\[754 kilograms],\" he said. So why aren't people crushed by Earth's atmosphere?",
+      "completo": "Life's Little Mysteries Why aren't we crushed by the weight of Earth's atmosphere? Earth's atmosphere is heavy, so why doesn't it weigh us down more? Charles Q. Choi& 039;s avatar Charles Q. Choi News A woman stands high on a mountain with clouds in the distance Follow us Miles of air cover Earth. The boundary between Earth's atmosphere and outer space, the Kármán line, is about 62 miles (100 kilometers) above the planet's surface. However, about 99.9% of the mass of Earth's atmosphere lies below a height of 30 miles (48 km), according to Anthony Broccoli, a professor of atmospheric science at Rutgers University. Air is lighter than our bodies, but all those miles of air in the atmosphere amount to a lot of weight. \"The total mass of Earth's atmosphere is 5.1 billion billion kilograms, or 11.24 billion billion pounds,\" Broccoli told Live Science. When it comes to a cylindrical column of air that is 1 foot (0.3 meters) in diameter, \"its mass is 1,663 pounds \\[754 kilograms],\" he said. So why aren't people crushed by Earth's atmosphere? In part, it comes down to the distribution of the pressure. Air flows around your body. Ultimately, the pressure from air \"is exerted uniformly on all parts of a person's body — it is not just a downward force,\" Broccoli said. Still, the pressure the atmosphere exerts uniformly on our bodies is not trivial. It amounts to approximately 14.7 pounds — about the weight of a large bowling ball — per square inch (1 kilogram per square centimeter), Broccoli noted. Related: How much does a cloud weigh? We are not crushed by air pressure because \"our bodies have evolved over time to withstand the pressures,\" said Michael Wood, chair and professor of quantitative sciences at Canisius University in Buffalo, New York. Broccoli added that \"the air inside our bodies is at essentially the same pressure pushing outward, making the pressure forces balanced.\" Feed your curiosity with an exclusive mystery every week, solved with science and delivered direct to your inbox before it's seen anywhere else. This balancing of forces only happens if air can reach all sides of your body. If you push a vacuum cleaner's nozzle against your hand and have it suck all the air that was pressing on your skin, the force your hand then feels is the weight of the air pushing against the vacuum hose, Christopher Baird, an associate professor of physics at West Texas A&M University, explained in a blog post. Air gets thinner as you go up in elevation, so atmospheric pressure reduces with altitude as well, Wood said. This is why your ears can feel a \"pop\" in an airplane during ascents and descents — it can take some time before your internal air pressure matches the external air pressure, and the popping feeling results when the air pressure on the sides of the eardrum finally equalize, according to the American Academy of Otolaryngology–Head and Neck Surgery Foundation. This internal pressure from our bodies \"is one reason why we cannot travel in outer space without a spacesuit,\" Wood told Live Science. \"The pressure in space is essentially zero. Without the air pressure pushing down on the human body, the internal pressure inside the body would make the body inflate like a balloon until the pressure is released.\" Charles Q. Choi"
+    },
+    {
+      "n": 4,
+      "titulo": "How Heavy Is the Air? The Immense Weight of Earth’s Atmosphere",
+      "url": "https://scitechdaily.com/how-heavy-is-the-air-the-immense-weight-of-earths-atmosphere",
+      "dominio": "scitechdaily.com",
+      "trecho": "2. The Weight of the Atmosphere By integrating the atmospheric pressure over the entire surface of the Earth, scientists have estimated the total weight of our atmosphere to be around 5.15 x 10^18 kg (12.1 x 10^18 lb). That’s almost a billion times heavier than the Great Pyramid of Giza! Think of it this way: the Earth’s atmosphere weighs about the same as a gigantic ocean 10 meters (33 feet) deep covering the entire surface of the planet.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Atmosphere of Earth Facts for Kids",
+      "url": "https://kids.kiddle.co/Atmosphere_of_Earth",
+      "dominio": "kids.kiddle.co",
+      "trecho": "Atmosphere of Earth facts for kids Air Density and Mass The density of air at sea level is about 1.2 kilograms per cubic meter. This means a cubic meter of air weighs about 1.2 kilograms. As you go higher up, the air becomes less dense, just like the pressure drops. The total mass of the entire atmosphere is about 5.1 × 1018 kg. This sounds like a lot, but it's actually a very tiny part of Earth's total mass. Related pages - Air - Life timeline Images for kids - Thin Line of Earth's Atmosphere and the Setting Sun",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Earth's atmosphere",
+      "url": "https://dlab.epfl.ch/wikispeedia/wpcd/wp/e/Earth%2527s_atmosphere.htm",
+      "dominio": "dlab.epfl.ch",
+      "trecho": "Earth's atmosphere Density and mass The average mass of the atmosphere is about 5,000 trillion metric tons. According to the National Centre for Atmospheric Research, \"The total mean mass of the atmosphere is 5.1480×1018 kg with an annual range due to water vapor of 1.2 or 1.5×1015 kg depending on whether surface pressure or water vapor data are used; somewhat smaller than the previous estimate. The mean mass of water vapor is estimated as 1.27×1016 kg and the dry air mass as 5.1352 ±0.0003×1018 kg.\" [...] When we do this to the above percentages, we get that, by mass, the composition of the atmosphere is 75.523% nitrogen, 23.133% oxygen, 1.288% argon, 0.053% carbon dioxide, 0.001267% neon, 0.00029% methane, 0.00033% krypton, 0.000724% helium, and 0.0000038 % hydrogen. Evolution of the Earth's atmosphere Diagram of chemical and transport processes related to atmospheric composition.Enlar",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "escala",
+    "gancho_fala": "Quanto pesa o ar em cima de você?",
+    "gancho_tela": "O peso do ar",
+    "assunto_visual": "the Earth atmosphere",
+    "gancho_imagem_prompt": "A glowing blue Earth globe surrounded by a thin, visible layer of atmosphere in outer space",
+    "cenas": [
+      {
+        "fala": "A atmosfera da Terra exerce pressão sobre nós o tempo todo, mas a gente nem percebe.",
+        "tela": "Pressão invisível",
+        "imagem_prompt": "A blue sky with light white clouds over a green landscape"
+      },
+      {
+        "fala": "Todo esse ar ao redor do nosso planeta tem um peso gigantesco que cobre tudo.",
+        "tela": "Peso gigantesco",
+        "imagem_prompt": "The planet Earth floating alone in dark space"
+      },
+      {
+        "fala": "No total, a atmosfera pesa cerca de cinco vírgula quinze quatrilhões de toneladas.",
+        "tela": "5,15 quatrilhões de toneladas",
+        "imagem_prompt": "A glowing planet Earth in space"
+      }
+    ],
+    "fechamento_fala": "Já pensou em carregar tudo isso nas costas?",
+    "fechamento_tela": "Muito *pesado*",
+    "titulo": "Quanto pesa a atmosfera da Terra?",
+    "descricao": "A atmosfera da Terra exerce pressão sobre nós e pesa no total cerca de cinco vírgula quinze quatrilhões de toneladas.",
+    "pergunta": "Já imaginou o peso do ar? 👇",
+    "hashtags": [
+      "ciencia",
+      "atmosfera",
+      "terra",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "A atmosfera da Terra exerce pressão sobre nós e pesa no total cerca de cinco vírgula quinze quatrilhões de toneladas.\n\nFontes:\n• funfactz.com — https://funfactz.com/science/the-earths-atmosphere-weighs-about-5-5-quadrillion-tons\n• scitechdaily.com — https://scitechdaily.com/how-heavy-is-the-air-the-immense-weight-of-earths-atmosphere\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#ciencia #atmosfera #terra #curiosidades",
+    "serie": "Arquivo Ciência"
+  },
+  "duracao_estimada": 26,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-09T23:59:57.131Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-10T00:01:37.838Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- duração es"
+    },
+    {
+      "ts": "2026-12-10T00:01:52.663Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- revisor: c"
+    },
+    {
+      "ts": "2026-12-10T00:01:57.210Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-10T00:01:57.212Z",
+      "acao": "guardada"
+    },
+    {
+      "ts": "2026-12-10T00:01:57.212Z",
+      "acao": "guardada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 2,
+    "em": "2026-12-10T00:01:57.210Z"
+  },
+  "versao": 3
+}

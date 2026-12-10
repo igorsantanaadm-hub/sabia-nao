@@ -1,0 +1,181 @@
+{
+  "id": "S261209-1",
+  "criada_em": "2026-12-09T23:59:57.131Z",
+  "status": "aprovada",
+  "tema": "O planeta que chove vidro de lado",
+  "categoria": "espaço",
+  "nota": 10,
+  "ideia": {
+    "tema": "O planeta que chove vidro de lado",
+    "categoria": "espaço",
+    "fato": "No exoplaneta HD 189733 b, os ventos chegam a 8.700 km/h e carregam tempestades de vidro fundido que caem de lado.",
+    "por_que_surpreende": "Leva as condições climáticas extremas a um nível completamente impensável na Terra.",
+    "busca": "HD 189733 b glass rain sideways winds",
+    "nota_surpresa": 10,
+    "nota_visual": 10,
+    "nota_checavel": 10,
+    "nota": 10
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "No exoplaneta HD 189733 b, ventos chegam a cerca de 8.690 km/h e há a possibilidade de tempestades ou chuva de vidro fundido soprada de lado.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "O planeta é um gigante gasoso localizado a cerca de 63 anos-luz de distância e possui uma atmosfera com partículas de silicato que dão ao planeta uma coloração azul profunda.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "As temperaturas diurnas na atmosfera ultrapassam os 1.000 °C, fazendo com que os silicatos existam como vapor e condensem em gotículas de vidro.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "Por ser um gigante gasoso, o planeta não possui uma superfície rochosa sólida para a chuva de vidro se acumular da mesma forma que na Terra.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          2
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "No exoplaneta HD 189733 b, os ventos chegam a cerca de 8.690 km/h e há a possibilidade de chuvas de vidro fundido sopradas de lado devido à atmosfera extrema.",
+    "ressalvas": "A chuva de vidro e sua direção lateral são inferências baseadas em modelos atmosféricos e observações de partículas de silicato, e não um fenômeno diretamente fotografado ou observado de forma visual direta.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre os ventos de cerca de 8.700 km/h (especificamente 8.690 km/h) e a chuva de vidro soprada de lado é confirmado pelas fontes científicas e da NASA.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "On this exoplanet, glass rain falls sideways at a speed of 7,000 km/h - UNIAN",
+      "url": "https://www.unian.info/en/science/on-this-exoplanet-glass-rain-falls-sideways-at-a-speed-of-7-1236",
+      "dominio": "unian.info",
+      "trecho": "On the gas giant HD 189733 b, located approximately 63 light-years from Earth, it likely rains glass, and winds propel it at speeds of about 7,000 km/h. The planet orbits so close to its star that a full orbit takes only about 2.2 days, according to Komputer Świat. [...] The First Weather Map Beyond the Solar System They detected winds on HD 189733 b traveling at speeds exceeding 2 km/s—or about 8,690 km/h—blowing from the day side toward the night side. This is 20 times faster than the strongest wind ever recorded on Earth. The planet itself is more than 10% larger than Jupiter, orbits 180 times closer to its star, and has a surface temperature of 1,200 °C, according to NASA Science.",
+      "completo": "On the gas giant HD 189733 b, located approximately 63 light-years from Earth, it likely rains glass, and winds propel it at speeds of about 7,000 km/h. The planet orbits so close to its star that a full orbit takes only about 2.2 days, according to Komputer Świat. Astronomers believe that the planet’s atmosphere contains silicate particles—compounds that make up the minerals in rocks. At extreme temperatures, they exist as vapor, and under certain conditions, they form tiny, glass-like particles. Scientists have not been able to photograph such rain; their conclusions are based on atmospheric observations and models describing local conditions. NASA describes this world as a place where precipitation moves differently than it does on Earth. “On this hot, alien planet, glass rain likely falls, and it even blows sideways due to strong winds. The planet’s cobalt-blue color is not caused by light reflecting off the ocean, as on Earth, but rather by a hazy, scorching atmosphere containing clouds mixed with glass particles,” NASA notes. Blue, but not because of oceans The true color of HD 189733 b was first determined in 2013 using the Hubble Space Telescope by scientists from NASA and the European Space Agency. They measured how much light the planet reflects and concluded that it has a deep cobalt-blue hue. The atmosphere is heated to temperatures exceeding 1,000 °C, and the blue color is caused by silicate particles that scatter light, according to ABC News. “Measuring its color is a real achievement: we can actually imagine what this planet would look like if we could see it directly,” emphasized study co-author Frédéric Pont of the University of Exeter. The First Weather Map Beyond the Solar System Scientists at the University of Warwick have, for the first time, directly measured and mapped the weather system of an exoplanet. They detected winds on HD 189733 b traveling at speeds exceeding 2 km/s—or about 8,690 km/h—blowing from the day side toward the night side. This is 20 times faster than the strongest wind ever recorded on Earth. The planet itself is more than 10% larger than Jupiter, orbits 180 times closer to its star, and has a surface temperature of 1,200 °C, according to NASA Science. “This is the first-ever weather map from beyond our Solar System. Although we’ve known about winds on exoplanets before, we’ve never been able to directly measure and map a weather system,” said study lead Tom Luden. His colleague Peter Whitley is convinced that as the method is refined, scientists will be able to create weather maps for smaller planets and, eventually, for Earth-like planets."
+    },
+    {
+      "n": 2,
+      "titulo": "HD 189733b looks deep blue from space, almost Earth-like at first glance — but its colour comes not from oceans, but from silicate particles in a scorching atmosphere where glass may rain sideways through winds of thousands of kilometres an hour.",
+      "url": "https://spacedaily.com/t-hd-189733b-looks-deep-blue-from-space-almost-earth-like-at-first-glance-but-its-colour-comes-not-from-oceans-but-from-silicate-particles-in-a-scorching-atmosphere-where-glass-may-rain-side",
+      "dominio": "spacedaily.com",
+      "trecho": "From a distance, the exoplanet HD 189733b looks like the most reassuring thing in the sky: a deep blue world, the same cobalt as Earth seen from orbit. The resemblance ends there, and it ends hard. The blue does not come from oceans. It comes from a scorching atmosphere hazed with silicate particles, the raw material of glass, in a place where that glass may fall sideways on winds of thousands of kilometres an hour. [...] Glass rain, sideways Add the wind. Models of the planet put its atmospheric winds at around 7,000 kilometres an hour, something like seven times the speed of sound, which would drive those glass droplets horizontally rather than letting them fall in any gentle way. By one description, at that velocity a single droplet would strike with something like the energy of a small artillery shell. Hence the striking image that has stuck to this planet: rain made of glass, blowin",
+      "completo": "From a distance, the exoplanet HD 189733b looks like the most reassuring thing in the sky: a deep blue world, the same cobalt as Earth seen from orbit. The resemblance ends there, and it ends hard. The blue does not come from oceans. It comes from a scorching atmosphere hazed with silicate particles, the raw material of glass, in a place where that glass may fall sideways on winds of thousands of kilometres an hour. It is, in other words, an Earth-coloured planet that is about as far from Earth-like as a planet can get. A blue that was actually measured The colour is not an artist’s guess. In 2013, astronomers using the Hubble Space Telescope measured it directly, by watching the planet’s light as it slipped behind its star and noting how the colour of the combined light changed. The dip told them what the planet alone was reflecting. The answer was a deep azure blue, and it was the first time the visible colour of a planet beyond our solar system had been pinned down. HD 189733b sits about 63 light-years away and is what astronomers call a hot Jupiter: a gas giant the size of our own, but orbiting so close to its star that it laps it in roughly two days. Why it is blue, and why that misleads On Earth, blue is the work of water and air, sunlight scattering through the atmosphere and bouncing off oceans. It is tempting to read the same story onto any blue dot. A 14-year-old girl applied to NASA and was rejected, then cleaned space toilets on work experience in Britain. She now leads Mars exploration at ESA. Astronautix A giant star in another galaxy has erupted at least 27 times since 2012 in supernova-like outbursts, roughly every 113 days, and X-rays caught… Antarctic ozone hole grew to one of the largest in 48 years, but recovery still on track HD 189733b has neither ocean nor surface to speak of. It is a ball of gas, and its blue comes from high hazes laced with silicate grains that happen to scatter blue light while absorbing other colours. The outcome looks identical to Earth from far enough away. The cause could hardly be more different. Same colour, opposite reason. Glass rain, sideways The conditions that make those silicate hazes are brutal. The daytime atmosphere runs to more than 1,000 degrees Celsius, hot enough that silicates exist as vapour and then condense into tiny molten droplets of glass as they cool. Hera finds DART left a stadium-sized crater across Dimorphos, now tumbling chaotically NASA's astronaut corps down to 32 as next class applications close December 3 The human brain is two ancient nervous systems packed into one skull, Stanford scientists found Neuroscientifically Challenged Add the wind. Models of the planet put its atmospheric winds at around 7,000 kilometres an hour, something like seven times the speed of sound, which would drive those glass droplets horizontally rather than letting them fall in any gentle way. By one description, at that velocity a single droplet would strike with something like the energy of a small artillery shell. Hence the striking image that has stuck to this planet: rain made of glass, blowing sideways. Two honest caveats belong with that picture. Because HD 189733b is a gas giant, there is no ground for rain to land on in the way it does on Earth; the droplets form and move within the atmosphere itself. And the sideways-glass description is an inference drawn from the silicate clouds and the modelled winds, not something anyone has photographed. It is a reasonable reading of harsh data, not a postcard. What the colour really tells you The useful lesson here is about how much a colour can hide. A blue planet is not a watery one by default, and the most Earth-looking dot in a telescope can turn out to be a furnace where the weather is made of glass. HD 189733b is one of the most closely studied planets outside our system precisely because it is near enough and crosses its star often enough to interrogate. The more we learn about it, the clearer the warning becomes: at "
+    },
+    {
+      "n": 3,
+      "titulo": "Horrifying Exoplanet With Glass Rain and Supersonic Winds Unveiled by NASA | OpenTools",
+      "url": "https://opentools.ai/news/horrifying-exoplanet-with-glass-rain-and-supersonic-winds-unveiled-by-nasa",
+      "dominio": "opentools.ai",
+      "trecho": "Horrifying Exoplanet With Glass Rain and Supersonic Winds Unveiled by NASA Introduction to Exoplanet HD 189733 b Observations from various telescopes, including NASA's Spitzer Space Telescope, have made it possible to study HD 189733 b's atmosphere in greater detail, unveiling the presence of bizarre phenomena such as glass rain. What makes this rain particularly alarming is its silicate composition, which melts in temperatures soaring to 2,000°F. As the glass falls, it is swept sideways by the intense winds, creating a nightmarish weather cycle that has no parallel on Earth.",
+      "completo": "OpenTools![logo](/) Open main menu ToolsExpertsNewsletter Launch my Tool/MCP Knowledge Hub Industry Hub AdvertiseGet Found Get started 1. Home 2. / 3. News 4. / 5. Horrifying Exoplanet With Glass Rain and Supersonic Winds Unveiled by NASA Updated Jun 27 Share this article PostShareCopy Link In This Article - Introduction to Exoplanet HD 189733 b - Extreme Weather Phenomena on HD 189733 b - Understanding Wind Speed Measurements - The Concept of Tidal Locking - Comparison with Other Planets with Glass Rain - Instruments Used in Discovering HD 189733 b - Related Discoveries Impacting Exoplanet Research - Expert Opinions on HD 189733 b's Atmospheric Composition - Public Reactions to Exoplanet Discoveries - Future Implications of Studying Extreme Exoplanets Most Popular 1EPA's Chemical Panel Candidate List Features Controversial Return of Industry Ties2Elon Musk and Jeff Bezos Intensify Space Race for Lunar Dominance3SpaceX IPO Speculation Soars! A Journey Through Risks, Rewards, and Rockets Topics NASAexoplanetHD 189733 bglass rainsupersonic windstidally lockedsilicate particlesextreme weather AI news in your inbox Weekly updates on tools, models, and the companies building them. Subscribe Related News ![EPA's Chemical Panel Candidate List Features Controversial Return of Industry Ties \\ Apr 13, 2026 \\ EPA's Chemical Panel Candidate List Features Controversial Return of Industry Ties \\ The EPA is shaking things up by seeking candidates for its Science Advisory Committee on Chemicals, crucial for guiding chemical risk evaluations. Among the 29 candidates is Michael Dourson, a figure from Trump's era known for minimizing chemical risks, alongside experts from Tesla and NASA. This selection raises eyebrows about the impacts of industry influence on public health policies. \\ EPAScience Advisory Committee on ChemicalsMichael Dourson](/news/epas-chemical-panel-candidate-list-features-controversial-return-of-industry-ties) ![Elon Musk and Jeff Bezos Intensify Space Race for Lunar Dominance \\ Apr 12, 2026 \\ Elon Musk and Jeff Bezos Intensify Space Race for Lunar Dominance \\ Elon Musk's SpaceX and Jeff Bezos's Blue Origin are in a fierce competition to land humans on the Moon, with NASA's Artemis program as the battleground. SpaceX leads with its Starship lunar lander, while Blue Origin fights back with its Blue Moon project despite earlier legal battles. The stakes are high as both companies vie for contracts and national prestige, in a modern-day \"space race.\" \\ Elon MuskJeff BezosSpaceX](/news/elon-musk-and-jeff-bezos-intensify-space-race-for-lunar-dominance) ![SpaceX IPO Speculation Soars! A Journey Through Risks, Rewards, and Rockets \\ Apr 12, 2026 \\ SpaceX IPO Speculation Soars! A Journey Through Risks, Rewards, and Rockets \\ SpaceX is stirring up Wall Street with talks of a massive IPO, sparking debates among investors over its astronomical valuations and CEO Elon Musk's ambitious plans. As fanfare grows for a potential public offering in 2026-2027, concerns about burn rates, regulatory issues, and Musk's leadership cast shadows. With a market value already soaring to $350 billion, all eyes are on SpaceX's rocket trajectory – both to Mars and the stock market. \\ SpaceXIPOElon Musk](/news/spacex-ipo-speculation-soars-a-journey-through-risks-rewards-and-rockets) Footer ![Company name](/) The right AI tool is out there. We'll help you find it. LinkedInX Knowledge Hub - News - Resources - The AI Edge - Newsletter - Blog - AI Tool Reviews - YouTube Summary - YouTube Transcript Generator Industry Hub - AI Companies - AI Tools - AI Models - MCP Servers - Muse Connectors - AI Tool Categories - Top AI Use Cases For Builders - Submit a Tool - Submit a MCP - Experts & Agencies - Advertise - Compare Tools - Favourites OpenTools - About - FAQ - Privacy Policy - Terms of Service © 2026 OpenTools - All rights reserved. Horrifying Exoplanet With Glass Rain and Supersonic Winds Unveiled by NASA Glass Rain and 4,300 mph Winds Horrifying Exoplanet Wit"
+    },
+    {
+      "n": 4,
+      "titulo": "It looks like a blue paradise seen from space, but it hides winds of up to 8,690 km/h and possible rain of glass: HD 189733 b challenges any idea of a habitable planet with an atmosphere that turns beauty into destruction. - CPG Click Oil and Gas",
+      "url": "https://en.clickpetroleoegas.com.br/it-looks-like-a-blue-paradise-seen-from-space-but-it-hides-winds-of-up-to-8690-kmh-and-possible-rain-of-glass-hd-189733-b-challenges-any-ide-vml97",
+      "dominio": "en.clickpetroleoegas.com.br",
+      "trecho": "The agency reported, in the publication of July 11, 2013, that the planet can record daytime temperatures close to 2,000 °F and winds of about 4,500 mph, while a later publication from NASA, on October 31, 2016, described winds of up to 5,400 mph, equivalent to approximately 8,690 km/h, with the possibility of glass rain being blown sideways by the atmosphere. [...] The possibility of glass rain on the exoplanet HD 189733 b The result would be a kind of precipitation of solid particles, which can fall in the form of “glass rain.” However, due to the extreme wind speeds, this rain would not fall vertically like on Earth, but would be blown sideways at very high speeds. This creates an environment where abrasive particles are constantly hurled horizontally, making the planet’s surface one of the most hostile places imaginable.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "Nesse planeta o vento passa de oito mil.",
+    "gancho_tela": "Ventos extremos no espaço",
+    "assunto_visual": "an exoplanet",
+    "gancho_imagem_prompt": "A deep blue exoplanet floating in the dark cold space with bright glowing stars around",
+    "cenas": [
+      {
+        "fala": "O exoplaneta HD cento e oitenta e nove mil setecentos e trinta e três b é um gigante gasoso.",
+        "tela": "HD 189733 b",
+        "imagem_prompt": "A massive blue gas giant exoplanet viewed from deep space"
+      },
+      {
+        "fala": "Ele fica a cerca de sessenta e três anos-luz de distância e tem uma cor azul profunda.",
+        "tela": "63 anos-luz",
+        "imagem_prompt": "A glowing deep blue exoplanet isolated in the dark expanse of the universe"
+      },
+      {
+        "fala": "Lá os ventos chegam a cerca de oito mil seiscentos e noventa quilômetros por hora.",
+        "tela": "8.690 km/h",
+        "imagem_prompt": "A blue gas giant exoplanet showing violent swirling atmospheric storms on its surface"
+      },
+      {
+        "fala": "Com temperaturas acima de mil graus, partículas de silicato viram vapor e condensam em vidro.",
+        "tela": "Mais de 1.000 °C",
+        "imagem_prompt": "The glowing hot atmosphere of an exoplanet with boiling silicates inside"
+      },
+      {
+        "fala": "Isso cria a possibilidade de tempestades com chuva de vidro fundido soprada de lado.",
+        "tela": "Chuva de vidro",
+        "imagem_prompt": "Molten glass droplets being blown sideways by extreme winds inside an alien atmosphere"
+      }
+    ],
+    "fechamento_fala": "Você teria coragem de visitar esse lugar?",
+    "fechamento_tela": "Visitaria o *planeta*?",
+    "titulo": "O planeta onde chove vidro de lado a 8.690 km/h",
+    "descricao": "No exoplaneta HD 189733 b, ventos de 8.690 km/h sopram tempestades de chuva de vidro fundido de lado.",
+    "pergunta": "Você moraria num planeta com chuva de vidro? 👇",
+    "hashtags": [
+      "espacio",
+      "astronomia",
+      "planeta",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Cósmico",
+    "descricao_final": "No exoplaneta HD 189733 b, ventos de 8.690 km/h sopram tempestades de chuva de vidro fundido de lado.\n\nFontes:\n• unian.info — https://www.unian.info/en/science/on-this-exoplanet-glass-rain-falls-sideways-at-a-speed-of-7-1236\n• spacedaily.com — https://spacedaily.com/t-hd-189733b-looks-deep-blue-from-space-almost-earth-like-at-first-glance-but-its-colour-comes-not-from-oceans-but-from-silicate-particles-in-a-scorching-atmosphere-where-glass-may-rain-side\n• en.clickpetroleoegas.com.br — https://en.clickpetroleoegas.com.br/it-looks-like-a-blue-paradise-seen-from-space-but-it-hides-winds-of-up-to-8690-kmh-and-possible-rain-of-glass-hd-189733-b-challenges-any-ide-vml97\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#espacio #astronomia #planeta #curiosidades"
+  },
+  "duracao_estimada": 40,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-09T23:59:57.131Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-10T00:01:17.941Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-10T00:01:57.211Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-10T00:01:57.211Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 0,
+    "em": "2026-12-10T00:01:17.941Z"
+  },
+  "aprovada_em": "2026-12-10T00:01:57.211Z",
+  "producao_pedida": "2026-12-10T00:01:57.211Z"
+}

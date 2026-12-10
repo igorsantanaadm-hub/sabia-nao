@@ -1,0 +1,189 @@
+{
+  "id": "S261209-2",
+  "criada_em": "2026-12-09T23:59:57.131Z",
+  "status": "aprovada",
+  "tema": "A força de sustentação das formigas",
+  "categoria": "animais",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "A força de sustentação das formigas",
+    "categoria": "animais",
+    "fato": "As formigas da espécie saúva conseguem carregar objetos que pesam até 50 vezes o seu próprio peso corporal.",
+    "por_que_surpreende": "Se um humano tivesse essa proporção de força, conseguiria levantar um carro popular com os dentes.",
+    "busca": "ant carrying capacity weight multiple times body weight",
+    "nota_surpresa": 8,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Ants can carry objects that weigh up to 50 times their own body weight.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 5,
+        "primaria": true
+      },
+      {
+        "texto": "Because ants are small, their muscles have a greater cross-sectional area relative to their body size compared to larger animals, allowing them to produce more force pound-for-pound.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          5
+        ],
+        "independentes": 2,
+        "primaria": true
+      },
+      {
+        "texto": "Ants do not have to support a heavy body weight like humans do, which allows their muscles to dedicate more strength to lifting other objects.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          4
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Ants can carry objects that weigh up to 50 times their own body weight.",
+    "ressalvas": "The provided sources confirm this capability for ants in general, but do not specifically single out the 'saúva' (leafcutter) species, though general ant biology and estimates apply.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a capacidade das formigas de carregar até 50 vezes o próprio peso está amplamente confirmado pelas fontes.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "How Much Does An Ant Weigh? (Compared To Humans)",
+      "url": "https://misfitanimals.com/ants/how-much-does-an-ant-weigh",
+      "dominio": "misfitanimals.com",
+      "trecho": "How Much Does an Ant Weigh? Ants Weight Compared to Humans How Much Weight Can an Ant Lift? Ants have a high strength ratio because they can lift objects many times their size. Studies show ants can typically carry things that weigh 10-20 times their body weight, with a maximum strain of 5.000 times their body weight. The ant will typically weigh about 20 mg. If we multiply this by 20, a single ant can carry 0,4 grams. It would therefore take around 175.500 ants to carry a human of 70 kg.",
+      "completo": "Skip to content ![Misfit Animals](https://misfitanimals.com/) Home / Ants / How Much Does an Ant Weigh? Ants Weight Compared to Humans How Much Does an Ant Weigh? Ants Weight Compared to Humans by Teodoro Pittman ant lifting a big leaf The ant is a tiny insect that weighs between 1 milligram to 150 milligrams. The ant can be found in the family Ponerinae, order Hymenoptera, class Insecta, and as all other insects, they are quite small. Ants are social insects and live in large colonies. What they lack in size they make up for in numbers. How Much Does an Ant Weigh? An ant can weigh anywhere between 1 milligram to over 150 milligrams, though the most common is between 5 to 10 milligrams. Ants are tiny insects that vary in weight depending on their size. Ants are the most miniature animals to lift objects many times their body mass, and ants don’t have a problem doing it either. How Much Does a Queen Ant Weigh? The ant queen will usually be anywhere from 15 milligrams and 30 milligrams. The ant queen’s job is to lay eggs and take care of the ant colony. The ant queen will also feed the larvae from her body until they hatch into their worker ants or soldiers. Sometimes ant queens can have a problem with laying eggs because the ant queen will starve herself. What Are The Biggest and Heaviest Ants? The biggest ant species in the world is the Dinoponera ant. These have been spotted as large as 3 to 4 centimeters in length. Both the bullet ant and bull ant can also grow to be more than 1 inch in length (2.54 cm). The ant queen is usually also a giant ant and can weigh anywhere between 50 milligrams to over 150 milligrams, depending on the species of course. How Many Ants Does It Take To Weigh the Same as a Person? To answer this question, you would have to know how much a person weighs. If the ant weighs about 15 mg, and a person weighs about 70 kg, it would take 3.500.000. That’s a lot of ants, but we are sure they would offer some good help around the house. If you’re wondering about ant eggs, they weigh about 1/30 of an ant. That means it would take 105 million ant eggs to make up the weight of a single human being of 70 kg. Are All the Ants in the World as Heavy as Humans? There are ant colonies all over the world that haven’t even been discovered, so there is no real way to answer this question. It is said that there are about 10 billion billion (10 quintillions: 10.000.000.000.000.000.000) ants in the world, which would mean they weigh 30 billion tonnes, compared to an estimate of 350 million tonnes of people. How Much Weight Can an Ant Lift? Ants have a high strength ratio because they can lift objects many times their size. Studies show ants can typically carry things that weigh 10-20 times their body weight, with a maximum strain of 5.000 times their body weight. The ant will typically weigh about 20 mg. If we multiply this by 20, a single ant can carry 0,4 grams. It would therefore take around 175.500 ants to carry a human of 70 kg. It is not easy for an ant to carry something heavier than itself, and they are also slower when moving objects this serious due to their size. Ants have many strengths, such as carrying items over distances without any problems because of their small size, which makes them strong with the minimal effort exerted on their part. Ants have also been known for lifting objects many times their body mass without any problems at all. Their high strength ratio contributes significantly to their build and provides more than enough reason why ants deserve our respect. Why Are Ants So Strong? Ants have evolved with adaptations that make them stronger than most other insects. This is partially due to their incredible exoskeleton and their general anatomy. Ants are dominant compared to a lot of other insects due to their ability to carry objects many times their size and weight without any problems. Ants also use a high strength ratio to maintain dominance as they search for food or build nests around homes a"
+    },
+    {
+      "n": 2,
+      "titulo": "https://pestcircle.com/what-can-ants-carry/",
+      "url": "https://pestcircle.com/what-can-ants-carry",
+      "dominio": "pestcircle.com",
+      "trecho": "What Can Ants Carry? Exploring the Limits of Ant Strength Written by Faizan Khan in Ants Have you ever seen an ant carrying exponentially times weight than itself? Here’s how much weight an ant can carry: An ant can carry up to 50 times their weight which is approximately 100 milligrams.Since ants’ bodies are mostly made up of muscles, they can carry much more weight than their own. I have always wondered how strong ants are and what they are capable of carrying. [...] No, ants cannot carry humans. Even the largest species of ants, such as bullet ants or Amazonian ants, are not strong enough to carry a human, as a human’s mass area is much larger than an ant’s. Even a child’s weight would crush the strongest ant. Ants are capable of carrying up to 50 times their own body weight, which is impressive for such small creatures. However, a human body typically weighs more than 100 times the w",
+      "completo": "Published Time: 2023-03-01T08:43:42+05:00 What Can Ants Carry? Exploring the Limits of Ant Strength Pest Circle =============== Skip to content MENU ![Image 1](https://pestcircle.com/) Search Search for: Ants Flies Rodents About Us Contact PestCircle What Can Ants Carry? Exploring the Limits of Ant Strength ========================================================= Written by Faizan Khan in Ants Have you ever seen an ant carrying exponentially times weight than itself? Here’s how much weight an ant can carry: An ant can carry up to 50 times their weight which is approximately 100 milligrams. Since ants’ bodies are mostly made up of muscles, they can carry much more weight than their own. I have always wondered how strong ants are and what they are capable of carrying. In this blog post, I have researched the limits of ant strength and compiled detailed information about what these tiny creatures are capable of. From carrying objects many times their own body weight to hauling logs and even assembling structures, the amazing abilities of ants are sure to surprise and amaze you. So let’s take a look at just what ants can carry and explore the limits of their strength! How Many Ants Does It Take to Lift Certain Objects (Ideally)? ------------------------------------------------------------- Object Weight Number of Ants Needed to Lift Grain of Rice 0.029 g 1 Drop of Water 0.05 g 1 Grape 5 g 50 Tennis Ball 56 g 560 Apple 160 g 1,600 Human 70 kg 700,000 Car 1,000 kg 10,000,000 Elephant 2,000 kg 20,000,000 House 18,597,200 kg 1,859,720,000 This table shows the approximate number of ants needed to lift certain objects, such as humans, cars, and houses. What Do Ants Use to Carry Things? --------------------------------- Ants use their mandibles, or jaws, to carry things just like human hands. They grasp and hold onto objects using their strong, pincer-like mandibles. They also use their mandibles to cut, chew and carry objects that are too large for them to lift. Depending on the object’s size and weight, they may work together in groups to carry it back to their nest. They even link together to form a living chain in order to transport items that are too heavy for a single ant. Imagine an ant army sees a dead cockroach; they won’t chew it off and lift small pieces to their nest. Although most animals would do that, ants are smart and strong enough to carry the whole cockroach back to their colony. According to research published in the Journal of Biomechanics , some ants’ neck joints can withstand pressures of 5000 times the ant’s weight. Ants are very strong for their size because their bodies are very light. This means that their muscles do not have to support a heavy body and can therefore use all their strength to lift other objects. Humans, on the other hand, carry a heavy load due to our body weight. This means that our muscles are busy supporting our body weight and we don’t have as much strength left over to lift other objects. For example, an ant can carry an object that is much larger and heavier than its own body weight, such as a crumb or a leaf. In contrast, a human can only lift objects that are a fraction of their own body weight, such as a bag of groceries or a small piece of furniture. This is because our muscles are used to support our own weight, and we don’t have as much strength left over to lift other heavy objects. Can Ants Carry Humans? ---------------------- No, ants cannot carry humans. Even the largest species of ants, such as bullet ants or Amazonian ants, are not strong enough to carry a human, as a human’s mass area is much larger than an ant’s. Even a child’s weight would crush the strongest ant. Ants are capable of carrying up to 50 times their own body weight, which is impressive for such small creatures. However, a human body typically weighs more than 100 times the weight of a single ant. It is possible for ants to drag a human body. However, the ant would need a very strong group of its peers to be a"
+    },
+    {
+      "n": 3,
+      "titulo": "Facts About Ant Strength - Why Ants Carry 50x Their Weight",
+      "url": "https://factsforfunblog.com/animals/facts-about-ant-strength-why-ants-can-carry-50-times-their-weight",
+      "dominio": "factsforfunblog.com",
+      "trecho": "Facts About Ant Strength – Why Ants Can Carry 50 Times Their Weight Ants are famous for their incredible strength. You may have seen a tiny ant dragging a crumb or carrying an object much larger than its own body. In fact, some ants can lift and transport loads up to 50 times their body weight. This ability might seem almost superhuman, but it is actually explained by physics, biology, and clever evolutionary design. Here are some fascinating facts about ant strength and why these tiny insects are among the strongest creatures on Earth relative to their size. [...] Small Size Gives Ants a Huge Strength Advantage Because ants are so small, their muscles are proportionally much stronger compared to their body weight. This gives them an impressive strength-to-weight ratio that allows them to carry loads many times heavier than themselves. [...] FAQ Can all ants carry 50 times their body wei",
+      "completo": "Skip to content ![Facts For Fun: Animals • Humans • Science](https://factsforfunblog.com/) Facts For Fun ![Facts For Fun: Animals • Humans • Science](https://factsforfunblog.com/) Facts For Fun Facts About Ant Strength – Why Ants Can Carry 50 Times Their Weight Animals Ants are famous for their incredible strength. You may have seen a tiny ant dragging a crumb or carrying an object much larger than its own body. In fact, some ants can lift and transport loads up to 50 times their body weight. This ability might seem almost superhuman, but it is actually explained by physics, biology, and clever evolutionary design. Here are some fascinating facts about ant strength and why these tiny insects are among the strongest creatures on Earth relative to their size. Small Size Gives Ants a Huge Strength Advantage Ant Bodies Are Built With Powerful Muscles The Exoskeleton Works Like Natural Armor and Support Ant Neck Joints Are Surprisingly Strong Ants Often Work Together to Move Massive Objects Ant Strength Helps Colonies Survive FAQ Sources Small Size Gives Ants a Huge Strength Advantage One of the main reasons ants are so strong is their tiny size. The relationship between strength and body weight follows a rule in physics called the square-cube law. Muscle strength depends on the cross-sectional area of muscles, while body weight depends on volume. As animals become smaller, their weight decreases much faster than their muscle strength. Because ants are so small, their muscles are proportionally much stronger compared to their body weight. This gives them an impressive strength-to-weight ratio that allows them to carry loads many times heavier than themselves. Ant Bodies Are Built With Powerful Muscles Another reason ants are so strong is the amount of muscle packed into their small bodies. In humans, muscles make up about 40 percent of body mass. In ants, muscles can account for up to 60 percent of their body weight. These dense muscle bundles provide a large amount of power relative to their size. Their compact bodies allow muscles to generate strong pulling forces when moving objects, climbing surfaces, or carrying food back to the colony. The Exoskeleton Works Like Natural Armor and Support Unlike humans, ants do not have an internal skeleton. Instead, they have an exoskeleton – a hard outer shell made of chitin. This rigid structure acts like both armor and a support frame. When an ant lifts something heavy, the exoskeleton distributes the load across the body rather than concentrating it in one place. Because the skeleton is on the outside, muscles attach directly to the inside of the shell, creating a very efficient mechanical system for producing force. Ant Neck Joints Are Surprisingly Strong Scientists have discovered that one of the key structures behind ant strength is the neck joint connecting the head and body. Studies show that this joint can withstand pressures thousands of times greater than the ant’s body weight before failing. The connection between the soft membrane of the neck and the hard exoskeleton of the head helps distribute stress evenly. This design allows ants to lift heavy objects using their jaws without damaging their own bodies. Ants Often Work Together to Move Massive Objects While a single ant is extremely strong, ants often cooperate when moving large items. Groups of ants coordinate their movements and pull in the same direction. Through simple communication and physical cues, they can align their efforts and transport objects that weigh thousands of times more than a single worker. This teamwork is one of the reasons ant colonies are so efficient at gathering food and building complex nests. Ant Strength Helps Colonies Survive Ant strength is not just impressive – it is essential for survival. Worker ants must carry food, building materials, and sometimes even injured nestmates. Their ability to move heavy loads allows colonies to collect large food sources and transport them back to the nest qui"
+    },
+    {
+      "n": 4,
+      "titulo": "How Much Weight Can an Ant Carry? How Much Do They Weigh? | Home Grail",
+      "url": "https://homegrail.com/how-much-weight-can-an-ant-carry",
+      "dominio": "homegrail.com",
+      "trecho": "How Much Weight Can an Ant Carry? How Much Do They Weigh? Red Imported Fire Ant Ants are nature’s ultimate workhorses, tirelessly toiling in rigid and seamlessly coordinated routines to make their colonies survive. Their determined work makes for intriguing viewing, especially as you witness them transport surprisingly hefty foods and other objects back to their nests. The typical worker ant can often carry over 50 times its body weight! Their own weight is roughly 2–10 mg. [...] How Much Weight Can an Ant Carry? An ant can lift anywhere from 10 to over 50 times its body weight due to its large muscles and light exoskeleton. Ants earn attention for their comparative strength, but a high carrying capacity is common to undersized insects. Unlike humans, who must carry the weight of their sizable bodies, ants can devote all their lifting power to objects, making them relatively strong.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Ant Facts | Ask A Biologist",
+      "url": "https://askabiologist.asu.edu/content/ant-factoids#footlink-second-1",
+      "dominio": "askabiologist.asu.edu",
+      "trecho": "Ant Factoids According to different estimates, ants can carry 10 - 50 times their body weight, or maybe even more! How? Because ants are so small, their muscles have a greater cross-sectional area (they are thicker) relative to their body size than in larger animals. This means they can produce more force pound-for-pound (or in the case of an ant, milligram-for-milligram).",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "How Many Ants Make 1 Horsepower? - Great American Adventures",
+      "url": "https://great-american-adventures.com/how-many-ants-make-1-horsepower",
+      "dominio": "great-american-adventures.com",
+      "trecho": "How Many Ants Make 1 Horsepower? How much can 100 ants lift? Ants have been documented to be able to carry up to twenty times their own body weight. If a human could lift twenty times their body weight that would be about 4,000 pounds. [...] What’s the heaviest thing an ant can carry? How much weight can an ant carry? According to different estimates, ants can carry 10 – 50 times their body weight, or maybe even more! Whats the strongest ant? Generally speaking, all ants are incredibly strong. Nevertheless, the world’s strongest ant is the Asian weaver ant. Unlike other ant species that can lift only 50 times their body weight, Asian weaver ants can carry an object 100 times their body weight.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Como uma formiga levanta tanto peso?",
+    "gancho_tela": "Força gigante",
+    "assunto_visual": "an ant",
+    "gancho_imagem_prompt": "A close up of a single black ant on a green leaf",
+    "cenas": [
+      {
+        "fala": "Uma formiga consegue carregar objetos que pesam até cinquenta vezes o próprio peso.",
+        "tela": "Até 50 vezes o peso",
+        "imagem_prompt": "An ant carrying a heavy seed twice its size"
+      },
+      {
+        "fala": "Como elas são muito pequenas, os músculos têm uma área maior em relação ao corpo.",
+        "tela": "Músculos potentes",
+        "imagem_prompt": "An ant walking on a wooden branch"
+      },
+      {
+        "fala": "Isso deixa as formigas capazes de produzir mais força quilo por quilo.",
+        "tela": "Força quilo por quilo",
+        "imagem_prompt": "A close up of an ant showing its legs"
+      },
+      {
+        "fala": "Elas também não precisam carregar um corpo pesado como nós.",
+        "tela": "Sem peso extra",
+        "imagem_prompt": "An ant standing on bare ground"
+      },
+      {
+        "fala": "Assim, os músculos dedicam mais força para levantar outras coisas.",
+        "tela": "Força total para erguer",
+        "imagem_prompt": "An ant carrying a small twig"
+      }
+    ],
+    "fechamento_fala": "É por isso que elas carregam tanta coisa.",
+    "fechamento_tela": "Força *surpreendente*",
+    "titulo": "Como as formigas conseguem carregar tanto peso?",
+    "descricao": "As formigas conseguem carregar objetos que pesam até cinquenta vezes o próprio peso graças aos seus músculos.",
+    "pergunta": "Você já viu uma formiga carregando algo pesado? 👇",
+    "hashtags": [
+      "formiga",
+      "insetos",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Bicho",
+    "descricao_final": "As formigas conseguem carregar objetos que pesam até cinquenta vezes o próprio peso graças aos seus músculos.\n\nFontes:\n• pestcircle.com — https://pestcircle.com/what-can-ants-carry\n• factsforfunblog.com — https://factsforfunblog.com/animals/facts-about-ant-strength-why-ants-can-carry-50-times-their-weight\n• homegrail.com — https://homegrail.com/how-much-weight-can-an-ant-carry\n• askabiologist.asu.edu — https://askabiologist.asu.edu/content/ant-factoids#footlink-second-1\n• great-american-adventures.com — https://great-american-adventures.com/how-many-ants-make-1-horsepower\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#formiga #insetos #curiosidades"
+  },
+  "duracao_estimada": 31,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-09T23:59:57.131Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-10T00:01:22.595Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-10T00:01:57.211Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-10T00:01:57.211Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 0,
+    "em": "2026-12-10T00:01:22.595Z"
+  },
+  "aprovada_em": "2026-12-10T00:01:57.211Z",
+  "producao_pedida": "2026-12-10T00:01:57.211Z"
+}
