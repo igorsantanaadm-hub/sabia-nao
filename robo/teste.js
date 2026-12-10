@@ -867,6 +867,15 @@ t('produção publica o que passou da hora antes de produzir (post de 09/12 19h 
   assert.ok(fs.readFileSync(path.join(__dirname, 'cliques.js'), 'utf8').includes("'--vencidos'"));
 });
 
+t('Buffer: post que já saiu não é reenviado pelo 📤 (S261126-3 repetido no TikTok/YouTube em 10/12)', () => {
+  const { jaSaiuNoBuffer } = require('./cliques');
+  const agora = Date.parse('2026-12-10T16:00:00Z');
+  assert.ok(jaSaiuNoBuffer({ id: 'x', quando: '2026-12-09T22:00:00.000Z' }, agora));
+  assert.ok(jaSaiuNoBuffer({ id: 'x', quando: null }, agora));
+  assert.ok(!jaSaiuNoBuffer({ id: 'x', quando: '2026-12-10T22:00:00.000Z' }, agora));
+  assert.ok(!jaSaiuNoBuffer(undefined, agora));
+});
+
 t('métricas: o coletor encontra a função da API da Meta (bug de 25–27/11: "meta.api is not a function")', () => {
   assert.strictEqual(typeof require('./meta').api, 'function');
 });
