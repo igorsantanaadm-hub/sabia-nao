@@ -111,3 +111,8 @@
 - Cloudflare de imagens nos robôs: Sabia, Giro 60 e Varzeiro (CF_IMAGENS_* opcional) e E Você? (conta antiga); Central só Pages/Workers.
 - (2ª parte, pedido do Igor) A regra também entrou na criação das descrições (prompts.ROTEIRO e REVISAO): cena sem bicho na fala não tem palavra de bicho; nada de montagem impossível ("lua numa banheira") nem coisa abstrata ("medições científicas"), para a foto real ter chance.
 - Novo banco de fotos: NASA Image Library (sem chave; `ordem_fotos: [wikimedia, nasa, pixabay, openverse]`). Só domínio público da NASA; foto de terceiros (ESA, agência, copyright) fica de fora. Pexels fora (API indisponível para o Igor). Não testado ao vivo daqui (a rede desta sessão bloqueia a NASA). 104 testes.
+
+## 10/12/2026 — reserva de imagens e estoque maior (pedido do Igor)
+- Antes, cota da Cloudflare esgotada no meio do vídeo = vídeo inteiro parado. Agora (`imagens.gerarComReserva`): depois do 1º "acabou a cota", as cenas seguintes nem chamam a Cloudflare; usam a reserva do Gemini (`imagem_reserva_modelo`, vazio até o teste passar) e, sem ela, uma FOTO MAIS SOLTA (confere só o assunto da cena, até `fotos_conferencias_solta: 8`). Com a reserva ligada, falta de cota não pausa a produção.
+- Novo workflow "Teste de imagem do Gemini": lista os modelos de imagem da chave, gera 1 maçã de teste e manda o resultado no Telegram (nada é publicado).
+- Estoque: `estoque_max` 3 → 6 (3 dias de folga + 4 agendados). O assunto não envelhece; o limite existia por causa da cota, agora com reserva. 112 testes.

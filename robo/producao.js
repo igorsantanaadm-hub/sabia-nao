@@ -224,8 +224,10 @@ function pausaDaCota(estado, agora, horas) {
   const fim = Date.parse(estado.esgotada_em) + (horas || 4) * 3600000;
   return fim > agora ? new Date(fim) : null;
 }
-function cotaPausada(agora = Date.now()) {
-  return pausaDaCota(c.lerJson(ARQ_COTA, null), agora, c.lerConfig().pausa_cota_imagens_horas);
+function cotaPausada(agora = Date.now(), cfg = c.lerConfig()) {
+  // 10/12: com a reserva do Gemini ligada (imagem_reserva_modelo), a falta de cota da Cloudflare não pausa a produção
+  if (String(cfg.imagem_reserva_modelo || '').trim()) return null;
+  return pausaDaCota(c.lerJson(ARQ_COTA, null), agora, cfg.pausa_cota_imagens_horas);
 }
 // grava a falta de cota; diz se é preciso avisar no Telegram (só 1 aviso a cada 24 h)
 function marcarCota(estado, agoraIso) {
