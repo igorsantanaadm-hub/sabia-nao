@@ -315,6 +315,8 @@ t('conferência da imagem: só aprova quando a IA diz "aprovada" com todas as le
   assert.strictEqual(im.lerVeredito(null).aprovada, false);
   assert.strictEqual(im.lerVeredito({ aprovada: 'sim' }).aprovada, false);
   assert.ok(im.ESTILO.includes('single head'), 'o estilo pede anatomia normal');
+  // 10/12: citar "animals" no estilo fazia o FLUX pôr bicho em toda cena (lua com peixes) → refazer e cota esgotada
+  assert.ok(!/animal/i.test(im.ESTILO + im.REFORCO), 'estilo e reforço não podem citar animais');
   assert.strictEqual(im.lerVeredito({ aprovada: false, problemas: ['x'], busca_foto: ' goat! ' }).busca, 'goat');
 });
 

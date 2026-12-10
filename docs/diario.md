@@ -100,3 +100,8 @@
 ## 10/12/2026 — 📤 repetiu TikTok e YouTube do S261126-3
 - O 📤 publicou o Instagram normalmente (o plano B nem foi usado: a falha da Meta era passageira). Mas também apagou no Buffer os posts de TikTok/YouTube de 09/12 19h, que já tinham saído, e mandou de novo "agora": vídeo provavelmente repetido nas duas redes (conferir e apagar à mão).
 - `cliques.jaSaiuNoBuffer`: post do Buffer com horário passado (ou "agora") conta como publicado; o 📤 e o reagendar não apagam nem reenviam. 102 testes.
+
+## 10/12/2026 — cota da Cloudflare: a IA punha bicho em toda imagem
+- 09/12 18h35–20h09: 12 vídeos feitos e o revisor mandou refazer todos ("lua Hyperion com peixes", "medições com animais"). Cada um gerava ~5 imagens de IA: a cota de 10 mil neurons acabou e hoje não saiu vídeo.
+- Causa: o estilo colado em toda descrição dizia "anatomically correct animals... single head"; o FLUX desenha o que lê. Agora fala de "subjects" e nunca cita animais (teste novo). 102 testes.
+- Cloudflare de imagens nos robôs: Sabia, Giro 60 e Varzeiro (CF_IMAGENS_* opcional) e E Você? (conta antiga); Central só Pages/Workers.
