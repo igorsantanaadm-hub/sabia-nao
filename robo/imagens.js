@@ -4,6 +4,7 @@
 const fs = require('fs');
 const path = require('path');
 const c = require('./comum');
+const cotas = require('./cotas');   // anota o gasto da cota grátis em dados/cotas.json (a Central lê)
 
 const MODELO = '@cf/black-forest-labs/flux-1-schnell';
 // O FLUX.1-schnell não aceita "prompt negativo" (lista do que NÃO pode aparecer): por isso a anatomia vai aqui, dita em positivo.
@@ -51,6 +52,7 @@ async function gerarImagem(prompt, destino, { seed, passos } = {}) {
       const j = await r.json();
       const b64 = j.result && j.result.image;
       if (!b64) throw new Error('Cloudflare: resposta sem imagem');
+      cotas.contar('imagens', cotas.neuronsFlux(passos), cotas.apelido('cloudflare', cf.conta));   // vigia de riscos (10/12)
       fs.mkdirSync(path.dirname(destino), { recursive: true });
       fs.writeFileSync(destino, Buffer.from(b64, 'base64'));
       return destino;
@@ -62,6 +64,7 @@ async function gerarImagem(prompt, destino, { seed, passos } = {}) {
     // Não adianta repetir o mesmo texto: quem chamou troca a descrição ou usa foto de banco.
     if (ehBarradaComoImpropria(texto)) { const e = new Error('Cloudflare: ' + ultimo); e.impropria = true; throw e; }
     // 429 é de dois tipos: cota do dia acabou (código 4006) ou servidor cheio no momento (3040). Só o primeiro é cota.
+    if (r.status === 429 && ehCotaDoDia(texto)) cotas.esgotou('imagens', cotas.apelido('cloudflare', cf.conta));
     if (r.status === 429 && ehCotaDoDia(texto)) throw new Error('Cloudflare: ' + ultimo + ' → acabou a cota grátis de imagens (volta em até 24 h)');
     await c.dormir((r.status === 429 ? 30000 : 5000) * t);
   }

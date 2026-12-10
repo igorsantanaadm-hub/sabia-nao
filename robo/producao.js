@@ -281,6 +281,7 @@ async function principal() {
     acervo.limpar(Number(c.lerConfig().acervo_dias) || 3);
     // o revisor viu defeito no vídeo sem dizer qual imagem trocar: não dá para saber qual guardada está ruim, gera todas
     const res = await produzir(pauta, pasta, { semAcervo: !!(pauta.revisor_video && pauta.revisor_video.sem_acervo) });
+    require('./cotas').producao(true);   // vídeo montado: zera as falhas seguidas em dados/cotas.json (a Central lê)
     const minutos = ((Date.now() - inicio) / 60000).toFixed(1);
 
     // agente revisor (config.yml → revisor): o editor ASSISTE o vídeo e decide no lugar do Igor (sozinho) ou só opina (sombra)
@@ -373,6 +374,9 @@ async function principal() {
     c.log('pronto: ' + res.checagem.duracao.toFixed(1) + ' s, ' + res.checagem.tamanho_mb + ' MB, ' + im.USO.imagens + ' imagens');
     await chamarProxima();
   } catch (e) {
+    // Vigia de riscos (10/12): toda falha conta em dados/cotas.json, inclusive a cota esgotada que aqui termina sem ❌.
+    // Assim a Central vê "produções seguidas falhando" mesmo quando o Actions fica verde.
+    require('./cotas').producao(false, ehFaltaDeCota(e) ? 'cota grátis de imagens da Cloudflare esgotada' : e);
     if (ehFaltaDeCota(e)) {
       // não é defeito do robô: a cota grátis acabou. Anota (o workflow salva no repo) e avisa só uma vez.
       const { novo, avisar } = marcarCota(c.lerJson(ARQ_COTA, null), new Date().toISOString());

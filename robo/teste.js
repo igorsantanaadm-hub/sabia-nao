@@ -10,6 +10,7 @@ let n = 0;
 const t = (nome, f) => { f(); n++; console.log('✅ ' + nome); };
 
 const cfg = c.lerConfig();
+require('./cotas').CONFIG.ligado = false;   // os testes nunca mexem no dados/cotas.json de verdade
 
 t('config.yml: tem os campos que o robô precisa', () => {
   for (const campo of ['modelo', 'pautas_por_dia', 'categorias', 'edicoes', 'duracao_min_seg', 'duracao_max_seg', 'palavras_proibidas'])
@@ -1169,6 +1170,94 @@ t('agenda automática: curto marcado volta se o mínimo da agenda baixar; cancel
   const p20 = agd.planoAgenda([curto, cancelado], Object.assign({}, cfgAgenda, { agenda_min_seg: 20 }), agora);
   assert.deepStrictEqual(p20.agendar.map(x => x.id), ['S261122-1']);
   assert.strictEqual(agd.minimoAgenda(cfgAgenda), cfgAgenda.duracao_min_seg);
+});
+
+// ------------------------------------------------------------------ vigia de riscos (10/12/2026): dados/cotas.json
+t('cotas: soma o uso do dia, zera na hora certa e guarda quando acabou', () => {
+  const q = require('./cotas');
+  const agora = new Date('2026-12-10T15:00:00Z');
+  // primeira vez: arquivo vazio, 2 imagens e a cota do Gemini acabou
+  const uso = { imagens: { usado: 116, esgotada_em: null, conta: 'cloudflare-abc123' }, gemini: { usado: 3, esgotada_em: '2026-12-10T14:00:00.000Z', conta: 'gemini-def456' } };
+  const a = q.mesclar({}, uso, null, agora);
+  assert.strictEqual(a.atualizado_em, '2026-12-10T15:00:00.000Z');
+  const img = a.cotas.find(x => x.nome === 'Imagens (Cloudflare)');
+  assert.deepStrictEqual(img, { nome: 'Imagens (Cloudflare)', usado: 116, limite: 10000, unidade: 'neurons',
+    zera_em: '2026-12-11T00:00:00.000Z', esgotada_em: null, conta: 'cloudflare-abc123' });
+  assert.strictEqual(a.cotas.find(x => x.nome === 'Texto (Gemini)').esgotada_em, '2026-12-10T14:00:00.000Z');
+  assert.strictEqual(a.cotas.find(x => x.nome === 'Texto (Gemini)').zera_em, '2026-12-11T08:00:00.000Z', 'meia-noite na Califórnia (inverno: UTC-8)');
+  assert.ok(!a.cotas.find(x => x.nome === 'Busca (Tavily)'), 'cota nunca usada não aparece');
+  assert.deepStrictEqual(a.producao, { ultima_ok: null, falhas_seguidas: 0, ultimo_erro: '' });
+  // mesma tarde: soma; a hora em que acabou continua lá
+  const b = q.mesclar(a, { imagens: { usado: 58 } }, null, new Date('2026-12-10T20:00:00Z'));
+  assert.strictEqual(b.cotas.find(x => x.nome === 'Imagens (Cloudflare)').usado, 174);
+  assert.strictEqual(b.cotas.find(x => x.nome === 'Texto (Gemini)').usado, 3);
+  assert.strictEqual(b.cotas.find(x => x.nome === 'Imagens (Cloudflare)').conta, 'cloudflare-abc123');
+  // passou da meia-noite UTC (21h de Brasília): a Cloudflare zera, o Gemini (Califórnia) ainda não
+  const d = q.mesclar(b, { imagens: { usado: 58 } }, null, new Date('2026-12-11T01:00:00Z'));
+  assert.strictEqual(d.cotas.find(x => x.nome === 'Imagens (Cloudflare)').usado, 58);
+  assert.strictEqual(d.cotas.find(x => x.nome === 'Texto (Gemini)').usado, 3);
+  // Tavily: zera no dia 1º do mês
+  assert.strictEqual(q.zeraEm('mes', agora), '2027-01-01T00:00:00.000Z');
+  // serviço sem hora de zerar conhecida (Pixabay): conta por dia UTC
+  const p1 = q.mesclar({}, { pixabay: { usado: 5 } }, null, agora);
+  assert.strictEqual(p1.cotas[0].zera_em, null);
+  assert.strictEqual(q.mesclar(p1, { pixabay: { usado: 1 } }, null, new Date('2026-12-10T22:00:00Z')).cotas[0].usado, 6);
+  assert.strictEqual(q.mesclar(p1, { pixabay: { usado: 1 } }, null, new Date('2026-12-11T09:00:00Z')).cotas[0].usado, 1);
+});
+
+t('cotas: produção conta falhas seguidas (até as escondidas do Actions) e zera quando um vídeo fica pronto', () => {
+  const q = require('./cotas');
+  let e = q.mesclar({}, {}, { ok: false, erro: 'cota grátis de imagens da Cloudflare esgotada' }, new Date('2026-12-10T10:00:00Z'));
+  e = q.mesclar(e, {}, { ok: false, erro: new Error('Gemini: HTTP 503') }, new Date('2026-12-10T11:00:00Z'));
+  assert.strictEqual(e.producao.falhas_seguidas, 2);
+  assert.strictEqual(e.producao.ultimo_erro, 'Gemini: HTTP 503');
+  e = q.mesclar(e, {}, null, new Date('2026-12-10T12:00:00Z'));   // rodada sem produção (pautas): não mexe
+  assert.strictEqual(e.producao.falhas_seguidas, 2);
+  e = q.mesclar(e, {}, { ok: true }, new Date('2026-12-10T13:00:00Z'));
+  assert.deepStrictEqual(e.producao, { ultima_ok: '2026-12-10T13:00:00.000Z', falhas_seguidas: 0, ultimo_erro: '' });
+});
+
+t('cotas: nunca grava chave (apelido da conta e erro limpo)', () => {
+  const q = require('./cotas');
+  const chave = 'AIzaSyD-exemploDeChaveFalsa1234567890abc';
+  const ap = q.apelido('gemini', chave);
+  assert.match(ap, /^gemini-[0-9a-f]{6}$/);
+  assert.strictEqual(ap, q.apelido('gemini', chave), 'mesma chave, mesmo apelido (assim a Central vê cota dividida)');
+  assert.notStrictEqual(ap, q.apelido('gemini', chave + 'x'));
+  assert.strictEqual(q.apelido('pixabay', ''), 'pixabay-sem-chave');
+  const sujo = q.limparErro('falhou https://pixabay.com/api/?key=12345-abcdef&q=bode com ' + chave + ' e Bearer tok.en.123');
+  assert.ok(!sujo.includes(chave) && !sujo.includes('12345-abcdef') && !sujo.includes('tok.en.123'), sujo);
+  assert.ok(q.limparErro('x'.repeat(10) + ' ' + 'y '.repeat(200)).length <= 120);
+});
+
+t('cotas: neurons por imagem e "429" que é cota do dia (Google, Cloudflare, Groq)', () => {
+  const q = require('./cotas');
+  assert.strictEqual(q.neuronsFlux(4), 58);
+  assert.ok(q.ehCotaDiariaGoogle('HTTP 429 {"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"}'));
+  assert.ok(q.ehCotaDiariaGoogle('Quota exceeded for metric: generativelanguage.googleapis.com/generate_requests_per_model_per_day'));
+  assert.ok(!q.ehCotaDiariaGoogle('HTTP 429 GenerateRequestsPerMinutePerProjectPerModel-FreeTier'));
+  assert.ok(q.ehCotaDiariaCloudflare('{"errors":[{"message":"you have used up your daily free allocation of 10,000 neurons","code":4006}]}'));
+  assert.ok(!q.ehCotaDiariaCloudflare('{"errors":[{"message":"Capacity temporarily exceeded","code":3040}]}'));
+  assert.ok(q.ehCotaDiariaGroq('Rate limit reached for model gpt-oss-120b on requests per day (RPD): Limit 1000, Used 1000'));
+  assert.ok(!q.ehCotaDiariaGroq('Rate limit reached on tokens per minute (TPM): Limit 8000'));
+});
+
+t('cotas: grava dados/cotas.json no fim da rodada (arquivo de teste) e não grava sem nada anotado', () => {
+  const q = require('./cotas');
+  const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'cotas-'));
+  const antes = Object.assign({}, q.CONFIG);
+  try {
+    Object.assign(q.CONFIG, { arquivo: path.join(pasta, 'dados', 'cotas.json'), ligado: true });
+    assert.strictEqual(q.salvar(), null, 'nada anotado: não grava');
+    q.contar('imagens', 58, 'cloudflare-abc123');
+    q.esgotou('imagens', 'cloudflare-abc123', new Date('2026-12-10T12:00:00Z'));
+    q.producao(false, 'cota grátis de imagens da Cloudflare esgotada');
+    q.salvar(new Date('2026-12-10T12:00:01Z'));
+    const lido = JSON.parse(fs.readFileSync(q.CONFIG.arquivo, 'utf8'));
+    assert.strictEqual(lido.cotas[0].esgotada_em, '2026-12-10T12:00:00.000Z');
+    assert.strictEqual(lido.producao.falhas_seguidas, 1);
+    assert.strictEqual(q.salvar(), null, 'depois de gravar, a rodada começa do zero');
+  } finally { Object.assign(q.CONFIG, antes); fs.rmSync(pasta, { recursive: true, force: true }); }
 });
 
 async function testesAssincronos() {

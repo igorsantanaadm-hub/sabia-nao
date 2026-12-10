@@ -6,6 +6,7 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync, spawnSync } = require('child_process');
 const c = require('./comum');
+const cotas = require('./cotas');   // anota o gasto da cota grátis em dados/cotas.json (a Central lê)
 
 // Arquivos do Kokoro (baixados do GitHub oficial do kokoro-onnx; ficam em cache no servidor).
 // Modelo completo (fp32, ~310 MB): soa melhor que o compactado (int8) que usávamos antes.
@@ -130,8 +131,10 @@ async function gerarGemini(blocos, cfg, pasta, voz) {
       method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': c.segredo('GEMINI_API_KEY') },
       body: JSON.stringify(corpo),
     }, 240000);
-    if (r.ok) { j = await r.json(); break; }
+    if (r.ok) { cotas.contar('voz', 1, cotas.apelido('gemini', process.env.GEMINI_API_KEY)); j = await r.json(); break; }
     ultimo = 'HTTP ' + r.status + ' ' + (await r.text()).slice(0, 200);
+    // só a cota do DIA conta como esgotada (o limite por minuto passa sozinho)
+    if (r.status === 429 && cotas.ehCotaDiariaGoogle(ultimo)) cotas.esgotou('voz', cotas.apelido('gemini', process.env.GEMINI_API_KEY));
     if (r.status === 429) throw new Error('acabou a cota grátis de voz do Gemini de hoje (' + ultimo + ')');
     if (r.status === 404) throw new Error('o modelo de voz "' + modelo + '" do config.yml não existe mais (' + ultimo + ')');
     if (t < 2 && r.status >= 500) await c.dormir(20000); else if (r.status < 500) break;
