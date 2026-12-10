@@ -851,6 +851,15 @@ t('modelos e séries: não repete modelo, número da série, título numerado, t
   assert.ok(!v.htmlTela('gancho', { tela: 'x' }).includes('ARQUIVO'));
 });
 
+t('Meta: erro do envio do vídeo mostra o tipo do rupload (ProcessingFailedError, S261126-3 em 10/12)', () => {
+  const m = require('./meta');
+  const txt = m.erroDoEnvio({ debug_info: { type: 'ProcessingFailedError', message: 'Request processing failed', retriable: false } }, 400);
+  assert.ok(txt.includes('Request processing failed') && txt.includes('ProcessingFailedError') && txt.includes('sem repetição') && txt.includes('HTTP 400'));
+  assert.ok(m.erroDoEnvio({}, 500).includes('HTTP 500'));
+  assert.strictEqual(typeof m.publicarInstagramPorLink, 'function');
+  assert.strictEqual(typeof m.linkDoVideoFacebook, 'function');
+});
+
 t('métricas: o coletor encontra a função da API da Meta (bug de 25–27/11: "meta.api is not a function")', () => {
   assert.strictEqual(typeof require('./meta').api, 'function');
 });

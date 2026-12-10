@@ -87,3 +87,8 @@
 - Novo `robo/fotos.js` (bancos do Giro 60): para cada imagem, procura antes uma foto em Wikimedia Commons, Pixabay (só com PIXABAY_API_KEY) e Openverse; o Gemini confere contra a descrição da cena (até `fotos_conferencias: 4`); nenhuma serviu → IA, como antes. A mesma foto não repete no vídeo.
 - Licenças: domínio público, CC BY e CC BY-SA (`licencas_foto`); as CC BY entram com crédito na legenda ("Imagens: …"). Conferência: reprova foto com rosto de pessoa real, marca de água ou marca. `foto_primeiro: false` volta a ser só IA.
 - Teste real: 5 de 6 assuntos acharam foto (Hyperion e polvo no Wikimedia, urso-polar, morango e grilo no Openverse). 99 testes.
+
+## 10/12/2026 — Instagram recusou o S261126-3 ("Request processing failed")
+- O post das 19h de 09/12 saiu só às 11h49 de 10/12: o disparo das 22h00 UTC ficou na fila atrás das produções e o GitHub o cancelou (só 1 execução espera por grupo `sabia-dados`). Não corrigido aqui: fica anotado.
+- Facebook publicou; o envio do MP4 ao Instagram (rupload) falhou 3 vezes com ProcessingFailedError. Os 22 Reels anteriores foram pelo mesmo código; causa da Meta não confirmada.
+- Plano B em `cliques.publicarPauta`: se o Instagram falhar e o Facebook já estiver no ar, o Instagram baixa o vídeo pelo link do Reel do Facebook (`video_url`, API oficial). O log agora guarda o tipo do erro e o status do contêiner. 100 testes.
