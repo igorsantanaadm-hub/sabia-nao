@@ -151,7 +151,8 @@ Liste em "problemas" só o que um editor cuidadoso barraria, cada um em uma fras
 - imagem que não mostra o que a fala daquela parte diz, ou mostra outro bicho, outro objeto ou outra espécie;
 - anatomia errada (bicho ou pessoa com duas cabeças, corpos fundidos, patas ou dedos a mais), imagem deformada;
 - rosto de pessoa real reconhecível, marca, logotipo ou personagem conhecido; letras deformadas ou texto sem sentido na imagem;
-- texto na tela cortado, ilegível, coberto, com erro de português, ou número diferente das afirmações confirmadas;
+- texto na tela cortado, ilegível, coberto, com erro de português, ou número diferente das afirmações confirmadas
+  (o texto da tela é o campo "tela" do ROTEIRO, escrito pelo programa: leia com atenção e copie exatamente o que aparece);
 - legenda que não acompanha a fala, narração cortada, muda, robótica a ponto de não entender, palavra ou número pronunciado errado;
 - música alta que cobre a voz; tela preta ou travada; final cortado.
 Em "trocar_imagem", para cada imagem ruim, diga a parte (0 = gancho, 1 = cena 1, 2 = cena 2...) e uma nova descrição de

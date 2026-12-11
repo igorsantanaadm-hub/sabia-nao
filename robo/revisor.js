@@ -74,11 +74,31 @@ function excedentes(lista, limite) {
 // res = resultado da produção ({ checagem: { problemas, duracao }, avisosImagem })
 // visao = o que o revisor viu assistindo ({ problemas, trocas, avisos }); null = não assistiu
 // Devolve { acao: 'aprovar' (avisos) | 'refazer' (trocas) | 'descartar', motivos }
+// 11/12/2026: o texto da tela é escrito pelo CÓDIGO, igual ao campo "tela" do roteiro (já conferido pelas travas).
+// O Gemini às vezes lê errado: viu "HD 10930 b" e "27 anos-luz" onde a tela dizia "HD 189733 b" e "63 anos-luz"
+// (S261209-1) e mandou refazer um vídeo certo; refazer não muda o texto, só gasta tentativa e cota, e no limite
+// "diferente das afirmações" descartava o vídeo. Reclamação do CONTEÚDO do texto da tela citando um número que não
+// existe em nenhuma tela do roteiro = leitura errada: vira aviso. Defeito de desenho (cortado, ilegível, coberto,
+// erro de português) continua valendo, e número que está mesmo na tela também (aí o problema é do roteiro).
+const SOBRE_TEXTO_TELA = /texto (na|da|de) tela|na tela/i;
+const DEFEITO_DE_DESENHO = /cortad|ilegív|cobert|sobrepost|fora da tela|português|ortogra|acento|digita|pequen|contraste/i;
+const numeros = t => (String(t || '').replace(/(\d)[.\s](?=\d{3}\b)/g, '$1').match(/\d+(?:,\d+)?/g) || []);
+function leituraErradaDaTela(problema, roteiro) {
+  if (!SOBRE_TEXTO_TELA.test(problema) || DEFEITO_DE_DESENHO.test(problema)) return false;
+  const k = roteiro || {};
+  const naTela = new Set([k.gancho_tela].concat((k.cenas || []).map(x => x.tela)).flatMap(numeros));
+  const citados = numeros(String(problema).replace(/no segundo \d+|aos? \d+ ?s\b|\(\d+ ?s\)|\b\d+ ?s\b|cena \d+|parte \d+/gi, ''));
+  return citados.some(n => !naTela.has(n));
+}
+
 function decidirVideo(pauta, res, cfg, visao = null) {
   const tecnicos = ((res.checagem && res.checagem.problemas) || []).slice()
     .concat((res.avisosImagem || []).map(a => 'imagem com defeito depois da conferência: ' + a));
-  const vistos = ((visao && visao.problemas) || []).filter(m => !NAO_ASSISTIU.test(m));
-  const avisos = ((visao && visao.avisos) || []).concat(((visao && visao.problemas) || []).filter(m => NAO_ASSISTIU.test(m)));
+  const roteiro = (pauta && pauta.roteiro) || {};
+  const leuErrado = ((visao && visao.problemas) || []).filter(m => !NAO_ASSISTIU.test(m) && leituraErradaDaTela(m, roteiro));
+  const vistos = ((visao && visao.problemas) || []).filter(m => !NAO_ASSISTIU.test(m) && !leuErrado.includes(m));
+  const avisos = ((visao && visao.avisos) || []).concat(((visao && visao.problemas) || []).filter(m => NAO_ASSISTIU.test(m)))
+    .concat(leuErrado.map(m => 'revisor leu errado o texto da tela (o texto é do roteiro, escrito pelo código): ' + m.replace(/^no vídeo: /, '')));
   const motivos = tecnicos.concat(vistos);
   if (!motivos.length) return { acao: 'aprovar', motivos: [], avisos };
   const refeitos = (pauta.revisor_video && pauta.revisor_video.refeitos) || 0;
@@ -211,4 +231,4 @@ function textoDecisao(d, m) {
 }
 
 module.exports = { precisaTodasImagens, MODOS, modo, GRAVE, tentativasMax, decidirPauta, decidirSemRevisor, excedentes, decidirVideo, linhaDoTempo,
-  trocasValidas, semTextoNaImagem, assistirVideo, leituraFinal, revisarPauta, textoDecisao };
+  trocasValidas, semTextoNaImagem, leituraErradaDaTela, assistirVideo, leituraFinal, revisarPauta, textoDecisao };
