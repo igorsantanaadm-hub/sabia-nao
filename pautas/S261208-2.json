@@ -1,7 +1,7 @@
 {
   "id": "S261208-2",
   "criada_em": "2026-12-08T21:17:42.564Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "O congelamento das Cataratas do Niágara",
   "categoria": "ciência do cotidiano",
   "nota": 9,
@@ -196,6 +196,18 @@
     {
       "ts": "2026-12-09T23:09:24.454Z",
       "acao": "revisor: refazer vídeo (no vídeo: Texto na tela mostra 1864 e 1964 errado no segundo 13, enquanto a fala diz 1911 e 2014.)"
+    },
+    {
+      "ts": "2026-12-11T17:06:41.135Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-11T17:06:41.145Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-11T17:06:41.149Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -218,5 +230,49 @@
     ],
     "trocas": [],
     "sem_acervo": true
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-11T17:06:41.135Z",
+    "duracao": 31.733333,
+    "tamanho_mb": 6.8,
+    "file_id": "BAACAgEAAxkDAAIB82scLaCkgtp0ZUOqJxQ21nulKWq-AAKABwACBknoRFa3x4bY-VNqPQQ",
+    "telegram_msg": 499,
+    "prompts": [
+      "Niagara Falls flowing normally with water and mist",
+      "Niagara Falls partially frozen with large chunks of ice and snow",
+      "Niagara Falls surrounded by heavy snow and frozen mist",
+      "Niagara Falls with massive ice formations near the water",
+      "Niagara Falls showing massive ice walls and frozen structures"
+    ],
+    "minutos_producao": 8.9,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-alegre.mp3",
+      "id": "propria-alegre",
+      "titulo": "Sabia Não? — alegre",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "ukulele com palmas (116 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "waterfall, boat, niagara falls, canada, nature, water, horseshoe falls, niagara river",
+        "autor": "Pixabay / NeilMorrell",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/waterfall-boat-niagara-falls-canada-5050298/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / NeilMorrell"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-11T17:06:41.145Z"
+  },
+  "mensagens": [
+    499
+  ]
 }
