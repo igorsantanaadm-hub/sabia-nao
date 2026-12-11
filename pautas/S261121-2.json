@@ -165,6 +165,10 @@
     {
       "ts": "2026-12-09T22:46:13.499Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: presenca de letras e palavras, presenca de animais aleatorios)"
+    },
+    {
+      "ts": "2026-12-11T16:26:21.022Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: presença de letras e palavras visíveis, geografia incorreta · no vídeo: No gancho (0s), o texto na t)"
     }
   ],
   "telegram_msg": 86,
@@ -172,14 +176,16 @@
     86
   ],
   "aprovada_em": "2026-12-07T13:59:51.825Z",
-  "producao_pedida": "2026-12-09T22:46:13.499Z",
+  "producao_pedida": "2026-12-11T16:26:21.022Z",
   "serie_numero": null,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "imagem com defeito depois da conferência: cena 1: presenca de letras e palavras, presenca de animais aleatorios"
+      "imagem com defeito depois da conferência: cena 1: presença de letras e palavras visíveis, geografia incorreta",
+      "no vídeo: No gancho (0s), o texto na tela começa errôneo exibindo 19 horas antes de corrigir para 21 horas.",
+      "no vídeo: Na cena 3 (13s), o texto na tela exibe incorretamente diferença de 20 horas enquanto a narração fala 21 horas."
     ],
     "trocas": [],
-    "sem_acervo": false
+    "sem_acervo": true
   }
 }
