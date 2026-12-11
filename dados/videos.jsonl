@@ -250,3 +250,5 @@
 {"video_id":"S261119-1","data":"2026-12-11T18:19:42.130Z","status":"aprovado","titulo":"O morango não é uma baga!","duracao":21.533333,"categoria":"comida"}
 {"video_id":"S261121-1","data":"2026-12-11T18:22:25.297Z","status":"aguardando_aprovacao","categoria":"ciência do cotidiano","duracao":15.533333,"gancho":"O centro da Terra é quente!","titulo":"O centro da Terra é quente como o Sol","cenas":2,"imagens":3,"minutos_producao":1.5,"trilha":"propria-descoberta.mp3"}
 {"video_id":"S261121-1","data":"2026-12-11T18:22:25.306Z","status":"aprovado","titulo":"O centro da Terra é quente como o Sol","duracao":15.533333,"categoria":"ciência do cotidiano"}
+{"video_id":"S261121-2","data":"2026-12-11T18:28:09.950Z","status":"aguardando_aprovacao","categoria":"história","duracao":24.433333,"gancho":"Ilhas separadas por vinte e uma horas?","titulo":"As ilhas vizinhas com vinte e uma horas de diferença","cenas":4,"imagens":5,"minutos_producao":4.1,"trilha":"propria-alegre.mp3"}
+{"video_id":"S261121-2","data":"2026-12-11T18:28:09.958Z","status":"aprovado","titulo":"As ilhas vizinhas com vinte e uma horas de diferença","duracao":24.433333,"categoria":"história"}

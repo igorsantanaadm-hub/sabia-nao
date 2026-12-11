@@ -1,7 +1,7 @@
 {
   "id": "S261121-2",
   "criada_em": "2026-11-21T09:49:37.844Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "A menor distância entre os EUA e a Rússia",
   "categoria": "história",
   "nota": 9,
@@ -169,11 +169,24 @@
     {
       "ts": "2026-12-11T16:26:21.022Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: presença de letras e palavras visíveis, geografia incorreta · no vídeo: No gancho (0s), o texto na t)"
+    },
+    {
+      "ts": "2026-12-11T18:28:09.950Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-11T18:28:09.958Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-11T18:28:09.961Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "telegram_msg": 86,
   "mensagens": [
-    86
+    86,
+    504
   ],
   "aprovada_em": "2026-12-07T13:59:51.825Z",
   "producao_pedida": "2026-12-11T16:26:21.022Z",
@@ -187,5 +200,57 @@
     ],
     "trocas": [],
     "sem_acervo": true
+  },
+  "video": {
+    "produzido_em": "2026-12-11T18:28:09.949Z",
+    "duracao": 24.433333,
+    "tamanho_mb": 4.7,
+    "file_id": "BAACAgEAAxkDAAIB-GscQLm-F30lJhSmNYT8ibS3MpjvAAKdBwACBknoROLd24iCK6t_PQQ",
+    "telegram_msg": 504,
+    "prompts": [
+      "Two rocky islands separated by a narrow ocean channel in the Bering Strait",
+      "A map showing the Bering Strait between Alaska and Siberia with the Diomede Islands highlighted",
+      "Two rocky islands close to each other in the ocean representing the Diomede Islands",
+      "Two island landmasses with different clock symbols floating above them",
+      "A dotted international date line running through the ocean water between two rocky islands"
+    ],
+    "minutos_producao": 4.1,
+    "voz": "Kokoro (reserva: acabou a cota grátis de voz do Gemini de hoje (HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded you)",
+    "trilha": {
+      "arquivo": "propria-alegre.mp3",
+      "id": "propria-alegre",
+      "titulo": "Sabia Não? — alegre",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "ukulele com palmas (116 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [
+      "cena 1: letras e palavras visíveis no mapa, mapa distorcido e incorreto"
+    ],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "Wfm diomede islands",
+        "autor": "domínio público",
+        "licenca": "domínio público",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Wfm_diomede_islands.jpg",
+        "acervo": "wikimedia",
+        "credito": "domínio público"
+      },
+      {
+        "imagem": "cena 2",
+        "titulo": "flowers, coast, flower wallpaper, flower background, plant, nature, lily, lilium maculatum, landscape, sado island, beautiful flowers, endemic plant in japan, japan sea",
+        "autor": "Pixabay / Kanenori",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/flowers-coast-plant-lily-8780868/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Kanenori"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-11T18:28:09.958Z"
   }
 }
