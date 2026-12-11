@@ -246,3 +246,5 @@
 {"video_id":"S261118-1","data":"2026-12-11T18:08:59.473Z","status":"descartado","via":"revisor","motivo":"no vídeo: A cena 3 mostra um cientista humano que é um personagem desenhado na imagem ao lado das lontras no segundo 14."}
 {"video_id":"S261118-2","data":"2026-12-11T18:14:24.686Z","status":"aguardando_aprovacao","categoria":"objetos do dia a dia","duracao":20.4,"gancho":"Apagavam lápis com pão?","titulo":"Como apagavam lápis antes da borracha?","cenas":4,"imagens":5,"minutos_producao":4.4,"trilha":"propria-saltitante.mp3"}
 {"video_id":"S261118-2","data":"2026-12-11T18:14:24.692Z","status":"aprovado","titulo":"Como apagavam lápis antes da borracha?","duracao":20.4,"categoria":"objetos do dia a dia"}
+{"video_id":"S261119-1","data":"2026-12-11T18:19:42.115Z","status":"aguardando_aprovacao","categoria":"comida","duracao":21.533333,"gancho":"O morango não é baga!","titulo":"O morango não é uma baga!","cenas":4,"imagens":5,"minutos_producao":4,"trilha":"propria-curioso.mp3"}
+{"video_id":"S261119-1","data":"2026-12-11T18:19:42.130Z","status":"aprovado","titulo":"O morango não é uma baga!","duracao":21.533333,"categoria":"comida"}

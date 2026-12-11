@@ -1,7 +1,7 @@
 {
   "id": "S261119-1",
   "criada_em": "2026-11-19T10:08:31.175Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "A fruta que não é baga",
   "categoria": "comida",
   "nota": 9,
@@ -156,11 +156,24 @@
     {
       "ts": "2026-12-11T04:04:57.633Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 3: objeto principal errado, aparecem morangos em vez de banana · no vídeo: A imagem da parte 3 mostra m)"
+    },
+    {
+      "ts": "2026-12-11T18:19:42.115Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-11T18:19:42.130Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-11T18:19:42.133Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "telegram_msg": 66,
   "mensagens": [
-    66
+    66,
+    502
   ],
   "aprovada_em": "2026-12-07T13:59:51.803Z",
   "producao_pedida": "2026-12-11T04:04:57.633Z",
@@ -175,5 +188,48 @@
       "cena 3: A single yellow banana on a clean white background"
     ],
     "sem_acervo": false
+  },
+  "video": {
+    "produzido_em": "2026-12-11T18:19:42.115Z",
+    "duracao": 21.533333,
+    "tamanho_mb": 5.3,
+    "file_id": "BAACAgEAAxkDAAIB9mscPr3SpLKv7dEiJoS-G9yiAAG5DgACkgcAAgZJ6ESmYjAgGY_NLT0E",
+    "telegram_msg": 502,
+    "prompts": [
+      "A fresh red strawberry on a clean white background, close up shot, vibrant colors",
+      "A fresh red strawberry cut in half showing the inside details on a wooden table",
+      "A close up of a fresh red strawberry showing the tiny seeds on its surface",
+      "A single yellow banana on a clean white background",
+      "A juicy watermelon slice with black seeds on a white plate"
+    ],
+    "minutos_producao": 4,
+    "voz": "Kokoro (reserva: acabou a cota grátis de voz do Gemini de hoje (HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded you)",
+    "trilha": {
+      "arquivo": "propria-curioso.mp3",
+      "id": "propria-curioso",
+      "titulo": "Sabia Não? — curioso",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "pizzicato na ponta dos pés + marimba (104 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.203Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [
+      "cena 3: objeto principal errado, presenca de texto"
+    ],
+    "fotos_banco": [
+      {
+        "imagem": "cena 2",
+        "titulo": "strawberries, fruit, season, eating, healthy, diet, juicy, tasty, dessert, sweet, red, fresh, food, healthy food, vitamins, fresh fruit, healthy eating, eat, vitamin, closeup, nutrition, organic, ripe, strawberries, fruit, fruit, fruit, fruit, fruit, food, food",
+        "autor": "Pixabay / pasja1000",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/strawberries-fruit-season-eating-3359755/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / pasja1000"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-11T18:19:42.130Z"
   }
 }
