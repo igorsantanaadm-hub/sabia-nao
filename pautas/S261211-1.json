@@ -1,7 +1,7 @@
 {
   "id": "S261211-1",
   "criada_em": "2026-12-11T03:49:02.544Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "A respiração das baleias e a expiração",
   "categoria": "animais",
   "nota": 8.7,
@@ -182,6 +182,18 @@
     {
       "ts": "2026-12-11T17:56:16.023Z",
       "acao": "revisor: refazer vídeo (no vídeo: A cena 3 usa uma ilustração de baleia que parece artificial e pouco realista no segundo 13.)"
+    },
+    {
+      "ts": "2026-12-11T19:26:52.945Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-11T19:26:52.954Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-11T19:26:52.956Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -205,5 +217,75 @@
       "cena 3: a real blue whale breaching in the cold ocean"
     ],
     "sem_acervo": false
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-11T19:26:52.945Z",
+    "duracao": 25.3,
+    "tamanho_mb": 8.5,
+    "file_id": "BAACAgEAAxkDAAIB-2scTnyWZuE6UuEP6MDMW_D0ZuEgAAKtBwACBknoRHkeH2CsyYCGPQQ",
+    "telegram_msg": 507,
+    "prompts": [
+      "a huge whale surfacing in the ocean",
+      "a whale in the blue sea",
+      "close up of a whale blowhole at the water surface",
+      "a real blue whale breaching in the cold ocean",
+      "a detailed view of a whale breathing at sea"
+    ],
+    "minutos_producao": 2.3,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-curioso.mp3",
+      "id": "propria-curioso",
+      "titulo": "Sabia Não? — curioso",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "pizzicato na ponta dos pés + marimba (104 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.203Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "sea, humpback whale, tail, ocean, water, breaching, fin, beautiful, sky, nature, blue sky, blue water, blue sea, blue ocean",
+        "autor": "Pixabay / 12019",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sea-humpback-whale-tail-ocean-2052650/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / 12019"
+      },
+      {
+        "imagem": "cena 1",
+        "titulo": "whale, sea, ocean, fin, tail, blue, nature, wildlife, mammal, marine life, sperm whale, whale tail, water, beautiful, calm, prey, splash, dive, vacation, observation",
+        "autor": "Pixabay / suju-foto",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/whale-sea-ocean-fin-tail-blue-10467525/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / suju-foto"
+      },
+      {
+        "imagem": "cena 2",
+        "titulo": "Close view of a gray whale’s broad back",
+        "autor": "Stanislav Stelmakhovich",
+        "licenca": "cc0",
+        "pagina": "https://commons.wikimedia.org/w/index.php?curid=180167745",
+        "acervo": "wikimedia"
+      },
+      {
+        "imagem": "cena 3",
+        "titulo": "sea, humpback whale, tail, ocean, water, breaching, fin, beautiful, sky, nature, blue sky, blue water, blue sea, blue ocean",
+        "autor": "Pixabay / 12019",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sea-humpback-whale-tail-ocean-2052650/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / 12019"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-11T19:26:52.954Z"
+  },
+  "mensagens": [
+    507
+  ]
 }
