@@ -1,7 +1,7 @@
 {
   "id": "S261209-2",
   "criada_em": "2026-12-09T23:59:57.131Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "A força de sustentação das formigas",
   "categoria": "animais",
   "nota": 8.7,
@@ -181,6 +181,18 @@
     {
       "ts": "2026-12-11T18:55:22.905Z",
       "acao": "revisor: refazer vídeo (no vídeo: A cena 1 mostra texto incorreto na tela (Até 10 vezes o peso em vez de 50).)"
+    },
+    {
+      "ts": "2026-12-11T20:15:58.162Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-11T20:15:58.171Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-11T20:15:58.175Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -202,5 +214,77 @@
     ],
     "trocas": [],
     "sem_acervo": true
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-11T20:15:58.162Z",
+    "duracao": 30.3,
+    "tamanho_mb": 6,
+    "file_id": "BAACAgEAAxkDAAIB_WscWf2rCTjJLEdOiGEdF3cLKaeKAAK2BwACBknoRJHOnzgXMtICPQQ",
+    "telegram_msg": 509,
+    "prompts": [
+      "Close-up of an ant as the clear main subject, A close up of a single black ant on a green leaf",
+      "An ant carrying a heavy seed twice its size",
+      "An ant walking on a wooden branch",
+      "a single ant on a green leaf",
+      "An ant standing on bare ground",
+      "An ant carrying a small twig"
+    ],
+    "minutos_producao": 36.9,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-alegre.mp3",
+      "id": "propria-alegre",
+      "titulo": "Sabia Não? — alegre",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "ukulele com palmas (116 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "ant, insect, bug, plants, animal, wildlife, garden, nature",
+        "autor": "Pixabay / 44528033",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/ant-insect-bug-plants-animal-9061666/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / 44528033"
+      },
+      {
+        "imagem": "cena 1",
+        "titulo": "ants, macro, insects, nature, plants, ant, garden, antenna, worker, petals, ants, ants, ant, ant, ant, ant, ant",
+        "autor": "Pixabay / cp17",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/ants-macro-insects-nature-plants-5061910/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / cp17"
+      },
+      {
+        "imagem": "cena 2",
+        "titulo": "ant, ants, nature, insects, green",
+        "autor": "Pixabay / KhiemBeo",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/ant-ants-nature-insects-green-9904052/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / KhiemBeo"
+      },
+      {
+        "imagem": "cena 4",
+        "titulo": "ants, insects, nature, forest, mushrooms, scenic, ants, ants, ants, ants, ants, nature, mushrooms",
+        "autor": "Pixabay / Puckel",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/ants-insects-nature-forest-7885675/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Puckel"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-11T20:15:58.171Z"
+  },
+  "mensagens": [
+    509
+  ]
 }
