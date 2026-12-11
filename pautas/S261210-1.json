@@ -139,7 +139,7 @@
       {
         "fala": "O gesto demonstra a capacidade do macho de obter materiais essenciais.",
         "tela": "Capacidade e compromisso",
-        "imagem_prompt": "a gentoo penguin proudly carrying a carefully selected rock in its beak"
+        "imagem_prompt": "a single gentoo penguin carrying a small smooth rock in its beak"
       },
       {
         "fala": "A fêmea avalia o presente, podendo aceitar ou rejeitar a pedra.",
@@ -179,6 +179,10 @@
     {
       "ts": "2026-12-10T03:40:15.136Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-11T17:48:03.068Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: pinguim segurando a pedra com a nadadeira em vez do bico · imagem com defeito depois da conferência:)"
     }
   ],
   "revisor": {
@@ -191,5 +195,19 @@
     "em": "2026-12-10T03:40:15.135Z"
   },
   "aprovada_em": "2026-12-10T03:40:15.136Z",
-  "producao_pedida": "2026-12-10T03:40:15.136Z"
+  "producao_pedida": "2026-12-11T17:48:03.068Z",
+  "serie_numero": 11,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: gancho: pinguim segurando a pedra com a nadadeira em vez do bico",
+      "imagem com defeito depois da conferência: cena 1: presenca de letras e marca d'agua",
+      "imagem com defeito depois da conferência: cena 3: pinguins com corpos fundidos, pedra na asa em vez do bico",
+      "no vídeo: No segundo 14, a imagem da cena 3 mostra dois pinguins segurando uma pedra gigante de forma anatomica incorreta."
+    ],
+    "trocas": [
+      "cena 3: a single gentoo penguin carrying a small smooth rock in its beak"
+    ],
+    "sem_acervo": false
+  }
 }
