@@ -128,7 +128,7 @@
       {
         "fala": "Isso deixa as formigas capazes de produzir mais força quilo por quilo.",
         "tela": "Força quilo por quilo",
-        "imagem_prompt": "A close up of an ant showing its legs"
+        "imagem_prompt": "a single ant on a green leaf"
       },
       {
         "fala": "Elas também não precisam carregar um corpo pesado como nós.",
@@ -173,6 +173,10 @@
     {
       "ts": "2026-12-10T00:01:57.211Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-11T17:35:22.591Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Text on screen at 2s says 41 instead of 50.)"
     }
   ],
   "revisor": {
@@ -185,5 +189,16 @@
     "em": "2026-12-10T00:01:22.595Z"
   },
   "aprovada_em": "2026-12-10T00:01:57.211Z",
-  "producao_pedida": "2026-12-10T00:01:57.211Z"
+  "producao_pedida": "2026-12-11T17:35:22.591Z",
+  "serie_numero": 10,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: Text on screen at 2s says 41 instead of 50."
+    ],
+    "trocas": [
+      "cena 3: a single ant on a green leaf"
+    ],
+    "sem_acervo": false
+  }
 }
