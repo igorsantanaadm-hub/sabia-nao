@@ -72,7 +72,7 @@ conferir_imagens: true            # o Gemini olha cada imagem e manda refazer se
 tentativas_imagem: 2              # quantas vezes no máximo cada imagem é gerada até passar na conferência (1 a 8). Cada tentativa gasta cota da Cloudflare: com 5, 3 vídeos esgotavam o dia (06/12)
 acervo_dias: 3                    # 09/12: imagens aprovadas ficam guardadas X dias (o refazer reaproveita e não gasta cota)
 pausa_cota_imagens_horas: 4       # acabou a cota da Cloudflare: o robô espera estas horas antes de tentar o vídeo de novo (sem mensagem)
-estoque_max: 3                    # 08/12: com 3 vídeos prontos esperando horário, o robô para de produzir (as pautas aprovadas esperam a vez).
+estoque_max: 6                    # 10/12: 6 = 3 dias de folga (2 posts/dia). 08/12: com X vídeos prontos esperando horário, o robô para de produzir (as pautas aprovadas esperam a vez).
                                   # Antes produzia tudo: 26 vídeos parados e a cota de imagens acabando antes do vídeo do dia. 0 = sem limite
 falhas_producao_max: 3            # 08/12: falhou a produção, o robô tenta de novo sem avisar; depois de 3 falhas a pauta vai para /guardadas
 espera_falha_horas: 1             # quanto tempo espera entre uma tentativa que falhou e a próxima
@@ -83,6 +83,10 @@ foto_primeiro: true
 ordem_fotos: [wikimedia, nasa, pixabay, openverse]   # pixabay só entra com o segredo PIXABAY_API_KEY (grátis); nasa = NASA Image Library (sem chave, 10/12)
 licencas_foto: [pd, by, by-sa]     # pd = domínio público/CC0. by e by-sa pedem crédito: vai na legenda ("Imagens: ..."). Nunca NC nem ND
 fotos_conferencias: 4              # no máximo X fotos conferidas por imagem (cada uma é 1 pedido ao Gemini); depois disso, IA
+# 10/12/2026: reserva quando a cota de imagens da Cloudflare acaba (antes o vídeo inteiro parava)
+foto_solta_sem_cota: true          # sem cota: a cena procura uma foto que mostre o ASSUNTO, sem exigir todos os detalhes
+fotos_conferencias_solta: 8        # quantas fotos no máximo a busca mais solta confere por cena (cada uma = 1 pedido ao Gemini)
+imagem_reserva_modelo: ''          # modelo do Gemini que gera imagem (vazio = sem reserva). Só preencha depois do workflow "Teste de imagem do Gemini"
 
 # ---------------------------------------------------------------- publicação
 # Edições do canal (decisão de 07/12): duas por dia, TODO dia, às 10h e às 19h (antes: 12h/19h alternando por dia).

@@ -61,6 +61,14 @@ t('Telegram: mensagem longa é dividida em partes de até 3900 caracteres, sem c
   assert.deepStrictEqual(c.dividirMensagem('oi'), ['oi']);
 });
 
+t('Telegram: campo vazio não vai no envio de arquivo (vídeo aprovado pelo editor ia com botões "undefined", 11/12)', () => {
+  const campos = c.camposDoFormulario({ caption: 'oi', duration: 48, reply_markup: undefined, thumb: null,
+    teclado: { inline_keyboard: [[{ text: 'ok', callback_data: 'x' }]] } });
+  assert.deepStrictEqual(campos.map(x => x[0]), ['caption', 'duration', 'teclado']);
+  assert.strictEqual(campos[1][1], '48');
+  assert.ok(!campos.some(([, v]) => v === 'undefined' || v === 'null'));
+});
+
 t('segredo: falta de segredo dá erro claro (sem mostrar valor nenhum)', () => {
   delete process.env.SEGREDO_QUE_NAO_EXISTE;
   assert.throws(() => c.segredo('SEGREDO_QUE_NAO_EXISTE'), /falta o segredo SEGREDO_QUE_NAO_EXISTE/);
@@ -903,6 +911,20 @@ t('roteiro: cena sem bicho não cita bicho nem pede montagem impossível (10/12,
   assert.ok(p.REVISAO.includes('montagem impossível'));
 });
 
+t('Gemini imagem (10/12): acha a imagem na resposta e reconhece PNG pelos bytes', () => {
+  const im = require('./imagens');
+  assert.deepStrictEqual(im.imagemDaResposta({ candidates: [{ content: { parts: [{ text: 'ok' }, { inlineData: { mimeType: 'image/png', data: 'AAA' } }] } }] }),
+    { mimeType: 'image/png', data: 'AAA' });
+  assert.strictEqual(im.imagemDaResposta({ candidates: [{ content: { parts: [{ text: 'sem imagem' }] } }] }), null);
+  assert.strictEqual(im.mimePelosBytes(Buffer.from([0x89, 0x50, 0x4e, 0x47])), 'image/png');
+  assert.strictEqual(im.mimePelosBytes(Buffer.from([0xff, 0xd8, 0xff])), 'image/jpeg');
+});
+
+t('produção: com a reserva do Gemini ligada, falta de cota da Cloudflare não pausa (10/12)', () => {
+  const pr = require('./producao');
+  assert.strictEqual(pr.cotaPausada(Date.now(), { imagem_reserva_modelo: 'gemini-img' }), null);
+});
+
 t('métricas: o coletor encontra a função da API da Meta (bug de 25–27/11: "meta.api is not a function")', () => {
   assert.strictEqual(typeof require('./meta').api, 'function');
 });
@@ -1264,6 +1286,34 @@ async function testesAssincronos() {
   const im = require('./imagens');
   const ta = async (nome, f) => { await f(); n++; console.log('✅ ' + nome); };
   const cfgImg = extra => Object.assign({}, cfg, { conferir_imagens: true, tentativas_imagem: 3, fotos_banco: false, foto_primeiro: false }, extra);
+  await ta('imagens sem cota (10/12): Cloudflare acabou → reserva do Gemini se houver; senão foto mais solta; senão erro de cota', async () => {
+    const im = require('./imagens');
+    const semCota = async () => { throw new Error('Cloudflare: HTTP 429 x → acabou a cota grátis de imagens (volta em até 24 h)'); };
+    // com reserva: usa o Gemini e as próximas cenas nem chamam a Cloudflare
+    im.COTA_CF.esgotada = false;
+    let chamadasCf = 0;
+    const cf = async (...a) => { chamadasCf++; return semCota(...a); };
+    const arq = await im.gerarComReserva('a goat', '/tmp/x.png', {}, { cloudflare: cf, reserva: async (p, d) => d, cfg: { imagem_reserva_modelo: 'gemini-img' } });
+    assert.strictEqual(arq, '/tmp/x.png');
+    await im.gerarComReserva('a cow', '/tmp/y.png', {}, { cloudflare: cf, reserva: async (p, d) => d, cfg: { imagem_reserva_modelo: 'gemini-img' } });
+    assert.strictEqual(chamadasCf, 1, 'depois do 1º "acabou a cota" a Cloudflare não é chamada de novo');
+    // sem reserva: erro marcado como cota
+    await assert.rejects(im.gerarComReserva('a goat', '/tmp/x.png', {}, { cloudflare: cf, cfg: {} }), e => e.cota === true && /acabou a cota/.test(e.message));
+    // gerarConferida: sem cota, a foto mais solta salva a cena (confere contra o ASSUNTO, com mais candidatas)
+    const pedidos = [];
+    const fotoReal = async (busca, destino, prompt, cfg) => { pedidos.push({ prompt, max: cfg.fotos_conferencias });
+      return /clear real photo/.test(prompt) ? { arquivo: destino, foto: { acervo: 'nasa' } } : null; };
+    const conferir = async () => ({ aprovada: true, problemas: [] });
+    im.CONFERENCIA.desligada = false;
+    const r = await im.gerarConferida('Hyperion moon close up', '/tmp/h.jpg', { cfg: { foto_primeiro: true }, busca: 'Hyperion moon',
+      gerar: async () => { const e = new Error('Cloudflare: HTTP 429 acabou a cota'); e.cota = true; throw e; }, conferir, fotoReal });
+    assert.strictEqual(r.foto.acervo, 'nasa');
+    assert.deepStrictEqual(pedidos[1], { prompt: 'a clear real photo of Hyperion moon', max: 8 });
+    // foto solta desligada: o erro de cota sobe (a produção pausa como antes)
+    await assert.rejects(im.gerarConferida('x', '/tmp/h.jpg', { cfg: { foto_solta_sem_cota: false }, busca: 'x',
+      gerar: async () => { const e = new Error('Cloudflare: HTTP 429'); e.cota = true; throw e; }, conferir, fotoReal: async () => null }), e => e.cota);
+    im.COTA_CF.esgotada = false;
+  });
   const falso = respostas => {
     const pedidos = []; let i = 0;
     return { pedidos, gerar: async (p, d) => { pedidos.push(p); return d; },

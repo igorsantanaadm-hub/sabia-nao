@@ -17,3 +17,4 @@
 | Fotos reais (09/12): Wikimedia Commons e Openverse | grátis, sem chave | Openverse ~1.000 pedidos/dia; Wikimedia sem limite prático para esse uso | 09/12/2026 |
 | Pixabay (fotos) | grátis, chave PIXABAY_API_KEY (opcional; a mesma do Giro 60) | 100 pedidos/minuto | 09/12/2026 |
 | NASA Image Library (fotos de espaço, 10/12) | grátis, sem chave nem conta | sem limite publicado; robô faz no máximo 2 buscas por imagem | 10/12/2026 |
+| Gemini gerando imagem (reserva das imagens, 10/12) | grátis só se a chave tiver cota de imagem (conferir no workflow "Teste de imagem do Gemini") | não publicado; usado só quando a cota da Cloudflare acaba | 10/12/2026 |

@@ -71,6 +71,61 @@ async function gerarImagem(prompt, destino, { seed, passos } = {}) {
   throw new Error('Cloudflare: sem resposta boa em 3 tentativas (' + ultimo + ')');
 }
 
+// ------------------------------------------------------------------ reserva quando a cota da Cloudflare acaba (10/12/2026)
+// Antes: cota esgotada no meio do vídeo = vídeo inteiro parado. Agora, depois do 1º "acabou a cota":
+//  1) as próximas cenas nem chamam a Cloudflare (não adianta);
+//  2) se config.yml → imagem_reserva_modelo tiver um modelo do Gemini que gera imagem, ele desenha no lugar;
+//  3) sem reserva (ou se ela falhar), a cena tenta uma FOTO MAIS SOLTA (gerarConferida).
+const COTA_CF = { esgotada: false };
+
+// Gemini gerando imagem (mesma chave GEMINI_API_KEY). Só roda se o modelo estiver no config.yml (testado antes no
+// workflow "Teste de imagem do Gemini"). Devolve o caminho do arquivo ou lança erro.
+async function gerarImagemGemini(prompt, destino, modelo) {
+  const r = await c.buscar('https://generativelanguage.googleapis.com/v1beta/models/' + modelo + ':generateContent', {
+    method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': c.segredo('GEMINI_API_KEY') },
+    body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: 'Create an image: ' + String(prompt).slice(0, 1700) + ESTILO }] }],
+      generationConfig: { responseModalities: ['TEXT', 'IMAGE'] } }),
+  }, 180000);
+  const texto = r.ok ? '' : String(await r.text()).slice(0, 300);
+  if (!r.ok) throw new Error('Gemini (imagem, ' + modelo + '): HTTP ' + r.status + ' ' + texto);
+  const img = imagemDaResposta(await r.json());
+  if (!img) throw new Error('Gemini (imagem, ' + modelo + '): a resposta não trouxe imagem');
+  fs.mkdirSync(path.dirname(destino), { recursive: true });
+  fs.writeFileSync(destino, Buffer.from(img.data, 'base64'));
+  return destino;
+}
+// acha a imagem na resposta do Gemini (pura, testável): parts[].inlineData = { mimeType: 'image/png', data: base64 }
+function imagemDaResposta(j) {
+  for (const cand of (j && j.candidates) || [])
+    for (const p of ((cand.content || {}).parts) || []) {
+      const d = p.inlineData || p.inline_data;
+      if (d && d.data && /^image\//.test(d.mimeType || d.mime_type || '')) return d;
+    }
+  return null;
+}
+
+// Cloudflare primeiro; acabou a cota → reserva do Gemini (se houver). Erro de cota sai marcado com e.cota = true.
+async function gerarComReserva(prompt, destino, opcoes = {}, { cloudflare = gerarImagem, reserva = gerarImagemGemini, cfg } = {}) {
+  cfg = cfg || c.lerConfig();
+  let erroCota = null;
+  if (!COTA_CF.esgotada) {
+    try { return await cloudflare(prompt, destino, opcoes); } catch (e) {
+      if (!/acabou a cota/.test(e.message)) throw e;
+      COTA_CF.esgotada = true;
+      erroCota = e;
+      c.log('cota da Cloudflare acabou: as próximas cenas usam a reserva');
+    }
+  }
+  const modelo = String(cfg.imagem_reserva_modelo || '').trim();
+  if (modelo) {
+    try { const arq = await reserva(prompt, destino, modelo); USO.reserva_gemini = (USO.reserva_gemini || 0) + 1; return arq; }
+    catch (e) { c.log('reserva do Gemini falhou: ' + e.message.slice(0, 200)); }
+  }
+  const e = erroCota || new Error('Cloudflare: HTTP 429 → acabou a cota grátis de imagens (volta em até 24 h)');
+  e.cota = true;
+  throw e;
+}
+
 // ------------------------------------------------------------------ conferência da imagem
 // O Gemini (o mesmo da pauta, cota grátis) olha a imagem pronta e diz se ela bate com a descrição:
 // bicho certo, nenhum bicho a mais, anatomia normal, sem letras. Reprovou: gera de novo (até tentativas_imagem do config.yml).
@@ -91,10 +146,13 @@ function lerVeredito(resp) {
   return { aprovada, problemas: aprovada ? [] : (problemas.length ? problemas : ['imagem reprovada pela conferência']), busca };
 }
 
-async function conferirImagem(arquivo, prompt, cfg, mime = 'image/jpeg') {
+// tipo do arquivo pelos primeiros bytes (a imagem do Gemini vem em PNG mesmo com nome .jpg)
+const mimePelosBytes = buf => buf[0] === 0x89 && buf[1] === 0x50 ? 'image/png' : buf[0] === 0x52 && buf[8] === 0x57 ? 'image/webp' : 'image/jpeg';
+async function conferirImagem(arquivo, prompt, cfg, mime) {
   const s = require('./servicos');
   const P = require('./prompts');
-  const foto = { inlineData: { mimeType: mime, data: fs.readFileSync(arquivo).toString('base64') } };
+  const buf = fs.readFileSync(arquivo);
+  const foto = { inlineData: { mimeType: mime || mimePelosBytes(buf), data: buf.toString('base64') } };
   const resp = await s.gemini(cfg, P.CONFERE_IMAGEM, 'DESCRIÇÃO PEDIDA:\n' + prompt, SCHEMA_CONFERE, 0, 'Conferência da imagem', [foto]);
   return lerVeredito(resp);
 }
@@ -155,7 +213,23 @@ async function fotoDeBanco(termo, destino, prompt, cfg, { buscar = buscarFotos, 
 // descrição curta e neutra a partir do assunto do vídeo (usada quando o filtro barra a descrição da cena)
 const descricaoSimples = assunto => 'A friendly educational illustration about ' + String(assunto || '').trim();
 
-async function gerarConferida(prompt, destino, { cfg, busca, gerar = gerarImagem, conferir = conferirImagem, banco = fotoDeBanco,
+// FOTO MAIS SOLTA (10/12/2026): só quando a cota de imagens acabou. Confere a foto contra o ASSUNTO da cena
+// ("a clear real photo of an octopus"), não contra todos os detalhes da descrição, e olha mais candidatas
+// (config.yml → fotos_conferencias_solta, padrão 8). Continua barrando rosto de pessoa, marca e letras (a conferência é a mesma).
+// As candidatas já reprovadas na busca normal (evitar) não voltam. Devolve { arquivo, foto } ou null.
+async function fotoSolta(busca, destino, cfg, { conferir, fotoReal, evitar }) {
+  if (cfg.foto_solta_sem_cota === false || CONFERENCIA.desligada || cfg.conferir_imagens === false) return null;
+  const assunto = String(busca || '').trim();
+  if (!assunto) return null;
+  const cfgSolta = Object.assign({}, cfg, { fotos_conferencias: Number(cfg.fotos_conferencias_solta) || 8 });
+  try {
+    const achada = await fotoReal(assunto, destino, 'a clear real photo of ' + assunto, cfgSolta, { conferir, evitar });
+    if (achada) c.log('  sem cota de imagem: foto mais solta (' + achada.foto.acervo + ')');
+    return achada;
+  } catch (e) { c.log('foto mais solta indisponível (' + e.message + ')'); return null; }
+}
+
+async function gerarConferida(prompt, destino, { cfg, busca, gerar = gerarComReserva, conferir = conferirImagem, banco = fotoDeBanco,
   fotoReal = require('./fotos').fotoConferida, evitar = new Set() } = {}) {
   cfg = cfg || c.lerConfig();
   const usar = cfg.conferir_imagens !== false && !CONFERENCIA.desligada;
@@ -179,6 +253,12 @@ async function gerarConferida(prompt, destino, { cfg, busca, gerar = gerarImagem
       await gerar(barrada ? descricaoSimples(busca) : (t === 1 ? prompt : prompt + REFORCO), destino);
       gerou = true;
     } catch (e) {
+      if (e.cota) {
+        // sem cota de imagem: em vez de parar o vídeo, tenta uma FOTO MAIS SOLTA (10/12, pedido do Igor)
+        const solta = await fotoSolta(busca, destino, cfg, { conferir, fotoReal, evitar });
+        if (solta) return { arquivo: solta.arquivo, tentativas: t, problemas: [], foto: solta.foto };
+        throw e;
+      }
       if (!e.impropria) throw e;
       c.log('descrição barrada pelo filtro da Cloudflare (tentativa ' + t + '): ' + e.message.slice(0, 160));
       if (barrada || !String(busca || '').trim()) { barrada = true; problemas = ['o filtro da Cloudflare barrou a descrição']; break; }
@@ -209,4 +289,41 @@ async function gerarConferida(prompt, destino, { cfg, busca, gerar = gerarImagem
   return { arquivo: destino, tentativas: max, problemas };   // fica a última da IA, com o aviso no Telegram
 }
 
-module.exports = { ehCotaDoDia, ehBarradaComoImpropria, descricaoSimples, contaImagens, gerarImagem, gerarConferida, conferirImagem, lerVeredito, filtrarFotos, fotoDeBanco, USO, ESTILO, REFORCO, CONFERENCIA };
+module.exports = { ehCotaDoDia, ehBarradaComoImpropria, descricaoSimples, contaImagens, gerarImagem, gerarConferida, gerarComReserva, gerarImagemGemini, imagemDaResposta, fotoSolta, mimePelosBytes, COTA_CF, conferirImagem, lerVeredito, filtrarFotos, fotoDeBanco, USO, ESTILO, REFORCO, CONFERENCIA };
+
+// ------------------------------------------------------------------ teste manual do Gemini gerando imagem (10/12/2026)
+// Workflow "Teste de imagem do Gemini" (botão Run workflow): lista os modelos do Gemini que geram imagem com a SUA chave,
+// tenta gerar 1 imagem simples com cada um (no máximo 4) e diz qual funcionou. Não publica nada; a imagem fica como artefato.
+async function testeGemini() {
+  const cfg = c.lerConfig();
+  const r = await c.buscar('https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000',
+    { headers: { 'x-goog-api-key': c.segredo('GEMINI_API_KEY') } }, 30000);
+  if (!r.ok) throw new Error('não consegui listar os modelos do Gemini: HTTP ' + r.status);
+  const todos = ((await r.json()).models || []).filter(m => (m.supportedGenerationMethods || []).includes('generateContent'))
+    .map(m => String(m.name).replace(/^models\//, ''));
+  const candidatos = [...new Set([String(cfg.imagem_reserva_modelo || '').trim(), ...todos.filter(n => /image/i.test(n) && !/imagen/i.test(n))]
+    .filter(Boolean))].slice(0, 4);
+  console.log('modelos com "image" no nome: ' + (candidatos.join(', ') || 'nenhum'));
+  const linhas = [];
+  let certo = '';
+  for (const m of candidatos) {
+    try {
+      await gerarImagemGemini('a red apple on a wooden kitchen table', '/tmp/teste-gemini/' + m + '.png', m);
+      linhas.push('✅ ' + m + ': gerou a imagem');
+      certo = certo || m;
+    } catch (e) {
+      const cota = /\b429\b/.test(e.message) ? ' (sem cota grátis ou cota do dia esgotada)' : '';
+      linhas.push('❌ ' + m + cota + ': ' + e.message.replace(/^Gemini \(imagem, [^)]*\): /, '').slice(0, 160));
+    }
+    await c.dormir(5000);
+  }
+  const msg = ['🧪 Teste de imagem do Gemini (nada foi publicado)', ...(linhas.length ? linhas : ['nenhum modelo de imagem disponível para esta chave']), '',
+    certo ? 'Funcionou: dá para usar como reserva (config.yml → imagem_reserva_modelo: ' + certo + ').'
+      : 'Nenhum funcionou: a reserva do Gemini fica desligada.'].join('\n');
+  console.log(msg);
+  await c.telegram(msg);
+  if (!certo) process.exitCode = 1;
+}
+
+if (require.main === module && process.argv.includes('--teste-gemini'))
+  testeGemini().catch(async e => { await c.avisarErro('teste de imagem do Gemini', e); process.exit(1); });
