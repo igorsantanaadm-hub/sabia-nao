@@ -142,11 +142,25 @@ async function assistirVideo(cfg, pauta, mp4, segs) {
     return { problemas: [], trocas: [], avisos: ['o revisor não conseguiu assistir o vídeo (' + e.message.slice(0, 120) + '): decidido pela checagem técnica'] };
   } finally { if (arquivo) await s.apagarArquivo(arquivo); }
 }
+// Tira da descrição de imagem qualquer pedido de texto escrito ("with text 5400 graus Celsius", "labeled 'Sun'").
+// 11/12/2026: o revisor viu "4969 graus" desenhado pela IA na S261121-1 e pediu a troca com "with text 5400 graus
+// Celsius". O gerador (FLUX) não escreve número certo: pedir texto repete o erro e gasta as tentativas. O número
+// certo já aparece por cima, no texto da tela feito pelo código; a imagem tem que vir sem letra nenhuma.
+const PEDIDO_DE_TEXTO = /,?\s*\b(with|showing|displaying|containing|featuring|and)\s+(the\s+|a\s+|an\s+)?(text|words?|letters?|numbers?|labels?|captions?|titles?|signs?|writing|inscriptions?)\b[^,.;]*/gi;
+const ROTULO = /,?\s*\b(labeled|labelled|captioned|titled|reading|that says|which says|saying)\b[^,.;]*/gi;
+function semTextoNaImagem(descricao) {
+  return String(descricao || '')
+    .replace(PEDIDO_DE_TEXTO, '').replace(ROTULO, '')
+    .replace(/["“”][^"“”]*["“”]/g, '')       // trecho entre aspas é texto para escrever
+    .replace(/\s{2,}/g, ' ').replace(/\s+([,.;])/g, '$1').replace(/^[\s,.;]+|[\s,;]+$/g, '').trim();
+}
+
 // pedidos de troca de imagem que fazem sentido (parte 0 = gancho; 1..N = cenas). Vira "gancho: ..." / "cena 2: ..."
 function trocasValidas(lista, roteiro) {
   const total = ((roteiro && roteiro.cenas) || []).length;
-  return (lista || []).filter(x => Number.isInteger(x.parte) && x.parte >= 0 && x.parte <= total && String(x.descricao || '').trim())
-    .map(x => (x.parte === 0 ? 'gancho' : 'cena ' + x.parte) + ': ' + String(x.descricao).trim().slice(0, 300));
+  return (lista || []).map(x => Object.assign({}, x, { descricao: semTextoNaImagem(x && x.descricao) }))
+    .filter(x => Number.isInteger(x.parte) && x.parte >= 0 && x.parte <= total && x.descricao)
+    .map(x => (x.parte === 0 ? 'gancho' : 'cena ' + x.parte) + ': ' + x.descricao.slice(0, 300));
 }
 
 // ------------------------------------------------------------------ leitura final de editor (IA)
@@ -197,4 +211,4 @@ function textoDecisao(d, m) {
 }
 
 module.exports = { precisaTodasImagens, MODOS, modo, GRAVE, tentativasMax, decidirPauta, decidirSemRevisor, excedentes, decidirVideo, linhaDoTempo,
-  trocasValidas, assistirVideo, leituraFinal, revisarPauta, textoDecisao };
+  trocasValidas, semTextoNaImagem, assistirVideo, leituraFinal, revisarPauta, textoDecisao };

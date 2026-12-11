@@ -107,7 +107,9 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // 2. imagens: uma para o gancho e uma por cena (reaproveitadas se já existirem).
   // Cada imagem é conferida pelo Gemini e refeita se vier com bicho errado ou deformado (imagens.gerarConferida);
   // se a IA não acertar, entra uma foto de banco em domínio público (Openverse), também conferida.
-  const prompts = [r.promptGancho(k)].concat((k.cenas || []).map(x => r.promptCena(k, x.imagem_prompt)));
+  // sem pedido de texto escrito: o gerador erra número e letra, e o texto certo já vai por cima (11/12, S261121-1)
+  const semTexto = require('./revisor').semTextoNaImagem;
+  const prompts = [r.promptGancho(k)].concat((k.cenas || []).map(x => r.promptCena(k, x.imagem_prompt))).map(semTexto);
   const imagens = [];
   const avisosImagem = [];   // imagens que continuaram com defeito depois de todas as tentativas
   const fotosBanco = [];     // fotos de banco que entraram no lugar da IA (guardadas na pauta, com o link)

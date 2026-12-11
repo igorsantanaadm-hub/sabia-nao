@@ -129,3 +129,4 @@
 - Igor criou os segredos CF_IMAGENS2_* (conta industria digital). Como a 2ª conta só entra quando a 1ª esgota, um token
   errado só apareceria no dia do aperto. Novo workflow manual "Teste das contas de imagem" (`imagens.js --teste-contas`):
   gera 1 imagem em cada conta (~58 neurons cada) e manda ✅/❌ no Telegram. Nada é publicado.
+- 11/12/2026: fila de 15 pautas parada desde 18/11: o vídeo aprovado sozinho pelo editor ia ao Telegram com reply_markup inválido (corrigido de manhã, a8b3552); fila disparada de novo e S261119-2 saiu. Achado no caminho: quando o revisor reclamava de número desenhado errado na imagem, a troca pedia o número na imagem ("with text 5400 graus Celsius", S261121-1), e o FLUX erra de novo. Agora a troca nunca pede texto (regra no prompt do revisor + limpeza por código em revisor.semTextoNaImagem, aplicada também na hora de gerar as imagens, o que limpa o que já estava gravado). 114 testes.

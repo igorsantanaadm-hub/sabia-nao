@@ -156,6 +156,8 @@ Liste em "problemas" só o que um editor cuidadoso barraria, cada um em uma fras
 - música alta que cobre a voz; tela preta ou travada; final cortado.
 Em "trocar_imagem", para cada imagem ruim, diga a parte (0 = gancho, 1 = cena 1, 2 = cena 2...) e uma nova descrição de
 imagem EM INGLÊS, concreta, com o nome exato do bicho ou objeto e um sujeito só (ex.: "a single octopus on the sea floor").
+A nova descrição NUNCA pede texto, número, letra, rótulo ou placa dentro da imagem: o texto da tela é escrito por cima pelo
+código. Se o problema era número ou palavra desenhada errada na imagem, descreva a mesma cena sem nada escrito.
 Se o vídeo estiver bom para ir ao ar, devolva as duas listas vazias. Não invente problema nem aponte questão de gosto.`;
 
 module.exports = { IDEIAS, CHECAGEM, ROTEIRO, REVISAO, ENCOMENDA, CONFERE_IMAGEM, REVISOR_FINAL, REVISOR_VIDEO };

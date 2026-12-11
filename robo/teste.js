@@ -1122,6 +1122,14 @@ t('revisor do vídeo: linha do tempo por parte e pedidos de troca de imagem no f
   const k2 = { cenas: [{}, {}] };
   assert.deepStrictEqual(rv.trocasValidas([{ parte: 0, descricao: 'an octopus' }, { parte: 2, descricao: 'a goat' }, { parte: 7, descricao: 'x' }, { parte: 1, descricao: ' ' }], k2),
     ['gancho: an octopus', 'cena 2: a goat']);
+  // 11/12: troca nunca pede texto na imagem (S261121-1 voltou com "with text 5400 graus Celsius")
+  assert.deepStrictEqual(rv.trocasValidas([
+    { parte: 1, descricao: 'A cross section of the Earth showing the glowing inner core at the center with text 5400 graus Celsius' },
+    { parte: 2, descricao: 'A map of the Bering Strait labeled "Russia" and "USA", top view' },
+    { parte: 0, descricao: 'with the number 21 hours' }], k2),
+    ['cena 1: A cross section of the Earth showing the glowing inner core at the center', 'cena 2: A map of the Bering Strait, top view']);
+  assert.strictEqual(rv.semTextoNaImagem('a single cricket on a leaf, close-up'), 'a single cricket on a leaf, close-up');
+  assert.strictEqual(rv.semTextoNaImagem('the Sun surface showing bright plasma'), 'the Sun surface showing bright plasma');
   // a troca entra no roteiro pelo mesmo caminho da resposta "cena 2: ..."
   const p = pautaTeste();
   assert.ok(/trocada/.test(k.trocarImagem(p, 'cena 1: a single goat')));
