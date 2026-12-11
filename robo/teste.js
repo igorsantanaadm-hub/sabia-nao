@@ -1122,6 +1122,20 @@ t('revisor do vídeo: linha do tempo por parte e pedidos de troca de imagem no f
   const k2 = { cenas: [{}, {}] };
   assert.deepStrictEqual(rv.trocasValidas([{ parte: 0, descricao: 'an octopus' }, { parte: 2, descricao: 'a goat' }, { parte: 7, descricao: 'x' }, { parte: 1, descricao: ' ' }], k2),
     ['gancho: an octopus', 'cena 2: a goat']);
+  // 11/12: revisor que lê errado o texto da tela (escrito pelo código) não manda refazer nem descarta (S261209-1)
+  const kt = { gancho_tela: 'HD 189733 b', cenas: [{ tela: '63 anos-luz' }, { tela: '5.400 graus Celsius' }, { tela: '21 horas' }] };
+  assert.ok(rv.leituraErradaDaTela('no vídeo: No segundo 3, o texto na tela mostra HD 10930 b com número incorreto em vez de HD 189733 b.', kt));
+  assert.ok(rv.leituraErradaDaTela('no vídeo: No segundo 12, o texto na tela mostra 27 anos-luz incorretamente em vez de 63 anos-luz.', kt));
+  assert.ok(rv.leituraErradaDaTela('no vídeo: No segundo 3, o texto na tela mostra 4969 graus Celsius, o que difere das afirmações confirmadas.', kt));
+  assert.ok(rv.leituraErradaDaTela('no vídeo: No gancho (0s), o texto na tela começa errôneo exibindo 19 horas antes de corrigir para 21 horas', kt));
+  assert.ok(!rv.leituraErradaDaTela('no vídeo: No segundo 12, o texto na tela 63 anos-luz difere das afirmações confirmadas', kt));   // está mesmo na tela
+  assert.ok(!rv.leituraErradaDaTela('no vídeo: No segundo 5, o texto na tela 5400 graus está cortado', kt));                       // defeito de desenho
+  assert.ok(!rv.leituraErradaDaTela('no vídeo: A cena 1 aos 2s mostra um inseto que parece um louva-a-deus', kt));                // não é do texto
+  const pt = Object.assign(pautaTeste(), { roteiro: Object.assign(pautaTeste().roteiro, kt) });
+  const so = rv.decidirVideo(pt, { checagem: { problemas: [], duracao: 30 } }, cfgSozinho,
+    { problemas: ['no vídeo: No segundo 12, o texto na tela mostra 27 anos-luz incorretamente em vez de 63 anos-luz.'], trocas: [], avisos: [] });
+  assert.strictEqual(so.acao, 'aprovar');
+  assert.ok(/leu errado/.test(so.avisos.join(' ')));
   // 11/12: troca nunca pede texto na imagem (S261121-1 voltou com "with text 5400 graus Celsius")
   assert.deepStrictEqual(rv.trocasValidas([
     { parte: 1, descricao: 'A cross section of the Earth showing the glowing inner core at the center with text 5400 graus Celsius' },
