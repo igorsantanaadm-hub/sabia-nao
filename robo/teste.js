@@ -61,6 +61,14 @@ t('Telegram: mensagem longa é dividida em partes de até 3900 caracteres, sem c
   assert.deepStrictEqual(c.dividirMensagem('oi'), ['oi']);
 });
 
+t('Telegram: campo vazio não vai no envio de arquivo (vídeo aprovado pelo editor ia com botões "undefined", 11/12)', () => {
+  const campos = c.camposDoFormulario({ caption: 'oi', duration: 48, reply_markup: undefined, thumb: null,
+    teclado: { inline_keyboard: [[{ text: 'ok', callback_data: 'x' }]] } });
+  assert.deepStrictEqual(campos.map(x => x[0]), ['caption', 'duration', 'teclado']);
+  assert.strictEqual(campos[1][1], '48');
+  assert.ok(!campos.some(([, v]) => v === 'undefined' || v === 'null'));
+});
+
 t('segredo: falta de segredo dá erro claro (sem mostrar valor nenhum)', () => {
   delete process.env.SEGREDO_QUE_NAO_EXISTE;
   assert.throws(() => c.segredo('SEGREDO_QUE_NAO_EXISTE'), /falta o segredo SEGREDO_QUE_NAO_EXISTE/);
