@@ -29,15 +29,39 @@ function contaImagens(env = process.env) {
     return { conta: env.CF_IMAGENS_ACCOUNT_ID, token: env.CF_IMAGENS_TOKEN, nome: 'conta só do Sabia', segredos: 'CF_IMAGENS_TOKEN e CF_IMAGENS_ACCOUNT_ID' };
   return { conta: c.segredo('CF_ACCOUNT_ID'), token: c.segredo('CF_API_TOKEN'), nome: 'conta dividida', segredos: 'CF_API_TOKEN e CF_ACCOUNT_ID' };
 }
+// 11/12/2026: SEGUNDA CONTA (reserva). Se existirem CF_IMAGENS2_ACCOUNT_ID e CF_IMAGENS2_TOKEN, quando a 1ª conta diz
+// "acabou a cota" o robô passa para a 2ª (mais 10 mil neurons/dia, ~170 imagens). Sem os dois segredos, só a 1ª, como antes.
+function contasImagens(env = process.env) {
+  const lista = [contaImagens(env)];
+  if (env.CF_IMAGENS2_ACCOUNT_ID && env.CF_IMAGENS2_TOKEN)
+    lista.push({ conta: env.CF_IMAGENS2_ACCOUNT_ID, token: env.CF_IMAGENS2_TOKEN, nome: 'segunda conta (reserva)',
+      segredos: 'CF_IMAGENS2_TOKEN e CF_IMAGENS2_ACCOUNT_ID' });
+  return lista;
+}
+const CONTAS_ESGOTADAS = new Set();   // contas que disseram "acabou a cota" nesta execução (não chama de novo)
 
 // respostas da Cloudflare (texto do corpo do erro)
 const ehCotaDoDia = texto => /"code"\s*:\s*4006|daily free allocation|neurons/i.test(String(texto));
 const ehBarradaComoImpropria = texto => /"code"\s*:\s*8007|NSFW/i.test(String(texto));
 
-async function gerarImagem(prompt, destino, { seed, passos } = {}) {
+async function gerarImagem(prompt, destino, { seed, passos } = {}, { contas = contasImagens(), naConta = gerarNaConta } = {}) {
+  let ultimoErro = null;
+  for (const cf of contas) {
+    if (CONTAS_ESGOTADAS.has(cf.conta)) continue;
+    try { return await naConta(cf, prompt, destino, { seed, passos }); } catch (e) {
+      if (!/acabou a cota/.test(e.message)) throw e;
+      CONTAS_ESGOTADAS.add(cf.conta);
+      ultimoErro = e;
+      if (contas.length > 1) c.log('cota da Cloudflare acabou na ' + cf.nome + (contas.some(x => !CONTAS_ESGOTADAS.has(x.conta)) ? ': passando para a próxima conta' : ''));
+    }
+  }
+  throw ultimoErro || new Error('Cloudflare: HTTP 429 → acabou a cota grátis de imagens (volta em até 24 h)');
+}
+
+async function gerarNaConta(cf, prompt, destino, { seed, passos } = {}) {
   passos = passos || c.lerConfig().passos_imagem || 4;
-  const cf = contaImagens();
-  if (!USO.imagens) c.log('imagens na Cloudflare: ' + cf.nome);
+  if (!USO.contas) USO.contas = new Set();
+  if (!USO.contas.has(cf.conta)) { USO.contas.add(cf.conta); c.log('imagens na Cloudflare: ' + cf.nome); }
   const url = 'https://api.cloudflare.com/client/v4/accounts/' + cf.conta + '/ai/run/' + MODELO;
   const corpo = { prompt: String(prompt).slice(0, 1700) + ESTILO, steps: passos };
   if (seed) corpo.seed = seed;
@@ -289,7 +313,7 @@ async function gerarConferida(prompt, destino, { cfg, busca, gerar = gerarComRes
   return { arquivo: destino, tentativas: max, problemas };   // fica a última da IA, com o aviso no Telegram
 }
 
-module.exports = { ehCotaDoDia, ehBarradaComoImpropria, descricaoSimples, contaImagens, gerarImagem, gerarConferida, gerarComReserva, gerarImagemGemini, imagemDaResposta, fotoSolta, mimePelosBytes, COTA_CF, conferirImagem, lerVeredito, filtrarFotos, fotoDeBanco, USO, ESTILO, REFORCO, CONFERENCIA };
+module.exports = { ehCotaDoDia, ehBarradaComoImpropria, descricaoSimples, contaImagens, contasImagens, CONTAS_ESGOTADAS, gerarImagem, gerarConferida, gerarComReserva, gerarImagemGemini, imagemDaResposta, fotoSolta, mimePelosBytes, COTA_CF, conferirImagem, lerVeredito, filtrarFotos, fotoDeBanco, USO, ESTILO, REFORCO, CONFERENCIA };
 
 // ------------------------------------------------------------------ teste manual do Gemini gerando imagem (10/12/2026)
 // Workflow "Teste de imagem do Gemini" (botão Run workflow): lista os modelos do Gemini que geram imagem com a SUA chave,

@@ -1314,6 +1314,23 @@ async function testesAssincronos() {
       gerar: async () => { const e = new Error('Cloudflare: HTTP 429'); e.cota = true; throw e; }, conferir, fotoReal: async () => null }), e => e.cota);
     im.COTA_CF.esgotada = false;
   });
+  await ta('Cloudflare (11/12): 1ª conta sem cota → passa para a segunda conta; as duas sem cota → erro de cota', async () => {
+    const contas = im.contasImagens({ CF_IMAGENS_ACCOUNT_ID: 'c1', CF_IMAGENS_TOKEN: 't1', CF_IMAGENS2_ACCOUNT_ID: 'c2', CF_IMAGENS2_TOKEN: 't2' });
+    assert.deepStrictEqual(contas.map(x => x.conta), ['c1', 'c2']);
+    assert.strictEqual(im.contasImagens({ CF_IMAGENS_ACCOUNT_ID: 'c1', CF_IMAGENS_TOKEN: 't1', CF_IMAGENS2_ACCOUNT_ID: 'c2' }).length, 1, 'sem o token, só a 1ª');
+    im.CONTAS_ESGOTADAS.clear();
+    const usadas = [];
+    const naConta = async cf => { usadas.push(cf.conta); if (cf.conta === 'c1') throw new Error('Cloudflare: HTTP 429 → acabou a cota grátis'); return 'ok-' + cf.conta; };
+    assert.strictEqual(await im.gerarImagem('a goat', '/tmp/x.jpg', {}, { contas, naConta }), 'ok-c2');
+    assert.strictEqual(await im.gerarImagem('a cow', '/tmp/y.jpg', {}, { contas, naConta }), 'ok-c2');
+    assert.deepStrictEqual(usadas, ['c1', 'c2', 'c2'], 'a conta esgotada não é chamada de novo');
+    const semNada = async () => { throw new Error('Cloudflare: HTTP 429 → acabou a cota grátis'); };
+    await assert.rejects(im.gerarImagem('a', '/tmp/z.jpg', {}, { contas, naConta: semNada }), /acabou a cota/);
+    // erro que não é de cota (ex.: token errado) não troca de conta
+    im.CONTAS_ESGOTADAS.clear();
+    await assert.rejects(im.gerarImagem('a', '/tmp/z.jpg', {}, { contas, naConta: async () => { throw new Error('Cloudflare: HTTP 403'); } }), /403/);
+    im.CONTAS_ESGOTADAS.clear();
+  });
   const falso = respostas => {
     const pedidos = []; let i = 0;
     return { pedidos, gerar: async (p, d) => { pedidos.push(p); return d; },

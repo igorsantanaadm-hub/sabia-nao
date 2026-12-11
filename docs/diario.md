@@ -120,3 +120,7 @@
 ## 11/12/2026 — vídeo aprovado pelo editor não chegava ao Telegram
 - S261119-2 (crocodilo) foi aprovado pelo revisor às 01h08 e às 04h49, mas a produção falhou 2 vezes: "can't parse reply keyboard markup". Sem botões (aprovado sozinho), o código mandava o texto "undefined" no lugar deles. Foi o 1º vídeo aprovado pelo editor desde 07/12 (os outros foram todos refeitos).
 - `comum.camposDoFormulario` (igual ao Giro 60, Varzeiro e E Você?, corrigidos em 02/12): campo vazio não vai no envio. 113 testes.
+
+## 11/12/2026 — teste do Gemini e segunda conta da Cloudflare (pedido do Igor)
+- Teste de imagem do Gemini: os 4 modelos de imagem (2.5-flash-image, 3-pro-image, 3.1-flash-image…) deram 429 "exceeded your current quota": a chave grátis não gera imagem. `imagem_reserva_modelo` fica vazio.
+- Segunda conta: `imagens.contasImagens` usa CF_IMAGENS2_ACCOUNT_ID + CF_IMAGENS2_TOKEN (opcionais). A 1ª conta disse "acabou a cota" → as próximas imagens vão para a 2ª; as duas esgotadas → foto mais solta → pausa, como antes. producao/amostra/prova.yml passam os segredos. 114 testes.
