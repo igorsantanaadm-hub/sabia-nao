@@ -112,12 +112,12 @@
       {
         "fala": "Os grilos não possuem ouvidos na cabeça.",
         "tela": "Sem ouvidos na cabeça",
-        "imagem_prompt": "A detailed close up of a cricket head from the front with no visible ears"
+        "imagem_prompt": "A close up of a single cricket head showing no ears"
       },
       {
         "fala": "Eles possuem órgãos timpânicos nas patas dianteiras.",
         "tela": "Ouvidos nas patas",
-        "imagem_prompt": "A cricket showing its front legs and the tibial area clearly in focus"
+        "imagem_prompt": "A single cricket showing its front legs"
       },
       {
         "fala": "Esses órgãos ficam localizados nas tíbias das pernas.",
@@ -165,6 +165,10 @@
     {
       "ts": "2026-12-09T22:52:47.441Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: anatomia errada com multiplas cabecas e rostos fundidos)"
+    },
+    {
+      "ts": "2026-12-11T16:36:14.936Z",
+      "acao": "revisor: refazer vídeo (no vídeo: A cena 1 aos 2s mostra um inseto que parece um louva-a-deus ou mutação, e não um grilo. · no vídeo: A cena 2 aos 5s mostra novamente a image)"
     }
   ],
   "telegram_msg": 177,
@@ -172,14 +176,18 @@
     177
   ],
   "aprovada_em": "2026-12-07T13:59:51.859Z",
-  "producao_pedida": "2026-12-09T22:52:47.441Z",
+  "producao_pedida": "2026-12-11T16:36:14.936Z",
   "serie_numero": null,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "imagem com defeito depois da conferência: cena 1: anatomia errada com multiplas cabecas e rostos fundidos"
+      "no vídeo: A cena 1 aos 2s mostra um inseto que parece um louva-a-deus ou mutação, e não um grilo.",
+      "no vídeo: A cena 2 aos 5s mostra novamente a imagem incorreta de um inseto que não é um grilo."
     ],
-    "trocas": [],
+    "trocas": [
+      "cena 1: A close up of a single cricket head showing no ears",
+      "cena 2: A single cricket showing its front legs"
+    ],
     "sem_acervo": false
   }
 }
