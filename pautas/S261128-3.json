@@ -116,7 +116,7 @@
       {
         "fala": "Ele surgiu na Índia por volta do século seis depois de Cristo.",
         "tela": "Século VI na Índia",
-        "imagem_prompt": "An ancient map of India from the sixth century showing old trade routes"
+        "imagem_prompt": "An ancient map of India showing old trade routes"
       },
       {
         "fala": "O jogo simulava as quatro divisões do exército indiano.",
@@ -172,6 +172,10 @@
     {
       "ts": "2026-12-09T22:58:30.431Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 2: letras e palavras visíveis)"
+    },
+    {
+      "ts": "2026-12-11T16:44:51.079Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 2: presenca de letras e palavras visíveis · no vídeo: A cena 2 aos 6 segundos mostra texto sem sentido )"
     }
   ],
   "telegram_msg": 222,
@@ -179,14 +183,17 @@
     222
   ],
   "aprovada_em": "2026-12-07T13:59:51.898Z",
-  "producao_pedida": "2026-12-09T22:58:30.431Z",
+  "producao_pedida": "2026-12-11T16:44:51.079Z",
   "serie_numero": 3,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "imagem com defeito depois da conferência: cena 2: letras e palavras visíveis"
+      "imagem com defeito depois da conferência: cena 2: presenca de letras e palavras visíveis",
+      "no vídeo: A cena 2 aos 6 segundos mostra texto sem sentido 'INNDIA' no mapa."
     ],
-    "trocas": [],
+    "trocas": [
+      "cena 2: An ancient map of India showing old trade routes"
+    ],
     "sem_acervo": false
   }
 }
