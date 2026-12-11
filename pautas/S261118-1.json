@@ -1,7 +1,7 @@
 {
   "id": "S261118-1",
   "criada_em": "2026-11-18T10:03:55.151Z",
-  "status": "aprovada",
+  "status": "descartada",
   "tema": "O sono das lontras marinhas",
   "categoria": "animais",
   "nota": 9.3,
@@ -131,6 +131,10 @@
     {
       "ts": "2026-12-11T03:54:58.406Z",
       "acao": "revisor: refazer vídeo (no vídeo: Na parte 1 a imagem gerada por inteligência artificial mostra três lontras fundidas de forma estranha com anatomia incorreta.)"
+    },
+    {
+      "ts": "2026-12-11T18:08:59.472Z",
+      "acao": "vídeo descartado pelo agente revisor"
     }
   ],
   "telegram_msg": 60,
