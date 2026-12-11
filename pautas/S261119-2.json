@@ -156,6 +156,10 @@
     {
       "ts": "2026-12-09T22:33:38.235Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 2: o crocodilo nao esta mordendo o tronco, borboleta com formato estranho)"
+    },
+    {
+      "ts": "2026-12-11T04:08:48.817Z",
+      "acao": "produção falhou (1ª vez): Telegram (sendVideo): Bad Request: can't parse reply keyboard markup JSON object"
     }
   ],
   "telegram_msg": 67,
@@ -172,5 +176,8 @@
     ],
     "trocas": [],
     "sem_acervo": false
-  }
+  },
+  "falhas_producao": 1,
+  "ultimo_erro_producao": "Telegram (sendVideo): Bad Request: can't parse reply keyboard markup JSON object",
+  "proxima_tentativa": "2026-12-11T05:08:48.817Z"
 }
