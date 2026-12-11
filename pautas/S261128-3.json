@@ -1,7 +1,7 @@
 {
   "id": "S261128-3",
   "criada_em": "2026-11-28T11:01:13.325Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "A antiguidade do jogo de xadrez",
   "categoria": "história",
   "nota": 8.7,
@@ -176,11 +176,24 @@
     {
       "ts": "2026-12-11T16:44:51.079Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 2: presenca de letras e palavras visíveis · no vídeo: A cena 2 aos 6 segundos mostra texto sem sentido )"
+    },
+    {
+      "ts": "2026-12-11T18:35:33.701Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-11T18:35:33.707Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-11T18:35:33.710Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "telegram_msg": 222,
   "mensagens": [
-    222
+    222,
+    506
   ],
   "aprovada_em": "2026-12-07T13:59:51.898Z",
   "producao_pedida": "2026-12-11T16:44:51.079Z",
@@ -195,5 +208,57 @@
       "cena 2: An ancient map of India showing old trade routes"
     ],
     "sem_acervo": false
+  },
+  "video": {
+    "produzido_em": "2026-12-11T18:35:33.701Z",
+    "duracao": 19.3,
+    "tamanho_mb": 4.3,
+    "file_id": "BAACAgEAAxkDAAIB-mscQnXdVLLXqcs1l_WfTq9h3wuJAAKgBwACBknoRDDA590UJey3PQQ",
+    "telegram_msg": 506,
+    "prompts": [
+      "Close-up of an ancient chess game as the clear main subject, An ancient wooden chess board with carved pieces on a stone table",
+      "An ancient ornate board game Chaturanga on a wooden table in India",
+      "An ancient map of India showing old trade routes",
+      "Miniatures of an ancient Indian army with infantry and cavalry",
+      "Carved wooden figures of elephants and chariots on a board"
+    ],
+    "minutos_producao": 2.7,
+    "voz": "Kokoro (reserva: acabou a cota grátis de voz do Gemini de hoje (HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded you)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [
+      "cena 2: letras e palavras visíveis"
+    ],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "chess, chess pieces, strategy, board game, to play, king, tactics, black-and-white, monochrome, hd wallpaper, desktop backgrounds",
+        "autor": "Pixabay / Ralf1403",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/chess-chess-pieces-strategy-9536049/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Ralf1403"
+      },
+      {
+        "imagem": "cena 1",
+        "titulo": "chess, black chess pieces, fantasy chess, strategy game, queen chess piece, knight, horse piece, battle of minds, board game, dramatic lighting, chess art, close up, intellectual game, royal game, strategic thinking, classic game, black queen, gothic style, elegant design, chessboard, mental challenge, dramatic game, vintage chess, fantasy warriors, tactical battle",
+        "autor": "Pixabay / Van3ssa_",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/chess-black-chess-pieces-6872239/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Van3ssa_"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-11T18:35:33.707Z"
   }
 }

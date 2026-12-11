@@ -254,3 +254,5 @@
 {"video_id":"S261121-2","data":"2026-12-11T18:28:09.958Z","status":"aprovado","titulo":"As ilhas vizinhas com vinte e uma horas de diferença","duracao":24.433333,"categoria":"história"}
 {"video_id":"S261125-2","data":"2026-12-11T18:31:45.905Z","status":"aguardando_aprovacao","categoria":"animais","duracao":15.733333,"gancho":"Onde o grilo ouve?","titulo":"Onde fica o ouvido do grilo?","cenas":3,"imagens":4,"minutos_producao":1.9,"trilha":"propria-saltitante.mp3"}
 {"video_id":"S261125-2","data":"2026-12-11T18:31:45.911Z","status":"aprovado","titulo":"Onde fica o ouvido do grilo?","duracao":15.733333,"categoria":"animais"}
+{"video_id":"S261128-3","data":"2026-12-11T18:35:33.701Z","status":"aguardando_aprovacao","categoria":"história","duracao":19.3,"gancho":"De onde veio a ideia do xadrez?","titulo":"A verdadeira origem do xadrez na Índia antiga","cenas":4,"imagens":5,"minutos_producao":2.7,"trilha":"propria-espaco.mp3"}
+{"video_id":"S261128-3","data":"2026-12-11T18:35:33.707Z","status":"aprovado","titulo":"A verdadeira origem do xadrez na Índia antiga","duracao":19.3,"categoria":"história"}
