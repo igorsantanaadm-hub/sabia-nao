@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T04:08:48.828Z",
+  "atualizado_em": "2026-12-11T07:49:52.147Z",
   "cotas": [
     {
       "nome": "Imagens (Cloudflare)",
@@ -12,7 +12,7 @@
     },
     {
       "nome": "Texto (Gemini)",
-      "usado": 64,
+      "usado": 65,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": "2026-12-11T08:00:00.000Z",
@@ -21,7 +21,7 @@
     },
     {
       "nome": "Voz (Gemini TTS)",
-      "usado": 4,
+      "usado": 5,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": "2026-12-11T08:00:00.000Z",
@@ -49,7 +49,7 @@
   ],
   "producao": {
     "ultima_ok": "2026-12-11T04:04:59.242Z",
-    "falhas_seguidas": 1,
+    "falhas_seguidas": 2,
     "ultimo_erro": "Telegram (sendVideo): Bad Request: can't parse reply keyboard markup JSON object"
   }
 }

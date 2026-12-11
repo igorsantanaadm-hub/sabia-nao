@@ -160,6 +160,10 @@
     {
       "ts": "2026-12-11T04:08:48.817Z",
       "acao": "produção falhou (1ª vez): Telegram (sendVideo): Bad Request: can't parse reply keyboard markup JSON object"
+    },
+    {
+      "ts": "2026-12-11T07:49:52.121Z",
+      "acao": "produção falhou (2ª vez): Telegram (sendVideo): Bad Request: can't parse reply keyboard markup JSON object"
     }
   ],
   "telegram_msg": 67,
@@ -177,7 +181,7 @@
     "trocas": [],
     "sem_acervo": false
   },
-  "falhas_producao": 1,
+  "falhas_producao": 2,
   "ultimo_erro_producao": "Telegram (sendVideo): Bad Request: can't parse reply keyboard markup JSON object",
-  "proxima_tentativa": "2026-12-11T05:08:48.817Z"
+  "proxima_tentativa": "2026-12-11T08:49:52.121Z"
 }
