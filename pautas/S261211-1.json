@@ -1,0 +1,194 @@
+{
+  "id": "S261211-1",
+  "criada_em": "2026-12-11T03:49:02.544Z",
+  "status": "aprovada",
+  "tema": "A respiração das baleias e a expiração",
+  "categoria": "animais",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "A respiração das baleias e a expiração",
+    "categoria": "animais",
+    "fato": "O jato de água que sai do espiráculo das baleias não é água do mar armazenada, mas sim vapor de água condensado e muco expelido dos pulmões devido à diferença de temperatura.",
+    "por_que_surpreende": "Corrige o mito popular de que a baleia espirra água do oceano pela cabeça.",
+    "busca": "whale blowhole water vapor myth reality",
+    "nota_surpresa": 8,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O jato visível que sai do espiráculo das baleias não é água do mar armazenada, mas sim vapor de água condensado e muco expelido.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "O vapor de água condensa e cria uma névoa quando o ar quente, úmido e exalado pelos pulmões encontra a atmosfera mais fria.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          6
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "O espiráculo é mantido firmemente selado por músculos quando submerso para evitar a entrada de água nos pulmões.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          6
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "O spray também pode incluir uma pequena quantidade de água do mar que estava acumulada na depressão ao redor do espiráculo antes da exalação.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          4
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O jato que sai do espiráculo das baleias não é água do mar armazenada, mas sim uma pluma formada principalmente por vapor de água condensado do ar quente exalado encontrando o ar frio, além de muco e resíduos dos pulmões, podendo conter também um pouco de água do mar que estava acumulada ao redor do espiráculo.",
+    "ressalvas": "A diferença de temperatura é o principal fator para a condensação do vapor, conforme descrito nas fontes científicas.",
+    "veredito": "PASSA",
+    "motivo": "O fato central e os detalhes explicativos estão totalmente respaldados pelas fontes fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "The Importance of Dolphin & Whale Blowholes - Harbor Breeze Cruises",
+      "url": "https://2seewhales.com/blog/the-importance-of-dolphin-whale-blowholes",
+      "dominio": "2seewhales.com",
+      "trecho": "The Complex Process of Breathing through a Blowhole Contrary to popular belief, whales don’t actually release water from their blowholes; instead, they expel a powerful burst of air, which creates a misty spray around the whale’s head due to the force of expulsion. This spray is composed of mucus, oils, and a bit of water from the wet surface of the blowhole. The force of this exhalation is so strong that it can be heard from miles away.",
+      "completo": "From an outsider’s perspective, the earth’s waters are quite mysterious. Yet dolphins and whales seem to effortlessly glide through them with a gracefulness we can only admire from afar. But if you look closer, one incredibly curious aspect of these aquatic creatures stands out – their blowholes! So, read on as we reveal the answer to the question, why do whales have blowholes? And explore the significance of dolphin blowholes and whale blowholes in their lives, and why these structures are so crucial to their survival. Whether you’re looking to deepen your understanding of these incredible sea animals or satisfy simple curiosity, this post has it all. What is a Blowhole? The blowhole is essentially an internal nostril, consisting of a single or pair of respiratory openings located on the top of a cetacean’s head. These are connected to the mammal’s lungs and allow them to take in the air quickly when they come to the surface for a breath. When submerged, the dolphin’s or whale’s blowhole is tightly sealed, preventing water from entering the lungs. The process of breathing in and exhaling is swift, allowing the animal to remain underwater for long periods without losing oxygen. Unlike other mammals, this unique adaptation allows them to breathe without compromising their ability to find food in the water. By closing its blowhole before diving beneath the surface of the water and opening it when it surfaces for air, a whale or dolphin can stay submerged for long periods of time, yet still, have reserve oxygen from the atmosphere. Furthermore, because the blowhole is not connected to its mouth, there’s no risk of water entering its lungs while it’s hunting for food. The Complex Process of Breathing through a Blowhole Contrary to popular belief, whales don’t actually release water from their blowholes; instead, they expel a powerful burst of air, which creates a misty spray around the whale’s head due to the force of expulsion. This spray is composed of mucus, oils, and a bit of water from the wet surface of the blowhole. The force of this exhalation is so strong that it can be heard from miles away. What’s more, every whale species has an iconic blow that makes it easier for researchers and enthusiasts alike to identify individual whales when out on the ocean. So, while whales may look like they’re releasing water from their blowhole, they are simply performing a vital function that helps them survive in their aquatic habitat. How Blowholes Are Used to Communicate A whale blowhole and a dolphin blowhole do more than just allow for rapid breathing. They also have a significant role in the cetacean’s echolocation system. Dolphins and whales both use echolocation to navigate their way underwater and locate prey. During echolocation, the animals emit a series of clicks, which bounce off objects and return to the animal’s internal organs where it is processed. Their blowhole is used in conjunction with air sacs located near it to produce sound. By manipulating the size of these air sacs, dolphins and whales are able to vary the loudness and complexity of their calls. Additionally, dolphins’ blowholes are used to communicate with each other in a variety of ways. By changing the shape and size of the opening, dolphins can produce different sounds that can travel far distances. Through these sounds, dolphins can convey messages or emotions such as alarm, warning, contact, joy, sadness, and more. By using these sounds to signal each other, dolphins are able to form strong social bonds with one another and work together for long-term success. The Anatomy behind the Blowhole Interestingly, not all species of whales have the same number of blowholes. Toothed whales, such as orcas and dolphins, have one blowhole, while baleen whales, such as humpback whales, have two. The position and shape of the blowhole can also vary significantly between species, with some having a more dorsal location, while others are more anterior. Now that you’ve lea"
+    },
+    {
+      "n": 2,
+      "titulo": "Whales don’t spray water from their blowholes and other myths, debunked | National Geographic",
+      "url": "https://www.nationalgeographic.com/animals/article/whales-dont-spray-water-from-their-blowholes-and-other-myths-debunked",
+      "dominio": "nationalgeographic.com",
+      "trecho": "Whales don’t spray water from their blowholes and other myths, debunked Whales can’t breathe underwater How long whales can hold their breath underwater depends on the species: minke whales can last for around 15 minutes, sperm whales for up to 90 minutes and Cuvier's beaked whales for over two hours. 3:41 Whales expel air—not water—from their blowholes When a whale surfaces after this impressive breath hold, Garrard says the tell-tale noise you hear “is them breathing out” before they inhale and dive back underwater. [...] Often depicted in cartoons as a spout of water, she clarifies that “what we’re actually seeing is the whale’s breath.” As warm air from the whale’s lungs meets cold air outside, it condenses into a cloud, like seeing your breath on a cold day. This cloud also includes mucus and droplets of seawater that were covering the blowhole when the whale exhaled. Scientists can",
+      "completo": "a landscape image of ice covered mountains with a spout of a whale in the water in front of the mountains Morning sun catches the spout of a Type B killer whale in the Gerlache Strait, Antarctica. Photograph by Jasper Doest, Nat Geo Image Collection - ANIMALS Whales don’t spray water from their blowholes and other myths, debunked We’re dispelling the most common misconceptions about these marine mammals—which is essential to keeping them safe and healthy. ByMelissa Hobson Published June 21, 2021 •9 min read The belief that whales are so large they can swallow humans alive is as old as the Biblical story of Jonah and the whale. But while there have been instances of humans being engulfed in a whale’s mouth—including, most recently, a lobster fisherman in Cape Cod, Massachusetts—most whales are not even capable of swallowing people. As Nicola Hodgins of the U.K. nonprofit Whale and Dolphin Conservation told National Geographic in the wake of the latest such incident, the throats of most whales are too small to swallow something as big as a human. For example, a humpback whale’s mouth can reach up to 10 feet but its throat can only stretch to about 15 inches in diameter. Only the sperm whale has a large enough throat to accommodate human-sized prey—but given that it lives in deep, offshore waters, this species is unlikely to ever encounter a person, let alone swallow one. ( Humpback whales can't swallow a human. Here's why. ) This is just one of many misconceptions about whales that can be disproven by science. People are commonly surprised when they hear that not all whales can sing. These animals also can’t breathe underwater, and they don’t actually spray water from their blowholes. So we’re setting the record straight and busting the most common myths about these marine mammals. (Elusive Whales Set New Record for Depth and Length of Dives Among Mammals) Whales have hair Although they don’t look furry, whales do have hair, Hodgins says, explaining that some whales and dolphins are born with what look like whiskers on their beaks. These whiskers quickly disappear because the animals have “absolutely no use” for hair to keep warm underwater. Although these whiskers are only visible in some species, the possession of hair follicles is an evolutionary trait that can be seen in all species, including humpback and blue whales. That’s because whales are mammals—not fish—meaning they have hair, are warm-blooded and, rather than laying eggs, they give birth to live young that the mother nurses with her milk. ( Explore the hidden world of whale culture .) ![](https://ngmintlsubs.nationalgeographic.com/SingleItem?item=NGF&prom=I6KPYUGB&cmpid=int org%3Dngp%3A%3Aint mc%3Dwebsite%3A%3Aint src%3Dngp%3A%3Aint cmp%3Dacq holiday-2026 intl%3A%3Aint add%3Dngm-articlepromo-intl) This special offer is only available for the holidays. Subscribe to Nat Geo Digital + Print today! SEE SUBSCRIPTION OPTIONS Whales can’t breathe underwater As mammals, whales also “have lungs just like we do and breathe air like we do,” says Emily Cunningham, a marine biologist and trustee at Marine Conservation Society. She adds that people often “think that whales are a kind of fish—and that's not true at all.” Whereas humans breathe through their nose and mouth, whales have a blowhole on the top of their head—or two in the case of baleen whales. This is “like a nostril,” says Cunningham. While it’s not the same as the human nose, this is where they breathe in and out. Whales’ breathing is “very efficient,” adds Pippa Garrard, the Hebridean Whale and Dolphin Trust’s education manager, and they have “conscious control” over their breathing and heart rate. Being able to regulate their oxygen levels is particularly important for deep-diving species. Once underwater, “they can then slow down their heart rate, and shunt the oxygenated blood to the areas that they need”—including their brain, heart, and muscles. How long whales can hold their breath underwater depends on the s"
+    },
+    {
+      "n": 3,
+      "titulo": "What Is It Called When a Whale Blows Water? - Biology Insights",
+      "url": "https://biologyinsights.com/what-is-it-called-when-a-whale-blows-water",
+      "dominio": "biologyinsights.com",
+      "trecho": "The sight of a massive spout erupting from the ocean’s surface is often the first indication that a whale has arrived. This dramatic plume, which can rise dozens of feet into the air, is the most visible sign of a cetacean surfacing after a deep dive. Observers have long been captivated by this display, leading to the common misconception that the animal is actively blowing water. Understanding this powerful action provides insight into the specialized physiology of these mammals. [...] What the Spout Really Is Contrary to popular belief, the visible plume is not a blast of water expelled from the whale’s lungs. The spout is primarily composed of superheated, exhaled air from the whale’s respiratory system. This air is warm, reaching approximately 98.6°F (37°C), and is saturated with water vapor.",
+      "completo": "The sight of a massive spout erupting from the ocean’s surface is often the first indication that a whale has arrived. This dramatic plume, which can rise dozens of feet into the air, is the most visible sign of a cetacean surfacing after a deep dive. Observers have long been captivated by this display, leading to the common misconception that the animal is actively blowing water. Understanding this powerful action provides insight into the specialized physiology of these mammals. The Proper Terminology The action of a whale forcefully expelling air when it reaches the surface is called the “blow” or the “spout.” Marine biologists universally use these terms to describe the visible mist or spray, and the verb used to describe the activity is “spouting.” The term “blow” focuses on the forceful exhalation of air from the lungs. Conversely, “spout” refers to the resulting visual effect—the cloud of mist visible from a great distance. Both terms are accurate and widely used when discussing the whale’s respiratory cycle. What the Spout Really Is Contrary to popular belief, the visible plume is not a blast of water expelled from the whale’s lungs. The spout is primarily composed of superheated, exhaled air from the whale’s respiratory system. This air is warm, reaching approximately 98.6°F (37°C), and is saturated with water vapor. When this warm, compressed air rapidly expands and meets the much cooler atmosphere above the ocean, the water vapor quickly condenses. This instantaneous condensation creates a cloud of fine water droplets, similar to the fog produced when a person exhales on a cold day. The plume also contains a cocktail of biological matter, including oils, mucus, and metabolic waste from the respiratory tract. The exhalation is often accompanied by seawater resting on the whale’s head around the blowhole, which is cleared away by the force of the breath. Scientists have also detected microbial species in the spouts, providing valuable information about the whale’s respiratory health. The Mechanism of Breathing Whales, like all marine mammals, are conscious breathers, meaning they must actively choose to initiate each breath. When a whale surfaces, it must execute a rapid and powerful respiratory cycle using a specialized opening on the top of its head called the blowhole, which is homologous to the nostrils of other mammals. The blowhole is sealed by muscular flaps when the whale is submerged, preventing water from entering the lungs. The breathing process is extraordinarily efficient and fast, often taking only one to two seconds for large whales to complete. This cycle involves an explosive exhalation, the blow, followed immediately by a massive, deep inhalation. Whales are capable of exchanging up to 90% of the air in their lungs with each breath, a vast improvement over the 10 to 15% exchange rate typical for humans. The air is expelled at tremendous speed, with measurements in a young gray whale suggesting speeds up to 450 miles per hour (720 km/h). This forceful expulsion is necessary to quickly ventilate the lungs before the whale submerges again for another dive. The high pressure and volume of the air leaving the lungs is what causes the visible spout to shoot upward with such power. Variations Among Whale Species The shape and height of the blow are distinguishing features that marine observers often use to identify a whale species from a distance. Baleen whales (Mysticetes) typically have two blowholes, which are widely spaced, leading to characteristic spout shapes. The North Atlantic Right Whale, for instance, produces a distinctive V-shaped blow, created by the simultaneous exhalation from its two separate blowholes. In contrast, toothed whales (Odontocetes) generally possess a single blowhole, resulting in a single, less pronounced column or bushy blow. The Blue Whale, the largest animal on Earth, creates a tall, narrow column that can reach 20 to 30 feet (6 to 9 meters) in height due to the sheer size "
+    },
+    {
+      "n": 4,
+      "titulo": "Why Do Whales Blow Water From Their Blowholes? - Biology Insights",
+      "url": "https://biologyinsights.com/why-do-whales-blow-water-from-their-blowholes",
+      "dominio": "biologyinsights.com",
+      "trecho": "Whales don’t actually blow water out of their lungs. The dramatic spout you see is overwhelmingly condensed moisture from warm exhaled breath hitting cooler air, mixed with a small amount of seawater that was sitting in the shallow depression around the blowhole. The liquid that does come out of the respiratory tract itself amounts to a thin mist of mucus, surfactant, and cellular debris from the lungs, not a jet of swallowed ocean. [...] What the Spout Actually Contains The visual drama comes from the condensation of warm, moist air as it rapidly cools and from the tiny water droplets being launched upward at high velocity, not from any meaningful volume of water being expelled. Built to Keep Water Out If anything, the whale respiratory system is fanatically designed to prevent water from getting in, not to shoot it out. [...] This layered protection explains something important about w",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Don’t believe these myths about whales",
+      "url": "https://www.pressconnects.com/story/entertainment/2016/01/04/believe-myths-whales/78279926",
+      "dominio": "pressconnects.com",
+      "trecho": "Don’t believe these myths about whales Many have seen this scene: Dory and Marlin from “Finding Nemo” spew out of a whale’s blowhole, holding on for dear life as they fall back in the ocean water far below. Many children probably thought, “Wow, that looks like fun!” However, what many don’t know is that this scene is unrealistic, and the idea of water coming out of a whale’s blowhole is actually absurd. [...] You’re probably wondering, “How is this crazy?” Let me tell you. The whale’s blowhole is their version of a nose, and it’s not connected to its throat at all. The esophagus and the windpipe are actually two different paths inside of the whale’s body. That way, when they’re taking huge gulps of fish and water, they are still able to breath perfectly. Whales can use muscles to close and open their blowhole, this way keeping water out and the air in. [...] The “water” that you see comi",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Dolphins & Whales: Blowholes, Not Gills",
+      "url": "https://api.collegepressbox.com/blog/dolphins-and-whales-blowholes-not-gills-1764803077",
+      "dominio": "api.collegepressbox.com",
+      "trecho": "Dolphins & Whales: Blowholes, Not Gills The Science Behind the Blowhole: A Mammalian Marvel This is why you often see a cloud of mist when a whale surfaces – it’s their warm, moist breath meeting the cooler air, causing condensation. It’s not water being shot out, but rather the result of their powerful exhalation. The muscles around the blowhole are incredibly strong and can seal tightly, preventing water from entering their lungs when they dive. [...] Common Myths Debunked: Gills vs. Blowholes Their blowholes are a testament to this evolutionary journey, representing a modification of their nasal passages to become efficient breathing apparatuses at the water’s surface. Another myth that sometimes pops up is related to the spout. Some people believe it’s water being forcefully ejected from their blowholes. [...] While water can be expelled, the prominent ‘spout’ or ‘blow’ is primarily ",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "mito",
+    "gancho_fala": "A baleia não joga água do mar...",
+    "gancho_tela": "Água do mar?",
+    "assunto_visual": "a whale",
+    "gancho_imagem_prompt": "a huge whale surfacing in the ocean",
+    "cenas": [
+      {
+        "fala": "Muita gente acha que o jato guarda água do mar.",
+        "tela": "Água guardada?",
+        "imagem_prompt": "a whale in the blue sea"
+      },
+      {
+        "fala": "Errado. O bicho mantém o espiráculo bem fechado embaixo dágua para não entrar nada nos pulmões.",
+        "tela": "Fechado",
+        "imagem_prompt": "close up of a whale blowhole at the water surface"
+      },
+      {
+        "fala": "O que sai é o ar quente de dentro encontrando o ar frio de fora.",
+        "tela": "Ar quente e frio",
+        "imagem_prompt": "a whale breathing out a large mist cloud in cold sea"
+      },
+      {
+        "fala": "Isso vira vapor condensado e muco, com só um pouco de água que estava em volta.",
+        "tela": "Vapor e muco",
+        "imagem_prompt": "a detailed view of a whale breathing at sea"
+      }
+    ],
+    "fechamento_fala": "Já imaginou que era isso que saía?",
+    "fechamento_tela": "Você sabia?",
+    "titulo": "O que é aquele jato de água da baleia?",
+    "descricao": "O jato que sai do espiráculo das baleias não é água do mar armazenada, mas sim vapor de água condensado e muco expelido.",
+    "pergunta": "Você achava que era água do mar? 👇",
+    "hashtags": [
+      "baleia",
+      "oceano",
+      "animais",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Bicho",
+    "descricao_final": "O jato que sai do espiráculo das baleias não é água do mar armazenada, mas sim vapor de água condensado e muco expelido.\n\nFontes:\n• 2seewhales.com — https://2seewhales.com/blog/the-importance-of-dolphin-whale-blowholes\n• biologyinsights.com — https://biologyinsights.com/what-is-it-called-when-a-whale-blows-water\n• biologyinsights.com — https://biologyinsights.com/why-do-whales-blow-water-from-their-blowholes\n• api.collegepressbox.com — https://api.collegepressbox.com/blog/dolphins-and-whales-blowholes-not-gills-1764803077\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#baleia #oceano #animais #curiosidades"
+  },
+  "duracao_estimada": 30,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-11T03:49:02.544Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-11T03:50:36.301Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-11T03:50:40.952Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-11T03:50:40.952Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 0,
+    "em": "2026-12-11T03:50:36.301Z"
+  },
+  "aprovada_em": "2026-12-11T03:50:40.952Z",
+  "producao_pedida": "2026-12-11T03:50:40.952Z"
+}
