@@ -170,6 +170,10 @@
     {
       "ts": "2026-12-11T03:50:40.953Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-11T18:06:10.075Z",
+      "acao": "revisor: refazer vídeo (no vídeo: O texto na tela da cena 2 mostra um número diferente da fala. · no vídeo: O texto na tela da cena 3 mostra um número diferente da fala.)"
     }
   ],
   "revisor": {
@@ -182,5 +186,18 @@
     "em": "2026-12-11T03:50:40.950Z"
   },
   "aprovada_em": "2026-12-11T03:50:40.953Z",
-  "producao_pedida": "2026-12-11T03:50:40.953Z"
+  "producao_pedida": "2026-12-11T18:06:10.075Z",
+  "serie_numero": 7,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: O texto na tela da cena 2 mostra um número diferente da fala.",
+      "no vídeo: O texto na tela da cena 3 mostra um número diferente da fala."
+    ],
+    "trocas": [
+      "cena 2: a light bulb glowing with a warm yellow light",
+      "cena 3: a light bulb glowing with a cold blue light"
+    ],
+    "sem_acervo": false
+  }
 }
