@@ -1,0 +1,186 @@
+{
+  "id": "S261211-2",
+  "criada_em": "2026-12-11T03:49:02.544Z",
+  "status": "aprovada",
+  "tema": "A temperatura e a cor das lâmpadas LED",
+  "categoria": "ciência do cotidiano",
+  "nota": 8,
+  "ideia": {
+    "tema": "A temperatura e a cor das lâmpadas LED",
+    "categoria": "ciência do cotidiano",
+    "fato": "A escala Kelvin usada para medir a cor da luz das lâmpadas funciona ao contrário do calor real: tons amarelados quentes têm números mais baixos em Kelvin do que os tons azulados frios.",
+    "por_que_surpreende": "Confunde o senso comum de que luz quente deveria ter temperatura numérica mais alta.",
+    "busca": "Kelvin color temperature light bulbs explained",
+    "nota_surpresa": 7,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "nota": 8
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A escala Kelvin usada para medir a cor da luz das lâmpadas possui uma lógica contra intuitiva em que números mais baixos representam tons quentes e amarelados, enquanto números mais altos representam tons frios e azulados.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Isso acontece porque a escala de temperatura de cor baseia-se na cor que um corpo negro teórico emite quando aquecido, sendo que o calor físico real começa com tons avermelhados e alaranjados em temperaturas mais baixas antes de atingir tons brancos e azulados em temperaturas mais altas.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          5,
+          7
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "A escala Kelvin usada para medir a cor da luz das lâmpadas possui uma relação contrária ao que muitos esperam: tons quentes e amarelados têm números mais baixos em Kelvin, enquanto tons frios e azulados têm números mais altos, o que ocorre porque a escala imita a cor de um corpo negro aquecido (onde temperaturas físicas mais baixas emitem luz avermelhada ou alaranjada antes de alcançar o branco e o azul em temperaturas mais altas).",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente confirmado pelas fontes, que detalham tanto a inversão dos números quanto o princípio físico do aquecimento do corpo negro que explica o fenômeno.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Light Bulb Color Chart: A Complete Guide – EDISHINE",
+      "url": "https://www.edishine.com/blogs/news/light-bulb-color-chart-a-complete-guide",
+      "dominio": "edishine.com",
+      "trecho": "Light Bulb Color Chart: A Complete Guide What Is Kelvin in Lighting? In his scale, 0K (absolute zero) is the point where molecular motion stops. He based it on the Celsius scale but anchored it at absolute zero (-273.15°C). In lighting, Kelvin measures the color of light emitted by a bulb, mimicking how a theoretical “blackbody” (an ideal light source) glows when heated. Lower Kelvin values (2,000K–3,000K) give a warm, yellowish light, like a candle. Higher values (5,000K–6,500K) produce a cool, bluish light, like daylight. [...] How to Calculate It? In lighting, Kelvin isn’t “calculated” by users—it’s a preset value from manufacturers, based on a bulb’s color output compared to a blackbody radiator. A light bulb color chart shows this visually: lower Kelvin (e.g., 2,700K) leans red and warm, higher Kelvin (e.g., 5,000K) shifts blue and cool. Check the bulb’s packaging for its Kelvin rat",
+      "completo": "Skip to content 🔥Auto-apply → 10% over $100 12% over $140 15% over $180 Free & Fast Shipping on Every Order 1 Year Warranty on All Products ![EDISHINEEDISHINE](/) Sign in/ Register Cart 0 Light Bulb Color Chart: A Complete Guide Choosing the right light bulb is about more than just wattage—it’s about selecting the right color temperature to create the mood you want. A light bulb color chart helps decode the Kelvin scale, showing how various temperatures affect ambiance, from warm and cozy to bright and energizing. In this guide, you’ll discover what Kelvin means, how it influences your space, and how to choose the best lighting for every room. We’ll also answer the most frequently asked questions about light color. What Is Kelvin in Lighting? Ever wonder why Kelvin (K) is listed on light bulb packaging? Kelvin measures a bulb’s color temperature, or how “warm” or “cool” the light appears. It plays a major role in setting the mood—think soft and cozy at 2,700K or crisp and alert at 5,000K. The Kelvin scale is named after British physicist Lord Kelvin ( William Thomson ), who developed the absolute temperature scale in the 19th century. In his scale, 0K (absolute zero) is the point where molecular motion stops. He based it on the Celsius scale but anchored it at absolute zero (-273.15°C). In lighting, Kelvin measures the color of light emitted by a bulb, mimicking how a theoretical “blackbody” (an ideal light source) glows when heated. Lower Kelvin values (2,000K–3,000K) give a warm, yellowish light, like a candle. Higher values (5,000K–6,500K) produce a cool, bluish light, like daylight. How to Calculate It? You don’t need a calculator to pick the right bulb, but understanding Kelvin conversions can clarify things. Kelvin is a thermodynamic temperature scale, with each degree equal in magnitude to a Celsius degree. To convert Kelvin to Celsius, simply subtract 273.15 from the Kelvin value . For example, a 300K bulb equals 26.85°C (300 - 273.15). In lighting, Kelvin isn’t “calculated” by users—it’s a preset value from manufacturers, based on a bulb’s color output compared to a blackbody radiator. A light bulb color chart shows this visually: lower Kelvin (e.g., 2,700K) leans red and warm, higher Kelvin (e.g., 5,000K) shifts blue and cool. Check the bulb’s packaging for its Kelvin rating, then use our lighting collections to find the perfect match! What Is the Difference Between Kelvin and CRI? When shopping for bulbs, two common lighting terms appear: Kelvin (K) and CRI (Color Rendering Index). Though they both relate to how light looks, they measure different qualities. Kelvin refers to a bulb’s color temperature—how “warm” or “cool” the light looks. Lower Kelvin values (e.g., 2,700K) produce a warm, yellowish light ideal for cozy settings, while higher values (e.g., 5,000K) emit a cool, bluish light closer to daylight. Kelvin affects mood and ambiance, helping you choose the right vibe for each space. CRI, on the other hand, measures how accurately a light source reveals colors compared to natural sunlight. It’s rated on a scale from 0 to 100. A CRI of 80 is acceptable for most indoor uses, while 90+ is preferred for art studios, retail, or any place where color accuracy matters, such as makeup application or food photography. In short: Kelvin = color tone (warm/cool) CRI = color accuracy (true-to-life colors) Both are important—Kelvin sets the atmosphere, while CRI ensures what you see looks natural. What Is a Warm Light and a Cool Light? Warm Light Warm light falls in the 2,000K–3,000K range on a light bulb color chart. It’s got a cozy, yellowish glow, like a candle or sunset, making it perfect for relaxing spaces. Think living rooms or bedrooms where you want a snug, inviting feel. A common warm light is 2,700K, often labeled “soft white,” which helps create a relaxed evening vibe. Cool Light Cool light , on the other hand, ranges from 4,000K–6,500K . It’s crisp, bright, and bluish, mimicking daylight. This makes it ideal "
+    },
+    {
+      "n": 2,
+      "titulo": "Kelvin Color Temperature Explained (Warm vs Cool)",
+      "url": "https://www.shoptruelight.com/blogs/healthy-lighting/kelvin-color-temperature",
+      "dominio": "shoptruelight.com",
+      "trecho": "How to Leverage Light Color to Support Your Circadian Rhythm What Is Color Temperature? This refers to the “warmth” or “coolness” of a light source, measured in Kelvins (K). This measurement is based on an absolute scale, which means that it starts at zero and continues to increase. Lower temperature bulbs (1,000–3,000K) produce warm, soft white light — like that of candlelight, ambient sunsets, or standard incandescent bulbs. Medium temperature bulbs (3200–4500K) produce neutral white light that creates a bright and inviting ambiance. [...] Higher temperature bulbs (5000–10,000K) produce cool white light. Color temperatures in this range are closest to the appearance of daylight. This range of light is often described as “clinical” because it makes objects appear crisp and vibrant. In short, the higher the Kelvin rating (expressed in K), the whiter the light will appear. For a more in-d",
+      "completo": "Healthy Lighting How to Leverage Light Color to Support Your Circadian Rhythm Stylish modern kitchen Article at a Glance: - Color is the appearance of an object with respect to the wavelengths of light that are reflected off of it. - Research shows that light is one of the most influential inputs to your circadian rhythm. - The natural phases of sunlight are naturally programmed into our biology. - Ideally, you want to incorporate \"circadian\" lighting in your home or office that mimics the color temperature of the sun’s natural light as it progresses throughout the day. Kelvin Color Temperature: What You Need to Know Facebook Twitter LinkedIn Pinterest Lighting—it’s all about color temperature, lumens, and lux. Why? Because these measures of light not only affect the atmosphere of a room; they can also impact a person’s energy level, mental clarity, and well-being while inhabiting that space. What Is Color Temperature? This refers to the “warmth” or “coolness” of a light source, measured in Kelvins (K). This measurement is based on an absolute scale, which means that it starts at zero and continues to increase. Lower temperature bulbs (1,000–3,000K) produce warm, soft white light — like that of candlelight, ambient sunsets, or standard incandescent bulbs. Medium temperature bulbs (3200–4500K) produce neutral white light that creates a bright and inviting ambiance. Higher temperature bulbs (5000–10,000K) produce cool white light. Color temperatures in this range are closest to the appearance of daylight. This range of light is often described as “clinical” because it makes objects appear crisp and vibrant. In short, the higher the Kelvin rating (expressed in K), the whiter the light will appear. For a more in-depth look at light sources and color temperature, reference the chart below: Color Temperature chart How to Interpret Kelvin Color Temperature Vs. Colors While kelvin follows an absolute scale, human vision can perceive many colors that exist outside of this spectrum. Color is the appearance of an object with respect to the wavelengths of light that are reflected off of it. This attribute is determined visually by the hue, saturation, and brightness of the light reflected off of an object. With that said, it’s common practice for businesses to use the CIE 1931 color spaces to identify specific colors. Rather than describing how colors appear to humans, this Color Matching System helps users numerically specify a measured color and accurately reproduce it (e.g. in print or illuminated displays). Color temperature scale There is no true conversion of nanometers to kelvin. However, within the CIE color spaces shown above, you can also see the Kelvin scale (the curved black line in the center of the spectrum). Modern lighting technology will often produce vibrant colors which are way off the Kelvin line. Note that any light that does not fall on this line can be classified as a (numerical) color but not a Kelvin. Color Temperature and Your Circadian Rhythm Research shows that light is one of the most influential inputs to your circadian rhythm. It enters the eyes through special receptors that are especially sensitive to blue light, which provides humans with precise blueprints for carrying out important biological functions over the course of 24 hours (e.g. waking up, eating, exercising, and sleeping). So, when it comes to regulating your sleep/wake cycle, the saying, ”timing is everything” should really also acknowledge color temperature.clock showing circadian rhythm Now think about a typical 24-hour period. As the sun gradually changes its position in the sky, the light color temperature transforms from warm to cool, and back to warm again. These natural phases of sunlight are naturally programmed into our biology, so when choosing lighting, be sure to consider the light sources that support your mood, energy, and natural sleep/wake cycle. Ideally, you want to incorporate \"circadian\" lighting in your home or office that m"
+    },
+    {
+      "n": 3,
+      "titulo": "Color Temperature Chart — Kelvin Light Scale Explained (1900K to 10000K)",
+      "url": "https://softlight.tools/color-temperature-chart",
+      "dominio": "softlight.tools",
+      "trecho": "Color temperature chart — the Kelvin scale from candle to shade Warm light (1900K – 3500K) Warm light contains more red-orange wavelengths and less blue. Candle flame sits at 1900K. Sunset and tungsten incandescent bulbs are 2700K. Halogen bulbs are 3000K. Golden hour photography light is 3200K. Warm white LED bulbs are usually 3000-3500K. Best uses: cozy ambient, evening reading, video relaxation, golden-hour portraits, sleep-friendly night lighting. Tools: warm white screen (~3000K), golden hour light (3200K), reading light (3000K), night light (2700K), relax light (warm orange). [...] How to read a Kelvin chart Read left-to-right as warm-to-cool. Lower Kelvin numbers are warmer (more red-orange). Higher Kelvin numbers are cooler (more blue-white). The scale is named after the Kelvin temperature unit because it describes the color a 'black body' (a theoretical perfect emitter) would gl",
+      "completo": "Plate · KELVIN SCALE FDF6E3 Screen Soft Light / Specimen / KELVIN SCALE FDF6E3 · RGB 253 · 246 · 227 No. 001 · KELVIN SCALE Color temperature chart — the Kelvin scale from candle to shade 01 Full Kelvin reference 02 Visual color examples 03 Direct link to each tool Color temperature is measured in degrees Kelvin (K) and describes the warmth or coolness of a light source. This chart maps the full practical Kelvin scale — from 1900K candle flame to 10000K shadow blue — and links each common color temperature to a free fullscreen tool you can use right now to see, match, or work in that exact light. Open the screen light tool → Press F to go fullscreen · Press Esc to exit Enter HEX FDF6E3 210 × 297 mm § 01 Warm light (1900K – 3500K) Warm light contains more red-orange wavelengths and less blue. Candle flame sits at 1900K. Sunset and tungsten incandescent bulbs are 2700K. Halogen bulbs are 3000K. Golden hour photography light is 3200K. Warm white LED bulbs are usually 3000-3500K. Best uses: cozy ambient, evening reading, video relaxation, golden-hour portraits, sleep-friendly night lighting. Tools: warm white screen (~3000K), golden hour light (3200K), reading light (3000K), night light (2700K), relax light (warm orange). § 02 “ Neutral white is the everyday 'just white' zone — the color of office overhead panels, kitchen task lights and bathroom mirrors. Neutral white is the everyday 'just white' zone — the color of office overhead panels, kitchen task lights and bathroom mirrors. 4000K is the most common neutral office white. 4200K is the meeting preset on this site, tuned for video-call skin tones. 4500-5000K trends slightly cooler and is good for makeup application before going outdoors. Best uses: video calls, makeup, reading, paperwork, general task light. Tools: 4000K neutral white, meeting preset (4200K), makeup light, selfie light. § 03 Daylight white (5000K – 6500K) Daylight white is the standard for color-critical work. 5000K (D50) is the print and graphic-arts standard — used in print shops worldwide. 5500K is approximate noon sun. 6500K (D65) is the display calibration standard, used for monitor calibration and digital photography. Best uses: product photography, paint matching, fabric color, print proofing, art workstations, SAD light therapy. Tools: 5000K daylight (D50), 6500K daylight (D65), product light, streaming light. § 04 Cool daylight and shade (6500K – 10000K) Above 6500K, light reads as crisp blue-white. 7500K is overcast daylight. 8000-10000K is the deep blue cast of shadow on a clear day. These cool temperatures are uncommon for indoor lighting but appear naturally in outdoor photography and shadow areas. Best uses: simulating outdoor shade for portraits, dramatic cool studio lighting, blue-hour mood photography. Tools: blue screen (deep cool), white screen at maximum brightness. § 05 How to read a Kelvin chart Read left-to-right as warm-to-cool. Lower Kelvin numbers are warmer (more red-orange). Higher Kelvin numbers are cooler (more blue-white). The scale is named after the Kelvin temperature unit because it describes the color a 'black body' (a theoretical perfect emitter) would glow when heated to that temperature. A 2700K incandescent bulb glows the same color as iron heated to 2700K. This is why warm bulbs have low Kelvin numbers — physical heat starts orange-red before reaching white-hot. § 06 Why color temperature matters for screen lighting Your screen's color temperature directly affects how subjects look on camera, how colors appear in photos, how your eyes feel after long sessions, and whether the light disrupts sleep. Matching screen color temperature to the surrounding room light avoids the 'mixed lighting' look in video — different Kelvin values mixing in one frame creates color casts that look unprofessional. For sleep, warmer (lower Kelvin) is better; for color work, the right Kelvin standard for your industry (D50 print or D65 display) is essential. Procedure Three moves to peak output "
+    },
+    {
+      "n": 4,
+      "titulo": "Warm White vs Cool White: Bulb Color Temperature Guide – Stuberlighting",
+      "url": "https://stuberlighting.com/blogs/news/warm-white-vs-cool-white-bulb-color-temperature-guide",
+      "dominio": "stuberlighting.com",
+      "trecho": "Warm White vs Cool White: The Complete Guide to Bulb Color Temperature This guide explains what those numbers mean, which one you actually want for each room in your home, and the three mistakes most people make when they first start shopping for bulbs. By the end, you'll never grab the wrong box again. What \"Kelvin\" Actually Means The K stands for kelvin — the unit used to measure the color of light. Not how bright it is (that's lumens), not how much electricity it uses (that's watts), but the actual visual color the bulb produces. [...] The scale runs roughly from 1800K to 6500K, and here's the counterintuitive part: Lower numbers = warmer, more orange light. Like a candle, a fireplace, or sunset. Inviting. Higher numbers = cooler, more blue-white light. Like midday sun, an operating room, or your phone screen. Energizing but clinical. Mid-range = neutral, balanced white. Like an overc",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Warm or cool light? Kelvin degrees and light bulb tones",
+      "url": "https://www.creative-cables.de/blogs/kreativ-magazin/warm-oder-kaltlicht-kelvin-grad-und-farbtone-der-gluhbirnen",
+      "dominio": "creative-cables.de",
+      "trecho": "What are Kelvin degrees in light bulbs Kelvin degrees (K) are the unit of measurement for the color temperature of light sources. The Kelvin scale defines the shades of light emitted by a light source, using as a reference the temperature to which an ideal black body would need to be heated to emit light of a similar color. The higher the temperature, the cooler the light; the lower the temperature, the warmer the light emitted.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Everything you ever wanted to know about light bulbs. — Color + Design Studio",
+      "url": "https://www.colorandesign.com/blog/everything-you-ever-wanted-to-know-about-light-bulbs",
+      "dominio": "colorandesign.com",
+      "trecho": "Everything you ever wanted to know about light bulbs. 2. Brightness of Lightbulbs aka Lumens Lumens from from 3. Color temperature in lightbulbs is called Kelvins Light bulb color temperature is represented in the unit of absolute temperature, Kelvin, noted by the symbol K. Household fixtures are commonly found in color temperatures on the Kelvin scale of 2700K (warm incandescent), 3000K (warm white halogen) and 3500K (household fluorescent). [...] - Less than 2000K: gives off a dim glow of light, similar to what you might find from candlelight; best for low-light areas where ambient illumination is welcomed - 2000K-3000K: gives off a soft white glow, often yellow in appearance; best for living rooms, dining rooms, bedrooms and outdoor spaces - 3100K-4500K: gives off a bright amount of white light; best for kitchens, offices, work spaces and vanities where task lighting is needed",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Light Bulb Color Temperature Guide, How to Get Right LED Kelvin",
+      "url": "https://www.monyled.com/blog/led-light-bulb-color-temperature-guide.html",
+      "dominio": "monyled.com",
+      "trecho": "Understanding Light Bulb Color Temperature What Is Color Temperature? Color temperature describes the appearance of light emitted from a source, measured on a spectrum that ranges from warm yellow tones to cool bluish hues. This value is expressed in Kelvin (K). Lower Kelvin values produce warm, amber-like illumination, while higher Kelvin values generate cooler, daylight-like light. [...] How the Kelvin Scale Works Unlike the Celsius scale, Kelvin begins at absolute zero (0 K), the theoretical point where all molecular motion stops. Absolute zero corresponds to −273.15°C. Although this scientific concept originates from physics, it provides a useful framework for describing light color. When a theoretical object is heated, it emits different colors depending on its temperature. As temperature increases, the color shifts along the visible spectrum: [...] - Lower temperatures → reddish or",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Por que luz quente tem número baixo?",
+    "gancho_tela": "Luz quente tem número baixo?",
+    "assunto_visual": "a light bulb",
+    "gancho_imagem_prompt": "a light bulb glowing softly on a dark table",
+    "cenas": [
+      {
+        "fala": "A escala Kelvin mede a cor da luz das lâmpadas de um jeito muito estranho.",
+        "tela": "Escala Kelvin na lâmpada",
+        "imagem_prompt": "a light bulb close up showing the glass and metal base"
+      },
+      {
+        "fala": "Números mais baixos representam tons quentes e amarelados.",
+        "tela": "2700K é amarelo",
+        "imagem_prompt": "a light bulb glowing with a warm yellow light"
+      },
+      {
+        "fala": "E números mais altos representam tons frios e azulados.",
+        "tela": "6500K é azul",
+        "imagem_prompt": "a light bulb glowing with a cold blue light"
+      },
+      {
+        "fala": "Isso acontece porque a escala imita a cor de um corpo negro aquecido.",
+        "tela": "Corpo negro aquecido",
+        "imagem_prompt": "a solid black metal object glowing red hot in a dark room"
+      },
+      {
+        "fala": "O calor físico real começa com tons vermelhos e laranjas em temperaturas mais baixas antes de atingir o branco e o azul.",
+        "tela": "Calor muda a cor",
+        "imagem_prompt": "a solid black metal object glowing white and blue hot"
+      }
+    ],
+    "fechamento_fala": "Você prefere luz amarela ou azul em casa?",
+    "fechamento_tela": "Qual luz você prefere?",
+    "titulo": "Por que a luz amarela tem número menor em Kelvin?",
+    "descricao": "A escala Kelvin mede a cor da luz das lâmpadas de forma contrária ao que muitos esperam, com números baixos para tons quentes e altos para tons frios.",
+    "pergunta": "Qual cor de luz você usa na sua casa? 👇",
+    "hashtags": [
+      "lampada",
+      "ciencia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Ciência",
+    "descricao_final": "A escala Kelvin mede a cor da luz das lâmpadas de forma contrária ao que muitos esperam, com números baixos para tons quentes e altos para tons frios.\n\nFontes:\n• edishine.com — https://www.edishine.com/blogs/news/light-bulb-color-chart-a-complete-guide\n• softlight.tools — https://softlight.tools/color-temperature-chart\n• stuberlighting.com — https://stuberlighting.com/blogs/news/warm-white-vs-cool-white-bulb-color-temperature-guide\n• creative-cables.de — https://www.creative-cables.de/blogs/kreativ-magazin/warm-oder-kaltlicht-kelvin-grad-und-farbtone-der-gluhbirnen\n• monyled.com — https://www.monyled.com/blog/led-light-bulb-color-temperature-guide.html\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#lampada #ciencia #curiosidades"
+  },
+  "duracao_estimada": 34,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-11T03:49:02.544Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-11T03:50:40.950Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-11T03:50:40.953Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-11T03:50:40.953Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 0,
+    "em": "2026-12-11T03:50:40.950Z"
+  },
+  "aprovada_em": "2026-12-11T03:50:40.953Z",
+  "producao_pedida": "2026-12-11T03:50:40.953Z"
+}

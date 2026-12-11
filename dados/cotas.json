@@ -1,0 +1,55 @@
+{
+  "atualizado_em": "2026-12-11T07:49:52.147Z",
+  "cotas": [
+    {
+      "nome": "Imagens (Cloudflare)",
+      "usado": 580,
+      "limite": 10000,
+      "unidade": "neurons",
+      "zera_em": "2026-12-12T00:00:00.000Z",
+      "esgotada_em": null,
+      "conta": "cloudflare-4bbf8d"
+    },
+    {
+      "nome": "Texto (Gemini)",
+      "usado": 65,
+      "limite": null,
+      "unidade": "pedidos",
+      "zera_em": "2026-12-11T08:00:00.000Z",
+      "esgotada_em": null,
+      "conta": "gemini-f70525"
+    },
+    {
+      "nome": "Voz (Gemini TTS)",
+      "usado": 5,
+      "limite": null,
+      "unidade": "pedidos",
+      "zera_em": "2026-12-11T08:00:00.000Z",
+      "esgotada_em": null,
+      "conta": "gemini-f70525"
+    },
+    {
+      "nome": "Busca (Tavily)",
+      "usado": 3,
+      "limite": 1000,
+      "unidade": "créditos",
+      "zera_em": "2027-01-01T00:00:00.000Z",
+      "esgotada_em": null,
+      "conta": "tavily-5c26b7"
+    },
+    {
+      "nome": "Fotos (Pixabay)",
+      "usado": 7,
+      "limite": null,
+      "unidade": "pedidos",
+      "zera_em": null,
+      "esgotada_em": null,
+      "conta": "pixabay-a48fbb"
+    }
+  ],
+  "producao": {
+    "ultima_ok": "2026-12-11T04:04:59.242Z",
+    "falhas_seguidas": 2,
+    "ultimo_erro": "Telegram (sendVideo): Bad Request: can't parse reply keyboard markup JSON object"
+  }
+}

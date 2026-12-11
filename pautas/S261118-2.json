@@ -72,7 +72,7 @@
     "gancho_fala": "Apagavam lápis com pão?",
     "gancho_tela": "Apagavam lápis com pão?",
     "assunto_visual": "a piece of bread",
-    "gancho_imagem_prompt": "A close up of a piece of bread next to a pencil on paper",
+    "gancho_imagem_prompt": "a single piece of sliced bread on a wooden table",
     "cenas": [
       {
         "fala": "Antes de mil setecentos e setenta, a borracha de apagar ainda não existia.",
@@ -136,6 +136,10 @@
     {
       "ts": "2026-12-09T22:19:49.439Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: presenca de varios animais estranhos nao solicitados · imagem com defeito depois da conferência: cen)"
+    },
+    {
+      "ts": "2026-12-11T04:00:00.564Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: ano errado no calendário · no vídeo: No segundo 0, a imagem mostra um pão com furos estranhos pareci)"
     }
   ],
   "telegram_msg": 61,
@@ -143,20 +147,16 @@
     61
   ],
   "aprovada_em": "2026-12-07T13:59:51.798Z",
-  "producao_pedida": "2026-12-09T22:19:49.439Z",
+  "producao_pedida": "2026-12-11T04:00:00.564Z",
   "serie_numero": null,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "imagem com defeito depois da conferência: cena 1: presenca de varios animais estranhos nao solicitados",
-      "imagem com defeito depois da conferência: cena 2: o bicho ou objeto principal da descrição não aparece, ou aparece outro no lugar, aparece um bicho de outra espécie que a descrição não cita, FOTO com o rosto de uma pessoa de verdade aparecendo",
-      "imagem com defeito depois da conferência: cena 4: aparecem bichos que a descrição não cita, pao com rosto desenhado",
-      "no vídeo: A imagem da parte 1 mostra animais desenhados que não correspondem à época ou ao tema de 1770.",
-      "no vídeo: A imagem da parte 4 mostra animais estranhos que não combinam com a menção ao Japão."
+      "imagem com defeito depois da conferência: cena 1: ano errado no calendário",
+      "no vídeo: No segundo 0, a imagem mostra um pão com furos estranhos parecidos com queijo."
     ],
     "trocas": [
-      "cena 1: An old calendar showing the year 1770 with a piece of bread",
-      "cena 4: A piece of soft bread on a desk with traditional Japanese calligraphy paper"
+      "gancho: a single piece of sliced bread on a wooden table"
     ],
     "sem_acervo": false
   }

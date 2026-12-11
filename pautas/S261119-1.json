@@ -152,6 +152,10 @@
     {
       "ts": "2026-12-09T22:27:57.135Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: aparece a cabeça de um bicho que a descrição não cita, anatomia errada com cabeça de animal fundida )"
+    },
+    {
+      "ts": "2026-12-11T04:04:57.633Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 3: objeto principal errado, aparecem morangos em vez de banana · no vídeo: A imagem da parte 3 mostra m)"
     }
   ],
   "telegram_msg": 66,
@@ -159,14 +163,13 @@
     66
   ],
   "aprovada_em": "2026-12-07T13:59:51.803Z",
-  "producao_pedida": "2026-12-09T22:27:57.135Z",
+  "producao_pedida": "2026-12-11T04:04:57.633Z",
   "serie_numero": null,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "imagem com defeito depois da conferência: gancho: aparece a cabeça de um bicho que a descrição não cita, anatomia errada com cabeça de animal fundida",
-      "imagem com defeito depois da conferência: cena 3: aparece um bicho que a descrição não cita",
-      "no vídeo: A parte 3 mostra um animal estranho (anatomia errada) em vez de apenas a banana."
+      "imagem com defeito depois da conferência: cena 3: objeto principal errado, aparecem morangos em vez de banana",
+      "no vídeo: A imagem da parte 3 mostra morangos em vez de uma banana aos 15 segundos."
     ],
     "trocas": [
       "cena 3: A single yellow banana on a clean white background"

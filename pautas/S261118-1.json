@@ -127,6 +127,10 @@
     {
       "ts": "2026-12-09T22:03:23.241Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 3: lontras com anatomia errada parecendo focas, cientista montado em animal gigante)"
+    },
+    {
+      "ts": "2026-12-11T03:54:58.406Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Na parte 1 a imagem gerada por inteligência artificial mostra três lontras fundidas de forma estranha com anatomia incorreta.)"
     }
   ],
   "telegram_msg": 60,
@@ -134,14 +138,16 @@
     60
   ],
   "aprovada_em": "2026-12-07T13:59:51.793Z",
-  "producao_pedida": "2026-12-09T22:03:23.241Z",
+  "producao_pedida": "2026-12-11T03:54:58.406Z",
   "serie_numero": null,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "imagem com defeito depois da conferência: cena 3: lontras com anatomia errada parecendo focas, cientista montado em animal gigante"
+      "no vídeo: Na parte 1 a imagem gerada por inteligência artificial mostra três lontras fundidas de forma estranha com anatomia incorreta."
     ],
-    "trocas": [],
+    "trocas": [
+      "cena 1: Sea otters floating on their backs holding paws together in the ocean"
+    ],
     "sem_acervo": false
   }
 }
