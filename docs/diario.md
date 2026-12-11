@@ -124,3 +124,8 @@
 ## 11/12/2026 — teste do Gemini e segunda conta da Cloudflare (pedido do Igor)
 - Teste de imagem do Gemini: os 4 modelos de imagem (2.5-flash-image, 3-pro-image, 3.1-flash-image…) deram 429 "exceeded your current quota": a chave grátis não gera imagem. `imagem_reserva_modelo` fica vazio.
 - Segunda conta: `imagens.contasImagens` usa CF_IMAGENS2_ACCOUNT_ID + CF_IMAGENS2_TOKEN (opcionais). A 1ª conta disse "acabou a cota" → as próximas imagens vão para a 2ª; as duas esgotadas → foto mais solta → pausa, como antes. producao/amostra/prova.yml passam os segredos. 114 testes.
+
+## 11/12/2026 — teste de botão das contas de imagem
+- Igor criou os segredos CF_IMAGENS2_* (conta industria digital). Como a 2ª conta só entra quando a 1ª esgota, um token
+  errado só apareceria no dia do aperto. Novo workflow manual "Teste das contas de imagem" (`imagens.js --teste-contas`):
+  gera 1 imagem em cada conta (~58 neurons cada) e manda ✅/❌ no Telegram. Nada é publicado.

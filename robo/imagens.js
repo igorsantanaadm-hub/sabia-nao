@@ -351,3 +351,30 @@ async function testeGemini() {
 
 if (require.main === module && process.argv.includes('--teste-gemini'))
   testeGemini().catch(async e => { await c.avisarErro('teste de imagem do Gemini', e); process.exit(1); });
+
+// ------------------------------------------------------------------ teste manual das contas da Cloudflare (11/12/2026)
+// Workflow "Teste das contas de imagem" (botão Run workflow): gera 1 imagem simples em CADA conta (a principal e, se os
+// segredos CF_IMAGENS2_* existirem, a segunda), para confirmar que os tokens funcionam antes do dia em que a 1ª esgota.
+// Gasta ~58 neurons por conta (menos de 1% da cota do dia). Não publica nada; o resultado chega no Telegram.
+async function testeContas() {
+  const contas = contasImagens();
+  const linhas = [];
+  let falhou = false;
+  for (const cf of contas) {
+    try {
+      await gerarNaConta(cf, 'a red apple on a wooden kitchen table', '/tmp/teste-contas/' + contas.indexOf(cf) + '.png');
+      linhas.push('✅ ' + cf.nome + ': gerou a imagem');
+    } catch (e) {
+      falhou = true;
+      linhas.push('❌ ' + cf.nome + ': ' + e.message.slice(0, 200));
+    }
+  }
+  if (contas.length < 2) linhas.push('ℹ️ segunda conta: os segredos CF_IMAGENS2_ACCOUNT_ID e CF_IMAGENS2_TOKEN não foram encontrados');
+  const msg = ['🧪 Teste das contas de imagem da Cloudflare (nada foi publicado)', ...linhas].join('\n');
+  console.log(msg);
+  await c.telegram(msg);
+  if (falhou || contas.length < 2) process.exitCode = 1;
+}
+
+if (require.main === module && process.argv.includes('--teste-contas'))
+  testeContas().catch(async e => { await c.avisarErro('teste das contas de imagem', e); process.exit(1); });

@@ -1,0 +1,41 @@
+name: Teste das contas de imagem
+
+# Só roda quando você clica em "Run workflow" (aba Actions). Não publica nada.
+# Gera 1 imagem em cada conta da Cloudflare (a principal e a segunda, de reserva) para confirmar que os tokens funcionam.
+# O resultado chega no Telegram.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v4
+
+      - name: Preparar o Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Instalar dependências
+        run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+
+      - name: Testar as regras (se falhar, o robô não roda)
+        run: npm test
+
+      - name: Gerar 1 imagem em cada conta
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_IMAGENS_ACCOUNT_ID: ${{ secrets.CF_IMAGENS_ACCOUNT_ID }}
+          CF_IMAGENS_TOKEN: ${{ secrets.CF_IMAGENS_TOKEN }}
+          CF_IMAGENS2_ACCOUNT_ID: ${{ secrets.CF_IMAGENS2_ACCOUNT_ID }}
+          CF_IMAGENS2_TOKEN: ${{ secrets.CF_IMAGENS2_TOKEN }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node robo/imagens.js --teste-contas
