@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11T19:30:06.931Z",
+  "atualizado_em": "2026-12-11T19:34:42.107Z",
   "cotas": [
     {
       "nome": "Imagens (Cloudflare)",
@@ -12,7 +12,7 @@
     },
     {
       "nome": "Texto (Gemini)",
-      "usado": 420,
+      "usado": 421,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": "2026-12-12T08:00:00.000Z",
@@ -48,7 +48,7 @@
     }
   ],
   "producao": {
-    "ultima_ok": "2026-12-11T19:30:06.931Z",
+    "ultima_ok": "2026-12-11T19:34:42.107Z",
     "falhas_seguidas": 0,
     "ultimo_erro": ""
   }

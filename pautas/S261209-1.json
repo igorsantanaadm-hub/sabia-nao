@@ -1,7 +1,7 @@
 {
   "id": "S261209-1",
   "criada_em": "2026-12-09T23:59:57.131Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "O planeta que chove vidro de lado",
   "categoria": "espaço",
   "nota": 10,
@@ -173,6 +173,18 @@
     {
       "ts": "2026-12-11T18:50:07.896Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 2: presenca de texto visivel)"
+    },
+    {
+      "ts": "2026-12-11T19:34:39.359Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-11T19:34:39.373Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-11T19:34:39.376Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -194,5 +206,50 @@
     ],
     "trocas": [],
     "sem_acervo": false
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-11T19:34:39.359Z",
+    "duracao": 32.933333,
+    "tamanho_mb": 7.4,
+    "file_id": "BAACAgEAAxkDAAIB_GscUE4XGZG1uxys5SyPDbe9clknAAKvBwACBknoRIQJc2SN6SVSPQQ",
+    "telegram_msg": 508,
+    "prompts": [
+      "A deep blue exoplanet floating in the dark cold space with bright glowing stars around",
+      "A massive blue gas giant exoplanet viewed from deep space",
+      "A glowing deep blue exoplanet isolated in the dark expanse of the universe",
+      "A blue gas giant exoplanet showing violent swirling atmospheric storms on its surface",
+      "The glowing hot atmosphere of an exoplanet with boiling silicates inside",
+      "Molten glass droplets being blown sideways by extreme winds inside an alien atmosphere"
+    ],
+    "minutos_producao": 1.9,
+    "voz": "Kokoro (reserva: acabou a cota grátis de voz do Gemini de hoje (HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded you)",
+    "trilha": {
+      "arquivo": "propria-descoberta.mp3",
+      "id": "propria-descoberta",
+      "titulo": "Sabia Não? — descoberta",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [],
+    "fotos_banco": [
+      {
+        "imagem": "cena 4",
+        "titulo": "cosmos, 4k wallpaper 1920x1080, 4k wallpaper, hd wallpaper, universe, exoplanet, planet, astronomy, free wallpaper, astrophysics, desktop backgrounds, mac wallpaper, beautiful wallpaper, gas mist, reflection fog, nature, space, emission fog, stars, full hd wallpaper, laptop wallpaper, sun, free background, galaxy, fantasy, space wallpaper, windows wallpaper, science fiction, cosmic, cool backgrounds, interstellar, starry sky, space art, background, wallpaper hd, wallpaper 4k, digital art",
+        "autor": "Pixabay / Terranaut",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cosmos-universe-exoplanet-planet-7771653/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Terranaut"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-11T19:34:39.373Z"
+  },
+  "mensagens": [
+    508
+  ]
 }
