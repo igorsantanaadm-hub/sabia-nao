@@ -89,7 +89,7 @@
       {
         "fala": "O núcleo interno da Terra chega a cerca de cinco mil e quatrocentos graus Celsius.",
         "tela": "5400 graus Celsius",
-        "imagem_prompt": "A cross section of the Earth showing the glowing inner core at the center"
+        "imagem_prompt": "A cross section of the Earth showing the glowing inner core at the center with text 5400 graus Celsius"
       },
       {
         "fala": "Essa temperatura é equivalente à temperatura na superfície do Sol.",
@@ -138,6 +138,10 @@
     {
       "ts": "2026-12-09T22:40:34.027Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: aparece a Terra inteira com animais em vez de apenas o núcleo, muitos animais diferentes adicionados)"
+    },
+    {
+      "ts": "2026-12-11T16:20:19.156Z",
+      "acao": "revisor: refazer vídeo (no vídeo: No segundo 3, o texto na tela mostra 4969 graus Celsius, o que difere das afirmações confirmadas.)"
     }
   ],
   "telegram_msg": 85,
@@ -145,16 +149,16 @@
     85
   ],
   "aprovada_em": "2026-12-07T13:59:51.819Z",
-  "producao_pedida": "2026-12-09T22:40:34.027Z",
+  "producao_pedida": "2026-12-11T16:20:19.156Z",
   "serie_numero": null,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "imagem com defeito depois da conferência: gancho: aparece a Terra inteira com animais em vez de apenas o núcleo, muitos animais diferentes adicionados",
-      "imagem com defeito depois da conferência: cena 1: aparece um bicho de outra espécie que a descrição não cita, bichos com anatomia deformada",
-      "no vídeo: No segundo 2, o texto na tela mostra 4984 graus Celsius, o que difere das afirmações confirmadas de 5400."
+      "no vídeo: No segundo 3, o texto na tela mostra 4969 graus Celsius, o que difere das afirmações confirmadas."
     ],
-    "trocas": [],
-    "sem_acervo": true
+    "trocas": [
+      "cena 1: A cross section of the Earth showing the glowing inner core at the center with text 5400 graus Celsius"
+    ],
+    "sem_acervo": false
   }
 }
