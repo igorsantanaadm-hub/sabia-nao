@@ -248,3 +248,5 @@
 {"video_id":"S261118-2","data":"2026-12-11T18:14:24.692Z","status":"aprovado","titulo":"Como apagavam lápis antes da borracha?","duracao":20.4,"categoria":"objetos do dia a dia"}
 {"video_id":"S261119-1","data":"2026-12-11T18:19:42.115Z","status":"aguardando_aprovacao","categoria":"comida","duracao":21.533333,"gancho":"O morango não é baga!","titulo":"O morango não é uma baga!","cenas":4,"imagens":5,"minutos_producao":4,"trilha":"propria-curioso.mp3"}
 {"video_id":"S261119-1","data":"2026-12-11T18:19:42.130Z","status":"aprovado","titulo":"O morango não é uma baga!","duracao":21.533333,"categoria":"comida"}
+{"video_id":"S261121-1","data":"2026-12-11T18:22:25.297Z","status":"aguardando_aprovacao","categoria":"ciência do cotidiano","duracao":15.533333,"gancho":"O centro da Terra é quente!","titulo":"O centro da Terra é quente como o Sol","cenas":2,"imagens":3,"minutos_producao":1.5,"trilha":"propria-descoberta.mp3"}
+{"video_id":"S261121-1","data":"2026-12-11T18:22:25.306Z","status":"aprovado","titulo":"O centro da Terra é quente como o Sol","duracao":15.533333,"categoria":"ciência do cotidiano"}
