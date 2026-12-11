@@ -137,7 +137,7 @@
       {
         "fala": "O que sai é o ar quente de dentro encontrando o ar frio de fora.",
         "tela": "Ar quente e frio",
-        "imagem_prompt": "a whale breathing out a large mist cloud in cold sea"
+        "imagem_prompt": "a real blue whale breaching in the cold ocean"
       },
       {
         "fala": "Isso vira vapor condensado e muco, com só um pouco de água que estava em volta.",
@@ -178,6 +178,10 @@
     {
       "ts": "2026-12-11T03:50:40.952Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-11T17:56:16.023Z",
+      "acao": "revisor: refazer vídeo (no vídeo: A cena 3 usa uma ilustração de baleia que parece artificial e pouco realista no segundo 13.)"
     }
   ],
   "revisor": {
@@ -190,5 +194,16 @@
     "em": "2026-12-11T03:50:36.301Z"
   },
   "aprovada_em": "2026-12-11T03:50:40.952Z",
-  "producao_pedida": "2026-12-11T03:50:40.952Z"
+  "producao_pedida": "2026-12-11T17:56:16.023Z",
+  "serie_numero": 12,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: A cena 3 usa uma ilustração de baleia que parece artificial e pouco realista no segundo 13."
+    ],
+    "trocas": [
+      "cena 3: a real blue whale breaching in the cold ocean"
+    ],
+    "sem_acervo": false
+  }
 }
