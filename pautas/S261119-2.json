@@ -1,7 +1,7 @@
 {
   "id": "S261119-2",
   "criada_em": "2026-11-19T10:08:31.175Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "A força da mordida dos crocodilos",
   "categoria": "animais",
   "nota": 8.7,
@@ -164,11 +164,24 @@
     {
       "ts": "2026-12-11T07:49:52.121Z",
       "acao": "produção falhou (2ª vez): Telegram (sendVideo): Bad Request: can't parse reply keyboard markup JSON object"
+    },
+    {
+      "ts": "2026-12-11T16:14:08.430Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-11T16:14:08.437Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-11T16:14:08.439Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "telegram_msg": 67,
   "mensagens": [
-    67
+    67,
+    497
   ],
   "aprovada_em": "2026-12-07T13:59:51.808Z",
   "producao_pedida": "2026-12-09T22:33:38.235Z",
@@ -181,7 +194,62 @@
     "trocas": [],
     "sem_acervo": false
   },
-  "falhas_producao": 2,
-  "ultimo_erro_producao": "Telegram (sendVideo): Bad Request: can't parse reply keyboard markup JSON object",
-  "proxima_tentativa": "2026-12-11T08:49:52.121Z"
+  "video": {
+    "produzido_em": "2026-12-11T16:14:08.430Z",
+    "duracao": 24.766667,
+    "tamanho_mb": 7.4,
+    "file_id": "BAACAgEAAxkDAAIB8WscIU-_Eer5CWxTWiC9TGa_PaepAAJ1BwACBknoREpfdQlforQtPQQ",
+    "telegram_msg": 497,
+    "prompts": [
+      "A close up of a large saltwater crocodile with its massive jaws wide open, showing sharp teeth",
+      "A saltwater crocodile resting near a riverbank in a swampy environment",
+      "A powerful saltwater crocodile biting down with immense force on a wooden log in the water",
+      "A large saltwater crocodile showing its muscular body and powerful jaws"
+    ],
+    "minutos_producao": 1.8,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "Saltwater Crocodile (Crocodylus porosus)",
+        "autor": "berniedup / CC BY-SA 2.0",
+        "licenca": "CC BY-SA 2.0",
+        "pagina": "https://www.flickr.com/photos/65695019@N07/10106331165",
+        "acervo": "openverse",
+        "credito": "berniedup / CC BY-SA 2.0"
+      },
+      {
+        "imagem": "cena 1",
+        "titulo": "Saltwater Crocodile (Crocodylus porosus)",
+        "autor": "berniedup / CC BY-SA 2.0",
+        "licenca": "CC BY-SA 2.0",
+        "pagina": "https://www.flickr.com/photos/65695019@N07/10106344616",
+        "acervo": "openverse",
+        "credito": "berniedup / CC BY-SA 2.0"
+      },
+      {
+        "imagem": "cena 3",
+        "titulo": "saltwater crocodile, estuarine, animal, carnivorous, reptile, nature, carnivore, crocodile, predator, dangerous, wildlife, wild, ginga, crocodilian, scales, egg-laying, brown egg, brown eggs",
+        "autor": "Pixabay / pen_ash",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/saltwater-crocodile-estuarine-animal-4124181/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / pen_ash"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-11T16:14:08.437Z"
+  }
 }
