@@ -240,3 +240,4 @@
 {"video_id":"S261126-3","data":"2026-12-10T16:04:03.045Z","status":"publicando","via":"buffer_api","rede":"youtube","publica_em":null,"titulo":"Por que voar para o leste é mais rápido?"}
 {"video_id":"S261119-2","data":"2026-12-11T16:14:08.430Z","status":"aguardando_aprovacao","categoria":"animais","duracao":24.766667,"gancho":"A mordida mais forte do mundo!","titulo":"A mordida mais forte de um animal vivo!","cenas":3,"imagens":4,"minutos_producao":1.8,"trilha":"propria-espaco.mp3"}
 {"video_id":"S261119-2","data":"2026-12-11T16:14:08.437Z","status":"aprovado","titulo":"A mordida mais forte de um animal vivo!","duracao":24.766667,"categoria":"animais"}
+{"video_id":"S261208-1","data":"2026-12-11T16:56:41.376Z","status":"descartado","via":"revisor","motivo":"no vídeo: Na parte 3, a imagem gerada mostra rostos humanos deformados e bizarros flutuando na água."}

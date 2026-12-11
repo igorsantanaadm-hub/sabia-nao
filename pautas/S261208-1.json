@@ -1,7 +1,7 @@
 {
   "id": "S261208-1",
   "criada_em": "2026-12-08T21:17:42.564Z",
-  "status": "aprovada",
+  "status": "descartada",
   "tema": "A lua que parece uma esponja de banho",
   "categoria": "espaço",
   "nota": 9.3,
@@ -187,6 +187,10 @@
     {
       "ts": "2026-12-09T23:06:15.126Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: a lua Hyperion nao aparece, mostra apenas uma lua cheia normal e peixes · imagem com defeito depois )"
+    },
+    {
+      "ts": "2026-12-11T16:56:41.375Z",
+      "acao": "vídeo descartado pelo agente revisor"
     }
   ],
   "revisor": {
