@@ -262,3 +262,5 @@
 {"video_id":"S261209-1","data":"2026-12-11T19:34:39.373Z","status":"aprovado","titulo":"O planeta onde chove vidro de lado a 8.690 km/h","duracao":32.933333,"categoria":"espaço"}
 {"video_id":"S261209-2","data":"2026-12-11T20:15:58.162Z","status":"aguardando_aprovacao","categoria":"animais","duracao":30.3,"gancho":"Como uma formiga levanta tanto peso?","titulo":"Como as formigas conseguem carregar tanto peso?","cenas":5,"imagens":6,"minutos_producao":36.9,"trilha":"propria-alegre.mp3"}
 {"video_id":"S261209-2","data":"2026-12-11T20:15:58.171Z","status":"aprovado","titulo":"Como as formigas conseguem carregar tanto peso?","duracao":30.3,"categoria":"animais"}
+{"video_id":"S261210-1","data":"2026-12-13T13:52:06.559Z","status":"aguardando_aprovacao","categoria":"animais","duracao":28.7,"gancho":"Pinguins escolhem o par com uma pedra.","titulo":"Como os pinguins escolhem seus parceiros com pedras","cenas":4,"imagens":5,"minutos_producao":5.6,"trilha":"propria-espaco.mp3"}
+{"video_id":"S261210-1","data":"2026-12-13T13:52:06.572Z","status":"aprovado","titulo":"Como os pinguins escolhem seus parceiros com pedras","duracao":28.7,"categoria":"animais"}

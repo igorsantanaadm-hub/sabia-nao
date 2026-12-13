@@ -1,7 +1,7 @@
 {
   "id": "S261210-1",
   "criada_em": "2026-12-10T03:32:28.136Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "A reprodução dos pinguins e as pedras",
   "categoria": "animais",
   "nota": 9,
@@ -187,6 +187,18 @@
     {
       "ts": "2026-12-11T19:22:04.425Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: pinguim segurando a pedra com a nadadeira em vez do bico · imagem com defeito depois da conferência:)"
+    },
+    {
+      "ts": "2026-12-13T13:52:06.556Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-13T13:52:06.572Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-13T13:52:06.577Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -215,5 +227,53 @@
       "cena 3: a single gentoo penguin carrying a small smooth rock in its beak"
     ],
     "sem_acervo": false
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-13T13:52:06.556Z",
+    "duracao": 28.7,
+    "tamanho_mb": 5.2,
+    "file_id": "BAACAgEAAxkDAAICAAFrHqMGun3ZGzkK_JsY3_GQRzrKdQACGIQAAvA88EQLt74X3XNlAT0E",
+    "telegram_msg": 512,
+    "prompts": [
+      "a gentoo penguin holding a small smooth pebble in its beak on a snowy beach",
+      "a gentoo penguin offering a small rock to another gentoo penguin standing nearby",
+      "a gentoo penguin looking down at a collection of small smooth pebbles on the ground",
+      "a single gentoo penguin carrying a small smooth rock in its beak",
+      "a gentoo penguin inspecting a pebble placed on the ground by another penguin"
+    ],
+    "minutos_producao": 5.6,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [
+      "gancho: anatomia incorreta da barbatana e pata do pinguim",
+      "cena 1: pinguins fundidos com anatomia errada",
+      "cena 3: falta a pedra no bico, letras visíveis, aparecem pinguins a mais"
+    ],
+    "fotos_banco": [
+      {
+        "imagem": "cena 4",
+        "titulo": "Papua penguin II (Gentoo penguin)",
+        "autor": "Aztlek / CC BY-SA 2.0",
+        "licenca": "CC BY-SA 2.0",
+        "pagina": "https://www.flickr.com/photos/23435801@N05/6024047518",
+        "acervo": "openverse",
+        "credito": "Aztlek / CC BY-SA 2.0"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-13T13:52:06.572Z"
+  },
+  "mensagens": [
+    512
+  ]
 }
