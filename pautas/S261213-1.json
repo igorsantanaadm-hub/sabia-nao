@@ -1,0 +1,200 @@
+{
+  "id": "S261213-1",
+  "criada_em": "2026-12-13T13:44:34.440Z",
+  "status": "aprovada",
+  "tema": "O cérebro das abelhas e reconhecimento",
+  "categoria": "animais",
+  "nota": 9,
+  "ideia": {
+    "tema": "O cérebro das abelhas e reconhecimento",
+    "categoria": "animais",
+    "fato": "As abelhas têm a capacidade cognitiva de aprender e reconhecer rostos humanos individuais em fotografias quando associadas a uma recompensa de açúcar.",
+    "por_que_surpreende": "Muda totalmente a nossa percepção sobre a inteligência de insetos pequenos que costumamos achar que agem apenas por puro instinto básico.",
+    "busca": "honeybees recognize human faces study science",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "As abelhas podem ser treinadas para distinguir rostos humanos individuais em fotografias quando associadas a uma recompensa de açúcar.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          6
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Nos testes sem recompensa, as abelhas discriminaram o rosto alvo de um rosto distrator com mais de 80% de precisão.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          5
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "O experimento utilizou fotografias de rostos cortadas mostrando apenas o rosto e o pescoço, com iluminação e fundo padronizados.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          1
+        ],
+        "independentes": 1,
+        "primaria": false
+      },
+      {
+        "texto": "Estudos posteriores indicam que as abelhas processam feições faciais baseando-se na relação espacial entre elementos (como olhos, nariz e boca) e não necessariamente reconhecendo pessoas específicas de forma generalizada em todos os contextos.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          3
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "As abelhas têm a capacidade de aprender a distinguir e reconhecer rostos humanos individuais em fotografias quando treinadas por meio de condicionamento associativo com recompensa de açúcar.",
+    "ressalvas": "Estudos subsequentes apontam que, embora consigam distinguir rostos específicos em testes controlados com recompensas, o mecanismo principal envolve o reconhecimento de padrões e a disposição espacial de traços faciais (processamento configural), havendo debates sobre o alcance prático dessa habilidade fora do laboratório.",
+    "veredito": "PASSA",
+    "motivo": "O fato central é amplamente respaldado por estudos publicados no Journal of Experimental Biology e cobertos por fontes científicas confiáveis, comprovando que abelhas aprendem a reconhecer rostos humanos individuais em fotos associadas a açúcar.",
+    "ajustes": [
+      "rebaixei \"O experimento utilizou fotografias de rostos corta…\" (só 1 site independente, sem fonte primária)",
+      "rebaixei \"Estudos posteriores indicam que as abelhas process…\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Honeybees can recognize human faces — they can be trained to distinguish between individual humans by face and continue to recognize them across different viewpoints, despite having a brain smaller than the head of a pin",
+      "url": "https://spacedaily.com/d-honeybees-can-recognize-human-faces-they-can-be-trained-to-distinguish-between-individual-humans-by-face-and-continue-to-recognize-them-across-different-viewpoints-despite-having-a-brain-sm",
+      "dominio": "spacedaily.com",
+      "trecho": "It is also, by a 2005 finding that has been replicated and extended in the years since, not quite right. Honeybees, with brains roughly one millimetre across containing about a million neurons, can be trained to recognise individual human faces. The result was published in the Journal of Experimental Biology by Adrian Dyer, then at Johannes Gutenberg University in Mainz and the University of Cambridge, working with Christa Neumeyer of Mainz and Lars Chittka of Queen Mary, University of London. [...] According to the team’s 2005 paper, individual bees trained on photographs from a standard human psychology test could discriminate a target face from a similar distractor face with greater than 80 percent accuracy, and could continue to recognise the trained face two days after training. The bees had never previously been exposed to human faces in any evolutionary or developmental sense. The",
+      "completo": "Space · Earth · Science ![Space Daily Est. 1995](https://spacedaily.com/) Science & Engineering Honeybees can recognize human faces — they can be trained to distinguish between individual humans by face and continue to recognize them across different viewpoints, despite having a brain smaller than the head of a pin The standard popular framing of human facial recognition treats it as a problem so complex that large brains and specialised neural regions are required to solve it. By Space Daily Editorial Team Published · How we edit The standard popular framing of human facial recognition treats it as a problem so complex that large brains and specialised neural regions are required to solve it. The human fusiform face area, a section of the temporal lobe that activates specifically when a person looks at a face, has been studied for decades as the neural basis for this ability. The framing is plausible. It is also, by a 2005 finding that has been replicated and extended in the years since, not quite right. Honeybees, with brains roughly one millimetre across containing about a million neurons, can be trained to recognise individual human faces. The result was published in the Journal of Experimental Biology by Adrian Dyer, then at Johannes Gutenberg University in Mainz and the University of Cambridge, working with Christa Neumeyer of Mainz and Lars Chittka of Queen Mary, University of London. According to the team’s 2005 paper, individual bees trained on photographs from a standard human psychology test could discriminate a target face from a similar distractor face with greater than 80 percent accuracy, and could continue to recognise the trained face two days after training. The bees had never previously been exposed to human faces in any evolutionary or developmental sense. They learned the task because Dyer’s team offered them sugar water for getting it right. How the experiment worked The methodology took advantage of the bees’ famously robust associative learning capabilities. Bees are accomplished pattern learners; they have to be, because the flowers they forage from come in an enormous diversity of shapes and colours, and accurate recognition of rewarding flower types is central to their lives. Dyer reasoned that the same machinery might be applicable to any visual pattern, including one with no evolutionary relevance to the bee at all. The team presented bees with photographs of human faces taken from a face-recognition test originally developed for human psychology research. The photographs were cropped to face and neck only, with standardised lighting and background, to prevent the bees from using clothing or other contextual cues. One face was associated with a drop of sucrose solution. The other faces were associated with a drop of bitter quinine solution. Over repeated training trials, individual bees learned to fly to the rewarded face and avoid the others. The key result came in the non-rewarded test trials, in which both faces were presented without any sugar to confirm that the bees were not simply following residual scent. The bees continued to approach the trained face with 80 to 90 percent accuracy. According to Science magazine’s coverage of the paper, the bees’ memory for the faces persisted at least two days after training, and the recognition was robust to changes in the position of the face on the test board. Related : In 1982, a Soviet pipeline suddenly exploded with the force of a tactical nuclear weapon, and the disaster was traced back to a stolen piece of Canadian pipeline software — and years later, it was revealed the CIA had intentionally allowed the KGB to steal the code, after subtly altering the software’s logic to trigger a catastrophic pressure surge months down the line. The same strategy human brains use The deeper finding came in a 2010 follow-up by Aurore Avargues-Weber and Martin Giurfa of the Université Paul Sabatier in Toulouse, working with Dyer. That study, also in the Journal of"
+    },
+    {
+      "n": 2,
+      "titulo": "Scientists trained honeybees to recognise human faces, showing how tiny brains can distinguish faces by the arrangement of their features - Times of India",
+      "url": "https://timesofindia.indiatimes.com/articleshowprint/133087851.cms",
+      "dominio": "timesofindia.indiatimes.com",
+      "trecho": "How honeybees learn to recognise and discriminate human faces of Experimental Biology titled \"Honeybee (Apis mellifera) vision can discriminate between and recognise images of human faces\", individual bees were trained using differential conditioning to visit a target face while avoiding a similar distractor pulled from a standard face recognition test used in human psychology, and once tested in later trials with no reward on offer at all, the bees still discriminated the target face from a similar distractor with greater than 80% accuracy. [...] Honeybees recognise face-like patterns through configural processing According to the paper published in the Journal of Experimental Biology in 2010, titled \"Configural processing enables discrimination and categorisation of face-like stimuli in honeybees\", to strip the problem down to basics, the team built simplified face-like patterns out of",
+      "completo": "Printed from ![](https://timesofindia.indiatimes.com) Scientists trained honeybees to recognise human faces, showing how tiny brains can distinguish faces by the arrangement of their features TIMESOFINDIA.COM Aug 11, 2026, 09.51 AM IST Honeybees can be trained with nothing more than the promise of a sugary reward; they learn to pick out a specific face and keep picking it out later, even when it appears from a slightly different angle or sits among faces they have never encountered before. It is a strange and slightly humbling discovery, not because bees have any use for recognising people, but because it forces a rethink of how much brainpower a task like this actually needs. Two separate studies, a decade apart, chipped away at this question from different angles, and together they tell a fuller story than either one does alone. The experiments suggest that sophisticated visual recognition does not necessarily require a large or complex brain. Instead, bees appear capable of extracting relationships between features and using those patterns to distinguish one face from another. How honeybees learn to recognise and discriminate human faces Honeybees' visual world is built around flowers, not people. But researchers wanted to know whether that lack of evolutionary history would actually stop a bee from learning the task if it was simply trained hard enough. According to a study published in the Journal of Experimental Biology titled \"Honeybee (Apis mellifera) vision can discriminate between and recognise images of human faces\", individual bees were trained using differential conditioning to visit a target face while avoiding a similar distractor pulled from a standard face recognition test used in human psychology, and once tested in later trials with no reward on offer at all, the bees still discriminated the target face from a similar distractor with greater than 80% accuracy. When entirely new distractor faces were swapped in, ones the bees had never laid eyes on before, the insects still demonstrated a high level of choices for the target face, which the authors took as evidence of genuine face recognition rather than a learned reflex tied to a single photograph. When the researchers rotated the same two training faces by 180 degrees, performance dropped sharply. Humans struggle with upside-down faces for much the same reason, so watching bees stumble familiarly says something about how deep this quirk of visual processing might run. Two of the bees were even retested two days after their original training, and the memory held up reasonably well, with one insect scoring 93.9% on the first day and still managing 79.2% two days later, while the other went from 87.4% down to 75.9% over the same gap. The researchers described this as clear evidence that differential conditioning to face stimuli had led to the formation of a long-term memory in the bees. Honeybees recognise face-like patterns through configural processing According to the paper published in the Journal of Experimental Biology in 2010, titled \"Configural processing enables discrimination and categorisation of face-like stimuli in honeybees\", to strip the problem down to basics, the team built simplified face-like patterns out of two dots for eyes, a short dash for a nose and a line for a mouth, and trained bees to sort them into face-like and non-face-like categories. The bees looked for a specific configuration in which each feature had to be located in an appropriate spatial relationship with respect to the others, showing sensitivity for first-order relationships between features rather than relying on isolated features or low-level cues. It ruled out the centre of gravity of the image, the overall visual angle the pattern subtended, and even the spatial frequency of the pattern as possible explanations, and the bees still sorted the images correctly regardless. The authors concluded that this pointed to genuine facial-structure processing happening inside a "
+    },
+    {
+      "n": 3,
+      "titulo": "facial recognition technology: In 2010, researchers revealed that honeybees identify human faces by processing facial features in much the same way people do. Years later, the discovery became an inspiration for developing advanced automatic facial recognition technology - The Economic Times",
+      "url": "https://m.economictimes.com/news/international/us/in-2010-researchers-revealed-that-honeybees-identify-human-faces-by-processing-facial-features-in-much-the-same-way-people-do-years-later-the-discovery-became-an-inspiration-for-developing-advanced-automatic-facial-recognition-technology/articleshow/133044133.cms",
+      "dominio": "m.economictimes.com",
+      "trecho": "The discovery came from experiments published in the Journal of Experimental Biology in 2010. Researchers from Monash University and the Université de Toulouse found that bees were not recognizing individual people. Instead, they were paying attention to the relative positions of features such as the eyes, nose and mouth. The findings also suggested that the visual strategy used by bees could provide ideas for developing automatic facial recognitionsystems. [...] The bees recognized faces they had never seen You Might Also Like: The insects were shown five pairs of pictures. One image in each pair was face-like, while the other consisted of dots and dashes arranged differently. After learning that face-like images were associated with a sugar reward, the bees were shown a new pair they had never encountered before. They still picked the face-like image. That suggested the bees had learne",
+      "completo": "Image for In 2010, researchers revealed that honeybees identify human faces by processing facial features in much the same way people do. Years later, the discovery became an inspiration for developing advanced automatic facial recognition technology Honeybeeshave no need to recognize human faces in their everyday lives. Yet researchers found that the insects could learn what makes a face look like a face and use that information to identify unfamiliar images. The discovery came from experiments published in the Journal of Experimental Biology in 2010. Researchers from Monash University and the Université de Toulouse found that bees were not recognizing individual people. Instead, they were paying attention to the relative positions of features such as the eyes, nose and mouth. The findings also suggested that the visual strategy used by bees could provide ideas for developing automatic facial recognitionsystems. The experiment started with a simple question The research followed earlier work by Adrian Dyer of Monash University, who had trained bees to associate photographs of human faces with sugar rewards. Martin Giurfa of the Université de Toulouse wondered whether the bees were actually recognizing faces. You Might Also Like: Because the insects received sugar when they selected the photographs, Giurfa suspected they might simply be responding to the images as unusual patterns, similar to the way they respond to flowers, as per a Sciencedaily report. Giurfa teamed up with Dyer and Aurore Avargues-Weber to find out exactly what the bees were learning. Bees learned the arrangement of facial features The researchers began with simple images that barely looked like faces. Each one contained two dots for eyes, a short vertical dash for a nose and a longer horizontal line for a mouth. You Might Also Like: The bees were trained to distinguish between two versions of the image. In one, the features were close together. In the other, they were farther apart. The correct choice was rewarded with a weak sugar solution. When the researchers removed the reward and tested the bees again, the insects still returned to the image they had learned. This indicated that the bees were remembering the visual arrangement rather than simply following the sugar reward. The bees recognized faces they had never seen The researchers then tested whether the bees could apply what they had learned to completely new images. You Might Also Like: The insects were shown five pairs of pictures. One image in each pair was face-like, while the other consisted of dots and dashes arranged differently. After learning that face-like images were associated with a sugar reward, the bees were shown a new pair they had never encountered before. They still picked the face-like image. That suggested the bees had learned the general relationship between the features rather than simply memorizing individual pictures. Moving the features changed the result The team next placed the simple dot-and-line faces inside photographs of real faces. Even with the more complicated backgrounds, the bees could recognize the familiar arrangement of features. But when the researchers scrambled the positions of the eyes, nose and mouth in photographs of real faces, the bees no longer treated the altered images as familiar. The experiments pointed to the relative position and order of facial features as an important part of what the bees were learning. Bees were not identifying individual humans The findings did not show that bees could recognize individual people. Instead, the insects appeared to recognize a face-like pattern based on how its features were arranged. Giurfa suggested that bees may use a similar strategy when learning to recognize different objects in their environment, as per the Sciencedaily report. What a bee's tiny brain could teach technology The researchers were particularly interested in how an insect with a tiny brain could perform this kind of visual analysis. Huma"
+    },
+    {
+      "n": 4,
+      "titulo": "Face Time: Bees can tell apart human portraits",
+      "url": "https://www.sciencenews.org/article/face-time-bees-can-tell-apart-human-portraits",
+      "dominio": "sciencenews.org",
+      "trecho": "Honeybees will learn to zoom up to particular human faces in a version of a facial-recognition test used for people, researchers say. Previous studies of bee vision failed to show that the insects could distinguish such subtle patterns, says Adrian Dyer of Johannes Gutenberg University in Mainz, Germany. The new evidence suggests that face recognition doesn’t require a big brain, he and his colleagues propose in the Dec. 15 Journal of Experimental Biology.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "https://www.researchgate.net/publication/7442267_Honeybee_Apis_mellifera_vision_can_discriminate_between_and_recognise_images_of_human_faces",
+      "url": "https://www.researchgate.net/publication/7442267_Honeybee_Apis_mellifera_vision_can_discriminate_between_and_recognise_images_of_human_faces",
+      "dominio": "researchgate.net",
+      "trecho": "Using differential conditioning, individual bees were trained to visit target face stimuli and to avoid similar distractor stimuli from a standard face recognition test used in human psychology. Performance was evaluated in non-rewarded trials and bees discriminated the target face from a similar distractor with greater than 80% accuracy. When novel distractors were used, bees also demonstrated a high level of choices for the target face, indicating an ability for face recognition. [...] faces may be able to learn this task. Using differential conditioning, individual bees were trained to visit target face stimuli and to avoid similar distractor stimuli from a standard face recognition test used in human psychology. Performance was evaluated in non-rewarded trials and bees discriminated the target face from a similar distractor with greater than 80% accuracy. When novel distractors were ",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Do Honey Bees Recognize You? Understanding Their Surprising Memory and Behavior - Know Animals",
+      "url": "https://knowanimals.com/do-honey-bees-recognize-you-4",
+      "dominio": "knowanimals.com",
+      "trecho": "Do Honey Bees Recognize You? Understanding Their Surprising Memory and Behavior How Honey Bees Recognize Humans Studies Showing Bees Can Identify Human Faces Scientists have tested bees by showing them pictures of different human faces. They found that bees can learn to recognize individual faces. Researchers trained bees to connect certain faces with a food reward. Later, the bees chose the correct face more often, which shows they remembered it. [...] Back in 2004, a Cambridge study showed bees could remember faces for days. Bees didn’t just see a face once and forget it; they stored that info for a while. This helps them tell beekeepers from strangers. If you want to dig into these studies, check out honeybees’ ability to distinguish human faces. Mechanisms of Visual Learning in Honey Bees Bees don’t recognize faces by every tiny detail like we do. Instead, they focus on general patte",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "Abelhas conseguem reconhecer rostos humanos?",
+    "gancho_tela": "Rostos em fotos",
+    "assunto_visual": "a honeybee",
+    "gancho_imagem_prompt": "a honeybee resting on a wooden surface, close-up, macro photography",
+    "cenas": [
+      {
+        "fala": "Elas aprendem a distinguir rostos humanos em fotografias quando treinadas.",
+        "tela": "Treinadas com fotos",
+        "imagem_prompt": "a honeybee next to a small printed photograph of a human face on a white table"
+      },
+      {
+        "fala": "O segredo é usar uma recompensa de açúcar para ensinar os insetos.",
+        "tela": "Recompensa de açúcar",
+        "imagem_prompt": "a honeybee near a tiny drop of sugar syrup on a wooden board"
+      },
+      {
+        "fala": "Nos testes sem açúcar, elas acertaram o rosto alvo mais de oitenta por cento das vezes.",
+        "tela": "Mais de 80% de precisão",
+        "imagem_prompt": "two different printed photographs of human faces side by side on a clean surface"
+      },
+      {
+        "fala": "Isso acontece porque os animais associam a imagem ao doce que ganham.",
+        "tela": "Associação com doce",
+        "imagem_prompt": "a honeybee crawling near a small white sugar cube on a wooden table"
+      }
+    ],
+    "fechamento_fala": "Já pensou em ser reconhecido por uma abelha?",
+    "fechamento_tela": "Reconhecido por uma *abelha*",
+    "titulo": "Abelhas conseguem reconhecer rostos humanos em fotos",
+    "descricao": "Abelhas podem ser treinadas para distinguir rostos humanos individuais em fotografias usando recompensa de açúcar.",
+    "pergunta": "Você deixaria uma abelha te reconhecer? 👇",
+    "hashtags": [
+      "abelhas",
+      "insetos",
+      "curiosidades",
+      "ciencia"
+    ],
+    "produto": "",
+    "descricao_final": "Abelhas podem ser treinadas para distinguir rostos humanos individuais em fotografias usando recompensa de açúcar.\n\nFontes:\n• spacedaily.com — https://spacedaily.com/d-honeybees-can-recognize-human-faces-they-can-be-trained-to-distinguish-between-individual-humans-by-face-and-continue-to-recognize-them-across-different-viewpoints-despite-having-a-brain-sm\n• timesofindia.indiatimes.com — https://timesofindia.indiatimes.com/articleshowprint/133087851.cms\n• researchgate.net — https://www.researchgate.net/publication/7442267_Honeybee_Apis_mellifera_vision_can_discriminate_between_and_recognise_images_of_human_faces\n• knowanimals.com — https://knowanimals.com/do-honey-bees-recognize-you-4\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#abelhas #insetos #curiosidades #ciencia",
+    "serie": "Arquivo Bicho"
+  },
+  "duracao_estimada": 27,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-13T13:44:34.440Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-13T13:45:16.745Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- duração es"
+    },
+    {
+      "ts": "2026-12-13T13:45:21.340Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-13T13:45:21.341Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-13T13:45:21.342Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 1,
+    "em": "2026-12-13T13:45:21.340Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-13T13:45:21.341Z",
+  "producao_pedida": "2026-12-13T13:45:21.341Z"
+}
