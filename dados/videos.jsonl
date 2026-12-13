@@ -266,3 +266,11 @@
 {"video_id":"S261210-1","data":"2026-12-13T13:52:06.572Z","status":"aprovado","titulo":"Como os pinguins escolhem seus parceiros com pedras","duracao":28.7,"categoria":"animais"}
 {"video_id":"S261211-2","data":"2026-12-13T13:54:11.622Z","status":"aguardando_aprovacao","categoria":"ciência do cotidiano","duracao":31.133333,"gancho":"Por que luz quente tem número baixo?","titulo":"Por que a luz amarela tem número menor em Kelvin?","cenas":5,"imagens":6,"minutos_producao":1.2,"trilha":"propria-saltitante.mp3"}
 {"video_id":"S261211-2","data":"2026-12-13T13:54:11.629Z","status":"aprovado","titulo":"Por que a luz amarela tem número menor em Kelvin?","duracao":31.133333,"categoria":"ciência do cotidiano"}
+{"video_id":"S261119-2","data":"2026-12-13T13:54:28.434Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-13T22:00:00.000Z","titulo":"A mordida mais forte de um animal vivo!"}
+{"video_id":"S261119-2","data":"2026-12-13T13:54:29.234Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-13T22:00:00.000Z","titulo":"A mordida mais forte de um animal vivo!"}
+{"video_id":"S261208-2","data":"2026-12-13T13:54:31.713Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-14T13:00:00.000Z","titulo":"As Cataratas do Niágara já congelaram?"}
+{"video_id":"S261208-2","data":"2026-12-13T13:54:32.475Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-14T13:00:00.000Z","titulo":"As Cataratas do Niágara já congelaram?"}
+{"video_id":"S261118-2","data":"2026-12-13T13:54:34.889Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-14T22:00:00.000Z","titulo":"Como apagavam lápis antes da borracha?"}
+{"video_id":"S261118-2","data":"2026-12-13T13:54:35.466Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-14T22:00:00.000Z","titulo":"Como apagavam lápis antes da borracha?"}
+{"video_id":"S261119-1","data":"2026-12-13T13:54:37.457Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-15T13:00:00.000Z","titulo":"O morango não é uma baga!"}
+{"video_id":"S261119-1","data":"2026-12-13T13:54:38.039Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-15T13:00:00.000Z","titulo":"O morango não é uma baga!"}

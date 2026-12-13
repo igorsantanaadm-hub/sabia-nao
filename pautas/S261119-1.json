@@ -168,6 +168,22 @@
     {
       "ts": "2026-12-11T18:19:42.133Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-13T13:54:35.468Z",
+      "acao": "agendado para 2026-12-15T13:00:00.000Z"
+    },
+    {
+      "ts": "2026-12-13T13:54:35.468Z",
+      "acao": "agenda automática"
+    },
+    {
+      "ts": "2026-12-13T13:54:37.457Z",
+      "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-13T13:54:38.039Z",
+      "acao": "youtube agendado pelo Buffer"
     }
   ],
   "telegram_msg": 66,
@@ -231,5 +247,20 @@
     ],
     "versao": 1,
     "aprovado_em": "2026-12-11T18:19:42.130Z"
+  },
+  "agendado": "2026-12-15T13:00:00.000Z",
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b1ea39dcc218f1d97ab2eed",
+      "quando": "2026-12-15T13:00:00.000Z",
+      "conta": "canal.sabia.nao",
+      "criado_em": "2026-12-13T13:54:37.457Z"
+    },
+    "youtube": {
+      "id": "6b1ea39dcc218f1d97ab2eee",
+      "quando": "2026-12-15T13:00:00.000Z",
+      "conta": "Canal Sabia Não",
+      "criado_em": "2026-12-13T13:54:38.039Z"
+    }
   }
 }
