@@ -1,0 +1,197 @@
+{
+  "id": "S261214-3",
+  "criada_em": "2026-12-14T03:58:08.303Z",
+  "status": "guardada",
+  "tema": "O menor município brasileiro em área",
+  "categoria": "Brasil",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "O menor município brasileiro em área",
+    "categoria": "Brasil",
+    "fato": "Santa Cruz de Minas, em Minas Gerais, é o menor município brasileiro em extensão territorial, com pouco mais de 3 quilômetros quadrados.",
+    "por_que_surpreende": "Ilustra a enorme disparidade de tamanho entre as cidades de um país continental como o Brasil.",
+    "busca": "Santa Cruz de Minas menor municipio area",
+    "nota_surpresa": 8,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Santa Cruz de Minas, em Minas Gerais, é reconhecido como o menor município brasileiro em extensão territorial.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "independentes": 6,
+        "primaria": false
+      },
+      {
+        "texto": "O município possui uma extensão territorial de aproximadamente 3,5 quilômetros quadrados.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "A cidade abriga cerca de 8 mil habitantes.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          7
+        ],
+        "independentes": 4,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Santa Cruz de Minas, em Minas Gerais, é o menor município brasileiro em extensão territorial, com aproximadamente 3,5 quilômetros quadrados e cerca de 8 mil habitantes.",
+    "ressalvas": "A fonte [4] menciona uma área de cerca de 2,475 km², mas a grande maioria das fontes confirma a área de aproximadamente 3,5 km² (ou 3,565 km²).",
+    "veredito": "PASSA",
+    "motivo": "O fato central de Santa Cruz ser o menor município do Brasil em extensão territorial, com cerca de 3,5 km², está amplamente confirmado pelas fontes.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Santa Cruz de Minas: conheça o menor município do Brasil | Viagem e Turismo",
+      "url": "https://viagemeturismo.abril.com.br/brasil/santa-cruz-de-minas-conheca-o-menor-municipio-do-brasil",
+      "dominio": "viagemeturismo.abril.com.br",
+      "trecho": "Santa Cruz de Minas: conheça o menor município do Brasil Com apenas 3,5 km² de extensão territorial, localidade é conhecida por abrigar o marco zero da Estrada Real No interior mineiro, a 185 quilômetros da capital Belo Horizonte, fica localizado o menor município do Brasil em extensão territorial: Santa Cruz de Minas. A cidade e a área rural circundante somam singelos 3,5 km² que hoje são casa para pouco mais de 8 mil habitantes. O tamanho diminuto é suficiente para guardar uma herança cultural que se confunde com a história da extração de ouro no país. [...] Situada entre os municípios de São João del Rei e Tiradentes, o município é famoso como o marco zero da Estrada Real e conhecido pelo comércio de artesanatos. Em função do território pequeno, também ostenta o título curioso de ser um dos lugares mais densamente povoados do país: fica em quarto lugar no ranking entre os 853 municípi",
+      "completo": "ENTRARSAIR Assine 🔥 O preço caiu! Garanta Digital Premium pelo menor preço do ano. Aproveite! 🔥 O preço caiu! Garanta Digital Premium pelo menor preço do ano. Aproveite! Brasil Santa Cruz de Minas: conheça o menor município do Brasil Com apenas 3,5 km² de extensão territorial, localidade é conhecida por abrigar o marco zero da Estrada Real Por Vicenti Ciotta 22 mar 2026, 10h00 viagemeturismo marco-zero-estrada-real Marco Zero é atração em Santa Cruz de Minas (Sylvio Bazote/Flickr) Continua após publicidade Compartilhe essa matéria: ![Santa Cruz de Minas: conheça o menor município do Brasil](https://www.facebook.com/sharer/sharer.php?u=https://viagemeturismo.abril.com.br/brasil/santa-cruz-de-minas-conheca-o-menor-municipio-do-brasil/) ![Santa Cruz de Minas: conheça o menor município do Brasil](https://wa.me/?text=https://viagemeturismo.abril.com.br/brasil/santa-cruz-de-minas-conheca-o-menor-municipio-do-brasil/) ![Santa Cruz de Minas: conheça o menor município do Brasil](https://www.linkedin.com/shareArticle?mini=true&url=https://viagemeturismo.abril.com.br/brasil/santa-cruz-de-minas-conheca-o-menor-municipio-do-brasil/) ![Santa Cruz de Minas: conheça o menor município do Brasil](https://twitter.com/intent/tweet?url=https://viagemeturismo.abril.com.br/brasil/santa-cruz-de-minas-conheca-o-menor-municipio-do-brasil/) ![Santa Cruz de Minas: conheça o menor município do Brasil](https://viagemeturismo.abril.com.br/brasil/santa-cruz-de-minas-conheca-o-menor-municipio-do-brasil/) Link copiado! ![Santa Cruz de Minas: conheça o menor município do Brasil Priorizar nos meus resultados Google](https://www.google.com/preferences/source?q=viagemeturismo.abril.com.br) No interior mineiro, a 185 quilômetros da capital Belo Horizonte, fica localizado o menor município do Brasil em extensão territorial: Santa Cruz de Minas. A cidade e a área rural circundante somam singelos 3,5 km² que hoje são casa para pouco mais de 8 mil habitantes. O tamanho diminuto é suficiente para guardar uma herança cultural que se confunde com a história da extração de ouro no país. Situada entre os municípios de São João del Rei e Tiradentes, o município é famoso como o marco zero da Estrada Real e conhecido pelo comércio de artesanatos. Em função do território pequeno, também ostenta o título curioso de ser um dos lugares mais densamente povoados do país: fica em quarto lugar no ranking entre os 853 municípios mineiros (atrás de Belo Horizonte, Contagem e Ibirité) e em 53º no Brasil. O município possui o mesmo tamanho que aproximadamente 500 campos de futebol juntos. A título de comparação, a paraense Altamira, maior município brasileiro, é 45 mil vezes maior do que Santa Cruz de Minas, com 159 mil km². Até o ano de sua emancipação, em 1995, Santa Cruz de Minas pertencia à vizinha Tiradentes. Sua história remonta aos bandeirantes paulistas, que foram os primeiros a povoar a região em busca de ouro. A cidade está na margem direita do Rio das Mortes, nomeado assim devido aos combates ocorridos na região durante a exploração do minério. Encontre sua próxima hospedagem Siga ![WhatsApp ENTRAR NO CANAL](https://www.whatsapp.com/channel/0029VaCb0izJUM2cKbMcfo0X) ![Logo Google News GOOGLE NEWS](https://news.google.com/publications/CAAqOggKIjRDQklTSVFnTWFoMEtHM1pwWVdkbGJXVjBkWEpwYzIxdkxtRmljbWxzTG1OdmJTNWljaWdBUAE?hl=pt-BR&gl=BR&ceid=BRpt-419) ![Logo Google Discover GOOGLE DISCOVER](https://profile.google.com/cp/Cg0vZy8xMXlqcnBmNTlwGmlodHRwczovL3ZpYWdlbWV0dXJpc21vLmFicmlsLmNvbS5ici9icmFzaWwvcGFzc2FnZWlyb3MtZGVpeGFtLWNhYmluZXMtYXBvcy1hbGFnYW1lbnRvLWVtLW5hdmlvLW5vLWJyYXNpbC8iEFZpYWdlbSBlIFR1cmlzbW8q3gIKmwFodHRwczovL2VuY3J5cHRlZC10Ym4wLmdzdGF0aWMuY29tL2Zhdmljb25WMj91cmw9aHR0cHM6Ly92aWFnZW1ldHVyaXNtby5hYnJpbC5jb20uYnIvJmNsaWVudD1DUkVBVE9SX1BST0ZJTEUmdHlwZT1GQVZJQ09OJnNpemU9NDgmZmFsbGJhY2tfb3B0cz1TSVpFJm5mcnA9MhK9AWh0dHBzOi8vZW5jcnlwdGVkLXRibjEuZ3N0YXRpYy5jb20vZmF2aWNvbi10Ym4 cT10Ym4lM0FBTmQ5R2NRdHNJMEZTTE1fbmRKc3VHdmR3eHlrVnFEaWgwV0Y2QmVnNzFjQS1CWjZnYi1xVG9XNndMQmxLYjNOODE4SmxR"
+    },
+    {
+      "n": 2,
+      "titulo": "Pequenas no mapa: as cidades com menor área territorial do Brasil",
+      "url": "https://www.terra.com.br/amp/story/vida-e-estilo/pequenas-no-mapa-as-cidades-com-menor-area-territorial-do-brasil,5c646ba311cc71e26366aa00174dfab8o0uc7tpn.html",
+      "dominio": "terra.com.br",
+      "trecho": "Pequenas no mapa: as cidades com menor área territorial do Brasil Foto: reprodução/youtube Localizada na região do Campo das Vertentes, em Minas Gerais, Santa Cruz de Minas é o menor município brasileiro em área territorial, com apenas 3,565 km². Apesar do tamanho reduzido, abriga cerca de 8 mil habitantes e se destaca pela economia diversificada e pela boa qualidade de vida. Foto: reprodução/youtube",
+      "completo": "Pequenas no mapa: as cidades com menor área territorial do Brasil Foto: reprodução/youtube Localizada na região do Campo das Vertentes, em Minas Gerais, Santa Cruz de Minas é o menor município brasileiro em área territorial, com apenas 3,565 km². Apesar do tamanho reduzido, abriga cerca de 8 mil habitantes e se destaca pela economia diversificada e pela boa qualidade de vida. Foto: reprodução/youtube Situada a cerca de 180 km de Belo Horizonte, Santa Cruz de Minas tem sua economia baseada principalmente no setor de serviços. A indústria também tem papel importante, com destaque para a produção de móveis artesanais e alimentos, que ajudam a divulgar o município para além de Minas Gerais. Foto: Reprodução de vídeo Youtube Vitor Ferreira A Igreja Matriz de São Sebastião é um dos principais marcos de Santa Cruz de Minas e representa a tradição religiosa do município. Além de receber celebrações e festas religiosas, o templo faz parte da identidade cultural e do cotidiano da população. . Veja agora os outros nove menores municípios do Brasil! Foto: Eduardo P - wikimedia commons ANHANGUERA - Com cerca de 26,382 km², Anhanguera, no sudeste de Goiás, completa a lista dos dez menores municípios brasileiros em área territorial. Com pouco mais de mil habitantes, a cidade tem economia ligada principalmente à agropecuária e preserva características típicas do interior goiano Foto: TORITAMA - Com apenas 25,704 km², Toritama, no Agreste de Pernambuco, é o décimo menor município brasileiro em área territorial. Conhecida como a Capital do Jeans, abriga um dos maiores polos de confecções do país e reúne cerca de 45,2 mil habitantes, destacando-se pela forte atividade industrial e comercial. Foto: divulgação/Prefeitura de Toritama TABOÃO DA SERRA - Com apenas 20,478 km², Taboão da Serra, na Região Metropolitana de São Paulo, é o nono menor município brasileiro em área territorial. Apesar do tamanho reduzido, abriga cerca de 285,5 mil habitantes e destaca-se pela intensa urbanização, pela forte atividade comercial e pela integração com a capital paulista. Foto: Wikimedia Commons/Reginaldomaia GENERAL MAYNARD - Com apenas 19,183 km², General Maynard, em Sergipe, é o oitavo menor município brasileiro em área territorial. Com cerca de 3,4 mil habitantes, a cidade tem economia baseada principalmente na agropecuária e preserva características típicas do interior sergipano. Foto: Reprodução Youtube Drone - Drone - Viajando Todo o Brasil NILÓPOLIS - Com apenas 19,157 km², Nilópolis, na Baixada Fluminense, é o sétimo menor município brasileiro em área territorial. Apesar do território reduzido, abriga cerca de 158 mil habitantes e é conhecida nacionalmente por sediar a escola de samba Beija-Flor, uma das mais tradicionais do Carnaval brasileiro. Foto: divulgação/prefeitura de nilópolis JANDIRA - Com apenas 17,449 km², Jandira, na Região Metropolitana de São Paulo, está entre os menores municípios brasileiros em área territorial. A cidade abriga cerca de 127 mil habitantes e tem economia diversificada, com destaque para os setores de comércio, serviços e indústria, além da forte integração com a capital paulista e municípios vizinhos. Foto: Divulgação/Secretaria de Habitação e Planejamento de Jandira POÁ - Com apenas 17,264 km², Poá, na Região Metropolitana de São Paulo, está entre os menores municípios brasileiros em área territorial. A cidade abriga cerca de 123 mil habitantes e ficou conhecida pelas fontes de águas minerais, que impulsionaram seu desenvolvimento e marcaram sua história, além da forte atividade comercial e de serviços. Foto: Rodrigo Nagafuti – Secom Poá SÃO CAETANO DO SUL - Com apenas 15,331 km², São Caetano do Sul, na Região Metropolitana de São Paulo, está entre os menores municípios brasileiros em área territorial. A cidade abriga cerca de 166 mil habitantes e se destaca pelos elevados indicadores de desenvolvimento humano, além da forte presença da indústria, do comércio e dos serviços. Foto: Erik Romero/PMSCS ÁGUAS DE SÃO PEDRO - C"
+    },
+    {
+      "n": 3,
+      "titulo": "O menor município do Brasil também é gigante em qualidade de vida",
+      "url": "https://oantagonista.com.br/ladooa/entretenimento/o-menor-municipio-do-brasil-tambem-e-gigante-em-qualidade-de-vida",
+      "dominio": "oantagonista.com.br",
+      "trecho": "O menor município do Brasil também é gigante em qualidade de vida Localizada na região do Campo das Vertentes, em Minas Gerais, Santa Cruz de Minas é reconhecida como o menor município do Brasil em termos de extensão territorial, com apenas 3,565 km². Apesar de seu tamanho reduzido, a cidade, que abriga cerca de 8,1 mil habitantes, destaca-se por sua economia vibrante e pela qualidade de vida que oferece aos seus moradores. [...] Como a localização geográfica no Brasil influencia o desenvolvimento de Santa Cruz de Minas? Além disso, Santa Cruz de Minas é conhecida por seu clima acolhedor e pela preservação de tradições mineiras, como a culinária típica, que inclui pratos como o feijão tropeiro, o tutu à mineira e o famoso pão de queijo. Os menores municípios do Brasil Santa Cruz de Minas lidera o ranking dos menores municípios do Brasil em extensão territorial. A seguir, estão listados o",
+      "completo": "O menor município do Brasil também é gigante em qualidade de vida Redação O Antagonista 4 minutos de leitura 23.05.2025 08:14 comentários O menor município do Brasil também é gigante em qualidade de vida Veja como Santa Cruz de Minas se destaca no país. Redação O Antagonista 4 minutos de leitura 23.05.2025 08:14 comentários 0 Santa Cruz de Minas - Créditos: Wikimedia Commons Whastapp Facebook Linkedin Twitter COMPARTILHAR Localizada na região do Campo das Vertentes , em Minas Gerais , Santa Cruz de Minas é reconhecida como o menor município do Brasil em termos de extensão territorial, com apenas 3,565 km². Apesar de seu tamanho reduzido, a cidade, que abriga cerca de 8,1 mil habitantes, destaca-se por sua economia vibrante e pela qualidade de vida que oferece aos seus moradores. Situada a aproximadamente 180 km de Belo Horizonte , a capital do estado, Santa Cruz de Minas possui uma economia fortemente impulsionada pelo setor de serviços. Este setor é responsável por uma significativa parcela do Produto Interno Bruto ( PIB ) da microrregião, refletindo a importncia econômica da cidade dentro do contexto regional. 00:00/01:00 oantagonista fullScreen Leia mais Quais são os principais setores econômicos de Santa Cruz de Minas? Além do setor de serviços, a indústria local também desempenha um papel fundamental na economia de Santa Cruz de Minas. A cidade é conhecida pela produção de móveis artesanais e produtos alimentícios, que são comercializados além das fronteiras de Minas Gerais. Essa diversidade econômica contribui para a sustentabilidade financeira do município e oferece oportunidades de emprego para seus habitantes. Nunca foi tão fácil ficar bem informado com O Antagonista Patrimônio cultural e histórico da cidade Santa Cruz de Minas também se destaca por seu patrimônio cultural e histórico. A Igreja Matriz de Santa Cruz, construída no século XVIII, é um dos principais pontos de referência da cidade. Este edifício não apenas representa a forte influência da fé católica na região, mas também atrai visitantes interessados em explorar a rica história e arquitetura local. Como a localização geográfica no Brasil influencia o desenvolvimento de Santa Cruz de Minas? A proximidade com São João del-Rei, uma cidade histórica e turística, é um fator que contribui significativamente para o desenvolvimento econômico de Santa Cruz de Minas. A interação entre as duas cidades facilita o fluxo de pessoas e recursos, promovendo o crescimento econômico e cultural da região. Além disso, Santa Cruz de Minas é conhecida por seu clima acolhedor e pela preservação de tradições mineiras, como a culinária típica, que inclui pratos como o feijão tropeiro, o tutu à mineira e o famoso pão de queijo. Os menores municípios do Brasil Santa Cruz de Minas lidera o ranking dos menores municípios do Brasil em extensão territorial. A seguir, estão listados outros municípios que também se destacam por suas pequenas áreas: 1. Santa Cruz de Minas (Minas Gerais) – Área: 3,565 km², População: 8,1 mil habitantes, Densidade populacional: 2.274,6 hab./km². 2. Águas de São Pedro (São Paulo) – Área: 3,612 km², População: 3,4 mil habitantes, Densidade populacional: 955,4 hab./km². 3. São Caetano do Sul (São Paulo) – Área: 15,331 km², População: 165,6 mil habitantes, Densidade populacional: 10.805,2 hab./km². 4. Poá (São Paulo) – Área: 17,496 km², População: 103,7 mil habitantes, Densidade populacional: 5.930,8 hab./km². 5. Jandira (São Paulo) – Área: 17,523 km², População: 125 mil habitantes, Densidade populacional: 7.129,9 hab./km². 6. Fernando de Noronha (Pernambuco) – Área: 18,609 km², População: 3 mil habitantes, Densidade populacional: 170,2 hab./km². 7. Nilópolis (Rio de Janeiro) – Área: 19,393 km², População: 162,9 mil habitantes, Densidade populacional: 8.399,6 hab./km². 8. General Maynard (Sergipe) – Área: 20,221 km², População: 3 mil habitantes, Densidade populacional: 150,2 hab./km². 9. Taboão da Serra (São Paulo) – Área: 20,478 km², População: 285,5 mil habit"
+    },
+    {
+      "n": 4,
+      "titulo": "Descubra qual é o município brasileiro de maior extensão territorial",
+      "url": "https://reyabogado.com/brasil/qual-e-o-maior-municipio-do-pais",
+      "dominio": "reyabogado.com",
+      "trecho": "Qual é a maior cidade do Brasil em extensão territorial: Descubra agora! Menor Município do Brasil em Extensão Territorial: Descubra Qual é! No Brasil, o título de menor município em extensão territorial pertence ao município de Santa Cruz de Minas, localizado no estado de Minas Gerais. Com uma área de aproximadamente 2,475 km², Santa Cruz de Minas se destaca por ser o menor município do país em termos de extensão territorial. [...] A partir dessas informações, podemos concluir que o município de Santa Cruz de Minas detém o título de menor município do Brasil em extensão territorial, contribuindo para a diversidade geográfica e cultural presente em nosso país. Referência: – IBGE (Instituto Brasileiro de Geografia e Estatística) – Dados territoriais dos municípios brasileiros.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Descubra qual é o menor município do país e suas características",
+      "url": "https://reyabogado.com/brasil/qual-e-o-menor-municipio-do-pais",
+      "dominio": "reyabogado.com",
+      "trecho": "Descubra qual é o menor município do país e suas características Qual é o menor município do país? Descubra aqui! Quando se fala em menor município do Brasil, é importante destacar que o critério para determinar o menor município pode variar. Pode ser em relação à extensão territorial, à população ou a outros fatores. No entanto, se considerarmos a menor extensão territorial, o menor município do Brasil é Santa Cruz de Minas, localizado no estado de Minas Gerais. Com uma área de aproximadamente 3,5 km², Santa Cruz de Minas se destaca como o menor município do país nesse quesito. [...] Descubra qual é a menor cidade do Brasil! - Menor Município do Brasil: O menor município do Brasil em termos de área é Santa Cruz de Minas, localizado no estado de Minas Gerais. Com uma área aproximada de 3,03 km², é considerado o menor município do país. [...] Município de Minas Gerais: Descubra qual é o m",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "O menor município de cada estado brasileiro: veja por que algumas cidades minúsculas têm mais habitantes que capitais inteiras - CPG Click Petróleo e Gás",
+      "url": "https://clickpetroleoegas.com.br/o-menor-municipio-de-cada-estado-brasileiro-veja-por-que-algumas-cidades-minusculas-tem-mais-habitantes-que-capitais-inteiras-btl96",
+      "dominio": "clickpetroleoegas.com.br",
+      "trecho": "De Santa Cruz de Minas, com apenas 3,5 km², a Marituba, no Pará, com mais de 100 mil habitantes, o levantamento sobre o menor município de cada estado brasileiro revela contrastes impressionantes entre extensão territorial, densidade populacional e a força das regiões metropolitanas. [...] Cidades pequenas que abrigam populações gigantes São polos econômicos e habitacionais que, apesar da dimensão reduzida, exercem influência regional. Extensões mínimas e histórias singulares No extremo oposto, há municípios que parecem simbólicos pelo tamanho, mas notáveis pela história. Santa Cruz de Minas (MG) é oficialmente o menor município do Brasil, com apenas 3,5 km², seguido de Águas de São Pedro (SP), com 3,6 km². Ambas são urbanizadas, bem planejadas e apresentam índices elevados de desenvolvimento humano. [...] Diferenças regionais e o papel das metrópoles O “menor” município de Roraima, São ",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Com excelente qualidade de vida, a menor cidade do Brasil merece ser visitada em 2026 - Diário do Litoral",
+      "url": "https://www.diariodolitoral.com.br/diario-mais/com-excelente-qualidade-de-vida-a-menor-cidade-do-brasil-merece-ser/209212",
+      "dominio": "diariodolitoral.com.br",
+      "trecho": "Você sabia que existe uma cidade brasileira que pode ser atravessada em apenas alguns minutos de caminhada, mas que oferece uma qualidade de vida superior a muitas metrópoles? Santa Cruz de Minas, encravada no coração das montanhas mineiras, detém o título oficial de menor município do país em extensão territorial. Com apenas 3,5 km², este pequeno tesouro prova que tamanho não é documento quando o assunto é desenvolvimento e bem-estar. [...] Principais pontos: - Santa Cruz de Minas é oficialmente o menor município do Brasil em área territorial total - A cidade possui apenas 3,5 quilômetros quadrados mas abriga uma população dinâmica de 8 mil moradores - O município se destaca economicamente com um PIB elevado impulsionado pelo setor de serviços e indústrias artesanais - A fabricação de móveis rústicos e alimentos tradicionais são os pilares da identidade cultural e produtiva local",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "escala",
+    "gancho_fala": "Cabe todo mundo num cantinho do mapa.",
+    "gancho_tela": "O menor município do Brasil",
+    "assunto_visual": "Santa Cruz de Minas",
+    "gancho_imagem_prompt": "An aerial photograph of a small town surrounded by green hills in Minas Gerais Brazil",
+    "cenas": [
+      {
+        "fala": "Santa Cruz de Minas, em Minas Gerais, é reconhecido como o menor município brasileiro em extensão territorial.",
+        "tela": "Menor município do Brasil",
+        "imagem_prompt": "A street sign showing the entrance of Santa Cruz de Minas Brazil with small houses in the background"
+      },
+      {
+        "fala": "Para você ter uma ideia, a cidade tem uma extensão territorial de aproximadamente três quilômetros e meio quadrados.",
+        "tela": "3,5 km² de área",
+        "imagem_prompt": "A top down view of a compact small town nestled between green fields and dirt roads"
+      },
+      {
+        "fala": "E mesmo ocupando esse espacinho tão pequeno, o lugar abriga cerca de oito mil habitantes.",
+        "tela": "8 mil habitantes",
+        "imagem_prompt": "A quiet residential street in a small Brazilian town with traditional houses and a church tower"
+      }
+    ],
+    "fechamento_fala": "Você moraria numa cidade tão pequena assim?",
+    "fechamento_tela": "Moraria aí?",
+    "titulo": "A menor cidade de todo o Brasil",
+    "descricao": "Santa Cruz de Minas, em Minas Gerais, é o menor município brasileiro em extensão territorial, com cerca de 3,5 quilômetros quadrados.",
+    "pergunta": "Você moraria numa cidade bem pequena? 👇",
+    "hashtags": [
+      "brasil",
+      "minasgerais",
+      "cidades",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "Santa Cruz de Minas, em Minas Gerais, é o menor município brasileiro em extensão territorial, com cerca de 3,5 quilômetros quadrados.\n\nFontes:\n• viagemeturismo.abril.com.br — https://viagemeturismo.abril.com.br/brasil/santa-cruz-de-minas-conheca-o-menor-municipio-do-brasil\n• terra.com.br — https://www.terra.com.br/amp/story/vida-e-estilo/pequenas-no-mapa-as-cidades-com-menor-area-territorial-do-brasil,5c646ba311cc71e26366aa00174dfab8o0uc7tpn.html\n• oantagonista.com.br — https://oantagonista.com.br/ladooa/entretenimento/o-menor-municipio-do-brasil-tambem-e-gigante-em-qualidade-de-vida\n• reyabogado.com — https://reyabogado.com/brasil/qual-e-o-menor-municipio-do-pais\n• clickpetroleoegas.com.br — https://clickpetroleoegas.com.br/o-menor-municipio-de-cada-estado-brasileiro-veja-por-que-algumas-cidades-minusculas-tem-mais-habitantes-que-capitais-inteiras-btl96\n• diariodolitoral.com.br — https://www.diariodolitoral.com.br/diario-mais/com-excelente-qualidade-de-vida-a-menor-cidade-do-brasil-merece-ser/209212\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#brasil #minasgerais #cidades #curiosidades",
+    "serie": "Arquivo Brasil"
+  },
+  "duracao_estimada": 27,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-14T03:58:08.303Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-14T04:00:18.469Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- duração es"
+    },
+    {
+      "ts": "2026-12-14T04:00:23.216Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-14T04:00:23.219Z",
+      "acao": "guardada"
+    },
+    {
+      "ts": "2026-12-14T04:00:23.219Z",
+      "acao": "guardada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 1,
+    "em": "2026-12-14T04:00:23.216Z"
+  },
+  "versao": 2
+}

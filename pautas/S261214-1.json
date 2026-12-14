@@ -1,0 +1,203 @@
+{
+  "id": "S261214-1",
+  "criada_em": "2026-12-14T03:58:08.303Z",
+  "status": "aprovada",
+  "tema": "O superpoder de regeneração das planárias",
+  "categoria": "animais",
+  "nota": 9,
+  "ideia": {
+    "tema": "O superpoder de regeneração das planárias",
+    "categoria": "animais",
+    "fato": "As planárias são vermes chatos capazes de regenerar o corpo inteiro, inclusive o cérebro, mesmo se forem cortadas em dezenas de pedaços.",
+    "por_que_surpreende": "Apresenta um nível de imortalidade biológica e regeneração que desafia a nossa compreensão de anatomia.",
+    "busca": "planarian regeneration brain stem cells science",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "As planárias são vermes chatos capazes de regenerar qualquer parte do corpo, incluindo o sistema nervoso central e o cérebro.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2
+        ],
+        "independentes": 2,
+        "primaria": true
+      },
+      {
+        "texto": "A regeneração e a renovação de tecidos nas planárias dependem de uma grande população de células-tronco adultas chamadas neoblastos, que se distribuem por todo o corpo.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "independentes": 4,
+        "primaria": true
+      },
+      {
+        "texto": "O cérebro da planária pode se regenerar completamente de forma nova a partir de uma lesão em poucos dias.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          4,
+          7
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "As planárias são vermes chatos capazes de regenerar qualquer parte do corpo, incluindo o cérebro, graças a uma grande população de células-tronco adultas chamadas neoblastos.",
+    "ressalvas": "As fontes não mencionam explicitamente a capacidade de regeneração a partir de 'dezenas de pedaços', apenas que podem regenerar qualquer parte do corpo e o sistema nervoso.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a regeneração das planárias, incluindo o cérebro, está amplamente confirmado pelas fontes científicas fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "controls planarian regeneration: Topics by Science.gov",
+      "url": "https://www.science.gov/topicpages/c/controls+planarian+regeneration.html",
+      "dominio": "science.gov",
+      "trecho": "2013-11-01 In contrast to adult vertebrates, which have limited capacities for neurogenesis, adult planarians undergo constitutive cellular turnover during homeostasis and are even able to regenerate a whole brain after decapitation. This enormous plasticity derives from pluripotent stem cells residing in the planarian body in large numbers. It is still obscure how these stem cells are programmed for differentiation into specific cell lineages and how lineage identity is maintained. [...] The planarian possesses a brain containing several thousand neurons with very high rates of cell turnover (homeostasis), which can also be fully regenerated de novo from injury in just 7 days. Both homeostasis and regeneration depend on the activity of a large population of adult stem cells, called neoblasts, throughout the planarian body. Thus, much effort has been put forth to understand how the flatw",
+      "completo": "The EGFR signaling pathway controls gut progenitor differentiation during planarian regeneration and homeostasis. PubMed Barberán, Sara; Fraguas, Susanna; Cebrià, Francesc 2016-06-15 The planarian Schmidtea mediterranea maintains and regenerates all its adult tissues through the proliferation and differentiation of a single population of pluripotent adult stem cells (ASCs) called neoblasts. Despite recent advances, the mechanisms regulating ASC differentiation into mature cell types are poorly understood. Here, we show that silencing of the planarian EGF receptor egfr-1 by RNA interference (RNAi) impairs gut progenitor differentiation into mature cells, compromising gut regeneration and maintenance. We identify a new putative EGF ligand, nrg-1, the silencing of which phenocopies the defects observed in egfr-1(RNAi) animals. These findings indicate that egfr-1 and nrg-1 promote gut progenitor differentiation, and are thus essential for normal cell turnover and regeneration in the planarian gut. Our study demonstrates that the EGFR signaling pathway is an important regulator of ASC differentiation in planarians. © 2016. Published by The Company of Biologists Ltd. Smed-betacatenin-1 is required for anteroposterior blastema polarity in planarian regeneration. Petersen, Christian P; Reddien, Peter W 2008-01-18 Planarian flatworms can regenerate heads at anterior-facing wounds and tails at posterior-facing wounds throughout the body. How this regeneration polarity is specified has been a classic problem for more than a century. We identified a planarian gene, Smed-betacatenin-1, that controls regeneration polarity. Posterior-facing blastemas regenerate a head instead of a tail in Smed-betacatenin-1(RNAi) animals. Smed-betacatenin-1 is required after wounding and at any posterior-facing wound for polarity. Additionally, intact Smed-betacatenin-1(RNAi) animals display anteriorization during tissue turnover. Five Wnt genes and a secreted Frizzled-related Wnt antagonist-like gene are expressed in domains along the anteroposterior axis that reset to new positions during regeneration, which suggests that Wnts control polarity through Smed-betacatenin-1. Our data suggest that beta-catenin specifies the posterior character of the anteroposterior axis throughout the Bilateria and specifies regeneration polarity in planarians. Down-regulate of Djrfc2 causes tissues hypertrophy during planarian regeneration. Guo, Qi; Zhao, Guixia; Ni, Jiajia; Guo, Yanan; Zhang, Yizhe; Tian, Qingnan; Zhang, Shoutao 2017-11-25 Planarians are an ideal model organism for regeneration research due to their amazing ability to regenerate. DNA replication is crucial for genome stability. Replication factor C (RFC), which is a replication factor C-like complex and plays an important role during DNA replication in eukaryotes, has been reported as a wound response factor during planarian regeneration. However, how RFC controls regeneration in planarians by regulating DNA replication remains to be explained. Here, we used a two-dimensional electrophoresis (2-DE) proteomic approach to identify differentially expressed proteins in intact and regenerated planarians. Approximately 132 protein spots showed differences between intact and regenerative tissues. We selected 21 significantly expressed protein spots and processed them using TOF MS analysis. Finally, we cloned three of these candidate genes (Djhsp70, Djrfc2, Djfaim), focusing on the function of Djrfc2 during regeneration. We found that the distribution of Djrfc2 tends toward the wound site. RNA interference (RNAi) of Djrfc2 increases the number of dividing cells and the expression level of planarian neoblast marker genes, which may result in hyper-proliferation. Our studies use an available approach to directly study the regeneration dynamic at the protein level and provide further evidence to support a function of Djrfc2 in planarian regeneration. Copyright © 2017. Published by Elsevier Inc. Integrin suppresses neur"
+    },
+    {
+      "n": 2,
+      "titulo": "The planarian flatworm: an in vivo model for stem cell biology and nervous system regeneration",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3014342",
+      "dominio": "pmc.ncbi.nlm.nih.gov",
+      "trecho": "The planarian flatworm: an in vivo model for stem cell biology and nervous system regeneration Planarians: performing artists of nervous system regeneration Even more spectacularly, they can regenerate a whole brain de novo within a few days. Planarian brain regeneration can be divided into three major processes (Cebrià et al., 2002c). Inside the newly formed blastema, a brain rudiment can be detected within 1 day after head amputation (step 1; Fig. 1B). This rudiment grows and develops into the properly patterned brain (step 2). In the third step, old and new nervous tissues connect, and function is recovered after 4–7 days (step 3). [...] As regeneration proceeds, different sets of genes are expressed that promote proper re-growth, patterning and functional recovery of the planarian brain. One of the early proteins that is activated during brain regeneration is the conserved fibroblast",
+      "completo": "The planarian flatworm: an in vivo model for stem cell biology and nervous system regeneration Luca Gentile, Francesc Cebrià, Kerstin Bartscherer Disease Models & Mechanisms · 2010-12-06 · 4(1):12-19 · DOI: 10.1242/dmm.006692 · PMID: 21135057 · PMCID: PMC3014342 Abstract Planarian flatworms are an exception among bilaterians in that they possess a large pool of adult stem cells that enables them to promptly regenerate any part of their body, including the brain. Although known for two centuries for their remarkable regenerative capabilities, planarians have only recently emerged as an attractive model for studying regeneration and stem cell biology. This revival is due in part to the availability of a sequenced genome and the development of new technologies, such as RNA interference and next-generation sequencing, which facilitate studies of planarian regeneration at the molecular level. Here, we highlight why planarians are an exciting tool in the study of regeneration and its underlying stem cell biology in vivo, and discuss the potential promises and current limitations of this model organism for stem cell research and regenerative medicine. Introduction Neurodegenerative and cardiovascular diseases, as well as stroke, infection and injury, require therapies that aim to replace lost, damaged or inoperative tissues. Regenerative medicine is therefore a major focus of medical research. Whereas regeneration in humans is limited, several vertebrates, such as salamanders and fish, can regenerate amputated body parts with high efficiency (reviewed in Stoick-Cooper et al., 2007). The master of regeneration is, however, the planarian flatworm. Planarians are free-living Platyhelminthes that can regenerate any part of the body, including the central nervous system (CNS). In addition to Dugesia japonica and Girardia tigrina, Schmidtea mediterranea is one of the most commonly used species in planarian research. This freshwater planarian is small in size (0.1–2 cm), has a diploid genome of about 800 Mb distributed on four chromosomes, which accounts for about 30,000 predicted genes (Cantarel et al., 2008), and can reproduce sexually as well as asexually by fission. The regenerative abilities of planarians depend on a large population of somatic stem cells (reviewed in Handberg-Thorsager et al., 2008). This feature, which, among bilaterians, is unique to planarian flatworms, means that planarians can serve as an in vivo Petri dish for the study and manipulation of stem cells in their natural environment. In recent years, the unique properties of planarians, combined with the development of new technologies and the genome sequencing of S. mediterranea (http://genome.wustl.edu/genomes), have sparked planarian research. The application of RNA interference (RNAi) for gene-specific knockdown in planarians (Sanchez Alvarado and Newmark, 1999; Newmark et al., 2003) allowed identification of several genes and signal transduction pathways that regulate different aspects of regeneration, such as polarity and patterning, and stem cell proliferation, maintenance and differentiation (Guo et al., 2006; Oviedo et al., 2008; Adell et al., 2009; Rink et al., 2009; Felix and Aboobaker, 2010; Fernandez-Taboada et al., 2010; Scimone et al., 2010). The amenability to efficient RNAi treatments, rapid development of clear phenotypes and established cell biological readouts, combined with new post-genomic technologies, make planarians an outstanding tool for gene discovery and can reveal unidentified functions of known and unknown genes involved in human regeneration, development and disease. Table 1 summarises several planarian genomic regions that have significant similarity to human disease-related genes. In this Primer article, we review the state-of-the-art of planarian research, focusing on stem cells, neural regeneration and reestablishment of polarity, and discuss how the knowledge gained from planarian research might be translated to higher organisms."
+    },
+    {
+      "n": 3,
+      "titulo": "Neuropeptide Signaling Promotes Stem-Cell Driven Regeneration in Planarians | bioRxiv",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.10.758126v1.full-text",
+      "dominio": "biorxiv.org",
+      "trecho": "Neuropeptide Signaling Promotes Stem-Cell Driven Regeneration in Planarians Abstract Our work indicates that diverse neuropeptides regulate endogenous pluripotent stem cells during homeostasis and in robust regeneration. Our data supports a key role for neuropeptide signaling in planarians to promote a pro-regenerative state, which could be valuable to mimic in regenerative therapies. Significance Statement Planarians possess pluripotent stem cells that give rise to all cell types in regeneration and homeostasis. [...] Introduction Planarians regenerate through the action of a population of pluripotent stem cells called neoblasts (Wagner et al., 2011). These stem cells give rise to all adult cell types in the planarian and replace missing tissue after injury (Wagner et al., 2011). Hints that the planarian nervous system promotes the function of stem cells, exist. For example, sub-lethal ",
+      "completo": "bioRxiv Neuropeptide Signaling Promotes Stem-Cell Driven Regeneration in Planarians Loading Abstract Neurons and neuroendocrine cells produce neuropeptides, which act as long-range signals to modulate organismal state and physiological function. In a few cases, neuropeptides have been thought to promote regeneration, but understanding this connection has been difficult due to the relatively poor regenerative capacity of most traditional model organisms. To test whether neuropeptides drive robust regeneration, we used the highly regenerative asexual planarian flatworm as a model. We began by investigating enzymes that cleave and process pre-propeptides to produce bioactive neuropeptides. We characterized 12 putative neuropeptide-processing enzymes and identified three enzymes, prohormone convertase 2 (pc2), carboxypeptidase E (CPE), and peptidylglycine alpha-hydroxylating monooxygenase (PHM-1) that regulate regeneration through their effects on stem cell differentiation and maintenance. We then investigated 51 of the 52 known neuropeptide-encoding genes in planarians, finding that 16 of these genes promote efficient regeneration and/or stem cell function. Our work indicates that diverse neuropeptides regulate endogenous pluripotent stem cells during homeostasis and in robust regeneration. Our data supports a key role for neuropeptide signaling in planarians to promote a pro-regenerative state, which could be valuable to mimic in regenerative therapies. Significance Statement Planarians possess pluripotent stem cells that give rise to all cell types in regeneration and homeostasis. Importantly, the signaling pathways that control stem cell behaviors in planarians, particularly after injury, are poorly understood. We here test the hypothesis that the planarian nervous system is the source of key signals that allow proper planarian regeneration to occur. Our work further reveals that the planarian nervous system promotes signaling for tissue renewal and stem cell control through a diverse group of neuropeptides. Introduction After injury, regeneration allows cells, tissues, or organs to be replaced to restore organismal health and function. In many organisms, the nervous system itself influences regenerative state. Famously, in newts and axolotls, Schwann cells produce anterior gradient protein to aid in limb regeneration (Kumar, 2012). Similarly, innervation of the fin is critical for regenerative success in Zebrafish (Simões et al., 2014). On the other hand, neurons are largely dispensable for regeneration in Hydra and in the early larval Xenopus limb, but even in these cases neurons facilitate an optimal signaling environment to expedite regeneration (Filoni et al., 1999; Marcum & Campbell, 1978; Pirotte et al., 2016). Taken together, neurons play diverse roles in regeneration across animal phyla, but the specific mechanisms through which neurons influence regeneration are often uncharacterized, and the universality of neuronal control of regeneration is not yet clear, particularly in systems capable of whole-body regeneration. Freshwater flatworms called planarians have emerged as an outstanding model for discovery and elucidation of cell signaling pathways that impact robust whole-body regeneration. Planarians regenerate through the action of a population of pluripotent stem cells called neoblasts (Wagner et al., 2011). These stem cells give rise to all adult cell types in the planarian and replace missing tissue after injury (Wagner et al., 2011). Hints that the planarian nervous system promotes the function of stem cells, exist. For example, sub-lethal irradiation of planarians showed surviving stem cells preferentially nestled near the nervous system (Rossi et al., 2018). Some signaling molecules expressed in planarian neurons also modulate stem cell function, including Neuregulin-7, which modulates the symmetry of stem cell division (Lei et al., 2016). Still, how and whether the planarian nervous system influences stem ce"
+    },
+    {
+      "n": 4,
+      "titulo": "Frontiers | A Brain Unfixed: Unlimited Neurogenesis and Regeneration of the Adult Planarian Nervous System",
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2017.00289/full",
+      "dominio": "frontiersin.org",
+      "trecho": "Abstract The freshwater planarian (flatworm) is an invertebrate model system that challenges this dogma. The planarian possesses a brain containing several thousand neurons with very high rates of cell turnover (homeostasis), which can also be fully regenerated de novo from injury in just 7 days. Both homeostasis and regeneration depend on the activity of a large population of adult stem cells, called neoblasts, throughout the planarian body. [...] Introduction Figure 1 Planarians owe their regenerative ability and neuronal turnover (homeostasis) to a large population of somatic stem cells, called “neoblasts,” which populate the mesenchyme of the worm and account for ~20% of all cells in the animal (Baguñà et al., 1989; Sánchez Alvarado and Kang, 2005; Baguñà, 2012; Zhu and Pearson, 2016; Figure 1). As far as has been examined, every tissue in the adult animal undergoes some level of tur",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Clonogenic Neoblasts Are Pluripotent Adult Stem Cells That Underlie Planarian Regeneration | Science",
+      "url": "https://www.science.org/doi/abs/10.1126/science.1203983?adobe_mc=MCMID%3D37000037841860946489208149054056839995%7CMCORGID%3D242B6472541199F70A4C98A6%2540AdobeOrg%7CTS%3D1711152000",
+      "dominio": "science.org",
+      "trecho": "Register and access this article for free These clonogenic neoblasts (cNeoblasts) produce cells that differentiate into neuronal, intestinal, and other known postmitotic cell types and are distributed throughout the body. Single transplanted cNeoblasts restored regeneration in lethally irradiated hosts. We conclude that broadly distributed, adult pluripotent stem cells underlie the remarkable regenerative abilities of planarians. View all access options to continue reading this article. File (1203983.wagner.som.pdf) 1",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "A Brain Unfixed: Unlimited Neurogenesis and Regeneration of the Adult Planarian Nervous System",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5441136",
+      "dominio": "pmc.ncbi.nlm.nih.gov",
+      "trecho": "A Brain Unfixed: Unlimited Neurogenesis and Regeneration of the Adult Planarian Nervous System Abstract The planarian possesses a brain containing several thousand neurons with very high rates of cell turnover (homeostasis), which can also be fully regenerated de novo from injury in just 7 days. Both homeostasis and regeneration depend on the activity of a large population of adult stem cells, called neoblasts, throughout the planarian body. Thus, much effort has been put forth to understand how the flatworm can continually give rise to the diversity of cell types found in the adult brain. [...] Introduction Figure 1 · Adult neurons are born continuously in the adult flatworm from a large population of adult stem cells. (A) Fluorescent in situ hybridization (FISH) of planarian adult stem cells (neoblasts) as marked by piwi-1. Neoblasts span the entire length of the body except for the re",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "The planarian flatworm: an in vivo model for stem cell biology and nervous system regeneration | Disease Models & Mechanisms | The Company of Biologists",
+      "url": "https://journals.biologists.com/dmm/article/4/1/12/53435/The-planarian-flatworm-an-in-vivo-model-for-stem",
+      "dominio": "journals.biologists.com",
+      "trecho": "Planarians: performing artists of nervous system regeneration Even more spectacularly, they can regenerate a whole brain de novo within a few days. Planarian brain regeneration can be divided into three major processes (Cebrià et al., 2002c). Inside the newly formed blastema, a brain rudiment can be detected within 1 day after head amputation (step 1; Fig. 1B). This rudiment grows and develops into the properly patterned brain (step 2). In the third step, old and new nervous tissues connect, and function is recovered after 4–7 days (step 3). [...] Planarian brain regeneration. The CNS of the planarian D. japonica, visualized by whole-mount in situ hybridization against a pan-neural marker (a receptor protein tyrosine phosphatase) (Cebrià et al., 2002c) in intact (A) and regenerating (B) animals. Planarians were decapitated (dashed line in A) and allowed to regenerate for the indicated ti",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Como esse verme regenera o próprio cérebro?",
+    "gancho_tela": "Cérebro novo em dias",
+    "assunto_visual": "a flatworm",
+    "gancho_imagem_prompt": "a flatworm on a wet stone close up",
+    "cenas": [
+      {
+        "fala": "As planárias são vermes chatos capazes de regenerar qualquer parte do corpo.",
+        "tela": "Qualquer parte do corpo",
+        "imagem_prompt": "a flatworm on green moss"
+      },
+      {
+        "fala": "Isso inclui o sistema nervoso central e o cérebro.",
+        "tela": "Até o cérebro",
+        "imagem_prompt": "a flatworm underwater on sandy bottom"
+      },
+      {
+        "fala": "O cérebro da planária se regenera completamente de forma nova a partir de uma lesão em poucos dias.",
+        "tela": "Em poucos dias",
+        "imagem_prompt": "a flatworm on a dark wet leaf"
+      },
+      {
+        "fala": "Tudo isso acontece graças a uma grande população de células-tronco adultas chamadas neoblastos.",
+        "tela": "Células-tronco neoblastos",
+        "imagem_prompt": "a flatworm on a wet wooden log"
+      },
+      {
+        "fala": "Esses neoblastos ficam distribuídos por todo o corpo do verme.",
+        "tela": "Por todo o corpo",
+        "imagem_prompt": "a flatworm on a grey pebble"
+      }
+    ],
+    "fechamento_fala": "Já imaginou perder o cérebro e crescer outro?",
+    "fechamento_tela": "Crescer outro cérebro",
+    "titulo": "O verme chato que regenera o cérebro em dias",
+    "descricao": "As planárias são vermes chatos que regeneram o cérebro completo em poucos dias graças aos neoblastos.",
+    "pergunta": "Você conhecia esse verme? 👇",
+    "hashtags": [
+      "planaria",
+      "ciencia",
+      "biologia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "As planárias são vermes chatos que regeneram o cérebro completo em poucos dias graças aos neoblastos.\n\nFontes:\n• science.gov — https://www.science.gov/topicpages/c/controls+planarian+regeneration.html\n• pmc.ncbi.nlm.nih.gov — https://pmc.ncbi.nlm.nih.gov/articles/PMC3014342\n• frontiersin.org — https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2017.00289/full\n• science.org — https://www.science.org/doi/abs/10.1126/science.1203983?adobe_mc=MCMID%3D37000037841860946489208149054056839995%7CMCORGID%3D242B6472541199F70A4C98A6%2540AdobeOrg%7CTS%3D1711152000\n• pmc.ncbi.nlm.nih.gov — https://pmc.ncbi.nlm.nih.gov/articles/PMC5441136\n• journals.biologists.com — https://journals.biologists.com/dmm/article/4/1/12/53435/The-planarian-flatworm-an-in-vivo-model-for-stem\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#planaria #ciencia #biologia #curiosidades",
+    "serie": "Arquivo Bicho"
+  },
+  "duracao_estimada": 32,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-14T03:58:08.303Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-14T03:59:24.298Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- modelo \"Su"
+    },
+    {
+      "ts": "2026-12-14T03:59:28.956Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-14T04:00:23.217Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-14T04:00:23.218Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 1,
+    "em": "2026-12-14T03:59:28.956Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-14T04:00:23.217Z",
+  "producao_pedida": "2026-12-14T04:00:23.217Z"
+}
