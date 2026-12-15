@@ -1,7 +1,7 @@
 {
   "id": "S261213-1",
   "criada_em": "2026-12-13T13:44:34.440Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "O cérebro das abelhas e reconhecimento",
   "categoria": "animais",
   "nota": 9,
@@ -191,6 +191,18 @@
     {
       "ts": "2026-12-15T13:37:18.200Z",
       "acao": "revisor: refazer vídeo (no vídeo: A no segundo 0 a imagem mostra um polvo animado sobreposto que não faz sentido no tema de abelhas.)"
+    },
+    {
+      "ts": "2026-12-15T13:50:06.386Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-15T13:50:06.395Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-15T13:50:06.399Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -215,5 +227,39 @@
       "gancho: a honeybee resting on a wooden surface, close-up, macro photography"
     ],
     "sem_acervo": false
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-15T13:50:06.386Z",
+    "duracao": 30.533333,
+    "tamanho_mb": 6.2,
+    "file_id": "BAACAgEAAxkDAAICBmshRY02FcuZ-7PlCVNOMHOh5d1pAAJLCQACUVkQRc-N4-fvmBdqPQQ",
+    "telegram_msg": 518,
+    "prompts": [
+      "a honeybee resting on a wooden surface, close-up, macro photography",
+      "a honeybee next to a small printed photograph of a human face on a white table",
+      "a honeybee near a tiny drop of sugar syrup on a wooden board",
+      "two different printed photographs of human faces side by side on a clean surface",
+      "a honeybee crawling near a small white sugar cube on a wooden table"
+    ],
+    "minutos_producao": 1.7,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-alegre.mp3",
+      "id": "propria-alegre",
+      "titulo": "Sabia Não? — alegre",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "ukulele com palmas (116 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [],
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-15T13:50:06.395Z"
+  },
+  "mensagens": [
+    518
+  ]
 }
