@@ -126,7 +126,7 @@
       {
         "fala": "As planárias são vermes chatos capazes de regenerar qualquer parte do corpo.",
         "tela": "Qualquer parte do corpo",
-        "imagem_prompt": "a flatworm on green moss"
+        "imagem_prompt": "a real planaria flatworm crawling on green moss"
       },
       {
         "fala": "Isso inclui o sistema nervoso central e o cérebro.",
@@ -136,7 +136,7 @@
       {
         "fala": "O cérebro da planária se regenera completamente de forma nova a partir de uma lesão em poucos dias.",
         "tela": "Em poucos dias",
-        "imagem_prompt": "a flatworm on a dark wet leaf"
+        "imagem_prompt": "a real planaria flatworm on a dark wet leaf"
       },
       {
         "fala": "Tudo isso acontece graças a uma grande população de células-tronco adultas chamadas neoblastos.",
@@ -146,7 +146,7 @@
       {
         "fala": "Esses neoblastos ficam distribuídos por todo o corpo do verme.",
         "tela": "Por todo o corpo",
-        "imagem_prompt": "a flatworm on a grey pebble"
+        "imagem_prompt": "a real planaria flatworm crawling on a grey pebble"
       }
     ],
     "fechamento_fala": "Já imaginou perder o cérebro e crescer outro?",
@@ -190,6 +190,10 @@
     {
       "ts": "2026-12-15T13:27:38.073Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: apareceu lagarta no lugar de verme-plano · imagem com defeito depois da conferência: cena 3: aparece)"
+    },
+    {
+      "ts": "2026-12-15T13:47:06.089Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Aos 4s, a imagem mostra uma minhoca segmentada em vez de uma planária. · no vídeo: Aos 13s, a imagem mostra uma lagarta segmentada em vez de)"
     }
   ],
   "revisor": {
@@ -203,15 +207,20 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-14T04:00:23.217Z",
-  "producao_pedida": "2026-12-15T13:27:38.073Z",
+  "producao_pedida": "2026-12-15T13:47:06.089Z",
   "serie_numero": 14,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "imagem com defeito depois da conferência: cena 1: apareceu lagarta no lugar de verme-plano",
-      "imagem com defeito depois da conferência: cena 3: apareceu outra especie de bicho no lugar da planaria"
+      "no vídeo: Aos 4s, a imagem mostra uma minhoca segmentada em vez de uma planária.",
+      "no vídeo: Aos 13s, a imagem mostra uma lagarta segmentada em vez de uma planária.",
+      "no vídeo: Aos 27s, a imagem mostra uma minhoca segmentada em vez de uma planária."
     ],
-    "trocas": [],
+    "trocas": [
+      "cena 1: a real planaria flatworm crawling on green moss",
+      "cena 3: a real planaria flatworm on a dark wet leaf",
+      "cena 5: a real planaria flatworm crawling on a grey pebble"
+    ],
     "sem_acervo": false
   }
 }
