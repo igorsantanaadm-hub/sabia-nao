@@ -26,6 +26,55 @@ t('config.yml: edições no formato HH:MM (10h e 19h, todo dia) e revisor com mo
   assert.ok(require('./revisor').MODOS.includes(cfg.revisor), 'revisor: sozinho, sombra ou desligado');
 });
 
+t('banco de temas: o arquivo lê, as categorias batem com o config.yml e o rodízio não repete', () => {
+  const pt = require('./pautas');
+  const banco = pt.lerBanco();
+  assert.ok(Object.keys(banco).length, 'banco_temas.yml vazio ou com erro de formato');
+  for (const cat of Object.keys(banco)) assert.ok(cfg.categorias.includes(cat), 'categoria "' + cat + '" do banco_temas.yml não existe no config.yml');
+  const b = { animais: ['Zebra', 'Preguiça'], comida: ['Cebola'], espaço: ['Lua'] };
+  // nada usado: 1 de cada categoria, na ordem do arquivo
+  assert.deepStrictEqual(pt.temasDoBanco(b, [], 2), [{ tema: 'Zebra', categoria: 'animais' }, { tema: 'Cebola', categoria: 'comida' }]);
+  // animais e comida já saíram: começa pelo espaço (mais tempo sem tema) e pega o próximo bicho; "zébra" = "Zebra"
+  const reg = [{ origem: 'banco', tema: 'zébra', categoria: 'animais' }, { origem: 'banco', tema: 'Cebola', categoria: 'comida' }];
+  assert.deepStrictEqual(pt.temasDoBanco(b, reg, 2), [{ tema: 'Lua', categoria: 'espaço' }, { tema: 'Preguiça', categoria: 'animais' }]);
+  // tema sugerido por /tema com o mesmo nome não conta como usado do banco
+  assert.strictEqual(pt.temasDoBanco(b, [{ origem: 'você', tema: 'Zebra' }], 1)[0].tema, 'Zebra');
+  assert.strictEqual(pt.temasRestantes(b, reg), 2);
+  assert.deepStrictEqual(pt.temasDoBanco(b, [], 0), [], 'banco_por_rodada: 0 desliga');
+  assert.deepStrictEqual(pt.temasDoBanco({}, [], 2), [], 'sem banco, segue só com a IA');
+});
+
+t('banco de temas: desempenho por vídeo, cotas por categoria e conferência do que a IA propõe', () => {
+  const bc = require('./banco');
+  // métricas são fotos ao longo do tempo: vale o maior número de cada rede, somando as redes
+  const met = [
+    { video_id: 'A', rede: 'instagram', categoria: 'animais', titulo: 'Caracol', views: 50 },
+    { video_id: 'A', rede: 'instagram', categoria: 'animais', titulo: 'Caracol', views: 300 },
+    { video_id: 'A', rede: 'youtube', categoria: 'animais', titulo: 'Caracol', numeros: { visualizacoes: 700 } },
+    { video_id: 'B', rede: 'facebook', categoria: 'espaço', titulo: 'Lua', fb_reels_total_plays: 10 },
+    { video_id: 'C', rede: 'tiktok', categoria: 'espaço', titulo: 'Sol', erro: 'ainda não saiu' },
+  ];
+  const vids = bc.desempenhoPorVideo(met);
+  assert.deepStrictEqual(vids.map(v => [v.id, v.views]), [['A', 1000], ['B', 10]]);
+  // quem rende mais ganha mais; todas ganham pelo menos 1; categoria sem dado entra pela média geral; a soma bate
+  const cotas = bc.cotasPorCategoria(vids, ['animais', 'espaço', 'comida'], 12);
+  assert.strictEqual(Object.values(cotas).reduce((s, x) => s + x, 0), 12);
+  assert.ok(cotas.animais > cotas.comida && cotas.comida > cotas.espaço && cotas.espaço >= 1, JSON.stringify(cotas));
+  assert.deepStrictEqual(bc.cotasPorCategoria([], ['a', 'b'], 4), { a: 2, b: 2 }, 'sem métricas: divide igual');
+  // o código confere: categoria, tamanho, repetição (com e sem acento), palavra proibida e cota
+  const aceitos = bc.filtrarNovos([
+    { categoria: 'animais', tema: 'Por que o tatu vira uma bola' },
+    { categoria: 'animais', tema: 'Por que o tatú vira uma bola' },
+    { categoria: 'animais', tema: 'O sapo que congela no inverno e volta a viver' },
+    { categoria: 'animais', tema: 'Terceiro bicho que passaria da cota' },
+    { categoria: 'futebol', tema: 'Categoria que não existe no canal' },
+    { categoria: 'comida', tema: 'curto' },
+    { categoria: 'comida', tema: 'Comida que cura a gripe em um dia' },
+    { categoria: 'comida', tema: 'Por que a zebra tem listras' },
+  ], { categorias: ['animais', 'comida'], cotas: { animais: 2, comida: 5 }, jaExistem: ['Por que a zebra tem listras'], proibidas: ['cura'] });
+  assert.deepStrictEqual(aceitos.map(x => x.tema), ['Por que o tatu vira uma bola', 'O sapo que congela no inverno e volta a viver']);
+});
+
 t('ID da pauta: padrão S<AAMMDD>-<n> no dia de Brasília', () => {
   assert.strictEqual(c.novoId(2, new Date('2026-11-20T15:00:00Z')), 'S261120-2');
   assert.strictEqual(c.novoId(1, new Date('2026-11-21T01:30:00Z')), 'S261120-1');  // 22h30 do dia 20 em Brasília
@@ -1523,5 +1572,34 @@ async function testesFotos() {
   });
 }
 
-testesAssincronos().then(testesFotos).then(() => console.log('\n' + n + ' testes passaram.'))
+async function testesBancoAuto() {
+  const bc = require('./banco');
+  const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'banco-'));
+  const seu = path.join(pasta, 'seu.yml'), auto = path.join(pasta, 'auto.yml');
+  fs.writeFileSync(seu, 'animais:\n  - Por que a zebra tem listras\n');
+  fs.writeFileSync(auto, 'animais:\n  - Tema velho do robo que ja saiu\n  - Tema do robo ainda guardado\n');
+  const registros = [{ origem: 'banco', tema: 'Tema velho do robo que ja saiu', categoria: 'animais' }];
+  const cfgB = { categorias: ['animais', 'comida'], banco_minimo: 5, banco_lote: 4, palavras_proibidas: [] };
+  let pedidos = 0, pedidoTexto = '';
+  const gemini = async (cfgX, sistema, pedido) => { pedidos++; pedidoTexto = pedido;
+    return { temas: [{ categoria: 'animais', tema: 'O sapo que congela no inverno' }, { categoria: 'comida', tema: 'Por que a cebola faz chorar' },
+      { categoria: 'comida', tema: 'Por que a zebra tem listras' }] }; };
+  const r1 = await bc.reabastecer(cfgB, { registros, metricas: [], gemini, arquivo: seu, arquivoAuto: auto });
+  assert.strictEqual(pedidos, 1, 'sobraram 2 (< 5): pediu um lote');
+  assert.ok(pedidoTexto.includes('animais: 2') && pedidoTexto.includes('Por que a zebra tem listras'), 'pedido leva as cotas e o que já existe');
+  assert.deepStrictEqual(r1.novos.map(x => x.tema), ['O sapo que congela no inverno', 'Por que a cebola faz chorar'], 'repetido do seu banco não entra');
+  const gravado = bc.lerArquivo(auto);
+  assert.deepStrictEqual(gravado, { animais: ['Tema do robo ainda guardado', 'O sapo que congela no inverno'], comida: ['Por que a cebola faz chorar'] },
+    'tira o que já saiu e acrescenta os novos');
+  assert.strictEqual(fs.readFileSync(seu, 'utf8'), 'animais:\n  - Por que a zebra tem listras\n', 'o seu arquivo nunca muda');
+  assert.deepStrictEqual(bc.lerBanco(seu, auto).animais[0], 'Por que a zebra tem listras', 'os seus saem primeiro');
+  // banco cheio: não chama a IA
+  await bc.reabastecer(Object.assign({}, cfgB, { banco_minimo: 2 }), { registros, metricas: [], gemini, arquivo: seu, arquivoAuto: auto });
+  await bc.reabastecer(Object.assign({}, cfgB, { banco_minimo: 0 }), { registros, metricas: [], gemini, arquivo: seu, arquivoAuto: auto });
+  assert.strictEqual(pedidos, 1, 'banco com o suficiente (ou banco_minimo: 0): não gasta IA');
+  fs.rmSync(pasta, { recursive: true, force: true });
+  n++; console.log('✅ banco de temas: reabastece sozinho quando acaba, sem mexer no seu arquivo');
+}
+
+testesAssincronos().then(testesBancoAuto).then(testesFotos).then(() => console.log('\n' + n + ' testes passaram.'))
   .catch(e => { console.error('❌ ' + ((e && e.stack) || e)); process.exit(1); });

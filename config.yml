@@ -11,6 +11,9 @@ pausa_ia_seg: 4                   # pausa entre chamadas à IA (evita o limite p
 pautas_por_dia: 3                 # quantas pautas checadas chegam no Telegram de manhã
 ideias_por_dia: 10                # quantas ideias a IA propõe antes da triagem
 memoria_dias: 60                  # não repete assunto já usado nos últimos X dias
+banco_por_rodada: 2               # 15/12: quantos temas do banco_temas.yml entram em cada rodada (0 = não usa o banco)
+banco_minimo: 10                  # 15/12: sobrou menos que isso no banco? o robô gera temas novos sozinho, pelas métricas (0 = não gera)
+banco_lote: 24                    # quantos temas ele gera de cada vez (divididos por categoria, mais para as que rendem mais)
 
 # Categorias fixas (organizam o banco de fatos e, no futuro, os livros)
 categorias:

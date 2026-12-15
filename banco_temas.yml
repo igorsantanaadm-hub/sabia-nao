@@ -1,0 +1,77 @@
+# 📚 BANCO DE TEMAS DO SABIA NÃO? (15/12/2026)
+# Temas guardados com antecedência: é aqui que entra o "dia de planejar".
+# A cada rodada (6h07) o robô pega até 2 temas daqui (config.yml → banco_por_rodada), um de cada categoria,
+# começando pela categoria que está há mais tempo sem tema do banco. O tema passa pela mesma checagem de sempre:
+# se não achar fonte, sai e o robô segue com as ideias da IA.
+#
+# Como mexer (pelo site do GitHub, no lápis ✏️):
+#   - Acrescente um tema por linha, começando com "  - " (dois espaços, traço, espaço).
+#   - Escreva como uma pergunta ou assunto curto. Não precisa ter o fato: o robô pesquisa.
+#   - Tema que já saiu não sai de novo (o robô anota em dados/temas.jsonl, com origem "banco"). Pode deixar aqui ou apagar.
+#   - O nome da categoria tem que ser igual ao do config.yml.
+#   - Não precisa reabastecer: quando sobram menos de 10 (config.yml → banco_minimo), o robô gera sozinho um lote de 24
+#     em dados/banco_auto.yml, com mais temas para as categorias que dão mais visualizações. Os seus daqui saem primeiro.
+#
+# Por que esses: na análise da semana (10/12) "objetos do dia a dia" e "animais" foram os melhores
+# (papel higiênico perfurado: 27x o normal no YouTube; caracol e pinguim: 3x no Instagram).
+# Por isso essas duas categorias têm mais temas.
+
+objetos do dia a dia:
+  - Por que as letras do teclado não ficam em ordem alfabética
+  - Quem inventou o zíper e por que ele demorou a pegar
+  - Por que a tampa da caneta tem um furinho
+  - Para que serve o bolsinho pequeno da calça jeans
+  - Por que os botões da camisa feminina ficam do outro lado
+  - Como surgiu o código de barras
+  - Por que a tomada brasileira tem três pinos
+  - Para que serve o furo no cabo da panela
+  - Por que a ponta da fita métrica é solta (e não está quebrada)
+
+animais:
+  - Por que a zebra tem listras
+  - O bicho-preguiça só desce da árvore para fazer cocô
+  - Vacas têm melhores amigas
+  - Tartarugas que respiram pelo bumbum
+  - Quantas vezes por minuto bate o coração de um beija-flor
+  - Formigas dormem?
+  - O pássaro que imita motosserra e alarme de carro
+  - Por que o gato traz bicho morto para o dono
+
+corpo humano:
+  - Por que a pele dos dedos enruga na água
+  - Por que o bocejo é contagioso
+  - Para que serve a impressão digital
+  - Por que dá soluço
+  - O estômago troca o próprio revestimento a cada poucos dias
+
+espaço:
+  - As pegadas dos astronautas na Lua podem durar milhões de anos
+  - Qual é o cheiro do espaço, segundo os astronautas
+  - O pôr do sol azul de outro planeta
+  - Quanto tempo a luz do Sol leva para chegar até a Terra
+
+história:
+  - De onde veio o costume de bater os copos no brinde
+  - Por que o domingo se chama domingo
+  - Os romanos usavam urina para lavar roupa
+  - Por que os soldados marcham com o pé esquerdo primeiro
+
+comida:
+  - Por que a cebola faz a gente chorar
+  - O pão francês não é francês
+  - Por que a pipoca estoura e o milho comum não
+  - De onde veio o nome brigadeiro
+  - Por que o abacate escurece depois de cortado
+
+Brasil:
+  - Por que o Rio de Janeiro se chama "rio" se não tem rio
+  - A pororoca, a onda que sobe o rio
+  - A ararinha-azul que sumiu da natureza e voltou
+  - Por que a bandeira do Brasil tem estrelas em posições exatas
+
+ciência do cotidiano:
+  - Por que dá para "ouvir o mar" numa concha
+  - Por que o pão fica duro de um dia para o outro
+  - Por que a água ferve mais rápido com a panela tampada
+  - Por que a tela do celular "esquece" o toque com luva
+  - Por que o espelho inverte esquerda e direita, mas não cima e baixo

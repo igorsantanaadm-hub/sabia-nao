@@ -28,6 +28,10 @@ function sugestoesPendentes() {
   return [...new Set(temas.filter(t => t.status === 'sugerida' && !usadas.has(t.tema)).map(t => t.tema))];
 }
 
+// Banco de temas (seu + o que o robô gera sozinho): robo/banco.js
+const banco_ = require('./banco');
+const { lerBanco, temasDoBanco, temasRestantes } = banco_;
+
 // Próximo número de pauta do dia (se o robô rodar duas vezes no mesmo dia, não repete ID)
 function proximoNumero(agora = new Date()) {
   const prefixo = c.novoId(0, agora).replace(/-0$/, '-');
@@ -272,9 +276,21 @@ async function principal() {
     // 1. ideias e triagem
     const usados = assuntosUsados(cfg);
     const sugestoes = sugestoesPendentes();
-    const lista = await ideias(cfg, usados, sugestoes);
+    // banco de temas: entra junto com as sugestões do /tema (banco_por_rodada: 0 desliga)
+    // banco acabando? o robô gera um lote novo a partir das métricas (se a IA falhar, segue com o que tiver)
+    try {
+      const rb = await banco_.reabastecer(cfg);
+      if (rb.novos.length) c.log('banco de temas reabastecido: ' + rb.novos.length + ' temas novos (' + Object.entries(rb.cotas).map(x => x.join(' ')).join(', ') + ')');
+    } catch (e) { c.log('reabastecer o banco de temas falhou (a rodada segue): ' + e.message.slice(0, 200)); }
+    const banco = lerBanco();
+    const registrosTemas = c.lerJsonl(c.ARQ.temas);
+    const doBanco = temasDoBanco(banco, registrosTemas, Number(cfg.banco_por_rodada ?? 2));
+    const restantes = temasRestantes(banco, registrosTemas) - doBanco.length;
+    if (Object.keys(banco).length) c.log('banco de temas: ' + doBanco.length + ' nesta rodada, ' + restantes + ' ainda guardados');
+    const lista = await ideias(cfg, usados, sugestoes.concat(doBanco.map(x => x.tema + ' (categoria: ' + x.categoria + ')')));
     for (const ideia of lista) if (ideia.sugestao_do_dono) { ideia.nota_surpresa = (+ideia.nota_surpresa || 0) + 3; ideia.origem = 'você'; }
     for (const t of sugestoes) c.acrescentarJsonl(c.ARQ.temas, { data: hoje, tema: t, origem: 'você', status: 'sugestao_usada' });
+    for (const x of doBanco) c.acrescentarJsonl(c.ARQ.temas, { data: hoje, tema: x.tema, categoria: x.categoria, origem: 'banco', status: 'sugestao_usada' });
     const { escolhidas, descartadas } = r.escolherCandidatas(lista, usados, cfg.categorias, 5);
     c.log(lista.length + ' ideias; ' + escolhidas.length + ' candidatas');
     for (const d of descartadas) c.acrescentarJsonl(c.ARQ.temas, { data: hoje, tema: d.tema, categoria: d.categoria, fato: d.fato, nota: d.nota, origem: d.origem || 'ia', status: 'descartada', motivo: d.motivo });
@@ -334,5 +350,5 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { formatarPauta, BOTOES, entregar, escrever, revisar, refazerRoteiro, assuntosUsados, sugestoesPendentes, proximoNumero, jaTemPautasDoDia,
+module.exports = { lerBanco, temasDoBanco, temasRestantes, formatarPauta, BOTOES, entregar, escrever, revisar, refazerRoteiro, assuntosUsados, sugestoesPendentes, proximoNumero, jaTemPautasDoDia,
   pesquisarFontes, checar, montarPauta };
