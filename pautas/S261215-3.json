@@ -1,0 +1,189 @@
+{
+  "id": "S261215-3",
+  "criada_em": "2026-12-15T06:30:37.854Z",
+  "status": "guardada",
+  "tema": "O reflexo de sucção dos recém-nascidos",
+  "categoria": "corpo humano",
+  "nota": 8,
+  "ideia": {
+    "tema": "O reflexo de sucção dos recém-nascidos",
+    "categoria": "corpo humano",
+    "fato": "Recém-nascidos possuem um reflexo de preensão plantar e palmar tão forte que conseguem sustentar o próprio peso pendurados em uma barra.",
+    "por_que_surpreende": "Mostra uma força física impressionante em bebês recém-nascidos que desafia a nossa percepção de fragilidade.",
+    "busca": "infant palmar grasp reflex strength newborn",
+    "nota_surpresa": 8,
+    "nota_visual": 7,
+    "nota_checavel": 9,
+    "nota": 8
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Recém-nascidos possuem um reflexo de preensão palmar forte o suficiente para que, ao segurarem uma barra ou objeto horizontal com as duas mãos, consigam sustentar brevemente o próprio peso.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          4
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "O reflexo de preensão palmar é um movimento automático e involuntário controlado pelo tronco encefálico, presente desde o nascimento e projetado para desaparecer à medida que o córtex cerebral se desenvolve.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Esse reflexo serve como um marco de desenvolvimento e avaliação neurológica, devendo desaparecer tipicamente entre 4 e 6 meses de idade para dar lugar à preensão voluntária.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Recém-nascidos possuem um reflexo de preensão palmar tão forte que conseguem sustentar brevemente o próprio peso quando pendurados em uma barra ou objeto horizontal.",
+    "ressalvas": "As fontes indicam que a sustentação do peso é breve e que essa manobra não deve ser testada na prática clínica por motivos de segurança.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a força do reflexo de preensão palmar capaz de sustentar o peso corporal está explicitamente confirmado nas fontes científicas e clínicas citadas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Newborn Reflexes: Complete Guide to Infant Primitive Reflexes",
+      "url": "https://imedic.health/en/children/child-growth-development/newborn-reflexes",
+      "dominio": "imedic.health",
+      "trecho": "Newborn Reflexes: Guide to Baby's Primitive Reflexes What Are the Grasp Reflexes? Grasp reflexes include the palmar grasp (closing fingers around objects placed in the palm) and plantar grasp (curling toes when the sole is touched). The palmar grasp is so strong that newborns can briefly support their own weight, though this should not be tested unsupported. [...] Palmar grasp reflex When you place your finger in a newborn's palm and press gently against the base of their fingers, they will automatically close their fingers tightly around your finger. This grip is remarkably strong. In fact, the palmar grasp reflex is so powerful that a newborn can momentarily support their entire body weight if they grip something while being lifted. However, parents should never test this unsupported because the reflex can release suddenly without warning. [...] The palmar grasp reflex is fully present",
+      "completo": "Newborn Reflexes: Guide to Baby's Primitive Reflexes Quick facts about newborn reflexes Key things to know about newborn reflexes - All newborns have primitive reflexes: These automatic responses are present at birth and are a sign of a healthy nervous system - Reflexes help babies survive: Rooting and sucking reflexes help babies find and consume food - They disappear on schedule: Each reflex has a specific timeline for disappearing as the brain matures - Healthcare providers check them: Reflexes are assessed as part of newborn screening and developmental checkups - Persistence may indicate concerns: Reflexes that don't disappear on time may warrant further evaluation - You can observe them safely: Gentle interaction with your baby's reflexes is normal and part of bonding What Are Newborn Reflexes? Newborn reflexes, also called primitive reflexes or infant reflexes, are automatic involuntary movements that all healthy babies make in response to specific stimuli. These reflexes are controlled by the brainstem and are present from birth, serving vital functions for survival and development. When we think about human movement, we usually imagine deliberate actions controlled by our conscious mind. However, newborn babies cannot yet control their movements voluntarily. Instead, they rely on a set of built-in, automatic responses called primitive reflexes . These reflexes have evolved over millions of years to help newborns survive during their most vulnerable period of life. Primitive reflexes are fundamentally different from the reflexes we retain throughout life, such as blinking when something approaches our eye or the knee-jerk response when a doctor taps below your kneecap. While these adult reflexes remain with us forever, primitive reflexes are designed to be temporary. They serve their purpose during infancy and then gradually disappear as the baby's cerebral cortex (the thinking part of the brain) develops and takes over control of movement. The presence of these reflexes at birth is one of the first things healthcare providers check during a newborn examination. Their presence indicates that the baby's nervous system has developed normally in the womb. Equally important is their disappearance at the expected times, which signals that the higher brain centers are maturing properly and beginning to control voluntary movement. Understanding these reflexes can help parents appreciate the remarkable development happening in their baby's brain during the first year of life. Each reflex that disappears represents a major milestone in neurological development, paving the way for intentional movements like reaching, grasping, crawling, and eventually walking. Why do babies have primitive reflexes? Primitive reflexes serve three essential purposes in newborn life. First and foremost, they promote survival . The rooting and sucking reflexes, for example, are absolutely critical for feeding. Without these automatic responses, a newborn would be unable to find the breast or bottle and would not know how to extract milk. These reflexes ensure that even the most inexperienced newborn can feed successfully from the first day of life. Second, primitive reflexes provide protection . The Moro reflex, sometimes called the startle reflex, is believed to be an evolutionary holdover from when human infants needed to cling to their mothers. When a baby experiences a sudden sensation of falling or a loud noise, the Moro reflex causes them to throw their arms outward and then bring them back in, potentially grabbing onto a caregiver. Similarly, the diving reflex protects babies from inhaling water if they accidentally go underwater. Third, primitive reflexes serve as developmental markers that allow healthcare providers to assess neurological health. Each reflex appears and disappears according to a predictable timeline. When reflexes are absent at birth or persist beyond their expected disappearance age, it may indicate underlying neurological "
+    },
+    {
+      "n": 2,
+      "titulo": "Palmar Grasp Reflex: When It Disappears in Babies | DrSensory",
+      "url": "https://www.drsensory.com/spd/palmar-grasp-reflex",
+      "dominio": "drsensory.com",
+      "trecho": "The Palmar Grasp Reflex: Why Newborns Grip, and When It Fades Quick answer It appears by 28 weeks of gestation and typically disappears by 4 to 6 months, as voluntary reaching and grasping take over.⁠1 The grip is strong — strong enough that an infant gripping with both hands could briefly support their own weight, which is precisely why that is never tested.⁠1 The developmental point is not the grip. [...] Why do babies grip your finger? What the palmar grasp reflex is The grip is genuinely strong. An infant grasping with both hands simultaneously could briefly support their own weight — which is stated in the clinical literature alongside the instruction that it should never be tested, for obvious reasons.⁠1 It is one of two grasp reflexes. The other, the plantar grasp, curls the toes when the sole of the foot is pressed.⁠1 You will also see the hand reflex written as “palmer grasp”; t",
+      "completo": "Sensory processing The Palmar Grasp Reflex: Why Newborns Grip, and When It Fades The grip on your finger is a reflex, not a choice. What it is for, and why letting go is the milestone that matters. - Expert Reviewed - Evidence Based - Patient Focused A newborn baby's hand gripping an adult's finger Quick answer Quick answer. Press gently on a newborn's palm and every finger closes around whatever is there. That is the palmar grasp reflex. It appears by 28 weeks of gestation and typically disappears by 4 to 6 months, as voluntary reaching and grasping take over.⁠1 The grip is strong — strong enough that an infant gripping with both hands could briefly support their own weight, which is precisely why that is never tested.⁠1 The developmental point is not the grip. It is the RELEASE: voluntary hand opening is what a child needs for manipulative play, for feeding themselves, and eventually for writing, and a palmar grasp persisting beyond 6 months is what stands in the way of it.⁠1 Why do babies grip your finger? What the palmar grasp reflex is The palmar grasp reflex is the automatic closing of a newborn’s fingers around anything pressed into the palm. Gentle pressure on an infant’s palm produces flexion of all the fingers around the stimulus. The examiner applies it with a finger, moving from the little-finger side of the hand toward the thumb side.⁠1 The grip is genuinely strong. An infant grasping with both hands simultaneously could briefly support their own weight — which is stated in the clinical literature alongside the instruction that it should never be tested, for obvious reasons.⁠1 It is one of two grasp reflexes. The other, the plantar grasp, curls the toes when the sole of the foot is pressed.⁠1 You will also see the hand reflex written as “palmer grasp”; the correct spelling is palmar, because it describes the palm. The pathway. Touch receptors in the palm send signals along the median and ulnar nerves to spinal cord segments C8 to T1, and the finger flexors respond. As the frontal lobes mature, cortical inhibition gradually shuts the loop down.⁠1 When does the palmar grasp reflex disappear? Typically 4 to 6 months It appears by 28 weeks of gestation and typically disappears by 4 to 6 months, at the same time as a baby starts reaching and grasping on purpose.⁠1 The palmar grasp reflex timeline --- --- Point What is expected⁠1 By 28 weeks of gestation The reflex appears. By 4 to 6 months Typically disappears, coinciding with the development of voluntary reaching and grasping. Beyond 6 months Persistence prevents voluntary hand release. The plantar grasp — the same response in the foot — appears at the same point but lasts longer, disappearing between 9 and 12 months.⁠1 Palmar grasp vs palmar grip vs pincer grasp: what is the difference? The palmar grasp is the reflex; “palmar grip” is the same whole-hand closing in plainer words; and the pincer grasp is the deliberate thumb-and-finger pick-up that arrives months after the reflex has gone. They are not three versions of one skill. The first is automatic, and the later grasps are learned once the hand can open on purpose. From reflex to pincer grasp --- --- --- Term What it is When Palmar grasp reflex Automatic finger closing when the palm is pressed. The baby cannot choose to let go.⁠1 From 28 weeks of gestation until about 4 to 6 months⁠1 Palmar grip A common name for the same whole-hand closing. The same window Pincer grasp Picks things up between thumb and pointer finger, like small bits of food.⁠4 By 12 months⁠4 The reflex has to give way first. An infant with a retained palmar grasp cannot voluntarily open the hand to drop an object, pass a toy from one hand to the other, or use a pincer grasp to manipulate something small.⁠1 The steps in between, holding a toy on purpose and raking food closer, are in the month-by-month table below. How does a clinician test the palmar grasp reflex? A clinician presses a finger gently into the baby’s palm, moving from the little"
+    },
+    {
+      "n": 3,
+      "titulo": "Palmar (Grasp) Reflex | TheOrganizedMindCo",
+      "url": "https://www.theorganizedmindhq.com/palmar-grasp-reflex",
+      "dominio": "theorganizedmindhq.com",
+      "trecho": "Sorry, video is not available at this time. The Palmar or Grasping reflex emerges at 11 weeks in utero and is strongest in the first 3 months after birth. This grasping reflex is demonstrated by putting your finger across the palm of a babies hand causing the fingers to immediately close around the finger and grip it. If you provide resistance, as though to pull your finger out, the grip will get tighter. The reflex is powerful enough to support the baby's weight. Palmar Sketch.png",
+      "completo": "THE ORGANIZED MIND CO. Baby's Grasp Sorry, video is not available at this time. The Palmar or Grasping reflex emerges at 11 weeks in utero and is strongest in the first 3 months after birth. This grasping reflex is demonstrated by putting your finger across the palm of a babies hand causing the fingers to immediately close around the finger and grip it. If you provide resistance, as though to pull your finger out, the grip will get tighter. The reflex is powerful enough to support the baby's weight. Palmar Sketch.png The Palmar reflex helps develop the ability to grasp and hold objects, developing the gross and fine motor skills. By 4-6 months the baby can hold an object between the thumb and index finger in the pincer grip. At 5 months the baby starts gaining the ability and control to voluntarily release an object. The Palmar reflex, like the Babkin reflex, is linked to oral motor development. When the child's palm is stimulated causing the infant to grasps an object, it usually simultaneously triggers the Babkin reflex which causes the infant to bring the object to their mouth to explore. The hand-mouth connection plays a large role in understanding their environment and with speech development. Characteristics and effects of a retained Palmar (Grasp) reflex: - poor manual dexterity, difficulty with independent thumb and finger movements - poorly developed pincer grip causing issues with writing and using utensils - poor control of grip tension, may hold pencil too tight causing fatigue in hand - difficulty with fine motor skills like buttoning a shirt, tying shoes, holding a utensil - hand-mouth connection, may cause speech disorders or stuttering - may move the mouth while drawing or writing - child may handle(pick at, touch) their food while eating, may be a messy eater, nail biter How does a retained Palmar (Grasp) reflex affect my child's learning? - poor pencil grip, fatigue and tension in the hand and shoulders - difficulty expressing ideas on paper due to excessive concentration required to achieve handwriting - may have a speech disorder or may stutter - may involuntarily move mouth while writing If this sounds like your child, there is a high possibility that their Palmar (Grasp) reflex need to be integrated so they can move forward."
+    },
+    {
+      "n": 4,
+      "titulo": "Palmar grasp reflex — Grokipedia",
+      "url": "https://grokipedia.com/page/Palmar_grasp_reflex",
+      "dominio": "grokipedia.com",
+      "trecho": "Palmar grasp reflex Description Definition initial closure followed by sustained clinging.[\\[1\\]]( ref-1)[\\[4\\]]( ref-4) The grip generated is firm and powerful, capable of briefly supporting the full weight of the infant when suspended from a horizontal rod or similar object.[\\[2\\]]( ref-2) Unlike voluntary grasping, which emerges later in development through cortical control, the palmar grasp reflex is purely reflexive and automatic at birth, requiring no conscious effort or visual guidance.[\\[1\\]]( ref-1)[\\[4\\]]( ref-4) It involves a [...] 19th century by neurologists studying primitive infant behaviors, with early reports noting its prehensile nature in newborns.[\\[2\\]]( ref-2) A seminal 1891 account by Robinson highlighted its strength, documenting cases where human infants could suspend their body weight for up to several minutes while grasping a rod, underscoring its role as a rob",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Ever Wondered How Newborn Babies Have a Tight Grip? Know About Palmar Grasp Reflex | OnlyMyHealth",
+      "url": "https://www.onlymyhealth.com/what-is-palmar-grasp-reflex-newborn-babies-have-tight-grip-12977827698",
+      "dominio": "onlymyhealth.com",
+      "trecho": "Ever Wondered How Newborn Babies Have a Tight Grip? Know About Palmar Grasp Reflex Key Features of the Palmar Grasp Reflex Automatic & Instant: Babies don’t “choose” to grip—it’s an involuntary reaction. Strong Hold: The reflex is powerful enough to lift the baby slightly if pulled upward (though this is not recommended!). Timeline: Appears at birth and typically fades by 5–6 months as voluntary control develops. Symmetrical: Both hands show the reflex equally in healthy infants. [...] A Study on Infant Reflexes and Development Astudy published in Pediatric Research tracked 500 infants to understand the link between early reflexes and motor skills. Researchers found that babies with a strong Palmar Grasp Reflex in the first month showed better fine motor control (like holding spoons) at 9–12 months. The study highlights how primal reflexes act as building blocks for complex movements. [.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Palmar Grasp Reflex in Human Newborns - Longdom",
+      "url": "https://www.longdom.org/open-access-pdfs/palmar-grasp-reflex-in-human-newborns-2161-0665-1000309.pdf",
+      "dominio": "longdom.org",
+      "trecho": ". The data showed a strong positive correlation between gestational age and grasp-reflex strength, including other primitive reflexes. Mercuri et al. presented a methodology to analyze the postural asymmetry in newborns. They established typical postural patterns and reported disorders found in newborns when these were not considered typical. Subjectively, they evaluated palmar grasp reflex and noticed different intensities depending on torso asymmetry and head position. [...] Citation: Marques-de-Moraes MV, Dionisio J, Tan U, Tudella E (2017) Palmar Grasp Reflex in Human Newborns. Pediatr Ther 7: 309. doi: 10.4172/2161-0665.1000309 Page 3 of 5 Pediatr Ther, an open access journal ISSN: 2161-0665 Volume 7 • Issue 1 • 1000309 Dionisio et al. evaluated the strength and intensity of the handgrip in the first 72 hours of life in term infants and found that the force increases during the hour",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Pediatric Therapy | TheraPlayLA",
+      "url": "https://www.theraplayla.com/theraplay-blog/everything-you-need-to-know-about-the-palmar-grasp-reflex",
+      "dominio": "theraplayla.com",
+      "trecho": "Everything You Need to Know About the Palmar Grasp Reflex retained primitive reflexes treatment near me Have you ever noticed how a newborn grips your finger tightly when you place it in their palm? That’s the Palmar Grasp Reflex in action! This primitive reflex is present at birth and helps babies develop hand strength and coordination, but if it doesn’t integrate properly, it can lead to fine motor challenges, speech delays, and sensory sensitivities later in life. [...] TL;DR:The Palmar Grasp Reflex helps newborns develop hand strength and coordination, but if it’s still present after 6 months of age, it can lead to fine motor delays, speech difficulties, and sensory sensitivities. Primitive reflex integration therapy can improve handwriting, hand control, and oral motor skills, helping children feel more confident in daily tasks. In this post, we’ll cover: [...] What Is the Palmar Gr",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "ese",
+    "gancho_fala": "Se um bebê segurar uma barra...",
+    "gancho_tela": "Força surpreendente",
+    "assunto_visual": "a wooden horizontal bar",
+    "gancho_imagem_prompt": "a wooden horizontal bar inside a brightly lit room",
+    "cenas": [
+      {
+        "fala": "Recém-nascidos têm um reflexo de preensão palmar muito forte.",
+        "tela": "Reflexo forte",
+        "imagem_prompt": "a baby's tiny hand holding tightly onto a wooden horizontal bar"
+      },
+      {
+        "fala": "Eles conseguem sustentar brevemente o próprio peso ao segurarem uma barra com as duas mãos.",
+        "tela": "Sustenta o peso",
+        "imagem_prompt": "a baby holding a wooden horizontal bar with both hands in a bright room"
+      },
+      {
+        "fala": "Isso acontece porque um movimento automático do tronco encefálico controla o gesto.",
+        "tela": "Movimento automático",
+        "imagem_prompt": "a close up of a baby resting on a white soft blanket"
+      },
+      {
+        "fala": "O reflexo some entre quatro e seis meses quando o córtex cerebral se desenvolve.",
+        "tela": "Some em meses",
+        "imagem_prompt": "a calendar page showing four months with a soft background"
+      }
+    ],
+    "fechamento_fala": "Você acha que essa força toda vem de onde?",
+    "fechamento_tela": "De onde vem?",
+    "titulo": "Bebês conseguem sustentar o próprio peso logo ao nascer",
+    "descricao": "Recém-nascidos possuem um reflexo de preensão palmar tão forte que conseguem sustentar brevemente o próprio peso.",
+    "pergunta": "Você sabia dessa força nos bebês? 👇",
+    "hashtags": [
+      "bebe",
+      "curiosidades",
+      "corpo"
+    ],
+    "produto": "",
+    "serie": "Arquivo Corpo",
+    "descricao_final": "Recém-nascidos possuem um reflexo de preensão palmar tão forte que conseguem sustentar brevemente o próprio peso.\n\nFontes:\n• imedic.health — https://imedic.health/en/children/child-growth-development/newborn-reflexes\n• drsensory.com — https://www.drsensory.com/spd/palmar-grasp-reflex\n• theorganizedmindhq.com — https://www.theorganizedmindhq.com/palmar-grasp-reflex\n• grokipedia.com — https://grokipedia.com/page/Palmar_grasp_reflex\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#bebe #curiosidades #corpo"
+  },
+  "duracao_estimada": 28,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-15T06:30:37.854Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-15T06:35:57.790Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-15T06:35:57.793Z",
+      "acao": "guardada"
+    },
+    {
+      "ts": "2026-12-15T06:35:57.793Z",
+      "acao": "guardada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 0,
+    "em": "2026-12-15T06:35:57.790Z"
+  }
+}

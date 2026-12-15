@@ -1,0 +1,218 @@
+{
+  "id": "S261215-1",
+  "criada_em": "2026-12-15T06:30:37.854Z",
+  "status": "aprovada",
+  "tema": "O animal que produz som mais alto",
+  "categoria": "animais",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "O animal que produz som mais alto",
+    "categoria": "animais",
+    "fato": "O animal mais barulhento do mundo em relação ao seu tamanho é o percevejo aquatico da espécie Micronecta scholtzi, que produz um som de até 99 decibéis esfregando o pênis no abdômen.",
+    "por_que_surpreende": "Um inseto minúsculo consegue emitir um som comparável ao barulho de uma locomotiva ou concerto de rock.",
+    "busca": "Micronecta scholtzi loudest animal relative to size",
+    "nota_surpresa": 10,
+    "nota_visual": 7,
+    "nota_checavel": 9,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O percevejo aquático da espécie Micronecta scholtzi é o animal mais barulhento do mundo em relação ao seu tamanho.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 7,
+        "primaria": false
+      },
+      {
+        "texto": "Ele produz um som que pode alcançar até 99,2 decibéis.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 6,
+        "primaria": false
+      },
+      {
+        "texto": "O som é gerado por um processo de estridulação no qual os machos esfregam os genitais contra o abdômen.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "Cerca de 99% da energia usada nesse processo é perdida antes que o som deixe a água.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          3
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O animal mais barulhento do mundo em relação ao seu tamanho é o percevejo aquático da espécie Micronecta scholtzi, que produz um som de até 99,2 decibéis esfregando os genitais no abdômen.",
+    "ressalvas": "A fonte [3] menciona que cerca de 99% da energia é perdida na transição da água para o ar, mas a fonte [2] aponta que o mecanismo exato e a ausência de sistemas de ressonância externos ainda eram desafios a serem totalmente detalhados no estudo original.",
+    "veredito": "PASSA",
+    "motivo": "O fato central e os detalhes principais estão amplamente confirmados por múltiplas fontes científicas e jornalísticas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "INSECT RECORDS – The Loudest Insects – Jesmond",
+      "url": "https://jesmond.com/insect-records-the-loudest-insects",
+      "dominio": "jesmond.com",
+      "trecho": "Though just 2 millimeters long, Micronecta scholtzi is the true powerhouse of sound relative to its size. Males produce calls reaching 99.2 decibels, comparable to a freight train. The secret lies in an unusual method – rubbing their genitalia against the abdomen in a process called stridulation. Despite losing much of the sound as it travels from water to air, the noise remains loud enough for humans to hear from the riverbank. [...] Lesser Water Boatman (Micronecta) Photo: © piemags/nature / Alamy Stock Photo A Battle of Sound Giants While Brevisana brevis holds the record for absolute volume, Micronecta scholtzi dominates in terms of sound production per body size. Each insect has evolved remarkable acoustic abilities, proving that when it comes to being heard, size isn’t everything. Sources: - National Geographic. (2017). Tiergeräusche: Die Wanze mit der Penisvioline. Retrieved Febru",
+      "completo": "Sources: Information compiled from various online articles and scientific sources (see full references at the end). Sound plays a crucial role in insect communication, whether to attract mates or defend territory. Some species have taken this to the extreme, producing astonishingly loud calls that defy their small size. Two insects stand out in the world of sound – one for its sheer volume, the other for its incredible noise-to-body-size ratio. African Cicada ( Brevisana brevis ) Brevisana brevis With a recorded sound level of 106.7 decibels , Brevisana brevis is among the loudest insects ever measured. This African cicada produces its calls using specialized structures called tymbals , rapidly contracting and releasing them to generate a loud, pulsating sound. Its calls are so powerful that Brevisana brevis holds a Guinness World Record for the loudest insect. African Cicada (Brevisana brevis) Photo @ Wynand Uys on \\ iNaturalist under CC BY Lesser Water Boatman ( Micronecta scholtzi ) Micronecta scholtzi Though just 2 millimeters long, Micronecta scholtzi is the true powerhouse of sound relative to its size. Males produce calls reaching 99.2 decibels , comparable to a freight train. The secret lies in an unusual method – rubbing their genitalia against the abdomen in a process called stridulation . Despite losing much of the sound as it travels from water to air, the noise remains loud enough for humans to hear from the riverbank. Lesser Water Boatman (Micronecta) Photo: © piemags/nature / Alamy Stock Photo A Battle of Sound Giants While Brevisana brevis holds the record for absolute volume, Micronecta scholtzi dominates in terms of sound production per body size. Each insect has evolved remarkable acoustic abilities, proving that when it comes to being heard, size isn’t everything. Sources: - National Geographic. (2017). Tiergeräusche: Die Wanze mit der Penisvioline. Retrieved February 25, 2025, from https://www.nationalgeographic.de/tiere/2017/10/tiergeraeusche-die-wanze-mit-der-penisvioline - scinexx Das Wissensmagazin mit Science-News aus Wissenschaft und Forschung. (2011). Das lauteste Tier der Welt ist eine Ruderwanze. Retrieved February 25, 2025, from https://www.scinexx.de/news/biowissen/das-lauteste-tier-der-welt-ist-eine-ruderwanze/ - Namibia-Forum. (n.d.). Die lautesten Insekten der Welt. Retrieved February 25, 2025, from https://www.namibia-forum.ch/know-how/focus/529-die-lautesten-insekten-der-welt.html - Deutschlandfunk. (2017). Der größte Schreihals der Welt. Retrieved February 25, 2025, from https://www.deutschlandfunk.de/der-groesste-schreihals-der-welt-100.html - University of Florida. (2001). Book of Insect Records – Chapter 24: Loudest. Department of Entomology & Nematology, UF/IFAS. Retrieved February 25, 2025, from https://entnemdept.ufl.edu/walker/ufbir/chapters/chapter\\ 24.shtml - Guinness World Records. (n.d.). Loudest insect. Retrieved February 25, 2025, from https://www.guinnessworldrecords.com/world-records/70619-loudest-insect - IFLScience. (2023). The loudest animal relative to body size reaches 99.2 decibels…with its penis. Retrieved February 25, 2025, from https://www.iflscience.com/the-loudest-animal-relative-to-body-size-reaches-992-decibels-with-its-penis-77502 - Uys, W. (n.d.). Insect on plant \\[Image]. iNaturalist. Retrieved February 25, 2025, from https://www.inaturalist.org/photos/465517148 (licensed under CC BY 4.0)"
+    },
+    {
+      "n": 2,
+      "titulo": "SKNVibes | Pond insect 'loudest animal on Earth'",
+      "url": "https://www.sknvibes.com/news/newsdetails.cfm/32105",
+      "dominio": "sknvibes.com",
+      "trecho": "Javascript Menu by Deluxe-Menu.com --- --- --- --- --- --- --- --- --- --- --- --- --- --- LONDON (AFP) --- A tiny 'water boatman' insect is the world's loudest animal relative to its body size, according to a new study. Males of the Micronecta scholtzi species serenade their sweethearts with a three-part song made by rubbing their genitalia against their abdomens, but it remains a [...] --- --- --- --- LONDON (AFP) --- A tiny 'water boatman' insect is the world's loudest animal relative to its body size, according to a new study. Males of the Micronecta scholtzi species serenade their sweethearts with a three-part song made by rubbing their genitalia against their abdomens, but it remains a mystery how or why the creatures make such a loud mating call. [...] \"To observe the micro-mechanics of such a small system remains a significant challenge.\" Micronecta scholtzi are freshwater insect",
+      "completo": "Javascript Menu by Deluxe-Menu.com --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- SKNVibes Click Here For Our Home Page... --- --- --- --- All Headlines Notices Deaths Schedules Movies Ferries Jobs Autos Real Estate --- --- My Account Contact Us --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- Home Headlines NEWS Posted: Thursday 30 June, 2011 at 9:20 AM --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- --- Pond insect 'loudest animal on Earth' --- --- --- --- --- --- --- --- --- --- --- --- A Kew Gardens employee stands in a lily pond with a giant metal sculpture of a beetle during a photocall in London in May 2010. The tiny 'water boatman' insect is the world's loudest animal relative to its body size, according to a new study. --- --- --- --- LONDON (AFP) --- A tiny 'water boatman' insect is the world's loudest animal relative to its body size, according to a new study. Males of the Micronecta scholtzi species serenade their sweethearts with a three-part song made by rubbing their genitalia against their abdomens, but it remains a mystery how or why the creatures make such a loud mating call. \"This insect is a few millimetres in length yet can produce sound audible from the riverside,\" says the study by scientists from France and Scotland, published by the PLoS ONE scientific organisation. The song was recorded at noise levels up to 99.2 decibels, \"a significant output considering the small size of the insect.\" The water boatman outperformed marine and terrestrial mammal vocalisations, the researchers say. \"Such an extreme display may be interpreted as an exaggerated secondary sexual trait resulting from a runaway sexual selection without predation pressure,\" they said. They admitted, however: \"The mechanism behind the intense sound production of M. scholtzi is not clearly identified. There are no obvious body or external resonating systems that could amplify the sound. \"To observe the micro-mechanics of such a small system remains a significant challenge.\" Micronecta scholtzi are freshwater insects measuring just 2mm that are common across Europe. In terms of noise produced versus body size, the insect \"is clearly an extreme outlier with a decibel to body size ratio of 31.5 while the mean is at 6.9 and the second highest value is estimated at 19.63 for the snapping shrimp S. parneomeris,\" the study said. So far, the researchers have not yet managed to find out whether females of the species like their suitors' loud courtship calls. \"Eventually, playback experiments could test female preference for loud over soft calls,\" they hope. Dr James Windmill from the University of Strathclyde, Glasgow, told the BBC: \"We were very surprised. We first thought that the sound was coming from larger aquatic species such as a Sigara species [of] lesser water boatmen . \"When we identified without any doubt the sound source, we spent a lot of time making absolutely sure that our recordings of the sounds were calibrated correctly. \"If you scale the sound level they produce against their body size, Micronecta scholtzi are the loudest animals on Earth\". --- --- --- Copyright © 2026 SKNVibes, Inc. All rights reserved. Privacy Policy Terms of Service --- --- --- --- --- --- SKNVibes Click Here For Our Home Page... --- --- --- --- All Headlines Notices Deaths Schedules Movies Ferries Jobs Autos Real Estate --- --- My Account Contact Us --- --- --- --- --- --- SKNVibes Click Here For Our Home Page... --- --- --- --- All Headlines Notices Deaths Schedules Movies Ferries Jobs Autos Real Estate --- --- My Account Contact Us --- --- SKNVibes Click Here For Our Home Page... SKNVibes Click Here For Our Home Page... --- --- --- --- All Headlines Notices Deaths Schedules Movies Ferries Jobs Autos Real Estate --- --- My Account Contact Us --- ---"
+    },
+    {
+      "n": 3,
+      "titulo": "The Loudest Animal Relative to Body Size Is Tinier Than a Thumbtack - Animals Around The Globe",
+      "url": "https://www.animalsaroundtheglobe.com/the-loudest-animal-relative-to-body-size-is-tinier-than-a-thumbtack-4-342796",
+      "dominio": "animalsaroundtheglobe.com",
+      "trecho": "The Loudest Animal Relative to Body Size Is Tinier Than a Thumbtack The loudest animal on Earth relative to its body size isn’t a massive mammal with powerful lungs, but rather an insect so tiny you could easily overlook it. The water boatman (Micronecta scholtzi), specifically the male of the species, produces sounds reaching an incredible 99.2 decibels while measuring a mere 2.3 millimeters—smaller than a thumbtack. This minuscule aquatic insect demonstrates that in nature, extraordinary abilities often come in the smallest packages. [...] The Tiny Champion: Introducing Micronecta scholtzi Unlike its larger relatives that swim upside down (the greater water boatmen or backswimmers), Micronecta scholtzi swims right-side up, using its paddle-like legs to navigate through ponds, lakes, and slow-moving streams. Its diminutive size allows it to occupy microhabitats where larger predators ca",
+      "completo": "Skip to Content The Loudest Animal Relative to Body Size Is Tinier Than a Thumbtack Published: Author: Author Chris Weber In the vast animal kingdom, where elephants trumpet and lions roar, one might expect the title of “loudest creature” to belong to one of these magnificent beasts. However, nature often surprises us with its remarkable contradictions. The loudest animal on Earth relative to its body size isn’t a massive mammal with powerful lungs, but rather an insect so tiny you could easily overlook it. The water boatman (Micronecta scholtzi), specifically the male of the species, produces sounds reaching an incredible 99.2 decibels while measuring a mere 2.3 millimeters—smaller than a thumbtack. This minuscule aquatic insect demonstrates that in nature, extraordinary abilities often come in the smallest packages. Let’s dive into the fascinating world of this record-breaking creature and explore how something so tiny can make such an enormous sound. The Tiny Champion: Introducing Micronecta scholtzi Micronecta scholtzi, commonly known as the lesser water boatman, belongs to the Corixidae family and inhabits freshwater bodies across Europe. Despite measuring just 2.3 millimeters in length—smaller than a grain of rice—this insect has earned worldwide scientific attention for its extraordinary acoustic abilities. First documented in 1898, the water boatman received relatively little attention until researchers from France and Scotland discovered its remarkable sound production capabilities in 2011. Unlike its larger relatives that swim upside down (the greater water boatmen or backswimmers), Micronecta scholtzi swims right-side up, using its paddle-like legs to navigate through ponds, lakes, and slow-moving streams. Its diminutive size allows it to occupy microhabitats where larger predators cannot reach, yet its acoustic presence extends far beyond its physical boundaries. Breaking Sound Records: The 99.2 Decibel Achievement In 2011, researchers from the University of Strathclyde and the Institut de Recherche sur la Biologie de l’Insecte published their groundbreaking findings in the journal PLOS ONE, documenting that the male water boatman produces mating calls reaching 99.2 decibels. To put this in perspective, this volume is comparable to a passing subway train or a loud orchestra. However, what makes this achievement truly remarkable is the sound-to-body-size ratio. When adjusted for body size, the water boatman produces sounds approximately 30 decibels louder than previously documented champions of proportional sound production. The researchers calculated that if humans could match this acoustic output relative to body size, our voices would be loud enough to be heard from space. This discovery shattered previous assumptions about the physical limitations of sound production in small organisms and established a new benchmark in bioacoustics research. The Surprising Mechanics of Sound Production The water boatman’s extraordinary sound comes from a process called stridulation—but with a unique twist. While many insects produce sounds by rubbing body parts together, Micronecta scholtzi has developed a specialized mechanism involving its genitalia. The male insect rubs a ridged penis against its abdomen, similar to running a fingernail along the teeth of a comb. This tiny “instrument,” measuring just 50 micrometers across (about half the width of a human hair), creates vibrations that are then amplified by the insect’s abdomen, which acts as a resonance chamber. What’s particularly fascinating is that almost 99% of the energy used in this process is lost before the sound even leaves the water. If the sound transfer were more efficient, these tiny insects would produce calls exceeding 105 decibels—a volume that would be painful to human ears. This inefficiency in sound transmission from water to air is what makes the actual 99.2-decibel achievement all the more impressive. The Evolutionary Purpose: Love Songs Underwater Like"
+    },
+    {
+      "n": 4,
+      "titulo": "Meet the Loudest Animal in the World | TIME.com",
+      "url": "https://science.time.com/2011/07/01/meet-the-loudest-animal-in-the-world",
+      "dominio": "science.time.com",
+      "trecho": "Meet the Loudest Animal in the World The critter is an insect, known as the “water boatman,” or Micronecta scholtzi. These little guys are the world’s loudest animals relative to their body size and can attain volumes up to 99.2 decibels when they sing. That’s louder than a subway and about the same volume as a diesel truck. Listen to a quieter version of their calls here.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Micronecta scholtzi",
+      "url": "https://www.naturespot.org/species/micronecta-scholtzi",
+      "dominio": "naturespot.org",
+      "trecho": "This tiny water boatman is claimed to be the loudest animal on the planet relative to its body size. The male can create mating calls as loud as 99.2 decibels.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Study: tiny water bug with \"singing penis\" sets noise record - The World from PRX",
+      "url": "https://theworld.org/stories/2016/08/01/study-tiny-water-bug-singing-penis-sets-noise-record",
+      "dominio": "theworld.org",
+      "trecho": "Study: tiny water bug with “singing penis” sets noise record Scientists from France and Scotland say that a tiny water bug called Micronecta scholtzi is the loudest animal on earth relative to its body size. [...] Employee Amy Mordan stands in a lily pond with a giant beetle metal sculpture, as she poses for photographers during a photocall at Kew Gardens in London on May 27, 2010. A study by scientists in France and Scotland found that a common pond and river insect in Europe, Micronecta scholtzi, is the loudest animal on Earth relative to its size. The water bug “sings” by rubbing its penis against its abdomen. [...] Scientists recorded the Micronecta scholtzi “singing” at up to 99.2 decibels, which is the equivalent of listening to a loud orchestra play while sitting in the front row, the BBC reports. The average song of M. scholtzi reached 78.9 decibels, comparable to noise level of ",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "The Loudest Animal Relative to Body Size Is Tinier Than a Thumbtack - NewsBreak",
+      "url": "https://www.newsbreak.com/animals-around-the-globe-312249899/4560180751410-the-loudest-animal-relative-to-body-size-is-tinier-than-a-thumbtack",
+      "dominio": "newsbreak.com",
+      "trecho": "The Loudest Animal Relative to Body Size Is Tinier Than a Thumbtack The water boatman (Micronecta scholtzi), specifically the male of the species, produces sounds reaching an incredible 99.2 decibels while measuring a mere 2.3 millimeters—smaller than a thumbtack. This minuscule aquatic insect demonstrates that in nature, extraordinary abilities often come in the smallest packages. Let’s dive into the fascinating world of this record-breaking creature and explore how something so tiny can make such an enormous sound. [...] The Tiny Champion: Introducing Micronecta scholtzi Water Boatmen. Image via Openverse. Micronecta scholtzi, commonly known as the lesser water boatman, belongs to the Corixidae family and inhabits freshwater bodies across Europe. Despite measuring just 2.3 millimeters in length—smaller than a grain of rice—this insect has earned worldwide scientific attention for its e",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "Este inseto pequeno faz um barulho enorme.",
+    "gancho_tela": "Barulho enorme",
+    "assunto_visual": "an aquatic bug",
+    "gancho_imagem_prompt": "Close-up macro photo of an aquatic bug on a green plant stem underwater",
+    "cenas": [
+      {
+        "fala": "O percevejo aquático da espécie Micronecta scholtzi é o animal mais barulhento do mundo em relação ao seu tamanho.",
+        "tela": "Mais barulhento do mundo",
+        "imagem_prompt": "An aquatic bug resting on an underwater leaf in a clear pond"
+      },
+      {
+        "fala": "Ele produz um som que pode alcançar até noventa e nove vírgula dois decibéis.",
+        "tela": "Até 99,2 decibéis",
+        "imagem_prompt": "Close-up macro photo of a water bug underwater on a submerged twig"
+      },
+      {
+        "fala": "O som é gerado por um processo de estridulação no qual os machos esfregam os genitais contra o abdômen.",
+        "tela": "Som gerado no corpo",
+        "imagem_prompt": "Macro shot of an aquatic bug showing its body details"
+      }
+    ],
+    "fechamento_fala": "Já imaginou ouvir esse som ao vivo?",
+    "fechamento_tela": "Você *ouviria*?",
+    "titulo": "O animal mais barulhento do mundo para o seu tamanho",
+    "descricao": "O percevejo aquático Micronecta scholtzi é o animal mais barulhento do mundo em relação ao seu tamanho, alcançando noventa e nove vírgula dois decibéis.",
+    "pergunta": "Você conhecia esse inseto barulhento? 👇",
+    "hashtags": [
+      "insetos",
+      "biologia",
+      "curiosidades",
+      "animais"
+    ],
+    "produto": "",
+    "descricao_final": "O percevejo aquático Micronecta scholtzi é o animal mais barulhento do mundo em relação ao seu tamanho, alcançando noventa e nove vírgula dois decibéis.\n\nFontes:\n• jesmond.com — https://jesmond.com/insect-records-the-loudest-insects\n• sknvibes.com — https://www.sknvibes.com/news/newsdetails.cfm/32105\n• animalsaroundtheglobe.com — https://www.animalsaroundtheglobe.com/the-loudest-animal-relative-to-body-size-is-tinier-than-a-thumbtack-4-342796\n• science.time.com — https://science.time.com/2011/07/01/meet-the-loudest-animal-in-the-world\n• naturespot.org — https://www.naturespot.org/species/micronecta-scholtzi\n• theworld.org — https://theworld.org/stories/2016/08/01/study-tiny-water-bug-singing-penis-sets-noise-record\n• newsbreak.com — https://www.newsbreak.com/animals-around-the-globe-312249899/4560180751410-the-loudest-animal-relative-to-body-size-is-tinier-than-a-thumbtack\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#insetos #biologia #curiosidades #animais",
+    "serie": "Arquivo Bicho"
+  },
+  "duracao_estimada": 28,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-15T06:30:37.854Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-15T06:34:01.582Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- número em "
+    },
+    {
+      "ts": "2026-12-15T06:34:17.720Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- detalhe se"
+    },
+    {
+      "ts": "2026-12-15T06:34:22.486Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-15T06:35:57.792Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-15T06:35:57.792Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: gancho: troque por uma curiosidade mais forte ou espantosa para prender a atenção nos primeiros 3 segundos."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: gancho: troque por uma curiosidade mais forte ou espantosa para prender a atenção nos primeiros 3 segundos."
+    ],
+    "correcoes": 2,
+    "em": "2026-12-15T06:34:22.486Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-15T06:35:57.792Z",
+  "producao_pedida": "2026-12-15T06:35:57.792Z"
+}

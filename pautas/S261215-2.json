@@ -1,0 +1,188 @@
+{
+  "id": "S261215-2",
+  "criada_em": "2026-12-15T06:30:37.854Z",
+  "status": "aprovada",
+  "tema": "A digestão das plantas carnívoras",
+  "categoria": "ciência do cotidiano",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "A digestão das plantas carnívoras",
+    "categoria": "ciência do cotidiano",
+    "fato": "As plantas carnívoras utilizam enzimas digestivas ácidas muito semelhantes às encontradas no estômago dos animais para dissolver e absorver os nutrientes de suas presas.",
+    "por_que_surpreende": "Aproxima o funcionamento biológico de um vegetal ao sistema digestivo de animais carnívoros.",
+    "busca": "carnivorous plants digestive enzymes similar to animals",
+    "nota_surpresa": 8,
+    "nota_visual": 8,
+    "nota_checavel": 9,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "As plantas carnívoras utilizam mecanismos que incluem ácidos e enzimas digestivas para decompor suas presas e absorver nutrientes.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          4,
+          5
+        ],
+        "independentes": 3,
+        "primaria": true
+      },
+      {
+        "texto": "As glândulas digestivas dessas plantas funcionam de maneira semelhante a células animais fisiologicamente importantes no sistema digestivo, como as células parietais do estômago.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1
+        ],
+        "independentes": 1,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "As plantas carnívoras possuem mecanismos com ácidos e enzimas digestivas para decompor presas, e suas glândulas digestivas funcionam de maneira semelhante a células animais do sistema digestivo, como as células parietais do estômago.",
+    "ressalvas": "A fonte indica que as glândulas funcionam de maneira similar a células do estômago e do intestino, mas não afirma categoricamente que as enzimas em si são 'muito semelhantes às encontradas no estômago dos animais' de forma geral.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre o uso de ácidos e enzimas comparável à digestão animal e a semelhança funcional com células estomacais são sustentados pelas fontes.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "The digestive systems of carnivorous plants",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9434158",
+      "dominio": "pmc.ncbi.nlm.nih.gov",
+      "trecho": "The digestive systems of carnivorous plants The carnivorous plant leaf as an all-in-one organ analogous to the animal digestive tract One major proteolytic enzyme activated under acidic conditions in the human stomach is pepsin (Fruton, 2002). Since pepsin contains two aspartic acid residues in its active site, this enzyme belongs to the aspartic protease protein family. Carnivorous plants use enzymes similar to animal pepsin to breakdown animal proteins, as discovered by Charles Darwin (Darwin, 1875). [...] Although Dionaea also secretes aspartic proteases (Schulze et al., 2012; Paszota et al., 2014), cysteine proteases are likely the most abundant proteolytic enzymes in its digestive fluid (Takahashi et al., 2011; Libiaková et al., 2014). Many carnivorous plants possess several additional enzyme classes that degrade various high-molecular weight compounds found in an insect’s body. [..",
+      "completo": "The digestive systems of carnivorous plants Matthias Freund, Dorothea Graus, Andreas Fleischmann, Kadeem J Gilbert, Qianshi Lin, Tanya Renner, Christian Stigloher, Victor A Albert, Rainer Hedrich, Kenji Fukushima Plant Physiology · 2022-05-23 · 190(1):44-59 · DOI: 10.1093/plphys/kiac232 · PMID: 35604105 · PMCID: PMC9434158 Abstract To survive in the nutrient-poor habitats, carnivorous plants capture small organisms comprising complex substances not suitable for immediate reuse. The traps of carnivorous plants, which are analogous to the digestive systems of animals, are equipped with mechanisms for the breakdown and absorption of nutrients. Such capabilities have been acquired convergently over the past tens of millions of years in multiple angiosperm lineages by modifying plant-specific organs including leaves. The epidermis of carnivorous trap leaves bears groups of specialized cells called glands, which acquire substances from their prey via digestion and absorption. The digestive glands of carnivorous plants secrete mucilage, pitcher fluids, acids, and proteins, including digestive enzymes. The same (or morphologically distinct) glands then absorb the released compounds via various membrane transport proteins or endocytosis. Thus, these glands function in a manner similar to animal cells that are physiologically important in the digestive system, such as the parietal cells of the stomach and intestinal epithelial cells. Yet, carnivorous plants are equipped with strategies that deal with or incorporate plant-specific features, such as cell walls, epidermal cuticles, and phytohormones. In this review, we provide a systematic perspective on the digestive and absorptive capacity of convergently evolved carnivorous plants, with an emphasis on the forms and functions of glands. The carnivorous plant leaf as an all-in-one organ analogous to the animal digestive tract Like an animal’s mouth, carnivorous plants use their trapping structures to “eat” their prey, primarily small arthropods. All carnivorous plants discovered to date capture their prey using modified leaves called “trap leaves,” except for Triantha (false asphodel), which was recently shown to produce flypaper-type traps exclusively on its flower stalks (Lin et al., 2021). Although trap leaves share many functions with animal digestive tracts, there are striking differences in their spatial arrangements (Figure 1). Most vertebrate digestive tracts are divided into functionally specialized organs such as the mouth, stomach, and intestines, where food is digested and absorbed in distinct compartments (Hedrich, 2015). In carnivorous plants, however, the prey does not travel through a digestive tract but instead remains in the same organ where it was captured for subsequent digestion and absorption (comparable to some animals with a blind-ended digestive tract, such as polyps; Steinmetz, 2019). Therefore, in principle, trap leaves are all-in-one organs with multifaceted functions, regardless of trap type (Figure 2). However, in certain trap types, a spatial split of functions may be observed within the organ (i.e. within a single leaf). A striking example is the eel traps of Genlisea (corkscrew plants), in which bifurcating arm-like trapping organs are well separated from the digestive chamber (Figure 2). Figure 1 · Functional similarities between a trap leaf and a digestive tract. A, The spatial differentiation of the digestive system. The sites for eating, digestion, and absorption are spatially separated in the animal system (symbolized by colors), but not in carnivorous plants (overlapping colors). B, Secretory and absorptive pathways that are discussed in the main text and Box 2. Note that the figure shows an imaginary synthetic cell because interspecies and gland-type-specific differences in these processes are often unknown in carnivorous plants. Among the many secretory and absorptive pathways and membrane proteins identified in parietal cells (Yao and Forte, 2003;"
+    },
+    {
+      "n": 2,
+      "titulo": "52 Author Contributions",
+      "url": "https://par.nsf.gov/servlets/purl/10359648",
+      "dominio": "par.nsf.gov",
+      "trecho": "60 Abstract Such capabilities have been acquired convergently over the past tens of millions of years in 65 multiple angiosperm lineages by modifying plant-specific organs including leaves. The epidermis of 66 carnivorous trap leaves bears groups of specialized cells called glands, which acquire substances from 67 their prey via digestion and absorption. The digestive glands of carnivorous plants secrete mucilage, 68 pitcher fluids, acids, and proteins, including digestive enzymes. [...] 79 Main text Carnivorous plants use enzymes similar to animal pepsin to 118 break down animal proteins, as discovered by Charles Darwin (Darwin, 1875). More recently, 119 carnivory-active proteolytic enzymes were isolated from Nepenthes (tropical pitcher plants), 120 Cephalotus, and Sarracenia (North American pitcher plants) and were found to be aspartic proteases 121 (Athauda et al., 2004; Hatano and Ha",
+      "completo": "1 Cover Page --- --- --- --- 2 Short title: Digestive systems of carnivorous plants 3 Title: The digestive systems of carnivorous plants 4 One-sentence summary: A comparison of the forms and functions of digestive and absorptive glands 5 6 in carnivorous plants sheds light on their convergent evolution. 7 Authors: 8 Matthias Freund , Kadeem J. Gilbert , Qianshi Lin 9 10 Renner , and Kenji Fukushima 11 Institute for Molecular Plant Physiology and Biophysics, University of Würzburg, Germany 12 Botanische Staatssammlung München and GeoBio-Center LMU, Ludwig-Maximilians-University 13 Munich, Germany 14 Department of Plant Biology & W.K. Kellogg Biological Station, Michigan State University, 3700 E. 15 Gull Lake Dr., Hickory Corners, MI 49060, USA 16 Department of Botany, University of British Columbia, 6270 University Boulevard, Vancouver, BC 17 V6T 1Z4, Canada 18 Department of Entomology, The Pennsylvania State University, 501 ASI Building, University Park, 19 PA, 16802, USA 20 Imaging Core Facility of the Biocenter, University of Würzburg, Germany 21 22 Department of Biological Sciences, University at Buffalo, Buffalo, 14260, New York, USA 23 FRQVGHURLVWDXWKRU 24 A.F. to C.S. are ordered alphabetically. 25 V.A. and R.H. are ordered alphabetically. 26 Correspondence to: Kenji Fukushima 27 Mailing address: Julius-von-Sachs Platz 2, Würzburg, Germany, 97072 28 Phone number: +4915159128431 29 E-mail address: kenji.fukushima@uni-wuerzburg.de 30 31 ORCID ID: https://orcid.org/0000-0002-2353-9274 32 Email addresses: 33 Matthias Freund (University of Würzburg) matthias.freund@stud-mail.uni-wuerzburg.de 34 Dorothea Graus (University of Würzburg) dorothea.graus@uni-wuerzburg.de , Dorothea Graus , Andreas Fleischmann<sup 2</sup <sup 3</sup <sup 4</sup , Tanya <sup 5</sup , Christian Stigloher<sup 6</sup , Victor Albert<sup 7</sup , Rainer Hedrich<sup 1</sup <sup 1,</sup 1 2 6 7 35 Andreas Fleischmann (Botanische Staatssammlung München and GeoBio-Center LMU, Ludwig-Maximilians-University Munich) fleischmann@bio.lmu.de 37 Kadeem J. Gilbert (Department of Plant Biology & W.K. Kellogg Biological Station, Michigan State 38 University, 3700 E. Gull Lake Dr., Hickory Corners, MI 49060) gilbe334@msu.edu 39 Qianshi Lin (Department of Botany, University of British Columbia, 6270 University Boulevard, 40 Vancouver, BC V6T 1Z4, Canada) qianshi.lin@botany.ubc.ca 41 Tanya Renner (Department of Entomology, The Pennsylvania State University, 501 ASI Building, 42 University Park, PA, 16802, USA) tur158@psu.edu 43 Christian Stigloher (University of Würzburg) christian.stigloher@uni-wuerzburg.de 44 Victor Albert (University at Buffalo) vaalbert@buffalo.edu 45 Rainer Hedrich (University of Würzburg) hedrich@botanik.uni-wuerzburg.de 46 Kenji Fukushima (University of Würzburg) kenji.fukushima@uni-wuerzburg.de 47 48 The author responsible for distribution of materials integral to the findings presented in this article in 49 accordance with the policy described in the Instructions for Authors 50 (https://academic.oup.com/plphys/pages/General-Instructions) is Kenji Fukushima. 51 52 Author Contributions 53 D.G., M.F., and K.F. conceptualized the scope of the manuscript. D.G., M.F., A.F., and Q.L. acquired 54 SEM images. M.F. performed methylene blue staining. D.G., M.F., A.F., Q.L., and K.F. provided plant 55 photographs. C.S. supervised the SEM observation. D.G., M.F., K.J.G., Q.L., A.F., T.R., and K.F. wrote 56 the manuscript with input from all authors. All authors revised and approved the manuscript. K.F. 57 supervised the project. K.F. agrees to serve as the author responsible for contact and ensures 58 communication. 59 60 Abstract 61 To survive in nutrient-poor habitats, carnivorous plants capture small organisms comprising complex 62 substances not suitable for immediate reuse. The traps of carnivorous plants, which are analogous to 63 the digestive systems of animals, are equipped with mechanisms for the breakdown and absorption of 64 nutrients. Such capab"
+    },
+    {
+      "n": 3,
+      "titulo": "Are carnivorous plants mixotrophic?",
+      "url": "https://par.nsf.gov/servlets/purl/10660336",
+      "dominio": "par.nsf.gov",
+      "trecho": "Letter Are carnivorous plants mixotrophic? 10.09‰. A simple mixing model suggests that up to 0.29% of C was transferred from insects to plants. However, δ¹³C uptake is generally less than that of δ¹⁵N, except in the case of Pinguicula agnata, which has a more significant average δ¹³C uptake than δ¹⁵N (Fig. 2). Like animal stomachs, carnivorous plants use their traps to digest prey and enzymes similar to animal pepsin to break down proteins (Freund et al., 2022).",
+      "completo": "<u Forum</u Letter Are carnivorous plants mixotrophic? Carnivorous plants, which capture animal prey to thrive in nutrient-poor environments, have independently originated 12 times in angiosperms (Fleischmann et al., 2018; Lin et al., 2021). These plants have evolved various types of traps, with sticky traps being the most common strategy (Freund et al., 2022). The sticky trap has independently evolved in at least six lineages, including the Caryophyllales and Lamiales (Freund et al., 2022), and all other trap types may have evolved from it (Albert et al., 1992; Fleischmann et al., 2018; Freund et al., 2022). Most carnivorous plants with sticky traps use modified leaves to capture insects and photosynthesize simultaneously, which may diminish their photosynthetic performance (Wicke et al., 2014; Ross et al., 2016; Fu et al., 2023). Additionally, previous studies demonstrate that terrestrial carnivorous plants have a lower photosynthetic rate than noncarnivorous plants (Méndez & Karlsson, 1999; Ellison, 2006). This is consistent with plastid gene loss, a trait observed in all tested carnivorous lineages, except for Brocchinia (Gruzdev et al., 2019; Nevill et al., 2019; Fu et al., 2023). Most plastid gene loss in carnivorous plants occurs within the NDH (=NAD(P)H dehydrogenase-like) complex, which is likely involved in photooxidative stress responses (Peltier et al., 2016; Yamori & Shikanai, 2016; Strand et al., 2019). Thus, it has been hypothesized that carnivorous plants assimilate organic carbon from prey to overcome environmental stress, which makes the NDH complex dispensable (Wicke et al., 2014; Silva et al., 2016, 2018; Fu et al., 2023). The degradation of photosynthetic functions and plastomes is also prevalent in heterotrophic plant lineages (Wicke et al., 2016; Graham et al., 2017), which include parasitic plants that obtain nutrients from plant hosts and mycoheterotrophic plants that rely on underground fungi (Merckx, 2012; Heide-Jørgensen, 2008). Therefore, the degradation of photosynthetic functions and plastomes may suggest that certain species of carnivorous plants are mixotrophs that combine autotrophic photosynthesis with heterotrophic nutrition (Tĕšitel et al., 2018). Carnivorous plants absorb essential nutrients like nitrogen (N) and phosphorus (P) from their animal prey, which suggests that they can also absorb organic carbon (C) like heterotrophic plants (Wicke et al., 2014; Ross et al., 2016; Fu et al., 2023). Former studies usually used a natural abundance of heavy isotopes to track the nutrient flow from animals to carnivorous plants (e.g. see Merckx, 2012; Klink et al., 2019), which may not be sensitive enough if the C transfer is low. By using a more sensitive labeled isotope method, direct uptake of carbon from prey has been demonstrated in several studies and fuels respiration in the Venus ! 2025 The Author(s). New Phytologist ! 2025 New Phytologist Foundation. distribution and reproduction in any medium, provided the original work is properly cited. flytrap (Dixon et al., 1980; Greenway et al., 1990; Rischer et al., 2002; Kruse et al., 2014, 2017; Gao et al., 2015; Fasbender et al., 2017). However, further experiments comparing the ratio of C and N transfer from isotopically labeled prey are still needed to determine whether heterotrophy is widespread across multiple carnivorous plant lineages. Here, we used double-labeled (<sup 13</sup C and ¹⁵N) insects to detect C transfer, which has been commonly used to confirm heterotrophy and trace the C flow in parasitic and mycoheterotrophic plants (e.g. see McKendrick et al., 2002; Merckx et al., 2010; Yang et al., 2012; Gebauer et al., 2016; Gomes et al., 2020). We also compared C transfer with N transfer across four carnivorous species belonging to two independent lineages. We used tissue-cultured plants grown under the same conditions within the lab to diminish any factor of variability in natural conditions. We tested four carnivorous species with stick"
+    },
+    {
+      "n": 4,
+      "titulo": "21 Types Of Carnivorous Plants (+ How to Care For Them)",
+      "url": "https://gardeningbank.com/types-of-carnivorous-plants",
+      "dominio": "gardeningbank.com",
+      "trecho": "Digestion Mechanism Of Carnivorous Plants Carnivorous plants digest their prey using enzymes or bacteria. They achieve this by a chemical breakdown that is similar to digestion in animals. The end products, which are usually nitrogenous compounds and salts, are absorbed by the plants to enable their survival under poor nutrient conditions.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "carnivorous plant - Scholars | Britannica Kids | Encyclopedia",
+      "url": "https://kids.britannica.com/scholars/article/carnivorous-plant/20414",
+      "dominio": "kids.britannica.com",
+      "trecho": "Trap types and digestion Lobster-pot traps, found predominantly in corkscrew plants (genus Genlisea), employ downward-pointing hairs to force prey deeper into the trap. Using enzymes or bacteria, carnivorous plants digest their prey through a process of chemical breakdown analogous to digestion in animals. The end products, particularly nitrogenous compounds and salts, are absorbed by the plants to enable their survival under otherwise marginal or hostile environmental conditions.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "https://plantscience.ifas.ufl.edu/media/plantscienceifasufledu/capstone/capstone-spring-2021/capstone-spring-2021-poster-pdfs-and-images/vidak.pdf",
+      "url": "https://plantscience.ifas.ufl.edu/media/plantscienceifasufledu/capstone/capstone-spring-2021/capstone-spring-2021-poster-pdfs-and-images/vidak.pdf",
+      "dominio": "plantscience.ifas.ufl.edu",
+      "trecho": "produce enzymes for them(carnivorousplants.org) Introduction • Carnivorous plants are plants that are capable of trapping and consuming prey in order to get the nutrients they need • Each species of carnivorous plant digests insects in different ways • The digestive enzymes of Nepethesare similar to that of a human, meaning this plant can be used in human medicines Analyzing the Digestive Process of Carnivorous Plants Miranda Vidak Question What factors play a role in the digestive process of [...] carnivorous plants? Enzymes • The digestive enzymes are secreted from glands and dissolve proteins so the plant can absorb the nutrients • Phosphatase • Protease • Chitinase • Glucanase • Esterase • Peroxidase • Nucleas • Glucosaminidase • Glucosidase • Amylase • Lipase • Ribonuclease • Phosphoamidase • Xylosidase • Urease Trapping Methods The purpose of these methods is to trap prey in order ",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "The liquid from carnivorous marsh pitcher plants (Heliamphora sp.) contains endogenous enzymes for prey digestion. | Read by QxMD",
+      "url": "https://read.qxmd.com/read/42469472/the-liquid-from-carnivorous-marsh-pitcher-plants-heliamphora-sp-contains-endogenous-enzymes-for-prey-digestion",
+      "dominio": "read.qxmd.com",
+      "trecho": "Find Full Text Links The liquid from carnivorous marsh pitcher plants (Heliamphora sp.) contains endogenous enzymes for prey digestion. Planta2026 July 17 Despite doubts that have lasted for centuries, the carnivorous marsh pitcher plants of the genus Heliamphora can secrete their own hydrolytic digestive enzymes similar to those of other genera of carnivorous plants. [...] All investigated taxa produced plant-derived hydrolytic enzymes similar to those found in other carnivorous plant genera. The most important are aspartic protease, subtilisin-like protease, type III chitinase, β-1,3-glucanase, purple acid phosphatase, and GDSL esterase/lipase. Although some variability exists among studied taxa, in general, the activity of phosphatase and proteolytic enzymes was low and increased over time, irrespective of feeding status.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Plantas carnívoras têm estômago de verdade?",
+    "gancho_tela": "Estômago vegetal",
+    "assunto_visual": "a carnivorous plant",
+    "gancho_imagem_prompt": "a carnivorous plant standing open in a green forest",
+    "cenas": [
+      {
+        "fala": "As plantas carnívoras utilizam mecanismos que incluem ácidos e enzimas digestivas para decompor suas presas.",
+        "tela": "Ácidos e enzimas",
+        "imagem_prompt": "a carnivorous plant with open leaves waiting for prey"
+      },
+      {
+        "fala": "Elas usam esses ácidos e enzimas para decompor presas e absorver nutrientes.",
+        "tela": "Nutrientes absorvidos",
+        "imagem_prompt": "a carnivorous plant close up on green leaves"
+      },
+      {
+        "fala": "As glândulas digestivas dessas plantas funcionam de maneira semelhante a células animais fisiologicamente importantes.",
+        "tela": "Glândulas digestivas",
+        "imagem_prompt": "a carnivorous plant isolated on a plain background"
+      },
+      {
+        "fala": "Essas glândulas funcionam de maneira parecida com as células parietais do estômago.",
+        "tela": "Células parietais",
+        "imagem_prompt": "a single carnivorous plant under bright sunlight"
+      }
+    ],
+    "fechamento_fala": "Você teria uma planta dessas em casa?",
+    "fechamento_tela": "Planta em *casa*?",
+    "titulo": "Como as plantas carnívoras digerem presas?",
+    "descricao": "As plantas carnívoras possuem glândulas digestivas que funcionam de maneira semelhante a células do estômago de animais.",
+    "pergunta": "Você teria uma planta carnívora em casa? 👇",
+    "hashtags": [
+      "plantas",
+      "ciencia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "As plantas carnívoras possuem glândulas digestivas que funcionam de maneira semelhante a células do estômago de animais.\n\nFontes:\n• pmc.ncbi.nlm.nih.gov — https://pmc.ncbi.nlm.nih.gov/articles/PMC9434158\n• gardeningbank.com — https://gardeningbank.com/types-of-carnivorous-plants\n• kids.britannica.com — https://kids.britannica.com/scholars/article/carnivorous-plant/20414\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#plantas #ciencia #curiosidades",
+    "serie": "Arquivo Ciência"
+  },
+  "duracao_estimada": 28,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-15T06:30:37.854Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-15T06:34:41.426Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- duração es"
+    },
+    {
+      "ts": "2026-12-15T06:35:43.642Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- detalhe se"
+    },
+    {
+      "ts": "2026-12-15T06:35:51.466Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-15T06:35:57.792Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-15T06:35:57.793Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 2,
+    "em": "2026-12-15T06:35:51.466Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-15T06:35:57.792Z",
+  "producao_pedida": "2026-12-15T06:35:57.792Z"
+}
