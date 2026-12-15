@@ -186,6 +186,10 @@
     {
       "ts": "2026-12-14T04:00:23.218Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-15T13:27:38.073Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: apareceu lagarta no lugar de verme-plano · imagem com defeito depois da conferência: cena 3: aparece)"
     }
   ],
   "revisor": {
@@ -199,5 +203,15 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-14T04:00:23.217Z",
-  "producao_pedida": "2026-12-14T04:00:23.217Z"
+  "producao_pedida": "2026-12-15T13:27:38.073Z",
+  "serie_numero": 14,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: cena 1: apareceu lagarta no lugar de verme-plano",
+      "imagem com defeito depois da conferência: cena 3: apareceu outra especie de bicho no lugar da planaria"
+    ],
+    "trocas": [],
+    "sem_acervo": false
+  }
 }
