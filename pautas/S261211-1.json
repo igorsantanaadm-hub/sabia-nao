@@ -194,6 +194,14 @@
     {
       "ts": "2026-12-11T19:26:52.956Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-15T22:01:01.027Z",
+      "acao": "agendado para 2026-12-17T22:00:00.000Z"
+    },
+    {
+      "ts": "2026-12-15T22:01:01.028Z",
+      "acao": "agenda automática"
     }
   ],
   "revisor": {
@@ -287,5 +295,6 @@
   },
   "mensagens": [
     507
-  ]
+  ],
+  "agendado": "2026-12-17T22:00:00.000Z"
 }

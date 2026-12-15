@@ -296,3 +296,6 @@
 {"video_id":"S261213-1","data":"2026-12-15T13:50:06.395Z","status":"aprovado","titulo":"Abelhas conseguem reconhecer rostos humanos em fotos","duracao":30.533333,"categoria":"animais"}
 {"video_id":"S261214-1","data":"2026-12-15T13:53:49.443Z","status":"aguardando_aprovacao","categoria":"animais","duracao":34.2,"gancho":"Como esse verme regenera o próprio cérebro?","titulo":"O verme chato que regenera o cérebro em dias","cenas":5,"imagens":6,"minutos_producao":2.1,"trilha":"propria-espaco.mp3"}
 {"video_id":"S261214-1","data":"2026-12-15T13:53:49.450Z","status":"aprovado","titulo":"O verme chato que regenera o cérebro em dias","duracao":34.2,"categoria":"animais"}
+{"video_id":"S261121-1","data":"2026-12-15T22:00:52.030Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/Dg_DTJVN5rz/","agendada":true,"titulo":"O centro da Terra é quente como o Sol"}
+{"video_id":"S261121-1","data":"2026-12-15T22:01:00.998Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/912538928585337/","agendada":true,"titulo":"O centro da Terra é quente como o Sol"}
+{"video_id":"S261211-1","data":"2026-12-15T22:01:05.609Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-17T22:00:00.000Z","titulo":"O que é aquele jato de água da baleia?"}
