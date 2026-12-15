@@ -183,6 +183,10 @@
     {
       "ts": "2026-12-13T13:45:21.342Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-15T13:18:06.981Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: rosto de uma pessoa de verdade aparecendo · no vídeo: Texto na tela mostra numero diferente da afirm)"
     }
   ],
   "revisor": {
@@ -196,5 +200,18 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-13T13:45:21.341Z",
-  "producao_pedida": "2026-12-13T13:45:21.341Z"
+  "producao_pedida": "2026-12-15T13:18:06.981Z",
+  "serie_numero": 13,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: cena 1: rosto de uma pessoa de verdade aparecendo",
+      "no vídeo: Texto na tela mostra numero diferente da afirmacao confirmada no segundo 16.",
+      "no vídeo: A imagem da parte 3 mostra rostos ilustrados em vez de fotografias."
+    ],
+    "trocas": [
+      "cena 3: two different printed photographs of human faces side by side on a clean surface"
+    ],
+    "sem_acervo": false
+  }
 }
