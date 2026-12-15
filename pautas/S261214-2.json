@@ -1,7 +1,7 @@
 {
   "id": "S261214-2",
   "criada_em": "2026-12-14T03:58:08.303Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "O sentido magnético das vacas",
   "categoria": "animais",
   "nota": 8.7,
@@ -195,6 +195,18 @@
     {
       "ts": "2026-12-14T04:00:23.218Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-15T13:33:10.088Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-15T13:33:10.096Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-15T13:33:10.098Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -208,5 +220,50 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-14T04:00:23.218Z",
-  "producao_pedida": "2026-12-14T04:00:23.218Z"
+  "producao_pedida": "2026-12-14T04:00:23.218Z",
+  "serie_numero": 15,
+  "video": {
+    "produzido_em": "2026-12-15T13:33:10.088Z",
+    "duracao": 30.3,
+    "tamanho_mb": 6.3,
+    "file_id": "BAACAgEAAxkDAAICBWshQZXLSabCl7LFJUrAEqAHyGSRAAKpCwACUVkIRWYSgIVdTX4rPQQ",
+    "telegram_msg": 517,
+    "prompts": [
+      "a cow grazing in a green pasture",
+      "a satellite orbiting the Earth in outer space",
+      "a cow standing in a grassy field viewed from above",
+      "a cow resting peacefully on the grass",
+      "a single cow standing in a vast green pasture"
+    ],
+    "minutos_producao": 4.6,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-curioso.mp3",
+      "id": "propria-curioso",
+      "titulo": "Sabia Não? — curioso",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "pizzicato na ponta dos pés + marimba (104 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.203Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "Cow Pasture",
+        "autor": "lancekingphoto / CC BY 2.0",
+        "licenca": "CC BY 2.0",
+        "pagina": "https://www.flickr.com/photos/23498984@N07/6064227108",
+        "acervo": "openverse",
+        "credito": "lancekingphoto / CC BY 2.0"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-15T13:33:10.096Z"
+  },
+  "mensagens": [
+    517
+  ]
 }
