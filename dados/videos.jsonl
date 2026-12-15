@@ -294,3 +294,5 @@
 {"video_id":"S261214-2","data":"2026-12-15T13:33:10.096Z","status":"aprovado","titulo":"Para onde as vacas olham no pasto?","duracao":30.3,"categoria":"animais"}
 {"video_id":"S261213-1","data":"2026-12-15T13:50:06.387Z","status":"aguardando_aprovacao","categoria":"animais","duracao":30.533333,"gancho":"Abelhas conseguem reconhecer rostos humanos?","titulo":"Abelhas conseguem reconhecer rostos humanos em fotos","cenas":4,"imagens":5,"minutos_producao":1.7,"trilha":"propria-alegre.mp3"}
 {"video_id":"S261213-1","data":"2026-12-15T13:50:06.395Z","status":"aprovado","titulo":"Abelhas conseguem reconhecer rostos humanos em fotos","duracao":30.533333,"categoria":"animais"}
+{"video_id":"S261214-1","data":"2026-12-15T13:53:49.443Z","status":"aguardando_aprovacao","categoria":"animais","duracao":34.2,"gancho":"Como esse verme regenera o próprio cérebro?","titulo":"O verme chato que regenera o cérebro em dias","cenas":5,"imagens":6,"minutos_producao":2.1,"trilha":"propria-espaco.mp3"}
+{"video_id":"S261214-1","data":"2026-12-15T13:53:49.450Z","status":"aprovado","titulo":"O verme chato que regenera o cérebro em dias","duracao":34.2,"categoria":"animais"}

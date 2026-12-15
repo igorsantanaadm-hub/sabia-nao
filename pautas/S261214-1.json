@@ -1,7 +1,7 @@
 {
   "id": "S261214-1",
   "criada_em": "2026-12-14T03:58:08.303Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "O superpoder de regeneração das planárias",
   "categoria": "animais",
   "nota": 9,
@@ -194,6 +194,18 @@
     {
       "ts": "2026-12-15T13:47:06.089Z",
       "acao": "revisor: refazer vídeo (no vídeo: Aos 4s, a imagem mostra uma minhoca segmentada em vez de uma planária. · no vídeo: Aos 13s, a imagem mostra uma lagarta segmentada em vez de)"
+    },
+    {
+      "ts": "2026-12-15T13:53:49.443Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-15T13:53:49.450Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-15T13:53:49.453Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -222,5 +234,59 @@
       "cena 5: a real planaria flatworm crawling on a grey pebble"
     ],
     "sem_acervo": false
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-15T13:53:49.443Z",
+    "duracao": 34.2,
+    "tamanho_mb": 7.6,
+    "file_id": "BAACAgEAAxkDAAICB2shRmx10D_Y3IulI-_FcPJM0goTAAJNCQACUVkQRYuNOuy7QUKiPQQ",
+    "telegram_msg": 519,
+    "prompts": [
+      "a flatworm on a wet stone close up",
+      "a real planaria flatworm crawling on green moss",
+      "a flatworm underwater on sandy bottom",
+      "a real planaria flatworm on a dark wet leaf",
+      "a flatworm on a wet wooden log",
+      "a real planaria flatworm crawling on a grey pebble"
+    ],
+    "minutos_producao": 2.1,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "Flatworm Pseudoceros ferrugineus",
+        "autor": "berniedup / CC BY-SA 2.0",
+        "licenca": "CC BY-SA 2.0",
+        "pagina": "https://www.flickr.com/photos/65695019@N07/7963678502",
+        "acervo": "openverse",
+        "credito": "berniedup / CC BY-SA 2.0"
+      },
+      {
+        "imagem": "cena 5",
+        "titulo": "Flatworm",
+        "autor": "mpfl / CC BY 2.0",
+        "licenca": "CC BY 2.0",
+        "pagina": "https://www.flickr.com/photos/35276592@N00/8522897279",
+        "acervo": "openverse",
+        "credito": "mpfl / CC BY 2.0"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-15T13:53:49.450Z"
+  },
+  "mensagens": [
+    519
+  ]
 }
