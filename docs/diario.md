@@ -137,3 +137,7 @@
 - Entram como sugestão do dono (mesmo caminho do /tema, +3 na nota) e a checagem continua valendo; o uso fica em `dados/temas.jsonl` com `origem: "banco"`. O log mostra quantos ainda restam.
 - Banco inicial com 46 temas, mais pesado em "objetos do dia a dia" e "animais" (melhores na análise de 10/12); evitados assuntos já usados. +1 teste (115).
 - O banco se alimenta sozinho (`robo/banco.js`): sobrando menos de `banco_minimo` (10), a rodada pede à IA um lote de `banco_lote` (24) em `dados/banco_auto.yml`. Quantos por categoria o CÓDIGO decide pela média de visualizações (`metricas.jsonl`, maior número de cada rede somado; mínimo 1 por categoria); os títulos que mais renderam vão de exemplo. O código confere (categoria, tamanho, repetição, palavras proibidas). Falhou? A rodada segue. `banco_temas.yml` nunca é reescrito e sai primeiro. +2 testes (117).
+
+## 16/12/2026 — alerta falso "aprovadas sem vídeo"
+- O alerta da noite avisava "Aprovadas há mais de 3 h e ainda sem vídeo" (S261215-1/2, S261216-1/2), mas nada tinha travado: o estoque estava cheio (6 de 6) e a produção espera de propósito (`estoque_max`, 08/12).
+- Agora `rotina.alertas` só conta as pautas que estão de fato na fila de produção (`producao.filaDeProducao`): estoque cheio ou espera depois de falha não avisam. Travamento de verdade continua avisando. 117 testes.

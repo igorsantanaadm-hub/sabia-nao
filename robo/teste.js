@@ -626,6 +626,14 @@ t('alertas da noite: avisa quando uma pauta aprovada ficou sem vídeo', () => {
   assert.ok(rt.alertas([travada], cfg, {}, null, new Date('2026-11-18T23:00:00Z')).join(' ').includes('S261115-4'));
   const recente = Object.assign(pautaTeste(), { id: 'S261118-1', status: 'aprovada', aprovada_em: '2026-11-18T22:00:00Z' });
   assert.ok(!rt.alertas([recente], cfg, {}, null, new Date('2026-11-18T23:00:00Z')).join(' ').includes('sem vídeo'));
+  // estoque cheio (16/12): a pauta espera de propósito, não é produção travada
+  const pronto = id => ({ id, status: 'video_aprovado', video: { duracao: 30 } });
+  const cfgE = Object.assign({}, cfg, { estoque_max: 2, agenda_min_seg: 10 });
+  assert.ok(!rt.alertas([pronto('a'), pronto('b'), travada], cfgE, {}, null, new Date('2026-11-18T23:00:00Z')).join(' ').includes('sem vídeo'));
+  assert.ok(rt.alertas([pronto('a'), travada], cfgE, {}, null, new Date('2026-11-18T23:00:00Z')).join(' ').includes('S261115-4'));
+  // esperando a nova tentativa depois de uma falha: também não é travada
+  const esperando = Object.assign({}, travada, { proxima_tentativa: new Date(Date.now() + 3600000).toISOString() });
+  assert.ok(!rt.alertas([esperando], cfg, {}, null, new Date('2026-11-18T23:00:00Z')).join(' ').includes('sem vídeo'));
 });
 
 // ================================================================== voz em blocos (20/11)

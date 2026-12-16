@@ -16,8 +16,11 @@ function alertas(pautas, cfg, aviso = {}, validade = null, agora = new Date()) {
   if (validade && (!validade.valido || !validade.nunca)) l.push(require('./meta').textoValidade(validade));
   if (aviso && aviso.falta_permissao) l.push('⚠️ Métricas sem visualizações e tempo assistido: falta dar ao META_TOKEN as permissões ' +
     'instagram_manage_insights e read_insights (docs/meta.md, passo 3).');
-  // pauta aprovada há mais de 3 horas sem vídeo = a produção travou ou foi cancelada pelo GitHub
-  const travadas = pautas.filter(p => p.status === 'aprovada' && !p.video && p.aprovada_em &&
+  // pauta aprovada há mais de 3 horas sem vídeo = a produção travou ou foi cancelada pelo GitHub.
+  // Só conta quem está de fato na fila de produção (16/12): com o estoque cheio, ou esperando depois de uma
+  // falha, a pauta espera DE PROPÓSITO e o alerta saía toda noite sem nada ter travado.
+  const naFila = new Set(require('./producao').filaDeProducao(pautas, cfg).map(p => p.id));
+  const travadas = pautas.filter(p => p.status === 'aprovada' && !p.video && p.aprovada_em && naFila.has(p.id) &&
     agora - Date.parse(p.aprovada_em) > 3 * 3600000).map(p => p.id);
   if (travadas.length) l.push('⚠️ Aprovadas há mais de 3 h e ainda sem vídeo: ' + travadas.join(', ') +
     '. Abra a aba Actions → "Produzir vídeo" → "Run workflow" (deixe o campo vazio: ele faz a fila toda, um por vez).');
