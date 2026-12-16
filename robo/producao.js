@@ -88,14 +88,46 @@ function calcularZoom(segs) {
   return segs;
 }
 
+// ------------------------------------------------------------------ narração em partes (compilado da semana, 16/12/2026)
+// Grupos de blocos (puro, testável): [[0,1,2],[3,4,5],[6]] para 7 blocos de 3 em 3
+function gruposDeBlocos(total, porVez) {
+  const grupos = [];
+  for (let i = 0; i < total; i += porVez) grupos.push(Array.from({ length: Math.min(porVez, total - i) }, (_, j) => i + j));
+  return grupos;
+}
+// Vídeo longo (robo/semana.js): o Gemini grava de "porVez" em "porVez" blocos, cada grupo numa subpasta (os arquivos têm
+// o mesmo nome). Um pedido só com 5 minutos de fala é arriscado (corte, voz cansada no fim).
+// Se UMA parte falhar no Gemini, o vídeo inteiro vai com o Kokoro: nunca duas vozes diferentes no mesmo vídeo.
+async function narrarEmPartes(blocos, cfg, pasta, porVez) {
+  if ((cfg.voz_motor || 'gemini') === 'gemini') {
+    try {
+      const audios = [];
+      for (const [g, idx] of gruposDeBlocos(blocos.length, porVez).entries()) {
+        const sub = path.join(pasta, 'voz-parte' + g);
+        fs.mkdirSync(sub, { recursive: true });
+        audios.push(...await voz.gerarGemini(idx.map(i => blocos[i]), cfg, sub));
+      }
+      return { audios, motor: 'Gemini (' + (cfg.voz_gemini || 'Kore') + ', em partes)' };
+    } catch (e) {
+      c.log('voz do Gemini falhou numa parte, gravando tudo com o Kokoro: ' + e.message);
+      const sub = path.join(pasta, 'voz-kokoro');
+      fs.mkdirSync(sub, { recursive: true });
+      return { audios: await voz.gerarKokoro(blocos, cfg, sub), motor: 'Kokoro (reserva: ' + e.message.slice(0, 120) + ')' };
+    }
+  }
+  return voz.gerar(blocos, cfg, pasta);
+}
+
 // ------------------------------------------------------------------ principal
+// opcoes (todas opcionais): imagensProntas { índice: arquivo } · fotosProntas { índice: crédito da foto pronta }
+// · blocosPorVoz (narração em partes, vídeo longo) · semAcervo · semTrilha · montagem
 async function produzir(pauta, pasta, opcoes = {}) {
   const k = pauta.roteiro;
   const blocos = montarBlocos(k);
 
   // 1. narração: uma gravação por bloco (define a duração de tudo)
   c.log('1/4 narração: ' + blocos.length + ' blocos');
-  const narr = await voz.gerar(blocos, c.lerConfig(), pasta);
+  const narr = opcoes.blocosPorVoz ? await narrarEmPartes(blocos, c.lerConfig(), pasta, opcoes.blocosPorVoz) : await voz.gerar(blocos, c.lerConfig(), pasta);
   const frases = [];
   blocos.forEach((b, i) => {
     const durs = voz.repartirDuracao(b.frases.map(f => f.texto), narr.audios[i].duracao);
@@ -117,7 +149,13 @@ async function produzir(pauta, pasta, opcoes = {}) {
   for (const [i, p] of prompts.entries()) {
     const destino = path.join(pasta, 'img' + i + '.jpg');
     const pronta = (opcoes.imagensProntas || {})[i];
-    if (pronta && fs.existsSync(pronta)) { fs.copyFileSync(pronta, destino); imagens.push(destino); continue; }
+    if (pronta && fs.existsSync(pronta)) {
+      fs.copyFileSync(pronta, destino); imagens.push(destino);
+      // foto real pronta (compilado da semana): o crédito do autor vem junto
+      const foto = (opcoes.fotosProntas || {})[i];
+      if (foto) fotosBanco.push(Object.assign({}, foto, { imagem: i ? 'cena ' + i : 'gancho' }));
+      continue;
+    }
     // acervo (09/12): imagem já aprovada desta pauta com a mesma descrição é reaproveitada (não gasta cota)
     const chave = acervo.chave(i, p);
     const guardada = !opcoes.semAcervo && acervo.ler(pauta.id, chave, destino);
@@ -128,7 +166,9 @@ async function produzir(pauta, pasta, opcoes = {}) {
       continue;
     }
     c.log('2/4 imagem ' + (i + 1) + '/' + prompts.length);
-    const feita = await im.gerarConferida(p, destino, { busca: k.assunto_visual, evitar: fotosUsadas });
+    // no compilado da semana cada cena tem o próprio assunto (de outra curiosidade): a busca de foto usa o da cena
+    const busca = (i ? ((k.cenas || [])[i - 1] || {}).assunto_visual : k.gancho_assunto_visual) || k.assunto_visual;
+    const feita = await im.gerarConferida(p, destino, { busca, evitar: fotosUsadas });
     imagens.push(feita.arquivo);
     if (feita.foto) fotosBanco.push(Object.assign({ imagem: i ? 'cena ' + i : 'gancho' }, feita.foto));
     if (feita.problemas.length) avisosImagem.push((i ? 'cena ' + i : 'gancho') + ': ' + feita.problemas.join(', '));
@@ -409,5 +449,5 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { montarFrases, montarBlocos, montarSegmentos, quadrosAcumulados, calcularZoom, produzir, precisaVideo, filaDeProducao, estoqueCheio, registrarFalha, BOTOES_VIDEO,
+module.exports = { gruposDeBlocos, narrarEmPartes, montarFrases, montarBlocos, montarSegmentos, quadrosAcumulados, calcularZoom, produzir, precisaVideo, filaDeProducao, estoqueCheio, registrarFalha, BOTOES_VIDEO,
   pausaDaCota, cotaPausada, marcarCota, ehFaltaDeCota };

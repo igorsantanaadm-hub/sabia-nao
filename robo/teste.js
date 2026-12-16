@@ -1361,6 +1361,148 @@ t('cotas: grava dados/cotas.json no fim da rodada (arquivo de teste) e não grav
   } finally { Object.assign(q.CONFIG, antes); fs.rmSync(pasta, { recursive: true, force: true }); }
 });
 
+// ================================================================== compilado da semana (16/12/2026)
+{
+  const sm = require('./semana');
+  const hz = require('./horizontal');
+  const yt = require('./youtube_envio');
+  const agora = new Date('2026-12-20T16:37:00Z');   // domingo, 13h37 de Brasília
+  const fonteT = (n, dominio) => ({ n, dominio, url: 'https://' + dominio + '/a' + n, titulo: 't', trecho: 'mil', completo: '' });
+  const curi = (id, tema, extra = {}) => Object.assign({ id, status: 'video_aprovado', tema, categoria: 'animais', criada_em: '2026-12-01T10:00:00Z',
+    checagem: { fato_corrigido: tema, afirmacoes: [{ texto: tema, status: 'CONFIRMADO', fontes: [1] }] }, fontes: [fonteT(1, id.toLowerCase() + '.org')],
+    video: { duracao: 30 },
+    roteiro: { titulo: 'Título de ' + tema, gancho_fala: 'Gancho ' + id + '?', gancho_tela: 'Tela gancho', assunto_visual: 'a cat',
+      gancho_imagem_prompt: 'a cat close up', cenas: [1, 2, 3, 4].map(j => ({ fala: 'Fala ' + j + ' de ' + id + '.', tela: 'Tela ' + j, imagem_prompt: 'a cat number ' + j })),
+      fechamento_fala: 'Pergunta do Short?' } }, extra);
+  const pautas = [
+    curi('S261201-1', 'Polvo tem três corações', { redes: { instagram: { quando: '2026-12-14T13:01:02+0000' } } }),
+    curi('S261202-1', 'Planeta onde chove vidro', { buffer_auto: { youtube: { quando: '2026-12-15T22:00:00.000Z' } } }),
+    curi('S261203-1', 'O verme que regenera o cérebro', { agendado: '2026-12-18T13:00:00.000Z' }),
+    curi('S261204-1', 'Agendado para depois de domingo', { agendado: '2026-12-21T13:00:00.000Z' }),
+    curi('S261205-1', 'Saiu há duas semanas', { redes: { facebook: { quando: '2026-12-06T13:00:00.000Z' } } }),
+    curi('S261206-1', 'Estoque sem horário'),
+    curi('S261207-1', 'Descartado depois de agendado', { status: 'descartada', agendado: '2026-12-16T13:00:00.000Z' }),
+    curi('S261208-1', 'Polvo tem três corações e sangue azul', { agendado: '2026-12-19T22:00:00.000Z' }),
+  ];
+
+  t('compilado: id C<AAMMDD> (o S é das pautas), período e "foi ao ar" pelo 1º horário já passado', () => {
+    assert.strictEqual(sm.idCompilado(agora), 'C261220');
+    assert.ok(!c.ID_VALIDO.test(sm.idCompilado(agora)), 'não pode parecer id de pauta');
+    assert.strictEqual(sm.rotuloSemana(agora, 7), '14 a 20/12');
+    assert.strictEqual(sm.quandoFoiAoAr(pautas[0], agora), Date.parse('2026-12-14T13:01:02Z'), 'horário do Instagram com +0000');
+    assert.strictEqual(sm.quandoFoiAoAr(pautas[3], agora), null, 'agendado para o futuro: ainda não foi ao ar');
+    assert.strictEqual(sm.quandoFoiAoAr(pautas[5], agora), null, 'no estoque, sem horário');
+    assert.strictEqual(sm.quandoFoiAoAr(pautas[6], agora), null, 'descartado não conta');
+  });
+
+  t('compilado: curiosidades da semana (dentro da janela, sem repetir assunto: fica a mais nova), em ordem de data', () => {
+    const cs = sm.curiosidadesDaSemana(pautas, agora, 7);
+    assert.deepStrictEqual(cs.map(x => x.pauta.id), ['S261202-1', 'S261203-1', 'S261208-1'], 'o polvo de 14/12 sai: voltou em 19/12');
+    assert.deepStrictEqual(cs.map(x => x.n), [1, 2, 3]);
+    const bloco = sm.blocoParaIA(cs);
+    assert.ok(bloco.includes('CURIOSIDADE 2 [animais] · foi ao ar na sexta, 18/12') && bloco.includes('Narração do Short: "Gancho S261203-1? Fala 1 de S261203-1.'));
+    assert.ok(bloco.includes('foi ao ar no sábado, 19/12'), '"no sábado", "no domingo"');
+  });
+
+  t('compilado: cada curiosidade vira um capítulo com a fala do Short intacta, juntando cenas até 3 imagens', () => {
+    assert.deepStrictEqual(sm.dividir(5, 3), [[0, 1], [2, 3], [4]]);
+    assert.deepStrictEqual(sm.dividir(2, 3), [[0], [1]]);
+    const cenas = sm.cenasDoCapitulo(pautas[2], 4, 3);
+    assert.strictEqual(cenas.length, 3);
+    assert.ok(cenas.every(cn => cn.capitulo_n === 4));
+    assert.strictEqual(cenas[0].fala_short, 'Gancho S261203-1? Fala 1 de S261203-1.', 'o gancho do Short abre o capítulo');
+    assert.strictEqual(cenas.map(cn => cn.fala_short).join(' '), 'Gancho S261203-1? ' + [1, 2, 3, 4].map(j => 'Fala ' + j + ' de S261203-1.').join(' '),
+      'nenhuma palavra muda e o fechamento do Short fica de fora');
+    assert.deepStrictEqual(cenas.map(cn => cn.tela), ['Tela gancho', 'Tela 2', 'Tela 4']);
+    assert.deepStrictEqual(cenas[1].origem, { pauta: 'S261203-1', imagem: 2, prompt: 'a cat number 2' }, 'origem para achar a imagem no acervo');
+    assert.strictEqual(cenas[0].assunto_visual, 'a cat');
+  });
+
+  t('compilado: o roteiro aceita só curiosidades que existem, põe as esquecidas no fim e confere pontes e títulos', () => {
+    const cs = sm.curiosidadesDaSemana(pautas, agora, 7);
+    const k = sm.montarCompilado({ ordem: [3, 3, 9, 1], gancho_fala: 'Um verme e um planeta estranho.', gancho_tela: 'A semana', titulo: 'Verme e vidro',
+      capa_texto: '*Chove vidro*', pergunta: 'Qual dessas você não sabia? 👇', hashtags: ['curiosidades'],
+      capitulos: [{ curiosidade: 3, titulo: 'Polvo de sangue azul', ponte: 'Começando forte.' }, { curiosidade: 1, titulo: '', ponte: 'Agora, o espaço' },
+        { curiosidade: 2, titulo: 'Verme', ponte: 'Essa tem 3 partes.' }] }, cs, Object.assign({}, sm.PADRAO));
+    assert.deepStrictEqual(k.capitulos.map(x => x.curiosidade), [3, 1, 2], 'repetida e inventada saem; a esquecida (2) vai para o fim');
+    assert.strictEqual(k.capitulos[0].ponte, '', 'o 1º capítulo não tem ponte');
+    assert.strictEqual(k.capitulos[1].ponte, 'Agora, o espaço.', 'ganha ponto final');
+    assert.strictEqual(k.capitulos[2].ponte, '', 'ponte com algarismo fica de fora');
+    assert.strictEqual(k.capitulos[1].titulo, 'Título de Planeta onde chove vidro', 'sem título da IA: o do Short');
+    const primeira = k.cenas.find(cn => cn.capitulo_n === 1);
+    assert.strictEqual(primeira.fala, 'Agora, o espaço. Gancho S261202-1? Fala 1 de S261202-1.', 'a ponte entra antes da fala do Short');
+    assert.strictEqual(k.titulo, 'Verme e vidro | Sabia Não?');
+    assert.strictEqual(k.capa_texto, 'Chove vidro');
+    assert.strictEqual(k.gancho_origem.pauta, 'S261203-1', 'imagem da abertura: a do último capítulo');
+    assert.ok(k.fechamento_fala.endsWith('conta nos comentários: qual dessas você não sabia?') && !/\d|👇/u.test(k.fechamento_fala));
+    assert.deepStrictEqual(sm.origensDasImagens(k).length, 1 + k.cenas.length);
+  });
+
+  t('compilado: travas só travam o que a IA escreveu; o herdado do Short vira aviso; na dúvida a costura sai', () => {
+    const cs = sm.curiosidadesDaSemana(pautas, agora, 7);
+    const k = sm.montarCompilado({ gancho_fala: 'São 3 curiosidades', capitulos: [{ curiosidade: 2, titulo: 'X', ponte: 'Agora outra.' }] }, cs, sm.PADRAO);
+    k.cenas[0].fala_short += ' Tem 5 pernas.';   // algarismo "antigo" no Short
+    const fontes = [].concat(...cs.map(x => x.pauta.fontes));
+    const { graves } = sm.separarAlertas(sm.travasNovas(sm.costurar(k), fontes, cfg, sm.PADRAO));
+    assert.strictEqual(graves.length, 1, 'só o algarismo da abertura da IA');
+    assert.ok(graves[0].includes('São 3 curiosidades'));
+    const resto = sm.tirarApontados(k, ['detalhe sem fonte: CENA 2 diz "outra"', 'detalhe sem fonte: o título fala de vidro', 'detalhe sem fonte: algo solto']);
+    assert.strictEqual(k.capitulos[1].ponte, '', 'cena 2 da costura = capítulo 2: a ponte sai');
+    assert.strictEqual(k.titulo, 'Curiosidades da semana | Sabia Não?');
+    assert.deepStrictEqual(resto, ['detalhe sem fonte: algo solto']);
+    sm.semCostura(k);
+    assert.ok(k.capitulos.every(x => !x.ponte && x.titulo === x.titulo_original));
+    assert.ok(!/\d/.test(k.gancho_fala), 'abertura padrão por extenso: ' + k.gancho_fala);
+  });
+
+  t('compilado: longo demais tira os últimos capítulos, sem passar do mínimo', () => {
+    const cs = sm.curiosidadesDaSemana(pautas, agora, 7);
+    const k = sm.montarCompilado({}, cs, sm.PADRAO);
+    const cortados = sm.cortarExcesso(k, Object.assign({}, sm.PADRAO, { duracao_max_seg: 10, curiosidades_min: 2 }));
+    assert.deepStrictEqual(cortados, [3]);
+    assert.strictEqual(k.capitulos.length, 2);
+    assert.ok(k.cenas.every(cn => cn.capitulo_n < 2));
+  });
+
+  t('compilado: capítulos juntam as cenas da mesma curiosidade (painel e YouTube, 0:00, nada abaixo de 10 s)', () => {
+    const roteiro = { capitulos: [{ titulo: 'Polvo' }, { titulo: 'Vidro' }, { titulo: 'Verme' }],
+      cenas: [{ capitulo_n: 0 }, { capitulo_n: 0 }, { capitulo_n: 1 }, { capitulo_n: 2 }, { capitulo_n: 2 }] };
+    const segs = [{ tipo: 'gancho', cena: -1, duracao: 5 }, { tipo: 'cena', cena: 0, duracao: 12 }, { tipo: 'cena', cena: 1, duracao: 14 },
+      { tipo: 'cena', cena: 2, duracao: 6 }, { tipo: 'cena', cena: 3, duracao: 20 }, { tipo: 'cena', cena: 4, duracao: 15 }, { tipo: 'fechamento', cena: -2, duracao: 8 }];
+    const caps = hz.capitulos(segs, roteiro);
+    assert.deepStrictEqual(caps.painel.map(p => [p.tipo, p.cap, p.inicio, p.fim]),
+      [['gancho', null, 0, 5], ['cena', 0, 5, 31], ['cena', 1, 31, 37], ['cena', 2, 37, 72], ['fechamento', null, 72, 80]]);
+    assert.deepStrictEqual(caps.youtube, [{ inicio: 0, titulo: 'Polvo' }, { inicio: 31, titulo: 'Vidro e Verme' }]);
+    assert.strictEqual(hz.textoCapitulos(caps.youtube), '0:00 Polvo\n0:31 Vidro e Verme');
+    assert.strictEqual(hz.tempo(3725), '1:02:05');
+    assert.strictEqual(hz.bitratePrevia(10), 1500);
+    assert.strictEqual(hz.bitratePrevia(5000), 250);
+    const painel = hz.htmlPainel({ semana: '14 a 20/12', titulos: ['Polvo', 'Vidro'], atual: 1 });
+    assert.ok(painel.includes('Capítulo 2 de 2') && painel.includes('Compilado da semana') && painel.includes('logo-texto.png'));
+  });
+
+  t('compilado: descrição do YouTube (capítulos, fontes com link, créditos, aviso de IA) e envio (público, IA, Educação)', () => {
+    const d = sm.descricaoYoutube({ descricao: 'Tudo da semana.', pergunta: 'Qual? 👇', hashtags: ['curiosidades'] }, '0:00 Polvo',
+      sm.fontesDoCompilado([pautas[0], pautas[1], pautas[1]]), ['Ana / CC BY 2.0']);
+    assert.ok(d.startsWith('Tudo da semana.') && d.includes('Capítulos:\n0:00 Polvo') && d.includes('• s261202-1.org — https://s261202-1.org/a1'));
+    assert.strictEqual(d.split('s261202-1.org/a1').length, 2, 'fonte repetida entra uma vez');
+    assert.ok(d.includes('Imagens: Ana / CC BY 2.0') && d.includes(r.AVISO_IA) && d.includes('#sabianao'));
+    const longa = sm.descricaoYoutube({ descricao: 'x' }, '', Array.from({ length: 40 }, (_, i) => ({ dominio: 'a.org', url: 'https://a.org/' + 'x'.repeat(200) + i })), []);
+    assert.ok(longa.length <= 5000 && longa.includes(r.AVISO_IA), 'cabe em 5.000 sem perder o aviso');
+    const m = yt.metadados({ titulo: 'Compilado <da> semana', descricao: 'x', tags: ['curiosidades'] });
+    assert.strictEqual(m.snippet.title, 'Compilado da semana');
+    assert.strictEqual(m.snippet.categoryId, '27');
+    assert.strictEqual(m.status.privacyStatus, 'public');
+    assert.strictEqual(m.status.containsSyntheticMedia, true);
+    assert.strictEqual(sm.cfgSemana(cfg).curiosidades_min >= 1, true, 'config.yml → semana lê');
+  });
+
+  t('compilado: narração em partes (vídeo longo)', () => {
+    assert.deepStrictEqual(pr.gruposDeBlocos(7, 3), [[0, 1, 2], [3, 4, 5], [6]]);
+    assert.deepStrictEqual(pr.gruposDeBlocos(2, 8), [[0, 1]]);
+  });
+}
+
 async function testesAssincronos() {
   const im = require('./imagens');
   const ta = async (nome, f) => { await f(); n++; console.log('✅ ' + nome); };

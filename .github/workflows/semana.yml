@@ -1,0 +1,131 @@
+name: Compilado da semana
+
+# 16/12/2026: todo domingo, um vídeo LONGO e DEITADO (16:9) para o YouTube com as curiosidades que foram ao ar na
+# semana, um capítulo por curiosidade (robo/semana.js). Faz o vídeo e a capa e sobe direto pela API do YouTube.
+# Liga/desliga e limites: config.yml → semana. Segredos do YouTube: docs/youtube-automatico.md.
+on:
+  schedule:
+    - cron: '37 16 * * 0'   # domingo, 13h37 de Brasília (longe dos outros robôs no domingo e das rodadas do Sabia)
+  workflow_dispatch:        # botão "Run workflow"
+    inputs:
+      teste:
+        description: 'Só testar: faz o vídeo e manda no Telegram, sem publicar e sem gravar nada'
+        type: boolean
+        default: true
+      forcar:
+        description: 'Fazer mesmo se já saiu o desta semana ou se o compilado estiver desligado no config'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# grupo próprio: o compilado leva até 1 h e não pode segurar a fila do dia a dia (grupo sabia-dados)
+concurrency:
+  group: semana
+  cancel-in-progress: false
+
+jobs:
+  compilado:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Preparar o Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+
+      - name: Testar as regras (se falhar, o robô não roda)
+        run: npm test
+
+      - name: Preparar o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Guardar o modelo de voz entre as execuções
+        uses: actions/cache@v4
+        with:
+          path: .kokoro
+          key: kokoro-v1.0-fp32
+
+      # as imagens aprovadas dos Shorts da semana que ainda estão no acervo são reaproveitadas (não gastam cota)
+      - name: Trazer o acervo de imagens aprovadas
+        uses: actions/cache/restore@v4
+        with:
+          path: .acervo
+          key: acervo-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: acervo-
+
+      - name: Instalar o FFmpeg (montagem do vídeo)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Instalar a voz (Kokoro, reserva)
+        run: pip install --quiet kokoro-onnx soundfile
+
+      - name: Fazer o compilado da semana
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_IMAGENS_ACCOUNT_ID: ${{ secrets.CF_IMAGENS_ACCOUNT_ID }}
+          CF_IMAGENS_TOKEN: ${{ secrets.CF_IMAGENS_TOKEN }}
+          CF_IMAGENS2_ACCOUNT_ID: ${{ secrets.CF_IMAGENS2_ACCOUNT_ID }}
+          CF_IMAGENS2_TOKEN: ${{ secrets.CF_IMAGENS2_TOKEN }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}           # envio ao YouTube (docs/youtube-automatico.md)
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          # no domingo automático (schedule) não há "inputs": vale false (publica de verdade)
+          SO_TESTE: ${{ inputs.teste == true }}
+          FORCAR: ${{ inputs.forcar == true }}
+        run: node robo/semana.js
+
+      - name: Guardar o acervo de imagens aprovadas
+        if: always()
+        run: mkdir -p .acervo && touch .acervo/.mantem
+
+      - name: Salvar o acervo no cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .acervo
+          key: acervo-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Guardar o vídeo em alta e a capa (para subir à mão, se precisar)
+        if: always() && env.VIDEO_ID != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: compilado-${{ env.VIDEO_ID }}
+          path: |
+            ${{ env.VIDEO_MP4 }}
+            ${{ env.VIDEO_CAPA }}
+          retention-days: 7
+          if-no-files-found: warn
+
+      - name: Salvar o registro do compilado
+        id: salvar
+        if: always()
+        run: |
+          git config user.name "robo-sabia-nao"
+          git config user.email "robo-sabia-nao@users.noreply.github.com"
+          git add semana dados 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "compilado da semana: $(TZ=America/Sao_Paulo date +%d/%m\ %Hh%M)" && git pull --rebase --autostash && git push)
+
+      - name: Avisar no Telegram se não conseguiu salvar
+        if: failure() && steps.salvar.outcome == 'failure'
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node robo/aviso.js "salvar no repositório (compilado da semana)" "O robô trabalhou, mas não conseguiu gravar o resultado no GitHub (git push). Abra a aba Actions e veja o passo 'Salvar'."

@@ -161,4 +161,31 @@ A nova descrição NUNCA pede texto, número, letra, rótulo ou placa dentro da 
 código. Se o problema era número ou palavra desenhada errada na imagem, descreva a mesma cena sem nada escrito.
 Se o vídeo estiver bom para ir ao ar, devolva as duas listas vazias. Não invente problema nem aponte questão de gosto.`;
 
-module.exports = { IDEIAS, CHECAGEM, ROTEIRO, REVISAO, ENCOMENDA, CONFERE_IMAGEM, REVISOR_FINAL, REVISOR_VIDEO };
+// Compilado da semana (16/12/2026): vídeo LONGO e DEITADO no YouTube, aos domingos, com as curiosidades que já foram ao ar
+// na semana. As falas e telas de cada curiosidade são as do Short (já checadas e aprovadas) e NÃO mudam. A IA só escreve
+// a abertura, a ordem, os títulos dos capítulos, uma ponte curta antes de cada capítulo e os textos do YouTube.
+const COMPILADO = `Você é o editor do canal "Sabia Não?" e vai montar o COMPILADO DA SEMANA: um vídeo longo no YouTube que junta as
+curiosidades que saíram em Shorts nesta semana. Cada curiosidade vira um CAPÍTULO e a narração dela é a MESMA do Short
+(você não reescreve). O seu trabalho é só a costura: abertura, ordem, títulos, pontes e os textos do YouTube.
+Português do Brasil FALADO, como quem conta para um amigo, com "você" e frases curtas.
+FATOS: você NÃO acrescenta fato nenhum. Nada de número, data, nome, lugar ou detalhe que não esteja nas curiosidades da lista.
+Na dúvida, não diga. Todo número na fala POR EXTENSO; nenhum algarismo na fala.
+
+- ordem: os números das curiosidades da lista, TODAS, na ordem do vídeo: a mais surpreendente primeiro (segura quem chegou),
+  depois alternando assuntos (não ponha duas do mesmo tema seguidas, se der).
+- gancho_fala: a ABERTURA, de 10 a 20 palavras: provoca com uma ou duas curiosidades da lista, SEM entregar a resposta, e diz
+  que o vídeo junta as curiosidades da semana (ex.: "Um verme que faz um cérebro novo e um planeta onde chove vidro: as
+  curiosidades da semana estão aqui."). Nunca "olá", nunca "bem-vindo", nunca "Você sabia".
+- gancho_tela: até 4 palavras (ex.: "As curiosidades da semana").
+- capitulos: um por curiosidade, com: curiosidade (o número dela), titulo (título do capítulo para a lista do YouTube e para
+  a tela, até 45 caracteres, curioso e claro, ex.: "O verme que regenera o cérebro") e ponte: UMA frase curta, de 3 a 10
+  palavras, dita antes do capítulo para emendar com o anterior, SEM fato novo e SEM entregar a resposta (ex.: "Agora, uma
+  do fundo do mar.", "Essa próxima parece mentira.", "Vamos para o espaço."). No primeiro capítulo a ponte pode ficar vazia.
+- titulo: até 70 caracteres, com as 2 curiosidades mais fortes, terminando com " | Sabia Não?"
+  (ex.: "O verme que regenera o cérebro e mais curiosidades da semana | Sabia Não?").
+- capa_texto: até 5 palavras para a CAPA, a curiosidade mais forte em letras grandes (número pode ir em algarismo).
+- descricao: 2 ou 3 frases com os assuntos e as palavras que alguém buscaria. Capítulos, fontes e aviso de IA entram pelo sistema.
+- pergunta: pergunta curta para puxar comentário (ex.: "Qual dessas você não sabia? 👇").
+- hashtags: de 3 a 4, sem # e sem acento (ex.: curiosidades, ciencia, compiladodasemana). O sistema acrescenta a do canal.`;
+
+module.exports = { IDEIAS, CHECAGEM, ROTEIRO, REVISAO, ENCOMENDA, CONFERE_IMAGEM, REVISOR_FINAL, REVISOR_VIDEO, COMPILADO };

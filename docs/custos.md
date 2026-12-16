@@ -14,6 +14,7 @@
 | Buffer (YouTube e TikTok, agendamento manual com o lote de sábado) | Free | 3 canais, 10 posts na fila por canal; sem cartão | 21/11/2026 |
 | Openverse (trilhas e, desde 04/12, fotos de reserva em domínio público) | grátis, sem chave | limite anônimo por dia/minuto; trilhas ~10 buscas por semana + fotos só quando a IA erra (1–2 buscas e até 4 downloads por imagem) | 22/11/2026 |
 | YouTube Data API v3 (inscritos do canal, 1 consulta/dia, desde 04/12/2026) | grátis, sem cartão (chave YOUTUBE_API_KEY) | 10.000 unidades/dia | 04/12/2026 |
+| YouTube Data API v3 (envio do compilado da semana, OAuth, 16/12/2026) | grátis, sem cartão (app próprio no Google Cloud; segredos `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET` e `YOUTUBE_REFRESH_TOKEN`) | 100 envios/dia; 10.000 unidades/dia (cada envio ~1.600); robô usa 1 envio por semana + 2 consultas. O compilado também gasta ~30 imagens (menos as que vêm do acervo), ~4 pedidos de voz do Gemini e ~3 pedidos de texto no domingo | 16/12/2026 |
 | Fotos reais (09/12): Wikimedia Commons e Openverse | grátis, sem chave | Openverse ~1.000 pedidos/dia; Wikimedia sem limite prático para esse uso | 09/12/2026 |
 | Pixabay (fotos) | grátis, chave PIXABAY_API_KEY (opcional; a mesma do Giro 60) | 100 pedidos/minuto | 09/12/2026 |
 | NASA Image Library (fotos de espaço, 10/12) | grátis, sem chave nem conta | sem limite publicado; robô faz no máximo 2 buscas por imagem | 10/12/2026 |

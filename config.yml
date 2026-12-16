@@ -122,6 +122,23 @@ buffer_manual: []                 # vazio: YouTube e TikTok no automático, o lo
 # Categoria do vídeo no YouTube (obrigatória: sem ela o post é recusado). 27 = Educação, 28 = Ciência e tecnologia.
 youtube_categoria: 27
 
+# ---------------------------------------------------------------- compilado da semana (16/12/2026)
+# Todo domingo às 13h37 (workflow "Compilado da semana"): um vídeo LONGO e DEITADO (16:9) para o YouTube, com as
+# curiosidades que foram ao ar nos últimos 7 dias, um capítulo por curiosidade. A narração e as telas são as dos Shorts
+# (já checadas); a IA só escreve a abertura, os títulos dos capítulos e pontes curtas. Nenhuma pesquisa nova.
+# Sobe direto pela API do YouTube (o Buffer só publica Shorts). Antes, crie os 3 segredos: docs/youtube-automatico.md.
+# Sem os segredos, ou com algum problema, o vídeo chega no Telegram e fica na aba Actions para você subir à mão.
+semana:
+  ligado: true                    # false = não faz o compilado (o botão "Run workflow" com "forçar" ainda faz)
+  publicar: youtube               # youtube = sobe sozinho (com os segredos) · telegram = só manda o vídeo para você subir
+  dias: 7                         # curiosidades que foram ao ar nos últimos X dias
+  curiosidades_min: 5             # semana com menos do que isso fica sem compilado (avisa no Telegram)
+  curiosidades_max: 14            # capítulos, no máximo
+  duracao_min_seg: 180            # 3 minutos: mais curto que isso não sobe sozinho
+  duracao_max_seg: 600            # 10 minutos: mais longo, o robô tira os últimos capítulos
+  imagens_por_capitulo: 3         # junta cenas seguidas da mesma curiosidade até sobrar X imagens (economiza a cota de imagens)
+  blocos_por_voz: 8               # a narração é gravada em partes (um pedido de 5 minutos ao Gemini é arriscado)
+
 # ---------------------------------------------------------------- travas
 # Palavras que geram ALERTA no roteiro (promessa exagerada, saúde, apostas)
 palavras_proibidas:

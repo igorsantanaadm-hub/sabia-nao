@@ -112,4 +112,4 @@ async function renderizar(telas) {
   return telas.map(t => t.destino);
 }
 
-module.exports = { LARGURA, ALTURA, COR, htmlTela, renderizar, destacar };
+module.exports = { LARGURA, ALTURA, COR, htmlTela, renderizar, destacar, abrirNavegador };

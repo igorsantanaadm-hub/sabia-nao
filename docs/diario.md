@@ -141,3 +141,9 @@
 ## 16/12/2026 — alerta falso "aprovadas sem vídeo"
 - O alerta da noite avisava "Aprovadas há mais de 3 h e ainda sem vídeo" (S261215-1/2, S261216-1/2), mas nada tinha travado: o estoque estava cheio (6 de 6) e a produção espera de propósito (`estoque_max`, 08/12).
 - Agora `rotina.alertas` só conta as pautas que estão de fato na fila de produção (`producao.filaDeProducao`): estoque cheio ou espera depois de falha não avisam. Travamento de verdade continua avisando. 117 testes.
+
+## 16/12/2026 — compilado da semana: vídeo longo no YouTube
+- Pedido do Igor (plano de vídeos longos, depois do VARzeiro). `robo/semana.js` + `semana.yml` (domingo 13h37): junta as curiosidades que FORAM AO AR nos últimos 7 dias (1º horário já passado em redes/Buffer/agendado; o estoque sem horário não conta) e faz um capítulo por curiosidade. Registro `semana/C<AAMMDD>.json` (o S já é das pautas).
+- Decisão: a narração e as telas de cada capítulo são as do Short, sem mudar uma palavra (gancho do Short abre o capítulo; o fechamento sai). A IA só escreve a costura (abertura, ordem, títulos, ponte curta, título/descrição/capa); trava ou revisor apontou → a peça volta ao texto padrão do código. Alerta herdado do Short (já foi ao ar) vira aviso.
+- Vídeo deitado por composição (`robo/horizontal.js`, portado do VARzeiro com a marca do Sabia): vídeo em pé à esquerda + painel de capítulos (cenas da mesma curiosidade agrupadas). Cenas juntadas até 3 imagens por capítulo e imagens reaproveitadas do acervo dos Shorts (economia de cota); narração em partes de 8 blocos (falhou uma parte → tudo no Kokoro, nunca duas vozes).
+- Envio direto pela API do YouTube (`robo/youtube_envio.js`, `ferramentas/youtube-autorizar.js`, trava de canal "sabia" e de repetido). Sem os 3 segredos, imagem com defeito ou problema: Telegram + artefato. +9 testes (126); seleção real: 10 curiosidades para 20/12 (~4 min). Falta: rodar de verdade no GitHub e criar os segredos.
