@@ -1,7 +1,7 @@
 {
   "id": "S261215-2",
   "criada_em": "2026-12-15T06:30:37.854Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "A digestão das plantas carnívoras",
   "categoria": "ciência do cotidiano",
   "nota": 8.3,
@@ -171,6 +171,18 @@
     {
       "ts": "2026-12-15T06:35:57.793Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-16T22:08:27.172Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-16T22:08:27.182Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-16T22:08:27.185Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -184,5 +196,86 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-15T06:35:57.792Z",
-  "producao_pedida": "2026-12-15T06:35:57.792Z"
+  "producao_pedida": "2026-12-15T06:35:57.792Z",
+  "serie_numero": 8,
+  "video": {
+    "produzido_em": "2026-12-16T22:08:27.172Z",
+    "duracao": 31.866667,
+    "tamanho_mb": 8.3,
+    "file_id": "BAACAgEAAxkDAAICFGsjC9pNN2CczAlbejeyNBvJigIqAAJqCgACtAYYRSELFJ4urUTxPQQ",
+    "telegram_msg": 532,
+    "prompts": [
+      "a carnivorous plant standing open in a green forest",
+      "a carnivorous plant with open leaves waiting for prey",
+      "a carnivorous plant close up on green leaves",
+      "a carnivorous plant isolated on a plain background",
+      "a single carnivorous plant under bright sunlight"
+    ],
+    "minutos_producao": 2.7,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-descoberta.mp3",
+      "id": "propria-descoberta",
+      "titulo": "Sabia Não? — descoberta",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "sundew, catch leaves, round-leaved sundew, drosera rotundifolia, sky jam, the lord god spoon, heaven spoon herb, spölkrut, estrus herb, bull herb, widdertod, carnivorous, glands villi, nature, tentacles, digestive glands, catch mucus, plant, drosera, sundew grow, droseraceae, carnivores, insectivors",
+        "autor": "Pixabay / Hans",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sundew-catch-leaves-3528465/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Hans"
+      },
+      {
+        "imagem": "cena 1",
+        "titulo": "plant, flower, sundew, spoon-leaved sundew, flower wallpaper, drosera spatulata, flower background, carnivorous plant, nature, flowering plant, flora, beautiful flowers, close-up",
+        "autor": "Pixabay / Bergadder",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/plant-flower-sundew-142084/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Bergadder"
+      },
+      {
+        "imagem": "cena 2",
+        "titulo": "Carnivorous Plant 2 FF2009 11 06",
+        "autor": "Conrad Erb / CC BY-SA 3.0",
+        "licenca": "CC BY-SA 3.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Carnivorous_Plant_2_FF2009_11_06.JPG",
+        "acervo": "wikimedia",
+        "credito": "Conrad Erb / CC BY-SA 3.0"
+      },
+      {
+        "imagem": "cena 3",
+        "titulo": "cape sundew, plant, droplets, secretion, sticky, drosera capensis, sundew, adhesive glands, fishing blades, carnivorous, carnivore, nature, macro, closeup, cape sundew, cape sundew, sticky, sticky, drosera capensis, drosera capensis, sundew, sundew, sundew, sundew, sundew, carnivore, nature, nature",
+        "autor": "Pixabay / TheUjulala",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cape-sundew-plant-droplets-1170128/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / TheUjulala"
+      },
+      {
+        "imagem": "cena 4",
+        "titulo": "sundew, glands villi, tentacles, catch leaves, round-leaved sundew, drosera rotundifolia, sky jam, the lord god spoon, heaven spoon herb, spölkrut, estrus herb, bull herb, widdertod, carnivorous plant, drosera, catch mucus, sundew grow, droseraceae, glands, emergences, carnivores, insectivors, sundew, sundew, carnivorous plant, carnivorous plant, carnivorous plant, carnivorous plant, carnivorous plant",
+        "autor": "Pixabay / Hans",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sundew-glands-villi-tentacles-3528467/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Hans"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-16T22:08:27.182Z"
+  },
+  "mensagens": [
+    532
+  ]
 }

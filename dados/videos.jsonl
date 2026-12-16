@@ -306,3 +306,5 @@
 {"video_id":"S261125-2","data":"2026-12-16T22:00:50.659Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DhBoF6rA7Fj/","agendada":true,"titulo":"Onde fica o ouvido do grilo?"}
 {"video_id":"S261125-2","data":"2026-12-16T22:00:58.820Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1483046843257885/","agendada":true,"titulo":"Onde fica o ouvido do grilo?"}
 {"video_id":"S261209-2","data":"2026-12-16T22:01:02.962Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-18T22:00:00.000Z","titulo":"Como as formigas conseguem carregar tanto peso?"}
+{"video_id":"S261215-2","data":"2026-12-16T22:08:27.173Z","status":"aguardando_aprovacao","categoria":"ciência do cotidiano","duracao":31.866667,"gancho":"Plantas carnívoras têm estômago de verdade?","titulo":"Como as plantas carnívoras digerem presas?","cenas":4,"imagens":5,"minutos_producao":2.7,"trilha":"propria-descoberta.mp3"}
+{"video_id":"S261215-2","data":"2026-12-16T22:08:27.182Z","status":"aprovado","titulo":"Como as plantas carnívoras digerem presas?","duracao":31.866667,"categoria":"ciência do cotidiano"}
