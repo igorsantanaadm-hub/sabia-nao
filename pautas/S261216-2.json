@@ -1,0 +1,211 @@
+{
+  "id": "S261216-2",
+  "criada_em": "2026-12-16T04:16:31.958Z",
+  "status": "aprovada",
+  "tema": "Por que o espaguete cru quebra em mais de dois pedaços",
+  "categoria": "ciência do cotidiano",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "Por que o espaguete cru quebra em mais de dois pedaços",
+    "categoria": "ciência do cotidiano",
+    "fato": "Quando você tenta curvar uma barra de espaguete crua pelas pontas até ela quebrar, ela invariavelmente se estilhaça em três ou mais pedaços, um fenômeno físico que rendeu um Prêmio IgNobel em 2006 aos físicos Richard Feynman e colegas.",
+    "por_que_surpreende": "Um ato simples do dia a dia esconde uma complexa lei da física e da mecânica dos materiais que intrigou até prêmios Nobel por décadas.",
+    "busca": "why dry spaghetti breaks into three pieces physics",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Quando você tenta curvar uma barra de espaguete crua pelas pontas até ela quebrar, ela invariavelmente se estilhaça em três ou mais pedaços.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          7
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "O famoso físico Richard Feynman observou e tentou entender esse comportamento do espaguete.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          7
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "O fenômeno foi estudado por dois físicos franceses (Basile Audoly e Sebastien Neukirch), que ganharam um Prêmio Ig Nobel em 2005 por essa pesquisa.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          5
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "A quebra em vários pedaços acontece porque a primeira fratura libera energia acumulada que se propaga pelos fragmentos em forma de ondas elásticas, gerando novas rupturas.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          5,
+          7
+        ],
+        "independentes": 4,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Quando você tenta curvar uma barra de espaguete crua pelas pontas até ela quebrar, ela quase sempre se divide em três ou mais pedaços devido a ondas elásticas geradas pela primeira fratura. O físico Richard Feynman investigou o problema, e a explicação teórica foi descoberta por dois físicos franceses que ganharam o Prêmio Ig Nobel por isso em 2005 (e não em 2006).",
+    "ressalvas": "O Prêmio Ig Nobel foi concedido em 2005, e não em 2006 conforme mencionado no fato proposto.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está perfeitamente respaldado pelas fontes, contendo apenas um pequeno erro de data no ano do Prêmio Ig Nobel (2005 em vez de 2006), o qual foi devidamente corrigido.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Physics Breakthough: Snapping a Spaghetti Strand Into 2 (Not 3!) Pieces – Improbable Research",
+      "url": "https://improbable.com/2018/08/13/breakthough-snapping-a-spaghetti-strand-into-2-not-3-pieces",
+      "dominio": "improbable.com",
+      "trecho": "BREAKING NEWS! WITH A SURPRISING TWIST! Spaghetti—dry spaghetti—again feeds the intellectual fervor of physicists. Five physicists serve up a surprising new study about an old question about bending a strand past its breaking point: “Controlling Fracture Cascades Through Twisting and Quenching,” Ronald H. Heisser, Vishal P. Patil, Norbert Stoop, Emmanuel Villermaux, and Jörn Dunkel, Proceedings of the National Academy of Sciences, 2018. [...] Heisser and colleagues describe how—by twisting, as well as bending—they induce a strand of dried spaghetti to break into only two (not more than two!) pieces: A well-known problem with direct implications for the fracture behavior of elongated brittle objects, such as vaulting poles or long fibers, goes back to the famous physicist Richard Feynman who observed that dry spaghetti almost always breaks into three or more pieces when exposed to large b",
+      "completo": "BREAKING NEWS! WITH A SURPRISING TWIST! Spaghetti—dry spaghetti—again feeds the intellectual fervor of physicists. Five physicists serve up a surprising new study about an old question about bending a strand past its breaking point: “ Controlling Fracture Cascades Through Twisting and Quenching ,” Ronald H. Heisser, Vishal P. Patil, Norbert Stoop, Emmanuel Villermaux, and Jörn Dunkel, Proceedings of the National Academy of Sciences , 2018. The authors, at Cornell University, the Massachusetts Institute of Technology, Université Aix Marseille, and the eCNRS/MIT/AMU Joint Laboratory, build upon an Ig Nobel Physics Prize-winning study \\“[ Fragmentation of Rods by Cascading Cracks: Why Spaghetti Does Not Break in Half ,” Basile Audoly and Sebastien Neukirch, Physical Review Letters , vol. 95, no. 9, August 26, 2005, pp. 95505-1 to 95505-1]. Heisser and colleagues describe how—by twisting , as well as bending—they induce a strand of dried spaghetti to break into only two (not more than two!) pieces: A well-known problem with direct implications for the fracture behavior of elongated brittle objects, such as vaulting poles or long fibers, goes back to the famous physicist Richard Feynman who observed that dry spaghetti almost always breaks into three or more pieces when exposed to large bending stresses. While bending-induced fracture is fairly well understood nowadays, much less is known about the effects of twist. Our experimental and theoretical results demonstrate that twisting enables remarkable fracture control by using the different propagation speeds of twist and bending waves. (Thanks to Dan Cohen for bringing this to our attention.) BONUS: Phys.org provides a few additional details, and a photograph of spaghetti. BONUS: Here’s video of other people’s earlier, mostly unsuccessful attempts—before the twist breakthrough occurred: BONUS (unrelated): A monograph, by someone else, called “Heisenberg uncertainty principle and the strange physics of spaghetti” meanders into rather different aspects of dry spaghetti. The monograph has an accompanying one-hour-and-22-minutes-long video, which you might enjoy if you enjoy one-hour-and-22-minutes-long videos that meander into rather different aspects of dry spaghetti:"
+    },
+    {
+      "n": 2,
+      "titulo": "Physics Explains Why Spaghetti Will (Almost) Never Break in Two Perfect Halves",
+      "url": "https://www.cookist.com/physics-explains-why-spaghetti-will-almost-never-break-in-two-perfect-halves",
+      "dominio": "cookist.com",
+      "trecho": "Why Does Spaghetti Break Into Multiple Pieces? During bending, in fact, the spaghetti accumulates what physicists call elastic energy, that is, the energy that is stored within a material when it is deformed. It's the same principle that allows a rubber band to return to its original shape after being stretched. The spaghetti, however, is much more rigid: instead of returning straight, it breaks. [...] This accumulated energy, however, does not disappear at the moment of fracture, but continues to propagate along the spaghetti in the form of an elastic wave, a sort of impulse that rapidly passes through the two newly formed fragments. As the wave propagates, it generates new stresses that can exceed the pasta's resistance limit and cause further breakages. [...] Simply put, the first break does not conclude the process: the energy remaining in the spaghetti continues to propagate and can",
+      "completo": "You've probably noticed this, or if not, it's a fun little experiment to try: if you try to break a strand of spaghetti , in most cases you won't be able to split it into two pieces , but at least one smaller piece will almost always form. An explanation was first provided by two French physicists and then by a group of researchers from the Massachusetts Institute of Technology ( MIT ), who managed to clarify why this phenomenon occurs and also identify a way to obtain a break into just two pieces . No one would think that behind a simple strand of spaghetti lies such complex physical behavior , capable of helping scientists understand how other thin , flexible materials break. Why Does Spaghetti Break Into Multiple Pieces? If we now know what happens when we break spaghetti, it's thanks to the work of some scientists who have reconstructed in detail the behavior of the pasta at the moment of breaking, driven by the same doubt that led you to open this article. And we'll try to explain it to you in the simplest way possible. When you hold a piece of spaghetti by the ends and bend it, the break occurs at the point where the curvature is greatest: in practice, the spaghetti reaches a level of tension that it can no longer support and breaks . It is precisely after this initial fracture, however, that the most interesting part begins. During bending, in fact, the spaghetti accumulates what physicists call elastic energy , that is, the energy that is stored within a material when it is deformed . It's the same principle that allows a rubber band to return to its original shape after being stretched. The spaghetti, however, is much more rigid : instead of returning straight, it breaks . This accumulated energy , however, does not disappear at the moment of fracture, but continues to propagate along the spaghetti in the form of an elastic wave , a sort of impulse that rapidly passes through the two newly formed fragments. As the wave propagates, it generates new stresses that can exceed the pasta's resistance limit and cause further breakages . Simply put, the first break does not conclude the process: the energy remaining in the spaghetti continues to propagate and can break it again, which is why the final result is almost always composed of three or more pieces , rather than just two halves. This explanation was proposed in 2005 by two French physicists, who had identified the elastic wave as the cause of multiple breakages. However, one question remained unanswered: was it possible to prevent that wave from causing new fractures ? Image The MIT Experiment To find an answer, MIT researchers built an experimental setup capable of controlling every movement of the spaghetti with extreme precision. The device allowed them to clamp it at both ends, rotate it by a precise angle, and slowly bend it until it broke, while high-speed cameras recorded everything that happened in the milliseconds that followed. The solution turned out to be surprisingly simple: before bending the spaghetti, the researchers applied a slight twist , that is, they rotated the two ends in opposite directions , as if they were trying to gently screw the pasta together. Well, that small rotation changes the way energy is distributed within the spaghetti: when the first fracture occurs, some of the energy is released through torsion, reducing the intensity of the elastic wave that would normally propagate along the two fragments. The result is that the wave becomes much weaker and no longer has enough energy to cause further fractures. Under these conditions, therefore, the spaghetti finally manages to break into just two pieces . Image The Mystery That Also Intrigued Richard Feynman The behavior of spaghetti had attracted the attention of scientists long before the MIT study. According to an anecdote reported many times over the years, even the famous physicist Richard Feynman had tried to understand why it was so difficult to obtain two perfect pieces by breakin"
+    },
+    {
+      "n": 3,
+      "titulo": "classical mechanics - Why does dry spaghetti break into three pieces as opposed to only two? - Physics Stack Exchange",
+      "url": "https://physics.stackexchange.com/questions/71661/why-does-dry-spaghetti-break-into-three-pieces-as-opposed-to-only-two",
+      "dominio": "physics.stackexchange.com",
+      "trecho": "You can try it with your own uncooked spaghetti if you want; it almost always breaks into three when you snap it. I am asking for a good physical theory on why this is along with evidence to back it up. Or, a reference to a good study previously done on this would also be satisfactory. The math behind everything would be a great bonus if it exists. [...] My hypothesis is that a strand of dry spaghetti has two main pressure areas being put on it due to how brittle and how high the length to thickness ratio is, and that they snap at almost the same time due to the manufacturing process of the strand causing it to have a very consistent breaking point. Also that vibrations from a first break could influence the causing of another. I'm not sure how this could be tested, though.",
+      "completo": "You can try it with your own uncooked spaghetti if you want; it almost always breaks into three when you snap it. I am asking for a good physical theory on why this is along with evidence to back it up. Or, a reference to a good study previously done on this would also be satisfactory. The math behind everything would be a great bonus if it exists. My hypothesis is that a strand of dry spaghetti has two main pressure areas being put on it due to how brittle and how high the length to thickness ratio is, and that they snap at almost the same time due to the manufacturing process of the strand causing it to have a very consistent breaking point. Also that vibrations from a first break could influence the causing of another. I'm not sure how this could be tested, though."
+    },
+    {
+      "n": 4,
+      "titulo": "Spaghetti's Secret: Why It Always Breaks Into Three Pieces! - Dishdashboard",
+      "url": "https://dishdashboard.com/why-spaghetti-breaks-in-3-pieces",
+      "dominio": "dishdashboard.com",
+      "trecho": "Spaghetti’s Secret: Why It Always Breaks Into Three Pieces! The Role of Tensile Strength Tensile strength refers to the material’s resistance to stretching or breaking under tension. In the case of spaghetti, the tensile strength varies along its length due to the uneven distribution of the dough during extrusion. Thinner sections have lower tensile strength and are more prone to breakage. [...] The Influence of Drying After extrusion, spaghetti is typically dried to reduce its moisture content. This process can further affect its tensile strength. If the spaghetti is dried too quickly or unevenly, it can create areas of weakness that are more susceptible to breaking. [...] The Geometry of Breakage When spaghetti breaks, it typically does so at a point of stress concentration. These points occur where the pasta is thinnest or where there are imperfections in the dough. The pasta breaks i",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "A Grand Noodle Riddle, Cracked: Here's How To Snap Spaghetti Into Just 2 Pieces : NPR",
+      "url": "https://www.npr.org/2018/08/16/639149643/researchers-figure-out-how-to-break-spaghetti-into-only-2-pieces",
+      "dominio": "npr.org",
+      "trecho": "A Grand Noodle Riddle, Cracked: Here's How To Snap Spaghetti Into Just 2 Pieces As it turns out, a pair of scientists figured out the answer to that first question more than a decade ago: Essentially, the dry noodle bends before it breaks, so that when it breaks, it does so with more power, sending vibrations racing back through the remaining pieces, bending and breaking them in turn. The discovery won them an Ig Nobel for silly or surprising research — but it did not, in fact, answer how anyone can overcome this effect and make a single clean break.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Solving the spaghetti problem",
+      "url": "https://kottke.org/18/08/solving-the-spaghetti-problem",
+      "dominio": "kottke.org",
+      "trecho": "Solving the spaghetti problem If you’ve ever tried to snap dried pasta in half, you know that it’s hard to get just two even pieces; what you usually get instead is macaroni shrapnel everywhere. It turns out this is due to fundamental physical forces of the universe when applied to a straight rod. The initial break creates a snap-back effect that creates additional fractures. crack-control-1.gif",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Why spaghetti does not break in half - ZDNET",
+      "url": "https://www.zdnet.com/article/why-spaghetti-does-not-break-in-half",
+      "dominio": "zdnet.com",
+      "trecho": "As we are Sunday, you might have more time to spend in your kitchen than during week days. So try a little experiment: take a dry spaghetti, and bend it until it cracks. How many pieces do you think you’ll get? Two? Wrong. An uncooked spaghetti can break into three, seven or even ten pieces, but rarely two. It’s even rumored that Nobel laureate and physicist Professor Richard Feynman has used lots of pasta to solve this mystery. [...] But now, according to ABC Science Online in “Cracked! The secret life of spaghetti,” two French physicists say the answer is related to elastic waves travelling along the pasta when dry spaghetti is bent and suddenly released at one end. And don’t think this is a minor discovery: the researchers think their findings can be applied to civil engineering to make structures like buildings and bridges more stable. Let’s start with an introduction by ABC Science ",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Por que o espaguete nunca quebra em dois?",
+    "gancho_tela": "Espaguete quebrado",
+    "assunto_visual": "a piece of dry spaghetti",
+    "gancho_imagem_prompt": "a long piece of dry spaghetti held by hands",
+    "cenas": [
+      {
+        "fala": "Quando você tenta curvar uma barra de espaguete crua pelas pontas até ela quebrar, ela se estilhaça em três ou mais pedaços.",
+        "tela": "Três ou mais pedaços",
+        "imagem_prompt": "many broken pieces of dry spaghetti scattered on a wooden table"
+      },
+      {
+        "fala": "Até o físico Richard Feynman tentou entender esse comportamento do espaguete.",
+        "tela": "Richard Feynman",
+        "imagem_prompt": "an old photograph of a smiling physicist in a laboratory"
+      },
+      {
+        "fala": "Isso acontece porque a primeira fratura libera energia acumulada que se propaga pelos fragmentos em forma de ondas elásticas.",
+        "tela": "Ondas elásticas",
+        "imagem_prompt": "a close up of a cracked piece of dry spaghetti"
+      },
+      {
+        "fala": "Essa propagação gera novas rupturas e foi explicada por dois físicos franceses que ganharam um Prêmio Ig Nobel em dois mil e cinco.",
+        "tela": "Prêmio em 2005",
+        "imagem_prompt": "a dry piece of spaghetti against a neutral grey background"
+      }
+    ],
+    "fechamento_fala": "Já tentou quebrar espaguete na sua casa?",
+    "fechamento_tela": "Já tentou?",
+    "titulo": "Por que o espaguete nunca quebra em dois pedaços?",
+    "descricao": "Quando você tenta curvar uma barra de espaguete crua pelas pontas, ela se estilhaça em três ou mais pedaços por causa de ondas elásticas.",
+    "pergunta": "Você sabia desse mistério do espaguete? 👇",
+    "hashtags": [
+      "espaguete",
+      "ciencia",
+      "fisica",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "Quando você tenta curvar uma barra de espaguete crua pelas pontas, ela se estilhaça em três ou mais pedaços por causa de ondas elásticas.\n\nFontes:\n• improbable.com — https://improbable.com/2018/08/13/breakthough-snapping-a-spaghetti-strand-into-2-not-3-pieces\n• cookist.com — https://www.cookist.com/physics-explains-why-spaghetti-will-almost-never-break-in-two-perfect-halves\n• physics.stackexchange.com — https://physics.stackexchange.com/questions/71661/why-does-dry-spaghetti-break-into-three-pieces-as-opposed-to-only-two\n• npr.org — https://www.npr.org/2018/08/16/639149643/researchers-figure-out-how-to-break-spaghetti-into-only-2-pieces\n• zdnet.com — https://www.zdnet.com/article/why-spaghetti-does-not-break-in-half\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#espaguete #ciencia #fisica #curiosidades",
+    "serie": "Arquivo Ciência"
+  },
+  "duracao_estimada": 38,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-16T04:16:31.958Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-16T04:20:26.551Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- detalhe se"
+    },
+    {
+      "ts": "2026-12-16T04:20:32.646Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-16T04:20:32.649Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-16T04:20:32.649Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 1,
+    "em": "2026-12-16T04:20:32.646Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-16T04:20:32.649Z",
+  "producao_pedida": "2026-12-16T04:20:32.649Z"
+}

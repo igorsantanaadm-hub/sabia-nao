@@ -1,0 +1,222 @@
+{
+  "id": "S261216-1",
+  "criada_em": "2026-12-16T04:16:31.958Z",
+  "status": "aprovada",
+  "tema": "A função biológica real das listras da zebra",
+  "categoria": "animais",
+  "nota": 10.3,
+  "ideia": {
+    "tema": "A função biológica real das listras da zebra",
+    "categoria": "animais",
+    "fato": "Estudos científicos rigorosos demonstraram que o principal propósito evolutivo das listras pretas e brancas das zebras é espantar e confundir insetos parasitas hematófagos, especialmente as moscas-tsé-tsé e tabanos.",
+    "por_que_surpreende": "Embora por muito tempo se achasse que as listras serviam para camuflagem contra grandes predadores ou regulação térmica, a ciência comprovou que elas funcionam como um poderoso repelente natural contra moscas.",
+    "busca": "why do zebras have stripes biting flies experiment",
+    "nota_surpresa": 12,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "sugestao_do_dono": true,
+    "origem": "você",
+    "nota": 10.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Estudos científicos apontam que a principal função evolutiva das listras das zebras é deter e repelir moscas e insetos parasitas mordedores.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "independentes": 5,
+        "primaria": true
+      },
+      {
+        "texto": "O padrão listrado de alto contraste confunde e interfere no comportamento de aproximação e pouso em curta distância desses insetos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Insetos hematófagos citados nas pesquisas incluem tabanos (horseflies) e moscas-tsé-tsé (glossinidas).",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "Evitar essas picadas é vantajoso evolutivamente porque protege os animais contra a perda de sangue e a transmissão de doenças.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          4,
+          5
+        ],
+        "independentes": 3,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "Estudos científicos indicam que o principal propósito evolutivo das listras pretas e brancas das zebras é atuar como um impedimento contra insetos parasitas mordedores (como tabanos e moscas-tsé-tsé), dificultando que esses insetos consigam pousar nos animais e transmitam doenças.",
+    "ressalvas": "Embora o termo \"principal propósito evolutivo\" seja fortemente respaldado pelas pesquisas citadas (apontando as moscas como o \"driver\" evolutivo), algumas fontes mencionam que teorias antigas como camuflagem ou regulação térmica já foram debatidas, mas perderam força perante a hipótese do impedimento de moscas.",
+    "veredito": "PASSA",
+    "motivo": "O fato principal está amplamente confirmado por múltiplas fontes científicas de peso presentes no acervo, detalhando corretamente os mecanismos e as espécies de insetos envolvidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Why Do Zebras Have Stripes? (Animal Adaptation) – Tag Vault",
+      "url": "https://tagvault.org/blog/why-do-zebras-have-stripes",
+      "dominio": "tagvault.org",
+      "trecho": "The Debate Over Zebra Stripes To investigate this hypothesis, Caro and his colleagues conducted experiments using horse flies. They observed that the flies demonstrated a preference for landing on solid-colored surfaces and had difficulty landing on zebras due to the disruptive patterns of their stripes. These findings provide support for the idea that zebra stripes have evolved as a defense mechanism against biting flies. [...] The Fly Deterrent Hypothesis One of the most compelling explanations for the existence of zebra stripes is the fly deterrent hypothesis. According to a study conducted by Tim Caro and his team at the University of California, Davis, zebra stripes serve as a powerful defense against biting flies. The bold black and white stripe pattern seems to confuse and deter these pesky insects from landing on zebras, providing an evolutionary advantage for these animals. [...",
+      "completo": "Zebras have long been a source of fascination for scientists and animal enthusiasts alike. Their distinctive black and white stripes have sparked curiosity and led to countless theories about their purpose and function. In this article, we will explore the mystery behind why zebras have stripes and delve into the latest scientific research on this captivating animal adaptation. Key Takeaways: - Zebras have unique black and white stripes that have puzzled scientists for centuries. - Recent research suggests that the primary function of zebra stripes is to repel biting flies. - This adaptation provides an evolutionary advantage to zebras, allowing them to thrive in their natural habitats. - Understanding the purpose of zebra stripes can have practical applications in protecting humans and livestock from disease-carrying insects. - The study of zebra stripes provides insights into animal adaptations and the complex relationship between animals and their environments. The Debate Over Zebra Stripes For centuries, scientists have been intrigued by the unique stripes of zebras and have debated the reasons behind their distinct patterns. While theories such as camouflage and identity signaling have been proposed, recent studies have provided a more scientifically supported explanation. One of the leading hypotheses is that zebra stripes serve as a deterrent against biting flies. Research conducted by Tim Caro and his team at the University of California, Davis, suggests that the high contrast between black and white stripes confuses and deters flies from landing on zebras. This evolutionary advantage may have played a significant role in the development and persistence of zebra stripes over time. To investigate this hypothesis, Caro and his colleagues conducted experiments using horse flies. They observed that the flies demonstrated a preference for landing on solid-colored surfaces and had difficulty landing on zebras due to the disruptive patterns of their stripes. These findings provide support for the idea that zebra stripes have evolved as a defense mechanism against biting flies. Camouflage Identity Signaling Fly Deterrence --- --- --- --- Evidence Limited evidence Some observations Strong scientific support Explanation Blend in with the environment Individual recognition within a herd Confuse and deter biting flies “The disruptive patterns of zebra stripes make it difficult for flies to land on them.” – Tim Caro While the fly deterrence hypothesis has gained significant support, other functions of zebra stripes have been proposed, including camouflage in the savanna environment and confusion of predators during chases. However, the evidence for these theories is not as robust as that for the fly deterrence hypothesis. Further research is being conducted to explore the specific characteristics of zebra stripes that deter flies, such as patterns, contrasts, and thickness variations, with the aim of gaining a deeper understanding of this fascinating adaptation. The Fly Deterrent Hypothesis One of the most compelling explanations for the existence of zebra stripes is the fly deterrent hypothesis. According to a study conducted by Tim Caro and his team at the University of California, Davis, zebra stripes serve as a powerful defense against biting flies. The bold black and white stripe pattern seems to confuse and deter these pesky insects from landing on zebras, providing an evolutionary advantage for these animals. The evolutionary advantage of zebra stripes lies in the high contrast between the black and white coloration. This contrast creates a visual disruption that makes it difficult for flies to accurately land on zebras. In contrast, solid-colored surfaces are more easily targeted by flies, as they provide a clear landing spot. The disruptive patterns of zebra stripes serve as a natural defense mechanism that has evolved over time. Caro and his colleagues conducted experiments using horse flies to observe their behavior arou"
+    },
+    {
+      "n": 2,
+      "titulo": "Why Do Zebras Have Stripes? Biting Fly Research | VDCI",
+      "url": "https://www.vdci.net/blog/why-do-zebras-have-stripes",
+      "dominio": "vdci.net",
+      "trecho": "A growing body of peer-reviewed research shows that high-contrast striped patterns strongly deter tabanid horseflies and other blood-feeding flies. In experiments comparing zebras with uniformly colored horses, far fewer flies successfully landed on striped surfaces, suggesting that the stripes evolved – at least in part – as a defense against parasites that can cause blood loss and transmit disease. [...] How Do Zebra Stripes Deter Biting Flies? The evidence isn’t limited to captive experiments. In a 2022 field study in Kenya, researchers released hungry Stomoxys biting flies around zebra and impala pelts. The flies strongly preferred the uniform tan impala pelts over the striped zebra pelts, confirming that zebra striping can repel biting flies under relatively natural conditions. [...] KEY TAKEAWAY: Research suggests that zebra stripes help reduce biting-fly landings by interfering wi",
+      "completo": "Scientists have debated the question for decades, but research increasingly points to an intriguing possibility: those bold patterns can make it harder for blood-feeding flies, such as horseflies, to successfully land. A growing body of peer-reviewed research shows that high-contrast striped patterns strongly deter tabanid horseflies and other blood-feeding flies . In experiments comparing zebras with uniformly colored horses, far fewer flies successfully landed on striped surfaces, suggesting that the stripes evolved – at least in part – as a defense against parasites that can cause blood loss and transmit disease. How Do Zebra Stripes Deter Biting Flies? But the really interesting question is how the stripes work. Studies tracking horsefly flight behavior found that flies approaching zebras often failed to slow down and make a controlled landing , instead flying past or briefly touching the animal. Experiments with striped coats also found that flies avoided strongly contrasting stripes, while more recent work found that even complex striped and checked patterns interfere with successful landings. These results point toward a disruption of the fly’s close-range visual targeting and landing behavior. The evidence isn’t limited to captive experiments. In a 2022 field study in Kenya, researchers released hungry Stomoxys biting flies around zebra and impala pelts. The flies strongly preferred the uniform tan impala pelts over the striped zebra pelts, confirming that zebra striping can repel biting flies under relatively natural conditions. The exact evolutionary story is still being worked out, but the evidence increasingly suggests that those iconic black-and-white stripes are less about camouflage or predators—and more about making a zebra a frustrating target for blood-feeding insects. Macro profile of a horse fly of the tabanidae family, a blood sucking insect, resting on wood, flying wildlife stock photo image (1) KEY TAKEAWAY: Research suggests that zebra stripes help reduce biting-fly landings by interfering with close-range approach and landing behavior. How Do Visual Patterns Affect Mosquitoes? When we think about mosquitoes, vision is an important part of the host-seeking process, working alongside cues such as carbon dioxide, heat, and odor to help them locate a potential blood meal. This makes patterns particularly interesting for mosquito research and control. In a semi-field study of Aedes aegypti , researchers compared host-decoy traps with solid black, solid white, black-and-white striped, and checkerboard surfaces. The solid black trap captured significantly more mosquitoes than the patterned surfaces , showing that changing a trap’s visual appearance can change its performance. In other words, mosquito behavior isn’t just about smell and heat; visual design matters too. Moreover, while stripes have been shown to influence host-seeking behavior among mosquitoes, the same may hold true for where mosquitoes lay their eggs. Studies have shown black and white stripes may deter mosquitoes from potential oviposition sites. Field studies in Florida demonstrated Aedes albopictus preferred solid black and blue cups for oviposition sites compared to those with stripes or checkered patterns. Demonstrating visual cues are not just used for seeking out hosts but for oviposition as well . Macro Photo of Yellow Fever Mosquito Isolated on Background KEY TAKEAWAY: Research on egg-laying preferences suggests that container color and pattern can influence where certain mosquitoes lay their eggs. How Mosquito Behavior Informs More Targeted Management The study of how mosquitoes interact with their environment highlights the importance of understanding their complex behaviors and unique adaptive strategies. As mosquitoes continue to evolve and respond to environmental pressures, our ability to anticipate their movements becomes critical. By integrating these behavioral insights into broader management efforts, we can develop smarter"
+    },
+    {
+      "n": 3,
+      "titulo": "We know why zebras got their stripes, but how do they work?",
+      "url": "https://news.mongabay.com/2019/02/we-know-why-zebras-got-their-stripes-but-how-do-they-work/amp",
+      "dominio": "news.mongabay.com",
+      "trecho": "- Scientists have long wondered why zebras wear striped coats and a 2014 study might have finally supplied the answer: biting flies like glossinids (tsetse flies) and tabanids (horseflies) appear to be the “evolutionary driver” of the zebra’s stripes. - Finding the answer to how zebras got their stripes led to another question: How exactly do stripes help zebras avoid biting insects? [...] A 2014 study might have finally supplied the answer, however, concluding that biting flies like glossinids (tsetse flies) and tabanids (horseflies) appear to be the “evolutionary driver” of the zebra’s stripes. Tim Caro, a professor of wildlife biology at the University of California, Davis, led a research team that mapped the geographic distributions of seven different species of zebras, horses, and asses that have stripes of various intensities on different parts of their bodies. [...] Altogether, th",
+      "completo": "- Scientists have long wondered why zebras wear striped coats and a 2014 study might have finally supplied the answer: biting flies like glossinids (tsetse flies) and tabanids (horseflies) appear to be the “evolutionary driver” of the zebra’s stripes. - Finding the answer to how zebras got their stripes led to another question: How exactly do stripes help zebras avoid biting insects? - Tim Caro, a professor of wildlife biology at the University of California, Davis in the US, and Martin How, a researcher at the University of Bristol in the UK, led a new study to examine how stripes might deter biting flies as they attempt to land on zebras. Scientists have long wondered why zebras wear striped coats — none other than Alfred Russel Wallace and Charles Darwin are known to have debated the question well over a century ago. Theories have held that a zebra’s stripes might provide camouflage or are otherwise helpful in disrupting predatory attacks, that they are a means of thermal regulation for the animals, or that they might have some social function. A 2014 study might have finally supplied the answer, however, concluding that biting flies like glossinids (tsetse flies) and tabanids (horseflies) appear to be the “evolutionary driver” of the zebra’s stripes. Tim Caro, a professor of wildlife biology at the University of California, Davis, led a research team that mapped the geographic distributions of seven different species of zebras, horses, and asses that have stripes of various intensities on different parts of their bodies. The team then looked at where the animals’ geographic ranges overlapped with a number of different environmental variables, such as woodland areas where the stripes might camouflage the animals, the ranges of large predators, temperatures, and the geographic distributions of glossinids and tabanids. Through their analysis, the researchers were able to rule out every theory for the origin of zebra stripes except one: the stripes help the animals deter blood-sucking flies. “I was amazed by our results,” Caro said in a statement when the research was released. “Again and again, there was greater striping on areas of the body in those parts of the world where there was more annoyance from biting flies.” Finding the answer to how zebras got their stripes only leads to another question: How exactly do stripes help zebras avoid biting insects? Caro and Martin How of the UK’s University of Bristol led a new study to examine how stripes might deter biting flies as they attempt to land on zebras. Their results are detailed in a paper published in the journal PLOS ONE las week. Caro, How, and team conducted a series of experiments in order to observe the behaviors of horseflies when they attempted to prey on captive zebras and domestic horses at a livery in North Somerset, England. They found no significant difference in the rate at which flies circled and even touched zebras compared to uniformly colored horses held in similar enclosures, but they did discover that the flies successfully landed on the zebras far less frequently. In order to rule out zebras’ different smells and movements compared to horses as the potential fly-deterring mechanism, the researchers placed a striped coat on several horses and observed the results. They found that flies landed far less often on the striped coat, but just as often on the uncovered heads of the horses. “In summary, the zebra cloth coat had beneficial effects for the horse but the naked head suffered the same frequency of landings by tabanids,” the researchers write in the study. “Horse flies just seem to fly over zebra stripes or bump into them, but this didn’t happen with horses,” Caro said in a statement about the new research. “Consequently, far fewer successful landings were experienced by zebras compared to horses.” By analyzing videos of the flies interacting with the zebras and horses included in the experiment, the researchers discovered that flies decelerated pri"
+    },
+    {
+      "n": 4,
+      "titulo": "Why the Zebra Has Stripes – Dartmouth Undergraduate Journal of Science",
+      "url": "https://sites.dartmouth.edu/dujs/2014/04/21/why-the-zebra-has-stripes",
+      "dominio": "sites.dartmouth.edu",
+      "trecho": "Zebras may have developed stripes to avoid biting flies. Scientists from University of California, Davis systematically examined the function of zebra stripes. From their analyses, many long-standing, but previously unconfirmed hypotheses were rejected, and it is now believed that zebra stripes serve to avoid biting flies. [...] Zebras may have adapted stripes, because they are particularly susceptible to biting flies as a result of their short hair. By avoiding biting flies, zebras are less likely to contract the diseases that these flies carry and live on to spread their striped fur genes. Caro and his team will continue their research to expand on why biting flies avoid striped surfaces. References: T. Caro et al, The Function of Zebra Stripes (1 April 2014). Available at (11 April 2014).",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "How a zebra's stripes put bloodthirsty flies into a tailspin",
+      "url": "https://www.popsci.com/zebra-stripes-confuse-horseflies",
+      "dominio": "popsci.com",
+      "trecho": "Why do zebras have stripes? Many have considered the classic quandary, Darwin included. Stripes could be camouflage, create herd-wide optical illusions to deter hungry carnivores like lions or Cruella de Vil, or maybe even help manage the animal’s body heat. Despite so many plausible solutions, biologists from UC Davis finally cracked the case back in 2014. Their comprehensive study found zebra stripes effectively repel bloodthirsty, biting flies, many of which carry lethal diseases. [...] That made Caro think that flies can’t really see stripes from far away—and get confused by them up close. The researchers took the next logical step: they dressed both species in stylish little black, white, and black-and-white striped coats to see how the flies would react. Again, they found that significantly fewer flies were able to successfully land on the zebra coats compared to the solid ones.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Why Do Zebras Have Stripes? | Pattern, Color, Black or White, & Facts | Britannica",
+      "url": "https://www.britannica.com/science/Why-Do-Zebras-Have-Stripes",
+      "dominio": "britannica.com",
+      "trecho": "Why do zebras have stripes? Another significant reason for the zebra’s stripes is to deter biting insects, particularly horse flies. Studies have shown that the striped pattern of a zebra’s coat disrupts the polarized light that attracts these insects. As a result, zebras are bitten less frequently than animals with solid-colored coats. This is crucial because biting insects can transmit diseases that are harmful to zebras.",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Why do zebras have stripes? II. It’s the flies, stupid! – Why Evolution Is True",
+      "url": "https://whyevolutionistrue.com/2016/02/03/why-do-zebras-have-stripes-ii-its-the-flies-stupid",
+      "dominio": "whyevolutionistrue.com",
+      "trecho": "horsefly d. Stripe width in zebras, especially the thin stripes on the legs, is small enough to deter flies. The graph below shoes the limits of stripe width in zebras (colored vertical lines) versus the preference of three kinds of flies for difference stripe width. Flies like to bite less when the striped pattern is thinner, and zebras are all in the stripe range that flies don’t like. [...] e. Why, among the many African grazing mammals, are only the zebras so stripey? After all, other species of horses and asses, as well as many antelopes and artiodactyls, also have to deal with tabanids too, but only zebras have stripes. The answer may have to do with hair length and density. The authors show that among grazing animals, zebras have the shortest hairs and smallest hair depth, and that enables the flies to bite more easily through the coat to the flesh. [...] That could mean either th",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Por que a zebra tem tantas listras?",
+    "gancho_tela": "Listras misteriosas",
+    "assunto_visual": "a zebra",
+    "gancho_imagem_prompt": "a zebra showing black and white stripes standing in the savanna",
+    "cenas": [
+      {
+        "fala": "Afinal, a principal função dessas listras é espantar e afastar moscas e insetos que mordem.",
+        "tela": "Repelir moscas",
+        "imagem_prompt": "a zebra in the wild savanna"
+      },
+      {
+        "fala": "O padrão listrado de alto contraste confunde e atrapalha esses insetos na hora de pousar.",
+        "tela": "Confunde insetos",
+        "imagem_prompt": "a horsefly flying near a zebra"
+      },
+      {
+        "fala": "Insetos hematófagos citados nas pesquisas incluem tabanos e moscas tsé tsé.",
+        "tela": "Tabanos e moscas",
+        "imagem_prompt": "a horsefly resting on a plant"
+      },
+      {
+        "fala": "Evitar essas picadas é vantajoso evolutivamente porque protege os animais contra a perda de sangue e a transmissão de doenças.",
+        "tela": "Protege contra doenças",
+        "imagem_prompt": "a healthy zebra standing alone"
+      }
+    ],
+    "fechamento_fala": "Você usaria uma roupa listrada para espantar insetos?",
+    "fechamento_tela": "Roupa listrada",
+    "titulo": "Para que servem as listras da zebra?",
+    "descricao": "Estudos mostram que as listras das zebras servem para repelir moscas e insetos parasitas mordedores.",
+    "pergunta": "Você usaria uma roupa assim? 👇",
+    "hashtags": [
+      "zebra",
+      "animais",
+      "curiosidades",
+      "ciencia"
+    ],
+    "produto": "",
+    "descricao_final": "Estudos mostram que as listras das zebras servem para repelir moscas e insetos parasitas mordedores.\n\nFontes:\n• tagvault.org — https://tagvault.org/blog/why-do-zebras-have-stripes\n• vdci.net — https://www.vdci.net/blog/why-do-zebras-have-stripes\n• news.mongabay.com — https://news.mongabay.com/2019/02/we-know-why-zebras-got-their-stripes-but-how-do-they-work/amp\n• sites.dartmouth.edu — https://sites.dartmouth.edu/dujs/2014/04/21/why-the-zebra-has-stripes\n• popsci.com — https://www.popsci.com/zebra-stripes-confuse-horseflies\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#zebra #animais #curiosidades #ciencia",
+    "serie": "Arquivo Bicho"
+  },
+  "duracao_estimada": 32,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-16T04:16:31.958Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-16T04:19:12.639Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- duração es"
+    },
+    {
+      "ts": "2026-12-16T04:19:28.573Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- revisor: C"
+    },
+    {
+      "ts": "2026-12-16T04:19:35.077Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-16T04:20:32.647Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-16T04:20:32.647Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: gancho: troque por uma pergunta surpreendente em vez de uma pergunta genérica para segurar o espectador nos primeiros 3 segundos.",
+      "revisor: cena 3: reescreva a fala com linguagem mais popular para evitar o tom de enciclopédia com o termo 'insetos hematófagos'."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: gancho: troque por uma pergunta surpreendente em vez de uma pergunta genérica para segurar o espectador nos primeiros 3 segundos.",
+      "ficou assim (forma, não conteúdo): revisor: cena 3: reescreva a fala com linguagem mais popular para evitar o tom de enciclopédia com o termo 'insetos hematófagos'."
+    ],
+    "correcoes": 2,
+    "em": "2026-12-16T04:19:35.077Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-16T04:20:32.647Z",
+  "producao_pedida": "2026-12-16T04:20:32.647Z"
+}
