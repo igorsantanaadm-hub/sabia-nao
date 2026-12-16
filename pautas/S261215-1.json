@@ -1,7 +1,7 @@
 {
   "id": "S261215-1",
   "criada_em": "2026-12-15T06:30:37.854Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "O animal que produz som mais alto",
   "categoria": "animais",
   "nota": 8.7,
@@ -201,6 +201,18 @@
     {
       "ts": "2026-12-16T22:04:45.992Z",
       "acao": "revisor: refazer vídeo (no vídeo: A cena 1 mostra um inseto diferente do percevejo aquático correto no segundo 4. · no vídeo: A cena 3 mostra um inseto diferente no segundo 1)"
+    },
+    {
+      "ts": "2026-12-16T22:17:11.807Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-16T22:17:11.817Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-16T22:17:11.820Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -231,5 +243,75 @@
       "cena 3: a single Micronecta scholtzi aquatic bug underwater showing body details"
     ],
     "sem_acervo": false
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-16T22:17:11.807Z",
+    "duracao": 23.1,
+    "tamanho_mb": 5,
+    "file_id": "BAACAgEAAxkDAAICFWsjDefzjwQ8xXjwfmtobZXJ9jWtAAJtCgACtAYYRQXmCdWttJc6PQQ",
+    "telegram_msg": 533,
+    "prompts": [
+      "Close-up macro photo of an aquatic bug on a green plant stem underwater",
+      "a single Micronecta scholtzi aquatic bug on an underwater plant leaf",
+      "Close-up macro photo of a water bug underwater on a submerged twig",
+      "a single Micronecta scholtzi aquatic bug underwater showing body details"
+    ],
+    "minutos_producao": 2,
+    "voz": "Kokoro (reserva: acabou a cota grátis de voz do Gemini de hoje (HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded you)",
+    "trilha": {
+      "arquivo": "propria-saltitante.mp3",
+      "id": "propria-saltitante",
+      "titulo": "Sabia Não? — saltitante",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "aquatic bugs, water bugs",
+        "autor": "Sawyer Baran / CC BY 4.0",
+        "licenca": "CC BY 4.0",
+        "pagina": "https://www.inaturalist.org/photos/189771536",
+        "acervo": "openverse",
+        "credito": "Sawyer Baran / CC BY 4.0"
+      },
+      {
+        "imagem": "cena 1",
+        "titulo": "aquatic bugs, water bugs",
+        "autor": "Sawyer Baran / CC BY 4.0",
+        "licenca": "CC BY 4.0",
+        "pagina": "https://www.inaturalist.org/photos/189771536",
+        "acervo": "openverse",
+        "credito": "Sawyer Baran / CC BY 4.0"
+      },
+      {
+        "imagem": "cena 2",
+        "titulo": "aquatic bugs, water bugs",
+        "autor": "Sawyer Baran / CC BY 4.0",
+        "licenca": "CC BY 4.0",
+        "pagina": "https://www.inaturalist.org/photos/189771550",
+        "acervo": "openverse",
+        "credito": "Sawyer Baran / CC BY 4.0"
+      },
+      {
+        "imagem": "cena 3",
+        "titulo": "aquatic bugs, water bugs",
+        "autor": "Sawyer Baran / CC BY 4.0",
+        "licenca": "CC BY 4.0",
+        "pagina": "https://www.inaturalist.org/photos/189771550",
+        "acervo": "openverse",
+        "credito": "Sawyer Baran / CC BY 4.0"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-16T22:17:11.817Z"
+  },
+  "mensagens": [
+    533
+  ]
 }
