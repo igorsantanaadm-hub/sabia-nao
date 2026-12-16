@@ -303,3 +303,6 @@
 {"video_id":"S261121-2","data":"2026-12-16T13:01:09.882Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1200081715869576/","agendada":true,"titulo":"As ilhas vizinhas com vinte e uma horas de diferença"}
 {"video_id":"S261209-1","data":"2026-12-16T13:01:16.713Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-18T13:00:00.000Z","titulo":"O planeta onde chove vidro de lado a 8.690 km/h"}
 {"video_id":"S261209-1","data":"2026-12-16T13:01:21.840Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-18T13:00:00.000Z","titulo":"O planeta onde chove vidro de lado a 8.690 km/h"}
+{"video_id":"S261125-2","data":"2026-12-16T22:00:50.659Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DhBoF6rA7Fj/","agendada":true,"titulo":"Onde fica o ouvido do grilo?"}
+{"video_id":"S261125-2","data":"2026-12-16T22:00:58.820Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1483046843257885/","agendada":true,"titulo":"Onde fica o ouvido do grilo?"}
+{"video_id":"S261209-2","data":"2026-12-16T22:01:02.962Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-18T22:00:00.000Z","titulo":"Como as formigas conseguem carregar tanto peso?"}
