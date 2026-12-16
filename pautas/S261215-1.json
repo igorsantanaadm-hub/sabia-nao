@@ -143,7 +143,7 @@
       {
         "fala": "O percevejo aquático da espécie Micronecta scholtzi é o animal mais barulhento do mundo em relação ao seu tamanho.",
         "tela": "Mais barulhento do mundo",
-        "imagem_prompt": "An aquatic bug resting on an underwater leaf in a clear pond"
+        "imagem_prompt": "a single Micronecta scholtzi aquatic bug on an underwater plant leaf"
       },
       {
         "fala": "Ele produz um som que pode alcançar até noventa e nove vírgula dois decibéis.",
@@ -153,7 +153,7 @@
       {
         "fala": "O som é gerado por um processo de estridulação no qual os machos esfregam os genitais contra o abdômen.",
         "tela": "Som gerado no corpo",
-        "imagem_prompt": "Macro shot of an aquatic bug showing its body details"
+        "imagem_prompt": "a single Micronecta scholtzi aquatic bug underwater showing body details"
       }
     ],
     "fechamento_fala": "Já imaginou ouvir esse som ao vivo?",
@@ -197,6 +197,10 @@
     {
       "ts": "2026-12-15T06:35:57.792Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-16T22:04:45.992Z",
+      "acao": "revisor: refazer vídeo (no vídeo: A cena 1 mostra um inseto diferente do percevejo aquático correto no segundo 4. · no vídeo: A cena 3 mostra um inseto diferente no segundo 1)"
     }
   ],
   "revisor": {
@@ -214,5 +218,18 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-15T06:35:57.792Z",
-  "producao_pedida": "2026-12-15T06:35:57.792Z"
+  "producao_pedida": "2026-12-16T22:04:45.992Z",
+  "serie_numero": 16,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: A cena 1 mostra um inseto diferente do percevejo aquático correto no segundo 4.",
+      "no vídeo: A cena 3 mostra um inseto diferente no segundo 17."
+    ],
+    "trocas": [
+      "cena 1: a single Micronecta scholtzi aquatic bug on an underwater plant leaf",
+      "cena 3: a single Micronecta scholtzi aquatic bug underwater showing body details"
+    ],
+    "sem_acervo": false
+  }
 }
