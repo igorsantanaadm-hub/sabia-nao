@@ -1,0 +1,191 @@
+{
+  "id": "S261217-1",
+  "criada_em": "2026-12-17T15:46:06.777Z",
+  "status": "aprovada",
+  "tema": "Enrugamento dos dedos na água",
+  "categoria": "corpo humano",
+  "nota": 9.7,
+  "ideia": {
+    "tema": "Enrugamento dos dedos na água",
+    "categoria": "corpo humano",
+    "fato": "A pele dos dedos das mãos e dos pés enruga após imersão prolongada na água devido a uma resposta do sistema nervoso simpático que causa a constrição dos vasos sanguíneos.",
+    "por_que_surpreende": "Diferente da crença popular de que é apenas absorção de água, é um mecanismo evolutivo ativo para melhorar a aderência em superfícies molhadas.",
+    "busca": "skin wrinkling in water autonomic nervous system mechanism",
+    "nota_surpresa": 12,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "sugestao_do_dono": true,
+    "origem": "você",
+    "nota": 9.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A pele dos dedos das mãos e dos pés enruga após imersão prolongada na água devido a uma resposta do sistema nervoso simpático que causa a constrição dos vasos sanguíneos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 6,
+        "primaria": false
+      },
+      {
+        "texto": "A constrição dos vasos sanguíneos diminui o volume de tecido sob a pele, fazendo com que a superfície puxe para dentro e crie a aparência enrugada.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "Estudos sugerem que o enrugamento dos dedos é uma adaptação evolutiva que melhora a aderência a objetos molhados, funcionando de forma parecida com a banda de rodagem de pneus.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "A pele dos dedos das mãos e dos pés enruga após imersão prolongada na água devido a uma resposta do sistema nervoso simpático que causa a constrição dos vasos sanguíneos.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "Todas as fontes confirmam que o enrugamento é um processo neurologicamente ativo controlado pelo sistema nervoso simpático, que induz a vasoconstrição nos dedos imersos em água.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Why Do Fingers & Toes Wrinkle In Water? Here’s The Science Behind It",
+      "url": "https://says.com/my/lifestyle/why-do-fingers-toes-wrinkle-in-water-heres-the-science-behind-it",
+      "dominio": "says.com",
+      "trecho": "Marcus Ng/Unsplash When your hands and feet remain submerged in water for several minutes, the blood vessels beneath the skin begin to narrow through the process. This response is controlled by the autonomic nervous system, which manages automatic bodily functions such as heart rate and digestion. As the blood vessels constrict, the volume beneath the skin decreases slightly. The skin above then folds inward, creating the familiar wrinkled appearance.",
+      "completo": "Cover ImageCover image via Marcus Ng/Unsplash& Earth.com Follow us on Instagram, TikTok, and WhatsApp for the latest stories and breaking news. Have you ever spent a day at the swimming pool or taken a long shower, and noticed your fingers get wrinkled like a prune? SAYS.com Ocean Swims People used to think that this was caused by our skin absorbing water, but scientists have discovered that our nervous system is responsible for this response. A review in the Clinical Autonomic Research explained that the wrinkling response is linked to a process called vasoconstriction controlled by the autonomic nervous system SAYS.com Marcus Ng/Unsplash When your hands and feet remain submerged in water for several minutes, the blood vessels beneath the skin begin to narrow through the process. This response is controlled by the autonomic nervous system, which manages automatic bodily functions such as heart rate and digestion. As the blood vessels constrict, the volume beneath the skin decreases slightly. The skin above then folds inward, creating the familiar wrinkled appearance. But why do our fingers and toes wrinkle up? Researchers have a theory on this. SAYS.com Jeff Kingma/Unsplash Several studies suggest that wrinkled fingers improve our ability to handle wet objects by increasing traction, much like the tread patterns on a car tyre. In a 2013 study published in Biology Letters, participants with wrinkled fingers were able to move wet objects more efficiently than those without wrinkles. You'll also notice that wrinkling mainly affects your fingers and toes rather than your entire body. That's because these areas have a higher concentration of specialised skin structures and are particularly useful for gripping and movement. The response is also temporary. Once you're out of the water, blood flow returns to normal and your skin gradually smooths out again. Can staying in water too long damage your skin? For most people, wrinkly fingers are completely harmless and temporary. Once your hands dry off, the blood vessels return to normal and the skin smooths out again. However, if your skin remains wrinkled for unusually long periods or develops without water exposure, it may be worth consulting a healthcare professional, as certain medical conditions can affect the body's normal wrinkling response."
+    },
+    {
+      "n": 2,
+      "titulo": "Why Do Our Fingers Wrinkle When Wet | Everyday Science",
+      "url": "https://www.ahmadcoaching.com/2024/10/hy-do-our-fingers-wrinkle-when-wet-everyday-science.html",
+      "dominio": "ahmadcoaching.com",
+      "trecho": "Why Do Our Fingers Wrinkle When Wet 1. Role of the Nervous System When fingers are submerged in water, especially cool water, the autonomic nerves trigger a process where blood vessels in the skin constrict. This is called vasoconstriction, and it reduces the volume of the skin’s tissues, creating the wrinkled appearance as the skin is \"pulled inward.\" 2. Water Absorption and Osmosis While the wrinkling process isn’t just about water absorption, osmosis does play a role. [...] Summary Controlled by nerves: Finger wrinkling is regulated by the sympathetic nervous system. Water absorption: The outer layer of skin absorbs water, contributing to the tension that causes wrinkling. Vasoconstriction: Nerve-induced constriction of blood vessels beneath the skin plays a key role in wrinkling. Evolutionary function: Wrinkling likely enhances grip in wet conditions, offering an evolutionary advanta",
+      "completo": "Why Do Our Fingers Wrinkle When Wet When our fingers wrinkle after being submerged in water for an extended period, it’s a fascinating phenomenon that has puzzled scientists for a long time. It turns out that it’s not just a passive process of water absorption but an active, neurologically controlled mechanism. Let's dig deep to know why do our fingers wrinkle when wet. Why Do Our Fingers Wrinkle When Wet 1. Role of the Nervous System Wrinkling of fingers when exposed to water is now understood to be an autonomic response, controlled by the sympathetic nervous system. This was discovered through studies that showed that if there is nerve damage in a finger or hand (due to injury or illness), the wrinkling response doesn’t happen. This suggests that it’s not simply a result of the skin absorbing water but a process that involves the nervous system. When fingers are submerged in water, especially cool water, the autonomic nerves trigger a process where blood vessels in the skin constrict. This is called vasoconstriction, and it reduces the volume of the skin’s tissues, creating the wrinkled appearance as the skin is \"pulled inward.\" 2. Water Absorption and Osmosis While the wrinkling process isn’t just about water absorption, osmosis does play a role. The outermost layer of the skin, the stratum corneum, absorbs some water when submerged. The stratum corneum is made up of dead skin cells that are filled with keratin, a protein that holds water well. When this layer swells with water, it creates tension that causes the underlying layers of skin to wrinkle, especially in areas where the skin is more tightly attached to underlying tissues, such as on the fingers and toes. 3. Evolutionary Advantage One of the most interesting aspects of this process is that there seems to be an evolutionary benefit to wrinkled fingers. Researchers believe that the wrinkles improve grip in wet conditions, acting like the treads on a car tire to channel away water and give the skin better contact with slippery objects. A 2013 study tested this idea and found that people with wrinkled fingers could pick up wet objects more quickly than those with smooth fingers. This suggests that wrinkling may have evolved to help early humans gather food or manipulate objects in wet environments, giving an advantage in situations where a firm grip was crucial. 4. Why It Happens Only in Fingers and Toes Wrinkling occurs primarily on the fingers and toes because these areas have a thick, hairless skin (also known as glabrous skin). Other parts of the body do not wrinkle in the same way because they lack this combination of dense innervation (nerve endings) and thick, relatively impermeable skin that is typical of the palms and soles. These areas also have many eccrine sweat glands, which are thought to contribute to the mechanism of wrinkling. Mechanism of Wrinkling The precise steps of finger wrinkling involve: 1. Immersion in water: Water enters the uppermost skin layer (stratum corneum) through osmosis. 2. Sympathetic nervous response : The body detects the change, and nerve signals cause vasoconstriction (narrowing of blood vessels) in the hands and feet. 3. Reduction in skin volume: Vasoconstriction reduces blood flow, decreasing the volume of the underlying skin layers. Since the outer layer of skin remains swollen with water, this creates a loose, wrinkled appearance. This process can take around 3-5 minutes of water exposure to begin, and the wrinkling intensifies as time passes. Summary Controlled by nerves: Finger wrinkling is regulated by the sympathetic nervous system. Water absorption: The outer layer of skin absorbs water, contributing to the tension that causes wrinkling. Vasoconstriction: Nerve-induced constriction of blood vessels beneath the skin plays a key role in wrinkling. Evolutionary function: Wrinkling likely enhances grip in wet conditions, offering an evolutionary advantage. In short, the wrinkling of fingers in water is an active, functional"
+    },
+    {
+      "n": 3,
+      "titulo": "Why Do Fingers and Toes Wrinkle in Water? More Than Just Osmosis",
+      "url": "https://www.betterhealthfacts.com/2025/08/why-do-fingers-and-toes-wrinkle-in-water.html",
+      "dominio": "betterhealthfacts.com",
+      "trecho": "The Nervous System’s Role in Water-Induced Wrinkling Today, researchers agree that water-induced skin wrinkling is an active, nerve-controlled process. The key players are the autonomic nervous system and tiny blood vessels in your skin called capillaries. According to Dr. Mark Changizi, a theoretical neurobiologist, “Finger wrinkles are not a passive consequence of water absorption but an active adaptation controlled by the nervous system, likely for improved grip in wet environments.” [...] How It Works Step by Step - When your hands or feet are immersed in water, nerve endings in the skin detect changes in moisture and temperature. - These signals travel to the brain, which responds by activating the sympathetic nervous system — the same branch that regulates involuntary functions like heart rate and blood pressure. [...] - The sympathetic nerves cause the small muscles around capilla",
+      "completo": "Most of us have experienced it — after a long bath or swimming session, our fingertips and toes develop tiny ridges and folds, often called “pruney fingers.” For decades, many believed this was simply the result of water soaking into our skin through a process called osmosis. However, modern research reveals that the truth is far more fascinating, involving your nervous system, blood vessels, and even evolutionary survival mechanisms. At betterhealthfacts.com , we dig deeper into these everyday biological mysteries to reveal the science behind them. What Really Happens When Your Skin Wrinkles in Water The skin on your palms, fingers, soles, and toes is unique. It’s called glabrous skin , meaning it’s hairless and thicker than the skin elsewhere on your body. This type of skin has a dense network of sweat glands and is highly sensitive to touch. When submerged in water for several minutes, these areas start to form wrinkles — but not because water is simply “soaking in.” For many years, the osmosis theory was the prevailing explanation: water supposedly penetrated the outer skin layer (stratum corneum), causing it to swell and buckle. However, this theory fails to explain some important observations. For example, wrinkling does not occur in people with certain types of nerve damage, and it happens only on hairless skin — not on the forearms or back. These facts pointed scientists toward a more complex, nerve-controlled mechanism. The Nervous System’s Role in Water-Induced Wrinkling In the early 20th century, doctors began noticing that patients with median or ulnar nerve injuries in their hands did not develop fingertip wrinkles after prolonged water immersion. This hinted that the brain and nervous system were somehow orchestrating the effect. Today, researchers agree that water-induced skin wrinkling is an active, nerve-controlled process . The key players are the autonomic nervous system and tiny blood vessels in your skin called capillaries . According to Dr. Mark Changizi, a theoretical neurobiologist, “Finger wrinkles are not a passive consequence of water absorption but an active adaptation controlled by the nervous system, likely for improved grip in wet environments.” How It Works Step by Step - When your hands or feet are immersed in water, nerve endings in the skin detect changes in moisture and temperature. - These signals travel to the brain, which responds by activating the sympathetic nervous system — the same branch that regulates involuntary functions like heart rate and blood pressure. - The sympathetic nerves cause the small muscles around capillaries in the skin to contract, reducing blood flow in the fingertips and toes. - As the blood vessels constrict, the skin above them loses volume, creating valleys and ridges — what we see as wrinkles. Interestingly, this process stops if nerve function is impaired. This is why clinicians sometimes use the “wrinkle test” to assess nerve health after an injury. If a finger does not wrinkle after 5–15 minutes in water, it may indicate nerve damage. The Evolutionary Purpose of Wrinkled Fingers From an evolutionary standpoint, skin wrinkling in water is thought to provide a survival advantage. The most widely accepted theory is that it improves our ability to grip wet objects, much like the treads on a car tire help channel water away and increase traction. Dr. Tom Smulders, a behavioral scientist at Newcastle University, explains, “The wrinkles act like rain treads on tyres, channelling away water and allowing better handling of wet objects or navigating slippery surfaces.” This adaptation could have been crucial for our ancestors who foraged in wet environments, caught fish, or navigated through streams. It’s a rare example of a physiological change that occurs quickly in response to environmental conditions — and then reverses once the conditions change. Evidence from Grip Studies In controlled experiments, people with water-wrinkled fingers have been shown to handle w"
+    },
+    {
+      "n": 4,
+      "titulo": "Why Your Fingers Wrinkle in Water but the Rest of Your Skin Doesn't - NewsBreak",
+      "url": "https://www.newsbreak.com/the-garden-magazine-313554565/4921472104494-why-your-fingers-wrinkle-in-water-but-the-rest-of-your-skin-doesn-t",
+      "dominio": "newsbreak.com",
+      "trecho": "Why Your Fingers Wrinkle in Water but the Rest of Your Skin Doesn't What Actually Causes the Wrinkles Modern studies confirm that wrinkles form through vasoconstriction, the narrowing of blood vessels beneath the skin. When fingers are submerged, water enters sweat ducts, altering salt concentrations in the skin. Nerve fibers detect this change and signal the sympathetic nervous system to constrict blood vessels. The resulting loss of tissue volume causes the skin to collapse inward along predetermined patterns, creating the characteristic pruney appearance. [...] The Sympathetic Nervous System’s Quiet Role Stimulated skin wrinkling reflects the integrity of the autonomic nervous system, eccrine sweat glands, and microcirculation. The finger wrinkling test could be a complementary clinical test, because it is assumed to evaluate the autonomic nervous system of the limbs. The main underly",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Why Do Our Fingers Wrinkle in Water? The Science Explained | Curious Minds",
+      "url": "https://www.wokewaves.com/posts/why-do-our-fingers-wrinkle-in-water",
+      "dominio": "wokewaves.com",
+      "trecho": "The Biological Mechanism The wrinkling of fingers and toes in water is primarily due to the autonomic nervous system, specifically the body's sympathetic nervous system. When our skin is submerged in water for extended periods, the outer layer of skin, known as the stratum corneum, absorbs water and swells. This swelling causes the skin to become loose. However, instead of expanding outward uniformly, the skin contracts in certain areas, creating the characteristic wrinkles. [...] The sympathetic nervous system, which is responsible for the body's 'fight or flight' responses, plays a critical role here. When the nerves in the wet fingertips detect water absorption, they trigger a series of responses that lead to vasoconstriction. The blood vessels beneath the skin's surface narrow, decreasing blood flow to the fingertips. This reduction in blood volume causes the overlying skin to pucker",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Why do your fingers and toes get wrinkly when wet?",
+      "url": "https://www.brainreachnorth.ca/brainreach-north-blog/why-do-your-fingers-and-toes-get-wrinkly-when-wet",
+      "dominio": "brainreachnorth.ca",
+      "trecho": "Middle: When your skin gets in touch with water, the sebum is washed away and water can enter through sweat glands, which changes the concentration of ions in the dermis. This activates the sympathetic nervous system (in green). Right: Sympathetic nerve activity makes glomus bodies constrict, i.e. get smaller, which pulls your skin inwards, making the skin look wrinkly (modified from Wilder-Smith, 2004) Sources:",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "Por que seu dedo enruga na água?",
+    "gancho_tela": "Dedos enrugados",
+    "assunto_visual": "human fingers in water",
+    "gancho_imagem_prompt": "human fingers submerged in a clear pool of water",
+    "cenas": [
+      {
+        "fala": "A pele dos dedos das mãos e dos pés enruga após imersão prolongada na água.",
+        "tela": "Água em excesso",
+        "imagem_prompt": "human hands soaking in a bathtub filled with water"
+      },
+      {
+        "fala": "Isso acontece por causa de uma resposta do sistema nervoso que aperta os vasos sanguíneos.",
+        "tela": "Vasos apertados",
+        "imagem_prompt": "a close up of human fingers underwater showing wrinkled skin texture"
+      },
+      {
+        "fala": "Isso diminui o volume de tecido sob a pele, fazendo a superfície puxar para dentro e criar rugas.",
+        "tela": "Puxa para dentro",
+        "imagem_prompt": "human fingertips with deep wrinkles after a long bath"
+      },
+      {
+        "fala": "Estudos sugerem que isso melhora a aderência a objetos molhados, igualzinho a um pneu.",
+        "tela": "Melhor aderência",
+        "imagem_prompt": "a human hand holding a wet glass slippery object securely"
+      }
+    ],
+    "fechamento_fala": "Você já reparou nisso na hora do banho?",
+    "fechamento_tela": "Hora do banho",
+    "titulo": "Por que seus dedos enrugam na água?",
+    "descricao": "A pele dos dedos enruga na água por causa do sistema nervoso, ajudando a segurar objetos molhados.",
+    "pergunta": "Você nota isso rápido no banho? 👇",
+    "hashtags": [
+      "corpo",
+      "curiosidades",
+      "ciencia"
+    ],
+    "produto": "",
+    "serie": "Arquivo Corpo",
+    "descricao_final": "A pele dos dedos enruga na água por causa do sistema nervoso, ajudando a segurar objetos molhados.\n\nFontes:\n• says.com — https://says.com/my/lifestyle/why-do-fingers-toes-wrinkle-in-water-heres-the-science-behind-it\n• ahmadcoaching.com — https://www.ahmadcoaching.com/2024/10/hy-do-our-fingers-wrinkle-when-wet-everyday-science.html\n• betterhealthfacts.com — https://www.betterhealthfacts.com/2025/08/why-do-fingers-and-toes-wrinkle-in-water.html\n• newsbreak.com — https://www.newsbreak.com/the-garden-magazine-313554565/4921472104494-why-your-fingers-wrinkle-in-water-but-the-rest-of-your-skin-doesn-t\n• wokewaves.com — https://www.wokewaves.com/posts/why-do-our-fingers-wrinkle-in-water\n• brainreachnorth.ca — https://www.brainreachnorth.ca/brainreach-north-blog/why-do-your-fingers-and-toes-get-wrinkly-when-wet\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#corpo #curiosidades #ciencia"
+  },
+  "duracao_estimada": 32,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-17T15:46:06.777Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-17T15:55:39.102Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-17T15:56:24.084Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-17T15:56:24.084Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 0,
+    "em": "2026-12-17T15:55:39.102Z"
+  },
+  "aprovada_em": "2026-12-17T15:56:24.084Z",
+  "producao_pedida": "2026-12-17T15:56:24.084Z"
+}

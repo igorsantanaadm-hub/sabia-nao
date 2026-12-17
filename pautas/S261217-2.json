@@ -1,0 +1,192 @@
+{
+  "id": "S261217-2",
+  "criada_em": "2026-12-17T15:46:06.777Z",
+  "status": "aprovada",
+  "tema": "Fuso horário do Oiapoque ao Chuí",
+  "categoria": "Brasil",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "Fuso horário do Oiapoque ao Chuí",
+    "categoria": "Brasil",
+    "fato": "Embora o slogan popular diga 'do Oiapoque ao Chuí', o ponto mais extremo ao norte do Brasil na verdade é o Monte Caburaí, em Roraima.",
+    "por_que_surpreende": "Desmistifica um ditado popular histórico muito famoso no país sobre os extremos do território brasileiro.",
+    "busca": "Monte Caburai Oiapoque extremo norte Brasil",
+    "nota_surpresa": 8,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Embora a expressão popular diga 'do Oiapoque ao Chuí', o ponto mais extremo ao norte do Brasil fica no Monte Caburaí, no estado de Roraima.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "O Monte Caburaí fica situado a aproximadamente 84,5 quilômetros mais ao norte do que a referência do Oiapoque.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "O ponto geográfico exato do extremo norte brasileiro é a nascente do Rio Ailã (ou Uailã), no município de Uiramutã.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "O reconhecimento oficial ocorreu após expedição realizada em 1998 utilizando dados de GPS e satélite, sendo adotado nos livros didáticos pelo MEC em 2002.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Embora o slogan popular diga 'do Oiapoque ao Chuí', o ponto mais extremo ao norte do Brasil na verdade é o Monte Caburaí, em Roraima.",
+    "ressalvas": "A fonte [4] menciona que o Oiapoque fica 'pouco mais de 100 quilômetros' ao sul do Caburaí, diferindo das fontes [1], [2] e [5], que detalham a distância exata de 84,5 quilômetros. Há também pequena variação de grafia do rio (Ailã ou Uailã).",
+    "veredito": "PASSA",
+    "motivo": "O fato central trazido pela proposta está inteiramente confirmado por todas as fontes analisadas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Expedição que confirmou extremo Norte brasileiro completa 18 anos - Folha BV",
+      "url": "https://www.folhabv.com.br/cotidiano/expedicao-que-confirmou-extremo-norte-brasileiro-completa-18-anos",
+      "dominio": "folhabv.com.br",
+      "trecho": "Adicionar A Expedição ao Monte Caburaí, realizada em 1998, completará 18 anos nesta quinta-feira, dia 8, data que marcou um momento importante ao confirmar o Monte Caburaí como o ponto mais extremo do Norte do Brasil. Localizado no Município de Uiramutã, o Caburaí possui 1.465 metros de altitude e está a 84,5 quilômetros acima do Oiapoque, no Amapá, antes considerado o ponto de maior distância entre Norte e o ponto do extremo Sul do País, o Chuí. [...] Em 1930, o Marechal Cândido Rondon demarcou o monte e concluiu que a altitude era 1.402 metros. Com isso, a frase “do Oiapoque ao Chuí” era uma certeza e repetida como uma frase feita. Com as novas coordenadas geográficas obtidas por meio de rastreamento de satélites, sistema GPS e outros meios, o Monte Caburaí foi reconhecido oficialmente como o extremo Norte, ficando a frase agora como “Do Caburaí ao Chuí”.",
+      "completo": "Siga Folha BV no Google Veja nossas notícias com mais destaque nas suas buscas. Adicionar Siga Folha BV no Google Veja nossas notícias com mais destaque nas suas buscas. Adicionar A Expedição ao Monte Caburaí, realizada em 1998, completará 18 anos nesta quinta-feira, dia 8, data que marcou um momento importante ao confirmar o Monte Caburaí como o ponto mais extremo do Norte do Brasil. Localizado no Município de Uiramutã, o Caburaí possui 1.465 metros de altitude e está a 84,5 quilômetros acima do Oiapoque, no Amapá, antes considerado o ponto de maior distância entre Norte e o ponto do extremo Sul do País, o Chuí. Em 1930, o Marechal Cândido Rondon demarcou o monte e concluiu que a altitude era 1.402 metros. Com isso, a frase “do Oiapoque ao Chuí” era uma certeza e repetida como uma frase feita. Com as novas coordenadas geográficas obtidas por meio de rastreamento de satélites, sistema GPS e outros meios, o Monte Caburaí foi reconhecido oficialmente como o extremo Norte, ficando a frase agora como “Do Caburaí ao Chuí”. O Caburaí está inserido no Parque Nacional do Monte Roraima, na fronteira com a República Cooperativista da Guiana. O marco foi reconstruído em 2005 no topo do monte, a aproximadamente 50 metros das nascentes do rio Uailan, no Brasil, e a cerca de 70 metros de uma das nascentes do Rio Caburaí, na Guiana. Em 2007, os então presidentes do Brasil, Lula da Silva, e da Guiana, Bharrat Jadgeo, reuniram-se em Belém (PA) e assinaram o termo de Substituição e Determinação de Novas Coordenadas Geográficas e Altitude Elipsoidal do Marco. O jornalista Platão Arantes, que era secretário de Meio Ambiente e Turismo de Uiramutã, coordenador e relator da expedição, considerou o dia 8 de setembro um momento importante para que as futuras gerações possam se lembrar da data que reconheceu o limite exato. “A expedição, realizada em 1998, foi importante para forçar os órgãos competentes a reconhecerem o Monte Caburaí como o ponto mais extremo ao Norte do País”, disse ao lembrar que o Ministério da Educação e Cultura (MEC), com base no relatório da expedição, incluiu, em 2002, a informação atualizada nos livros didáticos distribuídos nas escolas do Brasil. Arantes ressaltou a importância da atitude de Rondon em 1930. “Naquela época, mesmo sem recursos, como os equipamentos precisos que temos hoje, Rondon conseguiu uma demarcação próxima à que temos hoje. Eles vieram a cavalo e trouxeram o cimento e a forma para fazer o marco, que tinha o brasão do Brasil. Hoje é uma placa de bronze que fica ao centro entre os marcos de alvenaria de cada país”, disse. A expedição ocorreu de 3 a 6 de setembro de 1998, com a participação de diversos órgãos, como o Governo do Estado de Roraima, Assembleia Legislativa de Roraima (ALE-RR), Prefeitura Municipal de Uiramutã, 7º Batalhão de Infantaria de Selva (7º Bis), Base Aérea de Boa Vista, Corpo de Bombeiros de Roraima e Ministério da Educação e Cultura. Participaram ainda a Universidade Federal de Roraima (UFRR), Fundação Nacional do Índio (Funai), Empresa Brasileira de Pesquisa Agropecuária (Embrapa), Instituto Brasileiro de Meio Ambiente (Ibama), Instituto Brasileiro de Geografia e Estatística (IBGE), antigo Centro Federal de Educação Tecnológica (Cefet) e hoje Instituto Federal de Educação de Roraima (IFRR), Museu Integrado de Roraima (Mirr) e Secretaria de Turismo e Meio Ambiente de Uiramutã. EXÉRCITO – A 1ª Brigada de Infantaria de Selva se manifestou, por meio de nota, ressaltando a importância da participação na excursão ocorrida ao Monte Caburaí como forma de cumprir com o objetivo constitucional do Exército Brasileiro na parte setentrional do País, com a intenção de consolidar a presença do Estado em uma região erma do Brasil. Informou que existe pretensão do atual Comandante da 1ª Brigada de Infantaria de Selva, general de Brigada Algacir Antônio Polsin, de ainda este ano realizar nova expedição ao Monte Caburaí, porém sem data definida. (A.D) Siga Folha BV no Google Veja nossas notícias com mai"
+    },
+    {
+      "n": 2,
+      "titulo": "Rondon mediu em 1930, o GPS confirmou em 1998: em Uiramutã, a nascente de um rio marca o ponto onde o Brasil começa - Brasil 247 - Tendencias",
+      "url": "https://www.brasil247.com/tendencias/2026/10/24/rondon-mediu-em-1930-o-gps-confirmou-em-1998-em-uiramuta-a-nascente-de-um-rio-marca-o-ponto-onde-o-brasil-comeca",
+      "dominio": "brasil247.com",
+      "trecho": "No extremo norte do país, o município de Uiramutã destaca-se por abrigar a nascente do Rio Ailã no Monte Caburaí, o verdadeiro ponto mais setentrional do Brasil segundo o IBGE. Possui a sede municipal mais setentrional do território brasileiro, onde o lema oficial proclama que “O Brasil começa aqui” em Uiramutã. Substituiu o antigo marco do Oiapoque nos livros didáticos após expedições com satélite e GPS confirmarem o Monte Caburaí em Uiramutã. [...] Como o Monte Caburaí tirou o título do Oiapoque? A desconfiança é antiga. Os trabalhos de demarcação da fronteira terrestre brasileira, iniciados a partir de 1920, haviam situado o extremo norte no Monte Caburaí, na cordilheira de Pacaraima, a quase 78 km a leste do Monte Roraima, conforme artigo da Revista Brasileira de Geografia, publicada pelo IBGE. Em 1930, o Marechal Cândido Rondon demarcou o monte e calculou 1.402 metros de altitude. [",
+      "completo": "No extremo norte do país, o município de Uiramutã destaca-se por abrigar a nascente do Rio Ailã no Monte Caburaí, o verdadeiro ponto mais setentrional do Brasil segundo o IBGE. Possui a sede municipal mais setentrional do território brasileiro, onde o lema oficial proclama que “O Brasil começa aqui” em Uiramutã . Substituiu o antigo marco do Oiapoque nos livros didáticos após expedições com satélite e GPS confirmarem o Monte Caburaí em Uiramutã . Completando as características com o marco da tríplice fronteira no Monte Roraima e expedições de acesso desafiador em Uiramutã . Gerações de brasileiros aprenderam na escola que o país ia “do Oiapoque ao Chuí”. A frase ficou, mas o mapa mudou: o verdadeiro extremo norte está em Uiramutã , em Roraima , na nascente de um pequeno rio que brota entre as serras da fronteira com a Guiana , longe de estradas, cidades e placas turísticas. Onde fica exatamente o ponto mais ao norte do Brasil? O ponto mais setentrional do país fica na nascente do Rio Ailã , que nasce no Monte Caburaí , em Uiramutã, segundo o Instituto Brasileiro de Geografia e Estatística (IBGE) . O detalhe importa: o marco oficial não é o topo do monte, e sim o lugar exato onde a água começa a correr. As coordenadas do IBGE situam o ponto a 5°16’19” de latitude norte e 60°12’45” de longitude oeste, ou seja, mais de 5 graus acima da Linha do Equador, no Hemisfério Norte. O Cabo Orange , no Oiapoque, no Amapá, fica cerca de 84,5 km ao sul desse ponto. A diferença parece pequena num país de dimensões continentais, mas foi suficiente para mudar os livros didáticos e a frase que resumia o território de norte a sul. Como o Monte Caburaí tirou o título do Oiapoque? A desconfiança é antiga. Os trabalhos de demarcação da fronteira terrestre brasileira, iniciados a partir de 1920, haviam situado o extremo norte no Monte Caburaí, na cordilheira de Pacaraima, a quase 78 km a leste do Monte Roraima, conforme artigo da Revista Brasileira de Geografia , publicada pelo IBGE. Em 1930, o Marechal Cândido Rondon demarcou o monte e calculou 1.402 metros de altitude. A virada veio com a expedição de 1998. Novas coordenadas obtidas por rastreamento de satélite e GPS levaram ao reconhecimento oficial do Caburaí como extremo norte, e a altitude medida passou a ser de 1.465 metros, segundo o jornal Folha BV . Em 2002, o Ministério da Educação incluiu a informação atualizada nos livros didáticos, e a frase ganhou uma versão nova: “do Caburaí ao Chuí”. Por que Uiramutã é chamado de o lugar onde o Brasil começa? Uiramutã é o município mais ao norte do país e tem a sede urbana municipal mais setentrional do Brasil, de acordo com o verbete da Wikipédia sobre o município. O lema oficial resume essa posição: “O Brasil começa aqui”. Todo o território municipal fica acima da Linha do Equador, no mesmo hemisfério de países como Guiana e Venezuela, seus vizinhos de fronteira. O povoado que deu origem à cidade surgiu em 1911, e o território municipal guarda ainda o marco da fronteira tríplice entre Brasil, Guiana e Venezuela , no Monte Roraima . A região é marcada por serras e rios com cachoeiras e corredeiras, paisagem bem diferente da imagem de floresta plana que muitos associam ao Norte. É possível visitar o Monte Caburaí? É possível, mas está longe de ser um passeio simples. O Caburaí é considerado o ponto extremo de mais difícil acesso do país: a viagem começa em Boa Vista, segue por mais de 300 km até Uiramutã, continua por cerca de 20 km de barco em rio com cachoeiras e corredeiras e termina com aproximadamente 50 km de caminhada por floresta densa, segundo artigo de opinião publicado pela Folha BV . - Monte Caburaí : serra na fronteira com a Guiana, com cerca de 1.465 metros de altitude. - Nascente do Rio Ailã : ponto oficial mais ao norte do território brasileiro, segundo o IBGE. - Monte Roraima : tepui onde fica o marco da fronteira tríplice entre Brasil, Guiana e Venezuela. - Sede de Uiramutã : cidade mais ao norte do país, ponto de partida para as ex"
+    },
+    {
+      "n": 3,
+      "titulo": "DO CABURAÍ AO CHUÍ Monte Caburaí: revisão histórica do extremo norte do Brasil | ALE-RR | Assembleia Legislativa de Roraima",
+      "url": "https://al.rr.leg.br/2023/09/08/do-caburai-ao-chui-monte-caburai-revisao-historica-do-extremo-norte-do-brasil",
+      "dominio": "al.rr.leg.br",
+      "trecho": "Você já ouviu falar do Monte Caburaí? É o ponto mais extremo ao norte do Brasil, localizado no município de Uiramutã, em Roraima. Até 1998, acreditava-se que o ponto mais extremo ao norte do país era o Oiapoque, no Amapá. Com a nova delimitação, caiu por terra uma das expressões mais comuns quando os brasileiros querem se referir a todo o Brasil: “do Oiapoque ao Chuí”. [...] Revisão histórica A demora para o reconhecimento do Monte Caburaí foi influenciada pelo processo de colonização e demarcação do país, que privilegiou o litoral, e a Segunda Guerra Mundial, que atrasou as pesquisas na região. “A literatura histórica privilegia a colonização do litoral para o interior. Então, no litoral, o Oiapoque é o ponto mais extremo. No entanto, temos o ponto mais setentrional no interior, que é o Monte Caburaí. [...] “No passado, o que aprendemos foi difícil de mudar. O extremo norte do Brasil es",
+      "completo": "Você já ouviu falar do Monte Caburaí? É o ponto mais extremo ao norte do Brasil, localizado no município de Uiramutã, em Roraima. Até 1998, acreditava-se que o ponto mais extremo ao norte do país era o Oiapoque, no Amapá. Com a nova delimitação, caiu por terra uma das expressões mais comuns quando os brasileiros querem se referir a todo o Brasil: “do Oiapoque ao Chuí”. Para dar visibilidade ao feito que corrigiu a expressão idiomática que perdurou por décadas e contribuiu para promover o recém município de Uiramutã, a Assembleia Legislativa de Roraima (ALE-RR), aprovou a Lei nº 992/2015, que instituiu o 8 de setembro como o Dia Estadual do Monte Caburaí. A data é uma homenagem à expedição de 1998 e à importância histórica do monte de 1.465 metros de altitude, incrustado na fronteira entre o Brasil e a República Cooperativa da Guiana. “A instituição desta lei é um reconhecimento do Monte Caburaí como um dos símbolos mais importantes do nosso Estado. É um monumento natural que nos enche de orgulho e representa a nossa força e determinação”, destacou o chefe do Poder Legislativo, Soldado Sampaio (Republicanos). Expedição A confirmação de que o Caburaí ficava 84,5 quilômetros acima do Oiapoque foi feita em 1998, numa expedição organizada pelo jornalista Platão Arantes e pelo prefeito de Uiramutã à época, Venceslau Brás Barbosa da Silva. Arantes é autor do livro “Do Caburaí ao Chuí”, que conta a história da jornada. Pernambucano, ele se mudou para Roraima em 1993, onde passou a trabalhar na Assembleia Legislativa. Na Casa, ele teve a oportunidade de participar de comissões que percorreram o Estado para analisar as regiões onde poderiam ser criados novos municípios. Durante esse período, ouviu relatos de marcos antigos colocados pelo Marechal Cândido Mariano Rondon na região, numa caravana em 1936. “A Assembleia criou comissões para definir os futuros municípios. Naquela época, havia apenas oito, e eu tive a felicidade de ser escalado para a comissão de Uiramutã. Chegando lá, fui fotografando e analisando as condições. Quando chegamos ao malocão I, eu vi um tipo de adaga enfiado na palhoça. Curiosamente, perguntei ao indígena, que explicou que Rondon a entregou quando veio demarcar o Monte Caburaí. Fui e comentei isso na fazenda do Galego, que já faleceu, e o Brás, que era genro dele, estava do lado. Eu sugeri que poderíamos reverter a questão fazendo uma expedição científica e enviando os resultados para as autoridades competentes”, disse Arantes, revelando o que o inspirou a planejar a incursão. Em 1997, quando Venceslau Brás tomou posse como o primeiro prefeito de Uiramutã, o jornalista foi convidado a ser secretário de Turismo e Meio Ambiente para implementar o projeto do Monte Caburaí. A expedição foi realizada de 3 a 6 de setembro de 1998, com a participação de cerca de 80 pessoas, incluindo militares, jornalistas e pesquisadores de diversas instituições, como o Exército, o Instituto Brasileiro de Geografia e Estatística (IBGE), o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama), a Empresa Brasileira de Pesquisa Agropecuária (Embrapa), Governo do Estado, Assembleia Legislativa e a Universidade Federal de Roraima (UFRR). “Elaborei a expedição e convidei setores importantes. Foi uma expedição muito difícil. Tivemos que viajar de avião e helicóptero, e ainda enfrentamos a vegetação densa da Amazônia. Algumas pessoas caminharam até certo ponto, enquanto outras foram levadas de helicóptero. Foi um desafio logístico, pois tivemos que usar quatro helicópteros para transportar as 80 pessoas. Mas, graças ao trabalho de todos, conseguimos alcançar o nosso objetivo”, recordou o jornalista. A expedição foi um sucesso. No entanto, o feito só foi oficializado em 2005, após uma expedição do Ministério das Relações Exteriores, acompanhada por representantes oficiais do Brasil e da Guiana, na fronteira entre os dois países, mesmo com o monte já tendo sido demarcado em 1933 pelo capitão de mar e guerra Brás Aguia"
+    },
+    {
+      "n": 4,
+      "titulo": "\"Do Caburaí ao Chuí\": conheça o verdadeiro extremo norte do Brasil - Portal Amazônia",
+      "url": "https://portalamazonia.com/amazonia/do-caburai-ao-chui-conheca-o-verdadeiro-extremo-norte-do-brasil",
+      "dominio": "portalamazonia.com",
+      "trecho": "Já o Oiapoque, mais especificamente a região do Cabo Orange, situa-se no extremo norte do Estado do Amapá. No entanto, apesar de muitos acreditarem que este é o ponto mais “alto” do Brasil, essa informação é um equívoco. O Portal Amazônia mostra o verdadeiro extremo norte do país: o Monte Caburaí. [...] A 1.465 metros de altitude, no município de Uiramutã, na fronteira de Roraima com a Guiana Francesa, na nascente do Rio Uailã, está localizado o Monte Caburaí, o ponto mais no extremo norte do país. Ali, estão as terras indígenas dos Ingarikós, separados em 11 comunidades vizinhas. Apesar da antiga crença de que o Oiapoque é o ponto mais alto, o local se situa pouco mais de 100 quilômetros ao sul que o Monte Caburaí.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "O ponto mais ao norte do Brasil não fica no Oiapoque: uma cidade de Roraima guarda o verdadeiro extremo do país",
+      "url": "https://oantagonista.com.br/ladooa/turismo/o-ponto-mais-ao-norte-do-brasil-nao-fica-no-oiapoque-uma-cidade-de-roraima-guarda-o-verdadeiro-extremo-do-pais",
+      "dominio": "oantagonista.com.br",
+      "trecho": "O ponto mais ao norte do Brasil não fica no Oiapoque: uma cidade de Roraima guarda o verdadeiro extremo do país O extremo norte do Brasil não está em Oiapoque, no Amapá, apesar da expressão popular que liga a cidade ao Chuí. O ponto fica na nascente do rio Ailã, na região do Monte Caburaí, dentro do município de Uiramutã, em Roraima. [...] Por que Oiapoque ficou conhecido como limite do país? O limite mais ao norte, porém, precisa considerar também as áreas continentais afastadas do litoral. O Monte Caburaí, na fronteira com a Guiana, está cerca de 84,5 quilômetros mais ao norte que a referência tradicional de Oiapoque. O ponto mais ao norte do Brasil não fica no Oiapoque: uma cidade de Roraima guarda o verdadeiro extremo do país [...] Onde fica exatamente o extremo norte brasileiro? O ponto geográfico está na nascente do rio Ailã, que nasce na região do Monte Caburaí. O mapa de pontos e",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "mito",
+    "gancho_fala": "A gente fala Oiapoque ao Chuí errado.",
+    "gancho_tela": "Fim do mito",
+    "assunto_visual": "the Monte Caburaí mountain",
+    "gancho_imagem_prompt": "the Monte Caburaí mountain landscape in Roraima Brazil",
+    "cenas": [
+      {
+        "fala": "Muita gente acha que o ponto mais ao norte do Brasil fica no Oiapoque.",
+        "tela": "Oiapoque não é o fim",
+        "imagem_prompt": "a wooden sign pointing the way in Oiapoque Brazil"
+      },
+      {
+        "fala": "Mas na verdade, o extremo norte brasileiro fica no Monte Caburaí, em Roraima.",
+        "tela": "Monte Caburaí em Roraima",
+        "imagem_prompt": "the Monte Caburaí mountain view from Roraima"
+      },
+      {
+        "fala": "Ele fica a oitenta e quatro quilômetros e meio mais ao norte que a referência do Oiapoque.",
+        "tela": "oitenta e quatro quilômetros e meio",
+        "imagem_prompt": "a GPS device showing coordinates outdoors in nature"
+      },
+      {
+        "fala": "O ponto exato é a nascente do Rio Ailã, no município de Uiramutã.",
+        "tela": "nascente do Rio Ailã",
+        "imagem_prompt": "a small water stream flowing through the ground in Uiramutã"
+      }
+    ],
+    "fechamento_fala": "Você já conhecia o Monte Caburaí?",
+    "fechamento_tela": "Você conhecia?",
+    "titulo": "O verdadeiro extremo norte do Brasil",
+    "descricao": "O ponto mais ao norte do Brasil não é o Oiapoque, mas sim o Monte Caburaí em Roraima.",
+    "pergunta": "Você sabia dessa diferença? 👇",
+    "hashtags": [
+      "brasil",
+      "geografia",
+      "roraima",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Brasil",
+    "descricao_final": "O ponto mais ao norte do Brasil não é o Oiapoque, mas sim o Monte Caburaí em Roraima.\n\nFontes:\n• folhabv.com.br — https://www.folhabv.com.br/cotidiano/expedicao-que-confirmou-extremo-norte-brasileiro-completa-18-anos\n• brasil247.com — https://www.brasil247.com/tendencias/2026/10/24/rondon-mediu-em-1930-o-gps-confirmou-em-1998-em-uiramuta-a-nascente-de-um-rio-marca-o-ponto-onde-o-brasil-comeca\n• al.rr.leg.br — https://al.rr.leg.br/2023/09/08/do-caburai-ao-chui-monte-caburai-revisao-historica-do-extremo-norte-do-brasil\n• portalamazonia.com — https://portalamazonia.com/amazonia/do-caburai-ao-chui-conheca-o-verdadeiro-extremo-norte-do-brasil\n• oantagonista.com.br — https://oantagonista.com.br/ladooa/turismo/o-ponto-mais-ao-norte-do-brasil-nao-fica-no-oiapoque-uma-cidade-de-roraima-guarda-o-verdadeiro-extremo-do-pais\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#brasil #geografia #roraima #curiosidades"
+  },
+  "duracao_estimada": 30,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-17T15:46:06.777Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-17T15:56:24.083Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-17T15:56:24.085Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-17T15:56:24.085Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 0,
+    "em": "2026-12-17T15:56:24.083Z"
+  },
+  "aprovada_em": "2026-12-17T15:56:24.085Z",
+  "producao_pedida": "2026-12-17T15:56:24.085Z"
+}
