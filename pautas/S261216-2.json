@@ -198,6 +198,10 @@
     {
       "ts": "2026-12-18T13:14:38.088Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: maos com dedos deformados, marca de agua visivel · imagem com defeito depois da conferência: cena 4:)"
+    },
+    {
+      "ts": "2026-12-18T13:47:07.441Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: maos com dedos deformados ou extras, anatomia incorreta das maos · imagem com defeito depois da conf)"
     }
   ],
   "revisor": {
@@ -211,15 +215,18 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-16T04:20:32.649Z",
-  "producao_pedida": "2026-12-18T13:14:38.088Z",
+  "producao_pedida": "2026-12-18T13:47:07.441Z",
   "serie_numero": 9,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "imagem com defeito depois da conferência: gancho: maos com dedos deformados, marca de agua visivel",
-      "imagem com defeito depois da conferência: cena 4: pediu um único fio de espaguete e vieram vários amarrados"
+      "imagem com defeito depois da conferência: gancho: maos com dedos deformados ou extras, anatomia incorreta das maos",
+      "imagem com defeito depois da conferência: cena 4: mostra um maço de espaguete em vez de apenas um fio",
+      "no vídeo: A cena 1 aos 3s mostra pedaços de espaguete misturados com cubos de presunto e queijo em vez de espaguete cru."
     ],
-    "trocas": [],
+    "trocas": [
+      "cena 1: many broken pieces of dry spaghetti scattered on a wooden table"
+    ],
     "sem_acervo": false
   }
 }
