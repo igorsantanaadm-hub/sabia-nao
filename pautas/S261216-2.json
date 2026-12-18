@@ -194,6 +194,10 @@
     {
       "ts": "2026-12-16T04:20:32.649Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-18T13:14:38.088Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: maos com dedos deformados, marca de agua visivel · imagem com defeito depois da conferência: cena 4:)"
     }
   ],
   "revisor": {
@@ -207,5 +211,15 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-16T04:20:32.649Z",
-  "producao_pedida": "2026-12-16T04:20:32.649Z"
+  "producao_pedida": "2026-12-18T13:14:38.088Z",
+  "serie_numero": 9,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: gancho: maos com dedos deformados, marca de agua visivel",
+      "imagem com defeito depois da conferência: cena 4: pediu um único fio de espaguete e vieram vários amarrados"
+    ],
+    "trocas": [],
+    "sem_acervo": false
+  }
 }
