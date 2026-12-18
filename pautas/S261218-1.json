@@ -1,0 +1,222 @@
+{
+  "id": "S261218-1",
+  "criada_em": "2026-12-18T15:42:48.957Z",
+  "status": "descartada",
+  "tema": "A invenção original do plástico bolha",
+  "categoria": "objetos do dia a dia",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "A invenção original do plástico bolha",
+    "categoria": "objetos do dia a dia",
+    "fato": "O plástico bolha foi criado em 1957 pelos engenheiros Alfred Fielding e Marc Chavannes com o objetivo original de ser comercializado como um papel de parede tridimensional de plástico lavável.",
+    "por_que_surpreende": "Um dos materiais de embalagem de proteção mais famosos do mundo nasceu de uma falha de produto decorativo para paredes.",
+    "busca": "bubble wrap original invention 3d wallpaper Alfred Fielding Marc Chavannes",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "sugestao_do_dono": false,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O plástico bolha foi criado em 1957 pelos engenheiros Alfred Fielding e Marc Chavannes com o objetivo original de ser comercializado como um papel de parede tridimensional de plástico.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 7,
+        "primaria": false
+      },
+      {
+        "texto": "O material foi feito acidentalmente ao tentarem selar duas folhas de plástico (ou cortinas de banho) juntas, o que acabou prendendo bolhas de ar entre as camadas.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 6,
+        "primaria": false
+      },
+      {
+        "texto": "A tentativa de usá-lo como papel de parede falhou, assim como uma segunda tentativa posterior de comercializá-lo como isolamento térmico para estufas.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "O produto só encontrou seu propósito como material de proteção para embalagens anos depois, quando a IBM precisou enviar computadores frágeis.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O plástico bolha foi criado em 1957 pelos engenheiros Alfred Fielding e Marc Chavannes com o objetivo original de ser um papel de parede tridimensional de plástico, após acidentalmente prenderem bolhas de ar ao selarem duas folhas de plástico juntas.",
+    "ressalvas": "As fontes mencionam que o objetivo era criar um papel de parede tridimensional texturizado, mas não especificam o termo 'lavável' encontrado no fato propostos das fontes fornecidas.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente confirmado pelas fontes, contendo apenas pequenos ajustes de precisão.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Bubble wrap was originally invented in 1957 as textured wallpaper, failed completely, was relaunched as greenhouse insulation, failed again, and only became a packaging material when IBM needed to ship a new computer three years later",
+      "url": "https://spacedaily.com/j-bubble-wrap-was-originally-invented-in-1957-as-textured-wallpaper-failed-completely-was-relaunched-as-greenhouse-insulation-failed-again-and-only-became-a-packaging-material-when-ibm-needed-to-ship",
+      "dominio": "spacedaily.com",
+      "trecho": "Two engineers, a garage in Hawthorne, and a wallpaper idea In 1957, Alfred Fielding and Marc Chavannes were working to produce a textured plastic wallpaper with a paper backing. The technique they developed sealed two plastic sheets together in a way that trapped pockets of air between the layers. The intended aesthetic was something modern, something three-dimensional, something a homeowner in the late Eisenhower years might glue to a feature wall for a futuristic effect. [...] That sentence sounds like folklore. It is, in fact, the documented origin story of the material that now ships almost every fragile object in global commerce. Fielding and Chavannes were not packaging engineers. They were not thinking about cushioning. They were thinking about interior design. [...] The greenhouse pivot that nobody asked for The second attempt at finding a use for the material targeted agricultur",
+      "completo": "The most successful packaging material in modern commerce was a failed home furnishing product before it was a failed agricultural product before it was rescued, almost by accident, by a mainframe computer that needed to survive a cross-country freight journey. The sheet of bubble wrap sitting in a drawer somewhere in every office on earth is not a packaging invention. It is a wallpaper invention that became a greenhouse invention that became a packaging invention only because two engineers ran out of other ideas. The popular framing of bubble wrap goes like this: someone clever realised that trapping air between two sheets of plastic would protect fragile objects, patented it, and got rich. That framing is approximately right in its emotional effect and almost entirely wrong in its procedural detail. The product existed for nearly three years before anyone involved understood what it was for. Its inventors spent that time trying to convince people to glue it to their living room walls. Two engineers, a garage in Hawthorne, and a wallpaper idea In 1957, Alfred Fielding and Marc Chavannes were working to produce a textured plastic wallpaper with a paper backing. The technique they developed sealed two plastic sheets together in a way that trapped pockets of air between the layers. The intended aesthetic was something modern, something three-dimensional, something a homeowner in the late Eisenhower years might glue to a feature wall for a futuristic effect. That sentence sounds like folklore. It is, in fact, the documented origin story of the material that now ships almost every fragile object in global commerce. Fielding and Chavannes were not packaging engineers. They were not thinking about cushioning. They were thinking about interior design. The wallpaper failed completely. Homeowners did not want plastic bubbles on their walls. The product offered no real advantage over paper wallpaper, cost more, and looked, by most contemporary accounts, slightly strange. There was no market. There were no orders. The two inventors were left with a manufacturing process and a product no one wanted to buy. The greenhouse pivot that nobody asked for The second attempt at finding a use for the material targeted agriculture. Fielding and Chavannes pitched the bubble sheet as greenhouse insulation, arguing that the trapped air layer would help retain heat in commercial growing operations. On paper, the physics is reasonable. Air is a poor conductor of heat, which is why double-glazed windows work, which is why down jackets work, which is why any insulating material in the world traps air rather than blocking heat directly. Run the arithmetic and a sheet of small sealed air pockets should, in principle, perform some insulating function. The problem was not the physics. The problem was that commercial greenhouse operators in 1958 had established methods, established suppliers, and no particular reason to retrofit their operations with an untested plastic film from two men in New Jersey. The greenhouse market also failed to materialise. Row of black containers with small potted green tomatoes placed in greenhouse in daylight At this point the invention had been on the market, in one form or another, for nearly three years with essentially no commercial success. Two failed product categories. No customer base. A manufacturing line producing a material that nobody seemed to need. By any reasonable startup metric, the project should have been wound down. The pattern is one that appears repeatedly in the literature of product launches that struggle to find their market — a real technical innovation looking for a problem it can actually solve. The IBM 1401 and the shipping problem The rescue came from an unexpected direction. In 1960, IBM was preparing to ship the IBM 1401, a transistorised business computer that would go on to become one of the defining mainframes of its era. The 1401 was a delicate, expensive machine. IBM had a problem that every c"
+    },
+    {
+      "n": 2,
+      "titulo": "The Wallpaper That Failed and Became Bubble Wrap | Weird Science History",
+      "url": "https://www.weirdsciencehistory.com/articles/the-wallpaper-that-failed-and-became-bubble-wrap",
+      "dominio": "weirdsciencehistory.com",
+      "trecho": "The Wallpaper That Failed and Became Bubble Wrap What happened? The inventors were Alfred W. Fielding and Marc Chavannes, working in Hawthorne, New Jersey. As the story is usually told, they were trying to create a textured, three-dimensional plastic wallpaper that could be wiped clean. Their method was to seal two flexible plastic sheets together — in some accounts, shower curtains — so that pockets of air were trapped between them. The result was a bumpy, bubble-covered plastic.",
+      "completo": "Weird Science History Everyday Objects · Engineering The Wallpaper That Failed and Became Bubble Wrap In 1957, two engineers in New Jersey ran two plastic shower curtains through a machine, hoping to invent a stylish new wallpaper. What came out instead was a sheet studded with trapped air bubbles. Nobody wanted it on their walls. Nobody wanted it on their greenhouse, either. It would take a third idea — and a brand-new IBM computer — before anyone realized they had accidentally made one of the most satisfying objects on the planet. By the Curiosities Desk · · 5 min read · Filed under Engineering What happened? The inventors were Alfred W. Fielding and Marc Chavannes, working in Hawthorne, New Jersey. As the story is usually told, they were trying to create a textured, three-dimensional plastic wallpaper that could be wiped clean. Their method was to seal two flexible plastic sheets together — in some accounts, shower curtains — so that pockets of air were trapped between them. The result was a bumpy, bubble-covered plastic. As wallpaper, it was a flop. Almost no one wanted walls covered in plastic blisters. Rather than give up, the two men looked for another use for their bubbly material. Their second pitch was greenhouse insulation: the trapped air, they reasoned, could hold heat the way a double-paned window does. That idea didn’t take off commercially either. By most measures, the invention had failed twice. The turning point came at the company the pair founded to sell the material, Sealed Air Corporation, established in 1960. A Sealed Air marketer named Frederick W. Bowers was looking for customers when he noticed that IBM had just announced the 1401, a new transistor-based business computer, in 1959. Delicate, expensive electronics like that had to survive shipping. Bowers pitched the bubbly plastic not as décor or insulation but as protective packaging — a cushion that wrapped fragile cargo in a layer of air. IBM bit. The product finally had a purpose, and that purpose was protection. From there it became ubiquitous. Sealed Air’s original product was branded “Air Cap,” but the name that stuck with the public was Bubble Wrap, a trademark the company still holds. Fielding and Chavannes secured patents for their process of making “laminated cushioning material,” and Sealed Air grew over the following decades into a multibillion-dollar packaging company. The accidental wallpaper had become an industry. Why was it strange? The strangeness here isn’t a freak of nature — it’s a freak of purpose . The physical object barely changed from the failed wallpaper to the hit packaging product. What changed was the question the inventors were asking. The same trapped-air bubbles that made lousy wall covering and unconvincing insulation turned out to be near-perfect shock absorbers. The invention didn’t need to be fixed; it needed to be aimed at a different problem. It’s also strange how completely the original intent was forgotten. Generations of people have wrapped dishes, popped bubbles to kill time, and never suspected the material was born as a decorating idea. We treat Bubble Wrap as if it were obviously, inevitably a packaging product — but it was the third guess, not the first. What did scientists learn? The science underneath Bubble Wrap is the physics of cushioning. When a package gets jostled or dropped, the danger is the sudden spike of force as it stops. A good cushion spreads that force out over a longer time and a wider area, lowering the peak the contents have to absorb. Sealed pockets of air do this efficiently: each bubble compresses, the gas inside resists, and the energy of an impact gets soaked up and redistributed across many bubbles instead of slamming into the object all at once. Air is also nearly free and weighs almost nothing, so you can ship protection without shipping much mass. The deeper lesson is one product designers repeat to this day: a material’s value lives in its application, not just its chemistry"
+    },
+    {
+      "n": 3,
+      "titulo": "The Surprising Original Purpose of Bubble Wrap - Onedio",
+      "url": "https://onedio.co/content/bubble-wrap-was-not-invented-for-packaging-the-secret-history-of-a-failed-wallpaper-31662",
+      "dominio": "onedio.co",
+      "trecho": "Bubble Wrap Was Not Invented for Packaging: The Secret History of a Failed Wallpaper Engineers Alfred Fielding and Marc Chavannes were working on what was considered a wild interior design concept for the time: a three-dimensional, textured wallpaper. The duo managed to trap air bubbles between the layers while laminating two plastic shower curtains together. The resulting object boasted a fantastic 3D appearance, but the consumers of the era were not at all keen on the idea of seeing plastic bubbles on the walls of their homes. The design ended in a complete fiasco.",
+      "completo": "Bubble Wrap Was Not Invented for Packaging: The Secret History of a Failed Wallpaper Add Onedio as a preferred source on Google Did you know that the infamous bubble wrap, which we delight in popping as our first order of business when opening parcel packages, was originally designed to be a wallpaper to adorn our homes? A failed home decoration venture by two engineers transformed into a colossal packaging revolution, thanks to IBM computers, that could encircle the globe ten times over. The bubble wrap we use to protect fragile items in our daily lives, which is incredibly fun to pop, didn't actually originate from the needs of the modern packaging industry. The bubble wrap we use to protect fragile items in our daily lives, which is incredibly fun to pop, didn't actually originate from the needs of the modern packaging industry. miro.medium.com This extraordinary story, which made its way into the records of Stevens Institute of Technology and Harvard Business School in America, began in a machine shop in New Jersey in 1957. Engineers Alfred Fielding and Marc Chavannes were working on what was considered a wild interior design concept for the time: a three-dimensional, textured wallpaper. The duo managed to trap air bubbles between the layers while laminating two plastic shower curtains together. The resulting object boasted a fantastic 3D appearance, but the consumers of the era were not at all keen on the idea of seeing plastic bubbles on the walls of their homes. The design ended in a complete fiasco. Undeterred, the inventors forged ahead and in 1960, they established the Sealed Air Corporation. This time, they attempted to market this material as a \"greenhouse insulation material\" to keep greenhouses warm. Undeterred, the inventors forged ahead and in 1960, they established the Sealed Air Corporation. This time, they attempted to market this material as a \"greenhouse insulation material\" to keep greenhouses warm. miro.medium.com However, this idea also commercially tanked. The wallpaper and greenhouse concepts had been unsuccessful, but there was an extraordinary mechanical force trapped within the material. According to articles published in the medical and scientific journal PubMed, these gas-filled pockets had a tremendous shock-absorbing and lightweight cushioning feature, far beyond being merely decorative. The material was flexible, inexpensive, lightweight, and perfectly distributed the load placed upon it. Rather than focusing on the design itself, Fielding and Chavannes completely shifted their attention, recognizing the potential of the air pockets within: The material would no longer be used to adorn walls, but rather to protect fragile items. Rather than focusing on the design itself, Fielding and Chavannes completely shifted their attention, recognizing the potential of the air pockets within: The material would no longer be used to adorn walls, but rather to protect fragile items. s3files.core77.com Although the product was initially named 'Air Cap,' it later adopted the more memorable moniker of 'Bubble Wrap.' The pivotal moment that transformed Bubble Wrap into a global essential came when the technology giant IBM knocked on their door. At that time, IBM was in search of a dependable packaging material to safely deliver their first major business computer, the 'IBM 1401,' to customers. Bubble Wrap proved to be the perfect fit for transporting these delicate and easily breakable colossal computer components. With IBM becoming its first major client, bubble wrap emerged as the top protector in the world of shipping. With IBM becoming its first major client, bubble wrap emerged as the top protector in the world of shipping. imgur.com This inspiring tale of bubble wrap actually imparts a significant lesson to the business world: The initial failure of many inventions is not due to their uselessness, but rather their misguided application. The engineers' persistence in recognizing the 'potential in their fai"
+    },
+    {
+      "n": 4,
+      "titulo": "Two Engineers Tried To Make 3D Wallpaper… Failed, Then Accidentally Invented Bubble Wrap | Viral News - News18",
+      "url": "https://www.news18.com/viral/how-bubble-wrap-failed-wallpaper-idea-turned-into-most-famous-packaging-material-aa-9953956.html",
+      "dominio": "news18.com",
+      "trecho": "Two Engineers Tried To Make 3D Wallpaper… Failed, Then Accidentally Invented Bubble Wrap Bubble wrap was invented in 1957 by engineers Alfred Fielding and Marc Chavannes. Bubble wrap was invented in 1957 by engineers Alfred Fielding and Marc Chavannes. It should be noted that they were not trying to create any kind of packaging material. Instead, they were trying to create a textured, three-dimensional wallpaper that would appeal to the artistic “Beat Generation.\" The concept was supposed to bring a futuristic and stylish look to walls. [...] While working in a garage in Hawthorne, New Jersey, the two engineers experimented with materials to create this unique design. They sealed two plastic shower curtains together using a heat-sealing machine. During this process, something unexpected happened: small pockets of air became trapped between the layers of plastic, which formed the bubble-l",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "The Evolution of Bubble Wrap – NTX Supply",
+      "url": "https://ntxsupply.com/the-evolution-of-bubble-wrap",
+      "dominio": "ntxsupply.com",
+      "trecho": "The Birth of Bubble Wrap - Accidental Invention: Bubble wrap was invented in 1957 by engineers Alfred Fielding and Marc Chavannes. Interestingly, it was not initially intended for packaging. Fielding and Chavannes were attempting to create textured wallpaper by sealing two shower curtains together, trapping air bubbles between them. The product failed as wallpaper but found its true calling as a packaging material.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "The Complete Guide to Bubble Wrap: Uses and Benefits - BayWater Packaging",
+      "url": "https://www.baywaterpackaging.com/the-complete-guide-to-bubble-wrap-uses-and-benefits",
+      "dominio": "baywaterpackaging.com",
+      "trecho": "History and Development of Bubble Wrap The history and development of bubble wrap is both fascinating and a testament to creativity in packaging solutions. Invented in 1957 by engineers Alfred W. Fielding and Marc Chavannes, bubble wrap originally was designed as a type of textured wallpaper. The two inventors sealed two shower curtains together, creating a smattering of air bubbles, which they then tried to market as wallpaper.",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Everything You Need To Know About Bubble Wrap - Mid Atlantic Packaging",
+      "url": "https://midatlanticpackaging.com/blog/everything-you-need-to-know-about-bubble-wrap",
+      "dominio": "midatlanticpackaging.com",
+      "trecho": "Blog Everything You Need To Know About Bubble Wrap Curiously, bubble wrap was not invented for the packaging industry. Rather, it was originally intended to serve as a new type of wallpaper. Alfred Fielding and Marc Chavannes wanted to produce a 3-dimensional wallpaper made of plastic. As you might guess, this idea was a failure. Although it can be used as one layer of a soundproofing system, bubble wrap is not used as wallpaper today. What we see here is a failed experiment turned out to be far less of a failure than originally believed.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "O plástico bolha não era para encomendas.",
+    "gancho_tela": "Surpresa na origem",
+    "assunto_visual": "plastic bubble wrap",
+    "gancho_imagem_prompt": "a sheet of plastic bubble wrap on a plain surface",
+    "cenas": [
+      {
+        "fala": "Em mil novecentos e cinquenta e sete, dois engenheiros tentaram criar um papel de parede tridimensional de plástico.",
+        "tela": "1957: papel de parede",
+        "imagem_prompt": "two plastic sheets pressed together forming a textured 3D wall covering"
+      },
+      {
+        "fala": "Eles selaram duas folhas de plástico juntas e prenderam bolhas de ar por acidente.",
+        "tela": "Bolhas de ar presas",
+        "imagem_prompt": "close-up of plastic sheets with trapped air bubbles inside"
+      },
+      {
+        "fala": "A ideia do papel de parede falhou, e a tentativa de usá-lo como isolamento térmico para estufas também não deu certo.",
+        "tela": "Tentativas falharam",
+        "imagem_prompt": "a glass greenhouse in a sunny garden"
+      },
+      {
+        "fala": "O produto só virou proteção para embalagens anos depois, quando a IBM precisou enviar computadores frágeis.",
+        "tela": "Proteção para computadores",
+        "imagem_prompt": "an old computer monitor on a wooden desk"
+      }
+    ],
+    "fechamento_fala": "Você guarda o plástico bolha para estourar depois?",
+    "fechamento_tela": "Você estoura?",
+    "titulo": "A verdadeira história do plástico bolha",
+    "descricao": "O plástico bolha foi criado em 1957 para ser um papel de parede tridimensional de plástico, mas virou embalagem protetora.",
+    "pergunta": "Você consegue resistir sem estourar as bolhas? 👇",
+    "hashtags": [
+      "plastico",
+      "invencoes",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "O plástico bolha foi criado em 1957 para ser um papel de parede tridimensional de plástico, mas virou embalagem protetora.\n\nFontes:\n• spacedaily.com — https://spacedaily.com/j-bubble-wrap-was-originally-invented-in-1957-as-textured-wallpaper-failed-completely-was-relaunched-as-greenhouse-insulation-failed-again-and-only-became-a-packaging-material-when-ibm-needed-to-ship\n• weirdsciencehistory.com — https://www.weirdsciencehistory.com/articles/the-wallpaper-that-failed-and-became-bubble-wrap\n• onedio.co — https://onedio.co/content/bubble-wrap-was-not-invented-for-packaging-the-secret-history-of-a-failed-wallpaper-31662\n• news18.com — https://www.news18.com/viral/how-bubble-wrap-failed-wallpaper-idea-turned-into-most-famous-packaging-material-aa-9953956.html\n• ntxsupply.com — https://ntxsupply.com/the-evolution-of-bubble-wrap\n• baywaterpackaging.com — https://www.baywaterpackaging.com/the-complete-guide-to-bubble-wrap-uses-and-benefits\n• midatlanticpackaging.com — https://midatlanticpackaging.com/blog/everything-you-need-to-know-about-bubble-wrap\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#plastico #invencoes #curiosidades",
+    "serie": "Arquivo Origem"
+  },
+  "duracao_estimada": 35,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-18T15:42:48.957Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-18T15:51:30.508Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- revisor: c"
+    },
+    {
+      "ts": "2026-12-18T15:52:23.373Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- revisor: g"
+    },
+    {
+      "ts": "2026-12-18T15:52:31.658Z",
+      "acao": "revisor (sozinho): descartar"
+    },
+    {
+      "ts": "2026-12-18T15:52:54.876Z",
+      "acao": "descartada"
+    },
+    {
+      "ts": "2026-12-18T15:52:54.876Z",
+      "acao": "descartada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: cena 4: menciou a marca registrada IBM."
+    ],
+    "decisao": "descartar",
+    "motivos": [
+      "revisor: cena 4: menciou a marca registrada IBM."
+    ],
+    "avisos": [],
+    "correcoes": 2,
+    "em": "2026-12-18T15:52:31.658Z"
+  },
+  "versao": 3
+}

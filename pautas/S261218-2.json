@@ -1,0 +1,205 @@
+{
+  "id": "S261218-2",
+  "criada_em": "2026-12-18T15:42:48.957Z",
+  "status": "aprovada",
+  "tema": "O Ano Sem Verão de 1816",
+  "categoria": "história",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "O Ano Sem Verão de 1816",
+    "categoria": "história",
+    "fato": "Em 1816, a colossal erupção do vulcão Tambora na Indonésia lançou tanta cinza na atmosfera que bloqueou a luz solar globalmente, fazendo com que o ano ficasse conhecido como o Ano Sem Verão, registrando neve em pleno mês de julho no hemisfério norte.",
+    "por_que_surpreende": "Mostra como um único evento vulcânico alterou dramaticamente o clima e a agricultura de todo o planeta por meses.",
+    "busca": "1816 Year Without a Summer Mount Tambora eruption global climate impact",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "sugestao_do_dono": false,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Em 1816, a erupção do vulcão Tambora na Indonésia lançou emissões na atmosfera que resultaram no Ano Sem Verão, causando quedas de temperatura e neve no hemisfério norte.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 7,
+        "primaria": false
+      },
+      {
+        "texto": "O principal motor climático foi a injeção massiva de dióxido de enxofre na estratosfera, gerando aerossóis que refletiram a luz solar e reduziram as temperaturas globais.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "independentes": 6,
+        "primaria": false
+      },
+      {
+        "texto": "Na América do Norte e Europa ocorreram fortes geadas e neve em meses de verão, como em junho e julho, além de falhas generalizadas nas colheitas.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Em 1815, a colossal erupção do vulcão Tambora na Indonésia injetou gases e aerossóis ricos em enxofre na estratosfera que reduziram a radiação solar e provocaram resfriamento global, fazendo com que o ano de 1816 ficasse conhecido como o Ano Sem Verão, com registros de neve e geadas severas no verão de regiões da América do Norte e Europa.",
+    "ressalvas": "O fato original menciona que a erupção ocorreu em 1816, mas a principal erupção cataclísmica aconteceu em abril de 1815, refletindo seus impactos climáticos globais no ano seguinte (1816). As fontes não afirmam de forma generalizada que a neve ocorreu em 'pleno mês de julho' em todo o hemisfério norte, mas sim em localidades específicas da América do Norte (como Nova Inglaterra, Canadá e Nova York) e da China.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente confirmado pelas fontes científicas e históricas fornecidas. A ressalva apenas ajusta a cronologia da erupção (1815) e precisa a abrangência geográfica da neve no verão para evitar generalizações incorretas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Year Without a Summer (1816) | Dr John Seach",
+      "url": "https://volcanolive.com/year.html",
+      "dominio": "volcanolive.com",
+      "trecho": "Year Without a Summer (1816) Year Without a Summer (1816) in detail The Tambora Eruption and Atmospheric Mechanism Tambora’s climax eruption produced a bulk tephra volume of roughly 100–150 km³ and released tens of megatons of sulfur. The resulting sulfate aerosols (peak mass ~90–110 Tg) raised Earth’s planetary albedo, producing a peak net radiative forcing of approximately −5 to −6 W m⁻². Northern Hemisphere mean surface temperatures dropped 0.4–0.8 °C relative to the preceding decades, with local summer anomalies of 2–4 °C in parts of Europe and eastern North America. [...] Role of the Dalton Minimum Model studies consistently show, however, that volcanic forcing—especially Tambora—accounted for the majority of the temperature drop in 1816 and the surrounding years. Solar irradiance changes and rising CO₂ played only minor roles on the global scale. The extreme character of the Year W",
+      "completo": "Year Without a Summer (1816) The dominant driver was the cataclysmic VEI 7 eruption of Mount Tambora on Sumbawa, Indonesia, on 10 April 1815. How much did Tambora change the odds? Schurer and colleagues compared European summer conditions in simulations with and without the 1815 eruption. Including Tambora made cold as severe as that of 1816 up to 100 times as likely in their models. The increase in the likelihood of the wet summer was much smaller. Schurer and colleagues on Europe’s cold and wet summer of 1816 Year Without a Summer (1816) in detail The year 1816 is remembered as the “Year Without a Summer” (also called “Eighteen Hundred and Froze to Death” in New England). It was one of the coldest Northern Hemisphere summers of the past several centuries, with widespread agricultural failure, famine, and social disruption. Primary Cause: The 1815 Eruption of Tambora The Tambora Eruption and Atmospheric Mechanism Tambora’s climax eruption produced a bulk tephra volume of roughly 100–150 km³ and released tens of megatons of sulfur. The resulting sulfate aerosols (peak mass ~90–110 Tg) raised Earth’s planetary albedo, producing a peak net radiative forcing of approximately −5 to −6 W m⁻². Northern Hemisphere mean surface temperatures dropped 0.4–0.8 °C relative to the preceding decades, with local summer anomalies of 2–4 °C in parts of Europe and eastern North America. Tree-ring reconstructions identify 1816 as the second-coldest Northern Hemisphere summer of the past 600 years. Climate-model studies show that the observed cold conditions were almost impossible without the volcanic forcing; the eruption increased the likelihood of the extreme cold by up to a factor of 100. Regional Climate Impacts North America: New England and the northeastern United States experienced late-spring snows (up to 2 feet deep in places), killing frosts in June and July, and snow in June at locations such as Albany, New York. Crop yields fell dramatically; grain and oat prices soared. The event contributed to westward migration from New England. Europe: Central and western Europe endured a cold, persistently wet summer. Mean July temperatures in parts of Britain and France were the lowest in centuries of instrumental records. Widespread crop failures led to famine, food riots, and elevated food prices. The rainy summer at Lake Geneva in 1816 is famously associated with Mary Shelley’s writing of Frankenstein . Asia: Disruption of the Asian summer monsoon caused droughts in some regions and catastrophic flooding in others. Crop failures in China and India contributed to famine and facilitated the spread of cholera from the Ganges region. Role of the Dalton Minimum The Dalton Minimum (roughly 1790–1830) was a period of reduced solar activity with lower-than-average sunspot numbers. It coincided with a generally cooler climate interval within the Little Ice Age. Model studies consistently show, however, that volcanic forcing—especially Tambora—accounted for the majority of the temperature drop in 1816 and the surrounding years. Solar irradiance changes and rising CO₂ played only minor roles on the global scale. The extreme character of the Year Without a Summer was overwhelmingly volcanic in origin. Broader Lessons for Volcanic Climate Impacts Large tropical eruptions that inject substantial SO₂ into the stratosphere can produce multi-year Northern Hemisphere cooling, altered precipitation patterns, monsoon weakening, and significant societal stress through agriculture. Tambora remains the best-documented historical example of a volcanic winter. Similar or larger events (e.g., Samalas 1257) demonstrate that such impacts are a recurring feature of Earth’s climate system. Further Reading and Key References - Raible et al. (2016) – “Tambora 1815 as a test case for high-impact volcanic eruptions.” WIREs Climate Change . - Schurer et al. (2019) – Attribution study quantifying Tambora’s role in the cold and wet European summer of 1816. - Self et al. (2004) –"
+    },
+    {
+      "n": 2,
+      "titulo": "200 Years Ago This Week: Tambora's Eruption Causes a Planet-Wide Climate Emergency | Category 6™",
+      "url": "https://www.wunderground.com/blog/JeffMasters/200-years-ago-this-week-tamboras-eruption-causes-a-planetwide-clima.html",
+      "dominio": "wunderground.com",
+      "trecho": "200 Years Ago This Week: Tambora's Eruption Causes a Planet-Wide Climate Emergency The sulfur pumped by this eruption into the stratosphere dimmed sunlight so extensively that global temperatures fell by about 0.4–0.7 °C (0.7–1.3 °F) for 1 - 2 years afterward, triggering the infamous Year Without a Summer in 1816. In Western Europe, summer temperatures in 1816 were up to 3°C (5.4°F) below average, resulting in crop yields that plunged more than 75%. Tens of thousands died of starvation, and tens of thousands more died in the typhus epidemic that followed. [...] The failure of the Southwest Monsoon in 1816 due to the ash cloud from Tambora caused storm tracks over Western Europe to shift to the south, and recurrent low pressure systems brought cold air and heavy and long-lasting rainfall to western and central Europe.",
+      "completo": "WunderBlog Archive » Category 6™ Category 6 has moved! See the latest from Dr. Jeff Masters and Bob Henson here. 200 Years Ago This Week: Tambora's Eruption Causes a Planet-Wide Climate Emergency By: Dr. Jeff Masters, 5:33 PM GMT on April 07, 2015 Two hundred years ago this week, an obscure volcano in Indonesia named Tambora rumbled to life after centuries of dormancy. On April 5, 1815, huge plumes of fire jetted from the mountain for three hours, rocking the ground and painfully assaulting the ears of the local residents. But the eruption suddenly stopped, and the great mountain lapsed back into a fitful slumber. During the week that followed, Tambora sent occasional plumes of ash into the air, but most of the residents that had fled the initial eruption returned to farm the fertile soils on the flanks of the volcano. But on April 10, 1815, the mightiest volcanic explosion ever witnessed and recorded by humans rent Tambora in a cataclysmic eruption heard more than 1,200 miles (2,000 km) away. As recounted in Gillen D'Arcy Wood's excellent 2014 book, Tambora: The Eruption That Changed the World, \"three distant columns of fire burst in cacophonous roar from the summit to the west, blanketing the stars and uniting in a ball of swirling flame. The mountain itself began to glow as stream of boiling liquified rock coursed down its slopes.\" Whole villages, totaling perhaps 10,000 people, were consumed by fiery pyroclastic flows. Tambora threw so much rock into the air that the mountain collapsed in on itself, chopping 9/10 of a mile (1.5 km) off the height of the mountain, and creating a massive caldera 4 miles (7 km) wide. The volcano's ash cloud covered an area nearly twice the size of the continental U.S., and at least 60,000 people died from the combined effect of Tambora's ash, pyroclastic flows, and tsunamis. Figure 1. Aerial view of the caldera of Indonesia's Mount Tambora, formed during the colossal 1815 eruption. Image credit: Wikipedia. Tambora creates a climate emergency Tabora's eruption was a magnitude 7 event on the Volcanic Explosivity Index (VEI)--a \"super colossal\" eruption that one can expect to occur only once every 1000 years. The Volcanic Explosivity Index is a logarithmic scale like the Richter scale used to rate earthquakes, so a magnitude 7 eruption would eject ten times more material than the two largest eruptions of the past century--the magnitude 6 eruptions of Mt. Pinatubo in the Philippines (1991) and Novarupta in Alaska (1912). The Tambora eruption threw so much sulfur dioxide (SO2) gas into the stratosphere that a \"Volcanic Winter\" resulted. Sulfur dioxide reacts with water to form sulfuric acid droplets (aerosol particles), which are highly reflective and reduce the amount of incoming sunlight. The sulfur pumped by this eruption into the stratosphere dimmed sunlight so extensively that global temperatures fell by about 0.4–0.7 °C (0.7–1.3 °F) for 1 - 2 years afterward, triggering the infamous Year Without a Summer in 1816. In Western Europe, summer temperatures in 1816 were up to 3°C (5.4°F) below average, resulting in crop yields that plunged more than 75%. Tens of thousands died of starvation, and tens of thousands more died in the typhus epidemic that followed. The situation was even more dire in India, where the eruption caused the failure of the monsoon rains from June through August 1816--the longest recorded break in the Southwest Monsoon in recorded history. The resulting famine and cholera epidemic that erupted ended up killing millions over the next few decades. Unprecedented July snows also hit Yunnan, China in 1816, resulting in widespread famine, and killing frosts in June, July, and August 1816 in Eastern Canada and New England caused widespread crop failures. A cold wave on June 5 - 11 dumped up to a foot of snow on the Northeast U.S., and lake and river ice were observed as far south as Pennsylvania in July and August. Figure 2. Summertime temperatures in Europe during the summer of 18"
+    },
+    {
+      "n": 3,
+      "titulo": "Role of Tambora eruption in the 1816 'year without a summer' | ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2019/09/190917193624.htm",
+      "dominio": "sciencedaily.com",
+      "trecho": "Role of Tambora eruption in the 1816 'year without a summer' \"These volcanic aerosols reduce net shortwave radiation causing widespread, long lasting surface cooling. They also lead to a reduction in global rainfall, while wettening some dry regions, and causing dynamic changes in the large-scale circulation of both ocean and atmosphere.\"",
+      "completo": "Role of Tambora eruption in the 1816 'year without a summer' Date: September 18, 2019 Source: IOP Publishing Summary: A new study has estimated for the first time how the eruption of Mount Tambora changed the probability of the cold and wet European 'year without a summer' of 1816. It found that the observed cold conditions were almost impossible without the eruption, and the wet conditions would have been less likely. Share: A new study has estimated for the first time how the eruption of Mount Tambora changed the probability of the cold and wet European 'year without a summer' of 1816. It found that the observed cold conditions were almost impossible without the eruption, and the wet conditions would have been less likely. 1816 recorded exceptionally low global temperatures, with central and Western Europe seeing a particularly cold and wet summer that led to widespread agricultural failures and famines. The 1815 eruption of Mount Tambora in Indonesia has long been assumed to have been the cause, with a link made as early as 1913. Now, using historical data and modern modelling techniques, researchers led by the University of Edinburgh, UK, have estimated just how important the eruption was. They publish their findings today in Environmental Research Letters . The study's lead author, Dr Andrew Schurer, from the University of Edinburgh, said: \"The eruption of Mount Tambora in April 1815 was among the most explosive of the last millennium. It had an enormous impact locally, devastating the island of Sumbawa. The eruption injected a huge amount of sulphur dioxide (SO2) into the stratosphere, which would have quickly spread across the world, oxidising to form sulphate aerosols. \"These volcanic aerosols reduce net shortwave radiation causing widespread, long lasting surface cooling. They also lead to a reduction in global rainfall, while wettening some dry regions, and causing dynamic changes in the large-scale circulation of both ocean and atmosphere.\" The research team used early instrumental data, combined with new climate simulations from two different models, to conduct an event attribution analysis. Their aim was to determine if, and by how much, the volcanic forcing affected the probability of cold and wet conditions in this 'year without a summer'. Their results, from summers with similar sea-level-pressure patterns to 1816, using both observations and unperturbed climate model simulations, show that the circulation state can reproduce the precipitation anomaly without external forcing, but only explains about a quarter of the anomalously cold conditions. Dr Schurer said: \"Including volcanic forcing in climate models can account for the cooling, and we estimate it increases the likelihood of the extremely cold temperatures by up to 100 times. \"Although the observed sea-level pressure pattern can account for much of the observed anomalously wet conditions, even without volcanic forcing, there is strong evidence in the model simulations that the volcanic eruption increases the chance of such a wet summer over Central Europe, by about 1.5 to three times. \"Mount Tambora played a dominant role in causing the observed cold conditions, and probably also contributed to the anomalously wet conditions. Without volcanic forcing, it is less likely to have been as wet and highly unlikely to have been as cold.\" Story Source: Materials provided by IOP Publishing . Note: Content may be edited for style and length. Journal Reference : 1. Andrew P Schurer, Gabriele C Hegerl, Jürg Luterbacher, Stefan Brönnimann, Tim Cowan, Simon F B Tett, Davide Zanchettin, Claudia Timmreck. Disentangling the causes of the 1816 European year without a summer . Environmental Research Letters , 2019; 14 (9): 094019 DOI: 10.1088/1748-9326/ab3a10 Cite This Page : ScienceDaily . Retrieved December 16, 2026 from www.sciencedaily.com"
+    },
+    {
+      "n": 4,
+      "titulo": "Mount Tambora Eruption: The Date That Changed The World",
+      "url": "https://crawler.woehler.de/web-pulse/mount-tambora-eruption-the-date-that-changed-the-world-1767648084",
+      "dominio": "crawler.woehler.de",
+      "trecho": "Mount Tambora Eruption: The Date That Changed the World These aerosols reflected sunlight back into space, leading to a significant drop in global temperatures. The year 1816 became known as the “Year Without a Summer” due to the extreme weather conditions experienced around the world. In North America and Europe, the summer of 1816 was marked by frost, snow, and crop failures. Agricultural production plummeted, leading to widespread famine and economic hardship. [...] The Year Without a Summer: 1816 The unusual weather conditions were attributed to the massive amount of volcanic ash and sulfur dioxide that had been injected into the stratosphere by the Tambora eruption. These particles formed a global veil that reflected sunlight back into space, reducing the amount of solar radiation reaching the Earth’s surface. The result was a significant drop in global temperatures, with some regio",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Mount Tambora eruption led to the ‘year without summer’ in 1816",
+      "url": "https://www.earth.com/climate/mount-tambora-year-without-summer",
+      "dominio": "earth.com",
+      "trecho": "Mount Tambora eruption led to the ‘year without summer’ in 1816 “These volcanic aerosols reduce net shortwave radiation causing widespread, long lasting surface cooling. They also lead to a reduction in global rainfall, while wettening some dry regions, and causing dynamic changes in the large-scale circulation of both ocean and atmosphere.”",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "The Year Without a Summer: How a Volcanic Eruption Nearly Wiped Out Civilization - HistorySnob",
+      "url": "https://www.historysnob.com/war-and-historical-events/the-year-without-a-summer-how-a-volcanic-eruption-nearly-wiped-out-civilization",
+      "dominio": "historysnob.com",
+      "trecho": "The Year Without a Summer: How a Volcanic Eruption Nearly Wiped Out Civilization The Eruption That Shook the World What set Tambora apart in terms of global impact was the sheer volume of sulfur dioxide it injected into the upper atmosphere—an estimated 60 megatons of sulfur, often described as roughly 120 megatons of sulfur dioxide equivalent. These aerosols spread across the planet over the following months, forming a persistent layer that reflected incoming solar radiation back into space and caused a measurable drop in global average temperatures of around 0.4 to 0.7°C throughout 1816.",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Mount Tambora: The Eruption That Triggered the Year Without a Summer - Topo Streets",
+      "url": "https://topostreets.com/mount-tambora-the-eruption-that-triggered-the-year-without-a-summer",
+      "dominio": "topostreets.com",
+      "trecho": "Tephra and Ash:Thick ash blankets buried local communities, while finer ash spread into the upper atmosphere and encircled the globe. Sulfur Injection:Large amounts of sulfur dioxide reached the stratosphere, forming reflective aerosols that blocked some incoming sunlight. Climate Impact:These aerosols triggered short-term global cooling, helping cause the “Year Without a Summer” in 1816. [...] 3.Ash fall was reported hundreds of kilometers from the volcano, darkening skies at midday. 4.The eruption injected sulfur-rich gases into the stratosphere, spreading around the globe within months. 5.Global average temperatures are estimated to have dropped by roughly 0.4–0.7°C in the years following. 6.1816 became known as the “Year Without a Summer,” especially in parts of Europe and North America. [...] 2. What exactly was the “Year Without a Summer”?The year 1816, when many regions experience",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "ese",
+    "gancho_fala": "Se um vulcão apagar o sol...",
+    "gancho_tela": "O ano sem verão",
+    "assunto_visual": "a massive volcano",
+    "gancho_imagem_prompt": "a massive volcano erupting with ash and smoke rising into the sky",
+    "cenas": [
+      {
+        "fala": "Em dezoitocentos e dezesseis, o vulcão Tambora na Indonésia teve uma erupção.",
+        "tela": "Vulcão Tambora",
+        "imagem_prompt": "the volcano Tambora erupting violently with dark ash clouds filling the sky"
+      },
+      {
+        "fala": "Isso lançou gases e enxofre direto na atmosfera do planeta.",
+        "tela": "Gases na atmosfera",
+        "imagem_prompt": "a thick layer of volcanic gas and sulfur particles spreading across the sky from above"
+      },
+      {
+        "fala": "Esses gases bloquearam a luz do sol e derrubaram as temperaturas globais.",
+        "tela": "Luz do sol bloqueada",
+        "imagem_prompt": "sunlight struggling to pass through a heavy grey cloud layer covering the globe"
+      },
+      {
+        "fala": "Por isso, o ano de dezoitocentos e dezesseis virou o Ano Sem Verão, com neve e geadas na América do Norte e Europa.",
+        "tela": "Neve no verão",
+        "imagem_prompt": "a snowy landscape with trees covered in heavy winter snow during daytime"
+      }
+    ],
+    "fechamento_fala": "Você aguentaria um verão com neve?",
+    "fechamento_tela": "Neve no *verão*",
+    "titulo": "O ano em que o verão sumiu",
+    "descricao": "Em dezoitocentos e dezesseis, a erupção do vulcão Tambora na Indonésia causou o Ano Sem Verão, com neve e geadas na América do Norte e Europa.",
+    "pergunta": "Você aguentaria um verão com neve? 👇",
+    "hashtags": [
+      "volcano",
+      "historia",
+      "clima",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "Em dezoitocentos e dezesseis, a erupção do vulcão Tambora na Indonésia causou o Ano Sem Verão, com neve e geadas na América do Norte e Europa.\n\nFontes:\n• volcanolive.com — https://volcanolive.com/year.html\n• wunderground.com — https://www.wunderground.com/blog/JeffMasters/200-years-ago-this-week-tamboras-eruption-causes-a-planetwide-clima.html\n• sciencedaily.com — https://www.sciencedaily.com/releases/2019/09/190917193624.htm\n• crawler.woehler.de — https://crawler.woehler.de/web-pulse/mount-tambora-eruption-the-date-that-changed-the-world-1767648084\n• earth.com — https://www.earth.com/climate/mount-tambora-year-without-summer\n• historysnob.com — https://www.historysnob.com/war-and-historical-events/the-year-without-a-summer-how-a-volcanic-eruption-nearly-wiped-out-civilization\n• topostreets.com — https://topostreets.com/mount-tambora-the-eruption-that-triggered-the-year-without-a-summer\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#volcano #historia #clima #curiosidades",
+    "serie": "Arquivo Passado"
+  },
+  "duracao_estimada": 29,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-18T15:42:48.957Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-18T15:52:50.268Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- detalhe se"
+    },
+    {
+      "ts": "2026-12-18T15:52:54.875Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-18T15:52:54.877Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-18T15:52:54.877Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 1,
+    "em": "2026-12-18T15:52:54.875Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-18T15:52:54.877Z",
+  "producao_pedida": "2026-12-18T15:52:54.877Z"
+}
