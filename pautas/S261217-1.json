@@ -175,6 +175,10 @@
     {
       "ts": "2026-12-17T15:56:24.084Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-18T13:27:04.047Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: mao com seis dedos · imagem com defeito depois da conferência: cena 1: maos com anatomia incorreta e)"
     }
   ],
   "revisor": {
@@ -187,5 +191,21 @@
     "em": "2026-12-17T15:55:39.102Z"
   },
   "aprovada_em": "2026-12-17T15:56:24.084Z",
-  "producao_pedida": "2026-12-17T15:56:24.084Z"
+  "producao_pedida": "2026-12-18T13:27:04.047Z",
+  "serie_numero": 3,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: gancho: mao com seis dedos",
+      "imagem com defeito depois da conferência: cena 1: maos com anatomia incorreta e dedos a mais",
+      "imagem com defeito depois da conferência: cena 2: dedos com dobras estranhas parecendo bocas, anatomia incorreta",
+      "imagem com defeito depois da conferência: cena 3: anatomia errada com dobras parecendo bocas nos dedos, letras visiveis no canto inferior",
+      "imagem com defeito depois da conferência: cena 4: mao humana deformada, mao flutuando no fundo",
+      "no vídeo: A cena 3 apresenta anatomia errada com bocas desenhadas no lugar das digitais nos dedos aos 16 segundos."
+    ],
+    "trocas": [
+      "cena 3: human fingertips with deep wrinkles after a long bath"
+    ],
+    "sem_acervo": false
+  }
 }
