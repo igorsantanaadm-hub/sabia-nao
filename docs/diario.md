@@ -147,3 +147,9 @@
 - Decisão: a narração e as telas de cada capítulo são as do Short, sem mudar uma palavra (gancho do Short abre o capítulo; o fechamento sai). A IA só escreve a costura (abertura, ordem, títulos, ponte curta, título/descrição/capa); trava ou revisor apontou → a peça volta ao texto padrão do código. Alerta herdado do Short (já foi ao ar) vira aviso.
 - Vídeo deitado por composição (`robo/horizontal.js`, portado do VARzeiro com a marca do Sabia): vídeo em pé à esquerda + painel de capítulos (cenas da mesma curiosidade agrupadas). Cenas juntadas até 3 imagens por capítulo e imagens reaproveitadas do acervo dos Shorts (economia de cota); narração em partes de 8 blocos (falhou uma parte → tudo no Kokoro, nunca duas vozes).
 - Envio direto pela API do YouTube (`robo/youtube_envio.js`, `ferramentas/youtube-autorizar.js`, trava de canal "sabia" e de repetido). Sem os 3 segredos, imagem com defeito ou problema: Telegram + artefato. +9 testes (126); seleção real: 10 curiosidades para 20/12 (~4 min). Falta: rodar de verdade no GitHub e criar os segredos.
+
+## 17/12/2026 — [motor] cliques parados: nome da conta da Cloudflare mudou
+- Por volta das 19h os "Cliques do Telegram" dos 4 robôs falharam juntos com `recepção da Cloudflare (/fila): fetch failed` (o código já tenta 3 vezes).
+- Causa: o Igor trocou o nome da conta na Cloudflare (para o nome dele não aparecer no navegador). Esse nome faz parte do endereço `*.workers.dev`, e os robôs e o webhook do Telegram continuavam no endereço antigo, que deixou de existir.
+- Conserto: "Instalar a recepção (Cloudflare)" rodado nos 4 robôs; o `cloudflare/endereco.txt` passou para o endereço novo e o webhook foi religado sem apagar os cliques pendentes. Cliques testados logo depois: verdes nos 4.
+- Regra: mudou o nome da conta (subdomínio) da Cloudflare → rodar "Instalar a recepção" em cada robô na hora.
