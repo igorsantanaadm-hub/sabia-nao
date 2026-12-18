@@ -1,7 +1,7 @@
 {
   "id": "S261216-1",
   "criada_em": "2026-12-16T04:16:31.958Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "A função biológica real das listras da zebra",
   "categoria": "animais",
   "nota": 10.3,
@@ -199,6 +199,18 @@
     {
       "ts": "2026-12-16T04:20:32.647Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-18T00:14:48.771Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-18T00:14:48.786Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-18T00:14:48.789Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -218,5 +230,59 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-16T04:20:32.647Z",
-  "producao_pedida": "2026-12-16T04:20:32.647Z"
+  "producao_pedida": "2026-12-16T04:20:32.647Z",
+  "serie_numero": 17,
+  "video": {
+    "produzido_em": "2026-12-18T00:14:48.771Z",
+    "duracao": 33.333333,
+    "tamanho_mb": 7.5,
+    "file_id": "BAACAgEAAxkDAAICHmskevjGbgfnFr3I12ZzQNxK4EDtAAIWCAACBgchRaal0EYTkQwQPQQ",
+    "telegram_msg": 542,
+    "prompts": [
+      "a zebra showing black and white stripes standing in the savanna",
+      "a zebra in the wild savanna",
+      "a horsefly flying near a zebra",
+      "a horsefly resting on a plant",
+      "a healthy zebra standing alone"
+    ],
+    "minutos_producao": 4.3,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-alegre.mp3",
+      "id": "propria-alegre",
+      "titulo": "Sabia Não? — alegre",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "ukulele com palmas (116 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "zebra, south africa, national park, strip, africa, wildlife, nature, savannah",
+        "autor": "Pixabay / Wolfgang_Hasselmann",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/zebra-south-africa-national-park-9944593/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Wolfgang_Hasselmann"
+      },
+      {
+        "imagem": "cena 1",
+        "titulo": "Zebra Botswana edit02",
+        "autor": "Taken & submitted by Paul Maritz (… / CC BY 2.5",
+        "licenca": "CC BY 2.5",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Zebra_Botswana_edit02.jpg",
+        "acervo": "wikimedia",
+        "credito": "Taken & submitted by Paul Maritz (… / CC BY 2.5"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-18T00:14:48.786Z"
+  },
+  "mensagens": [
+    542
+  ]
 }
