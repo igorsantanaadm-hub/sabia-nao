@@ -323,3 +323,5 @@
 {"video_id":"S261209-1","data":"2026-12-18T13:01:10.508Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1129558556794942/","agendada":true,"titulo":"O planeta onde chove vidro de lado a 8.690 km/h"}
 {"video_id":"S261214-2","data":"2026-12-18T13:01:16.755Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-20T13:00:00.000Z","titulo":"Para onde as vacas olham no pasto?"}
 {"video_id":"S261214-2","data":"2026-12-18T13:01:19.957Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-20T13:00:00.000Z","titulo":"Para onde as vacas olham no pasto?"}
+{"video_id":"S261217-2","data":"2026-12-18T16:18:19.925Z","status":"aguardando_aprovacao","categoria":"Brasil","duracao":26.966667,"gancho":"A gente fala Oiapoque ao Chuí errado.","titulo":"O verdadeiro extremo norte do Brasil","cenas":4,"imagens":5,"minutos_producao":3.9,"trilha":"propria-curioso.mp3"}
+{"video_id":"S261217-2","data":"2026-12-18T16:18:19.932Z","status":"aprovado","titulo":"O verdadeiro extremo norte do Brasil","duracao":26.966667,"categoria":"Brasil"}
