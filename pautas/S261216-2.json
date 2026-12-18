@@ -1,7 +1,7 @@
 {
   "id": "S261216-2",
   "criada_em": "2026-12-16T04:16:31.958Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "Por que o espaguete cru quebra em mais de dois pedaços",
   "categoria": "ciência do cotidiano",
   "nota": 9.3,
@@ -202,6 +202,18 @@
     {
       "ts": "2026-12-18T13:47:07.441Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: maos com dedos deformados ou extras, anatomia incorreta das maos · imagem com defeito depois da conf)"
+    },
+    {
+      "ts": "2026-12-18T16:29:54.614Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-18T16:29:54.622Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-18T16:29:54.626Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -228,5 +240,51 @@
       "cena 1: many broken pieces of dry spaghetti scattered on a wooden table"
     ],
     "sem_acervo": false
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-18T16:29:54.614Z",
+    "duracao": 45.8,
+    "tamanho_mb": 8.8,
+    "file_id": "BAACAgEAAxkDAAICIWslX4IWCK8SB_9Ka_ULL5hJvOjsAAIyCAACBgcpRe9zDvm2jozVPQQ",
+    "telegram_msg": 545,
+    "prompts": [
+      "a long piece of dry spaghetti held by hands",
+      "many broken pieces of dry spaghetti scattered on a wooden table",
+      "an old photograph of a smiling physicist in a laboratory",
+      "a close up of a cracked piece of dry spaghetti",
+      "a dry piece of spaghetti against a neutral grey background"
+    ],
+    "minutos_producao": 9.8,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-descoberta.mp3",
+      "id": "propria-descoberta",
+      "titulo": "Sabia Não? — descoberta",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [
+      "gancho: maos com anatomia deformada, muitos feixes de macarrao em vez de um so",
+      "cena 4: pede um fio de espaguete e mostra um feixe amarrado"
+    ],
+    "fotos_banco": [
+      {
+        "imagem": "cena 3",
+        "titulo": "Free spaghetti image",
+        "autor": "",
+        "licenca": "cc0",
+        "pagina": "https://www.rawpixel.com/image/5908629/image-public-domain-food-free",
+        "acervo": "rawpixel"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-18T16:29:54.622Z"
+  },
+  "mensagens": [
+    545
+  ]
 }
