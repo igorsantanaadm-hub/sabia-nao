@@ -125,7 +125,7 @@
       {
         "fala": "Muita gente acha que o ponto mais ao norte do Brasil fica no Oiapoque.",
         "tela": "Oiapoque não é o fim",
-        "imagem_prompt": "a wooden sign pointing the way in Oiapoque Brazil"
+        "imagem_prompt": "a wooden signpost pointing directions in a lush tropical forest"
       },
       {
         "fala": "Mas na verdade, o extremo norte brasileiro fica no Monte Caburaí, em Roraima.",
@@ -140,7 +140,7 @@
       {
         "fala": "O ponto exato é a nascente do Rio Ailã, no município de Uiramutã.",
         "tela": "nascente do Rio Ailã",
-        "imagem_prompt": "a small water stream flowing through the ground in Uiramutã"
+        "imagem_prompt": "a clear water stream flowing over rocks in the brazilian amazon rainforest"
       }
     ],
     "fechamento_fala": "Você já conhecia o Monte Caburaí?",
@@ -176,6 +176,10 @@
     {
       "ts": "2026-12-17T15:56:24.085Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-18T13:38:35.361Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: presenca de letras e palavras visíveis na placa · no vídeo: Cena 1 com texto ilegível ou incorreto n)"
     }
   ],
   "revisor": {
@@ -188,5 +192,19 @@
     "em": "2026-12-17T15:56:24.083Z"
   },
   "aprovada_em": "2026-12-17T15:56:24.085Z",
-  "producao_pedida": "2026-12-17T15:56:24.085Z"
+  "producao_pedida": "2026-12-18T13:38:35.361Z",
+  "serie_numero": 4,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: cena 1: presenca de letras e palavras visíveis na placa",
+      "no vídeo: Cena 1 com texto ilegível ou incorreto na placa de madeira da imagem.",
+      "no vídeo: Cena 4 com o texto da tela indicando nascente do Rio Ailã mas a imagem é gerada artificialmente sem correspondência exata."
+    ],
+    "trocas": [
+      "cena 1: a wooden signpost pointing directions in a lush tropical forest",
+      "cena 4: a clear water stream flowing over rocks in the brazilian amazon rainforest"
+    ],
+    "sem_acervo": false
+  }
 }
