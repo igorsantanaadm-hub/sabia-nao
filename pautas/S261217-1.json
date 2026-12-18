@@ -179,6 +179,10 @@
     {
       "ts": "2026-12-18T13:27:04.047Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: mao com seis dedos · imagem com defeito depois da conferência: cena 1: maos com anatomia incorreta e)"
+    },
+    {
+      "ts": "2026-12-18T13:48:49.491Z",
+      "acao": "produção falhou (1ª vez): imagem barrada pelo filtro da Cloudflare e sem foto de banco que sirva: troque a cena respondendo \"cena N: ...\" (human f"
     }
   ],
   "revisor": {
@@ -207,5 +211,8 @@
       "cena 3: human fingertips with deep wrinkles after a long bath"
     ],
     "sem_acervo": false
-  }
+  },
+  "falhas_producao": 1,
+  "ultimo_erro_producao": "imagem barrada pelo filtro da Cloudflare e sem foto de banco que sirva: troque a cena respondendo \"cena N: ...\" (human fingers submerged in a clear pool of water)",
+  "proxima_tentativa": "2026-12-18T14:48:49.491Z"
 }
