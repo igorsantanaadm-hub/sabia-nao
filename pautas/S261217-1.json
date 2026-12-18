@@ -183,6 +183,10 @@
     {
       "ts": "2026-12-18T13:48:49.491Z",
       "acao": "produção falhou (1ª vez): imagem barrada pelo filtro da Cloudflare e sem foto de banco que sirva: troque a cena respondendo \"cena N: ...\" (human f"
+    },
+    {
+      "ts": "2026-12-18T16:13:15.780Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: anatomia de dedos incorreta, mãos deformadas · imagem com defeito depois da conferência: cena 1: ana)"
     }
   ],
   "revisor": {
@@ -195,21 +199,17 @@
     "em": "2026-12-17T15:55:39.102Z"
   },
   "aprovada_em": "2026-12-17T15:56:24.084Z",
-  "producao_pedida": "2026-12-18T13:27:04.047Z",
+  "producao_pedida": "2026-12-18T16:13:15.780Z",
   "serie_numero": 3,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "imagem com defeito depois da conferência: gancho: mao com seis dedos",
-      "imagem com defeito depois da conferência: cena 1: maos com anatomia incorreta e dedos a mais",
-      "imagem com defeito depois da conferência: cena 2: dedos com dobras estranhas parecendo bocas, anatomia incorreta",
-      "imagem com defeito depois da conferência: cena 3: anatomia errada com dobras parecendo bocas nos dedos, letras visiveis no canto inferior",
-      "imagem com defeito depois da conferência: cena 4: mao humana deformada, mao flutuando no fundo",
-      "no vídeo: A cena 3 apresenta anatomia errada com bocas desenhadas no lugar das digitais nos dedos aos 16 segundos."
+      "imagem com defeito depois da conferência: gancho: anatomia de dedos incorreta, mãos deformadas",
+      "imagem com defeito depois da conferência: cena 1: anatomia errada com excesso de mãos e dedos deformados",
+      "imagem com defeito depois da conferência: cena 2: anatomia de dedos deformada, unhas e dobras estranhas",
+      "imagem com defeito depois da conferência: cena 4: mao com anatomia deformada e dedos extras"
     ],
-    "trocas": [
-      "cena 3: human fingertips with deep wrinkles after a long bath"
-    ],
+    "trocas": [],
     "sem_acervo": false
   },
   "falhas_producao": 1,

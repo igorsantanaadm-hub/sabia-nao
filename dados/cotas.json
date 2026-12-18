@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-18T15:52:57.024Z",
+  "atualizado_em": "2026-12-18T16:13:17.384Z",
   "cotas": [
     {
       "nome": "Imagens (Cloudflare)",
-      "usado": 1566,
+      "usado": 2088,
       "limite": 10000,
       "unidade": "neurons",
       "zera_em": "2026-12-19T00:00:00.000Z",
@@ -12,7 +12,7 @@
     },
     {
       "nome": "Texto (Gemini)",
-      "usado": 166,
+      "usado": 221,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": "2026-12-19T08:00:00.000Z",
@@ -21,7 +21,7 @@
     },
     {
       "nome": "Voz (Gemini TTS)",
-      "usado": 5,
+      "usado": 6,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": "2026-12-19T08:00:00.000Z",
@@ -39,7 +39,7 @@
     },
     {
       "nome": "Fotos (Pixabay)",
-      "usado": 33,
+      "usado": 39,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": null,
@@ -48,8 +48,8 @@
     }
   ],
   "producao": {
-    "ultima_ok": "2026-12-18T13:47:08.731Z",
-    "falhas_seguidas": 1,
-    "ultimo_erro": "imagem barrada pelo filtro da Cloudflare e sem foto de banco que sirva: troque a cena respondendo \"cena N: ...\" (human f"
+    "ultima_ok": "2026-12-18T16:13:17.384Z",
+    "falhas_seguidas": 0,
+    "ultimo_erro": ""
   }
 }
