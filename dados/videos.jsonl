@@ -327,3 +327,5 @@
 {"video_id":"S261217-2","data":"2026-12-18T16:18:19.932Z","status":"aprovado","titulo":"O verdadeiro extremo norte do Brasil","duracao":26.966667,"categoria":"Brasil"}
 {"video_id":"S261216-2","data":"2026-12-18T16:29:54.614Z","status":"aguardando_aprovacao","categoria":"ciência do cotidiano","duracao":45.8,"gancho":"Por que o espaguete nunca quebra em dois?","titulo":"Por que o espaguete nunca quebra em dois pedaços?","cenas":4,"imagens":5,"minutos_producao":9.8,"trilha":"propria-descoberta.mp3"}
 {"video_id":"S261216-2","data":"2026-12-18T16:29:54.622Z","status":"aprovado","titulo":"Por que o espaguete nunca quebra em dois pedaços?","duracao":45.8,"categoria":"ciência do cotidiano"}
+{"video_id":"S261217-1","data":"2026-12-18T16:50:09.552Z","status":"aguardando_aprovacao","categoria":"corpo humano","duracao":27.7,"gancho":"Por que seu dedo enruga na água?","titulo":"Por que seus dedos enrugam na água?","cenas":4,"imagens":5,"minutos_producao":19.1,"trilha":"propria-espaco.mp3"}
+{"video_id":"S261217-1","data":"2026-12-18T16:50:09.559Z","status":"aprovado","titulo":"Por que seus dedos enrugam na água?","duracao":27.7,"categoria":"corpo humano"}

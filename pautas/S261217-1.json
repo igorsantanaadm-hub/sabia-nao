@@ -1,7 +1,7 @@
 {
   "id": "S261217-1",
   "criada_em": "2026-12-17T15:46:06.777Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "Enrugamento dos dedos na água",
   "categoria": "corpo humano",
   "nota": 9.7,
@@ -187,6 +187,18 @@
     {
       "ts": "2026-12-18T16:13:15.780Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: gancho: anatomia de dedos incorreta, mãos deformadas · imagem com defeito depois da conferência: cena 1: ana)"
+    },
+    {
+      "ts": "2026-12-18T16:50:09.551Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-18T16:50:09.559Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-18T16:50:09.561Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -212,7 +224,43 @@
     "trocas": [],
     "sem_acervo": false
   },
-  "falhas_producao": 1,
-  "ultimo_erro_producao": "imagem barrada pelo filtro da Cloudflare e sem foto de banco que sirva: troque a cena respondendo \"cena N: ...\" (human fingers submerged in a clear pool of water)",
-  "proxima_tentativa": "2026-12-18T14:48:49.491Z"
+  "video": {
+    "produzido_em": "2026-12-18T16:50:09.551Z",
+    "duracao": 27.7,
+    "tamanho_mb": 5.8,
+    "file_id": "BAACAgEAAxkDAAICImslZECQ5RroTtPwp2sLKZoWW3dHAAI0CAACBgcpRYWnh0jpoIlOPQQ",
+    "telegram_msg": 546,
+    "prompts": [
+      "human fingers submerged in a clear pool of water",
+      "human hands soaking in a bathtub filled with water",
+      "a close up of human fingers underwater showing wrinkled skin texture",
+      "human fingertips with deep wrinkles after a long bath",
+      "a human hand holding a wet glass slippery object securely"
+    ],
+    "minutos_producao": 19.1,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [
+      "gancho: dedos com dobras de pele parecendo olhos, anatomia das maos muito deformada",
+      "cena 1: maos com dedos deformados, anatomia incorreta com excesso de maos e bracos",
+      "cena 2: anatomia errada com dedos a mais",
+      "cena 4: maos com anatomia deformada e dedos extras, multiplos objetos desconexos na mesma imagem"
+    ],
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-18T16:50:09.559Z"
+  },
+  "mensagens": [
+    546
+  ]
 }
