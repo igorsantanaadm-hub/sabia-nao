@@ -1,0 +1,208 @@
+{
+  "id": "S261219-1",
+  "criada_em": "2026-12-19T14:56:48.688Z",
+  "status": "aprovada",
+  "tema": "Origem do nome Rio de Janeiro",
+  "categoria": "Brasil",
+  "nota": 10,
+  "ideia": {
+    "tema": "Origem do nome Rio de Janeiro",
+    "categoria": "Brasil",
+    "fato": "O nome Rio de Janeiro foi dado porque a expedição portuguesa liderada por Gaspar de Lemos chegou à Baía de Guanabara no dia 1 de janeiro de 1502 e os navegadores confundiram a entrada da baía com a foz de um grande rio.",
+    "por_que_surpreende": "Apesar de a cidade carregar 'Rio' no nome, a formação geográfica local é uma baía, e o equívoco aconteceu no primeiro contato dos exploradores em 1502.",
+    "busca": "origem do nome Rio de Janeiro Guanabara 1502",
+    "nota_surpresa": 12,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "sugestao_do_dono": true,
+    "origem": "você",
+    "nota": 10
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O nome Rio de Janeiro foi dado porque navegadores portugueses chegaram à Baía de Guanabara no dia 1 de janeiro de 1502 e confundiram a baía com a foz de um grande rio.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 6,
+        "primaria": false
+      },
+      {
+        "texto": "A expedição portuguesa que chegou ao local em 1 de janeiro de 1502 foi liderada por Gaspar de Lemos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "Alguns historiadores apontam que, no século XVI, a palavra 'rio' podia ser usada de forma mais ampla para designar diferentes corpos d'água, indicando que a nomenclatura pode não ter sido um erro geográfico.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O nome Rio de Janeiro foi dado porque a expedição portuguesa liderada por Gaspar de Lemos chegou à Baía de Guanabara em 1 de janeiro de 1502 e os navegadores batizaram o local com esse nome por estarem no mês de janeiro e associarem a baía a um rio, embora haja historiadores que apontem que o termo 'rio' era usado de forma ampla na época para designar diferentes corpos d'água.",
+    "ressalvas": "A fonte [1] também menciona Gonçalo Coelho na liderança da expedição, mas a maioria das fontes atribui a Gaspar de Lemos. Além disso, existe o debate histórico sobre se houve realmente um engano ou se o uso da palavra 'rio' era intencional pelo significado da época.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a origem do nome associada à data de janeiro de 1502 e à confusão da baía com um rio na chegada de Gaspar de Lemos está amplamente respaldado pelas fontes.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Como se chamavam o Rio de Janeiro antigamente? - Surgeryzone",
+      "url": "https://surgeryzone.net/resolucoes/como-se-chamavam-o-rio-de-janeiro-antigamente-l-pt.html",
+      "dominio": "surgeryzone.net",
+      "trecho": "300 anos antes da chegada dos portugueses, o Rio de Janeiro era habitado por povos indígenas, como os tamoios e os temiminós. Esses povos davam ao local o nome de \"Guanabara\", que significa \"lagoa do senhor\" ou \"lagoa do dono\" em tupi. Quando os portugueses chegaram, em 1502, o local foi batizado de \"Rio de Janeiro\" devido ao fato de a baía de Guanabara se assemelhar a um rio. [...] No início, quando os portugueses chegaram à região, em 1502, a área onde hoje se situa a cidade do Rio de Janeiro era habitada por povos indígenas, como os tamoios e os temiminós. Os portugueses, liderados por Gonçalo Coelho, encontraram uma baía majestosa, que inicialmente foi chamada de \"Rio de Janeiro\" porque os exploradores acreditavam ter chegado ao mouth de um grande rio. Na verdade, tratava-se de uma grande baía, que mais tarde seria conhecida como a Baía de Guanabara. [...] P: Qual era o nome original",
+      "completo": "300 anos antes da chegada dos portugueses, o Rio de Janeiro era habitado por povos indígenas, como os tamoios e os temiminós. Esses povos davam ao local o nome de \"Guanabara\", que significa \"lagoa do senhor\" ou \"lagoa do dono\" em tupi. Quando os portugueses chegaram, em 1502, o local foi batizado de \"Rio de Janeiro\" devido ao fato de a baía de Guanabara se assemelhar a um rio. No entanto, antes disso, o local também era conhecido como \"Rio do Janeiro\" ou simplesmente \"Januário\", devido ao fato de os portugueses terem chegado ao local em janeiro de 1502. Com o passar do tempo, o nome \"Rio de Janeiro\" se tornou o mais comum e é o nome que permanece até hoje. A cidade foi fundada oficialmente em 1565 e, desde então, tem sido um importante centro econômico e cultural do Brasil. Ao longo dos anos, o Rio de Janeiro tem sido conhecido por vários nomes, refletindo a sua rica história e a diversidade de culturas que a habitam. Opiniões de especialistas Eu sou o historiador Carlos Eduardo de Oliveira, e estou aqui para compartilhar com vocês a fascinante história sobre como o Rio de Janeiro era conhecido antigamente. A cidade do Rio de Janeiro, uma das mais emblemáticas e vibrantes do Brasil, tem uma rica história que remonta a séculos atrás. Ao longo do tempo, a cidade recebeu vários nomes, refletindo as mudanças políticas, culturais e econômicas que ocorreram na região. No início, quando os portugueses chegaram à região, em 1502, a área onde hoje se situa a cidade do Rio de Janeiro era habitada por povos indígenas, como os tamoios e os temiminós. Os portugueses, liderados por Gonçalo Coelho, encontraram uma baía majestosa, que inicialmente foi chamada de \"Rio de Janeiro\" porque os exploradores acreditavam ter chegado ao mouth de um grande rio. Na verdade, tratava-se de uma grande baía, que mais tarde seria conhecida como a Baía de Guanabara. Com o passar do tempo, a região começou a ser povoada por colonos portugueses, e em 1565, a cidade foi fundada por Estácio de Sá, com o nome de \"São Sebastião do Rio de Janeiro\". Esse nome foi escolhido em homenagem ao rei D. Sebastião de Portugal, que na época tinha apenas três anos de idade. A cidade cresceu lentamente, mas foi um importante centro comercial e militar durante o período colonial. Durante o período colonial, a cidade também foi conhecida como \"Cidade de São Sebastião\" ou simplesmente \"Rio\". No entanto, com a transferência da corte portuguesa para o Brasil, em 1808, a cidade ganhou uma nova importância e passou a ser conhecida como a \"Corte\" ou a \"Capital do Reino\". Foi nesse período que a cidade experimentou um grande crescimento e desenvolvimento, com a construção de novos edifícios, ruas e infraestrutura. Após a independência do Brasil, em 1822, a cidade continuou a ser a capital do país e foi oficialmente nomeada como \"Rio de Janeiro\". No entanto, durante o período imperial, a cidade também era conhecida como a \"Imperial Cidade\" ou a \"Cidade Imperial\". Foi nesse período que a cidade se tornou um importante centro cultural e artístico, com a construção de teatros, museus e outras instituições culturais. Com a proclamação da República, em 1889, a cidade perdeu seu status de capital e passou a ser conhecida simplesmente como \"Rio de Janeiro\". No entanto, a cidade continuou a ser um importante centro econômico e cultural, e foi durante esse período que a cidade se tornou famosa por suas praias, seu carnaval e sua vida noturna. Hoje em dia, a cidade do Rio de Janeiro é uma das mais conhecidas e visitadas do mundo, e é um importante centro econômico, cultural e turístico. E, embora tenha passado por muitas mudanças ao longo dos séculos, a cidade continua a ser conhecida como o \"Rio\", um nome que reflete sua história, sua cultura e sua beleza natural. Em resumo, a cidade do Rio de Janeiro tem uma rica história que se reflete nos seus nomes ao longo dos séculos. Desde \"São Sebastião do Rio de Janeiro\" até \"Rio de Janeiro\", a cidade tem sido conhecida por muitos nomes, cada um refletind"
+    },
+    {
+      "n": 2,
+      "titulo": "Río de Janeiro, Brasil: qué hacer y cómo llegar",
+      "url": "https://viajacongus.com/brasil/rio-de-janeiro",
+      "dominio": "viajacongus.com",
+      "trecho": "El nombre de la ciudad nace de un malentendido geográfico. El 1 de enero de 1502, una expedición portuguesa llegó a la entrada de una enorme bahía —la que los pueblos originarios llamaban Guanabara— y, creyendo que era la desembocadura de un gran río, la bautizó 'Rio de Janeiro' (Río de Enero), porque en el portugués de la época también se llamaba 'río' a ese tipo de entradas de mar y era el mes de enero. Antes de los europeos, la región estaba habitada por los tupinambás. [...] Sin precios exactos: escala de $ (económico) a $$$$$ (lujo), con 2-3 opciones por categoría. Origen, formación y qué dicen las fuentes. El nombre de Río de Janeiro nace, curiosamente, de un equívoco geográfico. El 1 de enero de 1502, una expedición portuguesa de reconocimiento que recorría la costa recién avistada por Pedro Álvares Cabral llegó a la entrada de una enorme bahía: la que los pueblos originarios llam",
+      "completo": "Por Gus · Viaja con Gus · Datos de nuestra guía, revisados el Lo que te pidan para entrar depende de tu ciudadanía, no de la ciudad: elegí la tuya arriba. Cómo funciona el régimen de Brasil → Hay pocas ciudades en el mundo donde la naturaleza y la vida urbana se abracen con tanta belleza como en Río de Janeiro. La 'Cidade Maravilhosa' se despliega entre morros cubiertos de selva atlántica, playas de arena clara que se pierden en el horizonte y la enorme Bahía de Guanabara, todo coronado por dos íconos que se ven desde casi cualquier punto: el Cristo Redentor con los brazos abiertos sobre el Corcovado y el inconfundible Pão de Açúcar. Ese paisaje espectacular —el 'paisaje carioca entre la montaña y el mar'— es Patrimonio Mundial de la Unesco desde 2012. Pero Río no es solo postal: es energía, calle y cultura. Es Copacabana e Ipanema con su vereda de mosaicos en olas, sus quioscos, su agua de coco y su ritual del atardecer; es la bohemia de Lapa con sus arcos coloniales y su samba en vivo; es la bajada del bondinho por las calles empinadas de Santa Teresa; es la explosión de color de la Escadaria Selarón; y es, por supuesto, el Carnaval, la fiesta popular más famosa del planeta, con sus escuelas de samba desfilando por el Sambódromo. El carioca vive de cara al mar y a la música, y contagia esa alegría. Esta guía recorre lo esencial de Río con mirada práctica y cálida: cómo subir al Cristo y al Pão de Açúcar, qué playas elegir, dónde ver el mejor atardecer, cómo moverse, qué barrios visitar y cómo hacerlo con sentido común en materia de seguridad. Río es una ciudad grande, intensa y a veces caótica, pero con un poco de planificación regala algunos de los días más inolvidables de cualquier viaje por Brasil. El nombre de la ciudad nace de un malentendido geográfico. El 1 de enero de 1502, una expedición portuguesa llegó a la entrada de una enorme bahía —la que los pueblos originarios llamaban Guanabara— y, creyendo que era la desembocadura de un gran río, la bautizó 'Rio de Janeiro' (Río de Enero), porque en el portugués de la época también se llamaba 'río' a ese tipo de entradas de mar y era el mes de enero. Antes de los europeos, la región estaba habitada por los tupinambás. A mediados del siglo XVI, los franceses intentaron instalar acá la colonia de la 'França Antártica', aliándose con indígenas tamoios. Para expulsarlos, los portugueses fundaron la ciudad de São Sebastião do Rio de Janeiro el 1 de marzo de 1565, de la mano de Estácio de Sá. Con el ciclo del oro de Minas Gerais en el siglo XVIII, Río ganó importancia como puerto y, en 1763, se convirtió en capital del Brasil colonial, desplazando a Salvador. Su momento más glorioso llegó en 1808, cuando la Corte portuguesa, huyendo de Napoleón, se instaló en la ciudad y la transformó en capital de todo el Imperio portugués. Río fue capital del Brasil independiente y de la República hasta 1960, cuando ese rol pasó a la flamante Brasilia. A comienzos del siglo XX, las grandes reformas urbanas del intendente Pereira Passos la modernizaron 'a la parisina', abriendo avenidas y construyendo joyas como el Theatro Municipal. De su mezcla única de pueblos nació la cultura carioca: el samba, el Carnaval, la bossa nova. La historia completa está en nuestra página de historia. Ruta Aerolíneas / empresas Precio prom. Duración --- --- --- --- Aeropuerto Galeão (GIG) → Zona Sur / centro (taxi o app) Taxis con tarifa y apps (Uber, 99) ~R$ 70–130 según destino y tráfico (verificado julio 2026) 30 a 60 min según tráfico (unos 20 km) Aeropuerto Galeão (GIG) → centro / Barra (BRT + metro) BRT Transcarioca (con RioCard) + MetrôRio en Vicente de Carvalho BRT ~R$ 5 + metro R$ 7,90 (fuente: MetrôRio/BRT, verificado julio 2026) Aprox. 1 h a 1,5 h con transbordo Aeropuerto Santos Dumont (SDU) → Zona Sur / centro Taxis/apps; VLT y buses desde el centro contiguo Taxi/app ~R$ 25–60; VLT ~R$ 4,70 (verificado julio 2026) 15 a 30 min (está pegado al centro) Llegada por bus de larga distancia (Rodoviária Novo "
+    },
+    {
+      "n": 3,
+      "titulo": "20 Dados impressionantes e que quase ninguém sabe sobre a cidade do Rio de Janeiro",
+      "url": "https://incrivel.club/articles/20-dados-impressionantes-e-que-quase-ninguem-sabe-sobre-a-cidade-do-rio-de-janeiro-887710",
+      "dominio": "incrivel.club",
+      "trecho": "20 Dados impressionantes e que quase ninguém sabe sobre a cidade do Rio de Janeiro 1. O Rio, na verdade, é uma baía Apesar de possuir mais de 200 rios cortando a cidade, em 1502 quando Gaspar de Lemos chegou na costa carioca, ele entrou pela Baía de Guanabara. Na ocasião, ele nomeou a cidade achando que estava em um grande rio e por ter acontecido no mês de janeiro, ficando, então, Rio de Janeiro. Muitos estudiosos afirmam que não houve confusão e que a nomenclatura (rio ou baía) era única na época.",
+      "completo": "20 Dados impressionantes e que quase ninguém sabe sobre a cidade do Rio de Janeiro Curiosidades Ler comentário A cidade do Rio de Janeiro foi fundada em 1502 e, atualmente, possui quase 7 milhões de habitantes, sendo considerada a segunda maior metrópole do Brasil. Apesar de ser um dos destinos mais escolhidos por brasileiros e estrangeiros, ela tem muitas curiosidades que até mesmo os próprios moradores desconhecem. Listamos, então, alguns dados interessantes sobre essa cidade brasileira mais amada do mundo. Confira estas 20 curiosidades que nós, do Incrível.club, selecionamos para você. 1. O Rio, na verdade, é uma baía © nuno\\ lopes/pixabay Apesar de possuir mais de 200 rios cortando a cidade, em 1502 quando Gaspar de Lemos chegou na costa carioca, ele entrou pela Baía de Guanabara. Na ocasião, ele nomeou a cidade achando que estava em um grande rio e por ter acontecido no mês de janeiro, ficando, então, Rio de Janeiro. Muitos estudiosos afirmam que não houve confusão e que a nomenclatura (rio ou baía) era única na época. 2. Tem um dos bairros mais quentes do Brasil O bairro de Bangu é considerado um dos mais quentes de acordo com o Inmet (Instituto Nacional de Meteorologia) com o recorde de 43,1°. Situado entre o maciço da Pedra Branca e do de Gericinó, esse bairro fica em um vale e as montanhas dificultam a circulação de vento. Um outro agravante foi o crescimento populacional, que estimulou a redução de cobertura da Mata Atlntica, aumentando a sensação de calor. 3. Possui a oitava maior biblioteca do mundo Com a vinda da Família Real Portuguesa para o Brasil, em 1807, chegou também uma das maiores riquezas de Portugal, os 60 mil volumes de livros que compunham a Biblioteca Real. Depois de instalados no País, Dom João VI tratou de iniciar o que hoje é a Biblioteca Nacional. Ela é atualmente a oitava maior biblioteca do mundo e a maior da América Latina, com mais de 15 milhões de itens. 4. O Rio possui o céu mais azul do planeta Patrocinada por uma agência de viagens, a pesquisadora Anya Hohnbaum viajou pelo mundo em busca do céu com o azul mais perfeito, e elegeu o Rio de Janeiro como o lugar vencedor. Para fazer essa afirmação, ela visitou 20 países em 72 dias no ano de 2006 e usou um equipamento chamado espectômetro, que foi especialmente desenvolvido por cientistas do British National Physical Laboratory . 5. A Baía de Guanabara tem mais de 100 ilhas A Baía de Guanabara se espalha por 15 cidades e é a segunda maior do País, com nada menos que 53 praias e mais de uma centena de ilhas. Entre as mais conhecidas estão a Ilha do Governador, que é onde se localiza o Aeroporto Internacional do Galeão e a ilha do Fundão, onde fica a Universidade Federal do Rio de Janeiro (UFRJ). 6. As escolas de samba surgiram nas comunidades No início do século 20 existia o carnaval não-oficial, pois o samba era um gênero musical e de dança de certa forma marginalizado na época. Eram blocos formados por pessoas simples que moravam nas comunidades pobres e que se organizavam com o intuito de se divertir. Anos depois, em 1928, a primeira escola de samba oficial estreou no Brasil e se chamava “Deixa falar”, que desfilou um ano depois nas ruas do Rio de Janeiro. 7. No Carnaval, a cidade é “comandada” pelo Rei Momo O Rei Momo que conhecemos, surgiu no Brasil em 1933 como a figura de um homem alegre, bonachão e glutão. Todos os anos, o Rei do Carnaval é eleito por pessoas ligadas ao evento e existe, inclusive, uma lei estadual para estabelecer regras sobre a votação. No primeiro dia de folia, o prefeito da cidade do Rio entrega a chave ao Momo, simbolizando que ele está no comando da Cidade durante o carnaval. 8. Quem nasce no Rio é... Quem nasce no estado do Rio de Janeiro, de acordo com a lista de adjetivos pátrios, é chamado de carioca. Já quem nasceu na cidade do Rio, é chamado fluminense e isso se deve à derivação da palavra que veio do latim “flumine” (=rio) + “ense” (=natural), que quer dizer: natural do rio. Lembrando que, como mencionamos n"
+    },
+    {
+      "n": 4,
+      "titulo": "Curiosidades sobre o Rio de Janeiro: 10 fatos | Skyscanner Brasil",
+      "url": "https://www.skyscanner.com.br/destinos/sugestoes/10-curiosidades-sobre-o-rio-de-janeiro",
+      "dominio": "skyscanner.com.br",
+      "trecho": "1. A origem do nome Rio de Janeiro vem de um rio que não existe Em janeiro de 1502, o navegador português Gaspar de Lemos chegou à Baía de Guanabara, às margens da qual a cidade seria oficialmente fundada anos mais tarde, em 1565. Na ocasião, confundindo a baía com a foz de um rio, os exploradores deram ao local o nome de Rio de Janeiro, por ter sido descoberto no primeiro mês do ano. [...] Embora essa explicação seja amplamente aceita, alguns historiadores apontam que, no século 16, ‘rio’ podia ser usado de forma mais ampla para designar diferentes corpos d’água. Seja como for, o nome pegou, e esse é um dos fatos curiosos do Rio de Janeiro mais conhecidos até hoje. Vista aérea do Rio de Janeiro [...] Curiosidades sobre o Rio de Janeiro: dúvidas frequentes O nome surgiu em 1502, quando navegadores portugueses chegaram à Baía de Guanabara e a interpretaram como a foz de um rio, no mês de ",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "História do Rio de Janeiro para Crianças: Descubra Curiosidades Divertidas! - História Net",
+      "url": "https://historianet.com.br/historia-do-rio-de-janeiro-para-criancas-descubra-curiosidades-divertidas",
+      "dominio": "historianet.com.br",
+      "trecho": "O Descobrimento da Cidade Maravilhosa Quando falamos em descobrimento, é importante lembrar que o Rio de Janeiro já existia muito antes dos portugueses chegarem. O que aconteceu foi a chegada de navegadores europeus à região, no início do século XVI. Em 1º de janeiro de 1502, uma expedição portuguesa avistou a Baía de Guanabara e pensou, de forma equivocada, que aquele grande conjunto de água era a boca de um rio. Por isso, o lugar recebeu o nome de Rio de Janeiro. [...] Esse nome curioso foi dado por causa do calendário e da impressão dos navegadores. Eles chegaram no primeiro dia de janeiro, e como imaginaram que se tratava de um rio, batizaram a área com esse nome. Na verdade, a Baía de Guanabara não é um rio, mas uma baía enorme e muito bonita. Com o tempo, a cidade cresceu ao redor dela e ficou conhecida como Cidade Maravilhosa. [...] - A chegada portuguesa aconteceu em 1502. - O no",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Rio de Janeiro: da Guanabara à cidade maravilhosa | Meer",
+      "url": "https://www.meer.com/pt/93707-rio-de-janeiro-da-guanabara-a-cidade-maravilhosa",
+      "dominio": "meer.com",
+      "trecho": "Esses povos chamavam a região de “Guanabara”, que significa “seio do mar” em tupi, em referência à entrada da baía que hoje abriga a cidade. Era uma área estratégica por suas condições naturais de abrigo e abundância de recursos. [...] Em 1º de janeiro de 1502, uma expedição portuguesa comandada por Gaspar de Lemos chegou à baía, acreditando estar diante da foz de um grande rio. Por esse engano, deram-lhe o nome de “Rio de Janeiro”. Embora não fosse um rio, o nome permaneceu e acabou por batizar a cidade que surgiria ali décadas depois. A presença portuguesa, no entanto, só se consolidaria em 1565, após uma série de disputas territoriais com franceses.",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Guanabara Bay in Rio de Janeiro - A Dica do Dia, Rio & Learn.",
+      "url": "https://rioandlearn.com/guanabara-bay-in-rio-de-janeiro",
+      "dominio": "rioandlearn.com",
+      "trecho": "Guanabara Bay in Rio de Janeiro What is the Guanabara Bay in Rio de Janeiro Guanabara Bay is the second largest bay area in Brazil and It was found by a Portuguese Maritime Expansion on January 1st, 1502. When the Portuguese navigators encountered the Bay they mistook it for a river – what made them call it Rio de Janeiro at first. Some time later Later, the bay was named Baía de Guanabara by the indigenous population that inhabited the area. The Guanabara Bay hosted events like the Olympics Games in 2016 and also a few boat competitions.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "historinha",
+    "gancho_fala": "Um erro deu nome ao Rio!",
+    "gancho_tela": "Nome de um erro",
+    "assunto_visual": "a bay",
+    "gancho_imagem_prompt": "aerial view of Baia de Guanabara with blue water and mountains under a sunny sky",
+    "cenas": [
+      {
+        "fala": "No dia primeiro de janeiro de mil quinhentos e dois, navegadores portugueses chegaram à Baía de Guanabara.",
+        "tela": "1 de janeiro de 1502",
+        "imagem_prompt": "an old wooden Portuguese sailing ship from the sixteenth century on the ocean water"
+      },
+      {
+        "fala": "A expedição foi liderada por Gaspar de Lemos.",
+        "tela": "Gaspar de Lemos",
+        "imagem_prompt": "a wooden ship captain looking through a spyglass on the deck of a sailing ship"
+      },
+      {
+        "fala": "Eles acharam que a baía era a foz de um grande rio e batizaram o local com esse nome.",
+        "tela": "Rio de Janeiro",
+        "imagem_prompt": "calm water flowing into a large coastal bay surrounded by green hills"
+      },
+      {
+        "fala": "Mas historiadores apontam que na época a palavra rio era usada de forma ampla para qualquer corpo d'água.",
+        "tela": "Uso antigo da palavra",
+        "imagem_prompt": "an ancient parchment map with old drawings and a drawing of a bay"
+      }
+    ],
+    "fechamento_fala": "Você acha que foi engano ou intencional?",
+    "fechamento_tela": "Foi *engano*?",
+    "titulo": "Por que o Rio de Janeiro tem esse nome?",
+    "descricao": "O nome Rio de Janeiro surgiu quando navegadores portugueses liderados por Gaspar de Lemos chegaram à Baía de Guanabara em um primeiro de janeiro.",
+    "pergunta": "Você conhecia essa história do nome? 👇",
+    "hashtags": [
+      "riodejaneiro",
+      "historia",
+      "brasil",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "O nome Rio de Janeiro surgiu quando navegadores portugueses liderados por Gaspar de Lemos chegaram à Baía de Guanabara em um primeiro de janeiro.\n\nFontes:\n• surgeryzone.net — https://surgeryzone.net/resolucoes/como-se-chamavam-o-rio-de-janeiro-antigamente-l-pt.html\n• viajacongus.com — https://viajacongus.com/brasil/rio-de-janeiro\n• incrivel.club — https://incrivel.club/articles/20-dados-impressionantes-e-que-quase-ninguem-sabe-sobre-a-cidade-do-rio-de-janeiro-887710\n• skyscanner.com.br — https://www.skyscanner.com.br/destinos/sugestoes/10-curiosidades-sobre-o-rio-de-janeiro\n• historianet.com.br — https://historianet.com.br/historia-do-rio-de-janeiro-para-criancas-descubra-curiosidades-divertidas\n• meer.com — https://www.meer.com/pt/93707-rio-de-janeiro-da-guanabara-a-cidade-maravilhosa\n• rioandlearn.com — https://rioandlearn.com/guanabara-bay-in-rio-de-janeiro\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#riodejaneiro #historia #brasil #curiosidades",
+    "serie": "Arquivo Brasil"
+  },
+  "duracao_estimada": 32,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-19T14:56:48.688Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-19T14:58:09.739Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- gancho lon"
+    },
+    {
+      "ts": "2026-12-19T14:58:24.505Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- revisor: g"
+    },
+    {
+      "ts": "2026-12-19T14:58:29.067Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-19T14:59:37.467Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-19T14:59:37.467Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 2,
+    "em": "2026-12-19T14:58:29.067Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-19T14:59:37.467Z",
+  "producao_pedida": "2026-12-19T14:59:37.467Z"
+}

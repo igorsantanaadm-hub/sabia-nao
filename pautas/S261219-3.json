@@ -1,0 +1,200 @@
+{
+  "id": "S261219-3",
+  "criada_em": "2026-12-19T14:56:48.688Z",
+  "status": "guardada",
+  "tema": "O limite de velocidade do ketchup",
+  "categoria": "comida",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "O limite de velocidade do ketchup",
+    "categoria": "comida",
+    "fato": "O ketchup de tomate comercial é classificado cientificamente como um fluido não newtoniano cuja viscosidade diminui quando ele é agitado ou sacudido.",
+    "por_que_surpreende": "Explica o motivo científico de o ketchup parecer preso na garrafa de vidro e de repente descer de uma vez só quando você bate no fundo.",
+    "busca": "ketchup non newtonian fluid viscosity shear thinning",
+    "nota_surpresa": 8,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O ketchup de tomate comercial é classificado cientificamente como um fluido não newtoniano cuja viscosidade diminui quando ele é agitado ou sacudido.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          6
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Quando o ketchup está em repouso, partículas suspensas criam ligações internas que geram alta viscosidade e impedem o fluxo.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          5
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "A agitação aplica uma tensão de cisalhamento que quebra essas ligações moleculares e alinha as partículas, reduzindo drasticamente a viscosidade.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          1
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O ketchup comercial é classificado cientificamente como um fluido não newtoniano cuja viscosidade diminui quando é agitado, sacudido ou submetido a forças de cisalhamento.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente respaldado pelas fontes científicas fornecidas, que confirmam o comportamento do ketchup como fluido não newtoniano com diminuição da viscosidade sob agitação.",
+    "ajustes": [
+      "rebaixei \"A agitação aplica uma tensão de cisalhamento que q…\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Why Shaking Makes Ketchup Flow: Shear-Thinning & Viscosity",
+      "url": "https://snubber.ai/engineering-interview-questions/fluid-mechanics-ketchup-bottle",
+      "dominio": "snubber.ai",
+      "trecho": "Table of Contents Ketchup exhibits shear-thinning behavior as a non-Newtonian fluid. At rest, suspended particles create internal bonds that produce high viscosity, preventing flow. Shaking applies shear stress that breaks these molecular bonds and aligns particles, dramatically reducing viscosity. This allows the now-thinned ketchup to flow easily until shearing stops. How It Works To answer this well, you need a solid grasp of these core concepts: - Viscosity - Shear Thinning [...] What Would You Be Asked During an Interview You are trying to get ketchup out of a glass bottle, but it won't pour, so you shake it hard. Suddenly it flows much easier. Why does shaking help? Best Approach: 1. Identify ketchup as a non-Newtonian fluid with shear-thinning properties 2. Explain that ketchup has high viscosity when at rest 3. Describe how shaking applies shear stress to break internal bonds 4. ",
+      "completo": "Table of Contents Ketchup exhibits shear-thinning behavior as a non-Newtonian fluid. At rest, suspended particles create internal bonds that produce high viscosity, preventing flow. Shaking applies shear stress that breaks these molecular bonds and aligns particles, dramatically reducing viscosity. This allows the now-thinned ketchup to flow easily until shearing stops. How It Works To answer this well, you need a solid grasp of these core concepts: - Viscosity - Shear Thinning What Would You Be Asked During an Interview You are trying to get ketchup out of a glass bottle, but it won't pour, so you shake it hard. Suddenly it flows much easier. Why does shaking help? Best Approach: 1. Identify ketchup as a non-Newtonian fluid with shear-thinning properties 2. Explain that ketchup has high viscosity when at rest 3. Describe how shaking applies shear stress to break internal bonds 4. Conclude that reduced viscosity allows easy flow through bottle opening Click to reveal the solution Think through it first! “Shaking helps because ketchup is a non-Newtonian fluid specifically classified as a shear-thinning fluid. When the ketchup is at rest, its internal structure of suspended particles gives it a very high apparent viscosity, which prevents it from pouring. The act of shaking the bottle applies a shear stress which temporarily breaks down those internal bonds and causes the particles to align. This mechanical action dramatically and instantly reduces the ketchup's viscosity, allowing it to flow easily out of the bottle until the shearing force is removed.” Common Mistakes to Avoid 1 Saying ketchup becomes less dense when shaken - density stays the same 2 Claiming air bubbles cause easier flow - viscosity change is the real reason 3 Mixing up shear-thickening and shear-thinning - ketchup gets thinner, not thicker Why Companies Ask This Interviewers ask this question to test fluid mechanics knowledge and real-world problem solving. They want to see if you understand viscosity and non-Newtonian fluid behavior. This tests your ability to connect everyday experiences to engineering principles. Relevant for: SpaceXRivianRocket Lab SpaceXRivianRocket Lab Think you've got it? Practice this question out loud with Lyra, our AI interviewer. Get real-time feedback on your reasoning. Practice This Question Related Problems"
+    },
+    {
+      "n": 2,
+      "titulo": "Non-Newtonian Fluids: The Pouring Ketchup Quandary | COMSOL Blog",
+      "url": "https://www.comsol.com/blogs/non-newtonian-fluids-the-pouring-ketchup-quandary",
+      "dominio": "comsol.com",
+      "trecho": "Where Is My Ketchup? When you first turn the ketchup bottle upside down, it’s probable that you will get only very minimal flow, if any at all, due to its high initial viscosity. Fortunately, ketchup also has an interesting shear thinning property. When an external force is applied in addition to gravity, the increased shear will result in decreasing the ketchup’s viscosity, allowing the product to flow more readily. This is why we sometimes must tap or shake the bottle to enjoy ketchup with our fries. [...] Pouring Ketchup A plot of the dynamic viscosity.Viscosity measured in COMSOL Multiphysics. Left: Viscosity measured in p1 (see model setup above) as a function of time, time interval \\[0,0.1] seconds. Right: Viscosity measured in p1 (see model setup above) as a function of time, time interval \\[0.1,2] seconds. Shear thinning properties of ketchup are evident, especially during the \\[",
+      "completo": "If you enjoy ketchup with your food, there’s a good chance you’ve experienced what we’ll call here the all-or-nothing ketchup quandary . You know, that moment when you reach for a new glass bottle of ketchup, remove the cap, and turn the bottle practically upside down — and then nothing happens . Intuitively, you shake or tap the bottle, and then suddenly your food is completely coated in ketchup (unless your reflexes are really good, of course). In this blog post, we explain the all-or-nothing effect of pouring ketchup with a simulation of ketchup flow from a bottle. Where Is My Ketchup? Ketchup, in addition to being an exceptionally popular condiment, is also a non-Newtonian fluid. This is the key to its curious behavior. As a non-Newtonian fluid, ketchup’s viscosity — and consequently its ability to flow — varies with the velocity gradient across the fluid or the shear rate. When you first turn the ketchup bottle upside down, it’s probable that you will get only very minimal flow, if any at all, due to its high initial viscosity. Fortunately, ketchup also has an interesting shear thinning property. When an external force is applied in addition to gravity, the increased shear will result in decreasing the ketchup’s viscosity, allowing the product to flow more readily. This is why we sometimes must tap or shake the bottle to enjoy ketchup with our fries. Simulating a Non-Newtonian Fluid Flow from a Bottle To satisfy our curiosity, as well as our appetites, and come one step closer to perfecting our ketchup-pouring technique, we have simulated ketchup flow from a bottle using the COMSOL Multiphysics® software and add-on CFD Module. In this simulation, we have made a few simplifying assumptions, including the infinite extent of the bottle (our ketchup lasts forever!), and single-phase laminar flow, thereby ignoring air trapped in the bottle. All velocities presented are in meters per second (m/s). We specified the geometry of our bottle and boundaries for laminar flow including a no-slip wall, pressure inlet (representing the weight of the portion of ketchup not modeled), and pressure outlet (the external atmosphere) as demonstrated in the figure below. 2D geometry of a ketchup bottle 2D geometry used for the simulation. Applied boundary conditions are shown. We also added the volume force feature to include gravity and the force resulting from shaking the bottle along the y -axis for 0.2 seconds. Volume force In order to provide the solver with consistent initial conditions, the volume force due to gravity is ramped up from 0 to its full magnitude with a step function (the transition zone is 0.05 seconds wide). The shaking action is simulated with a 0.2-seconds-wide rectangle function. During this interval, the volume forces are doubled. Pouring Ketchup We ran the simulation for a preparation of ketchup based on data available by Koocheki et al . To simulate ketchup flow, we used the non-Newtonian power law to express the dynamic viscosity. The ketchup formulation was simulated by specifying the consistency coefficient and the flow behavior index in the power law equation. The following set of images demonstrates the higher initial viscosity and non-Newtonian flow in a ketchup formulation with 1% added Xanthan gum. A plot of the dynamic viscosity.Viscosity measured in COMSOL Multiphysics. Left: Viscosity measured in p1 (see model setup above) as a function of time, time interval \\[0,0.1] seconds. Right: Viscosity measured in p1 (see model setup above) as a function of time, time interval \\[0.1,2] seconds. Shear thinning properties of ketchup are evident, especially during the \\[1,1.2] second interval when the bottle is shaken. Viscosity decreases, thus allowing more product to flow out of the bottle. Plot showing viscosity measured along line 1.Graph depicting the average outlet velocity. Left: Viscosity measured along line 1 (see model setup above) at three different times. Right: Average outlet velocity as a function of time"
+    },
+    {
+      "n": 3,
+      "titulo": "Difference Between Newtonian and Non-Newtonian Fluid - Neet Chennai",
+      "url": "https://www.neetchennai.com/difference-between-newtonian-and-non-newtonian-fluid",
+      "dominio": "neetchennai.com",
+      "trecho": "Difference Between Newtonian and Non-Newtonian Fluid Examples of Newtonian and Non-Newtonian Fluids: Examples of non-Newtonian fluids include: 1. Ketchup: Ketchup is a non-Newtonian fluid that demonstrates shear-thinning behavior. When stationary, it is thick and possesses a high viscosity. However, when shear stress is applied (such as during pouring or squeezing the bottle), its viscosity reduces, making it flow more easily.",
+      "completo": "Saturday, Nov 29, 2025 Call Us Now: +91 7449000979 , +91 7449000989 Reading: Difference Between Newtonian and Non-Newtonian Fluid NEET Crash Course Font Resizer Aa Search Trending → How Many Zeros in a Trillion? Understanding Millions, Billions, and Beyond By NeetChennai Shape Names: 10 Common Geometric Shapes You Should Know By NeetChennai The Mughal Empire in India: 7 Fascinating Facts About Its Rulers, Achievements, and Decline By NeetChennai Transverse Wave vs Longitudinal Wave: 5 Shocking Differences You Must Know! By NeetChennai When was Television Invented? 5 Brilliant Minds That Transformed the World By NeetChennai Follow US © Foxiz News Network. Ruby Design Company. All Rights Reserved. Difference Between Difference Between Newtonian and Non-Newtonian Fluid By NeetChennai Share 13 Min Read SHARE An Introduction to Newtonian and Non-Newtonian Fluid A branch of physics called fluid dynamics examines how fluids respond in different circumstances. The difference between Newtonian and non-Newtonian fluids is a fascinating aspect of fluid dynamics. Understanding these distinctions is important for many practical applications. Contents An Introduction to Newtonian and Non-Newtonian FluidNewtonian Fluids:Difference Between Newtonian and Non Newtonian Fluid:The table outlines the differences between Newtonian and non-Newtonian fluids:Examples of Newtonian and Non-Newtonian Fluids:Examples of non-Newtonian fluids include:Conclusion:An Introduction to Newtonian and Non-Newtonian FluidNewtonian Fluids:Non-Newtonian Fluids:Difference Between Newtonian and Non Newtonian Fluid:The table outlines the differences between Newtonian and non-Newtonian fluids:Examples of Newtonian and Non-Newtonian Fluids:Examples of Newtonian fluids include:Examples of non-Newtonian fluids include:Conclusion: For example, consider ketchup to illustrate this concept. Ketchup doesn’t flow as readily when squeezed compared to water. It usually begins to move slowly, then quickly accelerates while altering its viscosity, rather than pouring out smoothly. This behavior is a clear example of non-Newtonian fluid dynamics. Newtonian fluids, in contrast, include common fluids like air and water. Regardless of the force or shear stress applied, they flow in a predictable and consistent manner. By studying the differences between these fluids, scientists and engineers can gain a better understanding and control over fluid behavior in various industries, including manufacturing, healthcare, and food processing. Newtonian and non-Newtonian fluids. Newtonian Fluids: Newtonian fluids, named after Sir Isaac Newton, display a linear relationship between shear stress and shear rate. This indicates that the viscosity of a Newtonian fluid remains unchanged regardless of the shear stress applied or the rate at which the fluid is deformed. In essence, the flow behavior of Newtonian fluids is predictable and stable under different shear conditions. In summary, Newtonian fluids maintain a linear relationship between shear stress and shear rate, meaning their viscosity stays constant irrespective of the applied stress or the speed of deformation. Non-Newtonian Fluids: Non-Newtonian fluids are a category of fluids that do not exhibit a linear relationship between shear stress and shear rate. Unlike Newtonian fluids, the viscosity of non-Newtonian fluids can vary significantly based on the flow conditions. These fluids may demonstrate complex viscosity behaviors, such as shear-thinning, shear-thickening, and more. Non-Newtonian fluids encompass a diverse range of substances with different flow characteristics. They behave more complexly than Newtonian fluids, which have a constant viscosity. These fluids’ viscositie can change based on the shear force that is applied, the shear rate, the passage of time, or other element. Difference Between Newtonian and Non Newtonian Fluid: For a variety of scientific, technical, and commercial purposes, it is essential to understand the distinct"
+    },
+    {
+      "n": 4,
+      "titulo": "Ketchup MAGIC Squeeze—Kid Thixotropy Triumph",
+      "url": "https://www.jetlearn.com/blog/ketchup-magic-squeeze--kid-thixotropy-triumph",
+      "dominio": "jetlearn.com",
+      "trecho": "Ketchup MAGIC Squeeze—Kid Thixotropy Triumph Why the Ketchup Bottle Squeeze Trick Fascinates Children The Physics of Shear Thinning in Kid-Friendly Terms So, what's happening when we squeeze the ketchup bottle? Ketchup is a non-Newtonian fluid, meaning its viscosity changes under different conditions. When we apply force or pressure, the ketchup's viscosity decreases, making it easier to flow. This phenomenon is called shear thinning. In simple terms, when we squeeze the bottle, we're applying a force that breaks down the ketchup's internal structure, allowing it to flow more easily.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Is Ketchup a Non-Newtonian Fluid? - Biology Insights",
+      "url": "https://biologyinsights.com/is-ketchup-a-non-newtonian-fluid",
+      "dominio": "biologyinsights.com",
+      "trecho": "How Non-Newtonian Fluids Defy Expectations Other non-Newtonian fluids are shear-thinning, which is the opposite effect. When mechanical force is applied, the fluid’s viscosity decreases, causing it to flow more easily. Non-drip paints are formulated this way; they remain thick on the brush but thin out immediately when spread across a wall. This shear-thinning property is why ketchup behaves as it does. [...] Why Ketchup is Hard to Pour Ketchup is a specific type of shear-thinning fluid, often referred to as a pseudoplastic substance. Its composition includes suspended solids, such as tomato pulp fibers, dispersed within a liquid base. In its resting state, these suspended particles form a weak, tangled network that gives the ketchup a high static viscosity. [...] The sudden drop in viscosity allows the ketchup to move from a near-solid state to a liquid state quickly. This explains why ",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "What are Newtonian and Non-Newtonian Fluids and What are the Differences? – What Is Piping",
+      "url": "https://whatispiping.com/newtonian-and-non-newtonian-fluids-differences",
+      "dominio": "whatispiping.com",
+      "trecho": "What are Non-Newtonian Fluids? Shear-Thinning or Pseudoplastic Behavior: These fluids become less viscous as the shear rate increases. Ketchup is a classic example. In simple terms, it becomes thinner and flows more easily when subjected to higher shear forces. [...] Examples of pseudoplastic fluids include ketchup and yogurt. When you pour or squeeze these substances, they flow more easily due to the decrease in viscosity caused by the applied shear force. This characteristic is particularly useful in the food industry, where it allows for easy dispensing and consumption of products. [...] Examples of Non-Newtonian Fluids - Ketchup: Ketchup is a classic example of a shear-thinning fluid. When you squeeze a bottle or tap it, the ketchup becomes less viscous and flows more easily. This behavior is reversed when the shear force is removed, and it returns to its thicker state.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Por que o ketchup emperra na garrafa?",
+    "gancho_tela": "Ketchup travado",
+    "assunto_visual": "a glass ketchup bottle",
+    "gancho_imagem_prompt": "a glass ketchup bottle filled with red ketchup",
+    "cenas": [
+      {
+        "fala": "Sabe por que o ketchup de tomate comercial se comporta de um jeito tão estranho?",
+        "tela": "Comportamento estranho",
+        "imagem_prompt": "a glass ketchup bottle standing upright"
+      },
+      {
+        "fala": "Ele é classificado cientificamente como um fluido não newtoniano.",
+        "tela": "Fluido não newtoniano",
+        "imagem_prompt": "a glass ketchup bottle with red ketchup inside"
+      },
+      {
+        "fala": "Quando ele está em repouso, partículas suspensas criam ligações internas.",
+        "tela": "Partículas em repouso",
+        "imagem_prompt": "red ketchup resting inside a glass bottle close up"
+      },
+      {
+        "fala": "Essas ligações geram alta viscosidade e impedem o fluxo.",
+        "tela": "Alta viscosidade",
+        "imagem_prompt": "thick red ketchup stuck at the neck of a glass bottle"
+      },
+      {
+        "fala": "Mas a viscosidade diminui quando ele é agitado ou sacudido.",
+        "tela": "Sacoleje para sair",
+        "imagem_prompt": "a glass ketchup bottle with red sauce"
+      }
+    ],
+    "fechamento_fala": "Você bate na garrafa ou usa uma faca?",
+    "fechamento_tela": "Como você *tira*?",
+    "titulo": "Por que o ketchup não sai da garrafa?",
+    "descricao": "O ketchup comercial é um fluido não newtoniano cuja viscosidade diminui quando é agitado ou sacudido.",
+    "pergunta": "Você bate no fundo da garrafa? 👇",
+    "hashtags": [
+      "ketchup",
+      "ciencia",
+      "curiosidades",
+      "comida"
+    ],
+    "produto": "",
+    "descricao_final": "O ketchup comercial é um fluido não newtoniano cuja viscosidade diminui quando é agitado ou sacudido.\n\nFontes:\n• snubber.ai — https://snubber.ai/engineering-interview-questions/fluid-mechanics-ketchup-bottle\n• comsol.com — https://www.comsol.com/blogs/non-newtonian-fluids-the-pouring-ketchup-quandary\n• biologyinsights.com — https://biologyinsights.com/is-ketchup-a-non-newtonian-fluid\n• whatispiping.com — https://whatispiping.com/newtonian-and-non-newtonian-fluids-differences\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#ketchup #ciencia #curiosidades #comida",
+    "serie": "Arquivo Cozinha"
+  },
+  "duracao_estimada": 29,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-19T14:56:48.688Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-19T14:59:17.624Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- duração es"
+    },
+    {
+      "ts": "2026-12-19T14:59:32.527Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- revisor: c"
+    },
+    {
+      "ts": "2026-12-19T14:59:37.466Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-19T14:59:37.468Z",
+      "acao": "guardada"
+    },
+    {
+      "ts": "2026-12-19T14:59:37.468Z",
+      "acao": "guardada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: cena 1: Trocar a fala por uma formulação mais conversacional, pois soa como enciclopédia."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: cena 1: Trocar a fala por uma formulação mais conversacional, pois soa como enciclopédia."
+    ],
+    "correcoes": 2,
+    "em": "2026-12-19T14:59:37.466Z"
+  },
+  "versao": 3
+}

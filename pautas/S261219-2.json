@@ -1,0 +1,209 @@
+{
+  "id": "S261219-2",
+  "criada_em": "2026-12-19T14:56:48.688Z",
+  "status": "aprovada",
+  "tema": "As papilas gustativas dos bagres",
+  "categoria": "animais",
+  "nota": 9,
+  "ideia": {
+    "tema": "As papilas gustativas dos bagres",
+    "categoria": "animais",
+    "fato": "Os peixes da família dos bagres possuem papilas gustativas espalhadas por toda a superfície do corpo externo, funcionando literalmente como línguas nadadoras.",
+    "por_que_surpreende": "Enquanto os humanos sentem o gosto apenas na boca, um bagre pode 'provar' a comida e compostos químicos na água simplesmente encostando neles com a pele.",
+    "busca": "catfish taste buds all over body skin biology",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Os peixes da família dos bagres possuem taste buds (botões gustativos) espalhados pela superfície de todo o corpo externo, incluindo pele, nadadeiras e barbilhões.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 6,
+        "primaria": false
+      },
+      {
+        "texto": "Essa distribuição ampla de receptores transforma o corpo do bagre em um grande aparelho sensorial, permitindo que ele detecte compostos químicos e ache comida sem precisar ingerir a substância.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          5,
+          6
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Essa característica serve como uma adaptação evolutiva importante para animais que vivem em águas turvas, lamacentas ou de baixa visibilidade.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          6
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Os peixes da família dos bagres possuem botões gustativos distribuídos por toda a superfície do corpo externo, incluindo pele, nadadeiras e barbilhões, funcionando como uma grande superfície de detecção química em ambientes de baixa visibilidade.",
+    "ressalvas": "A expressão 'línguas nadadoras' é uma metáfora encontrada em algumas descrições populorizadas e anatômicas comparativas, mas as fontes tratam formalmente de botões gustativos (taste buds) espalhados pelo corpo e não de órgãos em formato ou função literal de língua.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre os bagres terem botões gustativos em todo o corpo está amplamente confirmado pelas fontes científicas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Does Catfish Have Scales? What Covers Their Skin Instead? - Biology Insights",
+      "url": "https://biologyinsights.com/does-catfish-have-scales-what-covers-their-skin-instead",
+      "dominio": "biologyinsights.com",
+      "trecho": "A Fish That Tastes With Its Entire Body Catfish have been described as “swimming tongues” because taste buds are distributed across their entire external body surface, not just inside their mouths.9PubMed. The taste system of the channel catfish: from biophysics to behavior Their barbels, the whisker-like appendages around their mouths, are particularly dense with these receptors. Under electron microscopy, the taste buds on catfish barbels appear as small conical elevations protruding from the surface skin.10PubMed. [...] Surface morphology of taste buds in catfish barbels The catfish taste system is actually organized into two distinct networks. One network, controlled by the facial nerve, covers all the taste buds on the external body skin, the lips, and the front part of the mouth. A second network, controlled by different cranial nerves, serves the taste buds in the back of the mout",
+      "completo": "Most catfish species have no scales at all. Their skin is bare, smooth, and coated in a thick layer of mucus that serves as their primary protective barrier against the outside world. This makes catfish unusual among bony fish, the vast majority of which are covered in overlapping scales. The explanation turns out to be genetic, and the alternatives catfish have evolved in place of scales are, in some ways, more interesting than scales themselves. Why Catfish Lost Their Scales Catfish belong to the order Siluriformes, a group of more than 3,000 species found on every continent except Antarctica. Ancestral fish in this lineage once had scales, but at some point during their evolutionary history, catfish lost the genetic instructions needed to build them. When researchers sequenced the genome of the channel catfish, they found the answer in a family of genes called secretory calcium-binding phosphoproteins, or SCPPs. These genes are responsible for producing the proteins that mineralize into hard, flat scales in other fish. The channel catfish genome is missing several of these genes entirely, and two in particular, SCPP1 and SCPP5, appear to be the critical ones. Both genes are present in every scaled fish species examined but absent from all scaleless catfish species studied. When researchers compared catfish genomes to those of scaled relatives like zebrafish, the pattern held up consistently: scaled fish had SCPP1 and SCPP5, and scaleless fish did not. Even within catfish, the distinction holds. Armored catfish (a group discussed below) that do have bony plates retain at least one of these two genes, further supporting their role in building hard external structures.1PubMed Central. The channel catfish genome sequence provides insights into the evolution of scale formation in teleosts The loss was not a random accident. It appears to be a stable evolutionary deletion, meaning catfish lineages have thrived for millions of years without scales, suggesting the trade-off worked in their favor. The Exception That Proves the Rule Not every catfish is smooth-skinned. A significant subset of catfish species are covered in hard, bony plates called scutes. If you have ever kept a pleco (the common algae-eating fish in home aquariums) or a Corydoras, you have seen these firsthand. These fish feel distinctly armored when you handle them, and their body covering looks and functions nothing like the thin, flexible scales of a trout or bass. Scutes are structurally complex. In the common pleco, each scute consists of three distinct portions, and each portion is built from multiple layers of bone tissue, including lamellar bone and secondary osteons.2PubMed Central. Microstructural architecture of the bony scutes, spine, and rays of the bony fins in the common pleco (Hypostomus plecostomus) In Corydoras species, the scutes develop differently from typical fish scales. Instead of forming from a standard dermal papilla the way a scale would, scute formation involves fibroblast-like cells that congregate in the dermis and remodel existing collagen bundles into bony material. As the scute matures, a highly mineralized outer layer forms on the surface.3PubMed. Development and fine structure of the bony scutes in Corydoras arcuatus (Siluriformes, callichthyidae) These scutes often carry small tooth-like structures called odontodes on their surface. In Corydoras aeneus, odontodes consist of a dentine cone capped with a hypermineralized substance, sitting on a bony pedicel attached to the scute by a ligament. They have a pulp cavity, but unlike mammalian teeth, the cavity lacks nerves and blood vessels.4Acta Zoologica. Structure and Development of the Odontodes in an Armoured Catfish, Corydoras aeneus (Siluriformes, Callichthyidae) These tiny dermal teeth give armored catfish a sandpaper-like texture and provide an additional layer of physical defense. It is worth noting that scutes and odontodes are not modified scales. They represent a separate e"
+    },
+    {
+      "n": 2,
+      "titulo": "Which Animal Has the Most Taste Buds? - Biology Insights",
+      "url": "https://biologyinsights.com/which-animal-has-the-most-taste-buds",
+      "dominio": "biologyinsights.com",
+      "trecho": "The Animal with the Most Taste Buds The champion for the highest number of taste buds is the Catfish, a group of species belonging to the order Siluriformes. These fish possess a massive number of taste receptors, ranging from 100,000 to over 175,000, depending on the species and size. This count far exceeds that of any other known animal. Unusually, its taste receptors are not confined to the mouth cavity but are spread across a much larger surface area of the body. [...] How the Taste Champion Uses Its Receptors The Catfish’s anatomy has evolved to transform its entire body into a highly efficient sensory apparatus, often described as a “swimming tongue.” While taste buds are present inside the mouth, they are also densely distributed across the skin, fins, and especially the whiskers, known as barbels. This widespread distribution allows the fish to “taste” chemical cues in the enviro",
+      "completo": "Taste buds are specialized chemoreceptors that allow animals to detect dissolved chemical compounds, which the brain interprets as taste. This sensory system is fundamental for survival, helping creatures identify safe food sources and avoid toxic substances. The ability to taste varies significantly across the animal kingdom, reflecting diverse diets and environments, leading to fascinating adaptations. The Animal with the Most Taste Buds The champion for the highest number of taste buds is the Catfish, a group of species belonging to the order Siluriformes. These fish possess a massive number of taste receptors, ranging from 100,000 to over 175,000, depending on the species and size. This count far exceeds that of any other known animal. Unusually, its taste receptors are not confined to the mouth cavity but are spread across a much larger surface area of the body. How the Taste Champion Uses Its Receptors The Catfish’s anatomy has evolved to transform its entire body into a highly efficient sensory apparatus, often described as a “swimming tongue.” While taste buds are present inside the mouth, they are also densely distributed across the skin, fins, and especially the whiskers, known as barbels. This widespread distribution allows the fish to “taste” chemical cues in the environment without needing to physically ingest a substance. This unique system is an adaptation to the Catfish’s preferred habitat, which often consists of muddy, murky, or low-light waters where visibility is severely limited. As bottom-dwelling scavengers and hunters, they rely on chemical sensing rather than sight to locate prey and identify food. The sensory cells in the barbels detect minute traces of amino acids and other molecules released by potential food sources, guiding the fish to its next meal. The sheer number of receptors provides high sensitivity, allowing the fish to detect food from a greater distance and pinpoint its exact location. Taste Bud Counts Across the Animal Kingdom The Catfish’s high count highlights the diverse pressures of evolution compared to other species. For instance, the average human possesses between 5,000 and 10,000 taste buds, all concentrated on the tongue and oral cavity. Certain large herbivores possess a significantly higher number, reflecting their need to distinguish between safe and toxic plants. A cow, for example, has approximately 25,000 taste buds, which aids in selecting nutritious grasses and avoiding harmful vegetation. The number of receptors drops sharply in other phyla, demonstrating that a high count is not necessary for effective chemical sensing. Birds, which often swallow food whole, have a low count; chickens have only around 30 to 360 taste buds. Insects, such as flies and butterflies, use gustatory sensilla instead of taste buds. These specialized chemoreceptors are located on various parts of the body, including their feet, allowing a fly to “taste” a surface simply by landing on it."
+    },
+    {
+      "n": 3,
+      "titulo": "Biology:Channel catfish - HandWiki",
+      "url": "https://handwiki.org/wiki/Biology:Channel_catfish",
+      "dominio": "handwiki.org",
+      "trecho": "Biology:Channel catfish Characteristics Their nostril pits (nares) contain sense organs with high concentrations of olfactory receptors.[\\[15\\]]( cite note-15) In channel catfish, these organs are sensitive enough to detect several amino acids at about one part per 100 million in water. Also, the channel catfish has taste buds distributed over the surface of its entire body. These buds are especially concentrated on the four pairs of barbels (whiskers) surrounding the mouth, which have about 25 buds per square millimeter. [...] Ecology Feeding Catfish have a well-developed taste perception and are called \"swimming tongues\" due to the presence of taste buds all over the skin and inside the oropharyngeal cavity. Specifically, they have high sensitivity to amino acids, which explains their unique communication methods as follows. The catfish has a facial taste system that is extremely respo",
+      "completo": "Biology:Channel catfish : Species of fish Short description Channel catfish Least Concern (IUCN 3.1)[\\[1\\]]( cite note-iucn status 12 November 2021-1) Secure ( NatureServe)[\\[2\\]]( cite note-NS-2) Scientific classification edit Kingdom:Animalia Phylum:Chordata Class:Actinopterygii Order:Siluriformes Family:Ictaluridae Genus: Ictalurus Species: I. punctatus Binomial name Ictalurus punctatus (Rafinesque, 1818) Distribution map Synonyms The channel catfish ( Ictalurus punctatus ), known informally as the \"channel cat\", is a species of catfish native to North America. They are North America's most abundant catfish species, and the official state fish of Kansas, Missouri, Nebraska and Tennessee. The channel catfish is the most fished species of catfish in the United States, with around 8 million anglers angling them per year. The popularity of channel catfish for food has contributed to the rapid expansion of this species' aquaculture in the United States.[\\[3\\]]( cite note-Carlander-3)[\\[4\\]]( cite note-:3-4) It has also been widely introduced to Europe, Asia and South America, and many countries consider it an invasive species.[\\[5\\]]( cite note-5)[\\[6\\]]( cite note-6)[\\[7\\]]( cite note-7) Evolution The channel catfish appears to be a rather old species that has persisted for nearly 20 million years, as fossil remains assigned to it are abundant in numerous geological formations of central North America from the Miocene onwards. Fossil remains of the channel catfish are known from the Sheep Creek, Runningwater, Valentine, Ogallala, Ash Hollow and Seymour Formations of the United States. The oldest of these remains are known from the Middle Miocene of South Dakota.[\\[8\\]]( cite note-:6-8)[\\[9\\]]( cite note-9) These remains were initially assigned to their own extinct species, \" Ictalurus decorus \" Smith, 1961, but later studies have found these remains to fall within the range of morphological variation of the modern channel catfish, and it has thus been synonymized with it.[\\[8\\]]( cite note-:6-8)[\\[10\\]]( cite note-10) Distribution and habitat Channel catfish Channel catfish are native to the Nearctic realm and are widely distributed in southern Canada, the eastern and northern United States, and parts of northern Mexico. They have an extensive native range consisting of almost all of the United States west of the Appalachian Mountains and east of the Rocky Mountains, roughly following the Mississippi River Basin. They are also native to peninsular Florida. They have also been widely introduced to Atlantic-draining rivers east of the Appalachians and Pacific-draining rivers west of the Rockies, giving them a continent-spanning range. Although they are officially considered introduced to this region, it has been suggested that they may also be native to the Atlantic-draining rivers from the Susquehanna south to the Neuse.[\\[11\\]]( cite note-:7-11) Its range in southern Canada includes the Great Lakes (excluding Lake Superior) and parts of the Quebec, Ontario, and Manitoba provinces.[\\[12\\]]( cite note-12) They have also been introduced into some waters of the Czech Republic and Romania, as well as parts of Malaysia and Indonesia.[\\[13\\]]( cite note-umich-13) This species thrives in rivers, reservoirs, lakes, and ponds. Channel catfish are cavity nesters, which means that they lay their eggs in crevices, hollows, or debris to protect them from swift currents.[\\[14\\]]( cite note-14) Characteristics Channel catfish have a well developed sense of smell and taste. Their nostril pits (nares) contain sense organs with high concentrations of olfactory receptors.[\\[15\\]]( cite note-15) In channel catfish, these organs are sensitive enough to detect several amino acids at about one part per 100 million in water. Also, the channel catfish has taste buds distributed over the surface of its entire body. These buds are especially concentrated on the four pairs of barbels (whiskers) surrounding the mouth, which have about 25 buds per square mil"
+    },
+    {
+      "n": 4,
+      "titulo": "Marine Catfish Can Taste With Their Whole Body",
+      "url": "https://funfactz.com/animals/marine-catfish-can-taste-with-any-part",
+      "dominio": "funfactz.com",
+      "trecho": "A marine catfish can taste with any part of its body. Marine Catfish: The Fish That Tastes With Its Entire Body Imagine being able to taste your surroundings just by swimming through them. That's exactly what marine catfish do every day. These remarkable fish have taste buds distributed across their entire external body surface—not just in their mouth like most animals, but covering their skin from head to tail. [...] A Molecular Marvel Scientists have identified eight different taste receptor genes in channel catfish, including five type I and three type II receptors. These receptors are expressed not just in the obvious places like barbels, but throughout taste buds embedded in the skin across the entire body. [...] The neural pathways processing all this taste information are equally impressive. Catfish have dedicated gustatospinal pathways—nerve circuits running from taste buds down ",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "https://enviroliteracy.org/animals/what-animal-has-the-best-sense-of-taste/",
+      "url": "https://enviroliteracy.org/animals/what-animal-has-the-best-sense-of-taste",
+      "dominio": "enviroliteracy.org",
+      "trecho": "While humans might consider themselves connoisseurs, capable of discerning subtle nuances in flavor, the true champion of taste perception is often overlooked: the catfish. These bottom-dwelling scavengers possess an astonishing number of taste buds – upwards of 175,000 – distributed not just in their mouths, but all over their bodies! This unique adaptation allows them to “taste” their environment, detecting potential food sources even from considerable distances. [...] Catfish: Masters of Aquatic Gustation Their taste buds aren’t confined to the mouth; they are distributed across their entire body surface, including their barbels (whisker-like appendages). This allows them to effectively “taste” the water around them, detecting the presence of amino acids and other compounds released by potential food sources, even at a distance. Imagine tasting your surroundings with your whole body –",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Do catfish really have over 27,000 taste buds across their bodies? · Unanswered",
+      "url": "https://unanswered.io/guide/catfish-over-27000-taste-buds-entire-body",
+      "dominio": "unanswered.io",
+      "trecho": "A catfish does not have to put food in its mouth before its sensory system can tell that something edible is nearby. Taste receptors are spread over the skin, fins, belly, tail and whisker-like barbels, while the nostrils detect dissolved chemicals at greater distances.[\\[1\\]]( ref-1) That combination turns the fish's body into a large chemical-sensing surface, an especially useful adaptation for an animal that often feeds where vision is limited. [...] Catfish really can taste with their bodies The unusual part is not simply the number of receptors. It is where they are located. In humans, taste buds are associated with the mouth, but catfish have taste receptors distributed over their external body surface.[\\[1\\]]( ref-1) [...] The receptors occur on areas including the fins, belly, tail and skin, with especially high concentrations on the barbels, the whisker-like structures around th",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Catfish Basics #166—Understanding Catfish Senses with Keith “Catfish” Sutton - Catfish Now",
+      "url": "https://catfishnow.com/catfish-basics-166-understanding-catfish-senses-with-keith-catfish-sutton",
+      "dominio": "catfishnow.com",
+      "trecho": "Catfish have excellent senses of sight and smell, their whiskers and skin are covered with sensitive taste buds, and while they have no external ears, specialized body structures allow them to hear quite well. [...] Catfish Basics 166—Understanding Catfish Senses with Keith “Catfish” Sutton Taste A catfish just six inches long has more than a quarter million taste buds scattered over its skin. On a giant blue cat or flathead, taste buds number in the millions. At least 5,000 cover each square centimeter of skin, with the densest concentrations on the gill rakers and whiskers (barbels). Taste buds cover the fins, back, belly, sides and tail. If you were a catfish, you could taste pizza just by sitting on it.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "Esse peixe sente gosto no corpo todo.",
+    "gancho_tela": "Gosto no corpo todo",
+    "assunto_visual": "a catfish",
+    "gancho_imagem_prompt": "a catfish swimming underwater in a river",
+    "cenas": [
+      {
+        "fala": "Os bagres têm sensores de sabor espalhados pela superfície de todo o corpo externo.",
+        "tela": "Sensores de sabor no corpo",
+        "imagem_prompt": "a close up of a catfish skin showing texture"
+      },
+      {
+        "fala": "Isso inclui a pele, as nadadeiras e os barbilhões.",
+        "tela": "Pele, nadadeiras e barbilhões",
+        "imagem_prompt": "a catfish showing its fins and barbels"
+      },
+      {
+        "fala": "Essa distribuição transforma o corpo do bagre em um grande aparelho sensorial.",
+        "tela": "Grande aparelho sensorial",
+        "imagem_prompt": "a catfish swimming in murky water"
+      },
+      {
+        "fala": "Assim, ele detecta compostos químicos e acha comida sem precisar ingerir a substância.",
+        "tela": "Acha comida sem ingerir",
+        "imagem_prompt": "a catfish searching for food in the river mud"
+      },
+      {
+        "fala": "Tudo isso é uma adaptação para águas turvas, lamacentas ou de baixa visibilidade.",
+        "tela": "Aguas turvas e lamacentas",
+        "imagem_prompt": "a catfish in dark muddy water"
+      }
+    ],
+    "fechamento_fala": "Já imaginou achar comida só encostando a pele?",
+    "fechamento_tela": "Achar comida encostando a pele?",
+    "titulo": "O peixe que tem paladar no corpo todo!",
+    "descricao": "Os bagres possuem botões gustativos por todo o corpo externo, funcionando como um grande sensor para achar comida em águas turvas.",
+    "pergunta": "Você teria coragem de tocar em um bagre? 👇",
+    "hashtags": [
+      "bagre",
+      "peixes",
+      "curiosidades",
+      "biologia"
+    ],
+    "produto": "",
+    "descricao_final": "Os bagres possuem botões gustativos por todo o corpo externo, funcionando como um grande sensor para achar comida em águas turvas.\n\nFontes:\n• biologyinsights.com — https://biologyinsights.com/which-animal-has-the-most-taste-buds\n• handwiki.org — https://handwiki.org/wiki/Biology:Channel_catfish\n• funfactz.com — https://funfactz.com/animals/marine-catfish-can-taste-with-any-part\n• enviroliteracy.org — https://enviroliteracy.org/animals/what-animal-has-the-best-sense-of-taste\n• unanswered.io — https://unanswered.io/guide/catfish-over-27000-taste-buds-entire-body\n• catfishnow.com — https://catfishnow.com/catfish-basics-166-understanding-catfish-senses-with-keith-catfish-sutton\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#bagre #peixes #curiosidades #biologia",
+    "serie": "Arquivo Bicho"
+  },
+  "duracao_estimada": 32,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-19T14:56:48.688Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-19T14:58:43.627Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- fala com c"
+    },
+    {
+      "ts": "2026-12-19T14:58:58.227Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- revisor: c"
+    },
+    {
+      "ts": "2026-12-19T14:59:02.854Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-19T14:59:37.468Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-19T14:59:37.468Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 2,
+    "em": "2026-12-19T14:59:02.854Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-19T14:59:37.468Z",
+  "producao_pedida": "2026-12-19T14:59:37.468Z"
+}
