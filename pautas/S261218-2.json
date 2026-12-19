@@ -1,7 +1,7 @@
 {
   "id": "S261218-2",
   "criada_em": "2026-12-18T15:42:48.957Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "O Ano Sem Verão de 1816",
   "categoria": "história",
   "nota": 9.3,
@@ -188,6 +188,18 @@
     {
       "ts": "2026-12-18T15:52:54.877Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-19T22:06:25.535Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-19T22:06:25.545Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-19T22:06:25.552Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -201,5 +213,67 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-18T15:52:54.877Z",
-  "producao_pedida": "2026-12-18T15:52:54.877Z"
+  "producao_pedida": "2026-12-18T15:52:54.877Z",
+  "serie_numero": 4,
+  "video": {
+    "produzido_em": "2026-12-19T22:06:25.535Z",
+    "duracao": 29.566667,
+    "tamanho_mb": 6.9,
+    "file_id": "BAACAgEAAxkDAAICK2sm_-FiJ6d-kat5Lb7qs-gfp4KxAAJOCQACVRo5RdUKCZcrYyMdPQQ",
+    "telegram_msg": 555,
+    "prompts": [
+      "a massive volcano erupting with ash and smoke rising into the sky",
+      "the volcano Tambora erupting violently with dark ash clouds filling the sky",
+      "a thick layer of volcanic gas and sulfur particles spreading across the sky from above",
+      "sunlight struggling to pass through a heavy grey cloud layer covering the globe",
+      "a snowy landscape with trees covered in heavy winter snow during daytime"
+    ],
+    "minutos_producao": 4.3,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-saltitante.mp3",
+      "id": "propria-saltitante",
+      "titulo": "Sabia Não? — saltitante",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "volcano, volcanic eruption, Stromboli, Sicily, Italy, lava, lava fountain, crater, ash plume, smoke, night, landscape, mountain, nature, geology, Aeolian Islands, red glow, dramatic sky, active volcano, fire",
+        "autor": "Pixabay / Wolfgang_Hasselmann",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sicily-volcano-nature-landscape-9963439/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Wolfgang_Hasselmann"
+      },
+      {
+        "imagem": "cena 1",
+        "titulo": "volcano-eruption-calbuco-chile-17__880",
+        "autor": "Andiseño Estudio",
+        "licenca": "pdm",
+        "pagina": "https://www.flickr.com/photos/99887996@N02/17255750261",
+        "acervo": "flickr"
+      },
+      {
+        "imagem": "cena 2",
+        "titulo": "volcano, lava, eruption, crater, magma, molten, fire, heat, geology, landscape, nature, smoke, glow, night, dark, rock, fissure, hazard, dramatic, iceland",
+        "autor": "Pixabay / Gylfi",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/volcano-lava-iceland-nature-7396466/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Gylfi"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-19T22:06:25.545Z"
+  },
+  "mensagens": [
+    555
+  ]
 }

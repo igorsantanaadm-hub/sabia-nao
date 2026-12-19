@@ -339,3 +339,5 @@
 {"video_id":"S261211-2","data":"2026-12-19T22:00:54.321Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DhJWfQItmyw/","agendada":true,"titulo":"Por que a luz amarela tem número menor em Kelvin?"}
 {"video_id":"S261211-2","data":"2026-12-19T22:01:04.497Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/30227150996869502/","agendada":true,"titulo":"Por que a luz amarela tem número menor em Kelvin?"}
 {"video_id":"S261215-2","data":"2026-12-19T22:01:07.425Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-21T22:00:00.000Z","titulo":"Como as plantas carnívoras digerem presas?"}
+{"video_id":"S261218-2","data":"2026-12-19T22:06:25.536Z","status":"aguardando_aprovacao","categoria":"história","duracao":29.566667,"gancho":"Se um vulcão apagar o sol...","titulo":"O ano em que o verão sumiu","cenas":4,"imagens":5,"minutos_producao":4.3,"trilha":"propria-saltitante.mp3"}
+{"video_id":"S261218-2","data":"2026-12-19T22:06:25.545Z","status":"aprovado","titulo":"O ano em que o verão sumiu","duracao":29.566667,"categoria":"história"}
