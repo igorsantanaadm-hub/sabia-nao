@@ -142,7 +142,7 @@
       {
         "fala": "Eles acharam que a baía era a foz de um grande rio e batizaram o local com esse nome.",
         "tela": "Rio de Janeiro",
-        "imagem_prompt": "calm water flowing into a large coastal bay surrounded by green hills"
+        "imagem_prompt": "a large coastal bay surrounded by green hills and calm water"
       },
       {
         "fala": "Mas historiadores apontam que na época a palavra rio era usada de forma ampla para qualquer corpo d'água.",
@@ -195,6 +195,10 @@
     {
       "ts": "2026-12-20T13:08:59.705Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: pessoa real aparecendo no navio · imagem com defeito depois da conferência: cena 2: mao do capitao d)"
+    },
+    {
+      "ts": "2026-12-20T13:24:12.868Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 2: luneta mal posicionada flutuando no rosto, duplicacao bizarra de capitao menor ao fundo · imagem com)"
     }
   ],
   "revisor": {
@@ -208,16 +212,18 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-19T14:59:37.467Z",
-  "producao_pedida": "2026-12-20T13:08:59.705Z",
+  "producao_pedida": "2026-12-20T13:24:12.868Z",
   "serie_numero": 5,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "imagem com defeito depois da conferência: cena 1: pessoa real aparecendo no navio",
-      "imagem com defeito depois da conferência: cena 2: mao do capitao deformada segurando o telescopio",
-      "imagem com defeito depois da conferência: cena 4: presenca de letras e palavras visiveis"
+      "imagem com defeito depois da conferência: cena 2: luneta mal posicionada flutuando no rosto, duplicacao bizarra de capitao menor ao fundo",
+      "imagem com defeito depois da conferência: cena 4: letras e palavras visíveis",
+      "no vídeo: A imagem da cena 3 mostra rochas no mar e não uma baía aos 14 segundos."
     ],
-    "trocas": [],
+    "trocas": [
+      "cena 3: a large coastal bay surrounded by green hills and calm water"
+    ],
     "sem_acervo": false
   }
 }
