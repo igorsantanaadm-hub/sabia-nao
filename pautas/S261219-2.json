@@ -196,6 +196,10 @@
     {
       "ts": "2026-12-20T13:15:47.748Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: apareceu um peixe com escamas em vez de um bagre sem escamas, peixe com escamas no lugar de catfish)"
+    },
+    {
+      "ts": "2026-12-20T13:28:49.947Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: mostra olho de peixe em vez da pele texturizada de um peixe-gato)"
     }
   ],
   "revisor": {
@@ -209,12 +213,12 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-19T14:59:37.468Z",
-  "producao_pedida": "2026-12-20T13:15:47.748Z",
+  "producao_pedida": "2026-12-20T13:28:49.947Z",
   "serie_numero": 18,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "imagem com defeito depois da conferência: cena 1: apareceu um peixe com escamas em vez de um bagre sem escamas, peixe com escamas no lugar de catfish"
+      "imagem com defeito depois da conferência: cena 1: mostra olho de peixe em vez da pele texturizada de um peixe-gato"
     ],
     "trocas": [],
     "sem_acervo": false
