@@ -341,3 +341,7 @@
 {"video_id":"S261215-2","data":"2026-12-19T22:01:07.425Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-21T22:00:00.000Z","titulo":"Como as plantas carnívoras digerem presas?"}
 {"video_id":"S261218-2","data":"2026-12-19T22:06:25.536Z","status":"aguardando_aprovacao","categoria":"história","duracao":29.566667,"gancho":"Se um vulcão apagar o sol...","titulo":"O ano em que o verão sumiu","cenas":4,"imagens":5,"minutos_producao":4.3,"trilha":"propria-saltitante.mp3"}
 {"video_id":"S261218-2","data":"2026-12-19T22:06:25.545Z","status":"aprovado","titulo":"O ano em que o verão sumiu","duracao":29.566667,"categoria":"história"}
+{"video_id":"S261214-2","data":"2026-12-20T13:00:57.387Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DhK9e-7BlW2/","agendada":true,"titulo":"Para onde as vacas olham no pasto?"}
+{"video_id":"S261214-2","data":"2026-12-20T13:01:07.601Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/30020155417579924/","agendada":true,"titulo":"Para onde as vacas olham no pasto?"}
+{"video_id":"S261215-1","data":"2026-12-20T13:01:13.323Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-22T13:00:00.000Z","titulo":"O animal mais barulhento do mundo para o seu tamanho"}
+{"video_id":"S261215-1","data":"2026-12-20T13:01:14.488Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-22T13:00:00.000Z","titulo":"O animal mais barulhento do mundo para o seu tamanho"}
