@@ -1,0 +1,969 @@
+{
+  "id": "C261220",
+  "formato": "compilado",
+  "criada_em": "2026-12-20T20:18:28.449Z",
+  "status": "para_subir",
+  "semana": "14 a 20/12",
+  "tema": "Compilado da semana 14 a 20/12",
+  "curiosidades": [
+    {
+      "n": 1,
+      "pauta": "S261119-2",
+      "tema": "A força da mordida dos crocodilos",
+      "ao_ar": "2026-12-13T22:00:00.000Z"
+    },
+    {
+      "n": 2,
+      "pauta": "S261208-2",
+      "tema": "O congelamento das Cataratas do Niágara",
+      "ao_ar": "2026-12-14T13:00:00.000Z"
+    },
+    {
+      "n": 3,
+      "pauta": "S261118-2",
+      "tema": "A origem da borracha de apagar",
+      "ao_ar": "2026-12-14T22:00:00.000Z"
+    },
+    {
+      "n": 4,
+      "pauta": "S261119-1",
+      "tema": "A fruta que não é baga",
+      "ao_ar": "2026-12-15T13:00:00.000Z"
+    },
+    {
+      "n": 5,
+      "pauta": "S261121-1",
+      "tema": "A temperatura interna da Terra",
+      "ao_ar": "2026-12-15T22:00:00.000Z"
+    },
+    {
+      "n": 6,
+      "pauta": "S261121-2",
+      "tema": "A menor distância entre os EUA e a Rússia",
+      "ao_ar": "2026-12-16T13:00:00.000Z"
+    },
+    {
+      "n": 7,
+      "pauta": "S261125-2",
+      "tema": "A audição das grilos",
+      "ao_ar": "2026-12-16T22:00:00.000Z"
+    },
+    {
+      "n": 8,
+      "pauta": "S261128-3",
+      "tema": "A antiguidade do jogo de xadrez",
+      "ao_ar": "2026-12-17T13:00:00.000Z"
+    },
+    {
+      "n": 9,
+      "pauta": "S261211-1",
+      "tema": "A respiração das baleias e a expiração",
+      "ao_ar": "2026-12-18T00:09:05.000Z"
+    },
+    {
+      "n": 10,
+      "pauta": "S261209-1",
+      "tema": "O planeta que chove vidro de lado",
+      "ao_ar": "2026-12-18T13:00:00.000Z"
+    },
+    {
+      "n": 11,
+      "pauta": "S261209-2",
+      "tema": "A força de sustentação das formigas",
+      "ao_ar": "2026-12-18T22:01:06.000Z"
+    },
+    {
+      "n": 12,
+      "pauta": "S261210-1",
+      "tema": "A reprodução dos pinguins e as pedras",
+      "ao_ar": "2026-12-19T13:00:00.000Z"
+    },
+    {
+      "n": 13,
+      "pauta": "S261211-2",
+      "tema": "A temperatura e a cor das lâmpadas LED",
+      "ao_ar": "2026-12-19T22:00:47.000Z"
+    },
+    {
+      "n": 14,
+      "pauta": "S261214-2",
+      "tema": "O sentido magnético das vacas",
+      "ao_ar": "2026-12-20T13:00:00.000Z"
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Um planeta onde chove vidro de lado e a mordida mais forte do mundo: as curiosidades da semana estão aqui.",
+    "gancho_tela": "As curiosidades da semana",
+    "gancho_imagem_prompt": "Close-up of an ancient chess game as the clear main subject, An ancient wooden chess board with carved pieces on a stone table",
+    "gancho_assunto_visual": "an ancient chess game",
+    "gancho_origem": {
+      "pauta": "S261128-3",
+      "imagem": 0,
+      "prompt": "Close-up of an ancient chess game as the clear main subject, An ancient wooden chess board with carved pieces on a stone table"
+    },
+    "assunto_visual": "",
+    "capitulos": [
+      {
+        "curiosidade": 10,
+        "pauta": "S261209-1",
+        "titulo": "Chuva de vidro em planeta distante",
+        "titulo_original": "O planeta onde chove vidro de lado a 8.690 km/h",
+        "ponte": ""
+      },
+      {
+        "curiosidade": 1,
+        "pauta": "S261119-2",
+        "titulo": "A mordida mais forte do mundo",
+        "titulo_original": "A mordida mais forte de um animal vivo!",
+        "ponte": "Essa próxima parece mentira."
+      },
+      {
+        "curiosidade": 6,
+        "pauta": "S261121-2",
+        "titulo": "Ilhas vizinhas com vinte e uma horas de diferença",
+        "titulo_original": "As ilhas vizinhas com vinte e uma horas de",
+        "ponte": "Vamos para o outro lado do mundo."
+      },
+      {
+        "curiosidade": 4,
+        "pauta": "S261119-1",
+        "titulo": "O morango não é uma baga",
+        "titulo_original": "O morango não é uma baga!",
+        "ponte": "Agora uma sobre o que você come."
+      },
+      {
+        "curiosidade": 14,
+        "pauta": "S261214-2",
+        "titulo": "O sentido magnético das vacas",
+        "titulo_original": "Para onde as vacas olham no pasto?",
+        "ponte": "Olha para onde elas olham no pasto."
+      },
+      {
+        "curiosidade": 3,
+        "pauta": "S261118-2",
+        "titulo": "Como apagavam lápis antes da borracha",
+        "titulo_original": "Como apagavam lápis antes da borracha?",
+        "ponte": "Essa é do tempo dos nossos avós."
+      },
+      {
+        "curiosidade": 12,
+        "pauta": "S261210-1",
+        "titulo": "Como os pinguins escolhem seus parceiros",
+        "titulo_original": "Como os pinguins escolhem seus parceiros com",
+        "ponte": "No mundo animal tem cada coisa."
+      },
+      {
+        "curiosidade": 5,
+        "pauta": "S261121-1",
+        "titulo": "O centro da Terra e o Sol",
+        "titulo_original": "O centro da Terra é quente como o Sol",
+        "ponte": "Descubra o calor lá no fundo."
+      },
+      {
+        "curiosidade": 9,
+        "pauta": "S261211-1",
+        "titulo": "O que é aquele jato de água da baleia",
+        "titulo_original": "O que é aquele jato de água da baleia?",
+        "ponte": "Voltando para os bichos da água."
+      },
+      {
+        "curiosidade": 13,
+        "pauta": "S261211-2",
+        "titulo": "Por que a luz amarela tem número menor em Kelvin",
+        "titulo_original": "Por que a luz amarela tem número menor em Kelvin?",
+        "ponte": "Essa vai bugar sua mente."
+      },
+      {
+        "curiosidade": 7,
+        "pauta": "S261125-2",
+        "titulo": "Onde fica o ouvido do grilo",
+        "titulo_original": "Onde fica o ouvido do grilo?",
+        "ponte": "Você nunca adivinharia onde fica."
+      },
+      {
+        "curiosidade": 11,
+        "pauta": "S261209-2",
+        "titulo": "Como as formigas conseguem carregar tanto peso",
+        "titulo_original": "Como as formigas conseguem carregar tanto peso?",
+        "ponte": "Pequenas no tamanho, gigantes na força."
+      },
+      {
+        "curiosidade": 2,
+        "pauta": "S261208-2",
+        "titulo": "As Cataratas do Niágara já congelaram",
+        "titulo_original": "As Cataratas do Niágara já congelaram?",
+        "ponte": "Para fechar, gelo e história."
+      },
+      {
+        "curiosidade": 8,
+        "pauta": "S261128-3",
+        "titulo": "A verdadeira origem do xadrez na Índia antiga",
+        "titulo_original": "A verdadeira origem do xadrez na Índia antiga",
+        "ponte": "Para terminar, uma curiosidade histórica."
+      }
+    ],
+    "cenas": [
+      {
+        "capitulo_n": 0,
+        "fala_short": "Nesse planeta o vento passa de oito mil. O exoplaneta HD cento e oitenta e nove mil setecentos e trinta e três b é um gigante gasoso.",
+        "tela": "Ventos extremos no espaço",
+        "imagem_prompt": "A deep blue exoplanet floating in the dark cold space with bright glowing stars around",
+        "assunto_visual": "an exoplanet",
+        "origem": {
+          "pauta": "S261209-1",
+          "imagem": 0,
+          "prompt": "A deep blue exoplanet floating in the dark cold space with bright glowing stars around"
+        },
+        "fala": "Nesse planeta o vento passa de oito mil. O exoplaneta HD cento e oitenta e nove mil setecentos e trinta e três b é um gigante gasoso."
+      },
+      {
+        "capitulo_n": 0,
+        "fala_short": "Ele fica a cerca de sessenta e três anos-luz de distância e tem uma cor azul profunda. Lá os ventos chegam a cerca de oito mil seiscentos e noventa quilômetros por hora.",
+        "tela": "63 anos-luz",
+        "imagem_prompt": "A glowing deep blue exoplanet isolated in the dark expanse of the universe",
+        "assunto_visual": "an exoplanet",
+        "origem": {
+          "pauta": "S261209-1",
+          "imagem": 2,
+          "prompt": "A glowing deep blue exoplanet isolated in the dark expanse of the universe"
+        },
+        "fala": "Ele fica a cerca de sessenta e três anos-luz de distância e tem uma cor azul profunda. Lá os ventos chegam a cerca de oito mil seiscentos e noventa quilômetros por hora."
+      },
+      {
+        "capitulo_n": 0,
+        "fala_short": "Com temperaturas acima de mil graus, partículas de silicato viram vapor e condensam em vidro. Isso cria a possibilidade de tempestades com chuva de vidro fundido soprada de lado.",
+        "tela": "Mais de 1.000 °C",
+        "imagem_prompt": "The glowing hot atmosphere of an exoplanet with boiling silicates inside",
+        "assunto_visual": "an exoplanet",
+        "origem": {
+          "pauta": "S261209-1",
+          "imagem": 4,
+          "prompt": "The glowing hot atmosphere of an exoplanet with boiling silicates inside"
+        },
+        "fala": "Com temperaturas acima de mil graus, partículas de silicato viram vapor e condensam em vidro. Isso cria a possibilidade de tempestades com chuva de vidro fundido soprada de lado."
+      },
+      {
+        "capitulo_n": 1,
+        "fala_short": "A mordida mais forte do mundo! Um crocodilo-de-água-salgada possui a maior força de mordida já medida em laboratório para um animal vivo.",
+        "tela": "Mordida mais forte!",
+        "imagem_prompt": "A close up of a large saltwater crocodile with its massive jaws wide open, showing sharp teeth",
+        "assunto_visual": "a saltwater crocodile",
+        "origem": {
+          "pauta": "S261119-2",
+          "imagem": 0,
+          "prompt": "A close up of a large saltwater crocodile with its massive jaws wide open, showing sharp teeth"
+        },
+        "fala": "Essa próxima parece mentira. A mordida mais forte do mundo! Um crocodilo-de-água-salgada possui a maior força de mordida já medida em laboratório para um animal vivo."
+      },
+      {
+        "capitulo_n": 1,
+        "fala_short": "Essa mordida impressionante atinge dezesseis mil quatrocentos e quatorze newtons.",
+        "tela": "16.414 newtons",
+        "imagem_prompt": "A powerful saltwater crocodile biting down with immense force on a wooden log in the water",
+        "assunto_visual": "a saltwater crocodile",
+        "origem": {
+          "pauta": "S261119-2",
+          "imagem": 2,
+          "prompt": "A powerful saltwater crocodile biting down with immense force on a wooden log in the water"
+        },
+        "fala": "Essa mordida impressionante atinge dezesseis mil quatrocentos e quatorze newtons."
+      },
+      {
+        "capitulo_n": 1,
+        "fala_short": "Isso equivale a cerca de três mil seiscentos e oitenta e nove libras-força.",
+        "tela": "3.689 libras-força",
+        "imagem_prompt": "A large saltwater crocodile showing its muscular body and powerful jaws",
+        "assunto_visual": "a saltwater crocodile",
+        "origem": {
+          "pauta": "S261119-2",
+          "imagem": 3,
+          "prompt": "A large saltwater crocodile showing its muscular body and powerful jaws"
+        },
+        "fala": "Isso equivale a cerca de três mil seiscentos e oitenta e nove libras-força."
+      },
+      {
+        "capitulo_n": 2,
+        "fala_short": "Ilhas separadas por vinte e uma horas? As Ilhas Diomedes ficam no Estreito de Bering, entre o Alasca e a Sibéria.",
+        "tela": "Ilhas com 21 horas de diferença",
+        "imagem_prompt": "Two rocky islands separated by a narrow ocean channel in the Bering Strait",
+        "assunto_visual": "the Diomede Islands",
+        "origem": {
+          "pauta": "S261121-2",
+          "imagem": 0,
+          "prompt": "Two rocky islands separated by a narrow ocean channel in the Bering Strait"
+        },
+        "fala": "Vamos para o outro lado do mundo. Ilhas separadas por vinte e uma horas? As Ilhas Diomedes ficam no Estreito de Bering, entre o Alasca e a Sibéria."
+      },
+      {
+        "capitulo_n": 2,
+        "fala_short": "Elas estão separadas por cerca de três vírgula oito quilômetros de distância. Mesmo tão perto, existe uma diferença de tempo de vinte e uma horas entre elas.",
+        "tela": "3,8 quilômetros de distância",
+        "imagem_prompt": "Two rocky islands close to each other in the ocean representing the Diomede Islands",
+        "assunto_visual": "the Diomede Islands",
+        "origem": {
+          "pauta": "S261121-2",
+          "imagem": 2,
+          "prompt": "Two rocky islands close to each other in the ocean representing the Diomede Islands"
+        },
+        "fala": "Elas estão separadas por cerca de três vírgula oito quilômetros de distância. Mesmo tão perto, existe uma diferença de tempo de vinte e uma horas entre elas."
+      },
+      {
+        "capitulo_n": 2,
+        "fala_short": "Essa diferença ocorre devido à Linha Internacional de Mudança de Data durante o horário padrão.",
+        "tela": "Linha Internacional de Mudança de Data",
+        "imagem_prompt": "A dotted international date line running through the ocean water between two rocky islands",
+        "assunto_visual": "the Diomede Islands",
+        "origem": {
+          "pauta": "S261121-2",
+          "imagem": 4,
+          "prompt": "A dotted international date line running through the ocean water between two rocky islands"
+        },
+        "fala": "Essa diferença ocorre devido à Linha Internacional de Mudança de Data durante o horário padrão."
+      },
+      {
+        "capitulo_n": 3,
+        "fala_short": "O morango não é baga! Do ponto de vista botânico, o morango não é uma baga e nem uma fruta verdadeira.",
+        "tela": "Morango não é baga?",
+        "imagem_prompt": "A fresh red strawberry on a clean white background, close up shot, vibrant colors",
+        "assunto_visual": "a fresh red strawberry",
+        "origem": {
+          "pauta": "S261119-1",
+          "imagem": 0,
+          "prompt": "A fresh red strawberry on a clean white background, close up shot, vibrant colors"
+        },
+        "fala": "Agora uma sobre o que você come. O morango não é baga! Do ponto de vista botânico, o morango não é uma baga e nem uma fruta verdadeira."
+      },
+      {
+        "capitulo_n": 3,
+        "fala_short": "Ele é classificado como um receptáculo floral, sendo um fruto acessório e agregado. Por outro lado, a banana é considerada uma baga pela botânica.",
+        "tela": "Receptáculo floral",
+        "imagem_prompt": "A close up of a fresh red strawberry showing the tiny seeds on its surface",
+        "assunto_visual": "a fresh red strawberry",
+        "origem": {
+          "pauta": "S261119-1",
+          "imagem": 2,
+          "prompt": "A close up of a fresh red strawberry showing the tiny seeds on its surface"
+        },
+        "fala": "Ele é classificado como um receptáculo floral, sendo um fruto acessório e agregado. Por outro lado, a banana é considerada uma baga pela botânica."
+      },
+      {
+        "capitulo_n": 3,
+        "fala_short": "E a melancia também é classificada botanicamente como uma baga.",
+        "tela": "Melancia é baga",
+        "imagem_prompt": "A juicy watermelon slice with black seeds on a white plate",
+        "assunto_visual": "a fresh red strawberry",
+        "origem": {
+          "pauta": "S261119-1",
+          "imagem": 4,
+          "prompt": "A juicy watermelon slice with black seeds on a white plate"
+        },
+        "fala": "E a melancia também é classificada botanicamente como uma baga."
+      },
+      {
+        "capitulo_n": 4,
+        "fala_short": "Vacas apontam todas para o mesmo lado. Pesquisas usando imagens de satélite mostraram algo impressionante.",
+        "tela": "Sempre para o mesmo lado",
+        "imagem_prompt": "a cow grazing in a green pasture",
+        "assunto_visual": "a cow in a pasture",
+        "origem": {
+          "pauta": "S261214-2",
+          "imagem": 0,
+          "prompt": "a cow grazing in a green pasture"
+        },
+        "fala": "Olha para onde elas olham no pasto. Vacas apontam todas para o mesmo lado. Pesquisas usando imagens de satélite mostraram algo impressionante."
+      },
+      {
+        "capitulo_n": 4,
+        "fala_short": "As vacas tendem a alinhar seus corpos na direção norte-sul magnética da Terra. Isso foi observado tanto em animais pastando quanto descansando.",
+        "tela": "Norte e sul",
+        "imagem_prompt": "a cow standing in a grassy field viewed from above",
+        "assunto_visual": "a cow in a pasture",
+        "origem": {
+          "pauta": "S261214-2",
+          "imagem": 2,
+          "prompt": "a cow standing in a grassy field viewed from above"
+        },
+        "fala": "As vacas tendem a alinhar seus corpos na direção norte-sul magnética da Terra. Isso foi observado tanto em animais pastando quanto descansando."
+      },
+      {
+        "capitulo_n": 4,
+        "fala_short": "O estudo analisou muitas vacas em centenas de pastagens ao redor do globo.",
+        "tela": "Muitas vacas analisadas",
+        "imagem_prompt": "a single cow standing in a vast green pasture",
+        "assunto_visual": "a cow in a pasture",
+        "origem": {
+          "pauta": "S261214-2",
+          "imagem": 4,
+          "prompt": "a single cow standing in a vast green pasture"
+        },
+        "fala": "O estudo analisou muitas vacas em centenas de pastagens ao redor do globo."
+      },
+      {
+        "capitulo_n": 5,
+        "fala_short": "Apagavam lápis com pão? Antes de mil setecentos e setenta, a borracha de apagar ainda não existia.",
+        "tela": "Apagavam lápis com pão?",
+        "imagem_prompt": "a single piece of sliced bread on a wooden table",
+        "assunto_visual": "a piece of bread",
+        "origem": {
+          "pauta": "S261118-2",
+          "imagem": 0,
+          "prompt": "a single piece of sliced bread on a wooden table"
+        },
+        "fala": "Essa é do tempo dos nossos avós. Apagavam lápis com pão? Antes de mil setecentos e setenta, a borracha de apagar ainda não existia."
+      },
+      {
+        "capitulo_n": 5,
+        "fala_short": "Para apagar marcas de lápis no papel, as pessoas usavam miolo de pão. O pão fresco era o preferido em relação ao pão dormido.",
+        "tela": "Miolo de pão",
+        "imagem_prompt": "A soft piece of bread being used to erase pencil marks on paper",
+        "assunto_visual": "a piece of bread",
+        "origem": {
+          "pauta": "S261118-2",
+          "imagem": 2,
+          "prompt": "A soft piece of bread being used to erase pencil marks on paper"
+        },
+        "fala": "Para apagar marcas de lápis no papel, as pessoas usavam miolo de pão. O pão fresco era o preferido em relação ao pão dormido."
+      },
+      {
+        "capitulo_n": 5,
+        "fala_short": "Esse pão macio também foi usado no Japão para a mesma finalidade.",
+        "tela": "Usado no Japão",
+        "imagem_prompt": "A piece of soft bread on a desk with traditional Japanese calligraphy paper",
+        "assunto_visual": "a piece of bread",
+        "origem": {
+          "pauta": "S261118-2",
+          "imagem": 4,
+          "prompt": "A piece of soft bread on a desk with traditional Japanese calligraphy paper"
+        },
+        "fala": "Esse pão macio também foi usado no Japão para a mesma finalidade."
+      },
+      {
+        "capitulo_n": 6,
+        "fala_short": "Pinguins escolhem o par com uma pedra. O macho corteja a fêmea oferecendo uma pedra para construir o ninho.",
+        "tela": "Presente de pedra",
+        "imagem_prompt": "a gentoo penguin holding a small smooth pebble in its beak on a snowy beach",
+        "assunto_visual": "a gentoo penguin",
+        "origem": {
+          "pauta": "S261210-1",
+          "imagem": 0,
+          "prompt": "a gentoo penguin holding a small smooth pebble in its beak on a snowy beach"
+        },
+        "fala": "No mundo animal tem cada coisa. Pinguins escolhem o par com uma pedra. O macho corteja a fêmea oferecendo uma pedra para construir o ninho."
+      },
+      {
+        "capitulo_n": 6,
+        "fala_short": "A escolha da pedra envolve critérios como tamanho, forma, textura e suavidade. O gesto demonstra a capacidade do macho de obter materiais essenciais.",
+        "tela": "Critérios exigentes",
+        "imagem_prompt": "a gentoo penguin looking down at a collection of small smooth pebbles on the ground",
+        "assunto_visual": "a gentoo penguin",
+        "origem": {
+          "pauta": "S261210-1",
+          "imagem": 2,
+          "prompt": "a gentoo penguin looking down at a collection of small smooth pebbles on the ground"
+        },
+        "fala": "A escolha da pedra envolve critérios como tamanho, forma, textura e suavidade. O gesto demonstra a capacidade do macho de obter materiais essenciais."
+      },
+      {
+        "capitulo_n": 6,
+        "fala_short": "A fêmea avalia o presente, podendo aceitar ou rejeitar a pedra.",
+        "tela": "Aceita ou rejeita",
+        "imagem_prompt": "a gentoo penguin inspecting a pebble placed on the ground by another penguin",
+        "assunto_visual": "a gentoo penguin",
+        "origem": {
+          "pauta": "S261210-1",
+          "imagem": 4,
+          "prompt": "a gentoo penguin inspecting a pebble placed on the ground by another penguin"
+        },
+        "fala": "A fêmea avalia o presente, podendo aceitar ou rejeitar a pedra."
+      },
+      {
+        "capitulo_n": 7,
+        "fala_short": "O centro da Terra é quente!",
+        "tela": "Calor extremo no centro",
+        "imagem_prompt": "A glowing sphere representing the inner core of the Earth with intense orange and yellow light",
+        "assunto_visual": "the inner core of the Earth",
+        "origem": {
+          "pauta": "S261121-1",
+          "imagem": 0,
+          "prompt": "A glowing sphere representing the inner core of the Earth with intense orange and yellow light"
+        },
+        "fala": "Descubra o calor lá no fundo. O centro da Terra é quente!"
+      },
+      {
+        "capitulo_n": 7,
+        "fala_short": "O núcleo interno da Terra chega a cerca de cinco mil e quatrocentos graus Celsius.",
+        "tela": "5400 graus Celsius",
+        "imagem_prompt": "A cross section of the Earth showing the glowing inner core at the center",
+        "assunto_visual": "the inner core of the Earth",
+        "origem": {
+          "pauta": "S261121-1",
+          "imagem": 1,
+          "prompt": "A cross section of the Earth showing the glowing inner core at the center"
+        },
+        "fala": "O núcleo interno da Terra chega a cerca de cinco mil e quatrocentos graus Celsius."
+      },
+      {
+        "capitulo_n": 7,
+        "fala_short": "Essa temperatura é equivalente à temperatura na superfície do Sol.",
+        "tela": "Igual ao Sol",
+        "imagem_prompt": "The glowing surface of the Sun with bright solar flares and intense light",
+        "assunto_visual": "the inner core of the Earth",
+        "origem": {
+          "pauta": "S261121-1",
+          "imagem": 2,
+          "prompt": "The glowing surface of the Sun with bright solar flares and intense light"
+        },
+        "fala": "Essa temperatura é equivalente à temperatura na superfície do Sol."
+      },
+      {
+        "capitulo_n": 8,
+        "fala_short": "A baleia não joga água do mar... Muita gente acha que o jato guarda água do mar.",
+        "tela": "Água do mar?",
+        "imagem_prompt": "a huge whale surfacing in the ocean",
+        "assunto_visual": "a whale",
+        "origem": {
+          "pauta": "S261211-1",
+          "imagem": 0,
+          "prompt": "a huge whale surfacing in the ocean"
+        },
+        "fala": "Voltando para os bichos da água. A baleia não joga água do mar... Muita gente acha que o jato guarda água do mar."
+      },
+      {
+        "capitulo_n": 8,
+        "fala_short": "Errado. O bicho mantém o espiráculo bem fechado embaixo dágua para não entrar nada nos pulmões. O que sai é o ar quente de dentro encontrando o ar frio de fora.",
+        "tela": "Fechado",
+        "imagem_prompt": "close up of a whale blowhole at the water surface",
+        "assunto_visual": "a whale",
+        "origem": {
+          "pauta": "S261211-1",
+          "imagem": 2,
+          "prompt": "close up of a whale blowhole at the water surface"
+        },
+        "fala": "Errado. O bicho mantém o espiráculo bem fechado embaixo dágua para não entrar nada nos pulmões. O que sai é o ar quente de dentro encontrando o ar frio de fora."
+      },
+      {
+        "capitulo_n": 8,
+        "fala_short": "Isso vira vapor condensado e muco, com só um pouco de água que estava em volta.",
+        "tela": "Vapor e muco",
+        "imagem_prompt": "a detailed view of a whale breathing at sea",
+        "assunto_visual": "a whale",
+        "origem": {
+          "pauta": "S261211-1",
+          "imagem": 4,
+          "prompt": "a detailed view of a whale breathing at sea"
+        },
+        "fala": "Isso vira vapor condensado e muco, com só um pouco de água que estava em volta."
+      },
+      {
+        "capitulo_n": 9,
+        "fala_short": "Por que luz quente tem número baixo? A escala Kelvin mede a cor da luz das lâmpadas de um jeito muito estranho.",
+        "tela": "Luz quente tem número baixo?",
+        "imagem_prompt": "a light bulb glowing softly on a dark table",
+        "assunto_visual": "a light bulb",
+        "origem": {
+          "pauta": "S261211-2",
+          "imagem": 0,
+          "prompt": "a light bulb glowing softly on a dark table"
+        },
+        "fala": "Essa vai bugar sua mente. Por que luz quente tem número baixo? A escala Kelvin mede a cor da luz das lâmpadas de um jeito muito estranho."
+      },
+      {
+        "capitulo_n": 9,
+        "fala_short": "Números mais baixos representam tons quentes e amarelados. E números mais altos representam tons frios e azulados.",
+        "tela": "2700K é amarelo",
+        "imagem_prompt": "a light bulb glowing with a warm yellow light",
+        "assunto_visual": "a light bulb",
+        "origem": {
+          "pauta": "S261211-2",
+          "imagem": 2,
+          "prompt": "a light bulb glowing with a warm yellow light"
+        },
+        "fala": "Números mais baixos representam tons quentes e amarelados. E números mais altos representam tons frios e azulados."
+      },
+      {
+        "capitulo_n": 9,
+        "fala_short": "Isso acontece porque a escala imita a cor de um corpo negro aquecido. O calor físico real começa com tons vermelhos e laranjas em temperaturas mais baixas antes de atingir o branco e o azul.",
+        "tela": "Corpo negro aquecido",
+        "imagem_prompt": "a solid black metal object glowing red hot in a dark room",
+        "assunto_visual": "a light bulb",
+        "origem": {
+          "pauta": "S261211-2",
+          "imagem": 4,
+          "prompt": "a solid black metal object glowing red hot in a dark room"
+        },
+        "fala": "Isso acontece porque a escala imita a cor de um corpo negro aquecido. O calor físico real começa com tons vermelhos e laranjas em temperaturas mais baixas antes de atingir o branco e o azul."
+      },
+      {
+        "capitulo_n": 10,
+        "fala_short": "Onde o grilo ouve? Os grilos não possuem ouvidos na cabeça.",
+        "tela": "Onde o grilo ouve?",
+        "imagem_prompt": "A close up of a cricket showing its front legs clearly in bright lighting",
+        "assunto_visual": "a cricket",
+        "origem": {
+          "pauta": "S261125-2",
+          "imagem": 0,
+          "prompt": "A close up of a cricket showing its front legs clearly in bright lighting"
+        },
+        "fala": "Você nunca adivinharia onde fica. Onde o grilo ouve? Os grilos não possuem ouvidos na cabeça."
+      },
+      {
+        "capitulo_n": 10,
+        "fala_short": "Eles possuem órgãos timpânicos nas patas dianteiras.",
+        "tela": "Ouvidos nas patas",
+        "imagem_prompt": "A single cricket showing its front legs",
+        "assunto_visual": "a cricket",
+        "origem": {
+          "pauta": "S261125-2",
+          "imagem": 2,
+          "prompt": "A single cricket showing its front legs"
+        },
+        "fala": "Eles possuem órgãos timpânicos nas patas dianteiras."
+      },
+      {
+        "capitulo_n": 10,
+        "fala_short": "Esses órgãos ficam localizados nas tíbias das pernas.",
+        "tela": "Localizados nas tíbias",
+        "imagem_prompt": "Macro view of a cricket front leg highlighting the tibia segment",
+        "assunto_visual": "a cricket",
+        "origem": {
+          "pauta": "S261125-2",
+          "imagem": 3,
+          "prompt": "Macro view of a cricket front leg highlighting the tibia segment"
+        },
+        "fala": "Esses órgãos ficam localizados nas tíbias das pernas."
+      },
+      {
+        "capitulo_n": 11,
+        "fala_short": "Como uma formiga levanta tanto peso? Uma formiga consegue carregar objetos que pesam até cinquenta vezes o próprio peso.",
+        "tela": "Força gigante",
+        "imagem_prompt": "Close-up of an ant as the clear main subject, A close up of a single black ant on a green leaf",
+        "assunto_visual": "an ant",
+        "origem": {
+          "pauta": "S261209-2",
+          "imagem": 0,
+          "prompt": "Close-up of an ant as the clear main subject, A close up of a single black ant on a green leaf"
+        },
+        "fala": "Pequenas no tamanho, gigantes na força. Como uma formiga levanta tanto peso? Uma formiga consegue carregar objetos que pesam até cinquenta vezes o próprio peso."
+      },
+      {
+        "capitulo_n": 11,
+        "fala_short": "Como elas são muito pequenas, os músculos têm uma área maior em relação ao corpo. Isso deixa as formigas capazes de produzir mais força quilo por quilo.",
+        "tela": "Músculos potentes",
+        "imagem_prompt": "An ant walking on a wooden branch",
+        "assunto_visual": "an ant",
+        "origem": {
+          "pauta": "S261209-2",
+          "imagem": 2,
+          "prompt": "An ant walking on a wooden branch"
+        },
+        "fala": "Como elas são muito pequenas, os músculos têm uma área maior em relação ao corpo. Isso deixa as formigas capazes de produzir mais força quilo por quilo."
+      },
+      {
+        "capitulo_n": 11,
+        "fala_short": "Elas também não precisam carregar um corpo pesado como nós. Assim, os músculos dedicam mais força para levantar outras coisas.",
+        "tela": "Sem peso extra",
+        "imagem_prompt": "An ant standing on bare ground",
+        "assunto_visual": "an ant",
+        "origem": {
+          "pauta": "S261209-2",
+          "imagem": 4,
+          "prompt": "An ant standing on bare ground"
+        },
+        "fala": "Elas também não precisam carregar um corpo pesado como nós. Assim, os músculos dedicam mais força para levantar outras coisas."
+      },
+      {
+        "capitulo_n": 12,
+        "fala_short": "Acha que a água das quedas nunca para? Errado. As Cataratas do Niágara já congelaram parcialmente.",
+        "tela": "Água sempre líquida?",
+        "imagem_prompt": "Niagara Falls flowing normally with water and mist",
+        "assunto_visual": "Niagara Falls",
+        "origem": {
+          "pauta": "S261208-2",
+          "imagem": 0,
+          "prompt": "Niagara Falls flowing normally with water and mist"
+        },
+        "fala": "Para fechar, gelo e história. Acha que a água das quedas nunca para? Errado. As Cataratas do Niágara já congelaram parcialmente."
+      },
+      {
+        "capitulo_n": 12,
+        "fala_short": "Isso acontece em invernos rigorosos, quando o frio é muito forte na região. Esse fenômeno impressionante foi registrado em mil novecentos e onze e também em dois mil e quatorze.",
+        "tela": "Invernos rigorosos",
+        "imagem_prompt": "Niagara Falls surrounded by heavy snow and frozen mist",
+        "assunto_visual": "Niagara Falls",
+        "origem": {
+          "pauta": "S261208-2",
+          "imagem": 2,
+          "prompt": "Niagara Falls surrounded by heavy snow and frozen mist"
+        },
+        "fala": "Isso acontece em invernos rigorosos, quando o frio é muito forte na região. Esse fenômeno impressionante foi registrado em mil novecentos e onze e também em dois mil e quatorze."
+      },
+      {
+        "capitulo_n": 12,
+        "fala_short": "O gelo forma estruturas incríveis que mudam totalmente a paisagem das quedas.",
+        "tela": "Formações de gelo",
+        "imagem_prompt": "Niagara Falls showing massive ice walls and frozen structures",
+        "assunto_visual": "Niagara Falls",
+        "origem": {
+          "pauta": "S261208-2",
+          "imagem": 4,
+          "prompt": "Niagara Falls showing massive ice walls and frozen structures"
+        },
+        "fala": "O gelo forma estruturas incríveis que mudam totalmente a paisagem das quedas."
+      },
+      {
+        "capitulo_n": 13,
+        "fala_short": "De onde veio a ideia do xadrez? O ancestral do xadrez se chama Chaturanga.",
+        "tela": "A origem secreta",
+        "imagem_prompt": "Close-up of an ancient chess game as the clear main subject, An ancient wooden chess board with carved pieces on a stone table",
+        "assunto_visual": "an ancient chess game",
+        "origem": {
+          "pauta": "S261128-3",
+          "imagem": 0,
+          "prompt": "Close-up of an ancient chess game as the clear main subject, An ancient wooden chess board with carved pieces on a stone table"
+        },
+        "fala": "Para terminar, uma curiosidade histórica. De onde veio a ideia do xadrez? O ancestral do xadrez se chama Chaturanga."
+      },
+      {
+        "capitulo_n": 13,
+        "fala_short": "Ele surgiu na Índia por volta do século seis depois de Cristo. O jogo simulava as quatro divisões do exército indiano.",
+        "tela": "Século VI na Índia",
+        "imagem_prompt": "An ancient map of India showing old trade routes",
+        "assunto_visual": "an ancient chess game",
+        "origem": {
+          "pauta": "S261128-3",
+          "imagem": 2,
+          "prompt": "An ancient map of India showing old trade routes"
+        },
+        "fala": "Ele surgiu na Índia por volta do século seis depois de Cristo. O jogo simulava as quatro divisões do exército indiano."
+      },
+      {
+        "capitulo_n": 13,
+        "fala_short": "Eram infantaria, cavalaria, elefantes e carruagens.",
+        "tela": "Quatro divisões",
+        "imagem_prompt": "Carved wooden figures of elephants and chariots on a board",
+        "assunto_visual": "an ancient chess game",
+        "origem": {
+          "pauta": "S261128-3",
+          "imagem": 4,
+          "prompt": "Carved wooden figures of elephants and chariots on a board"
+        },
+        "fala": "Eram infantaria, cavalaria, elefantes e carruagens."
+      }
+    ],
+    "fechamento_fala": "Essas foram as curiosidades da semana. Todo dia tem curiosidade nova no Sabia Não, e no domingo tem compilado. Se inscreve no canal e conta nos comentários: qual dessas você não sabia?",
+    "fechamento_tela": "Uma curiosidade *por dia*",
+    "serie": "Compilado da semana",
+    "titulo": "Chuva de vidro em planeta distante e a mordida mais forte do mundo | Sabia Não?",
+    "capa_texto": "CHUVA DE VIDRO",
+    "descricao": "Veja o compilado com todas as curiosidades que saíram nesta semana no canal. Tem planeta com chuva de vidro, força de mordida de animais, segredos da história e muito mais.",
+    "pergunta": "Qual dessas você não sabia?",
+    "hashtags": [
+      "curiosidades",
+      "ciencia",
+      "compiladodasemana"
+    ]
+  },
+  "duracao_estimada": 360,
+  "alertas": [
+    "fala com cara de livro: \"possuem\", \"possui\", \"localizados\", \"descubra\""
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-20T20:18:28.449Z",
+      "acao": "roteiro montado"
+    },
+    {
+      "ts": "2026-12-20T21:45:26.479Z",
+      "acao": "para subir à mão (faltam os segredos do YouTube (docs/youtube-automatico.md))"
+    }
+  ],
+  "video": {
+    "produzido_em": "2026-12-20T21:45:26.478Z",
+    "duracao": 312.6,
+    "minutos_producao": 86.8,
+    "voz": "Kokoro (reserva: acabou a cota grátis de voz do Gemini de hoje (HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded you)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "capitulos": [
+      {
+        "inicio": 0,
+        "titulo": "Chuva de vidro em planeta distante"
+      },
+      {
+        "inicio": 35.50299999999999,
+        "titulo": "A mordida mais forte do mundo"
+      },
+      {
+        "inicio": 55.58200000000002,
+        "titulo": "Ilhas vizinhas com vinte e uma horas de diferença"
+      },
+      {
+        "inicio": 79.5220000000001,
+        "titulo": "O morango não é uma baga"
+      },
+      {
+        "inicio": 99.96300000000018,
+        "titulo": "O sentido magnético das vacas"
+      },
+      {
+        "inicio": 121.87600000000009,
+        "titulo": "Como apagavam lápis antes da borracha"
+      },
+      {
+        "inicio": 141.50700000000018,
+        "titulo": "Como os pinguins escolhem seus parceiros"
+      },
+      {
+        "inicio": 162.61000000000024,
+        "titulo": "O centro da Terra e o Sol"
+      },
+      {
+        "inicio": 175.37100000000032,
+        "titulo": "O que é aquele jato de água da baleia"
+      },
+      {
+        "inicio": 195.62100000000024,
+        "titulo": "Por que a luz amarela tem número menor em Kelvin"
+      },
+      {
+        "inicio": 222.27000000000015,
+        "titulo": "Onde fica o ouvido do grilo"
+      },
+      {
+        "inicio": 235.18100000000013,
+        "titulo": "Como as formigas conseguem carregar tanto peso"
+      },
+      {
+        "inicio": 261.255,
+        "titulo": "As Cataratas do Niágara já congelaram"
+      },
+      {
+        "inicio": 284.0010000000002,
+        "titulo": "A verdadeira origem do xadrez na Índia antiga"
+      }
+    ],
+    "problemas": [
+      "imagem com defeito: cena 17: presença de letras na imagem, não mostra o pão apagando marcas de lápis no papel · cena 18: letras e palavras visíveis · cena 19: pinguim segurando a pedra com a nadadeira em vez do bico, anatomia incorreta da nadadeira segurando o objeto · cena 20: letras e palavras visíveis nas pedras, assinatura visível no canto inferior direito · cena 21: anatomia incorreta com pescoços fundidos ou emendados · cena 26: não mostra o espiráculo (blowhole) em close-up, anatomia da baleia deformada · cena 27: texto no canto inferior direito, presença de outros animais não solicitados"
+    ],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "chess, checkmate, chess board, chess pieces, strategy, game, defeat, victory, win, black and white, chess, chess, chess, chess, chess, strategy",
+        "autor": "Pixabay / 17831348",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/chess-checkmate-chess-board-5516446/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / 17831348"
+      },
+      {
+        "imagem": "cena 1",
+        "titulo": "planet, space, celestial, astronomy, cosmos, universe, orb, sphere, globe, sunlight, backlit, lens-flare, orbit, satellite, exoplanet, gas-giant, blue, dark, science, solar-system",
+        "autor": "Pixabay / AD_Images",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/planet-astronomy-moon-science-3149121/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / AD_Images"
+      },
+      {
+        "imagem": "cena 3",
+        "titulo": "cosmos, universe, exoplanet, planet, space, stars, nature, gas mist, nebula, astronomy, astrophysics, space art, digital art, sun, inferno, fantasy, galaxy, energy, apocalypse, heat, radiation, alie, cosmic",
+        "autor": "Pixabay / Terranaut",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cosmos-universe-exoplanet-planet-7693800/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Terranaut"
+      },
+      {
+        "imagem": "cena 4",
+        "titulo": "Saltwater Crocodile (Crocodylus porosus)",
+        "autor": "berniedup / CC BY-SA 2.0",
+        "licenca": "CC BY-SA 2.0",
+        "pagina": "https://www.flickr.com/photos/65695019@N07/10106331165",
+        "acervo": "openverse",
+        "credito": "berniedup / CC BY-SA 2.0"
+      },
+      {
+        "imagem": "cena 6",
+        "titulo": "crocodile, saltwater, saltwater crocodile, crocodylus porosus, australia, reptile, nature, animal",
+        "autor": "Pixabay / Storme22k",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/crocodile-saltwater-9846352/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Storme22k"
+      },
+      {
+        "imagem": "cena 8",
+        "titulo": "Wfm diomede islands",
+        "autor": "domínio público",
+        "licenca": "domínio público",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Wfm_diomede_islands.jpg",
+        "acervo": "wikimedia",
+        "credito": "domínio público"
+      },
+      {
+        "imagem": "cena 11",
+        "titulo": "wild-strawberry, strawberry, daisy, flower, berry, fruit, red, white, blue, fresh, ripe, sweet, macro, closeup, still-life, rustic, natural, summer, wooden, botanical",
+        "autor": "Pixabay / congerdesign",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/strawberries-wild-strawberries-daisy-800521/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / congerdesign"
+      },
+      {
+        "imagem": "cena 13",
+        "titulo": "highland cow, cow, cattle, livestock, mammal, horned, shaggy, hairy, brown, portrait, pasture, meadow, field, grass, wildflower, dandelion, nature, rural, farm, outdoor",
+        "autor": "Pixabay / fotshot",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cow-animal-pasture-cattle-431729/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / fotshot"
+      },
+      {
+        "imagem": "cena 14",
+        "titulo": "Cow Pasture",
+        "autor": "lancekingphoto / CC BY 2.0",
+        "licenca": "CC BY 2.0",
+        "pagina": "https://www.flickr.com/photos/23498984@N07/6064227108",
+        "acervo": "openverse",
+        "credito": "lancekingphoto / CC BY 2.0"
+      },
+      {
+        "imagem": "cena 25",
+        "titulo": "humpback-whale, whale, fluke, tailfin, marine-mammal, ocean, sea, water, reflection, wildlife, nature, dive, diving, underwater, seascape, closeup, gray, animal, surface, splash",
+        "autor": "Pixabay / makabera",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/whale-humpback-whale-tail-fin-ocean-8274339/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / makabera"
+      },
+      {
+        "imagem": "cena 29",
+        "titulo": "lightbulb, light, electricity, energy, innovation, lighting, decorative, close up, modern",
+        "autor": "Pixabay / Alexas_Fotos",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/lightbulb-light-electricity-energy-5352822/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Alexas_Fotos"
+      },
+      {
+        "imagem": "cena 32",
+        "titulo": "wart-biter bush cricket, insect, leaf, bush cricket, female, plant, invertebrate, arthropod, nature, environment, closeup, insect, insect, insect, bush cricket, invertebrate, invertebrate, invertebrate, arthropod, arthropod, arthropod, nature, nature, nature, environment, environment, environment, environment, environment",
+        "autor": "Pixabay / krzysztofniewolny",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/wart-biter-bush-cricket-insect-leaf-6661900/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / krzysztofniewolny"
+      }
+    ],
+    "imagens_do_acervo": 0
+  },
+  "descricao_youtube": "Veja o compilado com todas as curiosidades que saíram nesta semana no canal. Tem planeta com chuva de vidro, força de mordida de animais, segredos da história e muito mais.\n\nCapítulos:\n0:00 Chuva de vidro em planeta distante\n0:35 A mordida mais forte do mundo\n0:55 Ilhas vizinhas com vinte e uma horas de diferença\n1:19 O morango não é uma baga\n1:39 O sentido magnético das vacas\n2:01 Como apagavam lápis antes da borracha\n2:21 Como os pinguins escolhem seus parceiros\n2:42 O centro da Terra e o Sol\n2:55 O que é aquele jato de água da baleia\n3:15 Por que a luz amarela tem número menor em Kelvin\n3:42 Onde fica o ouvido do grilo\n3:55 Como as formigas conseguem carregar tanto peso\n4:21 As Cataratas do Niágara já congelaram\n4:44 A verdadeira origem do xadrez na Índia antiga\n\nFontes:\n• spacedaily.com — https://spacedaily.com/a-saltwater-crocodile-has-the-most-powerful-bite-ever-recorded-in-a-living-animal-strong-enough-to-crush-bone-and-hold-prey-with-terrifying-force-yet-the-muscles-that-open-the-same-jaws-are\n• indiandefencereview.com — https://indiandefencereview.com/crocodiles-superbite-stuns-scientists\n• blogspherehq.com — https://blogspherehq.com/crocodile-bite-force\n• racingnelliebly.com — https://racingnelliebly.com/natural-wonders/frozen-niagara-falls-attracted-victorian-crowds\n• zmescience.com — https://www.zmescience.com/science/physics/frozen-niagara-science-repubz\n• worldatlas.com — https://www.worldatlas.com/articles/does-niagara-falls-freeze-has-niagara-falls-frozen.html\n• historyandmystery.org — https://historyandmystery.org/interesting-history/before-erasers-people-used-bread-to-rub-out-pencil-marks\n• snopes.com — https://www.snopes.com/fact-check/bread-erase-pencil-marks\n• historyofpencils.com — https://www.historyofpencils.com/writing-instruments-history/history-of-eraser\n• livescience.com — https://www.livescience.com/57477-why-are-bananas-considered-berries.html\n• ucanr.edu — https://ucanr.edu/blog/napa-master-gardener-column/article/what-makes-berry-berry\n• mcgill.ca — https://www.mcgill.ca/oss/article/did-you-know/bananas-are-berries-raspberries-are-not\n• britannica.com — https://www.britannica.com/science/berry-plant-reproductive-body\n• sensazioni.org — https://sensazioni.org/earth-core-vs-sun-temperature\n• arhfoundation.org — https://www.arhfoundation.org/earth-core-vs-sun-temperature\n• bbc.com — https://www.bbc.com/news/science-environment-22297915\n• astronomy.com — https://www.astronomy.com/science/how-has-earths-core-stayed-as-hot-as-the-suns-surface-for-billions-of-years\n• education.nationalgeographic.org — https://education.nationalgeographic.org/resource/core\n• polarjournal.net — https://polarjournal.net/diomede-islands-only-3-8-kilometers-separate-the-usa-and-russia\n• thetravel.com — https://www.thetravel.com/diomede-islands-are-two-miles-and-one-day-apart\n• geographyrealm.com — https://www.geographyrealm.com/separated-by-2-4-miles-and-21-hours\n• businessinsider.com — https://www.businessinsider.com/alaska-little-diomede-island-russia-ukraine-military-2022-3\n• nature.com — https://www.nature.com/articles/s41598-017-15282-z\n• pmc.ncbi.nlm.nih.gov — https://pmc.ncbi.nlm.nih.gov/articles/PMC6976873\n• researchgate.net — https://www.researchgate.net/figure/The-cricket-ear-is-located-in-the-front-legs-and-is-a-sound-receiver-with-four-acoustic_fig6_5487001\n• hfsp.org — https://www.hfsp.org/hfsp-news/hear-hear-hearing-same-sound-twice-helps-insects-locate-their-mates\n• thecollector.com — https://www.thecollector.com/history-of-chess-war-game-intelligence\n• chessbazaar.com — https://chessbazaar.com/blogs/chess/the-fascinating-history-of-chess-from-ancient-india-to-the-global-arena\n• oattravel.com — https://www.oattravel.com/community/the-inside-scoop/travel-trivia/trivia-1-chess\n• ancientgames.org — https://ancientgames.org/chess-from-chaturanga-to-grandmasters\n• businessinsider.com — https://www.businessinsider.com/surprising-dramatic-history-of-chess-chaturanga-the-queens-gambit-netflix-2020-12\n• 2seewhales.com — https://2seewhales.com/blog/the-importance-of-dolphin-whale-blowholes\n• biologyinsights.com — https://biologyinsights.com/what-is-it-called-when-a-whale-blows-water\n• biologyinsights.com — https://biologyinsights.com/why-do-whales-blow-water-from-their-blowholes\n• api.collegepressbox.com — https://api.collegepressbox.com/blog/dolphins-and-whales-blowholes-not-gills-1764803077\n• unian.info — https://www.unian.info/en/science/on-this-exoplanet-glass-rain-falls-sideways-at-a-speed-of-7-1236\n\nImagens: berniedup / CC BY-SA 2.0 · lancekingphoto / CC BY 2.0\n\nVídeo feito com IA. Fatos checados antes da publicação. Cada curiosidade já saiu em Short no canal, com 2 fontes independentes ou 1 fonte primária.\n\nQual dessas você não sabia?\n\n#curiosidades #ciencia #compiladodasemana #sabianao"
+}
