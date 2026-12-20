@@ -192,6 +192,10 @@
     {
       "ts": "2026-12-19T14:59:37.468Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-20T13:15:47.748Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: apareceu um peixe com escamas em vez de um bagre sem escamas, peixe com escamas no lugar de catfish)"
     }
   ],
   "revisor": {
@@ -205,5 +209,14 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-19T14:59:37.468Z",
-  "producao_pedida": "2026-12-19T14:59:37.468Z"
+  "producao_pedida": "2026-12-20T13:15:47.748Z",
+  "serie_numero": 18,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: cena 1: apareceu um peixe com escamas em vez de um bagre sem escamas, peixe com escamas no lugar de catfish"
+    ],
+    "trocas": [],
+    "sem_acervo": false
+  }
 }
