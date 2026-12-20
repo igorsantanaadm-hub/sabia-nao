@@ -1,7 +1,7 @@
 {
   "id": "S261219-1",
   "criada_em": "2026-12-19T14:56:48.688Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "Origem do nome Rio de Janeiro",
   "categoria": "Brasil",
   "nota": 10,
@@ -199,6 +199,18 @@
     {
       "ts": "2026-12-20T13:24:12.868Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 2: luneta mal posicionada flutuando no rosto, duplicacao bizarra de capitao menor ao fundo · imagem com)"
+    },
+    {
+      "ts": "2026-12-20T13:34:33.486Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-20T13:34:33.493Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-20T13:34:33.495Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -225,5 +237,42 @@
       "cena 3: a large coastal bay surrounded by green hills and calm water"
     ],
     "sem_acervo": false
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-20T13:34:33.486Z",
+    "duracao": 29.4,
+    "tamanho_mb": 6.4,
+    "file_id": "BAACAgEAAxkDAAICLGsn2WjjcKG0WQjE3x-t1M987o6tAAL5CAACd1Y4RV_tcu-baOVTPQQ",
+    "telegram_msg": 556,
+    "prompts": [
+      "Close-up of a bay as the clear main subject, aerial view of Baia de Guanabara with blue water and mountains under a sunny sky",
+      "an old wooden Portuguese sailing ship from the sixteenth century on the ocean water",
+      "a wooden ship captain looking through a spyglass on the deck of a sailing ship",
+      "a large coastal bay surrounded by green hills and calm water",
+      "an ancient parchment map with old drawings and a drawing of a bay"
+    ],
+    "minutos_producao": 4.8,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-curioso.mp3",
+      "id": "propria-curioso",
+      "titulo": "Sabia Não? — curioso",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "pizzicato na ponta dos pés + marimba (104 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.203Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [
+      "cena 2: mao com anatomia errada segurando a luneta",
+      "cena 4: letras e palavras visíveis"
+    ],
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-20T13:34:33.493Z"
+  },
+  "mensagens": [
+    556
+  ]
 }
