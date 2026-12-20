@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-20T13:34:35.686Z",
+  "atualizado_em": "2026-12-20T13:39:28.657Z",
   "cotas": [
     {
       "nome": "Imagens (Cloudflare)",
-      "usado": 1218,
+      "usado": 1334,
       "limite": 10000,
       "unidade": "neurons",
       "zera_em": "2026-12-21T00:00:00.000Z",
@@ -12,7 +12,7 @@
     },
     {
       "nome": "Texto (Gemini)",
-      "usado": 147,
+      "usado": 160,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": "2026-12-21T08:00:00.000Z",
@@ -21,7 +21,7 @@
     },
     {
       "nome": "Voz (Gemini TTS)",
-      "usado": 5,
+      "usado": 6,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": "2026-12-21T08:00:00.000Z",
@@ -39,7 +39,7 @@
     },
     {
       "nome": "Fotos (Pixabay)",
-      "usado": 17,
+      "usado": 18,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": null,
@@ -48,7 +48,7 @@
     }
   ],
   "producao": {
-    "ultima_ok": "2026-12-20T13:34:35.686Z",
+    "ultima_ok": "2026-12-20T13:39:28.657Z",
     "falhas_seguidas": 0,
     "ultimo_erro": ""
   }

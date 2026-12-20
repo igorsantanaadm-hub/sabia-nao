@@ -1,7 +1,7 @@
 {
   "id": "S261219-2",
   "criada_em": "2026-12-19T14:56:48.688Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "As papilas gustativas dos bagres",
   "categoria": "animais",
   "nota": 9,
@@ -200,6 +200,18 @@
     {
       "ts": "2026-12-20T13:28:49.947Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: mostra olho de peixe em vez da pele texturizada de um peixe-gato)"
+    },
+    {
+      "ts": "2026-12-20T13:39:27.510Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-20T13:39:27.526Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-20T13:39:27.529Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -222,5 +234,88 @@
     ],
     "trocas": [],
     "sem_acervo": false
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-20T13:39:27.510Z",
+    "duracao": 37,
+    "tamanho_mb": 8,
+    "file_id": "BAACAgEAAxkDAAICLWsn2o5Tw7EAAd7NpyBw2mBED334XwAC-ggAAndWOEWUiKfKFSnY4j0E",
+    "telegram_msg": 557,
+    "prompts": [
+      "a catfish swimming underwater in a river",
+      "a close up of a catfish skin showing texture",
+      "a catfish showing its fins and barbels",
+      "a catfish swimming in murky water",
+      "a catfish searching for food in the river mud",
+      "a catfish in dark muddy water"
+    ],
+    "minutos_producao": 3.6,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-descoberta.mp3",
+      "id": "propria-descoberta",
+      "titulo": "Sabia Não? — descoberta",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [
+      "cena 1: nao mostra o close up da pele do peixe, anatomia deformada"
+    ],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "catfish, fish, underwater, water, freshwater, pond, aquatic, whisker, barbel, closeup, portrait, swimming, surface, wildlife, animal, marine-life, fauna, dark, head-on, nature",
+        "autor": "Pixabay / Pexels",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/catfish-animal-fish-pond-swimming-1853610/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Pexels"
+      },
+      {
+        "imagem": "cena 2",
+        "titulo": "fish, pet fish, catfish, pet, aquarium, cory catfish, corydoras, nature, albino, animal, fish tank, freshwater, aquatic, blue fish, blue pets",
+        "autor": "Pixabay / agamerswife",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/fish-pet-fish-catfish-pet-aquarium-4272065/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / agamerswife"
+      },
+      {
+        "imagem": "cena 3",
+        "titulo": "suckermouth-catfish, pleco, catfish, fish, aquarium, underwater, sucker-mouth, fin, animal, wildlife, water, glass, algae-eater, brown, green, close-up, vertical, tropical, south-america, otocinclus",
+        "autor": "Pixabay / anncapictures",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cleaning-fish-fish-creature-animal-2382114/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / anncapictures"
+      },
+      {
+        "imagem": "cena 4",
+        "titulo": "line of thorny catfish, fish, catfish, aquarium, animal, freshwater, wildlife, nature, pond, catfish, catfish, catfish, catfish, catfish",
+        "autor": "Pixabay / furbymama",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/line-of-thorny-catfish-fish-catfish-5006848/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / furbymama"
+      },
+      {
+        "imagem": "cena 5",
+        "titulo": "Albino Catfish",
+        "autor": "USFWS Mountain Prairie / CC BY 2.0",
+        "licenca": "CC BY 2.0",
+        "pagina": "https://www.flickr.com/photos/51986662@N05/12754614444",
+        "acervo": "openverse",
+        "credito": "USFWS Mountain Prairie / CC BY 2.0"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-20T13:39:27.526Z"
+  },
+  "mensagens": [
+    557
+  ]
 }

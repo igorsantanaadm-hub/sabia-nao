@@ -347,3 +347,5 @@
 {"video_id":"S261215-1","data":"2026-12-20T13:01:14.488Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-22T13:00:00.000Z","titulo":"O animal mais barulhento do mundo para o seu tamanho"}
 {"video_id":"S261219-1","data":"2026-12-20T13:34:33.487Z","status":"aguardando_aprovacao","categoria":"Brasil","duracao":29.4,"gancho":"Um erro deu nome ao Rio!","titulo":"Por que o Rio de Janeiro tem esse nome?","cenas":4,"imagens":5,"minutos_producao":4.8,"trilha":"propria-curioso.mp3"}
 {"video_id":"S261219-1","data":"2026-12-20T13:34:33.493Z","status":"aprovado","titulo":"Por que o Rio de Janeiro tem esse nome?","duracao":29.4,"categoria":"Brasil"}
+{"video_id":"S261219-2","data":"2026-12-20T13:39:27.511Z","status":"aguardando_aprovacao","categoria":"animais","duracao":37,"gancho":"Esse peixe sente gosto no corpo todo.","titulo":"O peixe que tem paladar no corpo todo!","cenas":5,"imagens":6,"minutos_producao":3.6,"trilha":"propria-descoberta.mp3"}
+{"video_id":"S261219-2","data":"2026-12-20T13:39:27.526Z","status":"aprovado","titulo":"O peixe que tem paladar no corpo todo!","duracao":37,"categoria":"animais"}
