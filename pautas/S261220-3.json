@@ -1,0 +1,204 @@
+{
+  "id": "S261220-3",
+  "criada_em": "2026-12-20T15:12:08.783Z",
+  "status": "descartada",
+  "tema": "O ingrediente original do refrigerante de cola",
+  "categoria": "comida",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "O ingrediente original do refrigerante de cola",
+    "categoria": "comida",
+    "fato": "As primeiras fórmulas de refrigerantes de cola desenvolvidas no final do século XIX continham extratos de nozes de cola (fonte de cafeína) e folhas de coca descocainizadas.",
+    "por_que_surpreende": "Revela a verdadeira raiz histórica dos nomes e ingredientes de bebidas populares consumidas hoje em dia.",
+    "busca": "Coca-Cola original recipe coca leaves kola nuts history",
+    "nota_surpresa": 8,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "As primeiras fórmulas de refrigerantes de cola desenvolvidas no final do século XIX continham extratos de nozes de cola e folhas de coca.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "As nozes de cola serviam como fonte de cafeína na receita original.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          5,
+          6
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "A fórmula passou a utilizar folhas de coca descocainizadas posteriormente, após a remoção do alcaloide cocaína.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          2
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "As primeiras fórmulas de refrigerantes de cola desenvolvidas no final do século XIX continham extratos de nozes de cola (como fonte de cafeína) e folhas de coca (que originalmente continham cocaína, sendo posteriormente substituídas por versões descocainizadas).",
+    "ressalvas": "A formulação inicial continha cocaína derivada das folhas de coca, sendo a versão descocainizada adotada em momento posterior da história da bebida.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre os ingredientes originais está plenamente confirmado pelas fontes, e a nuance da versão descocainizada é amparada pela literatura histórica citada.",
+    "ajustes": [
+      "rebaixei \"A fórmula passou a utilizar folhas de coca descoca…\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "The title for the article could be: \"Who Brought Coca Cola to the Market? - Dmcoffee.blog",
+      "url": "https://dmcoffee.blog/who-brought-coca-cola-to-the-market",
+      "dominio": "dmcoffee.blog",
+      "trecho": "The title for the article could be: “Who Brought Coca Cola to the Market? Early Beginnings of Coca-Cola - In the late 19th century, John Pemberton, a pharmacist from Atlanta, Georgia, created Coca-Cola as a medicinal drink. - The original formula contained cocaine, derived from coca leaves, and caffeine, extracted from kola nuts. - Pemberton intended Coca-Cola to alleviate various ailments, including morphine addiction, indigestion, and headaches. [...] FAQs How was the Coca Cola recipe developed? The original Coca Cola recipe was developed by John Pemberton, who combined coca leaves (containing cocaine) and kola nuts (a source of caffeine) with other ingredients to create a flavored syrup. The syrup was then mixed with carbonated water to produce the beverage.",
+      "completo": "The title for the article could be: “Who Brought Coca Cola to the Market? Coca-Cola, an iconic beverage brand recognized worldwide, has a rich history marked by innovation, marketing prowess, and global expansion. This article delves into the journey of Coca-Cola, exploring its origins, the role of key individuals, and its evolution as a market leader in the beverage industry. Early Beginnings of Coca-Cola - In the late 19th century, John Pemberton, a pharmacist from Atlanta, Georgia, created Coca-Cola as a medicinal drink. - The original formula contained cocaine, derived from coca leaves, and caffeine, extracted from kola nuts. - Pemberton intended Coca-Cola to alleviate various ailments, including morphine addiction, indigestion, and headaches. The Role of Asa Candler - Asa Candler, a shrewd businessman, recognized the commercial potential of Coca-Cola and acquired the rights to the formula from Pemberton. - Candler established The Coca-Cola Company in 1892 and embarked on an aggressive marketing campaign to expand the brand’s reach. - Candler’s strategies, including extensive advertising and the introduction of the distinctive Coca-Cola logo, contributed to the beverage’s growing popularity. Global Expansion and Brand Building - Coca-Cola’s global expansion began in the early 20th century, with the establishment of bottling plants in various countries. - The company formed partnerships with local bottlers to facilitate distribution and cater to diverse consumer preferences. - Iconic advertising campaigns, such as the “I’d Like to Buy the World a Coke” jingle, helped establish Coca-Cola as a symbol of unity and refreshment. Evolution and Diversification - Coca-Cola adapted to changing consumer demands by introducing new product lines, such as Diet Coke and Coca-Cola Zero, to cater to health-conscious consumers. - The company also expanded into non-carbonated beverages, acquiring brands like Minute Maid and Dasani, to diversify its portfolio. - Coca-Cola’s acquisition strategy allowed it to strengthen its position in the beverage market and reach new consumer segments. Conclusion Coca-Cola’s journey from a medicinal drink to a global beverage giant is a testament to the vision and innovation of individuals like John Pemberton and Asa Candler. The company’s ability to adapt to changing consumer preferences, its aggressive marketing strategies, and its global expansion efforts have solidified its position as a market leader in the beverage industry. Coca-Cola’s enduring success serves as an inspiration for entrepreneurs and marketers worldwide. Sources: - https://www.coca-colacompany.com/about-us/history - https://guides.loc.gov/this-month-in-business-history/may/first-coca-cola-served - https://en.wikipedia.org/wiki/Coca-Cola FAQs Who invented Coca Cola? Coca Cola was invented by John Pemberton, a pharmacist from Atlanta, Georgia, in 1886. Pemberton created the original formula for Coca Cola as a medicinal beverage, which he initially sold at his pharmacy. How did Coca Cola become a popular soft drink? Coca Cola became a popular soft drink through the efforts of Asa Griggs Candler. He purchased the Coca Cola formula from John Pemberton in 1888 and aggressively marketed the product. Candler’s marketing strategies, including widespread advertising and distribution, helped Coca Cola gain popularity and become a household name. When was Coca Cola first sold commercially? Coca Cola was first sold commercially on May 8, 1886. The initial sales took place at Jacobs’ Pharmacy in Atlanta, Georgia, where John Pemberton’s assistant, Frank M. Robinson, coined the name “Coca Cola” and designed the iconic script logo that is still used today. How was the Coca Cola recipe developed? The original Coca Cola recipe was developed by John Pemberton, who combined coca leaves (containing cocaine) and kola nuts (a source of caffeine) with other ingredients to create a flavored syrup. The syrup was then mixed with carbonated water to produce the bev"
+    },
+    {
+      "n": 2,
+      "titulo": "The Dark History of Coca-Cola's Cocaine Connection · Intopinto",
+      "url": "https://intopinto.com/article/dark-history-coca-colas-cocaine",
+      "dominio": "intopinto.com",
+      "trecho": "Why This Matters It has shaped our perceptions of soft drinks and the law to this day. The Origin of Coca-Cola Coca-Cola Coca-Cola is derived from two primary ingredients: coca leaves and kola nuts. Coca leaves are primarily sourced from South America and have a long history of use by indigenous populations for both medicinal and recreational purposes. Kola nuts, on the other hand, hail from Africa and are rich in caffeine, providing a stimulating effect. [...] The Coca-Cola Formula The original Coca-Cola syrup was a complex mixture of ingredients, including coca leaves and kola nuts. The exact recipe, known as \"7X,\" was created by pharmacist John Pemberton and included a variety of ingredients such as: - Flour (to thicken the syrup), - Caramel (for color), - Caffeine (for energy), - Sugar (for sweetness), - Citric acid (for flavor), - Spice oils (for flavor), - Water (as a solvent).",
+      "completo": "Coca-Cola and the History of Cocaine To understand Coca-Cola, one must delve into the curious history of its namesake ingredient: the coca leaf. This is an exploration of how Coca-Cola got its name, as well as the origins of the company that would become an international icon. The story may surprise you, as it involves cocaine, patent medicine, and a chemist who would change the beverage industry forever. Why This Matters Understanding the history of Coca-Cola is more than just an intriguing tale about a popular soft drink. It gives insight into a fascinating chapter of American history and on how a controversial ingredient became synonymous with a beloved beverage. The story of Coca-Cola, and its relationship with the coca leaf, is an important part of medical history, the history of the drug trade, and the history of American consumer culture. It has shaped our perceptions of soft drinks and the law to this day. The Origin of Coca-Cola Coca-Cola Coca-Cola is derived from two primary ingredients: coca leaves and kola nuts. Coca leaves are primarily sourced from South America and have a long history of use by indigenous populations for both medicinal and recreational purposes. Kola nuts, on the other hand, hail from Africa and are rich in caffeine, providing a stimulating effect. The combination of these two ingredients was first marketed as a tonic, much like other patent medicines of the time. John Pemberton, a chemist, developed the original formula, Coca-Cola, which was initially sold as a medicine. The exact date and details of its creation are fuzzy, but it was first served around 1886 in Atlanta, Georgia, as a fizzing syrup sold in drugstories. The Role of Coca Leaves and Cocaine Coca leaves have long been known for their natural stimulant properties, due to the presence of alkaloids. Alkaloids are a class of nitrogenous organic compounds found in plants. These alkaloids are similar to the active ingredient in cocaine and also occur naturally in cocoa leaves. Cocaine was first extracted from the coca leaf in the 1860s, and for a time, it was used extensively in medicine, both as a local anesthetic and as a stimulant. In its early years, Coca-Cola indeed contained cocaine, though in small amounts. Many patent medicines of the time contained cocaine. Pemberton himself suffered from a morphine addiction and came up with Coca-Cola as a substitute for the morphine he was using. From 1886 to 1904, Coca-Cola contained up to 9 milligrams of cocaine per 8-ounce glass of Coca-Cola. In 1904, Coca-Cola was reformulated to remove cocaine. Over time, public awareness of the dangers of cocaine grew, and the Harrison Narcotics Tax Act of 1914 essentially banned the use of cocaine in drinks. Coca-Cola was eventually reformulated to use a decocainized version of the coca leaf, which removes the cocaine alkaloid but retains the flavor. The Coca-Cola Formula The original Coca-Cola syrup was a complex mixture of ingredients, including coca leaves and kola nuts. The exact recipe, known as \"7X,\" was created by pharmacist John Pemberton and included a variety of ingredients such as: - Flour (to thicken the syrup), - Caramel (for color), - Caffeine (for energy), - Sugar (for sweetness), - Citric acid (for flavor), - Spice oils (for flavor), - Water (as a solvent). The formula underwent several modifications over the years, particularly with the removal of cocaine in 1904, but the core ingredients of the Coca-Cola syrup remain largely the same. The exact recipe is a closely guarded trade secret, but it is known that the modern Coca-Cola syrup is based on the original formula developed by Pemberton. The Modern Ingredients Coca-Cola Ingredients Today, the Coca-Cola syrup is made using a blend of natural and artificial flavors, combined with a high-fructose corn syrup or sugar, phosphoric acid, caffeine, caramel color, and a variety of other ingredients. The syrup is mixed with carbonated water to produce the final beverage. The exact formulation o"
+    },
+    {
+      "n": 3,
+      "titulo": "The Secret Recipe: Uncovering the Origins of Coca-Cola Syrup - HomeDiningKitchen",
+      "url": "https://homediningkitchen.com/where-is-the-coca-cola-syrup-made",
+      "dominio": "homediningkitchen.com",
+      "trecho": "A Brief History of Coca-Cola Coca-Cola was first concocted in 1886 by pharmacist John Pemberton in Atlanta, Georgia. Initially, the drink was marketed as a “brain tonic and intellectual beverage” that could cure headaches and relieve fatigue. The original recipe included coca leaves, kola nuts, sugar, carbonated water, and caffeine. In 1888, Pemberton sold the formula to Asa Griggs Candler, who founded the Coca-Cola Company and began mass-producing the beverage.",
+      "completo": "Coca-Cola is one of the most recognizable brands worldwide, with a presence in over 200 countries and a diverse portfolio of beverages. However, the iconic drink’s success can be attributed to its unique formula, which has remained a closely guarded secret for over 135 years. The Coca-Cola syrup, the core ingredient of the beverage, is manufactured in a limited number of facilities globally. In this article, we will delve into the history of Coca-Cola, explore the production process of the syrup, and uncover the locations where this magical elixir is made. A Brief History of Coca-Cola Coca-Cola was first concocted in 1886 by pharmacist John Pemberton in Atlanta, Georgia. Initially, the drink was marketed as a “brain tonic and intellectual beverage” that could cure headaches and relieve fatigue. The original recipe included coca leaves, kola nuts, sugar, carbonated water, and caffeine. In 1888, Pemberton sold the formula to Asa Griggs Candler, who founded the Coca-Cola Company and began mass-producing the beverage. The Secret Formula The Coca-Cola formula, also known as “Merchandise 7X,” is a closely guarded secret that has been protected for over a century. The exact recipe is known only to a select few people within the company, and it is stored in a vault at the company’s headquarters in Atlanta. The formula is a combination of natural flavors, including vanilla and lime, as well as coca leaf extract and kola nut extract. The Production Process of Coca-Cola Syrup The production of Coca-Cola syrup involves a multi-step process that requires precise measurements and quality control. Here is an overview of the process: Step 1: Ingredient Sourcing The Coca-Cola Company sources its ingredients from various suppliers around the world. The company uses a combination of natural and artificial flavorings, as well as sugar, caffeine, and carbonated water. Step 2: Blending The ingredients are blended together in a specific ratio to create the Coca-Cola formula. The blending process is done in a large tank, where the ingredients are mixed together and heated to create a syrup. Step 3: Filtration The syrup is then filtered to remove any impurities and improve its clarity. The filtration process involves passing the syrup through a series of filters, including activated carbon and diatomaceous earth. Step 4: Packaging The filtered syrup is then packaged in large containers, such as tanker trucks or drums, and shipped to Coca-Cola bottling facilities around the world. Where is Coca-Cola Syrup Made? The Coca-Cola Company has a limited number of facilities around the world that produce the iconic syrup. Here are some of the locations where Coca-Cola syrup is made: United States - Atlanta, Georgia: The Coca-Cola Company’s headquarters is located in Atlanta, and the company has a large syrup production facility in the city. - New York City, New York: The Coca-Cola Company has a syrup production facility in New York City, which serves the northeastern United States. Europe - Fanta, Germany: The Coca-Cola Company has a large syrup production facility in Fanta, Germany, which serves the European market. - London, United Kingdom: The Coca-Cola Company has a syrup production facility in London, which serves the UK and Ireland. Asia-Pacific - Tokyo, Japan: The Coca-Cola Company has a syrup production facility in Tokyo, which serves the Japanese market. - Sydney, Australia: The Coca-Cola Company has a syrup production facility in Sydney, which serves the Australian market. Conclusion The Coca-Cola syrup is a closely guarded secret that has been protected for over 135 years. The production process involves a multi-step process that requires precise measurements and quality control. The Coca-Cola Company has a limited number of facilities around the world that produce the iconic syrup, including locations in the United States, Europe, and Asia-Pacific. While the exact recipe remains a secret, the company’s commitment to quality and innovation has made "
+    },
+    {
+      "n": 4,
+      "titulo": "Before Coca-Cola: The forgotten elixir of a Florentine monastery | The Florentine The Florentine",
+      "url": "https://www.theflorentine.net/2026/07/29/before-coca-cola",
+      "dominio": "theflorentine.net",
+      "trecho": "What makes the document exceptional is its recipe. The preparation combined Bolivian coca leaves and kola nuts infused in an alcoholic wine-based mixture, the same key ingredients that Pemberton would later use in his celebrated French Wine Coca, a medicinal drink introduced in the United States during the 1880s. Just a few years later, in 1886, Pemberton reformulated the product into what became Coca-Cola.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Kola Nuts: The Original Ingredient For Coca Cola",
+      "url": "https://exoticgourmand.com/kola-nuts",
+      "dominio": "exoticgourmand.com",
+      "trecho": "The History of Kola Nuts In the late 1800s, an American pharmacist named John Pemberton blended Kola nuts and coca leaves to create a new beverage that he called Coca-Cola. This drink quickly became popular, and its unique combination of ingredients soon captured people’s hearts and taste buds worldwide. [...] Is Coke Still Made With Kola Nuts? John Pemberton, the inventor of Coca-Cola, included kola nut extract in his original recipe as a flavoring agent and source of caffeine. The kola nut was also believed to have medicinal properties and was used in traditional African medicine to treat various ailments. [...] In the early years of Coca-Cola’s production, kola nuts were sourced directly from West Africa. However, as demand for the drink increased, it became more difficult to procure enough kola nuts of sufficient quality to meet production needs. By the 1950s, Coca-Cola had primarily",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "The History of Coca-Cola – Everything Everywhere",
+      "url": "https://everything-everywhere.com/the-history-of-coca-cola",
+      "dominio": "everything-everywhere.com",
+      "trecho": "Podcast Transcript Pemberton’s first attempt at the beverage was completed in 1885. It was sold in his drug store as ‘Pemberton’s French Wine Coca’, and claimed to be a nerve tonic. Its key ingredients included alcohol in the form of wine, extracts of coca leaves containing small amounts of cocaine, and kola nut, a natural source of caffeine. It was inspired by European coca wines and was the direct precursor to what later became Coca-Cola. [...] Coca-Cola’s name reveals two of its original ingredients: Coca in reference to coca leaves, and Cola in reference to kola nuts. The currently listed ingredients for Coke include carbonated water, sugar or high-fructose corn syrup, caffeine, phosphoric acid, caramel color, and natural flavorings. Former ingredients in the drink looked a bit different because one of the original parts of the main recipe was cocaine.",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Coca-Cola History Quiz: Trivia! - Quiz & Trivia",
+      "url": "https://www.proprofs.com/quiz-school/story.php?title=cocacola-marketing_1",
+      "dominio": "proprofs.com",
+      "trecho": "Dr. John Pemberton is credited with creating the original formula for Coca-Cola. He was a pharmacist and inventor who lived in Atlanta, Georgia, during the late 19th century. In 1886, Pemberton concocted a syrup made from extracts of coca leaves and kola nuts, along with other ingredients such as sugar, water, and various flavorings. He initially marketed this syrup as a medicinal tonic, claiming it could cure a variety of ailments, including headaches, fatigue, and indigestion. Explanation [...] Coca-Cola was created in Atlanta, Georgia, in 1886 by Dr. John Pemberton, a pharmacist. Pemberton concocted the original Coca-Cola formula as a medicinal tonic, blending extracts from coca leaves and kola nuts with various flavorings and sweeteners. He initially marketed the beverage as a remedy for ailments such as headaches and fatigue, selling it as a syrup to be mixed with carbonated water a",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "A receita original do refrigerante levava coca.",
+    "gancho_tela": "A receita original",
+    "assunto_visual": "a cola drink bottle",
+    "gancho_imagem_prompt": "an old glass bottle on a wooden table",
+    "cenas": [
+      {
+        "fala": "No final do século dezenove, as primeiras fórmulas de refrigerantes de cola desenvolvidas continham extratos de nozes de cola e folhas de coca.",
+        "tela": "Final do século XIX",
+        "imagem_prompt": "a vintage pharmacy counter from the nineteenth century with old glass bottles"
+      },
+      {
+        "fala": "As nozes de cola serviam exatamente como uma fonte natural de cafeína na receita original da bebida.",
+        "tela": "Nozes de cola",
+        "imagem_prompt": "brown kola nuts resting on a wooden surface"
+      },
+      {
+        "fala": "A formulação inicial continha cocaína derivada das folhas de coca, sendo a versão descocainizada adotada em momento posterior da história.",
+        "tela": "Folhas de coca",
+        "imagem_prompt": "green coca leaves spread on a rustic table"
+      }
+    ],
+    "fechamento_fala": "Você teria coragem de provar essa fórmula original?",
+    "fechamento_tela": "Fórmula original",
+    "titulo": "A receita antiga do refrigerante de cola",
+    "descricao": "As primeiras fórmulas de refrigerantes de cola do final do século XIX continham extratos de nozes de cola e folhas de coca.",
+    "pergunta": "Você tomaria a receita antiga? 👇",
+    "hashtags": [
+      "refrigerante",
+      "cola",
+      "curiosidades",
+      "historia"
+    ],
+    "produto": "",
+    "descricao_final": "As primeiras fórmulas de refrigerantes de cola do final do século XIX continham extratos de nozes de cola e folhas de coca.\n\nFontes:\n• dmcoffee.blog — https://dmcoffee.blog/who-brought-coca-cola-to-the-market\n• intopinto.com — https://intopinto.com/article/dark-history-coca-colas-cocaine\n• homediningkitchen.com — https://homediningkitchen.com/where-is-the-coca-cola-syrup-made\n• exoticgourmand.com — https://exoticgourmand.com/kola-nuts\n• everything-everywhere.com — https://everything-everywhere.com/the-history-of-coca-cola\n• proprofs.com — https://www.proprofs.com/quiz-school/story.php?title=cocacola-marketing_1\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#refrigerante #cola #curiosidades #historia",
+    "serie": "Arquivo Cozinha"
+  },
+  "duracao_estimada": 32,
+  "alertas": [
+    "detalhe sem fonte: A formulação inicial continha cocaína derivada das folhas de coca, sendo a versão descocainizada adotada em momento posterior da história.",
+    "imagem não bate com a fala: cena 3"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-20T15:12:08.783Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-20T15:18:01.053Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- detalhe se"
+    },
+    {
+      "ts": "2026-12-20T15:18:19.683Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- duração es"
+    },
+    {
+      "ts": "2026-12-20T15:18:25.144Z",
+      "acao": "revisor (sozinho): descartar"
+    },
+    {
+      "ts": "2026-12-20T15:18:25.147Z",
+      "acao": "descartada"
+    },
+    {
+      "ts": "2026-12-20T15:18:25.147Z",
+      "acao": "descartada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: cena 3: A fala menciona cocaína derivada das folhas de coca, mas esse fato não está presente nas afirmações confirmadas."
+    ],
+    "decisao": "descartar",
+    "motivos": [
+      "detalhe sem fonte: A formulação inicial continha cocaína derivada das folhas de coca, sendo a versão descocainizada adotada em momento posterior da história."
+    ],
+    "avisos": [],
+    "correcoes": 2,
+    "em": "2026-12-20T15:18:25.144Z"
+  },
+  "versao": 3
+}

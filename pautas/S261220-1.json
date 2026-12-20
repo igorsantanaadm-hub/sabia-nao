@@ -1,0 +1,205 @@
+{
+  "id": "S261220-1",
+  "criada_em": "2026-12-20T15:12:08.783Z",
+  "status": "aprovada",
+  "tema": "O hábito semanal de defecar do bicho-preguiça",
+  "categoria": "animais",
+  "nota": 10,
+  "ideia": {
+    "tema": "O hábito semanal de defecar do bicho-preguiça",
+    "categoria": "animais",
+    "fato": "Os bichos-preguiça descem de suas árvores em média apenas uma vez por semana para defecar no solo, perdendo até um terço de seu peso corporal nesse momento e correndo grande risco de predação.",
+    "por_que_surpreende": "Um hábito tão vulnerável e específico de um animal que vive praticamente o tempo todo no alto das árvores.",
+    "busca": "sloth defecate once a week ground behavior",
+    "nota_surpresa": 12,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "sugestao_do_dono": true,
+    "origem": "você",
+    "nota": 10
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Bichos-preguiça descem de suas árvores em média apenas uma vez por semana para defecar no solo.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 7,
+        "primaria": false
+      },
+      {
+        "texto": "Nesse momento de defecação, elas podem perder até um terço de seu peso corporal.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          3
+        ],
+        "independentes": 1,
+        "primaria": false
+      },
+      {
+        "texto": "Essa descida ao solo expõe os animais a um grande risco de predação, sendo que uma grande parcela da mortalidade ocorre durante essas expedições.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "independentes": 4,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Bichos-preguiça descem de suas árvores em média apenas uma vez por semana para defecar no solo, podendo perder até um terço de seu peso corporal nesse momento e correndo grande risco de predação.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "Todas as afirmações principais do fato proposto estão explicitamente sustentadas pelas fontes fornecidas.",
+    "ajustes": [
+      "rebaixei \"Nesse momento de defecação, elas podem perder até …\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "The Reason Sloths Risk Their Lives to Poop on the Ground",
+      "url": "https://www.animalsaroundtheglobe.com/the-reason-sloths-risk-their-lives-to-poop-on-the-ground-5-347629",
+      "dominio": "animalsaroundtheglobe.com",
+      "trecho": "The Reason Sloths Risk Their Lives to Poop on the Ground The normally sedentary sloth—an animal that spends 90% of its life hanging upside down in the canopy—descends to the forest floor for a dangerous bathroom break. This weekly journey might seem mundane, but for sloths, it’s a life-threatening expedition. Descending from their arboreal sanctuary makes these slow-moving mammals vulnerable to predators like jaguars, ocelots, and harpy eagles. [...] The Mysterious Defecation Ritual We'll email this post to you, so you can come back to it later! Three-toed sloths (genus Bradypus) engage in perhaps the most baffling bathroom behavior in the animal kingdom. Approximately once a week, these creatures laboriously descend from the safety of the treetops to the forest floor—a journey that can take up to eight hours round trip. Upon reaching the ground, they dig a small hole with their stubby t",
+      "completo": "Skip to Content The Reason Sloths Risk Their Lives to Poop on the Ground Published: Author: Author Esther Evangeline, MSc Zoology sloth Sloth. Image by Openverse. Read all the way to the end – we save the one detail most people never think about for last. Deep in the rainforests of Central and South America, one of nature’s most peculiar rituals unfolds each week. The normally sedentary sloth—an animal that spends 90% of its life hanging upside down in the canopy—descends to the forest floor for a dangerous bathroom break. This weekly journey might seem mundane, but for sloths, it’s a life-threatening expedition. Descending from their arboreal sanctuary makes these slow-moving mammals vulnerable to predators like jaguars, ocelots, and harpy eagles. Yet despite these dangers, sloths have maintained this high-risk behavior throughout their evolutionary history. Why would an animal evolve to put itself in harm’s way just to defecate? The answer reveals a fascinating web of ecological relationships and evolutionary adaptations that have puzzled scientists for decades. The Mysterious Defecation Ritual Sloth. Image via Openverse. 1 of 12 Want to read this again later? 🔥 Would you like to save this? We'll email this post to you, so you can come back to it later! Three-toed sloths (genus Bradypus) engage in perhaps the most baffling bathroom behavior in the animal kingdom. Approximately once a week, these creatures laboriously descend from the safety of the treetops to the forest floor—a journey that can take up to eight hours round trip. Upon reaching the ground, they dig a small hole with their stubby tail, defecate, and then cover their waste before beginning the arduous climb back up. This entire process can consume up to 30% of a sloth’s daily energy budget—a significant investment for an animal renowned for its energy conservation. What makes this behavior even more perplexing is that two-toed sloths (genus Choloepus), their close relatives, don’t share this risky habit. They simply defecate from the branches, letting their waste fall to the ground below—a seemingly more sensible approach that doesn’t expose them to ground predators. This stark behavioral difference between closely related species hints at some compelling evolutionary advantage that must outweigh the considerable risks for three-toed sloths. The Predation Risk sloth Brown-throated three-toed sloth (Bradypus variegatus) in the wild, forest of Costa Rica, Latin America. Image via Depositphotos 2 of 12 Want to read this again later? 🔥 Would you like to save this? We'll email this post to you, so you can come back to it later! The dangers sloths face during their bathroom excursions cannot be overstated. On the forest floor, these animals move at an agonizingly slow pace—about 6.5 feet per minute—making them easy targets for predators. Research indicates that over half of all sloth deaths occur during these ground expeditions. Jaguars, ocelots, and humans pose significant threats, and with limited defensive capabilities beyond camouflage, sloths are essentially defenseless once spotted. Their iconic slowness, while an advantage for energy conservation in the trees, becomes a deadly liability on the ground. Sloths lack the fight-or-flight response typical of most mammals; their metabolism is too slow to support rapid movement. This evolutionary trade-off—sacrificing speed for energy efficiency—has worked remarkably well in the treetops but creates a deadly vulnerability during these necessary ground visits. The fact that sloths continue this dangerous behavior despite such high mortality rates suggests that the benefits must be substantial. The Algal Symbiotic Relationship Panama Sloth. Image via Openverse 3 of 12 Want to read this again later? 🔥 Would you like to save this? We'll email this post to you, so you can come back to it later! The key to understanding this puzzling behavior lies in the sloth’s fur, which hosts an entire ecosystem of symbiotic organisms."
+    },
+    {
+      "n": 2,
+      "titulo": "Guest post: why do sloths defecate on the ground? – Why Evolution Is True",
+      "url": "https://whyevolutionistrue.com/2014/01/27/guest-post-why-do-sloths-defecate-on-the-ground",
+      "dominio": "whyevolutionistrue.com",
+      "trecho": "Introduction by Jerry: It’s been known for a long time that three-toed sloths (genus Bradypus, several species) have the odd habit of descending about once a week from the trees in which they live, defecating on the ground at the base of the trees, burying their feces under leaves, and then climbing back up the trees, whose leaves are their food. [...] Curiously, this behavior is not known in two-toed sloths (genus Choloepus), which defecate from high up in the trees, giving away their location when the feces hit the ground (it’s been suggested that this behavior alerts predators). One interesting fact mentioned in a new paper on this behavior by Jonathan Pauli et al. [...] Three-toed sloths also have the curious habit of descending from the canopy weekly to defecate—the animal digs a shallow hole, goes about its business, covers the dung and then climbs back up into the tree. Given the ",
+      "completo": "Introduction by Jerry: It’s been known for a long time that three-toed sloths (genus Bradypus , several species) have the odd habit of descending about once a week from the trees in which they live, defecating on the ground at the base of the trees, burying their feces under leaves, and then climbing back up the trees, whose leaves are their food. I’ve posted about this behavior twice before, once showing an Attenborough video, with the Great Man noting that the behavior is a mystery, and the other with a note by Manchester researcher Becky Cliffe, who suggested that the behavior is involved in mating, perhaps allowing other sloths to find females. (There are at least two other hypotheses as well.) Curiously, this behavior is not known in two -toed sloths (genus Choloepus ), which defecate from high up in the trees, giving away their location when the feces hit the ground (it’s been suggested that this behavior alerts predators). One interesting fact mentioned in a new paper on this behavior by Jonathan Pauli et al. (reference and link below; download may be free, but if not, some judicious inquiry will yield you a pdf) is that two- and three-toed sloths are very distant relatives, separated by 40 million years of evolution. That’s almost as long as dogs and bears have been separated! At any rate, reader Bruce Lyon perused this paper and emailed me his summary of it, noting its hypothesis about why three-toed sloths undergo such a long and arduous slog to have a poo. (It’s also a dangerous slog, because, as Bruce notes below, a large portion of sloth mortality occurs when they’re pooping.) We still don’t know the reasons for this bizarre behavior, which is obviously evolved, but Bruce summarizes an interesting theory supported by some data in the paper. He also supplied several pictures of sloths, both two- and three-toed, that he took in Costa Rica. After Bruce’s short essay I’ll add a few remarks of my own about the evolution of this trait. Of sloths and moths by Bruce Lyon I spend two weeks each winter with my family in Northwestern Costa Rica. We often see two species of sloths—Hoffman’s Two-toed Sloth \\[ Choloepus hoffmanni] and the Three–toed Sloth. As the names suggest, they differ in number of toes, which can be clearly seen in some of the photos below (count the long claws). They also differ in general appearance: the two-toed sloth has lighter fur and a pig-like nose, while the three-toed has a bandit-like face mask and has a perpetual smile. Some of the animals we see are fairly strongly tinged with a green color, caused by algae growing in their fur. \\[JAC: it’s been suggested this green color helps camouflage the animal, hiding it from predators.] Not knowing much about sloths, I had always assumed they were just unkempt. Not so. An interesting paper just out in Proceedings of the Royal Society by Jonathan Pauli and colleagues set me straight on the green fur business, and also has some interesting ideas about the sloth’s bizarre habit of descending from trees to defecate. The paper combines interesting facts, new observations, and speculation. Sloths are famous for being incredibly slow–paced animals, giving rise to the expression ‘sloth’ that denotes laziness. Sloths, however, are not lazy but slow—the three-toed sloth has a very low metabolic rate and the slowest rate of digestion of any mammal, possibly connected to their specialized diet of nutritionally poor and toxic leaves. \\[JAC note: Becky’s post says that it take about 31 days from ingestion of leaves to excretion.] Three-toed sloths also have the curious habit of descending from the canopy weekly to defecate—the animal digs a shallow hole, goes about its business, covers the dung and then climbs back up into the tree. Given the low metabolic rate, spending all the effort to climb out the tree turns out to be expensive (estimated at 8% of the daily energy budget) and it is also risky (half of all adult sloth mortality in one study took place near or on "
+    },
+    {
+      "n": 3,
+      "titulo": "17 Sloth Facts - Fact Animal",
+      "url": "https://factanimal.com/sloth",
+      "dominio": "factanimal.com",
+      "trecho": "Sloth Facts Interesting Sloth Facts 5. They have a once a week only poo routine They have a rather bizaree toilet routine, where they climb down from their tree, dig a whole in the ground and then poo in it – once a week only. They will return to the same hole every week to defecate. They can lose a third of their body weight letting it all out in one big go! Being on the ground leaves the sloth vulnerable to predators, so they will (slowly) climb back into the tree afterwards.",
+      "completo": "Skip to content ![Fact Animal](https://factanimal.com/) Fact Animal Facts About Animals Sloth Facts Sloth Profile Sloth is one of the seven capital sins from the Catholic faith. It’s essentially a manifestation of laziness and a hesitance to further God’s plan. The word comes from the Middle English for “without care” and is thought to amount in a loss of interest in life. It’s also a tropical, tree-dwelling mammal that is known for being super lazy! Sloth Facts Overview --- --- Habitat: Rainforest canopies Location: Central and South America Lifespan: 16 on average, 49 in captivity Size: 31” (80cm) long Weight: Up to 17lb (7.7kg) Color: Grey-brown, green with algae Diet: Insects, dead meat, fruit, leaves Predators: Jaguars, ocelots, harpy eagle Top Speed: Really, really slow (4 meters per minute, on average) No. of Species: 6 Conservation Status: Least concern to critically endangered In the jungles of Central and South America hangs a creature who really has figured out life. The sloth spends most of its time in a dream-like state, in some of the most beautiful habitats on earth, literally hanging around. Its metabolism is so slow that it hardly ever has to eat or defecate, and it has a host of commensal organisms that live with it, in its fur to keep it company. It also has a number of other interesting adaptations to its unique lifestyle that set it apart from other animals in the area. There are six species of sloth in total from two families classified by the number of claws they have, and there are many more that are already extinct When a sloth does need to eat , all species will diet on the leaves of the cecropia, which are dioecious trees. Two-toed sloths (more on this distinction later) are omnivorous and will eat insects, fruit and even small lizards as well. The conservation status of the six species alive ranges from least concern, to vulnerable and one species is currently critically endangered. Interesting Sloth Facts 1. They come in two-toed and three-toed varieties The six species of sloth are separated into two groups, defined by the number of claws they have. This is misleading in some cases, as both groups have three claws on their feet. The differentiation comes from the number of claws on their forelimbs, and I think you can figure out which is which. One interesting difference is in their parental care. Two-toed sloths guard their young very vigilantly, while the three-toed variety has learned to ignore their children’s cries almost entirely. 2. They spend 90% of their time motionless While hanging upside-down for so long, you’d think they’d find something to do, but sloths are quite content just sleeping or chilling on a branch for almost the entire day. They occasionally move for food, to find a mate, and they will climb all the way down a tree to defecate, but for almost all their lives, they’re happy just to be. 3. Sloth are 3 times stronger than humans From the moment they are born they are able to lift their entire weight with a single arm and are three times stronger than the average human due to specialized muscle arrangements in their arms, which allows them to hang upside in trees all day. Do you think you are stronger than a sloth?“, Sloth Conservation.\" href=\" easy-footnote-bottom-1-1572\" 1 4. They can swim! While a sloth is almost useless on the ground, and only really dares to spend time there when it needs to poo, they’re quite adept at swimming. Their low muscle mass means they don’t readily sink, and can actually travel significantly faster in the water than on land. This allows them to travel between islands, and by reducing their metabolism they’re even able to hold their breath for 40 minutes! 5. They have a once a week only poo routine They have a rather bizaree toilet routine, where they climb down from their tree, dig a whole in the ground and then poo in it – once a week only. They will return to the same hole every week to defecate. They can lose a third of their body weight let"
+    },
+    {
+      "n": 4,
+      "titulo": "Sloth Facts & Worksheets for Kids | Diet, Habitat, Behavior",
+      "url": "https://kidskonnect.com/animals/sloth",
+      "dominio": "kidskonnect.com",
+      "trecho": "Key Facts & Information Behavior - Female sloths cluster more than males and are reclusive animals who seldom come into contact with one another unless during mating season. Sloths come down every eight days to defecate on the ground. Scientists have long questioned the cause and mechanism of this phenomenon. - At least five hypotheses have been proposed: <!--THE END-- [...] Diet - Three-toed sloths urinate and defecate on the ground roughly once a week, excavating a hole and covering it afterwards. They return to the exact location each time, making them vulnerable to predation. This behavior has been considered mysterious, given the high energy expenditure and hazards involved in the trek to the ground.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Why Sloths Move So Slowly: The Hidden Survival Strategy | Trivia Owl",
+      "url": "https://triviaowl.com/sloth-behavior-slow-movement",
+      "dominio": "triviaowl.com",
+      "trecho": "Why Sloths Move So Slowly: The Hidden Survival Strategy Key Takeaways These animals sleep 15 to 20 hours daily and move at a top speed of roughly 0.17 miles per hour through trees. The algae growing on sloth fur provides camouflage and may even supply additional nutrients when groomed and ingested. Sloths descend from trees only about once per week to defecate, making them vulnerable during these rare ground visits. [...] The Weekly Journey: Why Sloths Risk Ground Travel One of the strangest behaviors in the animal kingdom is the sloth’s weekly descent to the forest floor. Despite being helpless on the ground and moving at their slowest, sloths climb down from the safety of the canopy approximately once per week to defecate at the base of their tree. This behavior has puzzled scientists for decades because it seems unnecessarily dangerous.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Linne's Two-toed Sloth | Stone Zoo",
+      "url": "https://www.zoonewengland.org/stone-zoo/our-animals/mammals/linne-s-two-toed-sloth",
+      "dominio": "zoonewengland.org",
+      "trecho": "Linne’s Two-toed Sloth About the Linne’s Two-toed Sloth The Linne’s two-toed sloth is so named because it has just two toes on its forelimbs; its rear limbs, as with all sloths, have three. Sloths are tree-dwellers who spend the majority of their time hanging upside down. True to their name, sloths lead a laid-back life, attributable to their slow metabolism. They climb only about 6 to 8 feet per minute, sleep about 15-18 hours a day, and hit the ground of their rainforest habitat only about once a week to urinate and defecate. [...] Sloth Facts Their average climbing speed is only 6 to 8 feet per minute. Sloths are extremely cautious. They're unable to support their own body weight in order to walk on the ground and, as a result, rarely leave the trees. Sloths spend most of their life hanging upside-down from tree branches, whether sleeping, eating, mating, or giving birth. They come to",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Southern two-toed sloth - San Francisco Zoo & Gardens",
+      "url": "https://www.sfzoo.org/animals-exhibits/a-to-z/southern-two-toed-sloth",
+      "dominio": "sfzoo.org",
+      "trecho": "Fascinating facts - Southern two-toed sloths (also known as Linne’s two-toed sloths) spend most of their time high up in the forest canopy, only coming to the ground once a week to defecate. - Their diet of vegetation takes a long time to digest and food can remain in the digestive tract for up to a month. - Because they spend most of their time hanging in trees, their fur grows in the opposite direction of other mammals and has special grooves in it which hosts algae. This algae serves as camouflage.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "Uma vez por semana a preguiça desce.",
+    "gancho_tela": "Descida semanal",
+    "assunto_visual": "a sloth",
+    "gancho_imagem_prompt": "a sloth hanging from a branch in a rainforest tree",
+    "cenas": [
+      {
+        "fala": "O bicho-preguiça desce da árvore em média apenas uma vez por semana.",
+        "tela": "1 vez por semana",
+        "imagem_prompt": "a sloth climbing down the trunk of a tall rainforest tree to the ground"
+      },
+      {
+        "fala": "Ele faz essa viagem ao solo só para defecar.",
+        "tela": "Defecar no solo",
+        "imagem_prompt": "a sloth on the ground near the base of a rainforest tree"
+      },
+      {
+        "fala": "Essa ida ao chão expõe o animal a um grande risco de predação.",
+        "tela": "Grande risco",
+        "imagem_prompt": "a sloth moving slowly on the forest floor surrounded by thick green leaves"
+      },
+      {
+        "fala": "Uma grande parcela da mortalidade delas acontece justamente durante essas expedições.",
+        "tela": "Mortalidade alta",
+        "imagem_prompt": "a sloth alone on the soil in a dark tropical rainforest"
+      }
+    ],
+    "fechamento_fala": "Você teria coragem de arriscar a vida só para ir ao banheiro?",
+    "fechamento_tela": "Risco de vida",
+    "titulo": "Por que o bicho-preguiça arrisca a vida para ir ao banheiro?",
+    "descricao": "O bicho-preguiça desce da árvore uma vez por semana para defecar no solo, correndo enorme risco de predação.",
+    "pergunta": "Você teria essa coragem? 👇",
+    "hashtags": [
+      "preguica",
+      "animais",
+      "selva",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "O bicho-preguiça desce da árvore uma vez por semana para defecar no solo, correndo enorme risco de predação.\n\nFontes:\n• animalsaroundtheglobe.com — https://www.animalsaroundtheglobe.com/the-reason-sloths-risk-their-lives-to-poop-on-the-ground-5-347629\n• whyevolutionistrue.com — https://whyevolutionistrue.com/2014/01/27/guest-post-why-do-sloths-defecate-on-the-ground\n• factanimal.com — https://factanimal.com/sloth\n• kidskonnect.com — https://kidskonnect.com/animals/sloth\n• triviaowl.com — https://triviaowl.com/sloth-behavior-slow-movement\n• zoonewengland.org — https://www.zoonewengland.org/stone-zoo/our-animals/mammals/linne-s-two-toed-sloth\n• sfzoo.org — https://www.sfzoo.org/animals-exhibits/a-to-z/southern-two-toed-sloth\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#preguica #animais #selva #curiosidades",
+    "serie": "Arquivo Bicho"
+  },
+  "duracao_estimada": 27,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-20T15:12:08.783Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-20T15:14:04.414Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- detalhe se"
+    },
+    {
+      "ts": "2026-12-20T15:14:10.336Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-20T15:18:25.145Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-20T15:18:25.145Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 1,
+    "em": "2026-12-20T15:14:10.336Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-20T15:18:25.145Z",
+  "producao_pedida": "2026-12-20T15:18:25.145Z"
+}
