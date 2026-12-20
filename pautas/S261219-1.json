@@ -191,6 +191,10 @@
     {
       "ts": "2026-12-19T14:59:37.467Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-20T13:08:59.705Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: pessoa real aparecendo no navio · imagem com defeito depois da conferência: cena 2: mao do capitao d)"
     }
   ],
   "revisor": {
@@ -204,5 +208,16 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-19T14:59:37.467Z",
-  "producao_pedida": "2026-12-19T14:59:37.467Z"
+  "producao_pedida": "2026-12-20T13:08:59.705Z",
+  "serie_numero": 5,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: cena 1: pessoa real aparecendo no navio",
+      "imagem com defeito depois da conferência: cena 2: mao do capitao deformada segurando o telescopio",
+      "imagem com defeito depois da conferência: cena 4: presenca de letras e palavras visiveis"
+    ],
+    "trocas": [],
+    "sem_acervo": false
+  }
 }
