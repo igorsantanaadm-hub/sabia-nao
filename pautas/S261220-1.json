@@ -133,7 +133,7 @@
       {
         "fala": "O bicho-preguiça desce da árvore em média apenas uma vez por semana.",
         "tela": "1 vez por semana",
-        "imagem_prompt": "a sloth climbing down the trunk of a tall rainforest tree to the ground"
+        "imagem_prompt": "a single sloth climbing down the trunk of a tall rainforest tree to the ground"
       },
       {
         "fala": "Ele faz essa viagem ao solo só para defecar.",
@@ -188,6 +188,10 @@
     {
       "ts": "2026-12-20T15:18:25.145Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-21T13:49:12.423Z",
+      "acao": "revisor: refazer vídeo (no vídeo: A imagem da parte 1 foi dividida com tela dividida incorretamente.)"
     }
   ],
   "revisor": {
@@ -201,5 +205,16 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-20T15:18:25.145Z",
-  "producao_pedida": "2026-12-20T15:18:25.145Z"
+  "producao_pedida": "2026-12-21T13:49:12.423Z",
+  "serie_numero": 19,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "no vídeo: A imagem da parte 1 foi dividida com tela dividida incorretamente."
+    ],
+    "trocas": [
+      "cena 1: a single sloth climbing down the trunk of a tall rainforest tree to the ground"
+    ],
+    "sem_acervo": false
+  }
 }
