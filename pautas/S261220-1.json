@@ -138,7 +138,7 @@
       {
         "fala": "Ele faz essa viagem ao solo só para defecar.",
         "tela": "Defecar no solo",
-        "imagem_prompt": "a sloth on the ground near the base of a rainforest tree"
+        "imagem_prompt": "a single sloth on the ground near the base of a rainforest tree"
       },
       {
         "fala": "Essa ida ao chão expõe o animal a um grande risco de predação.",
@@ -192,6 +192,10 @@
     {
       "ts": "2026-12-21T13:49:12.423Z",
       "acao": "revisor: refazer vídeo (no vídeo: A imagem da parte 1 foi dividida com tela dividida incorretamente.)"
+    },
+    {
+      "ts": "2026-12-21T13:59:21.168Z",
+      "acao": "revisor: refazer vídeo (no vídeo: A parte 2 exibe um polvo rosa na tela cobrindo a imagem.)"
     }
   ],
   "revisor": {
@@ -205,15 +209,15 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-20T15:18:25.145Z",
-  "producao_pedida": "2026-12-21T13:49:12.423Z",
+  "producao_pedida": "2026-12-21T13:59:21.168Z",
   "serie_numero": 19,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "no vídeo: A imagem da parte 1 foi dividida com tela dividida incorretamente."
+      "no vídeo: A parte 2 exibe um polvo rosa na tela cobrindo a imagem."
     ],
     "trocas": [
-      "cena 1: a single sloth climbing down the trunk of a tall rainforest tree to the ground"
+      "cena 2: a single sloth on the ground near the base of a rainforest tree"
     ],
     "sem_acervo": false
   }
