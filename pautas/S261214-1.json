@@ -309,7 +309,6 @@
   "mensagens": [
     519
   ],
-  "agendado": "2026-12-21T13:42:36.450Z",
   "buffer_auto": {
     "tiktok": {
       "id": "6b2684f34100e28c115e8959",
@@ -331,5 +330,5 @@
       "quando": "2026-12-21T13:01:01.894Z"
     }
   },
-  "falhas_publicacao": 2
+  "falhas_publicacao": 0
 }
