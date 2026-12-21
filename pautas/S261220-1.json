@@ -1,7 +1,7 @@
 {
   "id": "S261220-1",
   "criada_em": "2026-12-20T15:12:08.783Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "O hábito semanal de defecar do bicho-preguiça",
   "categoria": "animais",
   "nota": 10,
@@ -196,6 +196,18 @@
     {
       "ts": "2026-12-21T13:59:21.168Z",
       "acao": "revisor: refazer vídeo (no vídeo: A parte 2 exibe um polvo rosa na tela cobrindo a imagem.)"
+    },
+    {
+      "ts": "2026-12-21T14:25:26.682Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-21T14:25:26.692Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-21T14:25:26.696Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -220,5 +232,58 @@
       "cena 2: a single sloth on the ground near the base of a rainforest tree"
     ],
     "sem_acervo": false
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-21T14:25:26.682Z",
+    "duracao": 29.733333,
+    "tamanho_mb": 8.9,
+    "file_id": "BAACAgEAAxkDAAICOWspNtUzG4NVb03DVATHh-0pIXuhAALwCQACd1ZIRQOkSvI24Zq0PQQ",
+    "telegram_msg": 569,
+    "prompts": [
+      "a sloth hanging from a branch in a rainforest tree",
+      "a single sloth climbing down the trunk of a tall rainforest tree to the ground",
+      "a single sloth on the ground near the base of a rainforest tree",
+      "a sloth moving slowly on the forest floor surrounded by thick green leaves",
+      "a sloth alone on the soil in a dark tropical rainforest"
+    ],
+    "minutos_producao": 5.2,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_imagem": [],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "sloth, three-toed-sloth, mammal, wildlife, arboreal, tree, branch, claw, fur, tropical, rainforest, nature, animal, close-up, portrait, hanging, sleepy, camouflage, panama, pygmy-sloth",
+        "autor": "Pixabay / WikiImages",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/pygmy-sloth-sloth-bradypus-pygmaeus-62869/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / WikiImages"
+      },
+      {
+        "imagem": "cena 1",
+        "titulo": "sloth, three-toed-sloth, mammal, wildlife, arboreal, tree, branch, claw, fur, tropical, rainforest, nature, animal, close-up, portrait, hanging, sleepy, camouflage, panama, pygmy-sloth",
+        "autor": "Pixabay / WikiImages",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/pygmy-sloth-sloth-bradypus-pygmaeus-62869/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / WikiImages"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-21T14:25:26.692Z"
+  },
+  "mensagens": [
+    569
+  ]
 }
