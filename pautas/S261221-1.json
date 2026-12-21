@@ -1,0 +1,210 @@
+{
+  "id": "S261221-1",
+  "criada_em": "2026-12-21T18:51:39.535Z",
+  "status": "aprovada",
+  "tema": "O cheiro do espaço",
+  "categoria": "espaço",
+  "nota": 9.7,
+  "ideia": {
+    "tema": "O cheiro do espaço",
+    "categoria": "espaço",
+    "fato": "Astronautas que retornam de caminhadas espaciais relatam que seus trajes cheiram a carne queimada, metal quente, pólvora ou solda, devido à aderência de ozônio e hidrocarbonetos aromáticos policíclicos de estrelas moribundas.",
+    "por_que_surpreende": "Apesar de o espaço ser um vácuo, as reações químicas e partículas grudadas nos trajes produzem um odor metálico e queimado inconfundível.",
+    "busca": "space smell burnt steak ozone astronaut accounts NASA",
+    "nota_surpresa": 12,
+    "nota_visual": 8,
+    "nota_checavel": 9,
+    "sugestao_do_dono": true,
+    "origem": "você",
+    "nota": 9.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Astronautas que retornam de caminhadas espaciais relatam que seus trajes carregam um odor que lembra carne queimada, metal quente, pólvora ou solda.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "O cheiro não é sentido no vácuo do espaço, mas sim quando os astronautas retornam para a câmara de ar (airlock), o compartimento é repressurizado e os capacetes são removidos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "Uma das explicações apontadas é a interação de átomos de oxigênio (separados por radiação ultravioleta) com os materiais dos trajes, formando ozônio ao entrarem em contato com o oxigênio da cabine.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "Hidrocarbonetos aromáticos policíclicos (PAHs) presentes em poeira cósmica e associados a cometas e estrelas também grudam nos trajes durante as caminhadas.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          3
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Astronautas que retornam de caminhadas espaciais relatam que seus trajes e equipamentos carregam um odor que lembra carne queimada, metal quente, pólvora ou solda. Esse cheiro só é sentido após o retorno à câmara de ar e repressurização, sendo causado por reações como a formação de ozônio a partir de oxigênio atômico retido no traje e pela aderência de compostos como hidrocarbonetos aromáticos policíclicos expostos no vácuo.",
+    "ressalvas": "A menção específica a 'estrelas moribundas' não é detalhada textualmente nas fontes (embora citem cometas, poeira cósmica e estelar, e o vácuo), mas a origem geral de partículas e reações no vácuo está amplamente respaldada.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre o relato do cheiro nos trajes está confirmado por várias fontes, assim como o mecanismo de que o odor é percebido na repressurização e a explicação química associada.",
+    "ajustes": [
+      "rebaixei \"Hidrocarbonetos aromáticos policíclicos (PAHs) pre…\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Astronauts returning from spacewalks report that space carries a distinct smell of seared steak and hot metal that clings to their suits once they climb back inside",
+      "url": "https://spacedaily.com/t-astronauts-returning-from-spacewalks-report-that-space-carries-a-distinct-smell-of-seared-steak-and-hot-metal-that-clings-to-their-suits-once-they-climb-back-inside",
+      "dominio": "spacedaily.com",
+      "trecho": "That is why the common shorthand, “space smells like seared steak and hot metal,” is both vivid and slightly misleading. The more careful statement is that astronauts have reported a burnt-metal, welding-fume, ozone-like smell on hardware that has just been outside. [...] What astronauts have reported The descriptions have been consistent enough to survive as one of the better-known sensory details of spaceflight. In a 2012 Atlantic article, Megan Garber collected astronaut accounts that compared the smell after spacewalks to seared steak, hot metal, and welding fumes. The piece also cited former NASA astronaut Don Pettit’s own account from Expedition 6, in which he noticed the smell after repressurising the airlock. [...] A separate Space.com report from March 2009 captured similar accounts during shuttle mission STS-119. Discovery pilot Dominic “Tony” Antonelli said the smell appeared ",
+      "completo": "Space Daily Astronauts returning from spacewalks report that space carries a distinct smell of seared steak and hot metal that clings to their suits once they climb back inside Astronaut accounts of a burnt-metal smell after spacewalks are less about smelling vacuum than about what suit surfaces bring back into a repressurised airlock. By Space Daily Editorial Team Published June 24, 2026 · How we edit Astronauts returning from spacewalks report that space carries a distinct smell of seared steak and hot metal that clings to their suits once they climb back inside Astronauts have repeatedly described a strange odour after spacewalks: metallic, burnt, faintly meaty, and unlike the ordinary smell inside a spacecraft. The important qualifier is that nobody is smelling space while outside. In vacuum, there is no breathable air carrying scent molecules to the nose. The smell is noticed after the spacewalk, when astronauts return through an airlock, repressurise the compartment, remove helmets, and bring suits, gloves, tools, and exterior surfaces back into breathable air. At that point, the equipment that has been exposed to vacuum can produce a brief, distinctive odour. That is why the common shorthand, “space smells like seared steak and hot metal,” is both vivid and slightly misleading. The more careful statement is that astronauts have reported a burnt-metal, welding-fume, ozone-like smell on hardware that has just been outside. What astronauts have reported The descriptions have been consistent enough to survive as one of the better-known sensory details of spaceflight. In a 2012 Atlantic article, Megan Garber collected astronaut accounts that compared the smell after spacewalks to seared steak, hot metal, and welding fumes. The piece also cited former NASA astronaut Don Pettit’s own account from Expedition 6, in which he noticed the smell after repressurising the airlock. Pettit’s description is useful because it locates the smell where it was actually encountered. He reported that the odour was present on suits, helmets, gloves, and tools, and that it was more noticeable on fabric than on metal or plastic surfaces. He compared it to a sweet metallic sensation and to welding fumes. A separate Space.com report from March 2009 captured similar accounts during shuttle mission STS-119. Discovery pilot Dominic “Tony” Antonelli said the smell appeared when the hatch was opened after a spacewalk. Former NASA astronaut Thomas Jones, who had carried out three spacewalks, described a faint acrid odour similar to ozone, burnt gunpowder, or electrical equipment. Those accounts do not make the smell universal in a strict scientific sense. They do show that multiple astronauts, across different missions, noticed a similar sensory pattern when vacuum-exposed equipment came back inside. Why the airlock matters The airlock is the key part of the story. During a spacewalk, an astronaut inside a suit is separated from vacuum by the suit’s pressure garment and life-support system. The astronaut is breathing the suit atmosphere, not sampling the exterior environment. After the EVA, the crew returns to the airlock. The outer hatch closes, the compartment is repressurised, and the inner hatch opens to the spacecraft or station. Only then can crew members smell anything from the exterior surfaces. This makes the odour a boundary phenomenon. It is not the smell of empty space itself. It is the smell produced when materials exposed to vacuum, solar radiation, atomic oxygen, and spacecraft operations meet a pressurised atmosphere again. That is a less tidy story than the popular version, but it is the physically honest one. The chemistry is still partly inferred Several explanations have been proposed. Jones suggested to Space.com that atomic oxygen might be involved. In low Earth orbit, oxygen atoms split by solar ultraviolet radiation can interact with spacecraft materials, especially exterior surfaces exposed during an EVA. Another possibility is th"
+    },
+    {
+      "n": 2,
+      "titulo": "What Does Space Smell Like? Burnt Steak & Hot Metal",
+      "url": "https://sikho.ai/blog/what-does-space-smell-like-burnt-steak",
+      "dominio": "sikho.ai",
+      "trecho": "What Does Space Smell Like? The Science Behind Burnt Steak What Astronauts Say Space Smells Like Descriptions of the space smell vary slightly from astronaut to astronaut, but there's remarkable consistency in the overall character of the aroma. The main scent that astronauts report smelling upon returning from outer space is a distinctly metallic odor that some have likened to ozone, gunpowder, seared steak, or \"sweet-smelling welding fumes,\" per NASA. Some of the most vivid descriptions come from experienced astronauts. [...] The Chemistry Behind the Cosmic Smell: Two Main Theories Theory 1: Atomic Oxygen and Ozone Formation The process is known as oxidation—similar to burning but with no smoke. This explains why astronauts consistently describe the smell as resembling burnt or welded metal—it's essentially a controlled oxidation reaction happening inside the airlock. [...] How Particl",
+      "completo": "![sikho.ai](/home) Sign inGet Started Back to Blog Did You Know May 21, 2026 12 min read What Does Space Smell Like? The Science Behind Burnt Steak Discover why astronauts report space smells like burnt steak and hot metal—and how NASA created a perfume to replicate this cosmic aroma for training. Introduction: The Surprising Scent of the Cosmos Imagine floating in the vast emptiness of space, surrounded by an infinite void. Now imagine that void having a distinct smell—one that astronauts consistently describe as burnt steak, hot metal, and welding fumes. This isn't science fiction; it's a real phenomenon reported by dozens of space explorers who have ventured beyond Earth's protective atmosphere. For decades, astronauts returning from spacewalks have puzzled scientists with their descriptions of an acrid, metallic odor that clings to their suits and equipment. The fascinating part? You can't smell space while floating in it . The scent only becomes apparent after astronauts return inside their spacecraft and remove their helmets. This peculiar sensory experience has sparked scientific curiosity, inspired research into space chemistry, and even led NASA to commission a perfume that captures the aroma of the cosmos. In this comprehensive guide, we'll explore the science behind what astronauts describe as the smell of space, examine the chemical reactions that create these unexpected odors, and discover how NASA turned this cosmic mystery into a wearable fragrance. Whether you're fascinated by space exploration or curious about the chemistry happening beyond our planet, this article will help you understand one of the universe's most intriguing sensory mysteries. Why Astronauts Can't Smell Space While in Space Before we dive into what space smells like, it's crucial to understand a fundamental truth: space itself has no smell . Here's why. Space is essentially a near-perfect vacuum, meaning there's almost no air or atmosphere to carry scent molecules to your nose. Smell, as a sensory experience, requires a medium—typically air—to transport chemical particles to your olfactory receptors. Space is an airless vacuum, so technically, you can't smell anything in space — if you tried, you'd be dead. This is a critical distinction. When astronauts are outside their spacecraft during a spacewalk, they're protected by their spacesuits and helmets. They can't smell it while they're actually bobbing in it, because the interiors of their space suits just smell plastic-y. The real sensory experience happens when astronauts return to their spacecraft. Upon stepping back into the space station and removing their helmets, they get a strong, distinctive whiff of the final frontier. This is when the mysterious smell of space becomes apparent—not because they're smelling space itself, but because of the chemical interactions between particles that clung to their suits and the pressurized cabin air. What Astronauts Say Space Smells Like Descriptions of the space smell vary slightly from astronaut to astronaut, but there's remarkable consistency in the overall character of the aroma. The main scent that astronauts report smelling upon returning from outer space is a distinctly metallic odor that some have likened to ozone, gunpowder, seared steak, or \"sweet-smelling welding fumes,\" per NASA. Some of the most vivid descriptions come from experienced astronauts. \"It is hard to describe this smell; it is definitely not the olfactory equivalent of describing the palate sensations of some new food that 'tastes like chicken.' The best description I can come up with is metallic; a rather pleasant sweet metallic sensation,\" astronaut Don Pettit wrote. \"It reminded me of my college summers where I labored for many hours with an arc welding torch repairing heavy equipment for a small logging outfit.\" Other astronauts have offered equally creative comparisons. \"To me, space smells like a mixture between walnuts and the brake pads of my motorbike,\" astronaut A"
+    },
+    {
+      "n": 3,
+      "titulo": "Cosmic Smell of Space: How Astronauts Describe the Universe's Strange Aroma",
+      "url": "https://sciencetimes.com/articles/61231/20260131/cosmic-smell-space-how-astronauts-describe-universes-strange-aroma.htm",
+      "dominio": "sciencetimes.com",
+      "trecho": "Smell of Space: Astronauts' Direct Accounts Astronauts have consistently described the smell of space during post-EVA repressurizations. Thomas Jones reported a seared-steak aroma, Don Pettit likened it to welding torches, and Peggy Whitson noted a burnt-metal tang. Apollo 17 astronauts Harrison Schmitt and Gene Cernan detected gunpowder-like scents from lunar dust on boots, while Chris Hadfield described \"hot metal and ozone\" after ISS walks. [...] Frequently Asked Questions 1. What causes the smell of space that astronauts report? The smell comes from polycyclic aromatic hydrocarbons clinging to spacesuits and ozone formed by atomic oxygen reacting with cabin air. These chemical reactions mimic scents like seared steak, gunpowder, or burnt metal. Microgravity and suit materials influence how strong the odor appears. Comet dust and thruster emissions also contribute unique notes dependi",
+      "completo": "Spiral Galaxy with Surrounding Stars Spiral Galaxy with Surrounding Stars The smell of space is unlike anything on Earth, emerging not from fire or combustion but from chemistry in a vacuum. Polycyclic aromatic hydrocarbons from cosmic dust cling to spacesuits during spacewalks, while atomic oxygen interacts with cabin air, forming ozone that produces a sharp, metallic scent. Astronaut experiences reveal a surprising mix of aromas—gunpowder, seared meat, burnt metal, and even almond-like notes—capturing the universe in a sensory experience that defies gravity. Astronauts returning from EVAs report that these smells linger on gloves, helmets, and suit surfaces for hours, providing a tangible reminder of the otherwise intangible void. Differences arise between missions: lunar regolith produces sulfur-iron hints, while ISS EVAs emphasize ozone and recycled cabin traces. These sensory impressions offer a rare, visceral connection between humans and the cosmos, illustrating how subtle chemical reactions translate the vacuum of space into smell. Smell of Space: Astronauts' Direct Accounts Astronauts have consistently described the smell of space during post-EVA repressurizations. Thomas Jones reported a seared-steak aroma, Don Pettit likened it to welding torches, and Peggy Whitson noted a burnt-metal tang. Apollo 17 astronauts Harrison Schmitt and Gene Cernan detected gunpowder-like scents from lunar dust on boots, while Chris Hadfield described \"hot metal and ozone\" after ISS walks. These vivid accounts show how suits act as carriers for cosmic chemicals, releasing aromas the moment helmets are removed. Suit materials saturate with PAHs and other volatiles, which react instantly with cabin air when repressurized, explaining why the smell can be intense even after long-duration spacewalks. Astronauts note that the sensory experience is both unexpected and captivating, bridging the sterile environment of space with something evocative and earthly. What Space Smells Like: Scientific Explanations The cosmic smell comes from chemical reactions between space particles and astronauts' equipment. Polycyclic aromatic hydrocarbons—complex carbon-based molecules found in comets and stellar nurseries—cling to spacesuits in vacuum. Atomic oxygen in low Earth orbit reacts with suit materials, forming ozone that carries the sharp metallic scent. Mechanistically, oxidation processes (O + O₂ → O₃) create detectable ozone at very low concentrations, while PAHs mimic aromas of seared meat and diesel. Vacuum UV radiation fragments other volatiles on suit fabrics like Teflon and Kevlar, and comet outgassing releases dimethyl sulfide and hydrogen sulfide, producing faint notes reminiscent of almonds or rotten eggs. These chemical interactions explain the rich, complex sensory impressions astronauts report, translating the cosmos into smells detectable by the human nose. Astronaut Experiences: EVA Protocols and Sensory Shifts Astronauts experience the peak of space smells during helmet removal in airlocks after spacewalks. Repressurization is slow, usually around ten minutes, preventing ebullism and allowing chemical volatiles to bloom gradually. Microgravity slightly reduces olfactory sensitivity, yet the intensity of post-EVA aromas is noticeable and often surprising. Protocols for spacewalks include pre-breathing nitrogen for an hour to avoid decompression sickness and collecting micrometeorite films that bring PAHs back into the cabin. Ingressing the airlock, astronauts describe the smell of ozone, burnt metals, and hints of cosmic dust lingering for hours. Training simulators replicate some of these aromas with arc welding and chemical mixes, achieving 90% fidelity of the real EVA olfactory experience. Variations in Smell Across Missions The smell of space is not uniform—it varies depending on mission and environment. Lunar EVAs leave a sulfur-iron and gunpowder profile from regolith, while low Earth orbit emphasizes ozone mixed with PAHs. Comet fl"
+    },
+    {
+      "n": 4,
+      "titulo": "Space Smells Like Burnt Steak and Gunpowder, Reveals Spacewalker Astronauts",
+      "url": "https://www.techtimes.com/articles/300603/20240114/space-smells-burnt-steak-gunpowder-reveals-spacewalker-astronauts.htm",
+      "dominio": "techtimes.com",
+      "trecho": "Prominent Space Odors A Wion report tells us that during spacewalks, astronauts have reported smelling gunpowder, ozone, and burnt steak, among other things. The intriguing discovery stems from the chemistry that occurs during a spacewalk. Single oxygen atoms can cling to spacesuits and make their way into the airlock when repressurized. Molecular oxygen floods in and reacts with the single atoms to form ozone, giving off a distinct metallic and sour odor. [...] Descriptions of Space Smell Astronauts returning from spacewalks consistently report a distinct odor compared to hot metal, burnt meat, burnt cakes, spent gunpowder, and the sweet metallic sensation of ozone. NASA astronaut Dominic \"Tony\" Antonelli stated that space has a distinct smell that is unlike anything else on Earth. [...] Investigating the Origins of Space Smell According to one theory, UV rays from the sun split oxygen ",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Quickcheck: Does space smell like burnt steak and body odour? | The Star",
+      "url": "https://www.thestar.com.my/news/nation/2025/08/27/quickcheck-does-space-smell-like-burnt-steak-and-body-odour",
+      "dominio": "thestar.com.my",
+      "trecho": "Quickcheck: Does space smell like burnt steak and body odour? QuickCheck: Are scammers misusing Jakim's name to defraud people? Many have claimed that space carries an unpleasant scent, something like burnt steak mixed with body odour. But how could that be possible if it's void of anything, so is it really true or just a faux rumour? Verdict: TRUE Astronauts who’ve actually been to space consistently describe something far less appetizing. NASA spacewalker Thomas Jones once said the scent carries a \"distinct odour of ozone, a faint acrid smell.\"",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "The Space Smell That Astronauts Describe as \"Seared Steak\" | Missed History",
+      "url": "https://www.missedhistory.com/article/the-smell-of-space-seared-steak",
+      "dominio": "missedhistory.com",
+      "trecho": "What is the Smell? Astronauts can't actually smell space itself. Space is a vacuum, meaning it has no air for smells to travel through. So, the smell happens when they come back inside. The re-entry of an astronaut's suit into the spacecraft causes a unique odor. During a spacewalk, tiny particles called atomic oxygen stick to their spacesuits. When the astronaut re-enters the spacecraft, the air pressure changes. [...] These atomic oxygen particles then mix with molecular oxygen in the cabin. This creates ozone (O₃), which is what people can smell. Recreating the Odor This strange odor interested scientists. NASA even hired chemist Steven Pearce to try and recreate the space smell on Earth. His goal was to help astronauts train by getting used to the smell. Pearce believed the metallic part of the scent might come from high-energy vibrations of ions. [...] More Than Just a Smell The \"sm",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "https://spaceyv.com/space-smell/",
+      "url": "https://spaceyv.com/space-smell",
+      "dominio": "spaceyv.com",
+      "trecho": "Astronauts over the years have given surprisingly consistent answers about the smell of space. Here’s what they describe: ✅ Burnt metal or welding fumes ✅ Hot metal or seared steak ✅ Gunpowder or spent fireworks ✅ Ozone or electric smell ✅ Slightly sweet, like raspberries (in rare cases) One astronaut, Don Pettit, famously said: “It’s kind of like a smell from a gun, right after you fire the shot… it has that kind of burnt, metallic smell.” Another, Chris Hadfield, described it as:",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "O espaço tem um cheiro bem estranho!",
+    "gancho_tela": "Cheiro do espaço",
+    "assunto_visual": "a space suit",
+    "gancho_imagem_prompt": "A white space suit standing inside a modern spaceship airlock chamber",
+    "cenas": [
+      {
+        "fala": "Quando astronautas voltam de caminhadas espaciais, os trajes carregam um odor forte.",
+        "tela": "Odor nos trajes",
+        "imagem_prompt": "A detailed white space suit hanging on a wall inside a spacecraft"
+      },
+      {
+        "fala": "Eles dizem que o cheiro lembra carne queimada, metal quente, pólvora ou solda.",
+        "tela": "Carne e pólvora",
+        "imagem_prompt": "A close up of a space suit helmet with metallic reflections"
+      },
+      {
+        "fala": "Isso só é sentido quando entram na câmara de ar e o compartimento é repressurizado.",
+        "tela": "Câmara repressurizada",
+        "imagem_prompt": "The heavy metal door of a spacecraft airlock chamber open"
+      },
+      {
+        "fala": "A culpa é do oxigênio atômico que interage com o traje e forma ozônio na cabine.",
+        "tela": "Ozônio e oxigênio",
+        "imagem_prompt": "A close up of a white space suit fabric illuminated by bright light inside a spacecraft cabin"
+      }
+    ],
+    "fechamento_fala": "Você teria coragem de cheirar um traje depois de uma caminhada no espaço?",
+    "fechamento_tela": "Coragem?",
+    "titulo": "Qual é o cheiro do espaço?",
+    "descricao": "Astronautas que voltam de caminhadas espaciais contam que seus trajes cheiram a carne queimada, pólvora ou metal quente.",
+    "pergunta": "Você queria sentir o cheiro do espaço? 👇",
+    "hashtags": [
+      "espaco",
+      "astronauta",
+      "ciencia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Cósmico",
+    "descricao_final": "Astronautas que voltam de caminhadas espaciais contam que seus trajes cheiram a carne queimada, pólvora ou metal quente.\n\nFontes:\n• spacedaily.com — https://spacedaily.com/t-astronauts-returning-from-spacewalks-report-that-space-carries-a-distinct-smell-of-seared-steak-and-hot-metal-that-clings-to-their-suits-once-they-climb-back-inside\n• sikho.ai — https://sikho.ai/blog/what-does-space-smell-like-burnt-steak\n• sciencetimes.com — https://sciencetimes.com/articles/61231/20260131/cosmic-smell-space-how-astronauts-describe-universes-strange-aroma.htm\n• techtimes.com — https://www.techtimes.com/articles/300603/20240114/space-smells-burnt-steak-gunpowder-reveals-spacewalker-astronauts.htm\n• missedhistory.com — https://www.missedhistory.com/article/the-smell-of-space-seared-steak\n• spaceyv.com — https://spaceyv.com/space-smell\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#espaco #astronauta #ciencia #curiosidades"
+  },
+  "duracao_estimada": 32,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-21T18:51:39.535Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-21T19:01:02.343Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-21T19:02:11.393Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-21T19:02:11.394Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 0,
+    "em": "2026-12-21T19:01:02.343Z"
+  },
+  "aprovada_em": "2026-12-21T19:02:11.393Z",
+  "producao_pedida": "2026-12-21T19:02:11.393Z"
+}

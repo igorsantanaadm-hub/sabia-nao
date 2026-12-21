@@ -1,0 +1,190 @@
+{
+  "id": "S261221-2",
+  "criada_em": "2026-12-21T18:51:39.535Z",
+  "status": "aprovada",
+  "tema": "Bocejo contagioso",
+  "categoria": "corpo humano",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "Bocejo contagioso",
+    "categoria": "corpo humano",
+    "fato": "O bocejo contagioso é um reflexo neurológico associado aos neurônios-espelho e à empatia social. Estudos mostram que pessoas com maiores índices de empatia e vínculos emocionais mais fortes bocejam em resposta com mais frequência.",
+    "por_que_surpreende": "Bocejar ao ver outra pessoa não se deve à falta de oxigênio ou cansaço, mas sim à capacidade do cérebro de espelhar o comportamento social alheio.",
+    "busca": "contagious yawning mirror neurons empathy science",
+    "nota_surpresa": 11,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "sugestao_do_dono": true,
+    "origem": "você",
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O bocejo contagioso é associado aos neurônios-espelho e à empatia social.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "Estudos mostram que pessoas que pontuam mais alto em escalas de empatia tendem a bocejar mais em resposta ao bocejo dos outros.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          2
+        ],
+        "independentes": 1,
+        "primaria": false
+      },
+      {
+        "texto": "O vínculo emocional e a proximidade social influenciam o bocejo contagioso, sendo mais provável pegar o bocejo de familiares e amigos do que de desconhecidos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "Cerca de 40% a 60% das pessoas exibem bocejo contagioso quando expostas a esses gatilhos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          4
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O bocejo contagioso é associado aos neurônios-espelho e à empatia social. Estudos mostram que pessoas com maiores índices de empatia e vínculos emocionais mais fortes bocejam em resposta com mais frequência.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "Todas as afirmações propostas estão plenamente confirmadas pelas fontes fornecidas.",
+    "ajustes": [
+      "rebaixei \"Estudos mostram que pessoas que pontuam mais alto …\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Why Is Yawning Contagious? | Psychology Today",
+      "url": "https://www.psychologytoday.com/us/blog/mindful-relationships/202412/why-is-yawning-contagious",
+      "dominio": "psychologytoday.com",
+      "trecho": "Why Is Yawning Contagious? Contagious yawning: Mirror neurons link nonconscious mimicry to empathy. Key points The exact causes of contagious yawning are still debated, but two leading hypotheses are the nonconscious mimicry hypothesis and the empathic modeling hypothesis. These theories suggest that contagious yawning may play a role in enhancing social cohesion, either by mimicking others' behaviors or by sharing emotions (i.e., empathy). [...] The Mirror Neuron System: The Brain Mechanism Behind Empathy and Yawning Recent research points to the mirror neuron system as a key player in both contagious yawning and empathy. Mirror neurons are specialized cells in the brain that fire both when an individual performs an action and when they observe the same action being performed by another. This system helps individuals learn through imitation and understand the intentions behind others’ a",
+      "completo": "Tasha Seiter MS, PhD, LMFT Mirror Neurons Why Is Yawning Contagious? Contagious yawning: Mirror neurons link nonconscious mimicry to empathy. Updated September 14, 2026 Reviewed by Jessica Schrader Key points - Contagious yawning may reflect empathy and nonconscious mimicry in social animals. - The mirror neuron system is linked to contagious yawning, empathy, and social behaviors. - Contagious yawning is more common in social species, such as dogs, chimpanzees, and birds. Contagious yawning refers to the tendency of individuals to yawn after seeing, hearing, or even thinking about someone else yawning. About 40% to 60% of people exhibit contagious yawning when exposed to these triggers (Norscia & Palagi, 2011). This behavior has been observed in humans and numerous animal species, such as domesticated dogs, chimpanzees, bonobos, macaques, gelada baboons, and even parrots. The exact causes of contagious yawning are still debated, but two leading hypotheses are the nonconscious mimicry hypothesis and the empathic modeling hypothesis. These theories suggest that contagious yawning may play a role in enhancing social cohesion, either by mimicking others' behaviors or by sharing emotions (i.e., empathy). The Role of Nonconscious Mimicry in Contagious Yawning The nonconscious mimicry hypothesis suggests that contagious yawning is a form of automatic imitation, a phenomenon known as the “chameleon effect.” This concept posits that individuals naturally mimic others’ actions without realizing it, which helps strengthen social bonds. For example, in a study of parrots, researchers found that these birds' yawning and stretching behaviors occurred in synchrony, supporting the idea that such behaviors may promote social cohesion (Norscia & Palagi, 2011). This mimicry likely helps to foster a sense of unity, as animals tend to feel more connected to others who display similar behaviors. Studies show that unconscious mimicry can increase feelings of liking and improve social rapport, which may be beneficial for maintaining harmonious relationships in social groups. Empathy and Contagious Yawning The empathic modeling hypothesis proposes that contagious yawning is linked to empathy, the ability to understand and share the feelings of others. In this view, when an animal sees another yawn, it responds empathetically, as if experiencing the same tiredness or stress. Research supports this idea, with studies showing that domesticated dogs yawn more frequently when they observe their owners yawning than when they observe strangers (Miller et al., 2016). Similarly, chimpanzees and bonobos tend to yawn more frequently when observing familiar individuals, indicating that emotional closeness influences contagious yawning (Harrison et al., 2010). Studies suggest that contagious yawning in humans and primates emerges around the age of 4, which coincides with the development of \"theory of mind\"—the ability to understand that others have different thoughts and feelings. This developmental milestone may explain why contagious yawning is linked to empathy and social understanding in these species (Senju & Hirai, 2011). The Mirror Neuron System: The Brain Mechanism Behind Empathy and Yawning Recent research points to the mirror neuron system as a key player in both contagious yawning and empathy. Mirror neurons are specialized cells in the brain that fire both when an individual performs an action and when they observe the same action being performed by another. This system helps individuals learn through imitation and understand the intentions behind others’ actions, contributing to social interaction and empathy (Rizzolatti & Craighero, 2004). For example, in humans, when a person observes someone yawning, the same brain regions activate as if they were yawning themselves. This activation occurs in areas such as the anterior cingulate cortex and the right inferior frontal gyrus, which are involved in emotional processing and social cognition (Kaplan et "
+    },
+    {
+      "n": 2,
+      "titulo": "The Answerverse",
+      "url": "https://dev.theanswerverse.com/the-science-of-yawning-why-its-contagious-and-what-it-reveals-about-us-637cc987",
+      "dominio": "dev.theanswerverse.com",
+      "trecho": "The Science of Yawning: Why It's Contagious and What It Reveals About Us Why Yawning is Contagious The Role of Mirror Neurons One proposed explanation involves mirror neurons, which are brain cells that fire both when an individual performs an action and when they observe the same action performed by another. These neurons may play a critical role in empathy and understanding others' mental states source. In the context of yawning, mirror neurons might trigger contagious yawning as part of an empathetic response, reinforcing social connections and synchrony among group members.",
+      "completo": "The Science of Yawning: Why It's Contagious and What It Reveals About Us Yawning is a familiar yet mysterious behavior that links us all in a universal, if peculiar, bond. While many of us experience yawning as a simple response to tiredness or boredom, the act itself holds intriguing secrets about our brains and social systems. This article delves into the fascinating phenomenon of contagious yawning and explores what it reveals about human empathy, social bonding, and neurological function. Understanding the Basics of Yawning Before we can explore why yawning is contagious, it is essential to understand what yawning is. Simply put, yawning involves an involuntary wide opening of the mouth, followed by a deep inhalation and a slow exhalation. Despite its commonplace nature, the physiological and evolutionary reasons for yawning remain debated. Physiological Theories Yawning is speculated to have several physiological purposes. Some of the most popular theories include: - Brain Cooling : A theory posits that yawning helps cool the brain, enhancing alertness and mental efficiency. A study from the University of Vienna suggests that the deep inhalation during a yawn facilitates the cooling of the brain by promoting heat exchange through the head source. - Oxygenation : Another theory suggests yawning helps in oxygenating the blood. The act of yawning may increase the intake of oxygen and facilitate the removal of carbon dioxide, though this explanation has lost favor in recent years due to inconsistent supporting evidence. Evolutionary Perspectives From an evolutionary perspective, yawning may serve as a signaling mechanism. Yawning could have evolved as a way to indicate a state change, such as transitioning from sleepiness to wakefulness, thereby promoting group coordination. Why Yawning is Contagious Contagious yawning is a puzzling phenomenon where observing another person yawn causes an involuntary urge to yawn in return. It's a behavior not exclusive to humans; animals like chimpanzees and dogs also display it. But why is yawning contagious, and what does it tell us about ourselves? The Role of Mirror Neurons One proposed explanation involves mirror neurons, which are brain cells that fire both when an individual performs an action and when they observe the same action performed by another. These neurons may play a critical role in empathy and understanding others' mental states source. In the context of yawning, mirror neurons might trigger contagious yawning as part of an empathetic response, reinforcing social connections and synchrony among group members. Empathy and Social Bonding Contagious yawning may also be linked to empathy — the capacity to understand and share the feelings of others. Studies have found that people who score higher on empathy scales tend to yawn more in response to others yawning. This suggests that contagious yawning might be an involuntary mechanism to strengthen social bonds and enhance group cohesion. A study from Lund University found that young children and individuals with autism spectrum disorders, who often have difficulties with empathetic behaviors, yawn contagiously less frequently, further supporting the empathy-yawning link source. Neurological Insights Contagious yawning also offers insights into neurological function. Research indicates it involves brain areas associated with social awareness, self-processing, and the sense of self versus others, particularly the anterior cingulate cortex and the prefrontal cortex, areas crucial for social functioning and self-control. Beyond Humans: Contagious Yawning in Animals Contagious yawning is not just a human quirk. Certain animals, particularly those with complex social structures, exhibit this behavior as well. Here’s how it plays out in the animal kingdom: - Chimpanzees : Studies have shown that chimpanzees yawn contagiously, and they are more likely to catch yawns from related of close-knit individuals, hinting at a social bonding fu"
+    },
+    {
+      "n": 3,
+      "titulo": "Mirror Neurons: Why You Yawn When You See Someone Else Yawn (2026) - Formal Psychology",
+      "url": "https://formalpsychology.com/mirror-neurons-contagious-yawning-explained",
+      "dominio": "formalpsychology.com",
+      "trecho": "The Neuroscience of the Contagious Yawn This neural loop suggests that contagious yawning is a form of “motor empathy.” Your brain is subconsciously simulating the other person’s state of fatigue or stress. The Empathy Link: “I Feel How You Feel” The most compelling evidence for the mirror neuron theory is the correlation between yawning and empathy. Empathy is the ability to understand and share the feelings of another, and it relies heavily on the ability to simulate their internal state.",
+      "completo": "Introduction: The Ripple Effect of a Yawn It is one of the most universal and immediate social phenomena: you see a friend yawn, or perhaps you just read the word “yawn,” and suddenly, you feel an irresistible urge to open your mouth and take a deep breath.This is contagious yawning , formally known as an echophenomenon —the automatic imitation of another person’s behavior.+1 While spontaneous yawning acts as a physiological reflex to cool the brain or regulate alertness, contagious yawning is a complex social and neurological event. At Formal Psychology , we look beyond the behavior to the brain structures that drive it. The leading theory points to a specialized network of brain cells that dissolved the barrier between “self” and “other”: the Mirror Neuron System (MNS) . What Are Mirror Neurons? Discovered in the 1990s by neurophysiologist Giacomo Rizzolatti and his team in Parma, Italy, mirror neurons are a class of visuospatial neurons that fundamentally changed our understanding of social interaction. Originally observed in macaque monkeys, these neurons fired in two distinct scenarios: 1. When the monkey performed an action (e.g., grasping a peanut). 2. When the monkey observed another individual performing the same action. In humans, the Mirror Neuron System is located primarily in the Inferior Frontal Gyrus (IFG) and the Inferior Parietal Lobule . These neurons allow the brain to simulate the actions of others internally. essentially, to “mirror” the world around us. When you see someone smile, frown, or yawn, your mirror neurons fire as if you were doing it yourself.+3 The Neuroscience of the Contagious Yawn Why does a visual stimulus (seeing a yawn) trigger a motor response (yawning)? Neuroimaging studies, including fMRI research, suggest that contagious yawning bypasses high-level cognitive processing and taps directly into these mirror networks. When you observe a yawn: 1. Visual Processing: The Superior Temporal Sulcus (STS) processes the biological motion of the jaw opening and eyes squeezing shut. 2. Mirror Activation: The signal travels to the Inferior Frontal Gyrus (part of the Mirror Neuron System), which activates the motor plan for yawning. 3. Execution: If the urge is not suppressed by the prefrontal cortex, the motor cortex executes the yawn. This neural loop suggests that contagious yawning is a form of “motor empathy.” Your brain is subconsciously simulating the other person’s state of fatigue or stress. The Empathy Link: “I Feel How You Feel” The most compelling evidence for the mirror neuron theory is the correlation between yawning and empathy . Empathy is the ability to understand and share the feelings of another, and it relies heavily on the ability to simulate their internal state. - Theory of Mind: Research shows that contagious yawning typically does not emerge in children until around age 4 or 5. This coincides with the development of “Theory of Mind”—the cognitive milestone where a child understands that others have thoughts and feelings different from their own. - The Closeness Factor: You are more likely to catch a yawn from a family member or close friend than from a stranger. This suggests that the Mirror Neuron System is modulated by social closeness and emotional bonding.+1 Clinical Evidence: Autism and Psychopathy Further supporting the mirror neuron hypothesis is the absence of contagious yawning in certain clinical populations: - Autism Spectrum Disorder (ASD): Individuals with ASD often show reduced activity in the mirror neuron system and may struggle with social cues. Studies have found that children with autism are significantly less likely to yawn in response to seeing videos of others yawning. This is not due to an inability to yawn (they yawn spontaneously), but rather a disconnect in the social mirroring pathway. - Psychopathy: Adults with high scores on psychopathy traits (specifically coldheartedness) also show reduced susceptibility to contagious yawning, reinforcing the l"
+    },
+    {
+      "n": 4,
+      "titulo": "The Contagious Yawn: What It Reveals About Empathy and the Social Brain",
+      "url": "https://sciencedigest.org/yawning-contagious",
+      "dominio": "sciencedigest.org",
+      "trecho": "You Just Yawned, Didn’t You? - Contagious yawning is linked to empathy and social cognition, not just tiredness or oxygen levels. - Mirror neurons — brain cells that fire when we act and when we watch others act — play a central role in yawn contagion. - Around 60% of people exhibit contagious yawning when exposed to yawn triggers, according to research by Norscia and Palagi (2011). [...] The Mirror in Your Mind Why Yawning Triggers This System Seeing a yawn activates the same neural circuits involved in producing one. The anterior cingulate cortex and the insula — brain regions tied to empathy and social awareness — light up during contagious yawning in ways they don’t during a spontaneous solo yawn. Your brain isn’t just noticing someone else’s yawn. It’s mirroring it, processing it as something shared. [...] A Hidden Signal Hiding in Plain Sight The precise neural mechanism behind yaw",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Why Is Yawning Contagious? The Fascinating Science Behind It – MAXMAG",
+      "url": "https://maxmag.org/body-wellness/why-is-yawning-contagious",
+      "dominio": "maxmag.org",
+      "trecho": "Contagious Yawning: A Uniquely Social Reflex Research suggests it has to do with mirror neurons—special brain cells that fire both when you perform an action and when you observe someone else doing it. These neurons are thought to play a central role in empathy and imitation. When you see someone yawn, your mirror neurons may activate the same neural pathway, causing you to yawn too.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "mito",
+    "gancho_fala": "Por que você boceja ao ver alguém?",
+    "gancho_tela": "Bocejo contagioso",
+    "assunto_visual": "a yawning person",
+    "gancho_imagem_prompt": "a yawning person sitting on a chair indoors, close-up shot",
+    "cenas": [
+      {
+        "fala": "Muita gente acha que bocejar só dá sono.",
+        "tela": "Só sono?",
+        "imagem_prompt": "a tired person sleeping in a bed, bedroom interior"
+      },
+      {
+        "fala": "Errado. Isso tem a ver com os neurônios-espelho e com a sua empatia social.",
+        "tela": "Neurônios-espelho",
+        "imagem_prompt": "brain scan glowing illustration on a dark background"
+      },
+      {
+        "fala": "Cerca de quarenta a sessenta por cento das pessoas bocejam por causa disso.",
+        "tela": "40% a 60%",
+        "imagem_prompt": "a group of diverse people sitting together in a waiting room"
+      },
+      {
+        "fala": "E o vínculo emocional manda muito: você pega mais o bocejo de amigos e familiares do que de desconhecidos.",
+        "tela": "Família e amigos",
+        "imagem_prompt": "a family sitting together on a living room sofa smiling"
+      }
+    ],
+    "fechamento_fala": "Quem foi a última pessoa que te fez bocejar?",
+    "fechamento_tela": "Quem te contagiou?",
+    "titulo": "Por que o bocejo é contagioso?",
+    "descricao": "O bocejo contagioso está ligado aos neurônios-espelho e à empatia social, sendo mais comum entre amigos e familiares.",
+    "pergunta": "Quem foi a última pessoa que te fez bocejar? 👇",
+    "hashtags": [
+      "bocejo",
+      "empatia",
+      "corpo",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Corpo",
+    "descricao_final": "O bocejo contagioso está ligado aos neurônios-espelho e à empatia social, sendo mais comum entre amigos e familiares.\n\nFontes:\n• psychologytoday.com — https://www.psychologytoday.com/us/blog/mindful-relationships/202412/why-is-yawning-contagious\n• dev.theanswerverse.com — https://dev.theanswerverse.com/the-science-of-yawning-why-its-contagious-and-what-it-reveals-about-us-637cc987\n• formalpsychology.com — https://formalpsychology.com/mirror-neurons-contagious-yawning-explained\n• sciencedigest.org — https://sciencedigest.org/yawning-contagious\n• maxmag.org — https://maxmag.org/body-wellness/why-is-yawning-contagious\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#bocejo #empatia #corpo #curiosidades"
+  },
+  "duracao_estimada": 30,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-21T18:51:39.535Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-21T19:01:07.122Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-21T19:02:11.394Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-21T19:02:11.395Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 0,
+    "em": "2026-12-21T19:01:07.122Z"
+  },
+  "aprovada_em": "2026-12-21T19:02:11.394Z",
+  "producao_pedida": "2026-12-21T19:02:11.394Z"
+}
