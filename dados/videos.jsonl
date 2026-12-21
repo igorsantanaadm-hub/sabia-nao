@@ -359,3 +359,6 @@
 {"video_id":"S261220-1","data":"2026-12-21T14:25:26.692Z","status":"aprovado","titulo":"Por que o bicho-preguiça arrisca a vida para ir ao banheiro?","duracao":29.733333,"categoria":"animais"}
 {"video_id":"S261220-2","data":"2026-12-21T14:29:33.292Z","status":"aguardando_aprovacao","categoria":"comida","duracao":25,"gancho":"Uma pegadinha com um cliente irritado.","titulo":"A curiosa origem das batatas chips","cenas":3,"imagens":4,"minutos_producao":2.5,"trilha":"propria-saltitante.mp3"}
 {"video_id":"S261220-2","data":"2026-12-21T14:29:33.305Z","status":"aprovado","titulo":"A curiosa origem das batatas chips","duracao":25,"categoria":"comida"}
+{"video_id":"S261215-2","data":"2026-12-21T22:00:55.312Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DhOgFUUhY0O/","agendada":true,"titulo":"Como as plantas carnívoras digerem presas?"}
+{"video_id":"S261215-2","data":"2026-12-21T22:01:04.049Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/2226312121308700/","agendada":true,"titulo":"Como as plantas carnívoras digerem presas?"}
+{"video_id":"S261216-2","data":"2026-12-21T22:01:10.715Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-23T22:00:00.000Z","titulo":"Por que o espaguete nunca quebra em dois pedaços?"}
