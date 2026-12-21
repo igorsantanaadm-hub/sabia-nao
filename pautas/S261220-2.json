@@ -189,6 +189,10 @@
     {
       "ts": "2026-12-21T13:55:27.830Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 2: batata com interior amarelo brilhante e casca vermelha parecendo cebola roxa, anatomia da mao esquer)"
+    },
+    {
+      "ts": "2026-12-21T14:14:02.023Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 2: mao esquerda com dedos deformados)"
     }
   ],
   "revisor": {
@@ -206,16 +210,14 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-20T15:18:25.146Z",
-  "producao_pedida": "2026-12-21T13:55:27.830Z",
+  "producao_pedida": "2026-12-21T14:14:02.023Z",
   "serie_numero": 4,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "imagem com defeito depois da conferência: cena 2: batata com interior amarelo brilhante e casca vermelha parecendo cebola roxa, anatomia da mao esquerda estranha",
-      "no vídeo: 0s: texto na tela diferente do roteiro",
-      "no vídeo: 0s: marca visível no topo da tela"
+      "imagem com defeito depois da conferência: cena 2: mao esquerda com dedos deformados"
     ],
     "trocas": [],
-    "sem_acervo": true
+    "sem_acervo": false
   }
 }
