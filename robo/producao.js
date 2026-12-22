@@ -383,8 +383,8 @@ async function principal() {
         (res.fotosBanco || []).length ? '📷 Foto de banco (domínio público) no lugar da IA: ' + res.fotosBanco.map(f => f.imagem).join(', ') : '',
         (pauta.alertas || []).length ? '⚠️ Da pauta: ' + pauta.alertas.join(' · ') : '',
         '', 'Para trocar uma imagem, responda esta mensagem: "cena 2: um micro-ondas antigo"'].filter(Boolean).join('\n');
-    const msg = await c.telegramArquivo('sendVideo', { caption: legenda.slice(0, 1000), supports_streaming: true, width: v.LARGURA, height: v.ALTURA,
-      duration: Math.round(res.checagem.duracao), reply_markup: aprovaSozinho ? undefined : BOTOES_VIDEO(pauta.id) }, { video: res.mp4 });
+    const msg = await c.videoNoTelegram({ caption: legenda.slice(0, 1000), supports_streaming: true, width: v.LARGURA, height: v.ALTURA,
+      duration: Math.round(res.checagem.duracao), reply_markup: aprovaSozinho ? undefined : BOTOES_VIDEO(pauta.id) }, res.mp4, aprovaSozinho);
 
     pauta.status = 'com_video';
     delete pauta.falhas_producao; delete pauta.proxima_tentativa; delete pauta.ultimo_erro_producao;
@@ -393,7 +393,7 @@ async function principal() {
       file_id: msg.video && msg.video.file_id, telegram_msg: msg.message_id, prompts: res.prompts,
       minutos_producao: Number(minutos), voz: res.voz, trilha: res.trilha || null, problemas: res.checagem.problemas, avisos_fabrica: res.checagem.avisos || [], avisos_imagem: res.avisosImagem || [], fotos_banco: res.fotosBanco || [], versao: (pauta.video ? pauta.video.versao : 0) + 1,
     };
-    (pauta.mensagens = pauta.mensagens || []).push(msg.message_id);
+    if (msg.message_id) (pauta.mensagens = pauta.mensagens || []).push(msg.message_id);
     (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'vídeo produzido' });
     c.salvarJson(path.join(c.ARQ.pautas, pauta.id + '.json'), pauta);
     c.acrescentarJsonl(c.ARQ.videos, {

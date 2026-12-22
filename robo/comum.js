@@ -169,6 +169,18 @@ async function telegramArquivo(metodo, campos, arquivos) {
   }
   throw ultimo;
 }
+
+// O vídeo pronto no Telegram. Com o editor aprovando sozinho, a mensagem é só um aviso: se o Telegram estiver fora, o vídeo segue
+// (fica guardado no GitHub e é agendado). 22/12/2026: a V261222-5 do VARzeiro ficou pronta e se perdeu por "sem conexão".
+// Quando é o Igor que aprova, o erro continua valendo: sem a mensagem não há botão para ele clicar.
+async function videoNoTelegram(campos, mp4, soAviso, enviar = telegramArquivo) {
+  try { return await enviar('sendVideo', campos, { video: mp4 }); }
+  catch (e) {
+    if (!soAviso) throw e;
+    log('o Telegram não recebeu o vídeo (' + e.message + '); ele segue guardado no GitHub');
+    return {};
+  }
+}
 async function telegramFotos(caminhos, legenda) {
   const midia = caminhos.map((c, i) => Object.assign({ type: 'photo', media: 'attach://f' + i }, i === 0 && legenda ? { caption: legenda.slice(0, 1000) } : {}));
   const arquivos = {}; caminhos.forEach((c, i) => { arquivos['f' + i] = c; });
@@ -202,5 +214,5 @@ module.exports = {
   log, dormir, segredo, buscar, lerConfig,
   partesBR, dataBR, horaBR, novoId,
   acrescentarJsonl, lerJsonl, lerJson, salvarJson,
-  dividirMensagem, chamarTelegram, telegram, telegramArquivo, camposDoFormulario, telegramFotos, dispararWorkflow, avisarErro,
+  dividirMensagem, chamarTelegram, telegram, telegramArquivo, videoNoTelegram, camposDoFormulario, telegramFotos, dispararWorkflow, avisarErro,
 };
