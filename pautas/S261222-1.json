@@ -1,0 +1,187 @@
+{
+  "id": "S261222-1",
+  "criada_em": "2026-12-22T16:39:00.968Z",
+  "status": "descartada",
+  "tema": "O chocolate como moeda na antiguidade",
+  "categoria": "comida",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "O chocolate como moeda na antiguidade",
+    "categoria": "comida",
+    "fato": "As civilizações mesoamericanas, como os maias e os astecas, utilizavam as sementes de cacau como moeda de troca de alto valor para comercializar alimentos e mercadorias.",
+    "por_que_surpreende": "Mostra que o chocolate já foi literalmente uma moeda valiosa muito antes de virar doce industrializado.",
+    "busca": "cocoa beans currency aztecs mayas history",
+    "nota_surpresa": 8,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "sugestao_do_dono": false,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "As civilizações mesoamericanas, como os maias e os astecas, utilizavam as sementes de cacau como moeda de troca para comercializar alimentos e mercadorias.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "Os preços variavam e podiam custar desde um feijão por um tomate ou abacate até 100 feijões por uma galinha-peru segundo registros coloniais na região central do México.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          1
+        ],
+        "independentes": 1,
+        "primaria": false
+      },
+      {
+        "texto": "As sementes eram valorizadas devido à raridade e ao processo trabalhoso exigido para cultivá-las e prepará-las.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          2
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "As civilizações mesoamericanas, como os maias e os astecas, utilizavam as sementes de cacau como moeda de troca para comercializar alimentos e mercadorias, sendo valorizadas devido à sua raridade e ao trabalho necessário para o cultivo.",
+    "ressalvas": "Detalhes específicos de preços exatos encontrados em registros coloniais provêm apenas de uma das fontes.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre o uso de sementes de cacau como moeda de troca por maias e astecas está fartamente confirmado pelas fontes.",
+    "ajustes": [
+      "rebaixei \"As sementes eram valorizadas devido à raridade e a…\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Aztec Cacao Currency: When Chocolate Beans Were Money (and Counterfeited) | JayArr Chocolate",
+      "url": "https://jayarrchocolate.com/blog/aztec-cacao-currency-history",
+      "dominio": "jayarrchocolate.com",
+      "trecho": "The Aztec empire (1428–1521 CE) and the Maya civilization that preceded it used cacao beans as money. Not as ceremonial barter, not as a luxury good occasionally exchanged, but as the principal small-denomination currency for an entire civilization. Beans were carried in pouches and stored in 8,000-bean bags. They were counterfeited the way medieval Europeans clipped coins. They were hauled across hundreds of miles of mountain trail by professional porters. [...] Cacao monetization began in the Classic Maya period (250–900 CE). During the Classic Maya period (roughly 250–900 CE), cacao beans crossed the threshold from valued commodity to generalized medium of exchange. Maya rulers depicted on stelae and painted cylinder vessels received cacao as tribute alongside textiles, jade, and quetzal feathers. By the late Classic period, cacao was being used to settle debts, pay tribute, and price",
+      "completo": "In 1545, in a market somewhere in central Mexico, a Spanish official wrote down what things cost. A turkey hen: 100 cacao beans. A small rabbit: 30 beans. A large tomato: one bean. An avocado, freshly picked: one bean. A fish wrapped in maize husks: three beans. These were not figurative prices — they were transactions, recorded by colonial administrators trying to map the economy they had just conquered. The Aztec empire (1428–1521 CE) and the Maya civilization that preceded it used cacao beans as money. Not as ceremonial barter, not as a luxury good occasionally exchanged, but as the principal small-denomination currency for an entire civilization. Beans were carried in pouches and stored in 8,000-bean bags. They were counterfeited the way medieval Europeans clipped coins. They were hauled across hundreds of miles of mountain trail by professional porters. And — uniquely among historical commodity moneys — when you ended up with too many of them, you could grind them up and drink the surplus. This article walks the monetary mechanics: when cacao monetization began, how the Aztec system inherited and extended a Maya tradition, what specific things you could buy with a fistful of beans, who handled the long-distance bean trade, how counterfeiters faked beans, why a tropical seed turned out to be remarkably good money, and how the system finally died centuries after the empire that ran it. The drinking and ceremonial side of cacao — how the Maya and Aztec actually prepared and consumed the beverage — is covered separately in Maya & Aztec chocolate: metate, foam, and ritual. Cacao monetization began in the Classic Maya period (250–900 CE). Cacao had been used in Mesoamerica for at least 1,500 years before it became money. The earliest archaeological evidence — starch grains, theobromine residue, and ancient Theobroma cacao DNA — comes from the Mayo-Chinchipe culture at the Santa Ana-La Florida site in southeastern Ecuador, dated to roughly 3300 BCE (Zarrillo et al., Nature Ecology & Evolution , 2018). By 1900–1500 BCE, the Mokaya culture in Soconusco (the Pacific coast of modern Chiapas) was leaving theobromine residues in pottery. By 1400–1100 BCE, sites at Puerto Escondido in Honduras show 11 of 13 pottery sherds positive for theobromine (Henderson, Joyce, Hall, Hurst, and McGovern, PNAS 2007). Across that long span, cacao was a beverage — bitter, frothed, ceremonial, often mixed with maize. Detail on the archaeology is in the history of chocolate from Maya to bean-to-bar. Monetization came later. During the Classic Maya period (roughly 250–900 CE), cacao beans crossed the threshold from valued commodity to generalized medium of exchange. Maya rulers depicted on stelae and painted cylinder vessels received cacao as tribute alongside textiles, jade, and quetzal feathers. By the late Classic period, cacao was being used to settle debts, pay tribute, and price goods — the three classical functions of money. Sophie and Michael Coe, in The True History of Chocolate , document Maya market scenes and tribute lists that establish cacao’s monetary role well before the Aztecs ever inherited it. When the Aztec Triple Alliance (Tenochtitlan, Texcoco, and Tlacopan) consolidated power in central Mexico after 1428 CE, it inherited and extended the system. The empire conventionally dates 1428–1521, from the founding of the Triple Alliance to the fall of Tenochtitlan; do not confuse this with the broader Mexica migration into the Valley of Mexico in the 13th and 14th centuries. The Aztecs called the elite cacao beverage xocolatl and reserved its consumption for warriors, nobles, priests, and merchants. But while drinking chocolate was restricted, spending cacao beans was not. The beans were universal currency. (For the etymology debate around xocolatl vs. the documented Nahuatl form cacahuatl , see the rituals piece linked above.) Aztec records ranked cacao beans above gold dust as principal currency. When the Spanish arrived in 1519, they rec"
+    },
+    {
+      "n": 2,
+      "titulo": "From Bean To Bank: The Surprising History Of Cocoa As Currency | CyChoco",
+      "url": "https://cychoco.com/article/how-and-when-were-cocoa-beans-used-as-money",
+      "dominio": "cychoco.com",
+      "trecho": "From Bean To Bank: The Surprising History Of Cocoa As Currency Origins: Cocoa beans were first used as currency in Mesoamerican civilizations like the Aztecs and Mayans Cocoa beans, the seeds of the cacao tree, were first used as currency in Mesoamerican civilizations like the Aztecs and Mayans. This practice dates back to at least 1500 BCE, making it one of the earliest known uses of a commodity as a medium of exchange. The beans were highly valued for their flavor and nutritional properties, and their use as currency was a natural extension of their importance in these societies. [...] The value of cocoa beans was so well established that the Aztecs had a specific unit of currency based on them, called the \"cacao bean count.\" This system allowed for the efficient exchange of goods and services, and helped to facilitate trade between different regions of the empire. [...] The Mayans, wh",
+      "completo": "From Bean To Bank: The Surprising History Of Cocoa As Currency Last updated Difficulty : Beginner Posted by : ![Ashley Collins Ashley Collins](/author/ashley-collins) Category : Bean Cocoa beans have a fascinating history that extends beyond their role as a key ingredient in chocolate. In certain cultures, particularly in Mesoamerica, cocoa beans were once used as a form of currency. This practice dates back to the pre-Columbian era, where civilizations like the Aztecs and Mayans valued cocoa beans highly not just for their flavor, but also as a medium of exchange. Cocoa beans were considered a luxury item and were often used in trade, taxation, and even as a dowry in marriage ceremonies. Their use as money was partly due to their rarity and the labor-intensive process required to cultivate and prepare them. This unique economic role of cocoa beans highlights their cultural and historical significance in the regions where they were grown. Explore related products ![Swiss Miss Milk Chocolate Flavor Hot Cocoa Mix, 1.38 oz. 50-Count](https://www.amazon.com/dp/B07HFKB7D6?tag=anchocolate-20) Swiss Miss Milk Chocolate Flavor Hot Cocoa Mix, 1.38 oz. 50-Count $8.68 ![Organic Cacao Powder, Unsweetened, 1 lb (454 g) – Rich Dark Chocolate Flavor, Perfect for Baking, Smoothies & Hot Chocolate – Vegan, Keto, Paleo, Non-GMO & Gluten-Free Cocoa Powder](https://www.amazon.com/dp/B00HES9CMS?tag=anchocolate-20) Organic Cacao Powder, Unsweetened, 1 lb (454 g) – Rich Dark Chocolate Flavor, Perfect for Baking, Smoothies & Hot Chocolate – Vegan, Keto, Paleo, Non-GMO & Gluten-Free Cocoa Powder $18.42 ![Swiss Miss Milk Chocolate Hot Cocoa, Single-Serve Keurig K-Cup Pods, Hot Chocolate, 44 Count](https://www.amazon.com/dp/B08BXRXVJN?tag=anchocolate-20) Swiss Miss Milk Chocolate Hot Cocoa, Single-Serve Keurig K-Cup Pods, Hot Chocolate, 44 Count $23.5 $26.36 ![Organic Cacao Powder, Unsweetened, 2 lb (907 g) – Rich Dark Chocolate Flavor, Perfect for Baking, Smoothies & Hot Chocolate – Vegan, Keto, Paleo, Non-GMO & Gluten-Free Cocoa Powder](https://www.amazon.com/dp/B00P6TUO5G?tag=anchocolate-20) Organic Cacao Powder, Unsweetened, 2 lb (907 g) – Rich Dark Chocolate Flavor, Perfect for Baking, Smoothies & Hot Chocolate – Vegan, Keto, Paleo, Non-GMO & Gluten-Free Cocoa Powder $33.99 ![Organic Cacao Powder, Unsweetened, 8 oz (227 g) – Rich Dark Chocolate Flavor, Perfect for Baking, Smoothies & Hot Chocolate – Vegan, Keto, Paleo, Non-GMO & Gluten-Free Cocoa Powder](https://www.amazon.com/dp/B0CXWYG8JR?tag=anchocolate-20) Organic Cacao Powder, Unsweetened, 8 oz (227 g) – Rich Dark Chocolate Flavor, Perfect for Baking, Smoothies & Hot Chocolate – Vegan, Keto, Paleo, Non-GMO & Gluten-Free Cocoa Powder $10.99 ![Anthony's Organic Cocoa Powder, 5 lb, Unsweetened, Gluten Free, Non GMO](https://www.amazon.com/dp/B00F7SU63G?tag=anchocolate-20) Anthony's Organic Cocoa Powder, 5 lb, Unsweetened, Gluten Free, Non GMO $56.99 What You'll Learn Origins: Cocoa beans were first used as currency in Mesoamerican civilizations like the Aztecs and Mayans Value: Cocoa beans were highly valued due to their rarity and the labor-intensive process of harvesting and preparing them Usage: Cocoa beans were used to purchase goods, pay taxes, and even as a form of dowry in some cultures Decline: The use of cocoa beans as money declined with the arrival of European colonizers and the introduction of metal coins Modern Times: Today, cocoa beans are no longer used as currency, but they remain an important commodity in global trade Origins: Cocoa beans were first used as currency in Mesoamerican civilizations like the Aztecs and Mayans Cocoa beans, the seeds of the cacao tree, were first used as currency in Mesoamerican civilizations like the Aztecs and Mayans. This practice dates back to at least 1500 BCE, making it one of the earliest known uses of a commodity as a medium of exchange. The beans were highly valued for their flavor and nutritional properties, and their use as currency was a na"
+    },
+    {
+      "n": 3,
+      "titulo": "Xocolatl and the History of Chocolate | Vidya Sury, Collecting Smiles",
+      "url": "https://vidyasury.com/2019/04/xocolatl-chocolate.html",
+      "dominio": "vidyasury.com",
+      "trecho": "Xocolatl and the History of Chocolate The history of Xocolatl or Chocolate History has it that the demand for the cocoa bean and Xocolatl were quite high and resulted in major trade networks in the Mayan and Aztec regions. When the Aztecs conquered the Mayans, they had to pay taxes to the Aztecs. They paid it in cocoa. Since the Aztecs could not grow their own cocoa, they traded to get the beans. Soon they renamed xocolatl to chocolatl. They used the cocoa beans as currency. Businesses kept cocoa beans in locked boxes just like money.",
+      "completo": "Press \"Enter\" to skip to content Search Vidya Sury, Collecting Smiles ![Vidya Sury, Collecting Smiles](https://vidyasury.com/) September 24, 2026 The history of Xocolatl or Chocolate Xocolatl and the History of Chocolate By Vidya Sury on April 27, 2019 Contents hide The history of Xocolatl or Chocolate You can enjoy Mayan Xocolatl too! Do you like chocolate? Share this post ❤ We know chocolate in its limitless varieties as a delicious, feel-good dessert. And now, there’s plenty of research to prove the health benefits of chocolate and how eating it in can improve your mood, reduce stress and is safe for people with diabetes. I know very few people who do not like chocolate. (Gasp!) But I also know too many people who cannot say no to this little piece of heaven, this food of the gods. The history of Xocolatl or Chocolate So how exactly did chocolate come into this world and make it a better place? In Latin, the cacao tree is called Theobroma cacao, which literally means food of the gods. It is believed that the Mayans of Central America were the first to discover cocoa in 900 AD although there’s evidence that cocoa beans were used by the Olmec culture in the pre-classic period. The origin of the word chocolate can be traced to the Mayan word xocoatl or XOCOLATL pronounced as shoh-KWAH-tul which means bitter water. They harvested the beans inside the pods and made them into a liquid that was considered a treasured Mayan treat. This was basically a bitter drink brewed from cacao beans. They poured the liquid from one cup to another until a frothy foam appeared on top. The Mayan and Aztec cultures used cocoa beans in their religious and sacred rituals related to birth, marriage, and death. The sacrificial victims who were too depressed to dance in the rituals (naturally) were given a gourd of chocolate tinged with the blood of previous victims to cheer them up. Ugh. They also used cocoa beans as currency for trading with other people. Four beans got them a pumpkin, ten beans could get them a rabbit or an escort. 100 beans could buy them a slave. Talk about money growing on trees, eh? While xocoatl may have been bitter water, it was revered by the Mayans. They painted images of the cocoa pods on the walls of stone temples and Mayan artifacts where they showed Kings and Mayan Gods drinking chocolate. According to the Aztec people, they believed that their god of wisdom Quetzalcoatl descended from heaven on a beam of a morning star, carrying the cocoa tree, which he had stolen from paradise. Here’s a “pic” of Quetzalcoatl, aptly molded in chocolate. The Mayan and Aztec people used cocoa as the base for a thick cold and unsweetened drink called xocolatl which they considered a health elixir. Sugar was unknown at the time, so they used spices like musk, cinnamon or hot chili peppers to add flavor. History has it that the demand for the cocoa bean and Xocolatl were quite high and resulted in major trade networks in the Mayan and Aztec regions. When the Aztecs conquered the Mayans, they had to pay taxes to the Aztecs. They paid it in cocoa. Since the Aztecs could not grow their own cocoa, they traded to get the beans. Soon they renamed xocolatl to chocolatl. They used the cocoa beans as currency. Businesses kept cocoa beans in locked boxes just like money. Here is how the Mayans made XOCOLATL which is probably where our modern day hot chocolate is derived from! Remove the beans from cocoa pods Ferment and dry them Roast them on a griddle Remove shells and grind seeds into a fine paste Mix paste with water, chili peppers, and cornmeal Pour this concoction from pot to cup until frothy foam forms on top Enjoy in earthenware cups And just as we cherish our cuppa coffee, the Mayans whipped their Xocolatl up and enjoyed it for its healing properties. You can enjoy Mayan Xocolatl too! You can make your version of Xocolatl by substituting the cocoa beans with 3 teaspoons unsweetened cocoa powder, 3 cups of water, 1 green chili pepper sliced and"
+    },
+    {
+      "n": 4,
+      "titulo": "Cocoa: its origins - Casa de Chiles",
+      "url": "https://www.casadechiles.com/cocoa",
+      "dominio": "casadechiles.com",
+      "trecho": "Aztec Empire: from elixir to currency When the Aztecs conquered the Mayans, they inherited their cocoa tradition but added their own twist. They sweetened the bitter Mayan beverage with honey and flavored it with achiote. The Aztecs, however, didn’t just use the ingredient for its taste – they used its beans as a form of currency, emphasizing its economic importance.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "https://www.chocolatemonthclub.com/chocolate-history?srsltid=AfmBOoq3nmeUnWIw6EOIW58mxrzGrlbCRXaib1heBqbo4kfD_-dIK-PD",
+      "url": "https://www.chocolatemonthclub.com/chocolate-history",
+      "dominio": "chocolatemonthclub.com",
+      "trecho": "Chocolate History Timeline 1200, Aztec Culture: The cocoa beans were used for currency… records show that 400 cocoa beans equaled one Zontli, while 8000 beans equaled one Xiquipilli. When the Aztecs conquered tribes, they demanded their payment in cocoa! By subjugating the Chimimeken and the Mayas, the Aztecs strengthened their supremacy in Mexico. Records dating from 1200 show details of cocoa deliveries, imposed on all conquered tribes.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Já pagou suas compras com chocolate?",
+    "gancho_tela": "Dinheiro de chocolate",
+    "assunto_visual": "cocoa beans",
+    "gancho_imagem_prompt": "a handful of cocoa beans on a table",
+    "cenas": [
+      {
+        "fala": "Antigamente, as civilizações mesoamericanas usavam sementes de cacau como dinheiro.",
+        "tela": "Moeda de troca",
+        "imagem_prompt": "a pile of dried cocoa beans spread out on a flat surface"
+      },
+      {
+        "fala": "Povos como os maias e os astecas faziam exatamente isso no dia a dia.",
+        "tela": "Maias e astecas",
+        "imagem_prompt": "a container filled with cocoa beans"
+      },
+      {
+        "fala": "Eles usavam essas sementes como moeda de troca para comercializar alimentos e mercadorias.",
+        "tela": "Alimentos e mercadorias",
+        "imagem_prompt": "a close up of a cocoa pod cut open showing cocoa beans inside"
+      },
+      {
+        "fala": "Isso acontecia porque as sementes eram muito valiosas para o comércio da época.",
+        "tela": "Muito valor",
+        "imagem_prompt": "many cocoa beans scattered on a surface"
+      }
+    ],
+    "fechamento_fala": "Quantas sementes você gastaria no mercado hoje?",
+    "fechamento_tela": "Gastaria quanto?",
+    "titulo": "Quando o chocolate era usado como dinheiro",
+    "descricao": "As civilizações mesoamericanas, como os maias e os astecas, utilizavam as sementes de cacau como moeda de troca para comercializar alimentos e mercadorias.",
+    "pergunta": "Você compraria tudo com chocolate? 👇",
+    "hashtags": [
+      "chocolate",
+      "cacau",
+      "historia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "As civilizações mesoamericanas, como os maias e os astecas, utilizavam as sementes de cacau como moeda de troca para comercializar alimentos e mercadorias.\n\nFontes:\n• jayarrchocolate.com — https://jayarrchocolate.com/blog/aztec-cacao-currency-history\n• cychoco.com — https://cychoco.com/article/how-and-when-were-cocoa-beans-used-as-money\n• vidyasury.com — https://vidyasury.com/2019/04/xocolatl-chocolate.html\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#chocolate #cacau #historia #curiosidades",
+    "serie": "Arquivo Cozinha"
+  },
+  "duracao_estimada": 27,
+  "alertas": [
+    "detalhe sem fonte: Cena 4: sementes eram muito valiosas para o comércio da época"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-22T16:39:00.968Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-22T16:43:00.675Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- duração es"
+    },
+    {
+      "ts": "2026-12-22T16:43:19.486Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- duração es"
+    },
+    {
+      "ts": "2026-12-22T16:43:32.033Z",
+      "acao": "revisor (sozinho): descartar"
+    },
+    {
+      "ts": "2026-12-22T16:43:32.035Z",
+      "acao": "descartada"
+    },
+    {
+      "ts": "2026-12-22T16:43:32.035Z",
+      "acao": "descartada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "descartar",
+    "motivos": [
+      "detalhe sem fonte: Cena 4: sementes eram muito valiosas para o comércio da época"
+    ],
+    "avisos": [],
+    "correcoes": 2,
+    "em": "2026-12-22T16:43:32.033Z"
+  },
+  "versao": 3
+}
