@@ -1,7 +1,7 @@
 {
   "id": "S261221-1",
   "criada_em": "2026-12-21T18:51:39.535Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "O cheiro do espaço",
   "categoria": "espaço",
   "nota": 9.7,
@@ -202,6 +202,18 @@
     {
       "ts": "2026-12-22T13:29:06.377Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 4: contem letras e numeros visiveis, nao e um close up do tecido do traje · no vídeo: A cena 2 (8s) mos)"
+    },
+    {
+      "ts": "2026-12-22T13:46:27.079Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-22T13:46:27.085Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-22T13:46:27.087Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -228,5 +240,43 @@
       "cena 4: A close up of a white space suit fabric illuminated by bright light inside a spacecraft cabin without any text"
     ],
     "sem_acervo": false
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-22T13:46:27.079Z",
+    "duracao": 32.166667,
+    "tamanho_mb": 7.2,
+    "file_id": "BAACAgEAAxkDAAICP2sqfzLSby3Lc43-RJCN-3q_yp9LAAK6CQACj2tQRUP7FDvowbG2PQQ",
+    "telegram_msg": 575,
+    "prompts": [
+      "A white space suit standing inside a modern spaceship airlock chamber",
+      "A detailed white space suit hanging on a wall inside a spacecraft",
+      "A close up of a space suit helmet with metallic reflections without any face inside",
+      "The heavy metal door of a spacecraft airlock chamber open",
+      "A close up of a white space suit fabric illuminated by bright light inside a spacecraft cabin without any text"
+    ],
+    "minutos_producao": 9.5,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-alegre.mp3",
+      "id": "propria-alegre",
+      "titulo": "Sabia Não? — alegre",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "ukulele com palmas (116 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [
+      "começa com a tela preta",
+      "termina com a tela preta"
+    ],
+    "avisos_imagem": [],
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-22T13:46:27.085Z"
+  },
+  "mensagens": [
+    575
+  ]
 }

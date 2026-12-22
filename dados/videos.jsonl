@@ -366,3 +366,5 @@
 {"video_id":"S261215-1","data":"2026-12-22T13:01:23.823Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1520575759955881/","agendada":true,"titulo":"O animal mais barulhento do mundo para o seu tamanho"}
 {"video_id":"S261217-1","data":"2026-12-22T13:01:36.043Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-24T13:00:00.000Z","titulo":"Por que seus dedos enrugam na água?"}
 {"video_id":"S261217-1","data":"2026-12-22T13:01:58.796Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-24T13:00:00.000Z","titulo":"Por que seus dedos enrugam na água?"}
+{"video_id":"S261221-1","data":"2026-12-22T13:46:27.079Z","status":"aguardando_aprovacao","categoria":"espaço","duracao":32.166667,"gancho":"O espaço tem um cheiro bem estranho!","titulo":"Qual é o cheiro do espaço?","cenas":4,"imagens":5,"minutos_producao":9.5,"trilha":"propria-alegre.mp3"}
+{"video_id":"S261221-1","data":"2026-12-22T13:46:27.085Z","status":"aprovado","titulo":"Qual é o cheiro do espaço?","duracao":32.166667,"categoria":"espaço"}
