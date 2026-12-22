@@ -368,3 +368,5 @@
 {"video_id":"S261217-1","data":"2026-12-22T13:01:58.796Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-24T13:00:00.000Z","titulo":"Por que seus dedos enrugam na água?"}
 {"video_id":"S261221-1","data":"2026-12-22T13:46:27.079Z","status":"aguardando_aprovacao","categoria":"espaço","duracao":32.166667,"gancho":"O espaço tem um cheiro bem estranho!","titulo":"Qual é o cheiro do espaço?","cenas":4,"imagens":5,"minutos_producao":9.5,"trilha":"propria-alegre.mp3"}
 {"video_id":"S261221-1","data":"2026-12-22T13:46:27.085Z","status":"aprovado","titulo":"Qual é o cheiro do espaço?","duracao":32.166667,"categoria":"espaço"}
+{"video_id":"S261221-2","data":"2026-12-22T13:50:16.579Z","status":"aguardando_aprovacao","categoria":"corpo humano","duracao":26.866667,"gancho":"Por que você boceja ao ver alguém?","titulo":"Por que o bocejo é contagioso?","cenas":4,"imagens":5,"minutos_producao":2.5,"trilha":"propria-descoberta.mp3"}
+{"video_id":"S261221-2","data":"2026-12-22T13:50:16.595Z","status":"aprovado","titulo":"Por que o bocejo é contagioso?","duracao":26.866667,"categoria":"corpo humano"}

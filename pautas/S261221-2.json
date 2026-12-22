@@ -1,7 +1,7 @@
 {
   "id": "S261221-2",
   "criada_em": "2026-12-21T18:51:39.535Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "Bocejo contagioso",
   "categoria": "corpo humano",
   "nota": 9.3,
@@ -182,6 +182,18 @@
     {
       "ts": "2026-12-22T13:35:53.091Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 4: pessoas reais aparecendo, anatomia confusa com muitas pessoas grudadas no sofa)"
+    },
+    {
+      "ts": "2026-12-22T13:50:16.579Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-22T13:50:16.595Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-22T13:50:16.597Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -203,5 +215,43 @@
     ],
     "trocas": [],
     "sem_acervo": false
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-22T13:50:16.579Z",
+    "duracao": 26.866667,
+    "tamanho_mb": 5.6,
+    "file_id": "BAACAgEAAxkDAAICQGsqgBigz7oNHW2Bvw0ie28Gx9HJAAK7CQACj2tQRYbsgoBd8aelPQQ",
+    "telegram_msg": 576,
+    "prompts": [
+      "a yawning person sitting on a chair indoors, close-up shot",
+      "a tired person sleeping in a bed, bedroom interior",
+      "brain scan glowing illustration on a dark background",
+      "a group of diverse people sitting together in a waiting room",
+      "a family sitting together on a living room sofa smiling"
+    ],
+    "minutos_producao": 2.5,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-descoberta.mp3",
+      "id": "propria-descoberta",
+      "titulo": "Sabia Não? — descoberta",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [
+      "começa com a tela preta",
+      "termina com a tela preta"
+    ],
+    "avisos_imagem": [],
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-22T13:50:16.595Z"
+  },
+  "mensagens": [
+    576
+  ]
 }
