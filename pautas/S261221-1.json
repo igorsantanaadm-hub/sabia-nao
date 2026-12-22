@@ -148,7 +148,7 @@
       {
         "fala": "Eles dizem que o cheiro lembra carne queimada, metal quente, pólvora ou solda.",
         "tela": "Carne e pólvora",
-        "imagem_prompt": "A close up of a space suit helmet with metallic reflections"
+        "imagem_prompt": "A close up of a space suit helmet with metallic reflections without any face inside"
       },
       {
         "fala": "Isso só é sentido quando entram na câmara de ar e o compartimento é repressurizado.",
@@ -158,7 +158,7 @@
       {
         "fala": "A culpa é do oxigênio atômico que interage com o traje e forma ozônio na cabine.",
         "tela": "Ozônio e oxigênio",
-        "imagem_prompt": "A close up of a white space suit fabric illuminated by bright light inside a spacecraft cabin"
+        "imagem_prompt": "A close up of a white space suit fabric illuminated by bright light inside a spacecraft cabin without any text"
       }
     ],
     "fechamento_fala": "Você teria coragem de cheirar um traje depois de uma caminhada no espaço?",
@@ -198,6 +198,10 @@
     {
       "ts": "2026-12-22T13:13:19.250Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 4: mostra astronautas inteiros em vez de apenas um close do tecido do traje espacial)"
+    },
+    {
+      "ts": "2026-12-22T13:29:06.377Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 4: contem letras e numeros visiveis, nao e um close up do tecido do traje · no vídeo: A cena 2 (8s) mos)"
     }
   ],
   "revisor": {
@@ -210,14 +214,19 @@
     "em": "2026-12-21T19:01:02.343Z"
   },
   "aprovada_em": "2026-12-21T19:02:11.393Z",
-  "producao_pedida": "2026-12-22T13:13:19.250Z",
+  "producao_pedida": "2026-12-22T13:29:06.377Z",
   "serie_numero": 6,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "imagem com defeito depois da conferência: cena 4: mostra astronautas inteiros em vez de apenas um close do tecido do traje espacial"
+      "imagem com defeito depois da conferência: cena 4: contem letras e numeros visiveis, nao e um close up do tecido do traje",
+      "no vídeo: A cena 2 (8s) mostra o rosto de uma pessoa real dentro do capacete.",
+      "no vídeo: A cena 4 (20s) mostra letras deformadas ou texto sem sentido no traje."
     ],
-    "trocas": [],
+    "trocas": [
+      "cena 2: A close up of a space suit helmet with metallic reflections without any face inside",
+      "cena 4: A close up of a white space suit fabric illuminated by bright light inside a spacecraft cabin without any text"
+    ],
     "sem_acervo": false
   }
 }
