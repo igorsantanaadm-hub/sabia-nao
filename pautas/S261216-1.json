@@ -219,6 +219,14 @@
     {
       "ts": "2026-12-20T22:01:02.037Z",
       "acao": "agenda automática"
+    },
+    {
+      "ts": "2026-12-22T22:00:52.489Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-22T22:00:59.373Z",
+      "acao": "publicado no facebook"
     }
   ],
   "revisor": {
@@ -293,5 +301,16 @@
   "mensagens": [
     542
   ],
-  "agendado": "2026-12-22T22:00:00.000Z"
+  "redes": {
+    "instagram": {
+      "id": "17883208542564296",
+      "permalink": "https://www.instagram.com/reel/DhRE4FrBa7l/",
+      "quando": "2026-12-22T22:00:47+0000"
+    },
+    "facebook": {
+      "id": "1151530884361935",
+      "permalink": "https://www.facebook.com/reel/1151530884361935/",
+      "quando": "2026-12-22T22:00:59.373Z"
+    }
+  }
 }
