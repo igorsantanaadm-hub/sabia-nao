@@ -372,12 +372,13 @@ async function principal() {
     const legenda = aprovaSozinho
       // sozinho: legenda curta, sem botões
       ? ['🤖 Editor aprovou o vídeo de ' + pauta.id + ': entra na agenda automática (10h e 19h).', '📌 ' + r.tituloFinal(pauta),
-        '⏱️ ' + res.checagem.duracao.toFixed(1) + ' s', (decisao.avisos || []).length ? 'ℹ️ ' + decisao.avisos.join(' · ') : ''].filter(Boolean).join('\n')
+        '⏱️ ' + res.checagem.duracao.toFixed(1) + ' s', (res.checagem.avisos || []).length ? '🏭 Só aviso: ' + res.checagem.avisos.join(' · ') : '', (decisao.avisos || []).length ? 'ℹ️ ' + decisao.avisos.join(' · ') : ''].filter(Boolean).join('\n')
       : [decisao ? rv.textoDecisao(decisao, modoRev) : '', '🎬 ' + pauta.id + ' · ' + pauta.categoria,
         '📌 ' + r.tituloFinal(pauta),
         '⏱️ ' + res.checagem.duracao.toFixed(1) + ' s · ' + res.checagem.tamanho_mb + ' MB · feito em ' + minutos + ' min',
         '🎙️ Voz: ' + res.voz + (res.trilha ? ' · 🎵 ' + res.trilha.titulo : ' · sem trilha'),
         res.checagem.problemas.length ? '⚠️ ' + res.checagem.problemas.join(' · ') : '✅ Checagem técnica: tudo certo',
+        (res.checagem.avisos || []).length ? '🏭 Só aviso: ' + res.checagem.avisos.join(' · ') : '',
         (res.avisosImagem || []).length ? '🖼️ Imagem ainda com defeito: ' + res.avisosImagem.join(' · ') + ' (troque respondendo "cena 2: ...")' : '',
         (res.fotosBanco || []).length ? '📷 Foto de banco (domínio público) no lugar da IA: ' + res.fotosBanco.map(f => f.imagem).join(', ') : '',
         (pauta.alertas || []).length ? '⚠️ Da pauta: ' + pauta.alertas.join(' · ') : '',
@@ -390,7 +391,7 @@ async function principal() {
     pauta.video = {
       produzido_em: new Date().toISOString(), duracao: res.checagem.duracao, tamanho_mb: res.checagem.tamanho_mb,
       file_id: msg.video && msg.video.file_id, telegram_msg: msg.message_id, prompts: res.prompts,
-      minutos_producao: Number(minutos), voz: res.voz, trilha: res.trilha || null, problemas: res.checagem.problemas, avisos_imagem: res.avisosImagem || [], fotos_banco: res.fotosBanco || [], versao: (pauta.video ? pauta.video.versao : 0) + 1,
+      minutos_producao: Number(minutos), voz: res.voz, trilha: res.trilha || null, problemas: res.checagem.problemas, avisos_fabrica: res.checagem.avisos || [], avisos_imagem: res.avisosImagem || [], fotos_banco: res.fotosBanco || [], versao: (pauta.video ? pauta.video.versao : 0) + 1,
     };
     (pauta.mensagens = pauta.mensagens || []).push(msg.message_id);
     (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'vídeo produzido' });
