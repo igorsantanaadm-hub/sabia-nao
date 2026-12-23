@@ -23,6 +23,29 @@ t('fábrica: as medidas viram avisos em português; vídeo bom não avisa nada; 
   assert.deepStrictEqual(f.lerParados('freeze_start: 24', 27), [], 'menos de 5 s não conta');
   assert.deepStrictEqual(f.avisos('/nao/existe.mp4'), []);
 });
+t('corretor: número inventado é pego por código e barra a pauta; o certo passa', () => {
+  const cor = require('./corretor');
+  assert.deepStrictEqual(cor.numerosInventados('Em dezoitocentos e dezesseis, o vulcão'), ['número que não existe: "dezoitocentos" (o certo é "mil oitocentos")']);
+  assert.ok(cor.numerosInventados('Dezenove centos')[0].includes('mil novecentos'));
+  for (const certo of ['mil oitocentos e dezesseis', 'dois mil e dezoito', 'dezoito centímetros', 'seiscentos', 'novecentas'])
+    assert.deepStrictEqual(cor.numerosInventados(certo), [], certo);
+  const k = { gancho_fala: 'O verão sumiu', gancho_imagem_prompt: 'a volcano', fechamento_fala: 'E aí?',
+    cenas: [{ fala: 'Em dezoitocentos e quinze.', tela: '*Neve*', imagem_prompt: 'a snowy field' }] };
+  const alerta = require('./regras').travas(k, [], cfg).find(x => /não existe/.test(x));
+  assert.ok(alerta, 'a trava avisa');
+  const p = { nota: 9, checagem: { veredito: 'PASSA', afirmacoes: [{ status: 'CONFIRMADO', texto: 'x' }] }, alertas: [alerta] };
+  assert.strictEqual(require('./revisor').decidirPauta(p, 0, cfg).acao, 'ajustar', 'primeiro pede correção');
+  assert.strictEqual(require('./revisor').decidirPauta(p, 99, cfg).acao, 'descartar', 'não corrigiu: fica de fora');
+  assert.ok(!cor.textoPublico(k).includes('snowy') && !cor.textoPublico(k).includes('*'), 'só o que a pessoa ouve ou lê');
+});
+t('corretor: sem o dicionário instalado o robô segue; com ele, acha a palavra errada', () => {
+  const cor = require('./corretor');
+  const k = { gancho_fala: 'Os emus destruíravam lavouras com Gaspar Zyrtw', cenas: [] };
+  const log = c.log; c.log = () => {};
+  try { assert.deepStrictEqual(cor.palavrasEstranhas(k, 'programa-que-nao-existe'), []); } finally { c.log = log; }
+  const r = require('child_process').spawnSync('hunspell', ['-d', 'pt_BR', '-l'], { input: 'casa', encoding: 'utf8' });
+  if (!r.error && r.status === 0) assert.deepStrictEqual(cor.palavrasEstranhas(k), ['destruíravam'], 'nome próprio (maiúscula) fica de fora');
+});
 t('config.yml: tem os campos que o robô precisa', () => {
   for (const campo of ['modelo', 'pautas_por_dia', 'categorias', 'edicoes', 'duracao_min_seg', 'duracao_max_seg', 'palavras_proibidas'])
     assert.ok(cfg[campo] !== undefined, 'falta "' + campo + '" no config.yml');

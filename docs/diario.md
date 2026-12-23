@@ -167,3 +167,8 @@
 ## 22/12/2026 — [motor] Telegram fora do ar não joga fora o vídeo pronto
 - A V261222-5 do VARzeiro ficou pronta e aprovada, mas a mensagem do Telegram falhou ("sem conexão") e o vídeo se perdeu.
 - Com o editor aprovando sozinho, o robô anota no log e segue: guarda o vídeo no GitHub e agenda. Se é o Igor que aprova, o erro continua (precisa do botão).
+
+## 23/12/2026 — corretor ortográfico antes da voz
+- O editor aprovou "dezoitocentos e dezesseis" (S261218-2) e "destruíravam" (S261221-3). Os dois roteiros foram corrigidos; o do vulcão (que também errava o ano: 1815) voltou para a produção.
+- `robo/corretor.js`: número inventado ("dezoitocentos") é regra de código: pede correção e, se não corrigir, a pauta fica de fora.
+- As outras palavras fora do dicionário (hunspell) vão para a leitura final do editor, que separa erro de termo técnico. Nas 100 pautas existentes, 23 tinham alguma. Sem o hunspell, o robô segue como antes. 130 testes.
