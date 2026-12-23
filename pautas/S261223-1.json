@@ -131,7 +131,7 @@
       {
         "fala": "O nome vem da língua tupi e quer dizer grande estrondo ou destruidor.",
         "tela": "Nome tupi",
-        "imagem_prompt": "a wooden sign in the Amazon rainforest"
+        "imagem_prompt": "a wooden sign in the Amazon rainforest without any text"
       },
       {
         "fala": "Tudo acontece nas fases das luas cheia e nova, com ondas que avançam rio adentro.",
@@ -181,6 +181,10 @@
     {
       "ts": "2026-12-23T16:38:58.623Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-23T16:52:45.371Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 2: presenca de letras e palavras na imagem · imagem com defeito depois da conferência: cena 4: árvore e)"
     }
   ],
   "revisor": {
@@ -194,5 +198,18 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-23T16:38:58.622Z",
-  "producao_pedida": "2026-12-23T16:38:58.622Z"
+  "producao_pedida": "2026-12-23T16:52:45.371Z",
+  "serie_numero": 6,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: cena 2: presenca de letras e palavras na imagem",
+      "imagem com defeito depois da conferência: cena 4: árvore está em pé e não caindo, bichos estranhos que não existem na descrição",
+      "no vídeo: A cena 2 aos 10 segundos mostra uma placa com texto e letras deformadas sem sentido."
+    ],
+    "trocas": [
+      "cena 2: a wooden sign in the Amazon rainforest without any text"
+    ],
+    "sem_acervo": false
+  }
 }
