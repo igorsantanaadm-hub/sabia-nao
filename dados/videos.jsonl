@@ -374,3 +374,6 @@
 {"video_id":"S261216-1","data":"2026-12-22T22:00:59.374Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1151530884361935/","agendada":true,"titulo":"Para que servem as listras da zebra?"}
 {"video_id":"S261218-2","data":"2026-12-22T22:01:05.079Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-24T22:00:00.000Z","titulo":"O ano em que o verão sumiu"}
 {"video_id":"S261217-2","data":"2026-12-23T13:01:07.969Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1492007678968949/","agendada":true,"titulo":"O verdadeiro extremo norte do Brasil"}
+{"video_id":"S261217-2","data":"2026-12-23T13:22:00.913Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DhSuSZhRoNK/","agendada":true,"titulo":"O verdadeiro extremo norte do Brasil"}
+{"video_id":"S261219-1","data":"2026-12-23T13:22:05.262Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-25T13:00:00.000Z","titulo":"Por que o Rio de Janeiro tem esse nome?"}
+{"video_id":"S261219-1","data":"2026-12-23T13:22:06.340Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-25T13:00:00.000Z","titulo":"Por que o Rio de Janeiro tem esse nome?"}
