@@ -1,7 +1,7 @@
 {
   "id": "S261223-1",
   "criada_em": "2026-12-23T16:29:44.089Z",
-  "status": "aprovada",
+  "status": "descartada",
   "tema": "O fenômeno da Pororoca no Rio Amazonas",
   "categoria": "Brasil",
   "nota": 10.3,
@@ -189,6 +189,10 @@
     {
       "ts": "2026-12-23T17:09:19.374Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 2: placa com texto legível, letras e palavras visíveis · no vídeo: A cena 2 aos 11 segundos apresenta t)"
+    },
+    {
+      "ts": "2026-12-23T17:17:28.980Z",
+      "acao": "vídeo descartado pelo agente revisor"
     }
   ],
   "revisor": {
