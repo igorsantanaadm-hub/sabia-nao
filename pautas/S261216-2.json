@@ -226,6 +226,10 @@
     {
       "ts": "2026-12-23T22:00:59.950Z",
       "acao": "publicado no facebook"
+    },
+    {
+      "ts": "2026-12-23T22:22:03.751Z",
+      "acao": "publicado no instagram"
     }
   ],
   "revisor": {
@@ -299,13 +303,16 @@
   "mensagens": [
     545
   ],
-  "agendado": "2026-12-23T22:21:00.150Z",
   "redes": {
     "facebook": {
       "id": "1930055194681157",
       "permalink": "",
       "quando": "2026-12-23T22:00:59.950Z"
+    },
+    "instagram": {
+      "id": "17975248628962110",
+      "permalink": "https://www.instagram.com/reel/DhTsFouChum/",
+      "quando": "2026-12-23T22:21:58+0000"
     }
-  },
-  "falhas_publicacao": 1
+  }
 }
