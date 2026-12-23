@@ -380,3 +380,5 @@
 {"video_id":"S261223-2","data":"2026-12-23T17:13:18.441Z","status":"aguardando_aprovacao","categoria":"corpo humano","duracao":29.1,"gancho":"Um ovo parece fechado, mas não é.","titulo":"Ovo respira? Descubra o segredo da casca","cenas":4,"imagens":5,"minutos_producao":2.9,"trilha":"propria-espaco.mp3"}
 {"video_id":"S261223-2","data":"2026-12-23T17:13:18.450Z","status":"aprovado","titulo":"Ovo respira? Descubra o segredo da casca","duracao":29.1,"categoria":"corpo humano"}
 {"video_id":"S261223-1","data":"2026-12-23T17:17:28.981Z","status":"descartado","via":"revisor","motivo":"no vídeo: A cena 2 aos 11 segundos possui letras deformadas e sem sentido na placa de madeira."}
+{"video_id":"S261218-2","data":"2026-12-23T21:20:17.587Z","status":"aguardando_aprovacao","categoria":"história","duracao":28.8,"gancho":"Se um vulcão apagar o sol...","titulo":"O ano em que o verão sumiu","cenas":4,"imagens":5,"minutos_producao":6.2,"trilha":"propria-curioso.mp3"}
+{"video_id":"S261218-2","data":"2026-12-23T21:20:17.602Z","status":"aprovado","titulo":"O ano em que o verão sumiu","duracao":28.8,"categoria":"história"}
