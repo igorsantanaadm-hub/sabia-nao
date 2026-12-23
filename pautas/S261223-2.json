@@ -1,0 +1,193 @@
+{
+  "id": "S261223-2",
+  "criada_em": "2026-12-23T16:29:44.089Z",
+  "status": "aprovada",
+  "tema": "A espessura microscópica da casca do ovo de galinha",
+  "categoria": "corpo humano",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "A espessura microscópica da casca do ovo de galinha",
+    "categoria": "corpo humano",
+    "fato": "A casca de um ovo de galinha comum contém milhares de poros microscópicos (entre 7.000 e 17.000) que permitem a troca gasosa necessária para o desenvolvimento do embrião, o que significa que ela não é totalmente hermética.",
+    "por_que_surpreende": "Embora pareça uma barreira sólida e impenetrável à primeira vista, a casca de um ovo funciona como uma membrana porosa que respira ativamente.",
+    "busca": "Chicken eggshell microscopic pores gas exchange",
+    "nota_surpresa": 8,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A casca de um ovo de galinha comum contém milhares de poros microscópicos que permitem a troca gasosa necessária para o desenvolvimento do embrião, não sendo totalmente hermética.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 6,
+        "primaria": true
+      },
+      {
+        "texto": "Um ovo de galinha comum possui uma quantidade de poros estimada em cerca de 7.000 a 17.000 (ou mais de 7.500 segundo algumas fontes).",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          5
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "A troca de gases ocorre por difusão, permitindo que o oxigênio entre e o gás carbônico saia.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "independentes": 4,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "A casca de um ovo de galinha comum contém milhares de poros microscópicos (geralmente estimados entre 7.000 e 17.000) que permitem a troca gasosa necessária para a respiração e o desenvolvimento do embrião, o que significa que ela não é totalmente hermética.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "Todas as informações principais e o intervalo de quantidade de poros estão amplamente respaldados pelas fontes científicas e especializadas fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Eggshells That Can Breathe: Nature’s Ingenious Design | Lunds",
+      "url": "https://lundeggs.co.za/eggshells-that-can-breathe-natures-ingenious-design",
+      "dominio": "lundeggs.co.za",
+      "trecho": "At a glance, an eggshell appears solid and smooth. But under a microscope, it’s a different story. A chicken eggshell contains anywhere between 7,000 to 17,000 tiny pores—microscopic holes that penetrate the surface. These pores serve a crucial purpose: they allow oxygen to enter the egg and carbon dioxide to exit, enabling the growing embryo inside to “breathe.” [...] Since a developing chick cannot breathe through lungs like a fully grown bird, it relies on this subtle exchange of gases through the eggshell to get the oxygen it needs to survive and grow. Moisture also passes through these pores, which helps maintain the internal environment of the egg.",
+      "completo": "Eggshells That Can Breathe: Nature’s Ingenious Design We often think of eggshells as nothing more than fragile, disposable casings for breakfast, but they are actually engineering marvels. One of the most fascinating facts about eggshells is that they can breathe . Yes—eggshells are porous, allowing for the essential exchange of gases that supports life inside the egg. This simple but brilliant feature is vital for the development of a chick and reveals just how clever nature’s designs can be. At a glance, an eggshell appears solid and smooth. But under a microscope, it’s a different story. A chicken eggshell contains anywhere between 7,000 to 17,000 tiny pores—microscopic holes that penetrate the surface. These pores serve a crucial purpose: they allow oxygen to enter the egg and carbon dioxide to exit, enabling the growing embryo inside to “breathe.” Since a developing chick cannot breathe through lungs like a fully grown bird, it relies on this subtle exchange of gases through the eggshell to get the oxygen it needs to survive and grow. Moisture also passes through these pores, which helps maintain the internal environment of the egg. The eggshell’s porous structure doesn’t just help with breathing—it also plays a key role in regulating humidity and temperature. This is why eggs are sensitive to storage conditions. Too much humidity can lead to bacterial growth entering through the pores, while too little can cause the egg to dry out. In nature, birds instinctively know how to manage this delicate balance. They turn their eggs regularly during incubation to ensure even warmth and gas exchange. The shell’s breathability, combined with a mother hen’s careful nesting, creates the perfect environment for life to form. Despite being breathable, eggshells are still remarkably strong. Made primarily of calcium carbonate, the shell has just enough toughness to protect the embryo from external harm, while remaining thin enough to allow gas exchange. It’s the perfect balance of protection and permeability—something scientists and engineers try to replicate in modern materials. Today, researchers are studying eggshell porosity to inspire better packaging, medical membranes, and breathable yet protective materials. The way an eggshell manages to be both strong and breathable could hold the key to more sustainable, efficient designs in everything from food preservation to bioengineering. So, the next time you hold an egg in your hand, remember—it’s not just a shell. It’s a natural incubator, a breathable container, and a life-support system all in one. Eggshells may seem ordinary, but their ability to breathe is a silent testament to the wonders of nature’s design."
+    },
+    {
+      "n": 2,
+      "titulo": "Eggshell pores_Baiduwiki",
+      "url": "https://baike.baidu.com/en/item/Eggshell%20pores/7579755",
+      "dominio": "baike.baidu.com",
+      "trecho": "Eggshell pores are microscopic holes on the surface of chicken eggshells. The eggshell is covered with countless tiny pores, which serve as important channels for gas exchange between bird eggs and the external environment, ensuring that the embryo receives sufficient oxygen and expels carbon dioxide. 1 [...] 2 Definition Eggshell pores are tiny holes invisible to the naked eye on the surface of the eggshells of chicken eggs and other bird eggs. The countless tiny pores covering the eggshell of a chicken egg allow the egg to conduct weak gas exchange with the external environment. The pores on the surface of bird eggshells are important channels for gas exchange between bird eggs and the external environment. 1",
+      "completo": "Eggshell pores are microscopic holes on the surface of chicken eggshells. The eggshell is covered with countless tiny pores, which serve as important channels for gas exchange between bird eggs and the external environment, ensuring that the embryo receives sufficient oxygen and expels carbon dioxide. 1 Pores can also become routes for microbial invasion; mold hyphae can invade through the pores, and pathogenic bacteria such as Salmonella may enter the egg through the pores. The natural eggshell cuticle on the eggshell surface can prevent pathogenic bacteria from invading through the pores, and water washing destroys this membrane. Eggs should be stored in a cool, ventilated and dry place, placed upright with the large end up and the small end down, and cooked thoroughly before consumption. 2 Definition Eggshell pores are tiny holes invisible to the naked eye on the surface of the eggshells of chicken eggs and other bird eggs. The countless tiny pores covering the eggshell of a chicken egg allow the egg to conduct weak gas exchange with the external environment. The pores on the surface of bird eggshells are important channels for gas exchange between bird eggs and the external environment. 1 The outer shell of a bird egg is not completely closed; eggshell pores ensure that the embryo can obtain sufficient oxygen during incubation and expel the carbon dioxide produced by metabolism. 2 Applications Coating is a step in clean egg processing. Coating fresh eggs is mainly intended for freshness preservation. After coating, a protective film forms on the surface of chicken eggs, sealing the eggshell pores, inhibiting the reproduction of microorganisms on the eggshell surface, preventing microorganisms from invading the interior of the eggs, reducing the evaporation of moisture from within the eggs, and ultimately extending the shelf life of chicken eggs. 8 The main component of eggshell preservation coating is food-grade liquid paraffin; monoglyceride, vegetable oil, petroleum jelly, chitosan, polyvinyl alcohol, propolis, and other food-grade coating materials are also common; liquid paraffin is a legal food additive, with a maximum use amount of 5 g/kg. Applying the coating to chicken eggs is simple to perform, and at room temperature it can extend the freshness preservation period of chicken eggs; after storage at 25 °C for 7 weeks, they remain edible, and this facilitates long-distance transport. Preservation coatings that comply with national regulations are all safe food additives; if there are still concerns, they can be washed off with salt water. 17 A uniform layer of edible oil can be applied to the surface of chicken eggs to form a protective film, thereby blocking air and preventing bacterial growth. After a chicken egg leaves the hen, the egg cuticle on the surface dries rapidly within as little as 10 seconds, forming a special biological barrier that can block harmful bacteria such as Salmonella from invading the interior of the egg through the eggshell poreswhile also providing moderate air permeability; washing with water or soaking will destroy this layer, causing the eggshell pores to lose their barrier, and microorganisms such as Salmonella in the environment will then take the opportunity to enter; even if the eggs are placed in a refrigerator for cold storage, the spoilage process will be significantly accelerated. After purchasing chicken eggs, do not wash them with water before storage; if there is dirt on the surface, it can be wiped off with a dry cloth or paper towel. Most chicken eggs have already undergone processes such as washing, ultraviolet sterilization, and oil coating before leaving the factory; after being brought home, they can be stored directly without washing. Wash chicken eggs again before cooking, and after washing they should be cooked and consumed as soon as possible. According to a report by CCTV Science and Education Channel, experiments found that the bacterial colony count on washed eg"
+    },
+    {
+      "n": 3,
+      "titulo": "How do bird embryos get oxygen inside eggs? · Unanswered",
+      "url": "https://unanswered.io/guide/how-bird-embryos-get-oxygen-inside-eggs",
+      "dominio": "unanswered.io",
+      "trecho": "The eggshell is porous, not airtight An eggshell may look solid, but its surface contains thousands of microscopic channels called pores. These openings are too small to see with the naked eye, yet they allow respiratory gases to move between the inside of the egg and the outside environment.[\\[1\\]]( ref-1)[\\[2\\]]( ref-2) [...] An ordinary chicken egg has more than 7,500 pores, most of them concentrated toward its wider, blunt end. Another estimate for an average hen's egg puts the number at roughly 7,000 to 10,000 microscopic pores.[\\[1\\]]( ref-1)[\\[2\\]]( ref-2) The exact number varies, but the basic arrangement is the same: a large number of tiny openings provide a pathway for gas exchange. [...] These pores are not simply holes punched through a hard surface. They form channels through the eggshell's structure, which consists of mineral material and an outer cuticle. The channels allo",
+      "completo": "A bird's egg looks like a sealed container, but it is actually designed to exchange gases with the surrounding air. The shell provides protection and helps retain the water and nutrients needed for development, while its microscopic openings allow the embryo to carry out respiration. The system becomes especially effective as the embryo develops a temporary respiratory structure that connects its bloodstream to the inside of the shell. The eggshell is porous, not airtight An eggshell may look solid, but its surface contains thousands of microscopic channels called pores. These openings are too small to see with the naked eye, yet they allow respiratory gases to move between the inside of the egg and the outside environment.[\\[1\\]]( ref-1)[\\[2\\]]( ref-2) The pores pass through the shell and connect the external air with the shell membranes underneath. Oxygen enters through these channels, while carbon dioxide and water vapor can escape through the same openings. This means the shell acts as a protective barrier without completely isolating the developing bird from its surroundings.[\\[2\\]]( ref-2) An ordinary chicken egg has more than 7,500 pores, most of them concentrated toward its wider, blunt end. Another estimate for an average hen's egg puts the number at roughly 7,000 to 10,000 microscopic pores.[\\[1\\]]( ref-1)[\\[2\\]]( ref-2) The exact number varies, but the basic arrangement is the same: a large number of tiny openings provide a pathway for gas exchange. These pores are not simply holes punched through a hard surface. They form channels through the eggshell's structure, which consists of mineral material and an outer cuticle. The channels allow respiratory gases to pass while the shell continues to protect the contents of the egg.[\\[2\\]]( ref-2) The same openings also allow water vapor to escape. This matters because an egg must manage both gas exchange and water retention during development. Its shell cannot be completely sealed, but it also cannot allow its contents to dry out freely.[\\[1\\]]( ref-1)[\\[2\\]]( ref-2) The air cell provides a small initial supply of oxygen There is also a small pocket of air inside a newly laid egg, called the air cell. It usually forms at the wide end of the egg, between the two shell membranes, as the egg cools after being laid.[\\[1\\]]( ref-1)[\\[3\\]]( ref-3) When an egg leaves the hen, its contents are warm. As they cool, the material inside contracts and pulls slightly away from the shell. The two membranes that line the inside of the shell separate at the wide end, leaving a small space filled with air.[\\[1\\]]( ref-1)[\\[3\\]]( ref-3) This air cell provides an initial supply of oxygen, but it is far too small to support a growing embryo throughout incubation. The developing chick continually uses oxygen and produces carbon dioxide, so the air inside the egg must be replenished. The pores in the shell make that continuing exchange possible.[\\[1\\]]( ref-1) The air cell also changes as the egg develops. Water vapor gradually escapes through the shell, and the air cell becomes larger as incubation progresses. This is why the size of an egg's air cell can provide information about its age and moisture loss.[\\[1\\]]( ref-1)[\\[3\\]]( ref-3) Diffusion moves oxygen in and carbon dioxide out The movement of gases through an eggshell happens by diffusion. This is the natural movement of gas molecules from an area where they are more concentrated toward an area where they are less concentrated.[\\[1\\]]( ref-1)[\\[2\\]]( ref-2) Oxygen in the air outside the egg passes through the pores and shell membranes toward the developing embryo. Meanwhile, the embryo produces carbon dioxide during cellular respiration. As carbon dioxide accumulates, it moves in the opposite direction, passing through the membranes and pores into the surrounding air.[\\[1\\]]( ref-1)[\\[2\\]]( ref-2) Both gases use the same pathways, but they travel in opposite directions. There is no need for the chick to suck air through the shell or ac"
+    },
+    {
+      "n": 4,
+      "titulo": "How Chickens Get Oxygen Inside the Egg – Uneek Poultry",
+      "url": "https://www.uneekpoultry.com.au/blogs/incubation-science-series/how-chickens-get-oxygen-inside-the-egg",
+      "dominio": "uneekpoultry.com.au",
+      "trecho": "How Chickens Get Oxygen Inside the Egg The Egg Is a Life-Support System - Shell: A hard, calcium-rich outer layer that protects the embryo and also allows gas and water vapour to pass through microscopic pores. - Shell membranes: Two thin membranes just inside the shell. When the egg cools after being laid, these separate at the large end and create the air cell. [...] From the outside the shell looks smooth and solid, but in reality it contains thousands of microscopic pores. These pores are the key to oxygen getting in and carbon dioxide getting out. Shell Pores: Invisible Doorways for Gas Exchange Each chicken eggshell contains many tiny pores that run from the outer surface to the shell membranes. Through these pores: [...] Diffusion simply means gas molecules naturally moving from an area of higher concentration to an area of lower concentration. As the growing embryo uses oxygen an",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Pores Allow Gas Exchange — Biological Strategy — AskNature",
+      "url": "https://asknature.org/strategy/pores-allow-gas-exchange",
+      "dominio": "asknature.org",
+      "trecho": "The eggs of a birds provide gas exchange through pore canals. “Eggshell textures are the result of a porous microstructure that regulates the passage of water vapor, respiratory gases, and microorganisms between the inside of the egg and the external world. The eggshell is permeated by thousands of microscopic pores (Figure 14-15). An ordinary hen’s egg has more than 7500 pores, mostly at the blunt end of the egg. [...] “The shells of most avian eggs have simple, straight pore canals that widen slightly toward the openings on the exterior surface. The eggshell pores of swans and ratites \\[group ostriches are in], however, branch from their origins near the shell membrane into a more complex network…Covering the exterior openings of the pore canals of all avian eggshells except those of pigeons and doves are tiny plugs or caps, which may act as pressure-sensitive valves.” (Gill 2007:421) ",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Ultrastructural changes in eggshell during incubation: mechanisms and implications",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12800369",
+      "dominio": "pmc.ncbi.nlm.nih.gov",
+      "trecho": "Ultrastructural changes in eggshell during incubation: mechanisms and implications Introduction Structurally, it consists of an outer cuticle, a crystalline calcium carbonate layer, and two underlying proteinaceous membranes. It is perforated by thousands of microscopic pores, which are essential for respiratory gas exchange during incubation (Gautron et al., 2021; Moreau et al., 2022). Eggshells also serve as the primary calcium source for the developing embryo (Orłowski et al., 2019; Halgrain et al., 2022). [...] Composition and microstructure of the avian eggshell against microbial invasion and excessive water loss (Hincke et al., 2012; Park and Sohn, 2018). Thousands of microscopic pores penetrate the shell, enabling gas exchange while maintaining a balance between protection and permeability (Solomon, 1991; Bain, 2005). Together, the composition and microstructure of the avian eggsh",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "escala",
+    "gancho_fala": "Um ovo parece fechado, mas não é.",
+    "gancho_tela": "Parece fechado",
+    "assunto_visual": "a chicken egg",
+    "gancho_imagem_prompt": "a chicken egg on a plain wooden table",
+    "cenas": [
+      {
+        "fala": "A casca de um ovo de galinha comum tem milhares de poros microscópicos.",
+        "tela": "Casca porosa",
+        "imagem_prompt": "microscopic view of a chicken eggshell showing tiny holes"
+      },
+      {
+        "fala": "O ovo tem uma quantidade de poros estimada entre sete mil e dezessete mil.",
+        "tela": "7.000 a 17.000 poros",
+        "imagem_prompt": "a chicken egg close up with a soft focus background"
+      },
+      {
+        "fala": "Isso permite a troca gasosa necessária para o desenvolvimento do embrião.",
+        "tela": "Troca de gases",
+        "imagem_prompt": "realistic close up of a chicken eggshell surface showing porous texture"
+      },
+      {
+        "fala": "A troca de gases ocorre por difusão, deixando o oxigênio entrar e o gás carbônico sair.",
+        "tela": "Entra oxigênio",
+        "imagem_prompt": "realistic macro shot of a chicken eggshell in natural light"
+      }
+    ],
+    "fechamento_fala": "Já imaginou um ovo fazendo troca de gases?",
+    "fechamento_tela": "Ovo com poros",
+    "titulo": "Ovo respira? Descubra o segredo da casca",
+    "descricao": "A casca de um ovo de galinha comum tem milhares de poros microscópicos que permitem a troca gasosa para o embrião.",
+    "pergunta": "Você sabia que o ovo tem poros? 👇",
+    "hashtags": [
+      "ovo",
+      "curiosidades",
+      "ciencia"
+    ],
+    "produto": "",
+    "descricao_final": "A casca de um ovo de galinha comum tem milhares de poros microscópicos que permitem a troca gasosa para o embrião.\n\nFontes:\n• lundeggs.co.za — https://lundeggs.co.za/eggshells-that-can-breathe-natures-ingenious-design\n• baike.baidu.com — https://baike.baidu.com/en/item/Eggshell%20pores/7579755\n• unanswered.io — https://unanswered.io/guide/how-bird-embryos-get-oxygen-inside-eggs\n• uneekpoultry.com.au — https://www.uneekpoultry.com.au/blogs/incubation-science-series/how-chickens-get-oxygen-inside-the-egg\n• asknature.org — https://asknature.org/strategy/pores-allow-gas-exchange\n• pmc.ncbi.nlm.nih.gov — https://pmc.ncbi.nlm.nih.gov/articles/PMC12800369\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#ovo #curiosidades #ciencia",
+    "serie": "Arquivo Corpo"
+  },
+  "duracao_estimada": 29,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-23T16:29:44.089Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-23T16:37:53.564Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- fala com c"
+    },
+    {
+      "ts": "2026-12-23T16:38:03.998Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-23T16:38:58.623Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-23T16:38:58.623Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 1,
+    "em": "2026-12-23T16:38:03.998Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-23T16:38:58.623Z",
+  "producao_pedida": "2026-12-23T16:38:58.623Z"
+}

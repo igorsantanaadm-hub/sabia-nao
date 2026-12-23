@@ -1,0 +1,198 @@
+{
+  "id": "S261223-3",
+  "criada_em": "2026-12-23T16:29:44.089Z",
+  "status": "guardada",
+  "tema": "A origem e composição do vidro vulcanizado natural (Obsidiana)",
+  "categoria": "ciência do cotidiano",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "A origem e composição do vidro vulcanizado natural (Obsidiana)",
+    "categoria": "ciência do cotidiano",
+    "fato": "A obsidiana é um vidro vulcânico natural que se forma quando a lava rica em sílica expelida por vulcões resfria-se rapidamente antes que os átomos tenham tempo de se organizar em uma estrutura cristalina ordenada.",
+    "por_que_surpreende": "A natureza é capaz de fabricar vidro puro de altíssima qualidade e corte extremamente afiado sem nenhuma intervenção humana, apenas através do resfriamento rápido de lava vulcânica.",
+    "busca": "Obsidian volcanic glass formation process",
+    "nota_surpresa": 7,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A obsidiana é um vidro vulcânico natural que se forma quando a lava rica em sílica resfria-se rapidamente antes que os átomos tenham tempo de se organizar em uma estrutura cristalina ordenada.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "Esse processo ocorre tipicamente quando a lava atinge a superfície e é exposta ao ar ou à água fria nas margens de fluxos de lava, domos vulcânicos ou erupções subglaciais.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          6
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "A alta viscosidade dos derretimentos ricos em sílica e polimerizados torna o crescimento e a nucleação de cristais lentos, o que favorece a formação do vidro.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          4,
+          6
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "A obsidiana é um vidro vulcânico natural que se forma quando a lava rica em sílica resfria-se rapidamente antes que os átomos tenham tempo de se organizar em uma estrutura cristalina ordenada.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente confirmado pelas fontes científicas e descritivas fornecidas, sem contradições.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "https://gimmerocks.com/obsidian/",
+      "url": "https://gimmerocks.com/obsidian",
+      "dominio": "gimmerocks.com",
+      "trecho": "This process typically occurs during volcanic eruptions when molten rock, or magma, reaches the surface and flows as lava. Once exposed to air or water, the lava cools almost instantly, creating obsidian’s smooth, glassy texture. Imagine melting sugar and pouring it onto a cold surface—it hardens quickly before forming grains. Lava behaves similarly when it cools rapidly, producing volcanic glass.",
+      "completo": "Published Time: 2024-09-28T19:22:06+00:00 Understanding Obsidian: Formation, Composition, and Identification =============== Skip to content Search ![Image 1: Gimme Rocks](https://gimmerocks.com/) Gimme Rocks Secondary Navigation Menu Menu Rocks and Minerals Agate Jasper Apache Tears Flourite Nephrite Jade Obsidian Petrified Wood Serpentine Sunstone Thunderegg Notable Collecting Areas Geological Wonders Search Understanding Obsidian: Formation, Composition, and Identification ================================================================== Image 2: Oregon Mahogany Obsidian Oregon Mahogany Obsidian Obsidian is one of the most fascinating minerals. However, it's not technically a rock—it's natural volcanic glass. While typically black, obsidian can exhibit a variety of colors based on the minerals it contains. Some common varieties include mahogany, snowflake, rainbow, and gold or silver sheen obsidian . When obsidian breaks, it doesn't fracture along straight lines or smooth planes. Instead, it forms curved, shell-like patterns known as conchoidal fractures—named for their resemblance to the inside of a seashell. On the Mohs hardness scale, obsidian ranks between 5 and 6, making it slightly more rigid than ordinary glass. This shiny, glass-like material has been prized for its striking appearance, razor-sharp edge, and ease of shaping. This unique rock has been used for tools, jewelry, and art throughout history, making it scientifically and culturally significant. Let's explore how it forms, how to identify it, its value, and the best places to find it. Image 3: Oregon Green-Brown Obsidian Oregon Green-Brown Obsidian Obsidian Formation ------------------ Obsidian is made primarily of silica, the same material found in quartz and glass, which explains its smooth, shiny appearance. It forms when hot lava cools so rapidly that atoms don’t have time to arrange into crystals. This absence of crystal structure gives obsidian its distinctive glassy look and sharp edges. This process typically occurs during volcanic eruptions when molten rock, or magma, reaches the surface and flows as lava. Once exposed to air or water, the lava cools almost instantly, creating obsidian’s smooth, glassy texture. Imagine melting sugar and pouring it onto a cold surface—it hardens quickly before forming grains. Lava behaves similarly when it cools rapidly, producing volcanic glass. Obsidian often forms near the edges of a lava flow or on the surface of volcanic domes. These areas cool faster than the center of the lava flow due to exposure to cooler air and surrounding terrain. Volcanic domes—large mounds of thick, slow-moving lava—frequently have obsidian along their edges, where the rapid cooling creates natural glass. Another common source of obsidian is where lava flows into water. The sudden drop in temperature from the water accelerates the cooling process even more, forming glass-like obsidian almost instantly. Image 4: Obsidian Physical Properites Guide to Obsidian Identification -------------------------------- Examine the Appearance Obsidian is easily recognized by its smooth, glass-like surface and distinctive shine. Once you know what to look for, it's hard to mistake it for any other material. While pure obsidian is typically dark, its color can vary based on the minerals it contains. Obsidian Colors Black obsidian : This is the most common type. Its dark color comes from the high iron and magnesium content in the lava. Rainbow obsidian : Displays iridescent layers due to microscopic inclusions of magnetite or hematite. Snowflake obsidian : Features white or gray spots (spherulites) caused by cristobalite crystals forming during cooling. Mahogany obsidian : A reddish-brown variety, its hue is due to the presence of iron oxide. Green or blue obsidian : Less common; these colors can result from iron or other specific mineral inclusions. Gold or silver sheen obsidian : The shimmering effect is caused by gas bubbles trapped during the lava's"
+    },
+    {
+      "n": 2,
+      "titulo": "Obsidian — Nature’s Volcanic Glass - FossilEra.com",
+      "url": "https://www.fossilera.com/pages/obsidian-nature-s-volcanic-glass",
+      "dominio": "fossilera.com",
+      "trecho": "Obsidian — Nature’s Volcanic Glass Obsidian forms when felsic (silica-rich) lava cools extremely rapidly, preventing atoms from arranging into a crystalline lattice. This typically occurs at the margins of a lava flow, where molten rock meets air or water and is chilled almost instantly. For obsidian to form, several specific environmental and chemical conditions must align: Obsidian Formation Requires Very Rapid Cooling Of High Silica Magma Obsidian Formation Requires Very Rapid Cooling Of High Silica Magma [...] Snowflake obsidian is marked by white, radial “snowflake” patterns—crystal clusters of cristobalite, a high-temperature form of silica that nucleates after the surrounding melt has already quenched into glass. Its formation requires a rare two-stage cooling history: lava must first chill rapidly enough to become obsidian, then linger at temperatures around 700–900 °C long enoug",
+      "completo": "Obsidian — Nature’s Volcanic Glass Obsidian is not born from quiet geologic time like most minerals—it is forged in fire, quenched in an instant, and cools so fast that atoms have no time to organize into crystals. The result is one of Earth’s most fascinating natural materials: a mineraloid that behaves like a rock, forms like a melt, and breaks like glass. Long before humans understood volcanoes, they understood obsidian’s edge. Archaeological evidence shows that obsidian tools predate recorded history, appearing in some of the earliest human settlements. Unlike steel or flint, obsidian can fracture into edges only a few nanometers wide—so sharp that modern surgeons have experimented with obsidian scalpels for precision incisions. Some blades crafted today are sharper than high-grade surgical steel. A piece of natural obsidian from Oregon. A piece of natural obsidian from Oregon. Despite being called a “mineral,” obsidian technically is not one—because it lacks a crystalline structure. It is classified as a Obsidian also holds a strange connection to space. Some impact events create Natural & Polished Obsidian For Sale Even more curious: because obsidian forms from rapid cooling, it can trap microscopic bubbles, minerals, and flow banding patterns that act like a frozen record of a volcanic moment. Each specimen is a geological snapshot, a volcanic photograph in stone. Obsidian forms when felsic (silica-rich) lava cools extremely rapidly, preventing atoms from arranging into a crystalline lattice. This typically occurs at the margins of a lava flow, where molten rock meets air or water and is chilled almost instantly. For obsidian to form, several specific environmental and chemical conditions must align: Obsidian Formation Requires Very Rapid Cooling Of High Silica Magma Obsidian Formation Requires Very Rapid Cooling Of High Silica Magma Obsidian is commonly found in: Volcanic domes Lava flow margins Ignimbrite sheets (volcanic ash flow deposits) Caldera complexes Subglacial eruptions, where lava is rapidly chilled by ice Important obsidian-forming regions include volcanic belts along tectonic subduction zones, continental rift environments, and hotspots. This is why major deposits occur in places like Mexico, the United States (especially Oregon, Utah and California), Iceland, Turkey, Japan, and Indonesia. Obsidian entered the human story long before metal did. The first time someone struck it, it split into a blade finer than any edge nature had offered before, and civilization quietly changed. In the Old Stone Age, long before pottery or farming, obsidian was already a technological marvel. Early humans learned that it broke predictably, smoothly, and wickedly sharp, and they shaped it into knives, scrapers, and spear points. Some of the oldest known obsidian tools, found in the Rift Valley of Ethiopia, date back hundreds of thousands of years, carrying fingerprints of a world where survival depended on stone and ingenuity. But obsidian was never just a tool—it was one of humanity’s first luxury materials. Because it was tied to volcanoes, and volcanoes were tied to gods, obsidian took on mythic significance. In ancient Mesoamerica, the Aztecs revered it as the stone of Tezcatlipoca, the Smoking Mirror, a deity of night, sorcery, and reflection. The name itself was literal—obsidian mirrors were polished to such a high sheen that they became instruments of ritual, prophecy, and status. Priests gazed into them seeking visions, warriors carried obsidian blades into ceremony, and nobility wore carved obsidian ear spools and ornaments as symbols of rank. The Maya, too, valued obsidian, not only for blades but for commerce, moving the glass along established trade corridors that stitched together city-states across the Yucatán. An ancient obsidian spear point. National Parks Service Gallery An ancient obsidian spear point. National Parks Service Gallery Half a world away, obsidian followed different roads, but for the same rea"
+    },
+    {
+      "n": 3,
+      "titulo": "The Formation of Obsidian: Nature's Volcanic Glass - Oreate AI Blog",
+      "url": "https://www.oreateai.com/blog/the-formation-of-obsidian-natures-volcanic-glass/9d037b0b782a73500c368e1fd81b34a1",
+      "dominio": "oreateai.com",
+      "trecho": "The Formation of Obsidian: Nature's Volcanic Glass At its core, obsidian forms from lava—specifically, it emerges when viscous lava cools rapidly after being expelled from a volcano. Imagine molten rock bubbling up from beneath the Earth’s crust during an explosive eruption. As this lava reaches the surface and encounters lower pressure conditions, volatile gases escape quickly. This rapid cooling prevents crystallization; instead of forming solid crystals like many other igneous rocks, it solidifies into a smooth glassy substance.",
+      "completo": "Skip to content Oreate AI Blog Read the latest guides, tips, and insights on smart Al writing and presentation generation! HomeContentThe Formation of Obsidian: Nature's Volcanic Glass Content The Formation of Obsidian: Nature's Volcanic Glass oreateLeave a comment Obsidian, often referred to as volcanic glass, is a fascinating natural material that captures the imagination with its sleek surface and deep black hue. But how does this unique rock come into existence? The answer lies in the dynamic processes of our planet’s geology. At its core, obsidian forms from lava—specifically, it emerges when viscous lava cools rapidly after being expelled from a volcano. Imagine molten rock bubbling up from beneath the Earth’s crust during an explosive eruption. As this lava reaches the surface and encounters lower pressure conditions, volatile gases escape quickly. This rapid cooling prevents crystallization; instead of forming solid crystals like many other igneous rocks, it solidifies into a smooth glassy substance. Rich in silica (about 65-80%), obsidian has very low water content—typically less than 1%. However, under high-pressure conditions deep within the Earth where rhyolitic lavas are formed, there can be more moisture present. When these lavas erupt and rise towards the surface where pressure drops significantly, they become thicker and stickier due to increased viscosity. This change inhibits crystal growth further enhancing their potential to form glass rather than crystalline structures. Interestingly enough, while most people envision obsidian as jet-black stone due to its common appearance resulting from iron oxide inclusions that create variations such as red or brown hues—the reality is much richer! Depending on gas bubbles trapped within during formation or additional minerals mixed in with the lava flow before cooling down completely; you might find stunning pieces showcasing bands of color ranging from greenish tones to golden sheens! Obsidian isn’t just beautiful—it has been utilized by various cultures throughout history for tools and weapons because of its sharp edges created through conchoidal fracture patterns (smooth curves). From ancient Aztec civilizations crafting mirrors out of polished slabs to modern artisans using it for jewelry making today; this volcanic glass continues captivating human creativity across generations. You Might Also Like 2026-01-20T04:48:41+00:00 The Sycamore Tree: Nature's Majestic... 2026-01-20T04:48:41+00:00 The Allure of Porcini: Nature's Gourmet... 2026-01-20T04:48:41+00:00 The Lifespan of Orcas: Nature's... Leave a Reply Cancel reply Last Updated on 2026-01-20T04:48:41+00:00 by oreate"
+    },
+    {
+      "n": 4,
+      "titulo": "Obsidian: Volcanic Glass, Formation, Properties and Varieties",
+      "url": "https://geologyscience.com/minerals/obsidian",
+      "dominio": "geologyscience.com",
+      "trecho": "How Obsidian Forms Silicic magma can originate through crustal melting, differentiation of earlier magmas or combinations of magmatic processes. As magma rises, decompression promotes volatile exsolution. The magma may lose much of its gas before or during eruption. Silica-rich, polymerized melts are commonly viscous, and crystal nucleation and growth may be slow. If cooling carries the melt through its glass transition before extensive crystallization, a glass forms.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "What Is Black Obsidian: The Mysterious Volcanic Glass and Its Healing Properties – CrystalSpiritual",
+      "url": "https://crystalspiritual.com/what-is-black-obsidian",
+      "dominio": "crystalspiritual.com",
+      "trecho": "How Black Obsidian Forms Volcanic Origins Volcanic eruptions can be quite violent, sending this silica-rich magma through cracks in the Earth’s surface. The lava squeezes into rock fractures forming layers of what will become obsidian. Rapid Cooling Process What makes obsidian special is how fast it cools down. When the hot lava hits the cooler air or water outside, it solidifies very quickly. This rapid cooling gives the material no time to form crystals inside. [...] Think of it like making ice cubes – if you freeze water slowly, you get clear ice. If you freeze it super fast, it becomes cloudy. With obsidian, the quick cooling creates a smooth, glassy texture. The cooling happens so rapidly that the atoms in the lava don’t have time to arrange themselves into an orderly pattern. This creates volcanic glass rather than a crystalline rock structure. That’s why when you hold a piece of o",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "What Is Volcanic Glass (Obsidian)? Formation, Properties & Uses · asmr.education",
+      "url": "https://asmr.education/faq/glass/what-is-volcanic-glass-obsidian",
+      "dominio": "asmr.education",
+      "trecho": "What is volcanic glass, also known as obsidian, and how is it formed? The Eruption and the Instant Freeze This type of magma is notably viscous and thick, resisting flow the way cold honey resists pouring. When pressure forces it to the surface during a volcanic eruption, it often emerges as thick lava flows or as part of explosive volcanic domes. The critical factor is what happens next: if that lava meets conditions that strip away its heat before crystals can nucleate and grow, the result is volcanic glass. Rapid cooling can happen in several ways. [...] Lava flowing into a body of water chills almost instantaneously. Thin flows spreading across cold ground or being exposed to frigid air can solidify within hours. Even the outer margins of thicker flows sometimes cool fast enough to form a glassy rind while the interior crystallizes more slowly. The high viscosity of the silica rich m",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Peanut Obsidian — Spherulite-Spotted Volcanic Glass from the American",
+      "url": "https://skyjems.ca/pages/encyclopedia-peanut-obsidian",
+      "dominio": "skyjems.ca",
+      "trecho": "Peanut Obsidian — Spherulite-Spotted Volcanic Glass from the American West Composition and formation Obsidian forms when felsic lava cools rapidly enough to inhibit crystal growth, producing an amorphous glass dominated by silica with subordinate alumina, sodium, potassium, and minor iron and magnesium. The chemical composition is essentially that of rhyolite, the crystalline equivalent.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Como nasce o vidro do vulcão?",
+    "gancho_tela": "Vidro vulcânico",
+    "assunto_visual": "a piece of obsidian",
+    "gancho_imagem_prompt": "a sharp piece of black obsidian volcanic glass sitting on dark rock",
+    "cenas": [
+      {
+        "fala": "A obsidiana é um vidro vulcânico natural que se forma quando a lava resfria.",
+        "tela": "Vidro natural",
+        "imagem_prompt": "hot lava flowing on dark volcanic rock near cold water"
+      },
+      {
+        "fala": "Isso acontece quando a lava rica em sílica resfria antes dos átomos se organizarem em cristais.",
+        "tela": "Resfriamento rápido",
+        "imagem_prompt": "a close up of thick glowing lava cooling down quickly"
+      },
+      {
+        "fala": "O processo rola quando a lava atinge a superfície e pega ar ou água fria.",
+        "tela": "Ar ou água",
+        "imagem_prompt": "steam rising where a lava flow meets cold water"
+      },
+      {
+        "fala": "A alta viscosidade deixa o crescimento de cristais lento e forma o vidro.",
+        "tela": "Cristais lentos",
+        "imagem_prompt": "a thick dark molten lava dome under bright daylight"
+      }
+    ],
+    "fechamento_fala": "Você já viu uma pedra dessa pessoalmente?",
+    "fechamento_tela": "Pedra *rara*",
+    "titulo": "Como nasce a obsidiana?",
+    "descricao": "A obsidiana é um vidro vulcânico natural que se forma quando a lava rica em sílica resfria rapidamente na superfície.",
+    "pergunta": "Você já pegou em uma obsidiana? 👇",
+    "hashtags": [
+      "obsidiana",
+      "vulcao",
+      "geologia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "A obsidiana é um vidro vulcânico natural que se forma quando a lava rica em sílica resfria rapidamente na superfície.\n\nFontes:\n• gimmerocks.com — https://gimmerocks.com/obsidian\n• fossilera.com — https://www.fossilera.com/pages/obsidian-nature-s-volcanic-glass\n• oreateai.com — https://www.oreateai.com/blog/the-formation-of-obsidian-natures-volcanic-glass/9d037b0b782a73500c368e1fd81b34a1\n• geologyscience.com — https://geologyscience.com/minerals/obsidian\n• crystalspiritual.com — https://crystalspiritual.com/what-is-black-obsidian\n• asmr.education — https://asmr.education/faq/glass/what-is-volcanic-glass-obsidian\n• skyjems.ca — https://skyjems.ca/pages/encyclopedia-peanut-obsidian\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#obsidiana #vulcao #geologia #curiosidades",
+    "serie": "Arquivo Ciência"
+  },
+  "duracao_estimada": 30,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-23T16:29:44.089Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-23T16:38:53.918Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- detalhe se"
+    },
+    {
+      "ts": "2026-12-23T16:38:58.621Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-23T16:38:58.624Z",
+      "acao": "guardada"
+    },
+    {
+      "ts": "2026-12-23T16:38:58.624Z",
+      "acao": "guardada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 1,
+    "em": "2026-12-23T16:38:58.621Z"
+  },
+  "versao": 2
+}

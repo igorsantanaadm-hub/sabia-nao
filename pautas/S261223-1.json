@@ -1,0 +1,198 @@
+{
+  "id": "S261223-1",
+  "criada_em": "2026-12-23T16:29:44.089Z",
+  "status": "aprovada",
+  "tema": "O fenômeno da Pororoca no Rio Amazonas",
+  "categoria": "Brasil",
+  "nota": 10.3,
+  "ideia": {
+    "tema": "O fenômeno da Pororoca no Rio Amazonas",
+    "categoria": "Brasil",
+    "fato": "A pororoca é um fenômeno de encontro das marés oceânicas com as águas fluviais do Rio Amazonas e seus afluentes, gerando ondas estrondosas que podem avançar rio adentro por dezenas de quilômetros, ocorrendo principalmente durante as luas cheia e nova.",
+    "por_que_surpreende": "Muitas pessoas acham que ondas gigantes só existem no mar, mas no Brasil há um fenômeno onde o oceano invade a foz de rios criando ondas surfáveis de até quatro metros de altura a quilômetros da costa.",
+    "busca": "Pororoca Rio Amazonas maré fenomeno",
+    "nota_surpresa": 12,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "sugestao_do_dono": true,
+    "origem": "você",
+    "nota": 10.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A pororoca é um fenômeno de encontro das marés oceânicas com as águas fluviais do Rio Amazonas e seus afluentes, gerando ondas que podem avançar rio adentro e ocorrendo durante as luas cheia e nova.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "O nome pororoca vem da língua tupi e significa grande estrondo ou destruidor.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "O fenômeno ocorre de forma mais evidente nas marés associadas às fases lunares cheia e nova, durante as chamadas marés sizígias.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "A força da pororoca é capaz de afetar a estabilidade das margens e derrubar árvores na água.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          5
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "A pororoca é um fenômeno de encontro das marés oceânicas com as águas fluviais do Rio Amazonas e seus afluentes, gerando ondas que podem avançar rio adentro, ocorrendo principalmente durante as fases lunares cheia e nova.",
+    "ressalvas": "O fato original menciona que o avanço rio adentro se dá por 'dezenas de quilômetros', mas as fontes citam especificamente alcances em torno de 20 quilômetros em certas descrições ou focam na velocidade e altura das ondas.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente respaldado pelas fontes fornecidas, descrevendo corretamente a natureza da pororoca, sua associação com as marés e o Rio Amazonas, bem como a relação com as luas cheia e nova.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Estuário Amazonas | ÁGUAS AMAZÔNICAS",
+      "url": "https://pt.aguasamazonicas.org/aguas-2/fluxos-e-inundacoes/estuario",
+      "dominio": "pt.aguasamazonicas.org",
+      "trecho": "O Estuário: o Amazonas se encontra com o mar No rio Amazonas, ocorre um fenômeno chamado pororoca, que consiste na formação de uma onda solitária, mais evidente nas mudanças de maré associadas à fase lunar, especialmente nas marés de lua cheia e lua nova. O fenômeno se origina quando, em áreas rasas do rio, com menos de 3 ou 4 metros de profundidade, as marés do mar superam a força da corrente do rio e avançam rio acima. [...] A ondulação só é perceptível durante os momentos em que a maré marítima atinge 2 metros de altura, e sobe o rio acima a uma velocidade entre 10 e 15 quilômetros por hora. A força dessa onda é suficiente para afetar a estabilidade das margens do rio, provocando a queda de grandes árvores na água. Os navegadores locais consideram a pororoca do rio Amazonas um fenômeno bastante perigoso. Recomendamos a leitura do Atlas do Estuário Amazônico, de Barthem, Goulding e Vei",
+      "completo": "O Estuário: o Amazonas se encontra com o mar Conservando la Cuenca Amazónica Aguas Amazonicas Estuário próximo de onde a Baía de Marajó encontra o Atlântico. Durante o período de águas altas do Rio Amazonas, a água doce se estende para fora da Baía de Marajó e ao longo da costa Atlântica. Fotógrafo: Michael Goulding Devido ao enorme volume de água que flui pelo rio Amazonas, no local onde o rio deságua no mar, conhecido como estuário, a água salgada do mar torna-se doce, embora sazonalmente, durante os períodos de seca, a água salgada invada parte da zona sul da foz. O estuário se caracteriza por uma série de ilhas que formam arquipélagos, sendo a Ilha de Marajó a maior de todas. Fluindo através das ilhas, a água do Amazonas escoa para o mar principalmente pelo canal norte da Ilha de Marajó, embora também flua pela parte sul da ilha, por meio das conexões do estreito de Breves. Diferentemente do que ocorre em outras partes da Bacia, a mudança do nível das águas no estuário é de apenas meio metro durante os períodos de cheia, pois, ao encontrar o mar, o nível do rio é controlado pelas marés diárias do Atlântico, cujos níveis máximos atingem aproximadamente quatro metros de altura. A influência da maré no controle do nível da água do Amazonas não se limita apenas à costa: ela também alcança áreas de até 200 quilômetros a montante, em direção ao Atlântico, perto da foz do rio Xingu no Amazonas, onde a maré máxima chega a 1,9 metros. Durante os períodos de águas baixas, a altura média da maré é de 1,3 metros. Na região foz do Amazonas, as águas são relativamente rasas, normalmente com profundidades inferiores a 10 metros. A profundidade média do canal é de cerca de 20 metros, próximo a Macapá, capital do estado do Amapá, no Brasil. Depois de passar pela zona das ilhas, as águas do rio desaguam no Oceano Atlântico e, já no mar, são empurradas pela costa em direção ao norte, devido à influência da corrente marítima Sul Equatorial. Assim, ao longo de toda a costa ao norte da foz, no estado do Amapá, a água não é completamente salgada, e salobra, sendo comum encontrar uma camada de água doce na superfície. As águas do rio impedem a entrada de água salgada na foz do Amazonas. Uma evidência óbvia desse processo é a presença de uma ampla área de florestas ou áreas úmidas costeiras, composta quase inteiramente por espécies típicas de florestas tropicais úmidas. A formação de ondas em um rio é um fenômeno natural quando as águas de um rio encontram o oceano. No rio Amazonas, ocorre um fenômeno chamado pororoca , que consiste na formação de uma onda solitária, mais evidente nas mudanças de maré associadas à fase lunar, especialmente nas marés de lua cheia e lua nova. O fenômeno se origina quando, em áreas rasas do rio, com menos de 3 ou 4 metros de profundidade, as marés do mar superam a força da corrente do rio e avançam rio acima. A ondulação só é perceptível durante os momentos em que a maré marítima atinge 2 metros de altura, e sobe o rio acima a uma velocidade entre 10 e 15 quilômetros por hora. A força dessa onda é suficiente para afetar a estabilidade das margens do rio, provocando a queda de grandes árvores na água. Os navegadores locais consideram a pororoca do rio Amazonas um fenômeno bastante perigoso. Recomendamos a leitura do Atlas do Estuário Amazônico, de Barthem, Goulding e Veinticinque. Conservando la Cuenca Amazónica Aguas AmazonicasMangue ao longo da costa do Amapá, ao norte da foz do Rio Amazonas, indicando uma mistura de água doce e salgada. Estado – País: Amapá – Brasil Bacia – Sub-bacia: Bacias Costa Norte – Araguari Altitude: 14 Fotógrafo: Michael Goulding Conservando la Cuenca Amazónica Aguas AmazonicasEnorme alagadiço próximo a foz do Rio Amazonas construído com sedimentos arenosos transportados principalmente a partir dos Andes a mais do que 4.000 km rio acima. Estado – País: Pará – Brasil Bacia – Sub-bacia: Estuário – Estuário Sul do Amazonas Altitude: 3 Fotógrafo: Michael Goulding Conservando la Cuenca Amazónica"
+    },
+    {
+      "n": 2,
+      "titulo": "Pororoca, Brasil, Amazônia, O que é, Fenômeno Pororoca",
+      "url": "https://www.portalsaofrancisco.com.br/meio-ambiente/pororoca",
+      "dominio": "portalsaofrancisco.com.br",
+      "trecho": "Pororoca – O que é O grande espetáculo da natureza na Amazônia é a Pororoca, que é o encontro das águas do mar na maré com as águas da foz do rio Amazonas. Por serem correntes contrárias, quando elas se encontram é impressionante porque criam-se ondas em um rio e essas ondas chegam a ter de 3 a 6 metros de altura. A parte negativa é que os amazônicas inventaram o nome da Pororoca para esse fenômeno, que significa destruidor. [...] O fenômeno da Pororoca que ocorre na região Amazônica, principalmente na foz do seu grandioso e mais imponente rio, o Amazonas, é formado pela elevação súbita das águas junto à foz, provocada pelo encontro das marés ou de correntes contrárias, como se estas encontrassem um obstáculo que impedisse seu percurso natural. Quando ultrapassa esse obstáculo, as águas correm rio a dentro com uma velocidade de 16 a 24 quilômetros por hora, subindo uma altura de 3 a 6 me",
+      "completo": "O Brasil é sinônimo de futebol, samba e surfe, mas quando o surf é tema de conversa surgem nomes como Praia do Rosa em Santa Catarina ou Itacaré na Bahia, mas na verdade o Brasil abriga a onda mais longa do planeta, e não é no Oceano Atlântico, mas no Rio Amazonas: Pororoca é um furo de maré que ocorre durante 3 ou 4 dias com as luas novas e cheias. Às vezes, a grande onda aparece todos os meses, mas os meses garantidos são fevereiro e março. Na língua tupi local, Pororoca significa “grande barulho destrutivo” e o som foi descrito como uma manada de cavalos galopando atrás de você. A onda pode percorrer até 20 quilômetros e atingir até 4 metros. Se suas pernas aguentarem, você pode pedalar por cansativos 30 minutos e se a água escura e marrom não te assustar, então talvez você seja tão louco que aceite o desafio de surfar Pororoca à noite. Pororoca – O que é O grande espetáculo da natureza na Amazônia é a Pororoca, que é o encontro das águas do mar na maré com as águas da foz do rio Amazonas. Por serem correntes contrárias, quando elas se encontram é impressionante porque criam-se ondas em um rio e essas ondas chegam a ter de 3 a 6 metros de altura. A parte negativa é que os amazônicas inventaram o nome da Pororoca para esse fenômeno, que significa destruidor. Também existe o campeonato de surf da Pororoca. A Pororoca pode durar até 45 minutos contínuos. Do Tupi, poroc poroc, a palavra Pororoca significa “grande estrondo”. Os índios a batizaram assim devido ao fato de três dias antes e depois das luas cheia e nova, terem o silêncio da mata quebrado pelas ondas formadas pela Pororoca, que aparecem de forma mágica, nos rios da Amazônia. Estas ondas acontecem durante as marés sizígias. Estas marés acontecem pela ação da atração combinada entre sol, lua e terra, que provoca um desnível entre a preamar e a baixa-mar. A Pororoca é considerada uma das ondas surfáveis mais longas do mundo. Este poço de maré está localizado na enorme Amazônia e só pode ser surfado duas vezes por ano. Pororoca – Fenômeno Pororoca: A Onda Mais Longa da Terra A pororoca , é um fenômeno natural que conjuga beleza e violência no encontro das águas do mar com as águas do rio araguari. O fenômeno da Pororoca que ocorre na região Amazônica, principalmente na foz do seu grandioso e mais imponente rio, o Amazonas, é formado pela elevação súbita das águas junto à foz, provocada pelo encontro das marés ou de correntes contrárias, como se estas encontrassem um obstáculo que impedisse seu percurso natural. Quando ultrapassa esse obstáculo, as águas correm rio a dentro com uma velocidade de 16 a 24 quilômetros por hora, subindo uma altura de 3 a 6 metros. No Estado do Amapá, ela ocorre na ilha do Bailique, na “Boca” do Araguari, no Canal do inferno da Ilha de Maracá em diversas partes insulares e com maior intensidade nos meses de janeiro a maio. É sem dúvida, um dos atrativos turísticos mais atrativos turísticos mais expressivos, que embora temível, torna-se um espetáculo admirável por todos. Consta que Vicente Pinzon e sua tripulação presenciaram a Pororoca quando desceram a Foz do Rio Amazonas e ficaram surpresos com a grandeza e a beleza ímpar do fenômeno. É sabido que em janeiro de 1500 ela quase destruiu embarcações. A pororoca prenuncia a enchente. Alguns minutos antes de chegar, há uma calmaria, um momento de silêncio. As aves se aquietam e até o vento parece parar de “soprar”. É ela que se aproxima. Os caboclos já sabem e rapidamente procuram um lugar seguro como enseadas ou mesmo os pontos mais profundos dos rios para aportar suas embarcações seguras de qualquer dano, pois a canoa que estiver na “baixa-mar”, onde ela bate furiosa e barulhenta, levando árvores das margens, abrindo furos, arranca, vira e leva consigo. Existem várias explicações da causa da Pororoca, porém a principal consiste na mudança das fases da lua, principalmente nos equinócios. com maior propensão da massa líquida dos oceanos, força que na Amazônia é percebida calculadamente a mais de "
+    },
+    {
+      "n": 3,
+      "titulo": "Pororoca: quando o rio parece mar – Voz dos Oceanos",
+      "url": "https://voiceoftheoceans.com/pororoca-quando-o-rio-parece-mar",
+      "dominio": "voiceoftheoceans.com",
+      "trecho": "Pororoca: quando o rio parece mar O nome “pororoca” vem dos povos indígenas do baixo rio Amazonas e significa “grande estrondo” ou “destruidor”. Não é difícil entender o motivo: quando a maré avança, ela pode arrastar tudo pela frente, das margens de rios inteiros a embarcações. O fenômeno ocorre nas luas cheia e nova, durante as chamadas marés vivas, em períodos bem definidos do ano. [...] Além da ação humana, mudanças climáticas globais, como o degelo e a elevação do nível do mar, também influenciam o comportamento da pororoca. Para Serginho, isso é a prova de que o oceano ecoa dentro da Amazônia, e que tudo está interligado. Movimento Pororoca: consciência e transformação Serginho também é uma força ativa no Movimento Pororoca, que busca dar visibilidade a comunidades isoladas da Amazônia e promover consciência ambiental.",
+      "completo": "![Voz dos Oceanos](https://voiceoftheoceans.com/) Quem somos + Sobre nós + Rota + Relatório de atividades A transformação + Pilar Científico + Pilar Educacional + Pilar Inovação + Pilar Arte NFT Os Parceiros Blog Contato Doe Já! Pororoca: quando o rio parece mar Quem já ouviu falar da pororoca sabe que se trata de um dos fenômenos mais impressionantes do planeta, no qual uma onda de maré nasce do encontro do oceano com os rios. Para muitos, ela é sinônimo de medo e respeito. Para outros, é fonte de histórias, lendas e até mesmo esporte. Na Voz dos Oceanos, acreditamos que compreender fenômenos como esse é também uma forma de entender a interdependência entre oceano, rios, comunidades e culturas. E ninguém melhor do que Serginho Laus, referência mundial no surf de pororoca, para traduzir essa experiência que vai muito além da aventura. A onda que destrói e conecta O nome “pororoca” vem dos povos indígenas do baixo rio Amazonas e significa “grande estrondo” ou “destruidor”. Não é difícil entender o motivo: quando a maré avança, ela pode arrastar tudo pela frente, das margens de rios inteiros a embarcações. O fenômeno ocorre nas luas cheia e nova, durante as chamadas marés vivas, em períodos bem definidos do ano. Mas, para Serginho, a pororoca não é apenas força bruta. É também uma das ondas mais longas do mundo, capaz de ser surfada por mais de uma hora. Foi nesse cenário que ele conquistou dois recordes mundiais no Guinness Book e, mais do que isso, encontrou uma conexão profunda com a floresta e o oceano. Segundo ele, “É como se fosse realmente um tsunami amazônico” . Comunidades, cultura e respeito Para os ribeirinhos, a pororoca é vista com respeito e temor. Há histórias de perdas humanas e destruições provocadas pela onda. “ É como se fosse o bicho-papão da floresta. A força da água é muito grande e muitos já perderam parentes” , conta Serginho. Mas essa relação também tem se transformado: “Hoje em dia, com a chegada do surf na pororoca, alguns ribeirinhos mudaram essa visão do monstro e começaram a se aproximar mais. Eles compartilham conhecimento local, ajudam nas expedições e, em troca, movimentam a economia da região” . A cultura em torno da pororoca também é rica. Serginho recorda lendas, como a dos Três Pretinhos , que teriam se transformado no estrondo que hoje conhecemos como onda amazônica. Para entrar nos rios, diz-se que é preciso pedir permissão a eles, uma crença regional que traduz bem a necessidade de respeito pela floresta e suas forças invisíveis. Mudanças e ameaças Como todo fenômeno natural, a pororoca também vem sofrendo transformações. Serginho lembra com tristeza a perda da onda no rio Araguari, no Amapá, após a construção de hidrelétricas e a pecuária desordenada na região. A água foi desviada, e onde antes havia ondas de quatro metros, hoje existe apenas sedimento e vegetação. “Foi uma perda lastimável. O rio simplesmente desapareceu na sua foz. É um lembrete do impacto das nossas escolhas sobre a natureza.” Além da ação humana, mudanças climáticas globais, como o degelo e a elevação do nível do mar, também influenciam o comportamento da pororoca. Para Serginho, isso é a prova de que o oceano ecoa dentro da Amazônia , e que tudo está interligado. Movimento Pororoca: consciência e transformação Serginho também é uma força ativa no Movimento Pororoca , que busca dar visibilidade a comunidades isoladas da Amazônia e promover consciência ambiental. “ O Movimento Pororoca através do Instituto Pororoca e de outras entidades sérias relacionadas ao meio ambiente, tem o objetivo justamente de gerar consciência. Nós somos representantes desses pontos mais remotos da floresta onde poucas pessoas conseguem chegar, poucas pessoas têm equipamentos adequados, conhecimento e coragem também.” Essa atuação envolve desde levar assistência médica até compartilhar aprendizados de convivência em harmonia com a natureza. A mensagem é clara: não existe futuro sem cuidado coletivo com os rios, a floresta e o oceano. “Estar c"
+    },
+    {
+      "n": 4,
+      "titulo": "Pororoca: O Fenômeno Impressionante dos Rios Amazônicos",
+      "url": "https://blogdodurango.com.br/amazonas/pororoca-o-fenomeno-impressionante-dos-rios-amazonicos",
+      "dominio": "blogdodurango.com.br",
+      "trecho": "Pororoca: O Fenômeno Impressionante dos Rios Amazônicos A palavra “pororoca” vem do tupi-guarani, significando “som estrondoso” ou “destruidor”. É uma onda gigante formada pela colisão das águas dos rios com as águas do oceano Atlntico, principalmente durante as marés altas. As marés são causadas pela atração gravitacional entre a Terra, a Lua e o Sol. Quando ocorrem marés altas no litoral, a água do oceano avança, empurrando a água do rio acima e gerando a pororoca, que pode atingir até 4 metros de altura. [...] A pororoca ocorre em vários rios da Amazônia, sendo mais frequente durante os equinócios, períodos em que a atração gravitacional é mais intensa, resultando em marés mais altas. Além do espetáculo visual, a pororoca tem impactos ecológicos. A onda turbulenta mistura águas salgadas e doces, transporta sedimentos e nutrientes e ajuda a manter o equilíbrio ambiental da região.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Bacia do Rio Amazonas e suas Curiosidades – Ambientebrasil – Ambientes",
+      "url": "https://ambientes.ambientebrasil.com.br/amazonia/bacia_do_rio_amazonas/bacia_do_rio_amazonas_e_suas_curiosidades.html",
+      "dominio": "ambientes.ambientebrasil.com.br",
+      "trecho": "Bacia do Rio Amazonas e suas Curiosidades O fenômeno da Pororoca que ocorre na região Amazônica, principalmente na foz do seu grandioso e mais imponente rio, o Amazonas, é formado pela elevação súbita das águas junto à foz, provocada pelo encontro das marés ou de correntes contrárias, como se estas encontrassem um obstáculo que impedisse seu percurso natural. Quando ultrapassa esse obstáculo, as águas correm rio a dentro com uma velocidade de 10 a 15 milhas por hora, subindo uma altura de 3 a 6 metros. [...] Os caboclos já sabem e rapidamente procuram um lugar seguro como enseadas ou mesmo os pontos mais profundos dos rios para aportar suas embarcações seguras de qualquer dano, pois a canoa que estiver na “baixa-mar”, onde ela bate furiosa e barulhenta, levando árvores das margens, abrindo furos, arranca, vira e leva consigo. Existem várias explicações da causa da Pororoca, porém a princ",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "Uma onda avança pelo Rio Amazonas.",
+    "gancho_tela": "Onda no rio",
+    "assunto_visual": "the Amazon River",
+    "gancho_imagem_prompt": "a wave on the Amazon River during daytime",
+    "cenas": [
+      {
+        "fala": "Isso é a pororoca, o encontro das marés do oceano com as águas do Rio Amazonas e seus afluentes.",
+        "tela": "Maré e rio",
+        "imagem_prompt": "ocean waves meeting the Amazon River"
+      },
+      {
+        "fala": "O nome vem da língua tupi e quer dizer grande estrondo ou destruidor.",
+        "tela": "Nome tupi",
+        "imagem_prompt": "a wooden sign in the Amazon rainforest"
+      },
+      {
+        "fala": "Tudo acontece nas fases das luas cheia e nova, com ondas que avançam rio adentro.",
+        "tela": "Lua cheia e nova",
+        "imagem_prompt": "a full moon glowing over the Amazon River at night"
+      },
+      {
+        "fala": "A força é tanta que derruba árvores na água e afeta a estabilidade das margens.",
+        "tela": "Força destruidora",
+        "imagem_prompt": "a large tree falling into the Amazon River"
+      }
+    ],
+    "fechamento_fala": "Você teria coragem de encarar essa onda?",
+    "fechamento_tela": "Coragem para encarar?",
+    "titulo": "A onda que devora as margens do Rio Amazonas",
+    "descricao": "A pororoca é o encontro das marés oceânicas com as águas do Rio Amazonas que gera ondas.",
+    "pergunta": "Você já ouviu falar da pororoca? 👇",
+    "hashtags": [
+      "pororoca",
+      "amazonas",
+      "fenomenos",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "A pororoca é o encontro das marés oceânicas com as águas do Rio Amazonas que gera ondas.\n\nFontes:\n• pt.aguasamazonicas.org — https://pt.aguasamazonicas.org/aguas-2/fluxos-e-inundacoes/estuario\n• portalsaofrancisco.com.br — https://www.portalsaofrancisco.com.br/meio-ambiente/pororoca\n• voiceoftheoceans.com — https://voiceoftheoceans.com/pororoca-quando-o-rio-parece-mar\n• blogdodurango.com.br — https://blogdodurango.com.br/amazonas/pororoca-o-fenomeno-impressionante-dos-rios-amazonicos\n• ambientes.ambientebrasil.com.br — https://ambientes.ambientebrasil.com.br/amazonia/bacia_do_rio_amazonas/bacia_do_rio_amazonas_e_suas_curiosidades.html\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#pororoca #amazonas #fenomenos #curiosidades",
+    "serie": "Arquivo Brasil"
+  },
+  "duracao_estimada": 32,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-23T16:29:44.089Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-23T16:36:50.449Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- detalhe se"
+    },
+    {
+      "ts": "2026-12-23T16:36:55.488Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-23T16:38:58.622Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-23T16:38:58.623Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 1,
+    "em": "2026-12-23T16:36:55.488Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-23T16:38:58.622Z",
+  "producao_pedida": "2026-12-23T16:38:58.622Z"
+}
