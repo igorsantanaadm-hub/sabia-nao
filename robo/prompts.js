@@ -141,6 +141,9 @@ Liste em "problemas" só o que um editor cuidadoso barraria, cada um em uma fras
 - gancho fraco (não surpreende nos primeiros 3 segundos) ou que entrega o final;
 - fala com cara de livro ou enciclopédia, frase confusa ou que não faz sentido falada em voz alta, erro de português;
 - marca registrada, pessoa real ou personagem conhecido no texto ou nas descrições de imagem.
+Se vier a lista PALAVRAS FORA DO DICIONÁRIO, confira uma por uma: palavra inventada, conjugação errada ou erro de digitação é
+problema (diga onde está e qual é a palavra certa); palavra que existe mesmo (termo técnico, nome científico, estrangeirismo
+comum) está certa e NÃO entra em "problemas".
 Comece cada problema dizendo ONDE está: "gancho:", "cena N:", "fim:", "título:", "pergunta:" ou "descrição:".
 Se estiver bom para produzir, devolva lista vazia. Não invente problema nem aponte questão de gosto.`;
 

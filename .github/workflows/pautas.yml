@@ -37,6 +37,12 @@ jobs:
       - name: Testar as regras (se falhar, o robô não roda)
         run: npm test
 
+      # 23/12/2026: dicionário de português para o corretor (robo/corretor.js). Grátis; se falhar, o robô segue sem ele.
+      - name: Instalar o corretor ortográfico
+        continue-on-error: true
+        timeout-minutes: 3
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq hunspell hunspell-pt-br
+
       - name: Gerar as pautas
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

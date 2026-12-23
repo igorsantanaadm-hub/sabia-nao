@@ -186,6 +186,9 @@ function travas(roteiro, fontes, cfg, evitar = []) {
   for (const p of cfg.palavras_proibidas || []) {
     if ((' ' + tudo + ' ').includes(' ' + norm(p) + ' ')) alertas.push('palavra proibida: "' + p + '"');
   }
+  // número inventado ("dezoitocentos"): sempre erro, e a voz leria assim mesmo
+  const cor = require('./corretor');
+  alertas.push(...cor.numerosInventados(cor.textoPublico(roteiro)));
   if (!(roteiro.cenas || []).length) alertas.push('roteiro sem cenas');
   if (!String(roteiro.gancho_imagem_prompt || '').trim()) alertas.push('gancho sem descrição de imagem');
   for (const [i, c] of (roteiro.cenas || []).entries()) if (!String(c.imagem_prompt || '').trim()) alertas.push('cena ' + (i + 1) + ' sem descrição de imagem');

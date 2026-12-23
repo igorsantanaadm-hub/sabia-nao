@@ -23,7 +23,7 @@ const modo = cfg => MODOS.includes(String((cfg || {}).revisor || '').trim()) ? S
 const SEM_IA = /revisão automática não rodou|leitura final do revisor não rodou/i;
 const NAO_ASSISTIU = /não conseguiu assistir/i;
 // problema de CONTEÚDO (risco para o canal): esse não vai ao ar. O resto é forma.
-const GRAVE = /palavra proibida|sem fonte|não aparece nas fontes|contradi|além das afirma|engan|isca|promete|promessa|cura|saúde|médic|medo|marca|logotipo|pessoa real|personagem|sem cenas|sem descrição de imagem/i;
+const GRAVE = /palavra proibida|número que não existe|sem fonte|não aparece nas fontes|contradi|além das afirma|engan|isca|promete|promessa|cura|saúde|médic|medo|marca|logotipo|pessoa real|personagem|sem cenas|sem descrição de imagem/i;
 // problema do VÍDEO que não pode ir ao ar mesmo depois de refazer
 const QUEBRADO = /sem áudio|sem imagem|tamanho \d|curto demais|longo demais|arquivo grande/i;
 const GRAVE_VIDEO = /outr[oa] (bicho|espécie|objeto|animal)|não mostra|não combina|anatomia|duas cabeças|fundid|deformad|rosto|pessoa real|marca|logotipo|personagem|número diferente|diferente das afirma|ilegível|cortad|mud[ao]|tela preta|travad/i;
@@ -185,9 +185,13 @@ function trocasValidas(lista, roteiro) {
 
 // ------------------------------------------------------------------ leitura final de editor (IA)
 async function leituraFinal(cfg, pauta) {
+  // palavras fora do dicionário (corretor.js): a IA confere uma por uma, em vez de ter que achar sozinha
+  const estranhas = require('./corretor').palavrasEstranhas(pauta.roteiro);
+  if (estranhas.length) c.log('corretor ' + pauta.id + ': fora do dicionário: ' + estranhas.join(', '));
   const schema = { type: 'OBJECT', properties: { problemas: { type: 'ARRAY', items: { type: 'STRING' } } }, required: ['problemas'] };
   try {
-    const v = await s.gemini(cfg, P.REVISOR_FINAL, 'AFIRMAÇÕES CONFIRMADAS:\n' + confirmadas(pauta) + '\n\nROTEIRO:\n' + textoRoteiro(pauta.roteiro || {}), schema, 0, 'Revisor');
+    const v = await s.gemini(cfg, P.REVISOR_FINAL, 'AFIRMAÇÕES CONFIRMADAS:\n' + confirmadas(pauta) + '\n\nROTEIRO:\n' + textoRoteiro(pauta.roteiro || {}) +
+      (estranhas.length ? '\n\nPALAVRAS FORA DO DICIONÁRIO: ' + estranhas.join(', ') : ''), schema, 0, 'Revisor');
     return (v.problemas || []).map(p => 'revisor: ' + String(p).slice(0, 200));
   } catch (e) {
     return ['leitura final do revisor não rodou (' + e.message.slice(0, 80) + ')'];

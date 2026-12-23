@@ -20,3 +20,4 @@
 | NASA Image Library (fotos de espaço, 10/12) | grátis, sem chave nem conta | sem limite publicado; robô faz no máximo 2 buscas por imagem | 10/12/2026 |
 | Gemini gerando imagem | NÃO é grátis: teste de 11/12 deu 429 nos 4 modelos de imagem (só plano pago) | reserva desligada (`imagem_reserva_modelo` vazio) | 11/12/2026 |
 | Cloudflare Workers AI — segunda conta (reserva, 11/12) | grátis, segredos CF_IMAGENS2_ACCOUNT_ID e CF_IMAGENS2_TOKEN (opcionais) | mais 10.000 neurons/dia (~170 imagens); só usada quando a 1ª esgota | 11/12/2026 |
+| Hunspell + dicionário pt_BR (corretor ortográfico, `robo/corretor.js`) | grátis, código aberto, sem conta | sem limite; instalado pelo apt nas rodadas de pautas e encomendas (alguns segundos) | 23/12/2026 |
