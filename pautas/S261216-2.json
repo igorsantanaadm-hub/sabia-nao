@@ -222,6 +222,10 @@
     {
       "ts": "2026-12-21T22:01:04.084Z",
       "acao": "agenda automática"
+    },
+    {
+      "ts": "2026-12-23T22:00:59.950Z",
+      "acao": "publicado no facebook"
     }
   ],
   "revisor": {
@@ -295,5 +299,13 @@
   "mensagens": [
     545
   ],
-  "agendado": "2026-12-23T22:00:00.000Z"
+  "agendado": "2026-12-23T22:21:00.150Z",
+  "redes": {
+    "facebook": {
+      "id": "1930055194681157",
+      "permalink": "",
+      "quando": "2026-12-23T22:00:59.950Z"
+    }
+  },
+  "falhas_publicacao": 1
 }
