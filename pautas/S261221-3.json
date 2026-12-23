@@ -20,7 +20,7 @@
   "checagem": {
     "afirmacoes": [
       {
-        "texto": "Em 1932, o exército da Austrália enviou soldados armados com metralhadoras Lewis para tentar combater cerca de 20.000 emas que destruíam lavouras.",
+        "texto": "Em 1932, o exército da Austrália enviou soldados armados com metralhadoras Lewis para tentar combater cerca de 20.000 emus que destruíam lavouras.",
         "status": "CONFIRMADO",
         "fontes": [
           1,
@@ -31,7 +31,7 @@
         "primaria": false
       },
       {
-        "texto": "A operação falhou porque as emas se espalhavam rapidamente, eram difíceis de atingir e o armamento mostrou-se ineficaz para o alvo ágil, resultando em um número muito baixo de mortes em relação à munição gasta e na retirada/encerramento da campanha.",
+        "texto": "A operação falhou porque os emus se espalhavam rapidamente, eram difíceis de atingir e o armamento mostrou-se ineficaz para o alvo ágil, resultando em um número muito baixo de mortes em relação à munição gasta e na retirada/encerramento da campanha.",
         "status": "CONFIRMADO",
         "fontes": [
           1,
@@ -53,7 +53,7 @@
         "primaria": false
       }
     ],
-    "fato_corrigido": "Em 1932, o governo da Austrália enviou soldados uniformizados (integrantes da artilharia com equipamento militar) armados com metralhadoras Lewis para ajudar agricultores na região de Western Australia a combater cerca de 20.000 emas que destruíam lavouras de trigo. A operação enfrentou imensas dificuldades devido à agilidade e dispersão das aves, resultando em um número muito baixo de emas abatidas em relação aos milhares de disparos efetuados, fazendo com que a operação fosse interrompida e apelidada popularmente de guerra perdida pelas aves.",
+    "fato_corrigido": "Em 1932, o governo da Austrália enviou soldados uniformizados (integrantes da artilharia com equipamento militar) armados com metralhadoras Lewis para ajudar agricultores na região de Western Australia a combater cerca de 20.000 emus que destruíam lavouras de trigo. A operação enfrentou imensas dificuldades devido à agilidade e dispersão das aves, resultando em um número muito baixo de emus abatidos em relação aos milhares de disparos efetuados, fazendo com que a operação fosse interrompida e apelidada popularmente de guerra perdida pelas aves.",
     "ressalvas": "O governo australiano não declarou guerra formalmente de forma técnica; tratou-se de uma operação de controle de vida silvestre solicitada por agricultores e executada por militares com equipamento do exército.",
     "veredito": "PASSA",
     "motivo": "O fato central está amplamente confirmado pelas fontes, com detalhes adicionais precisos sobre o contexto histórico e logístico.",
@@ -106,8 +106,8 @@
         "imagem_prompt": "two soldiers in military uniforms holding Lewis machine guns standing outdoors"
       },
       {
-        "fala": "Eles foram ajudar agricultores a combater cerca de vinte mil emas que destruíravam lavouras.",
-        "tela": "20.000 emas",
+        "fala": "Eles foram ajudar agricultores a combater cerca de vinte mil emus que destruíam lavouras.",
+        "tela": "20.000 emus",
         "imagem_prompt": "a single emu bird walking through a rural field"
       },
       {
@@ -123,8 +123,8 @@
     ],
     "fechamento_fala": "Você imaginava que o exército perderia para os animais?",
     "fechamento_tela": "Perderam para as aves",
-    "titulo": "Quando o exército perdeu a guerra para as emas",
-    "descricao": "Em mil novecentos e trinta e dois, soldados na Austrália usaram metralhadoras contra vinte mil emas na tentativa de salvar lavouras.",
+    "titulo": "Quando o exército perdeu a guerra para os emus",
+    "descricao": "Em mil novecentos e trinta e dois, soldados na Austrália usaram metralhadoras contra vinte mil emus na tentativa de salvar lavouras.",
     "pergunta": "Você acha que alguma outra ave venceria o exército? 👇",
     "hashtags": [
       "australia",
@@ -132,7 +132,7 @@
       "curiosidades"
     ],
     "produto": "",
-    "descricao_final": "Em mil novecentos e trinta e dois, soldados na Austrália usaram metralhadoras contra vinte mil emas na tentativa de salvar lavouras.\n\nFontes:\n• lolaapp.com — https://www.lolaapp.com/the-great-emu-war-australia-s-bizarre-military-failure\n• lionstigersandbears.org — https://lionstigersandbears.org/great-emu-war-1932\n• spacedaily.com — https://spacedaily.com/d-in-1932-the-australian-government-deployed-soldiers-with-two-machine-guns-and-10000-rounds-of-ammunition-to-wage-war-on-roughly-20000-emus-destroying-wheat-crops-in-western-australia-and\n• siliconcanals.com — https://siliconcanals.com/b-in-1932-australia-sent-soldiers-with-lewis-machine-guns-against-20000-emus-destroying-wheat-farms-in-the-west-and-pulled-them-out-within-weeks-after-nearly-10000-rounds-achieved-almost-nothing-be\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#australia #historia #curiosidades",
+    "descricao_final": "Em mil novecentos e trinta e dois, soldados na Austrália usaram metralhadoras contra vinte mil emus na tentativa de salvar lavouras.\n\nFontes:\n• lolaapp.com — https://www.lolaapp.com/the-great-emu-war-australia-s-bizarre-military-failure\n• lionstigersandbears.org — https://lionstigersandbears.org/great-emu-war-1932\n• spacedaily.com — https://spacedaily.com/d-in-1932-the-australian-government-deployed-soldiers-with-two-machine-guns-and-10000-rounds-of-ammunition-to-wage-war-on-roughly-20000-emus-destroying-wheat-crops-in-western-australia-and\n• siliconcanals.com — https://siliconcanals.com/b-in-1932-australia-sent-soldiers-with-lewis-machine-guns-against-20000-emus-destroying-wheat-farms-in-the-west-and-pulled-them-out-within-weeks-after-nearly-10000-rounds-achieved-almost-nothing-be\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#australia #historia #curiosidades",
     "serie": "Arquivo Passado"
   },
   "duracao_estimada": 31,
@@ -157,6 +157,10 @@
     {
       "ts": "2026-12-21T19:02:11.395Z",
       "acao": "guardada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-23T21:09:16.332Z",
+      "acao": "roteiro corrigido a pedido do Igor: \"destruíravam\" e emas → emus (são aves diferentes)"
     }
   ],
   "revisor": {

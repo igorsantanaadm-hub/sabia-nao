@@ -1,7 +1,7 @@
 {
   "id": "S261218-2",
   "criada_em": "2026-12-18T15:42:48.957Z",
-  "status": "video_aprovado",
+  "status": "aprovada",
   "tema": "O Ano Sem Verão de 1816",
   "categoria": "história",
   "nota": 9.3,
@@ -20,7 +20,7 @@
   "checagem": {
     "afirmacoes": [
       {
-        "texto": "Em 1816, a erupção do vulcão Tambora na Indonésia lançou emissões na atmosfera que resultaram no Ano Sem Verão, causando quedas de temperatura e neve no hemisfério norte.",
+        "texto": "Em 1815, a erupção do vulcão Tambora na Indonésia lançou emissões na atmosfera que resultaram no Ano Sem Verão de 1816, causando quedas de temperatura e neve no hemisfério norte.",
         "status": "CONFIRMADO",
         "fontes": [
           1,
@@ -131,7 +131,7 @@
     "gancho_imagem_prompt": "a massive volcano erupting with ash and smoke rising into the sky",
     "cenas": [
       {
-        "fala": "Em dezoitocentos e dezesseis, o vulcão Tambora na Indonésia teve uma erupção.",
+        "fala": "Em mil oitocentos e quinze, o vulcão Tambora, na Indonésia, entrou em erupção.",
         "tela": "Vulcão Tambora",
         "imagem_prompt": "the volcano Tambora erupting violently with dark ash clouds filling the sky"
       },
@@ -146,7 +146,7 @@
         "imagem_prompt": "sunlight struggling to pass through a heavy grey cloud layer covering the globe"
       },
       {
-        "fala": "Por isso, o ano de dezoitocentos e dezesseis virou o Ano Sem Verão, com neve e geadas na América do Norte e Europa.",
+        "fala": "Por isso, mil oitocentos e dezesseis virou o Ano Sem Verão, com neve e geadas na América do Norte e na Europa.",
         "tela": "Neve no verão",
         "imagem_prompt": "a snowy landscape with trees covered in heavy winter snow during daytime"
       }
@@ -154,7 +154,7 @@
     "fechamento_fala": "Você aguentaria um verão com neve?",
     "fechamento_tela": "Neve no *verão*",
     "titulo": "O ano em que o verão sumiu",
-    "descricao": "Em dezoitocentos e dezesseis, a erupção do vulcão Tambora na Indonésia causou o Ano Sem Verão, com neve e geadas na América do Norte e Europa.",
+    "descricao": "Em 1815, a erupção do vulcão Tambora, na Indonésia, causou o Ano Sem Verão de 1816, com neve e geadas na América do Norte e na Europa.",
     "pergunta": "Você aguentaria um verão com neve? 👇",
     "hashtags": [
       "volcano",
@@ -163,7 +163,7 @@
       "curiosidades"
     ],
     "produto": "",
-    "descricao_final": "Em dezoitocentos e dezesseis, a erupção do vulcão Tambora na Indonésia causou o Ano Sem Verão, com neve e geadas na América do Norte e Europa.\n\nFontes:\n• volcanolive.com — https://volcanolive.com/year.html\n• wunderground.com — https://www.wunderground.com/blog/JeffMasters/200-years-ago-this-week-tamboras-eruption-causes-a-planetwide-clima.html\n• sciencedaily.com — https://www.sciencedaily.com/releases/2019/09/190917193624.htm\n• crawler.woehler.de — https://crawler.woehler.de/web-pulse/mount-tambora-eruption-the-date-that-changed-the-world-1767648084\n• earth.com — https://www.earth.com/climate/mount-tambora-year-without-summer\n• historysnob.com — https://www.historysnob.com/war-and-historical-events/the-year-without-a-summer-how-a-volcanic-eruption-nearly-wiped-out-civilization\n• topostreets.com — https://topostreets.com/mount-tambora-the-eruption-that-triggered-the-year-without-a-summer\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#volcano #historia #clima #curiosidades",
+    "descricao_final": "Em 1815, a erupção do vulcão Tambora, na Indonésia, causou o Ano Sem Verão de 1816, com neve e geadas na América do Norte e na Europa.\n\nFontes:\n• volcanolive.com — https://volcanolive.com/year.html\n• wunderground.com — https://www.wunderground.com/blog/JeffMasters/200-years-ago-this-week-tamboras-eruption-causes-a-planetwide-clima.html\n• sciencedaily.com — https://www.sciencedaily.com/releases/2019/09/190917193624.htm\n• crawler.woehler.de — https://crawler.woehler.de/web-pulse/mount-tambora-eruption-the-date-that-changed-the-world-1767648084\n• earth.com — https://www.earth.com/climate/mount-tambora-year-without-summer\n• historysnob.com — https://www.historysnob.com/war-and-historical-events/the-year-without-a-summer-how-a-volcanic-eruption-nearly-wiped-out-civilization\n• topostreets.com — https://topostreets.com/mount-tambora-the-eruption-that-triggered-the-year-without-a-summer\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#volcano #historia #clima #curiosidades",
     "serie": "Arquivo Passado"
   },
   "duracao_estimada": 29,
@@ -208,6 +208,10 @@
     {
       "ts": "2026-12-22T22:00:59.413Z",
       "acao": "agenda automática"
+    },
+    {
+      "ts": "2026-12-23T21:09:16.332Z",
+      "acao": "roteiro corrigido a pedido do Igor: \"dezoitocentos\" e o ano da erupção (1815, como diz a checagem); agendamento de 24/12 19h retirado e vídeo refeito"
     }
   ],
   "revisor": {
@@ -221,7 +225,7 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-18T15:52:54.877Z",
-  "producao_pedida": "2026-12-18T15:52:54.877Z",
+  "producao_pedida": "2026-12-23T21:09:16.332Z",
   "serie_numero": 4,
   "video": {
     "produzido_em": "2026-12-19T22:06:25.535Z",
@@ -283,6 +287,5 @@
   },
   "mensagens": [
     555
-  ],
-  "agendado": "2026-12-24T22:00:00.000Z"
+  ]
 }
