@@ -131,7 +131,7 @@
       {
         "fala": "O nome vem da língua tupi e quer dizer grande estrondo ou destruidor.",
         "tela": "Nome tupi",
-        "imagem_prompt": "a wooden sign in the Amazon rainforest without any text"
+        "imagem_prompt": "a wooden sign in the Amazon rainforest"
       },
       {
         "fala": "Tudo acontece nas fases das luas cheia e nova, com ondas que avançam rio adentro.",
@@ -185,6 +185,10 @@
     {
       "ts": "2026-12-23T16:52:45.371Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 2: presenca de letras e palavras na imagem · imagem com defeito depois da conferência: cena 4: árvore e)"
+    },
+    {
+      "ts": "2026-12-23T17:09:19.374Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 2: placa com texto legível, letras e palavras visíveis · no vídeo: A cena 2 aos 11 segundos apresenta t)"
     }
   ],
   "revisor": {
@@ -198,17 +202,16 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-23T16:38:58.622Z",
-  "producao_pedida": "2026-12-23T16:52:45.371Z",
+  "producao_pedida": "2026-12-23T17:09:19.374Z",
   "serie_numero": 6,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "imagem com defeito depois da conferência: cena 2: presenca de letras e palavras na imagem",
-      "imagem com defeito depois da conferência: cena 4: árvore está em pé e não caindo, bichos estranhos que não existem na descrição",
-      "no vídeo: A cena 2 aos 10 segundos mostra uma placa com texto e letras deformadas sem sentido."
+      "imagem com defeito depois da conferência: cena 2: placa com texto legível, letras e palavras visíveis",
+      "no vídeo: A cena 2 aos 11 segundos apresenta texto sem sentido e letras deformadas na placa de madeira."
     ],
     "trocas": [
-      "cena 2: a wooden sign in the Amazon rainforest without any text"
+      "cena 2: a wooden sign in the Amazon rainforest"
     ],
     "sem_acervo": false
   }
