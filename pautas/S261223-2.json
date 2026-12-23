@@ -176,6 +176,10 @@
     {
       "ts": "2026-12-23T16:38:58.623Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-23T17:02:19.738Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: nao mostra a casca de ovo em visao microscopica, presenca de letras na imagem, objeto principal dife)"
     }
   ],
   "revisor": {
@@ -189,5 +193,20 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-23T16:38:58.623Z",
-  "producao_pedida": "2026-12-23T16:38:58.623Z"
+  "producao_pedida": "2026-12-23T17:02:19.738Z",
+  "serie_numero": 5,
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: cena 1: nao mostra a casca de ovo em visao microscopica, presenca de letras na imagem, objeto principal diferente da descricao",
+      "imagem com defeito depois da conferência: cena 3: a imagem mostra uma galinha e ovos cartoonizados em vez de um close da casca de ovo, marca dágua visível",
+      "no vídeo: A cena 3 mostra uma galinha ilustrada em vez de uma casca de ovo detalhada aos 15 segundos.",
+      "no vídeo: A cena 4 mostra um ovo quebrado com gema em vez de um tiro macro da casca de ovo aos 20 segundos."
+    ],
+    "trocas": [
+      "cena 3: realistic close up of a chicken eggshell surface showing porous texture",
+      "cena 4: realistic macro shot of a chicken eggshell in natural light"
+    ],
+    "sem_acervo": false
+  }
 }
