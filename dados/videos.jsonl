@@ -390,3 +390,5 @@
 {"video_id":"S261217-1","data":"2026-12-24T13:22:00.079Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DhVTFFeTEkT/","agendada":true,"titulo":"Por que seus dedos enrugam na água?"}
 {"video_id":"S261220-2","data":"2026-12-24T13:22:03.690Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-26T13:00:00.000Z","titulo":"A curiosa origem das batatas chips"}
 {"video_id":"S261220-2","data":"2026-12-24T13:22:04.600Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-26T13:00:00.000Z","titulo":"A curiosa origem das batatas chips"}
+{"video_id":"S261224-1","data":"2026-12-24T16:31:09.501Z","status":"aguardando_aprovacao","categoria":"objetos do dia a dia","duracao":22.8,"gancho":"Essa árvore produz rolhas sem morrer.","titulo":"De onde vem a rolha do vinho?","cenas":3,"imagens":4,"minutos_producao":3.8,"trilha":"propria-saltitante.mp3"}
+{"video_id":"S261224-1","data":"2026-12-24T16:31:09.516Z","status":"aprovado","titulo":"De onde vem a rolha do vinho?","duracao":22.8,"categoria":"objetos do dia a dia"}

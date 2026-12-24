@@ -1,7 +1,7 @@
 {
   "id": "S261224-1",
   "criada_em": "2026-12-24T16:23:39.043Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "O uso de casca de carvalho na conservação de líquidos",
   "categoria": "objetos do dia a dia",
   "nota": 8.7,
@@ -166,6 +166,18 @@
     {
       "ts": "2026-12-24T16:26:18.959Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-24T16:31:09.500Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-24T16:31:09.516Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-24T16:31:09.520Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -181,5 +193,62 @@
   },
   "versao": 3,
   "aprovada_em": "2026-12-24T16:26:18.959Z",
-  "producao_pedida": "2026-12-24T16:26:18.959Z"
+  "producao_pedida": "2026-12-24T16:26:18.959Z",
+  "serie_numero": 5,
+  "video": {
+    "produzido_em": "2026-12-24T16:31:09.500Z",
+    "duracao": 22.8,
+    "tamanho_mb": 7.9,
+    "file_id": "BAACAgEAAxkDAAICU2stSMy6MzxUyzm8DQEvJKlHVPZBAAIECAACRdRoRb5QsYan4K-FPQQ",
+    "telegram_msg": 595,
+    "prompts": [
+      "a cork oak tree standing in a sunny field",
+      "a close up of the rough bark of a cork oak tree",
+      "a cork oak tree showing thick bark texture on the trunk",
+      "a cork oak tree in a forest with part of the trunk harvested"
+    ],
+    "minutos_producao": 3.8,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-saltitante.mp3",
+      "id": "propria-saltitante",
+      "titulo": "Sabia Não? — saltitante",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [
+      "começa com a tela preta",
+      "termina com a tela preta"
+    ],
+    "avisos_imagem": [],
+    "fotos_banco": [
+      {
+        "imagem": "cena 2",
+        "titulo": "Cork Oak Tree - geograph.org.uk - 1907797",
+        "autor": "Chris McAuley / CC BY-SA 2.0",
+        "licenca": "CC BY-SA 2.0",
+        "pagina": "https://commons.wikimedia.org/wiki/File:Cork_Oak_Tree_-_geograph.org.uk_-_1907797.jpg",
+        "acervo": "wikimedia",
+        "credito": "Chris McAuley / CC BY-SA 2.0"
+      },
+      {
+        "imagem": "cena 3",
+        "titulo": "cork, cork-oak, oak, tree, trunk, bark, forest, woodland, nature, green, branch, canopy, evergreen, mediterranean, rough, texture, outdoor, landscape, botany, closeup",
+        "autor": "Pixabay / Ben_Kerckx",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cork-cork-oak-tree-228449/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Ben_Kerckx"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-24T16:31:09.516Z"
+  },
+  "mensagens": [
+    595
+  ]
 }
