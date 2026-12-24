@@ -145,10 +145,11 @@ const confirmadas = pauta => ((pauta.checagem || {}).afirmacoes || []).filter(a 
 // Sobe o MP4 para o Gemini (grátis, mesma chave), pede a opinião de editor e apaga o arquivo.
 // Sem reserva de vídeo aqui (o Sabia não usa Groq): se falhar, devolve um aviso "não conseguiu assistir" e
 // a decisão fica com a checagem técnica do código.
-async function assistirVideo(cfg, pauta, mp4, segs) {
+async function assistirVideo(cfg, pauta, mp4, segs, montagem) {
   const k = pauta.roteiro || {};
   const pedido = ['AFIRMAÇÕES CONFIRMADAS:', confirmadas(pauta), '', 'ROTEIRO:', textoRoteiro(k), '', 'LINHA DO TEMPO:']
-    .concat(linhaDoTempo(segs)).join('\n');
+    .concat(linhaDoTempo(segs), montagem === 'palco' ? ['', 'VISUAL DESTE VÍDEO: desenho animado, com figuras e o polvo do canal embaixo, de propósito. Não aponte o estilo de desenho',
+      'nem a falta de foto. Aponte cena que não explica a fala, objeto que engana, objeto cortado ou tapado e tom errado (figura alegre em fato sério).'] : []).join('\n');
   const schema = { type: 'OBJECT', properties: {
     problemas: { type: 'ARRAY', items: { type: 'STRING' } },
     trocar_imagem: { type: 'ARRAY', items: { type: 'OBJECT', properties: { parte: { type: 'INTEGER' }, descricao: { type: 'STRING' } }, required: ['parte', 'descricao'] } },

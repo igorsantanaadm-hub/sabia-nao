@@ -167,3 +167,9 @@
 ## 22/12/2026 — [motor] Telegram fora do ar não joga fora o vídeo pronto
 - A V261222-5 do VARzeiro ficou pronta e aprovada, mas a mensagem do Telegram falhou ("sem conexão") e o vídeo se perdeu.
 - Com o editor aprovando sozinho, o robô anota no log e segue: guarda o vídeo no GitHub e agenda. Se é o Igor que aprova, o erro continua (precisa do botão).
+
+## 24/12/2026 — Montagem "palco": cenas desenhadas pela IA a partir do roteiro (DESLIGADA; pedido do Igor)
+- Novo valor em `config.yml → montagem: palco`. A IA escreve a receita de cada cena, olha as fotos e refaz as fracas (`diretor.js`); o robô desenha (`palco.js`). Não gasta a Cloudflare. Falhou? Sai na `animada`, com a mesma narração.
+- Travas novas em código: figura alegre em fala séria, número que ninguém falou, fórmula de gás sem o nome na fala. Polvo em partes, com 9 humores e boca que segue a voz.
+- `sincronia.js` ouve a narração e acha as pausas para acertar a hora de cada palavra. Só o palco usa. O compilado da semana segue na `animada`.
+- Testar com o workflow "Prova da montagem" (vai só para o Telegram). Ainda não rodou no servidor: o ensaio foi local, com a narração de vídeos já publicados.

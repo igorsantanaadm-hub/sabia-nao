@@ -1,7 +1,7 @@
-// 🧪 PROVA da montagem animada: refaz o vídeo de uma pauta no formato novo e manda no Telegram para comparar.
-// NÃO muda a pauta, NÃO publica, NÃO entra na fila. Gera narração e imagens de novo (gasta 1 voz do Gemini
-// e as imagens da Cloudflare do dia, como um 🔁 Refazer).
-// Uso: PAUTA=S261125-3 node robo/prova.js   (workflow "Prova da montagem animada")
+// 🧪 PROVA da montagem: refaz o vídeo de uma pauta no formato escolhido (MONTAGEM = palco ou animada) e manda no Telegram para comparar.
+// NÃO muda a pauta, NÃO publica, NÃO entra na fila. Gera a narração de novo (gasta 1 voz do Gemini) e,
+// na palco, até 3 pedidos de texto; na animada, as imagens da Cloudflare, como um 🔁 Refazer.
+// Uso: MONTAGEM=palco PAUTA=S261125-3 node robo/prova.js   (workflow "Prova da montagem")
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
@@ -22,14 +22,15 @@ async function principal() {
   }
   const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'prova-'));
   const inicio = Date.now();
-  c.log('prova da montagem animada: ' + id + ' — ' + pauta.tema);
-  const res = await pr.produzir(pauta, pasta, { montagem: 'animada' });
+  const montagem = process.env.MONTAGEM === 'animada' ? 'animada' : 'palco';
+  c.log('prova da montagem ' + montagem + ': ' + id + ' — ' + pauta.tema);
+  const res = await pr.produzir(pauta, pasta, { montagem });
   const minutos = ((Date.now() - inicio) / 60000).toFixed(1);
-  const legenda = ['🧪 PROVA — montagem animada · ' + id,
+  const legenda = ['🧪 PROVA — montagem ' + (res.montagem || montagem) + ' · ' + id,
     '📌 ' + (pauta.roteiro.titulo || ''),
     '⏱️ ' + res.checagem.duracao.toFixed(1) + ' s · ' + res.checagem.tamanho_mb + ' MB · feito em ' + minutos + ' min',
     res.checagem.problemas.length ? '⚠️ ' + res.checagem.problemas.join(' · ') : '✅ Checagem técnica: tudo certo',
-    '', 'Só para comparar com o vídeo de antes: nada foi publicado e a pauta não mudou.'].join('\n');
+    res.avisoPalco ? '⚠️ ' + res.avisoPalco : '', 'Só para comparar com o vídeo de antes: nada foi publicado e a pauta não mudou.'].join('\n');
   await c.telegramArquivo('sendVideo', { caption: legenda.slice(0, 1000), supports_streaming: true, width: 1080, height: 1920,
     duration: Math.round(res.checagem.duracao) }, { video: res.mp4 });
   // o MP4 também fica como artefato do Actions (qualidade original, para baixar)
@@ -37,5 +38,5 @@ async function principal() {
   c.log('prova enviada em ' + minutos + ' min');
 }
 
-if (require.main === module) principal().catch(async e => { await c.avisarErro('prova da montagem animada', e); process.exit(1); });
+if (require.main === module) principal().catch(async e => { await c.avisarErro('prova da montagem', e); process.exit(1); });
 module.exports = { principal };
