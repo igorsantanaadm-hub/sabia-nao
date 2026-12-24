@@ -1,0 +1,185 @@
+{
+  "id": "S261224-1",
+  "criada_em": "2026-12-24T16:23:39.043Z",
+  "status": "aprovada",
+  "tema": "O uso de casca de carvalho na conservação de líquidos",
+  "categoria": "objetos do dia a dia",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "O uso de casca de carvalho na conservação de líquidos",
+    "categoria": "objetos do dia a dia",
+    "fato": "As tradicionais rolhas de garrafas de vinho são feitas exclusivamente da casca do sobreiro (Quercus suber), uma árvore cuja casca grossa e esponjosa se regenera completamente a cada nove anos sem causar danos à planta.",
+    "por_que_surpreende": "Revela um processo de sustentabilidade agrícola ancestral em que a extração do material não derruba nem prejudica a árvore de origem.",
+    "busca": "cork oak bark harvesting regeneration Quercus suber",
+    "nota_surpresa": 8,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "As tradicionais rolhas de garrafas de vinho são feitas da casca do sobreiro (Quercus suber).",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "A árvore possui uma casca grossa que se regenera naturalmente.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "A colheita da casca ocorre em ciclos de nove a doze anos sem causar danos à planta.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          5
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "As tradicionais rolhas de garrafas de vinho são feitas da casca do sobreiro (Quercus suber), uma árvore cuja casca grossa se regenera naturalmente, permitindo colheitas em ciclos de nove a doze anos sem causar danos à planta.",
+    "ressalvas": "O ciclo de regeneração mencionado nas fontes varia entre nove e doze anos, e não estritamente a cada nove anos.",
+    "veredito": "PASSA",
+    "motivo": "O fato central e os detalhes principais sobre o sobreiro e a extração da cortiça estão totalmente respaldados pelas fontes fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Let’s celebrate 10th June - the National Day of Portugal - with their National Tree - the Cork Oak (Quercus Suber) – Cork Industry Federation",
+      "url": "https://cork-products.co.uk/lets-celebrate-10th-june-the-national-day-of-portugal-with-their-national-tree-the-cork-oak-quercus-suber",
+      "dominio": "cork-products.co.uk",
+      "trecho": "Let’s celebrate 10th June – the National Day of Portugal – with their National Tree – the Cork Oak (Quercus Suber) No cork trees are cut down during the harvest and the ‘fruit’ which is the outer bark, regrows naturally over nine years in time for the next cycle. Regular harvesting helps improve the tree’s health and vigour and remarkably boosts the tree’s carbon consumption by three to five times. This is because the tree must absorb more CO2 to turn it into energy to grow back its lost bark.",
+      "completo": "![Cork Industry Federation](https://cork-products.co.uk/) Select Page Let’s celebrate 10th June – the National Day of Portugal – with their National Tree – the Cork Oak (Quercus Suber) by Admin Jun 10, 2024 General Cork oak trees in the Montado – © Amorim On 10th June each year, the middle of harvest time in the cork forests, the Portuguese celebrate their National Day in honour of Luís de Camões, the poet whose mastery of verse is compared to that of Shakespeare, Homer and Dante. Mastery of another kind takes place each year in the montados when highly skilled harvesters, who are the best paid agricultural workers in Portugal, carry out the task of carefully removing the outer bark from the inner cambium layer which the trees give up naturally in the summer heat. Harvesting pictures courtesy of Kate Watson-Smyth of MadabouttheHouse.com. Stripping the cork is a delicate operation that is performed by hand with traditional tools and despite attempts to do so, no mechanised or automated process has been found that can compare to skilled manual harvesting. No cork trees are cut down during the harvest and the ‘fruit’ which is the outer bark, regrows naturally over nine years in time for the next cycle. Regular harvesting helps improve the tree’s health and vigour and remarkably boosts the tree’s carbon consumption by three to five times. This is because the tree must absorb more CO2 to turn it into energy to grow back its lost bark. It is hard to overstate the importance of the cork oak tree. For each ton of cork harvested, the cork forest absorbs 70 tons of CO2 from the atmosphere\\ . This means that a single cork represents 70 times its own weight in carbon sequestering and thus plays a very important role in the ecological balance of our planet. \\ <https://co2neg.com/power-of-cork For further information: <https://www.amorim.com/en/cork/cork-oak-forest/ Find this article interesting? Sign up for our mailing list to receive future news stories from The Cork Federation by clicking here . Share this article on social channels: Recent news ![How cork muffles the sound of padel and indoor sports](https://cork-products.co.uk/how-cork-muffles-the-sound-of-padel-and-indoor-sports/) How cork muffles the sound of padel and indoor sports by Admin Sep 29, 2026 General ![Our top 6 most-read stories from the first half of 2026](https://cork-products.co.uk/our-top-6-most-read-stories-from-the-first-half-of-2026/) Our top 6 most-read stories from the first half of 2026 by Admin Aug 25, 2026 General ![Introducing Granorte – a new member of the Cork Industry Federation ](https://cork-products.co.uk/introducing-granorte-a-new-member-of-the-cork-industry-federation/) Introducing Granorte – a new member of the Cork Industry Federation by Admin Jul 30, 2026 General « Older Entries MORE NEWS"
+    },
+    {
+      "n": 2,
+      "titulo": "Quercus suber (Cork Oak)",
+      "url": "https://www.gardenia.net/plant/quercus-suber",
+      "dominio": "gardenia.net",
+      "trecho": "Cork Oak is best known for its remarkable bark, which is commercially harvested to produce wine corks and other cork products. During harvest, sections of the outer bark are carefully stripped from the living tree, which remains standing and can regenerate a new cork layer. This unusual ability allows repeated harvesting over the life of the tree without felling it.",
+      "completo": "Quercus suber (Cork Oak) is a medium-sized evergreen oak with a dense, rounded crown and distinctive corky bark. Its leathery, oval leaves, up to 4 in. long (10 cm), are glossy dark green above and grayish beneath, with toothed margins. The trunk and main branches are covered with thick, deeply fissured bark marked by reddish-brown furrows, giving mature trees exceptional texture and character. Cork Oak is best known for its remarkable bark, which is commercially harvested to produce wine corks and other cork products. During harvest, sections of the outer bark are carefully stripped from the living tree, which remains standing and can regenerate a new cork layer. This unusual ability allows repeated harvesting over the life of the tree without felling it. Inconspicuous yellow-green flowers appear in spring, with male flowers borne in catkins and female flowers in small clusters. These are followed by egg-shaped acorns that provide an important food source for birds and small mammals. Long-lived, drought tolerant, and highly ornamental, Cork Oak makes an impressive shade, street, or specimen tree and is especially well suited to Mediterranean and dry western landscapes. The oak genus includes many beloved trees, such as Live Oak , White Oak , Red Oak , Blue Oak , Bur Oak , and Pin Oak . Oaks support an exceptionally wide range of butterfly and moth larvae. Species associated with oaks include the Banded Hairstreak ( Satyrium calanus ), Edward’s Hairstreak ( Satyrium edwardsii ), Gray Hairstreak ( Strymon melinus ), White-M Hairstreak ( Parrhasius m-album ), Horace’s Duskywing ( Erynnis horatius ), and Juvenal’s Duskywing ( Erynnis juvenalis ). Its acorns also provide valuable food for wildlife, including birds and mammals. Hardiness 8 - 10 --- --- Heat Zones 7 - 9 Climate Zones 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18, 19, 20, 21, 22, 23, 24 Plant Type Trees Plant Family Fagaceae Genus Quercus Common names Cork Oak, Oak Exposure Full Sun Season of Interest Spring (Early, Mid, Late), Summer (Early, Mid, Late), Fall, Winter Height 40' - 70' (12.2m - 21.3m) Spread 40' - 70' (12.2m - 21.3m) Spacing 480\" - 840\" (12.2m - 21.3m) Maintenance Low Water Needs Low, Average Soil Type Chalk, Clay, Loam, Sand Soil pH Acid, Neutral Soil Drainage Well-Drained Characteristics Showy, Evergreen Tolerances Drought, Clay Soil, Heat Garden Styles Mediterranean Garden, Prairie and Meadow Toxic to Humans Low severity Toxic to Cats Not toxic Toxic to Dogs Not toxic Toxic to Horses Toxic How many Quercus suber (Cork Oak) do I need for my garden? Plant Quantity --- --- --- Quercus suber (Cork Oak) N/A Buy Plants Create a membership account to save your garden designs and to view them on any device. Becoming a contributing member of Gardenia is easy and can be done in just a few minutes. If you provide us with your name, email address and the payment of a modest $25 annual membership fee, you will become a full member, enabling you to design and save up to 25 of your garden design ideas. Join now and start creating your dream garden!"
+    },
+    {
+      "n": 3,
+      "titulo": "Cork Oak-Quercus suber | nightingale trails",
+      "url": "https://nightingaletrails.com/the-park-of-the-cork-oak-forests/cork-oak-quercus-suber",
+      "dominio": "nightingaletrails.com",
+      "trecho": "Harvesting takes place during June, July and August when the cork is stripped off by hand using a long-handled hatchet to cut sections out of the bark. These sections are then pried away from the tree. It’s a skilled job as workers must be careful not to damage the inner layer of the bark, otherwise the bark won’t grow back. This layer slowly regenerates, therefore creating a sustainable crop. Areas are harvested every 9 to 12 years, often with little work carried out in between these times.",
+      "completo": "The Cork Oak, Quercus suber, is an evergreen tree that grows to about 20 metres high. It is native to the Mediterrranean region where it receives plenty of sunshine, low levels of rainfall and high levels of humidity. The leaves are tough and leathery; dark green above, grey and downy beneath and toothed. The tree has evolved its specialised bark to protect itself from the harsh conditions the forests of the area are exposed to; frequent droughts, temperature fluctuations and brush fires. The cork bark is made up of water-resistant cells that separate the outer bark layer from the delicate interior bark. It has a unique set of properties that are not found in any other naturally existing material. It is lightweight, rot resistant, fire resistant, termite resistant, impermeable to gas and liquid, soft and buoyant and it is these properties that make it an ideal material for stopping wine bottles and for flooring. The trees flower from April to May The countries that produce the most cork include Portugal, Algeria, Spain, Morocco, France, Italy and Tunisia. Spain is the second largest producer, providing around 25% of the world supply, following Portugal. Harvesting the bark November - a tree stripped of its bark earlier in the year Much of the cork oak woodland of Spain and Portugal survives because its bark has commercial value for its growers. There is much concern that the demand for the product for use as wine-bottle stoppers may dwindle as the practise for using other materials for the purpose increases. Growers may then clear trees to create open land on which to grow other more profitable crops. A tree must be at least 25 years old before its bark is harvested for the first time. Harvesting takes place during June, July and August when the cork is stripped off by hand using a long-handled hatchet to cut sections out of the bark. These sections are then pried away from the tree. It’s a skilled job as workers must be careful not to damage the inner layer of the bark, otherwise the bark won’t grow back. This layer slowly regenerates, therefore creating a sustainable crop. Areas are harvested every 9 to 12 years, often with little work carried out in between these times. A tree will be approximately 50 years old before its bark will be suitable for a wine stopper and may live to be 200 years old. Traditionally the bark is stacked and left to mature outside for several months before being used for bottle stoppers"
+    },
+    {
+      "n": 4,
+      "titulo": "(PDF) How resilient is Quercus suber L. to cork harvesting? A review and identification of knowledge gaps | Academia",
+      "url": "https://www.academia.edu/129307540/How_resilient_is_Quercus_suber_L_to_cork_harvesting_A_review_and_identification_of_knowledge_gaps",
+      "dominio": "academia.edu",
+      "trecho": "How resilient is Quercus suber L. to cork harvesting? A review and identification of knowledge gaps Abstract This review gathers and analyzes information about tree responses to cork harvesting. Cork removal leads to phellogen destruction and subsequent regeneration. Upon each harvesting, the tree faces important losses of water, released from the suddenly exposed living cells, and of cork. Immediate responses relate to stem healing mechanisms, leaf stomatal closure and prompt production of new cork layers by the restored phellogen, the latter actually representing the most evident response of Q. [...] suber to cork harvesting. Further strategies to compensate for water and cork losses are insufficiently understood, but possibly include prolonged reduction of leaf transpiration (and consequent reduction of photoassimilation), increased water uptake from the soil, use of reserves and chan",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Cork Bark Oak Bonsai Guide | Quercus suber Care, Facts & Tips",
+      "url": "https://www.bonsaidirect.co.uk/blog/beginners-bonsai/outdoor-bonsai-trees/cork-bark-oak-bonsai-guide",
+      "dominio": "bonsaidirect.co.uk",
+      "trecho": "Cork Oak Bonsai (Quercus suber) – The Evergreen Bonsai with Remarkable Cork Bark The Remarkable Cork Bark One extraordinary characteristic is that this cork layer can regenerate after harvesting. In commercial cork forests, mature trees are carefully stripped every nine to twelve years without harming the living tree beneath. Fresh cork slowly grows back, making cork one of the world’s most sustainable natural materials. For bonsai enthusiasts, this cork bark is priceless. It gives the illusion of a centuries-old oak despite the tree being much younger.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "Essa árvore produz rolhas sem morrer.",
+    "gancho_tela": "Rolhas de vinho",
+    "assunto_visual": "a cork oak tree",
+    "gancho_imagem_prompt": "a cork oak tree standing in a sunny field",
+    "cenas": [
+      {
+        "fala": "As tradicionais rolhas de garrafas de vinho são feitas da casca do sobreiro.",
+        "tela": "Casca do sobreiro",
+        "imagem_prompt": "a close up of the rough bark of a cork oak tree"
+      },
+      {
+        "fala": "Essa árvore tem uma casca grossa que se regenera naturalmente.",
+        "tela": "Casca grossa",
+        "imagem_prompt": "a cork oak tree showing thick bark texture on the trunk"
+      },
+      {
+        "fala": "A colheita dessa casca acontece em ciclos de nove a doze anos sem causar danos à planta.",
+        "tela": "Ciclo de nove a doze anos",
+        "imagem_prompt": "a cork oak tree in a forest with part of the trunk harvested"
+      }
+    ],
+    "fechamento_fala": "Você já reparou na rolha da sua garrafa?",
+    "fechamento_tela": "Olha a rolha",
+    "titulo": "De onde vem a rolha do vinho?",
+    "descricao": "As tradicionais rolhas de garrafas de vinho são feitas da casca do sobreiro, uma árvore com casca que se regenera.",
+    "pergunta": "Você prefere vinho com rolha ou tampa de rosca? 👇",
+    "hashtags": [
+      "vinho",
+      "curiosidades",
+      "natureza"
+    ],
+    "produto": "",
+    "descricao_final": "As tradicionais rolhas de garrafas de vinho são feitas da casca do sobreiro, uma árvore com casca que se regenera.\n\nFontes:\n• cork-products.co.uk — https://cork-products.co.uk/lets-celebrate-10th-june-the-national-day-of-portugal-with-their-national-tree-the-cork-oak-quercus-suber\n• gardenia.net — https://www.gardenia.net/plant/quercus-suber\n• nightingaletrails.com — https://nightingaletrails.com/the-park-of-the-cork-oak-forests/cork-oak-quercus-suber\n• bonsaidirect.co.uk — https://www.bonsaidirect.co.uk/blog/beginners-bonsai/outdoor-bonsai-trees/cork-bark-oak-bonsai-guide\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#vinho #curiosidades #natureza",
+    "serie": "Arquivo Origem"
+  },
+  "duracao_estimada": 23,
+  "alertas": [
+    "duração estimada de 23 s, fora da faixa de 25 a 45 s"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-24T16:23:39.043Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-24T16:24:37.474Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- duração es"
+    },
+    {
+      "ts": "2026-12-24T16:26:09.611Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- detalhe se"
+    },
+    {
+      "ts": "2026-12-24T16:26:18.958Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-24T16:26:18.959Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-24T16:26:18.959Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): duração estimada de 23 s, fora da faixa de 25 a 45 s"
+    ],
+    "correcoes": 2,
+    "em": "2026-12-24T16:26:18.958Z"
+  },
+  "versao": 3,
+  "aprovada_em": "2026-12-24T16:26:18.959Z",
+  "producao_pedida": "2026-12-24T16:26:18.959Z"
+}
