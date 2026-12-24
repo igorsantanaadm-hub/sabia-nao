@@ -1,6 +1,6 @@
-name: Prova da montagem animada
+name: Prova da montagem
 
-# Refaz o vídeo de uma pauta no formato animado e manda no Telegram para comparar.
+# Refaz o vídeo de uma pauta no formato escolhido e manda no Telegram para comparar.
 # Não muda a pauta, não publica e não grava nada no repositório.
 on:
   workflow_dispatch:
@@ -8,6 +8,11 @@ on:
       pauta:
         description: 'ID da pauta para refazer (ex.: S261125-3)'
         required: true
+      montagem:
+        description: 'palco = cenas desenhadas pela IA; animada = o formato de hoje'
+        type: choice
+        options: [palco, animada]
+        default: palco
 
 permissions:
   contents: read
@@ -48,6 +53,10 @@ jobs:
       - name: Instalar a voz (Kokoro, reserva)
         run: pip install --quiet kokoro-onnx soundfile
 
+      - name: Instalar as figuras do palco (Fluent Emoji, da Microsoft, licença MIT)
+        if: inputs.montagem == 'palco'
+        run: npm install --no-save --no-audit --no-fund @iconify-json/fluent-emoji@1.2.7
+
       - name: Fazer a prova
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -60,6 +69,7 @@ jobs:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PAUTA: ${{ inputs.pauta }}
+          MONTAGEM: ${{ inputs.montagem }}
         run: node robo/prova.js
 
       - name: Guardar o vídeo da prova (para baixar em qualidade original)

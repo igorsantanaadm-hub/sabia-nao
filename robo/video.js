@@ -58,14 +58,15 @@ function montar(segmentos, audios, pasta, destino, trilha) {
 }
 
 // montagem ANIMADA: os quadros já vêm prontos (robo/animacao.js); aqui só viram vídeo e ganham voz e trilha
-function montarDeQuadros(padrao, audios, pasta, destino, trilha) {
+function montarDeQuadros(padrao, audios, pasta, destino, trilha, opcoes) {
   const semSom = path.join(pasta, 'sem-som.mp4');
   ff(['-framerate', String(FPS), '-i', padrao, '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-pix_fmt', 'yuv420p', semSom], 'juntar quadros');
-  return finalizar(semSom, audios, pasta, destino, trilha);
+  return finalizar(semSom, audios, pasta, destino, trilha, opcoes);
 }
 
 // voz + trilha (abaixa quando a voz fala) + volume parelho + fades, por cima do vídeo sem som
-function finalizar(semSom, audios, pasta, destino, trilha) {
+// opcoes.semFade: começa e termina aceso (montagem palco: o 1º quadro é a capa e o vídeo repete sem corte)
+function finalizar(semSom, audios, pasta, destino, trilha, { semFade = false } = {}) {
   const narracao = path.join(pasta, 'narracao.wav');
   ff(['-f', 'concat', '-safe', '0', '-i', listaConcat(audios, path.join(pasta, 'audios.txt')),
     '-c', 'copy', narracao], 'juntar narração');
@@ -85,7 +86,7 @@ function finalizar(semSom, audios, pasta, destino, trilha) {
   } else filtro += '[1:a]anull[mix];';
   // volume parelho entre os vídeos (padrão de streaming) e fade no fim
   filtro += '[mix]loudnorm=I=-14:TP=-1.5:LRA=11,afade=t=out:st=' + Math.max(0, total - 0.4).toFixed(2) + ':d=0.4[audio];' +
-    '[0:v]fade=t=in:st=0:d=' + FADE + ',fade=t=out:st=' + Math.max(0, total - FADE).toFixed(2) + ':d=' + FADE + '[video]';
+    (semFade ? '[0:v]null[video]' : '[0:v]fade=t=in:st=0:d=' + FADE + ',fade=t=out:st=' + Math.max(0, total - FADE).toFixed(2) + ':d=' + FADE + '[video]');
   ff(args.concat(['-filter_complex', filtro, '-map', '[video]', '-map', '[audio]',
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '23', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-level', '4.1',
     '-c:a', 'aac', '-b:a', '160k', '-ar', '44100', '-ac', '2', '-movflags', '+faststart', '-shortest', destino]), 'montagem final');

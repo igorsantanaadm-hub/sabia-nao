@@ -20,3 +20,5 @@
 | NASA Image Library (fotos de espaço, 10/12) | grátis, sem chave nem conta | sem limite publicado; robô faz no máximo 2 buscas por imagem | 10/12/2026 |
 | Gemini gerando imagem | NÃO é grátis: teste de 11/12 deu 429 nos 4 modelos de imagem (só plano pago) | reserva desligada (`imagem_reserva_modelo` vazio) | 11/12/2026 |
 | Cloudflare Workers AI — segunda conta (reserva, 11/12) | grátis, segredos CF_IMAGENS2_ACCOUNT_ID e CF_IMAGENS2_TOKEN (opcionais) | mais 10.000 neurons/dia (~170 imagens); só usada quando a 1ª esgota | 11/12/2026 |
+| Fluent Emoji, da Microsoft (figuras do palco, 24/12) | grátis, licença MIT (uso comercial livre), sem conta nem chave | sem limite; ~100 MB baixados do npm só quando o palco é usado | 24/12/2026 |
+| Gemini de texto no palco (`palco_modelo`, 24/12) | grátis, mesma chave | 1 a 3 pedidos por vídeo, só com `montagem: palco` | 24/12/2026 |
