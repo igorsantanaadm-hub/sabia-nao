@@ -160,5 +160,8 @@ palavras_proibidas:
 # Para tirar um estilo, apague o nome da lista. Para voltar ao visual antigo em tudo: ativo: false
 estilos:
   ativo: true
-  lista: [natural, papel3d, giz, aquarela, camadas, pixel, quadrinho, cordel, planta, gravura, risografia, colagem, jornal]
+  lista: [natural, papel3d, giz, aquarela, camadas, pixel, quadrinho, cordel, planta, gravura, risografia, colagem, jornal, bonecos, palco, pecas3d]
   folga_papel3d_min: 90          # o papel 3D demora: só entra se faltar mais que isso (em minutos) para publicar
+  cena:                          # estilos que CRIAM a cena pela fala (bonecos, palco, pecas3d); código em robo/encena/
+    foco: { x0: 60, x1: 1020, y0: 470, y1: 1330 }   # faixa da tela sem texto: a ação fica aqui
+    cores: { fundo: "#19B5A9", ouro: "#FFCB3D", lacre: "#FF5A6E", escuro: "#1B1446", agua: "#2ED3C6", abismo: "#1B1446", fonte_titulo: "Fredoka" }

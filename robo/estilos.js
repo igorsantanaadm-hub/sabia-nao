@@ -25,6 +25,10 @@ const CATALOGO = {
   camadas:    { nome: 'papel recortado em camadas' },
   colagem:    { nome: 'colagem de revista' },
   papel3d:    { nome: 'mundo de papel 3D', demorado: true },
+  // estes não redesenham a foto: criam uma cena nova com a fala de cada parte (robo/encena/), no lugar da foto
+  bonecos:    { nome: 'bonecos em cenário 3D', cria: true },
+  palco:      { nome: 'desenho animado', cria: true },
+  pecas3d:    { nome: 'peças 3D', cria: true },
 };
 const FPS = 12;                 // 12 quadros por segundo: cara de animação feita à mão (stop motion)
 const ENTRADA = 14;             // quadros em que a imagem se desenha (~1,2 s)
@@ -40,6 +44,7 @@ function escolher(cfg, opcoes = {}) {
   if (e.ativo === false || !cfg || !cfg.estilos) return 'natural';
   let lista = (Array.isArray(e.lista) && e.lista.length ? e.lista : Object.keys(CATALOGO)).filter(x => CATALOGO[x]);
   if (TRISTE.test(opcoes.texto || '')) lista = lista.filter(x => CATALOGO[x].sobrio);
+  if (opcoes.capa) lista = lista.filter(x => !CATALOGO[x].cria);   // capa com título grande no meio: taparia os personagens
   if (opcoes.minutos != null && opcoes.minutos < (Number(e.folga_papel3d_min) || 90)) lista = lista.filter(x => !CATALOGO[x].demorado);
   return lista.length ? rodizio(lista, opcoes.usados, opcoes.id) : 'natural';
 }
@@ -69,7 +74,8 @@ function decidir(cfg, pauta, pastaPautas, opcoes = {}) {
 const textoDaPauta = pauta => { const k = pauta.roteiro || {}; return [pauta.tema, k.gancho_fala, k.gancho_tela].concat((k.cenas || []).map(x => x.fala)).filter(Boolean).join(' '); };
 const nomeDoEstilo = estilo => (CATALOGO[estilo] || CATALOGO.natural).nome;
 // O editor (IA) assiste o vídeo: sem este aviso ele acharia que a imagem desenhada está "deformada"
-const avisoAoRevisor = estilo => !estilo || estilo === 'natural' ? '' : 'ESTILO VISUAL DESTE VÍDEO: "' + nomeDoEstilo(estilo) + '". As imagens foram redesenhadas ' +
+const avisoAoRevisor = estilo => !estilo || estilo === 'natural' ? '' : (CATALOGO[estilo] || {}).cria ? 'ESTILO VISUAL DESTE VÍDEO: "' + nomeDoEstilo(estilo) + '". Não há fotos: as cenas foram ' +
+  'desenhadas de propósito a partir da fala, com pessoas genéricas. Isso NÃO é defeito. Confira se o desenho combina com a fala, se não sugere algo falso ou ofensivo e se os textos estão legíveis.' : 'ESTILO VISUAL DESTE VÍDEO: "' + nomeDoEstilo(estilo) + '". As imagens foram redesenhadas ' +
   'de propósito nesse estilo (traço, retícula, cores e contorno trocados). Isso NÃO é defeito. Confira só se o assunto da imagem combina e se os textos estão legíveis.';
 // CC BY e CC BY-SA pedem para avisar que a imagem foi modificada
 const creditoModificado = credito => credito && !/adaptad|modificad/i.test(credito) ? credito + ' (imagem adaptada)' : credito;
@@ -93,6 +99,12 @@ const desenhar = (pag, imagem, estilo, largura, altura, p, variacao, sem) => pag
 // Uma imagem parada no estilo (capa, carrossel, plano B)
 async function estilizarImagem(arquivo, destino, estilo, opcoes = {}) {
   const { largura = 1080, altura = 1350, abrirNavegador, id = '' } = opcoes;
+  if ((CATALOGO[estilo] || {}).cria) {   // cena nova: filma pouco e usa um quadro do meio, com a ação acontecendo
+    const pasta = fs.mkdtempSync(path.join(require('os').tmpdir(), 'cena-')), corte = Math.round((1920 - altura * 1080 / largura) / 2);
+    const [s] = await require('./encena/encena').filmarCenas(estilo, [{ fala: opcoes.texto, tela: opcoes.tela }], pasta, Object.assign(daCena(opcoes), { quadros: 8, foco: { x0: 60, x1: 1020, y0: corte + 160, y1: corte + 900 } }));
+    execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', s.quadros[5], '-vf', 'scale=1080:1920,crop=1080:' + (1920 - 2 * corte) + ',scale=' + largura + ':' + altura, '-q:v', '2', destino], { timeout: 60000 });
+    fs.rmSync(pasta, { recursive: true, force: true }); return destino;
+  }
   if (estilo === 'papel3d') {   // o mundo já aberto, numa filmagem curta
     const pasta = fs.mkdtempSync(path.join(require('os').tmpdir(), 'papel-'));
     const s = await require('./papel3d/papel3d').sequenciaDePapel(arquivo, pasta, 'capa', Object.assign({}, opcoes, { abertura: 5, passeio: 2, numero: semente(id) % 9 }));
@@ -131,8 +143,11 @@ async function sequenciaDoVideo(pag, arquivo, estilo, pasta, nome, o) {
 // Foto de agência de notícias (Agência Brasil, Senado, Câmara) fica SEMPRE natural: a autorização é para reproduzir com crédito,
 // não para redesenhar, e quase sempre há gente de verdade nela. As outras têm licença que permite adaptar (nunca ND).
 const podeAdaptar = f => !!f && f.banco !== 'agencias' && f.tipo !== 'materia' && !f.materia;
+// Cores, fonte e faixa livre de texto do canal (config.yml → estilos → cena), para os estilos que criam a cena
+const daCena = o => { const e = (o.cfg || {}).estilos || {}, k = e.cena || {}; return Object.assign({}, o, { cores: k.cores, foco: k.foco, neutro: !!k.neutro, segundos: Number(k.segundos) || undefined }); };
 async function estilizarFotos(fotos, estilo, pasta, opcoes = {}) {
-  const lista = [...new Set((fotos || []).filter(f => podeAdaptar(f) && f.arquivo && fs.existsSync(f.arquivo)))];
+  const cria = !!(CATALOGO[estilo] || {}).cria;   // cena nova não usa a foto: vale também no lugar da foto de agência
+  const lista = [...new Set((fotos || []).filter(f => (cria ? !!f : podeAdaptar(f)) && f.arquivo && fs.existsSync(f.arquivo)))];
   if (!estilo || estilo === 'natural' || !CATALOGO[estilo] || !lista.length) return 'natural';
   const log = opcoes.log || (() => {}), t0 = Date.now();
   const o = Object.assign({ largura: 1080, altura: 1920, id: '', texto: '' }, opcoes);
@@ -140,7 +155,11 @@ async function estilizarFotos(fotos, estilo, pasta, opcoes = {}) {
   let nav = null;
   try {
     const feitas = new Map();
-    if (estilo === 'papel3d') {
+    if (cria) {
+      const unicas = lista.filter((f, i) => lista.findIndex(x => x.arquivo === f.arquivo) === i);
+      const cenas = await require('./encena/encena').filmarCenas(estilo, unicas.map(f => ({ fala: f.fala, tela: f.tela })), dir, Object.assign(daCena(o), { fps: FPS, log }));
+      unicas.forEach((f, i) => feitas.set(f.arquivo, cenas[i]));
+    } else if (estilo === 'papel3d') {
       const { sequenciaDePapel } = require('./papel3d/papel3d');
       for (const [i, f] of lista.entries()) if (!feitas.has(f.arquivo)) {
         let foto = f.arquivo;
@@ -158,6 +177,7 @@ async function estilizarFotos(fotos, estilo, pasta, opcoes = {}) {
       const s = feitas.get(f.arquivo), parada = s.quadros[s.quadros.length - 1];
       Object.assign(f, { original: f.arquivo, quadros: s.quadros, laco: s.laco, quadros_fps: FPS });
       if (!f.video) f.arquivo = parada;   // o plano B (tela parada) também sai no estilo
+      if (cria) Object.assign(f, { arquivo: s.quadros[s.laco], video: false, inteira: true, credito: '', ia: false });   // a foto do banco não aparece: sem crédito
     }
     log('estilo "' + nomeDoEstilo(estilo) + '": ' + lista.length + ' imagem(ns) em ' + Math.round((Date.now() - t0) / 1000) + ' s');
     return estilo;
@@ -168,7 +188,7 @@ async function estilizarFotos(fotos, estilo, pasta, opcoes = {}) {
 }
 
 // A abertura do vídeo começa com a imagem JÁ PRONTA: o 1º quadro é a capa nas redes. As outras cenas mostram a entrada.
-const inicioDaSequencia = (tipo, f, inicio) => tipo === 'gancho' ? inicio - f.laco / (f.quadros_fps || f.fps || FPS) : inicio;
+const inicioDaSequencia = (tipo, f, inicio) => tipo === 'gancho' && !f.inteira ? inicio - f.laco / (f.quadros_fps || f.fps || FPS) : inicio;
 // Nos vídeos com texto sobre a foto: tira o escuro da parte de baixo (sem texto), para a arte aparecer
 const CSS_ESTILO = '.sombra.baixo{background:linear-gradient(rgba(7,20,40,0),rgba(7,20,40,.7) 24%,rgba(7,20,40,.7) 50%,rgba(7,20,40,.1) 72%)}';
 // Sequência → clipe MP4 (para o Reel do Jararaca, que usa vídeo de fundo): a entrada e depois o laço até "segundos"

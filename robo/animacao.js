@@ -136,6 +136,7 @@ function renderAt(t) {
   // fundo: imagem em tela cheia, aproximando devagar e deslizando (cenas pares para um lado, ímpares para o outro)
   const anterior = cenas[ci - 1];
   const kb = (img, i, p) => { const lado = i % 2 ? -1 : 1;
+    img.style.width = (cenas[i].sequencia ? ${LARGURA} : ${ALTURA}) + 'px';   // foto natural é quadrada; o estilo já vem em pé (senão seria cortado e ampliado)
     img.style.transform = 'translate(-50%,-50%) translateX(' + (lado * 40 * p) + 'px) scale(' + (1.06 + 0.12 * p) + ')'; };
   const A = $('#bgA img'), B = $('#bgB img');
   if (!fechamento) {

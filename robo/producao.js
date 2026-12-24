@@ -178,11 +178,12 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // estilo visual (24/12/2026, robo/estilos.js): redesenha as imagens num estilo diferente a cada vídeo; falhou, ficam as naturais.
   const est = require('./estilos'), sequencias = {};
   if (animada) {
-    const fotos = [...new Set(imagens)].map(arquivo => ({ arquivo }));
+    const fotos = [...new Set(imagens)].map(arquivo => { const i = imagens.indexOf(arquivo), x = i ? k.cenas[i - 1] || {} : {}; return { arquivo, fala: i ? x.fala : k.gancho_fala, tela: i ? x.tela : k.gancho_tela }; });
     pauta.estilo = await est.estilizarFotos(fotos, est.decidir(c.lerConfig(), pauta, c.ARQ.pautas, { rapido: !!opcoes.blocosPorVoz }), pasta,
-      { id: pauta.id, texto: est.textoDaPauta(pauta), abrirNavegador: v.abrirNavegador, log: c.log });
+      { id: pauta.id, texto: est.textoDaPauta(pauta), abrirNavegador: v.abrirNavegador, log: c.log, cfg: c.lerConfig(),
+        ia: (sistema, pedido, esquema) => require('./servicos').gemini(c.lerConfig(), sistema, pedido, esquema, null, 'diretor de cena') });
     for (const f of fotos) if (f.quadros) {
-      sequencias[f.arquivo] = { quadros: f.quadros, laco: f.laco, fps: f.quadros_fps };
+      sequencias[f.arquivo] = { quadros: f.quadros, laco: f.laco, fps: f.quadros_fps, inteira: f.inteira };
       imagens.forEach((a, i) => { if (a === f.original) imagens[i] = f.arquivo; });
     }
   }
