@@ -152,3 +152,13 @@ palavras_proibidas:
   - bet
   - emagrece
   - remédio caseiro
+
+# ------------------------------------------------------------------ estilos visuais (24/12/2026)
+# A cada vídeo o robô redesenha as fotos num estilo diferente: usa sempre o que está há mais tempo sem aparecer.
+# Texto, legenda, números, gráficos e mapas não mudam. Falhou? O vídeo sai com a foto natural.
+# Em notícia de morte ou tragédia só entram os sóbrios (natural, jornal, risografia, gravura).
+# Para tirar um estilo, apague o nome da lista. Para voltar ao visual antigo em tudo: ativo: false
+estilos:
+  ativo: true
+  lista: [natural, papel3d, giz, aquarela, camadas, pixel, quadrinho, cordel, planta, gravura, risografia, colagem, jornal]
+  folga_papel3d_min: 90          # o papel 3D demora: só entra se faltar mais que isso (em minutos) para publicar

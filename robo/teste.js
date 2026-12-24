@@ -1762,6 +1762,37 @@ async function testesBancoAuto() {
   n++; console.log('✅ banco de temas: reabastece sozinho quando acaba, sem mexer no seu arquivo');
 }
 
+// ------------------------------------------------------------------ estilos visuais (24/12/2026)
+{
+  const est = require('./estilos'), assertE = require('assert');
+  const cfgE = { estilos: { ativo: true, lista: ['natural', 'jornal', 'cordel', 'pixel', 'papel3d'], folga_papel3d_min: 90 } };
+  t('estilos: o rodízio só repete depois de passar por todos', () => {
+    const lista = ['a', 'b', 'c', 'd'], usados = [];
+    for (let i = 0; i < 8; i++) { const e = est.rodizio(lista, usados, 'P' + i); assertE.ok(!usados.slice(0, 3).includes(e), e + ' repetiu cedo'); usados.unshift(e); }
+    assertE.strictEqual(new Set(usados.slice(0, 4)).size, 4);
+  });
+  t('estilos: notícia triste só leva estilo sóbrio, e desligado é sempre natural', () => {
+    for (let i = 0; i < 20; i++) assertE.ok(['natural', 'jornal'].includes(est.escolher(cfgE, { id: 'P' + i, texto: 'Acidente deixa dois mortos na estrada' })));
+    for (let i = 0; i < 20; i++) assertE.strictEqual(est.escolher({ estilos: { ativo: false, lista: ['pixel'] } }, { id: 'P' + i, texto: 'x' }), 'natural');
+  });
+  t('estilos: foto de agência de notícias nunca é redesenhada', () => {
+    assertE.strictEqual(est.podeAdaptar({ banco: 'agencias' }), false);
+    assertE.strictEqual(est.podeAdaptar({ banco: 'wikimedia' }), true);
+    assertE.strictEqual(est.podeAdaptar(null), false);
+  });
+  t('estilos: o cenário do papel 3D sai do assunto e o crédito avisa que a imagem foi adaptada', () => {
+    const { cenarioDe } = require('./papel3d/papel3d');
+    assertE.strictEqual(cenarioDe('Flamengo vence no estádio'), 'estadio');
+    assertE.strictEqual(cenarioDe('Dólar cai e juros sobem'), 'dinheiro');
+    assertE.ok(/imagem adaptada/.test(est.creditoModificado('Autor / CC BY 4.0')));
+    assertE.ok(!est.creditoModificado(''));
+  });
+  t('estilos: a capa do vídeo já começa com a imagem pronta', () => {
+    assertE.strictEqual(est.inicioDaSequencia('gancho', { laco: 12, quadros_fps: 12 }, 0), -1);
+    assertE.strictEqual(est.inicioDaSequencia('cena', { laco: 12, quadros_fps: 12 }, 3), 3);
+  });
+}
+
 // 22/12/2026: vídeo pronto e aprovado não se perde porque o Telegram caiu
 async function testeVideoSemTelegram() {
   const caiu = async () => { throw new Error('Telegram (sendVideo): sem conexão (fetch failed)'); };

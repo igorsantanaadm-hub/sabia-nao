@@ -8,7 +8,8 @@
   },
   "dependencies": {
     "js-yaml": "4.1.0",
-    "playwright-core": "1.65.1"
+    "playwright-core": "1.65.1",
+    "three": "0.187.0"
   },
   "scripts": {
     "test": "node robo/teste.js",

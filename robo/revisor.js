@@ -147,7 +147,7 @@ const confirmadas = pauta => ((pauta.checagem || {}).afirmacoes || []).filter(a 
 // a decisão fica com a checagem técnica do código.
 async function assistirVideo(cfg, pauta, mp4, segs) {
   const k = pauta.roteiro || {};
-  const pedido = ['AFIRMAÇÕES CONFIRMADAS:', confirmadas(pauta), '', 'ROTEIRO:', textoRoteiro(k), '', 'LINHA DO TEMPO:']
+  const pedido = ['AFIRMAÇÕES CONFIRMADAS:', confirmadas(pauta), '', 'ROTEIRO:', textoRoteiro(k), '', require('./estilos').avisoAoRevisor(pauta.estilo), 'LINHA DO TEMPO:']
     .concat(linhaDoTempo(segs)).join('\n');
   const schema = { type: 'OBJECT', properties: {
     problemas: { type: 'ARRAY', items: { type: 'STRING' } },

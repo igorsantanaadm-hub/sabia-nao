@@ -19,7 +19,7 @@ concurrency:
 jobs:
   video:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 110   # 24/12/2026: o papel 3D (robo/papel3d) leva alguns minutos por foto; os outros estilos, segundos
     steps:
       - name: Baixar o código (sempre a versão mais nova, com os últimos cliques salvos)
         uses: actions/checkout@v4

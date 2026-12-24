@@ -88,10 +88,10 @@ function htmlTela(tipo, dados) {
 // ------------------------------------------------------------------ renderização
 // O servidor do GitHub (ubuntu-latest) já vem com o Google Chrome; aqui só apontamos para ele.
 const CHROME = process.env.CHROME_PATH || ['/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser'].find(p => fs.existsSync(p));
-async function abrirNavegador() {
+async function abrirNavegador(extras = []) {   // extras: opções a mais do Chrome (o papel 3D pede o desenho 3D por processador)
   const { chromium } = require('playwright-core');
   if (!CHROME) throw new Error('Chrome não encontrado no servidor (defina CHROME_PATH)');
-  return chromium.launch({ executablePath: CHROME, args: ['--allow-file-access-from-files', '--disable-web-security'] });
+  return chromium.launch({ executablePath: CHROME, args: ['--allow-file-access-from-files', '--disable-web-security', ...extras] });
 }
 // Gera um PNG de cada tela. telas = [{ html, destino }]
 async function renderizar(telas) {

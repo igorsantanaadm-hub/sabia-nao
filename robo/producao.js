@@ -141,6 +141,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // se a IA não acertar, entra uma foto de banco em domínio público (Openverse), também conferida.
   // sem pedido de texto escrito: o gerador erra número e letra, e o texto certo já vai por cima (11/12, S261121-1)
   const semTexto = require('./revisor').semTextoNaImagem;
+  const animada = (opcoes.montagem || c.lerConfig().montagem) === 'animada';
   const prompts = [r.promptGancho(k)].concat((k.cenas || []).map(x => r.promptCena(k, x.imagem_prompt))).map(semTexto);
   const imagens = [];
   const avisosImagem = [];   // imagens que continuaram com defeito depois de todas as tentativas
@@ -174,13 +175,24 @@ async function produzir(pauta, pasta, opcoes = {}) {
     if (feita.problemas.length) avisosImagem.push((i ? 'cena ' + i : 'gancho') + ': ' + feita.problemas.join(', '));
     else acervo.guardar(pauta.id, chave, feita.arquivo, feita.foto ? { foto: feita.foto } : {});   // só a aprovada fica guardada
   }
+  // estilo visual (24/12/2026, robo/estilos.js): redesenha as imagens num estilo diferente a cada vídeo; falhou, ficam as naturais.
+  const est = require('./estilos'), sequencias = {};
+  if (animada) {
+    const fotos = [...new Set(imagens)].map(arquivo => ({ arquivo }));
+    pauta.estilo = await est.estilizarFotos(fotos, est.decidir(c.lerConfig(), pauta, c.ARQ.pautas, { rapido: !!opcoes.blocosPorVoz }), pasta,
+      { id: pauta.id, texto: est.textoDaPauta(pauta), abrirNavegador: v.abrirNavegador, log: c.log });
+    for (const f of fotos) if (f.quadros) {
+      sequencias[f.arquivo] = { quadros: f.quadros, laco: f.laco, fps: f.quadros_fps };
+      imagens.forEach((a, i) => { if (a === f.original) imagens[i] = f.arquivo; });
+    }
+  }
   const imagemDoSegmento = s => s.tipo === 'gancho' ? imagens[0] : imagens[Math.min(s.cena + 1, imagens.length - 1)];
   const serie = k.serie && pauta.serie_numero ? k.serie + ' #' + pauta.serie_numero : '';
 
   // montagem ANIMADA (prova de 27/11): config.yml → montagem: animada, ou opcoes.montagem = 'animada'
-  if ((opcoes.montagem || c.lerConfig().montagem) === 'animada') {
+  if (animada) {
     const anim = require('./animacao');
-    const filme = anim.montarFilme(segs, imagens, { serie });
+    const filme = anim.montarFilme(segs, imagens, { serie, sequencias });
     c.log('3/4 quadros: ' + Math.ceil(filme.total * anim.FPS) + ' (' + filme.total.toFixed(1) + ' s)');
     const q = await anim.fotografar(filme, pasta);
     c.log('4/4 montagem');
