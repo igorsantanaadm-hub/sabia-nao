@@ -1784,6 +1784,8 @@ async function testesBancoAuto() {
     const { cenarioDe } = require('./papel3d/papel3d');
     assertE.strictEqual(cenarioDe('Flamengo vence no estádio'), 'estadio');
     assertE.strictEqual(cenarioDe('Dólar cai e juros sobem'), 'dinheiro');
+    assertE.strictEqual(cenarioDe('Salário mínimo sobe em janeiro'), 'dinheiro');   // já caiu no mar: "salá" + "rio"
+    assertE.strictEqual(cenarioDe('Navio encalha na praia'), 'mar');
     assertE.ok(/imagem adaptada/.test(est.creditoModificado('Autor / CC BY 4.0')));
     assertE.ok(!est.creditoModificado(''));
   });

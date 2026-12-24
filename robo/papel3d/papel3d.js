@@ -16,7 +16,8 @@ const CENARIOS = [
   ['campo', /campo|fazenda|agro|soja|caf[eé]|gado|\bboi\b|vaca|rural|colheita|leite/i],
 ];
 function cenarioDe(texto, numero = 0) {
-  const achou = CENARIOS.find(([, regra]) => regra.test(texto || ''));
+  const limpo = String(texto || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');   // sem acento: senão "salário" vira "sala" + "rio" e cai no mar
+  const achou = CENARIOS.find(([, regra]) => regra.test(limpo));
   return achou ? achou[0] : ['campo', 'cidade', 'floresta'][Math.abs(numero) % 3];
 }
 
