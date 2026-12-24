@@ -219,6 +219,10 @@
     {
       "ts": "2026-12-24T13:01:08.283Z",
       "acao": "publicado no facebook"
+    },
+    {
+      "ts": "2026-12-24T13:22:00.078Z",
+      "acao": "publicado no instagram"
     }
   ],
   "revisor": {
@@ -283,7 +287,6 @@
   "mensagens": [
     546
   ],
-  "agendado": "2026-12-24T13:21:08.600Z",
   "buffer_auto": {
     "tiktok": {
       "id": "6b2a74af28707afd79db4e28",
@@ -303,7 +306,11 @@
       "id": "2730434134055504",
       "permalink": "https://www.facebook.com/reel/2730434134055504/",
       "quando": "2026-12-24T13:01:08.283Z"
+    },
+    "instagram": {
+      "id": "18105729602417592",
+      "permalink": "https://www.instagram.com/reel/DhVTFFeTEkT/",
+      "quando": "2026-12-24T13:21:53+0000"
     }
-  },
-  "falhas_publicacao": 1
+  }
 }
