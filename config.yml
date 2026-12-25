@@ -163,7 +163,7 @@ palavras_proibidas:
 # ------------------------------------------------------------------ estilos visuais (24/12/2026)
 # A cada vídeo o robô redesenha as fotos num estilo diferente: usa sempre o que está há mais tempo sem aparecer.
 # Texto, legenda, números, gráficos e mapas não mudam. Falhou? O vídeo sai com a foto natural.
-# Em notícia de morte ou tragédia só entram os sóbrios (natural, jornal, risografia, gravura).
+# Em assunto sério (morte, tragédia, violência, crime, doença, preconceito, fome) só entram os sóbrios (natural, jornal, risografia, gravura).
 # Para tirar um estilo, apague o nome da lista. Para voltar ao visual antigo em tudo: ativo: false
 estilos:
   ativo: true

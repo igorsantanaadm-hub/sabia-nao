@@ -10,7 +10,7 @@ const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 
-// natural = a foto como sempre foi (continua no rodízio) · sobrio = pode em notícia de morte, tragédia ou violência
+// natural = a foto como sempre foi (continua no rodízio) · sobrio = pode em assunto sério (morte, tragédia, violência, crime, doença, fome...)
 const CATALOGO = {
   natural:    { nome: 'foto natural', sobrio: true },
   jornal:     { nome: 'jornal em retícula', sobrio: true },
@@ -36,6 +36,17 @@ const VIBRA = 4;                // variações do traço que ficam se repetindo 
 
 // ------------------------------------------------------------------ escolha (puro, testável)
 const TRISTE = /\b(mort[eoa]s?|morr\w+|mat(ou|aram|ar)|assassin\w+|homic[ií]d\w+|feminic[ií]d\w+|v[ií]timas?|trag[eé]d\w+|luto|vel[oó]rio|enterr\w+|massacre|estupr\w+|abus\w+ sexua\w+|chacina|suic[ií]d\w+|atentado|sequestr\w+|guerra|bombarde\w+|desab\w+|acidente|inc[eê]ndio|enchente|terremoto)/i;
+// 25/12/2026 (pedido do Igor): assunto sério além de morte e tragédia: violência, crime, doença, preconceito, desaparecimento,
+// demissão em massa e fome. Expressões inocentes ficam de fora de propósito: "tiro de meta", "presa" (bicho), "técnico demitido".
+const SERIO = new RegExp('(?<![\\wà-ú])(' + [
+  'viol[eê]nci[\\wà-ú]+', 'violent[oa]s?', 'agress(ão|ões|or|ores|ora|oras)', 'agredi[\\wà-ú]+', 'espanc[\\wà-ú]+', 'tortur[\\wà-ú]+', 'balead[oa]s?', 'tiroteios?', 'a tiros', 'trocas? de tiros', 'balas? perdidas?', 'facadas?', 'esfaque[\\wà-ú]+', 'ferid[oa]s', 'fic(ou|aram) ferid[oa]s?', 'ref[eé]m', 'ref[eé]ns',
+  'crimes?', 'criminos[oa]s?', 'criminalidade', 'assalt[\\wà-ú]+', 'latroc[ií]ni[\\wà-ú]+', 'pris(ão|ões)(?! de ventre)', '(foi|foram|está|estão|acaba|acabam) pres[oa]s?', '(é|são) presos?', 'tr[aá]fico', 'traficantes?', 'mil[ií]cias?', 'fac(ção|ções) criminosas?', 'terroris[\\wà-ú]+', 'pedofil[\\wà-ú]+', 'ass[eé]dio', 'maus-tratos', 'trabalho escravo',
+  'c[aâ]ncer(es)?', 'tumor(es)?', 'doen(ça|ças|te|tes)', 'epidemi[\\wà-ú]+', 'pandemi[\\wà-ú]+', 'surtos? de', 'dengue', 'covid', 'infart[\\wà-ú]+', 'avc', 'internad[oa]s?', 'hospitalizad[oa]s?', 'uti', 'depress(ão|ivo|iva)',
+  'racis[\\wà-ú]+', 'inj[uú]ria racial', 'homof[oó]bi[\\wà-ú]+', 'transf[oó]bi[\\wà-ú]+', 'xenof[oó]bi[\\wà-ú]+', 'preconceit[\\wà-ú]+', 'discrimina(ção|ções|d[oa]s?)',
+  'desaparecid[oa]s?', 'desaparecimentos?', 'desemprego', 'desempregad[oa]s?', 'demiss(ão|ões) em massa', 'demit[\\wà-ú]+ (mais de |cerca de |quase )?(\\d+|mil|cem|cento|duzent|trezent|quatrocent|quinhent|seiscent|setecent|oitocent|novecent|milhares|centenas|funcion|trabalhador|empregad)[\\wà-ú]*',
+  'fome', 'desnutri[\\wà-ú]+', 'mis[eé]ria',
+].join('|') + ')(?![\\wà-ú])', 'i');
+const assuntoSerio = texto => TRISTE.test(texto || '') || SERIO.test(texto || '');
 const semente = texto => { let h = 7; for (const x of String(texto)) h = (Math.imul(h, 31) + x.charCodeAt(0)) | 0; return Math.abs(h); };
 
 // opcoes: { id, texto (da pauta, para o tom), usados: [estilo do vídeo mais recente, anterior, ...], minutos (até publicar) }
@@ -43,7 +54,7 @@ function escolher(cfg, opcoes = {}) {
   const e = (cfg || {}).estilos || {};
   if (e.ativo === false || !cfg || !cfg.estilos) return 'natural';
   let lista = (Array.isArray(e.lista) && e.lista.length ? e.lista : Object.keys(CATALOGO)).filter(x => CATALOGO[x]);
-  if (TRISTE.test(opcoes.texto || '')) lista = lista.filter(x => CATALOGO[x].sobrio);
+  if (assuntoSerio(opcoes.texto)) lista = lista.filter(x => CATALOGO[x].sobrio);
   if (opcoes.capa) lista = lista.filter(x => !CATALOGO[x].cria);   // capa com título grande no meio: taparia os personagens
   if (opcoes.minutos != null && opcoes.minutos < (Number(e.folga_papel3d_min) || 90)) lista = lista.filter(x => !CATALOGO[x].demorado);
   return lista.length ? rodizio(lista, opcoes.usados, opcoes.id) : 'natural';
@@ -224,4 +235,4 @@ function quadroDoEstilo(s,t){ let k=Math.max(0,Math.floor((t-(s.inicio||0))*s.fp
 function aplicarSequencias(SEQ,t){ return Promise.all([...document.querySelectorAll('img[data-seq]')].map(im=>{ const s=SEQ[+im.dataset.seq]; if(!s) return null;
   const q=quadroDoEstilo(s,t); if(im.dataset.q===q) return null; im.dataset.q=q; im.src=q; return im.decode().catch(()=>{}); })); }`;
 
-module.exports = { cartoesParaCena, fecharCartoes, CATALOGO, FPS, escolher, rodizio, decidir, textoDaPauta, avisoAoRevisor, usadosNasPautas, nomeDoEstilo, creditoModificado, estilizarImagem, estilizarFotos, podeAdaptar, clipeDaSequencia, inicioDaSequencia, CSS_ESTILO, SCRIPT_SEQUENCIA, TRISTE, semente };
+module.exports = { assuntoSerio, cartoesParaCena, fecharCartoes, CATALOGO, FPS, escolher, rodizio, decidir, textoDaPauta, avisoAoRevisor, usadosNasPautas, nomeDoEstilo, creditoModificado, estilizarImagem, estilizarFotos, podeAdaptar, clipeDaSequencia, inicioDaSequencia, CSS_ESTILO, SCRIPT_SEQUENCIA, TRISTE, semente };
