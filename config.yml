@@ -142,7 +142,7 @@ semana:
   duracao_min_seg: 180            # 3 minutos: mais curto que isso não sobe sozinho
   duracao_max_seg: 600            # 10 minutos: mais longo, o robô tira os últimos capítulos
   imagens_por_capitulo: 3         # junta cenas seguidas da mesma curiosidade até sobrar X imagens (economiza a cota de imagens)
-  montagem: animada               # animada = vídeo em pé + painel (o de sempre) · palco = tela deitada inteira, com cenas desenhadas pela IA (25/12)
+  montagem: palco                  # animada = vídeo em pé + painel (o de sempre) · palco = tela deitada inteira, com cenas desenhadas pela IA (25/12)
   blocos_por_voz: 8               # a narração é gravada em partes (um pedido de 5 minutos ao Gemini é arriscado)
 
 # ---------------------------------------------------------------- travas
