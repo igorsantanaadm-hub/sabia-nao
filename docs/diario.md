@@ -223,3 +223,7 @@
 - Novo valor `config.yml → montagem: alternar`: um vídeo no palco, o seguinte num estilo do rodízio (`producao.montagemDaVez`). Refazer mantém a montagem da pauta.
 - Os vídeos de estilo voltam a gastar a cota de imagens da Cloudflare. Sem cota, a vez passa para o palco, e a produção não para.
 - O compilado de domingo não muda (`semana.montagem`). Para voltar: `montagem: palco`. Teste novo. Ainda não rodou no Actions.
+
+## 2026-12-25 — Quadro preto e voz sem áudio **[motor]**
+- Nos testes do vídeo longo dos outros canais, 2 de 3 abriram com 1 quadro preto (foto antes de a página pintar). O palco daqui grava igual: agora tira fotos de ensaio antes da primeira.
+- Gemini pode responder "ok" sem áudio: `voz.js` pede mais 1 vez antes de ir para a voz de reserva.
