@@ -1155,6 +1155,12 @@ t('palco longo: lotes não separam um capítulo e cobrem todas as cenas; barra s
   l.slice(1).forEach(x => assert.notStrictEqual(linha[x[0]].cap, linha[x[0] - 1].cap));
   const caps = pl.capitulosDaLinha(linha, ['a', 'b', 'c', 'd']); assert.strictEqual(caps.length, 6); assert.strictEqual(caps.reduce((a, k) => a + k.fim - k.ini, 0), 64);
 });
+t('palco longo: a capa mostra só a figura principal da 1ª curiosidade, parada', () => {
+  const pl = require('./palco-longo'), rec = els => ({ elementos: els, efeitos: [{}], fluxos: [{}], mascote: {}, cenario: 'mata' });
+  const x = pl.cenaDaCapa([{ cap: -1, receita: rec([{ peca: 'cat' }]) }, { cap: 0, receita: rec([{ especial: 'numero' }]) }, { cap: 0, receita: rec([{ especial: 'numero' }, { peca: 'worm', x: 20, acoes: [{ faz: 'gira' }] }, { peca: 'brain' }]) }]).receita;
+  assert.strictEqual(x.elementos.length, 1); assert.strictEqual(x.elementos[0].peca, 'worm'); assert.strictEqual(x.elementos[0].acoes.length, 0);
+  assert.strictEqual(x.mascote, null); assert.strictEqual(x.efeitos.length, 0);
+});
 t('palco: ligado no config, a falta de cota de imagens não segura a produção; desligado, segura', () => {
   const agora = Date.parse('2026-12-24T12:00:00Z'); assert.strictEqual(pr.cotaPausada(agora, { montagem: 'palco' }), null);
   assert.ok(['animada', 'palco', 'alternar'].includes(cfg.montagem), 'config.yml → montagem');
