@@ -1120,6 +1120,11 @@ t('palco: roteiro vira linha do tempo sem buraco, e "cena 2: ..." vira pedido ob
   const cenas = pal.prepararCenas(linha, blocos.map(() => receitaBoa)); assert.ok(cenas[0].receita.primeira && cenas[cenas.length - 1].receita.ultima);
   assert.ok(pal.html(cenas, { serie: 'Arquivo Bicho #2' }).includes('Arquivo Bicho #2'));
 });
+t('palco: a foto da última cena não pega a volta para o começo do vídeo', () => {
+  const cenas = [{ ini: 0, dur: 3 }, { ini: 3, dur: 4 }, { ini: 7, dur: 3.5 }], f = pal.instantesDasFotos(cenas);
+  assert.strictEqual(f.length, 9); assert.ok(Math.max(...f) < 10.5 - pal.LOOP, String(f));
+  for (let i = 1; i < 9; i++) assert.ok(f[i] > f[i - 1]);
+});
 t('palco: ligado no config, a falta de cota de imagens não segura a produção; desligado, segura', () => {
   const agora = Date.parse('2026-12-24T12:00:00Z'); assert.strictEqual(pr.cotaPausada(agora, { montagem: 'palco' }), null);
   assert.ok(['animada', 'palco'].includes(cfg.montagem), 'config.yml → montagem');
