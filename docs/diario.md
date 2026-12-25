@@ -207,3 +207,8 @@
 - Capa corrigida: era um quadro do vídeo (verme cortado, cérebro virou um risco). Agora é só a figura principal da 1ª curiosidade, parada (`cenaDaCapa`).
 - Gemini recusou muitos pedidos (429). Se for a cota do DIA, o robô agora passa direto para o modelo reserva, sem esperar ~1min40 por pedido. O log também passa a dizer.
 - Resposta quebrada da IA: até 5 tentativas por lote (dois lotes tinham chegado à 3ª, que era a última).
+
+## 2026-12-25 — Palco: o "mil" que faltava e regras por canal **[motor]**
+- O visual do vídeo longo foi para Giro 60, VARzeiro e E Você? (`robo/longo` de lá). `palco-receita.js` e `diretor.js` continuam iguais aos da fábrica.
+- Conserto que vale aqui: contador com "265" numa fala de "duzentos e sessenta e cinco mil" agora mostra "265 mil".
+- O diretor aceita regras e peças proibidas por canal; aqui nada muda (o texto enviado à IA é o mesmo).

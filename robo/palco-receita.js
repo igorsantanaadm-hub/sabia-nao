@@ -28,6 +28,13 @@ function numerosInventados(textos, fala, tela) {
   const ditos = String(fala).split(/\s+/).map(norm).filter(p => p !== 'e').join('').replace(/catorze/g, 'quatorze').replace(/duas/g, 'dois').replace(/duzentas/g, 'duzentos').replace(/uma/g, 'um'), limpo = s => String(s || '').replace(/(\d)\.(?=\d{3})/g, '$1'), escritos = limpo(fala + ' ' + (tela || '')).match(/\d+/g) || [];
   return textos.flatMap(x => limpo(x).match(/\d+/g) || []).filter(n => !escritos.includes(n) && !(Number(n) < 1e12 && ditos.includes(extenso(Number(n)))));
 }
+// a palavra grande dita logo depois do número: mil, milhões, bilhões... (puro, testável)
+function grandeza(n, fala) {
+  const pal = String(fala).toLowerCase().split(/\s+/).map(norm).filter(p => p && p !== 'e'), dito = Number.isInteger(n) && n > 0 && n < 1000 ? extenso(n) : null; if (!dito) return '';
+  const G = { mil: 'mil', milhao: 'milhão', milhoes: 'milhões', bilhao: 'bilhão', bilhoes: 'bilhões', trilhao: 'trilhão', trilhoes: 'trilhões' };
+  for (let i = 0; i < pal.length; i++) for (let j = i + 1; j <= Math.min(pal.length - 1, i + 4); j++) { const t = pal.slice(i, j).join('').replace(/entas/g, 'entos').replace(/duas/g, 'dois'); if ((t === dito || t === String(n)) && G[pal[j]]) return G[pal[j]]; }
+  return '';
+}
 const TOM = fala => (FALA_SERIA.test(fala || '') ? 'serio' : 'leve');
 const DENTRO = ['poros', 'moleculas', 'celulas', 'graos', 'gelo', 'fibras', 'bacterias'];
 const PASSAGENS = ['circulo', 'faixas', 'onda', 'tentaculos', 'bolhas'];
@@ -41,6 +48,9 @@ const TIRAR = /(light|medium|dark)(-|$)|^flag|flag$|keycap|button|clock|-thirty|
 function figuras() {
   if (cacheFig) return cacheFig;
   let arq; try { arq = path.join(path.dirname(require.resolve('@iconify-json/fluent-emoji/package.json')), 'icons.json'); } catch (e) { arq = null; }
+  // robôs que já guardam os desenhos no próprio repositório (robo/encena e robo/longo): usa esses, sem instalar nada
+  const guardadas = [path.join(__dirname, '..', 'encena', 'figuras.json.br'), path.join(__dirname, 'figuras-extra.json.br')].filter(a => !arq && fs.existsSync(a));
+  if (guardadas.length === 2) { const out = {}; guardadas.forEach(a => Object.entries(JSON.parse(require('zlib').brotliDecompressSync(fs.readFileSync(a)))).forEach(([k, v]) => { if (!TIRAR.test(k)) out[k] = v; })); return cacheFig = out; }
   // sem o pacote de figuras instalado (testes): só os nomes, para conferir receitas. Desenhar precisa do pacote.
   if (!arq) return cacheFig = Object.fromEntries(fs.readFileSync(path.join(__dirname, 'palco-figuras.txt'), 'utf8').trim().split(/\s+/).map(n => [n, '<g/>']));
   const ic = JSON.parse(fs.readFileSync(arq, 'utf8')).icons, out = {};
@@ -60,7 +70,7 @@ function acharFigura(nome) {
 // ---------------------------------------------------------------- conferência da receita de UMA cena
 // Devolve { receita, problemas }. A receita volta sempre utilizável; `problemas` é o que vale a pena a IA refazer.
 const num = (v, pad, a, b) => Math.min(b, Math.max(a, Number.isFinite(+v) && v !== '' && v != null ? +v : pad));
-function conferirReceita(rec, fala, { primeira = false, humores = HUMORES, tela = '' } = {}) {
+function conferirReceita(rec, fala, { primeira = false, humores = HUMORES, tela = '', proibir = {} } = {}) {
   const serio = TOM(fala) === 'serio';
   const prob = [], r = rec && typeof rec === 'object' ? rec : {}, ditas = String(fala || '').split(/\s+/).map(norm).filter(Boolean);
   const um = (v, lista, pad, oque) => { if (lista.includes(v)) return v; if (v) prob.push(`${oque} "${v}" não existe`); return pad; };
@@ -73,12 +83,17 @@ function conferirReceita(rec, fala, { primeira = false, humores = HUMORES, tela 
     const o = { id: String(e.id || 'e' + i).replace(/\W/g, '') || 'e' + i }; while (ids.has(o.id)) o.id += i; ids.add(o.id);
     if (!e.especial && ESPECIAIS[e.peca] && !figuras()[e.peca]) e = Object.assign({}, e, { especial: e.peca, peca: '' });   // a IA às vezes troca os dois campos
     if (e.peca === 'especial' && !e.especial) { prob.push(`${o.id}: use "especial": "nome da peça" e deixe "peca" vazio`); return null; }
+    // o que o canal não usa (ex.: canal de notícia não põe carimbo de "bom" ou "ruim" nem rosto rindo)
+    if ((proibir.especiais || []).includes(e.especial)) { prob.push(`este canal não usa a peça especial "${e.especial}"`); return null; }
+    if (proibir.figuras && [e.peca].concat(e.pecas || []).some(x => x && proibir.figuras.test(acharFigura(x) || x))) { prob.push(`este canal não usa a figura "${e.peca || e.pecas}"`); return null; }
     if (e.especial) {
       if (!ESPECIAIS[e.especial]) { prob.push(`peça especial "${e.especial}" não existe`); return null; }
       o.especial = e.especial;
       if (['calendario', 'balao', 'selo'].includes(o.especial)) { o.texto = String(e.texto || '').trim(); if (!o.texto) { prob.push(`${o.especial} sem texto`); return null; } if (o.texto.length > 14) { prob.push(`texto "${o.texto}" do ${o.especial} passa de 14 letras`); o.texto = o.texto.slice(0, 14); } }
       if (o.especial === 'selo') o.tom = e.tom === 'bom' ? 'bom' : 'ruim';
       if (['contador', 'termometro'].includes(o.especial)) { o.de = num(e.de, 0, -1e12, 1e12); o.ate = num(e.ate, 50, -1e12, 1e12); if (e.sufixo) o.sufixo = (/^[\p{L}]/u.test(String(e.sufixo).trim()) ? ' ' : '') + String(e.sufixo).trim().slice(0, 8); }
+      // "duzentos e sessenta e cinco mil trabalhadores" com contador 265: põe o "mil" que a IA esqueceu
+      if (o.especial === 'contador' && !/mil|bi|tri/i.test(o.sufixo || '')) { const g = grandeza(o.ate, fala); if (g) o.sufixo = (' ' + g + (o.sufixo || '')).slice(0, 16); }
       if (o.especial === 'grafico') o.sentido = e.sentido === 'sobe' ? 'sobe' : 'desce';
       if (o.especial === 'barras') { o.itens = (e.itens || []).slice(0, 4).map(x => ({ rotulo: String(x.rotulo || '').slice(0, 14), valor: num(x.valor, 1, 0, 1e12) })); if (o.itens.length < 2) { prob.push('barras precisa de 2 a 4 itens'); return null; } }
       if (o.especial === 'multidao') { o.peca = acharFigura(e.peca) || 'bust-in-silhouette'; o.destaque = Math.round(num(e.destaque, 5, 0, 10)); }
@@ -132,7 +147,7 @@ function conferirReceita(rec, fala, { primeira = false, humores = HUMORES, tela 
   out.elementos.forEach((a, i) => out.elementos.slice(i + 1).forEach(b => { if (!movel(a) && !movel(b) && a.quantos + b.quantos === 2 && tapa(a, b) > .5) prob.push(`"${a.id}" e "${b.id}" estão um em cima do outro`); }));
   const alvo = v => (out.elementos.some(e => e.id === v) ? v : '');
   out.efeitos = (r.efeitos || []).slice(0, 3).map(f => { const t = um(f.tipo, EFEITOS, null, 'efeito'); if (serio && t === 'confete') { prob.push('confete não combina com fala séria'); return null; } return t && { tipo: t, em: alvo(f.em), quando: quando(f.quando, 'efeito ' + t) }; }).filter(Boolean);
-  out.fluxos = (r.fluxos || []).slice(0, 2).map(f => (alvo(f.de) && alvo(f.para) && f.de !== f.para ? Object.assign({ de: f.de, para: f.para, quando: quando(f.quando, 'fluxo') }, acharFigura(f.peca) ? { peca: acharFigura(f.peca) } : {}, /^#[0-9a-f]{6}$/i.test(f.cor || '') ? { cor: f.cor } : {}, GASES[f.gas] ? Object.assign({ cor: GASES[f.gas][0] }, GASES[f.gas][2] && GASES[f.gas][2].test(fala) && GASES[f.gas][1].length < 4 ? { rotulo: GASES[f.gas][1] } : {}) : {}, f.rotulo && !f.gas ? { rotulo: String(f.rotulo).slice(0, 3) } : {}, f.curva === 'baixo' ? { curva: 'baixo' } : {}) : null)).filter(Boolean);
+  out.fluxos = (r.fluxos || []).slice(0, 2).map(f => (alvo(f.de) && alvo(f.para) && f.de !== f.para ? Object.assign({ de: f.de, para: f.para, quando: quando(f.quando, 'fluxo') }, acharFigura(f.peca) && !(proibir.figuras && proibir.figuras.test(acharFigura(f.peca))) ? { peca: acharFigura(f.peca) } : {}, /^#[0-9a-f]{6}$/i.test(f.cor || '') ? { cor: f.cor } : {}, GASES[f.gas] ? Object.assign({ cor: GASES[f.gas][0] }, GASES[f.gas][2] && GASES[f.gas][2].test(fala) && GASES[f.gas][1].length < 4 ? { rotulo: GASES[f.gas][1] } : {}) : {}, f.rotulo && !f.gas ? { rotulo: String(f.rotulo).slice(0, 3) } : {}, f.curva === 'baixo' ? { curva: 'baixo' } : {}) : null)).filter(Boolean);
   if (r.camera && r.camera.faz) { const f = um(r.camera.faz, CAMERAS, null, 'câmera'); if (f) out.camera = { faz: f, em: alvo(r.camera.em), quando: quando(r.camera.quando, 'câmera') }; }
   // mascote: começa com um humor e muda para outro numa palavra da fala. Em fala séria ele não ri.
   if (humores.length) { const m = r.mascote || {}, bom = (h, pad) => { let v = humores.includes(h) ? h : null; if (h && !v) prob.push(`humor "${h}" não existe`); if (serio && ['rindo', 'animado'].includes(v)) { prob.push('o mascote não pode rir nem comemorar numa fala séria'); v = null; } return v || (humores.includes(pad) ? pad : humores[0]); };
@@ -165,5 +180,5 @@ function marcarTempos(r, dur, seg, indice) {
   return [...pecas];
 }
 
-module.exports = { conferirReceita, textosDaReceita, marcarTempos, figuras, acharFigura, svgDaFigura, temDesenhos, norm, extenso, numerosInventados, TOM, HUMORES,
+module.exports = { grandeza, conferirReceita, textosDaReceita, marcarTempos, figuras, acharFigura, svgDaFigura, temDesenhos, norm, extenso, numerosInventados, TOM, HUMORES,
   CATALOGO: { CENARIOS, ENTRADAS, ACOES, EFEITOS, ESPECIAIS: Object.keys(ESPECIAIS), DENTRO, PASSAGENS, CAMERAS, FORMAS, GASES: Object.keys(GASES) } };
