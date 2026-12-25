@@ -173,3 +173,8 @@
 - Travas novas em código: figura alegre em fala séria, número que ninguém falou, fórmula de gás sem o nome na fala. Polvo em partes, com 9 humores e boca que segue a voz.
 - `sincronia.js` ouve a narração e acha as pausas para acertar a hora de cada palavra. Só o palco usa. O compilado da semana segue na `animada`.
 - Testar com o workflow "Prova da montagem" (vai só para o Telegram). Ainda não rodou no servidor: o ensaio foi local, com a narração de vídeos já publicados.
+
+## 24/12/2026 — Montagem "palco" ligada (decisão do Igor)
+- `config.yml → montagem: palco`. A prova da S261223-2 no Actions saiu no palco (6,2 min, checagem técnica limpa), sem cair no plano B.
+- O Gemini deu 503 na olhada das cenas e o modelo reserva assumiu. Vale para os próximos vídeos produzidos; os já prontos não mudam.
+- Para voltar: `montagem: animada`.

@@ -61,7 +61,8 @@ palavras_de_livro:
 duracao_min_seg: 25               # decisão de 25/11: entre 25 e 45 s, para caber o "por quê"
 duracao_max_seg: 45
 legenda_palavra: true             # legenda palavra por palavra (karaokê); false = em blocos, como antes de 26/11
-montagem: animada                # "animada" = formato novo (imagem em tela cheia, polvo animado, barra); teste antes com o workflow "Prova da montagem"
+montagem: palco                  # ligado em 24/12 (Igor), depois da prova. Para voltar ao de antes: animada
+                                  # "animada" = formato novo (imagem em tela cheia, polvo animado, barra); teste antes com o workflow "Prova da montagem"
                                   # "palco" (24/12) = cenas desenhadas pela IA a partir do roteiro, sem foto nem imagem gerada; se falhar, sai na animada.
                                   # Teste antes com o workflow "Prova da montagem" (não publica nada)
 palco_modelo: gemini-3.6-flash    # modelo que inventa as cenas do palco (até 3 pedidos por vídeo)
