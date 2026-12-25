@@ -118,6 +118,19 @@ async function narrarEmPartes(blocos, cfg, pasta, porVez) {
   return voz.gerar(blocos, cfg, pasta);
 }
 
+// ------------------------------------------------------------------ alternância de montagem (25/12/2026, pedido do Igor)
+// config.yml → montagem: alternar = um vídeo no palco, o seguinte nos estilos visuais (robo/estilos.js), e assim por diante.
+// Olha a montagem do último vídeo produzido. Refazer mantém a da própria pauta. Sem cota de imagem, vai no palco (não usa imagem).
+function montagemDaVez(cfg, pauta, pautas, semCota = false) {
+  if (cfg.montagem !== 'alternar') return cfg.montagem;
+  if (semCota) return 'palco';
+  const de = p => ['palco', 'animada'].includes(((p || {}).video || {}).montagem) ? p.video.montagem : '';
+  if (de(pauta)) return de(pauta);
+  const ultimo = pautas.filter(p => p.id !== pauta.id && de(p))
+    .sort((a, b) => String(b.video.produzido_em || '').localeCompare(String(a.video.produzido_em || '')))[0];
+  return de(ultimo) === 'palco' ? 'animada' : 'palco';
+}
+
 // ------------------------------------------------------------------ principal
 // opcoes (todas opcionais): imagensProntas { índice: arquivo } · fotosProntas { índice: crédito da foto pronta }
 // · narracao (já gravada: { audios, motor }) · perguntar (IA de mentira, nos testes) · blocosPorVoz (narração em partes, vídeo longo) · semAcervo · semTrilha · montagem
@@ -132,7 +145,9 @@ async function produzir(pauta, pasta, opcoes = {}) {
 
   // montagem PALCO (24/12): cenas desenhadas pela IA a partir do roteiro, sem imagem gerada. Só no Short (o compilado da semana
   // continua com as imagens). Se falhar, segue para a montagem animada com a MESMA narração: o vídeo não deixa de sair.
-  let montagem = opcoes.montagem || c.lerConfig().montagem, avisoPalco = '';
+  const cfgMontagem = c.lerConfig();
+  let montagem = opcoes.montagem || montagemDaVez(cfgMontagem, pauta, lerPautas(), !!pausaDaCota(c.lerJson(ARQ_COTA, null), Date.now(), cfgMontagem.pausa_cota_imagens_horas)), avisoPalco = '';
+  c.log('montagem deste vídeo: ' + montagem);
   if (montagem === 'palco') {
     montagem = 'animada';
     if (!opcoes.blocosPorVoz) try {
@@ -293,7 +308,7 @@ function pausaDaCota(estado, agora, horas) {
 function cotaPausada(agora = Date.now(), cfg = c.lerConfig()) {
   // 10/12: com a reserva do Gemini ligada (imagem_reserva_modelo), a falta de cota da Cloudflare não pausa a produção
   if (String(cfg.imagem_reserva_modelo || '').trim()) return null;
-  if (cfg.montagem === 'palco') return null;   // o palco não usa imagem gerada
+  if (['palco', 'alternar'].includes(cfg.montagem)) return null;   // o palco não usa imagem gerada; no alternar, sem cota a vez é dele
   return pausaDaCota(c.lerJson(ARQ_COTA, null), agora, cfg.pausa_cota_imagens_horas);
 }
 // grava a falta de cota; diz se é preciso avisar no Telegram (só 1 aviso a cada 24 h)
@@ -475,5 +490,5 @@ async function principal() {
 }
 
 if (require.main === module) principal();
-module.exports = { gruposDeBlocos, narrarEmPartes, montarFrases, montarBlocos, montarSegmentos, quadrosAcumulados, calcularZoom, produzir, precisaVideo, filaDeProducao, estoqueCheio, registrarFalha, BOTOES_VIDEO,
+module.exports = { montagemDaVez, gruposDeBlocos, narrarEmPartes, montarFrases, montarBlocos, montarSegmentos, quadrosAcumulados, calcularZoom, produzir, precisaVideo, filaDeProducao, estoqueCheio, registrarFalha, BOTOES_VIDEO,
   pausaDaCota, cotaPausada, marcarCota, ehFaltaDeCota };

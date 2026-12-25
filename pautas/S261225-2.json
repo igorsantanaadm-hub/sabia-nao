@@ -1,0 +1,274 @@
+{
+  "id": "S261225-2",
+  "criada_em": "2026-12-25T16:28:43.036Z",
+  "status": "video_aprovado",
+  "tema": "O papel moeda de algodão",
+  "categoria": "objetos do dia a dia",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "O papel moeda de algodão",
+    "categoria": "objetos do dia a dia",
+    "fato": "A maioria das cédulas de dinheiro em circulação mundial não é feita de celulose de madeira como o papel comum, mas sim de uma mistura de fibras de algodão e linho, o que lhes confere alta resistência a rasgos e lavagens acidentais.",
+    "por_que_surpreende": "Explica por que o dinheiro sobrevive quando vai acidentalmente parar na máquina de lavar roupas.",
+    "busca": "banknote composition cotton linen fiber",
+    "nota_surpresa": 8,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A maioria das cédulas de dinheiro em circulação mundial é feita de algodão ou de uma mistura de algodão e linho, e não de celulose de madeira como o papel comum.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          5
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "O papel-moeda de algodão e linho possui fibras mais longas que se entrelaçam, o que evita que o papel inche e se desfaça quando molhado.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          1
+        ],
+        "independentes": 1,
+        "primaria": false
+      },
+      {
+        "texto": "A participação de mercado atual do papel-moeda de algodão fica entre 60% e 65% do mercado global de papel para cédulas.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          5
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "A maioria das cédulas em circulação mundial é feita de algodão ou de uma mistura de fibras de algodão e linho (e não exclusivamente de uma mistura de algodão e linho em todas as nações), o que lhes confere resistência superior ao papel comum de celulose de madeira.",
+    "ressalvas": "O fato original generaliza que todas as cédulas usam a mistura de algodão e linho, mas as fontes mostram que algumas moedas, como o euro, utilizam 100% algodão, e existem também cédulas de polímero (plástico) em circulação em alguns países.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está plenamente confirmado pelas fontes, que corroboram que o papel-moeda típico substitui a celulose de madeira por algodão ou misturas de algodão e linho para garantir durabilidade e resistência à água.",
+    "ajustes": [
+      "rebaixei \"O papel-moeda de algodão e linho possui fibras mai…\" (só 1 site independente, sem fonte primária)",
+      "rebaixei \"A participação de mercado atual do papel-moeda de …\" (só 1 site independente, sem fonte primária)"
+    ]
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Banknote Paper: How Cotton-Linen Currency Paper Is Made (Crane, Portals, Louisenthal)",
+      "url": "https://learn.planetbanknote.com/banknote-paper-cotton-linen",
+      "dominio": "learn.planetbanknote.com",
+      "trecho": "Banknote Paper: How Cotton-Linen Currency Paper Is Made (Crane, Portals, Louisenthal) United States currency paper contains no wood pulp at all. It is 75 percent cotton and 25 percent linen, shot through with red and blue fibres, and it is made for the Bureau of Engraving and Printing by Crane Currency in Dalton, Massachusetts (Bureau of Engraving and Printing). That furnish is why a note survives the wash, and why the watermark inside it cannot be printed on afterwards. [...] Banknote paper is rag paper: a sheet made from cotton and linen textile fibres with no wood pulp in it. United States currency paper is 75 percent cotton and 25 percent linen with red and blue fibres scattered through it (Bureau of Engraving and Printing). Cotton fibres are long, strong and water tolerant, so the sheet survives washing, folding and years of handling. [...] What is banknote paper made of? Cotton, us",
+      "completo": "Banknote Paper: How Cotton-Linen Currency Paper Is Made (Crane, Portals, Louisenthal) United States currency paper contains no wood pulp at all. It is 75 percent cotton and 25 percent linen, shot through with red and blue fibres, and it is made for the Bureau of Engraving and Printing by Crane Currency in Dalton, Massachusetts (Bureau of Engraving and Printing). That furnish is why a note survives the wash, and why the watermark inside it cannot be printed on afterwards. 75% cotton, 25% linenAbout 4,000 double folds before tearingRoughly 1 gram per noteCrane paper for US currency since 1879 Last updated: September 2026 Banknote paper is rag paper: a sheet made from cotton and linen textile fibres with no wood pulp in it. United States currency paper is 75 percent cotton and 25 percent linen with red and blue fibres scattered through it (Bureau of Engraving and Printing). Cotton fibres are long, strong and water tolerant, so the sheet survives washing, folding and years of handling. What is banknote paper made of? Cotton, usually blended with linen. The Bureau of Engraving and Printing states that United States currency paper is composed of 25 percent linen and 75 percent cotton, with red and blue fibres distributed randomly through the sheet to make imitation harder. There is no wood pulp in it, which is what separates currency paper from the paper in a printer tray. The trade calls the material a substrate, and the Bureau uses that word too, describing it as a fancy word for paper in the currency business. The distinction matters because ordinary paper is made from chemically processed wood pulp, whose short fibres swell and separate as soon as they get wet. Cotton and linen are textile fibres. They are far longer, they interlock rather than simply mat together, and they do not depend on the chemical bonds that water destroys in a wood-pulp sheet. Blends vary by issuer. The Magyar Nemzeti Bank states that the raw material for Hungarian banknote paper is cotton, with a white base colour and identical dimensions of 154 mm by 70 mm across every denomination (Magyar Nemzeti Bank). Sveriges Riksbank specifies that its notes are printed on paper manufactured of cotton fibres that are not fluorescent, and gives a sheet thickness of 125 micrometres plus or minus 10 percent (Sveriges Riksbank). That non-fluorescence is deliberate: commercial paper is optically brightened so it glows under ultraviolet light, and a genuine note should stay dark. Weight and thickness are tightly controlled. The Bureau of Engraving and Printing puts the approximate weight of a United States note at one gram regardless of denomination (Bureau of Engraving and Printing FAQs). The Oesterreichische Nationalbank gives euro banknotes a thickness of 0.12 mm and weights running from 0.6 g for the 5 euro note to 1.1 g for the 200 and 500 (Oesterreichische Nationalbank). Those are manufacturing tolerances, not trivia. Cash-handling machines sort notes by thickness and stiffness, so a mill that drifts outside specification produces paper a central bank cannot use. How is currency paper actually made? Cotton and linen fibre is pulped in water, formed into a wet sheet on a cylinder mould, pressed, sized and dried in a continuous reel. Security elements go in while the sheet is still forming. Nothing about the process resembles a commercial paper machine, and the mills that run it sell to central banks and nobody else. From bale to stock The furnish starts as baled cotton fibre, historically the short fibres left over from textile and cotton-ginning operations, blended with linen made from flax. The bales are broken down and beaten in water until the fibres separate into a slurry. Beating time is a security variable in itself, because it sets fibre length, and fibre length sets how the finished sheet takes a fold, how it sounds when snapped, and how deeply it will accept engraved ink. Forming the sheet Banknote paper is formed on a cylinder mould rather than the flat w"
+    },
+    {
+      "n": 2,
+      "titulo": "What Is The American Dollar Made Of? A Detailed Look At Dollar Bill Composition - Chronicle Collectibles",
+      "url": "https://www.chroniclecollectibles.com/what-is-the-american-dollar-made-of",
+      "dominio": "chroniclecollectibles.com",
+      "trecho": "The Fabric Composition and Properties of Today’s Dollars 75% Cotton, 25% Linen Material Blend Modern United States banknotes consist of a blend of 75% cotton and 25% linen. This material composition was selected by the Bureau of Engraving and Printing (BEP) for its durability, longevity, and security benefits. Cotton fiber gives the dollar flexibility and durability, while the linen content provides extra strength and resistance to wear. [...] Compared to earlier banknote fabric blends, the 75/25 cotton/linen composition wears nearly two times longer. Extensive testing by the BEP has proven that this material blend optimally retains important security features like watermarks and security threads through years of circulation and use. The average $1 bill remains in circulation for close to 6 years before needing replacement. [...] The 75% cotton used is a special variety of cotton that co",
+      "completo": "What is the American dollar made of? The dollar, printed with symbols of Americana and portraits of great statesmen, is one of the most ubiquitous and powerful currencies in the world. But have you ever wondered what gives it value or what materials it’s actually made from? If you’re in a rush, here’s the short answer: today’s dollar bills are made of 25% linen and 75% cotton. In this comprehensive guide, we’ll cover everything you need to know about the physical composition of U.S. paper money. We’ll explore the history behind the current fabric mixture, the durability and security benefits it provides, the dollar’s signature green color, and much more. A Brief History of Dollar Bill Materials and Design The Shift From Paper to Fabric in the Early 20th Century Prior to the early 1900s, all US paper currency was printed on paper made of cotton and linen fibers. However, this paper money wore out quite quickly, lasting on average only about 18 months in circulation before becoming too torn or dirty to use. To improve durability, the Bureau of Engraving and Printing began experimenting with cloth-based currency in the early 20th century. The first modern $1 bills printed on a special linen fabric blend were issued as Silver Certificates in Series 1914. This new material made the notes much more durable, extending their lifespans to up to 5 years on average. By Series 1928, all small-size bills transitioned from paper to the cotton-linen blend fabric that is still used today in Federal Reserve Notes and other US currency. Gradual Changes Leading Up to the Modern Polymer Series Besides shifting from paper to linen-cotton blend currency paper in the 1920s and 30s, the look and feel of US bills stayed relatively consistent for decades. It wasn’t until the 1990s that more noticeable design overhauls occurred, such as new larger off-center portraits, watermarks, color-shifting ink, and enhanced anti-counterfeiting features. Today, while most US currency remains the familiar linen-cotton paper blend, some modern experimental series introduce the latest banknote technology. For example, in 2011 a special limited run $10 bill series printed on a thin flexible plastic polymer was tested . Made of plastic rather than paper, these polymer notes further improve durability and have complex holographic security features. If these experimental plastic banknotes continue performing well in circulation tests, polymer dollar bills could become more standard in the future. The Fabric Composition and Properties of Today’s Dollars 75% Cotton, 25% Linen Material Blend Modern United States banknotes consist of a blend of 75% cotton and 25% linen. This material composition was selected by the Bureau of Engraving and Printing (BEP) for its durability, longevity, and security benefits. Cotton fiber gives the dollar flexibility and durability, while the linen content provides extra strength and resistance to wear. Compared to earlier banknote fabric blends, the 75/25 cotton/linen composition wears nearly two times longer . Extensive testing by the BEP has proven that this material blend optimally retains important security features like watermarks and security threads through years of circulation and use. The average $1 bill remains in circulation for close to 6 years before needing replacement. The 75% cotton used is a special variety of cotton that contains very short fibers. This gives dollar bills better ink retention properties allowing the intricate engraved patterns and hard-to-counterfeit details to be clearly printed on the thin flexible material. Thin Yet Durable Weave with Security Benefits The banknote paper used for dollars has a very tight and thin weave. Each banknote goes through an extensive production process by huge precision machinery at facilities like the BEP to achieve the thinness and special hard-to-duplicate weave pattern. Though dollar bills may seem flimsy, the material is quite durable for daily transactional use. Their thin fl"
+    },
+    {
+      "n": 3,
+      "titulo": "Is Money Really From Trees? Debunking The Myth in 60 Seconds - WonderLearning.blog",
+      "url": "https://wonderlearning.blog/money-really-trees-debunking-myth",
+      "dominio": "wonderlearning.blog",
+      "trecho": "Is Money Really From Trees? Debunking The Myth in 60 Seconds Debunking the \"Paper\" in Paper Money The material used is a specialized blend of fibers, most commonly cotton and linen. For instance, United States currency is famously composed of approximately 75% cotton and 25% linen. This combination creates a material that is technically more of a fabric than a paper. This is why a banknote can survive an accidental laundry cycle with far more resilience than a grocery list left in a pocket.",
+      "completo": "W WonderLearning.blog Home Is Money Really From Trees? Debunking The Myth in 60 Seconds Is Money Really From Trees? Debunking The Myth in 60 Seconds in Guide 27 minutes on read Ever heard the old adage, \"money grows on trees\"? It's a phrase we often use to dismiss extravagant spending, but imagine if it were literally true! What if currency sprouted from branches, ready for the picking? While a charming thought, this pervasive myth obscures the far more fascinating and intricate truth about where our money truly comes from. This isn't a whimsical tale of magical forests; it's an analytical journey designed to definitively debunk the literal misconception once and for all. We're about to peel back the layers of popular belief to reveal the fundamental processes of currency production and the profound economic value that gives money its undeniable power. Prepare to cultivate your understanding, because grasping the real roots of wealth is the first step towards true financial literacy and a deeper appreciation of our intricate economy . Image taken from the YouTube channel Bloomberg News , from the video titled Can Money Grow on Trees? Financial Accounts . While we often hear advice about growing our personal finances, let's start by digging into one of the most famous—and misleading—financial myths of all time. Sowing the Seeds of Wealth: Beyond the Money Tree Myth \"Money doesn't grow on trees.\" It's a phrase most of us have heard, likely from a parent or guardian cautioning against a frivolous purchase. Figuratively, it’s a timeless piece of wisdom reminding us that wealth is the result of hard work and careful management, not something that can be effortlessly plucked from a branch. But what if we took the saying literally? The pervasive myth of a \"money tree\" serves as a perfect starting point to definitively debunk this idea and uncover the fundamental truth about where money truly originates. This exploration is about more than just correcting a common idiom; it’s about peeling back the layers of our financial world. By promising to reveal the real processes behind currency production and the underlying economic value that gives money its power, we can begin to see the intricate systems that govern our lives. The Foundation of Financial Literacy Why does dismantling a simple childhood myth matter? Because understanding the true nature of money is the first and most critical step toward achieving financial literacy. When we move past the idea of money as a simple, tangible object and begin to see it as a complex tool representing value, we unlock the ability to make smarter decisions. Grasping how money is created, distributed, and managed is essential for anyone looking to build sustainable wealth and navigate our modern economy with confidence. This journey from myth to reality is where true financial empowerment begins. To begin unraveling this system, we must first look at the physical object in our wallets and dispel a common misconception about what our \"paper\" money is actually made of. While the saying \"money doesn't grow on trees\" is a well-worn piece of wisdom about hard work, it also holds a surprising literal truth. The Fabric of Our Economy: Unraveling What's Really in Your Wallet When we refer to cash as \"paper money,\" we’re participating in a widespread and understandable misconception. The crisp note you use to buy coffee feels like paper, looks like paper, and folds like paper. Yet, if it were made from the same wood pulp as a newspaper or a notebook, it would disintegrate after a few trips through the washing machine or a single rainy day. The reality is that modern currency is an engineering marvel, crafted from materials chosen specifically for durability, security, and a unique tactile feel. Debunking the \"Paper\" in Paper Money The first and most crucial point to understand is that banknotes are not made from trees. The production process completely bypasses the wood pulp used for common paper products."
+    },
+    {
+      "n": 4,
+      "titulo": "Microbial Contamination and Survival Rate on Different Types of Banknotes",
+      "url": "https://www.mdpi.com/1660-4601/19/7/4310",
+      "dominio": "mdpi.com",
+      "trecho": "Microbial Contamination and Survival Rate on Different Types of Banknotes 1. Introduction The cotton used for the paper banknotes is sometimes mixed with linen, abaca, or other textile fibers and infused with polyvinyl alcohol or gelatin. In line with this, our research is focused on determining if the material of which the banknotes are manufactured is a factor that influences the bacterial survival rate and the bacterial adherence to the banknotes. The euro banknotes are printed on 100% cotton paper, which lends them a unique crispness and wear resistance \\. [...] Cotton cellulose has a higher degree of polymerization and crystallization than wood cellulose used in regular paper, leading to stronger fibers. US dollar banknotes are manufactured of a specifically developed cotton-linen blend provided solely by the Crane Company. The composition has evolved over time, and today’s US paper",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Cotton Banknote Paper: Secure & Sustainable",
+      "url": "https://www.accio.com/business/cotton-banknote-paper",
+      "dominio": "accio.com",
+      "trecho": "Business Research Report on Cotton Banknote Paper Deep Dive Packs 1. Market share currently sits at 60–65% of the global banknote paper market. Researchandmarkets 2. Projected growth of 6% to 8% in this specific segment through 2029. Researchandmarkets 3. Used for the majority of global currencies, including the US Dollar (which uses a 75% cotton/25% linen mix). Linkedin - Market share currently sits at 60–65% of the global banknote paper market. [...] Candidate 2: Cotton-Linen Hybrid Security Paper - Snapshot: A blend of roughly 75% cotton and 25% linen fibers, designed to provide a crisper feel and higher mechanical strength than pure cotton. ResearchandmarketsCotton - Trend Status: Mature/Stable. Primarily used for high-circulation currencies (e.g., USD) to extend the \"fit\" life of notes in circulation. Cotton - Evidence:",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "The 5 pros and cons of cotton banknotes",
+      "url": "https://www.royaldutchkusters.com/blog/the-five-pros-and-cons-of-cotton-banknotes?hs_amp=true",
+      "dominio": "royaldutchkusters.com",
+      "trecho": "The 5 pros and cons of cotton banknotes What are cotton banknotes made from? Cotton banknotes are made from cotton paper, a mix of cotton (75%) and linen (25%). In Europe, for instance, so-called comber noils are used. These are short cotton fibers that are a waste stream from the textile industry. The exact ratio of cotton, linen and other materials are kept secret and can vary between countries.",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Banking Notes | History of Linen | Our Linen Stories",
+      "url": "https://www.ourlinenstories.com/exhibition/exhibits/creating-industry/ch3-banking-notes",
+      "dominio": "ourlinenstories.com",
+      "trecho": "Linen as a material has great tensile strength and most paper banknotes have traditionally been made from a special blend of textile pulp including linen. In the USA, the dollar bill is composed of 75% cotton and 25% linen.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "mito",
+    "gancho_fala": "O dinheiro que você usa não é papel!",
+    "gancho_tela": "Não é papel!",
+    "assunto_visual": "banknotes",
+    "gancho_imagem_prompt": "A close up of various banknotes resting on a wooden table, sharp focus",
+    "cenas": [
+      {
+        "fala": "Muita gente acha que nota de dinheiro é feita de papel.",
+        "tela": "Feito de papel?",
+        "imagem_prompt": "A close up of a sheet of standard paper on a desk"
+      },
+      {
+        "fala": "Errado.",
+        "tela": "Errado!",
+        "imagem_prompt": "A red stamp with a cross symbol on a plain background"
+      },
+      {
+        "fala": "A maioria das cédulas em circulação mundial é feita de algodão ou de uma mistura de algodão e linho.",
+        "tela": "Algodão e linho",
+        "imagem_prompt": "Raw cotton bolls and flax fibers placed side by side on a rustic wooden board"
+      },
+      {
+        "fala": "É por isso que elas são diferentes do papel comum.",
+        "tela": "Diferente do papel",
+        "imagem_prompt": "A durable banknote resting flat on a wooden surface, macro photography, realistic"
+      }
+    ],
+    "fechamento_fala": "Já reparou na textura da nota que tá com você?",
+    "fechamento_tela": "Olha a textura",
+    "titulo": "De que é feito o dinheiro?",
+    "descricao": "A maioria das cédulas de dinheiro em circulação mundial é feita de algodão ou de uma mistura de algodão e linho.",
+    "pergunta": "Você já tinha reparado nisso? 👇",
+    "hashtags": [
+      "dinheiro",
+      "curiosidades",
+      "objetos"
+    ],
+    "produto": "",
+    "descricao_final": "A maioria das cédulas de dinheiro em circulação mundial é feita de algodão ou de uma mistura de algodão e linho.\n\nFontes:\n• learn.planetbanknote.com — https://learn.planetbanknote.com/banknote-paper-cotton-linen\n• wonderlearning.blog — https://wonderlearning.blog/money-really-trees-debunking-myth\n• accio.com — https://www.accio.com/business/cotton-banknote-paper\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#dinheiro #curiosidades #objetos",
+    "serie": "Arquivo Origem"
+  },
+  "duracao_estimada": 25,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-25T16:28:43.036Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-25T16:31:19.569Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- detalhe se"
+    },
+    {
+      "ts": "2026-12-25T16:31:24.136Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-25T16:31:24.138Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-25T16:31:24.139Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-25T16:39:44.327Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-25T16:39:44.338Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-25T16:39:44.340Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 1,
+    "em": "2026-12-25T16:31:24.136Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-25T16:31:24.138Z",
+  "producao_pedida": "2026-12-25T16:31:24.138Z",
+  "serie_numero": 6,
+  "video": {
+    "produzido_em": "2026-12-25T16:39:44.327Z",
+    "duracao": 21.666667,
+    "tamanho_mb": 5,
+    "file_id": "BAACAgEAAxkDAAICX2sunE8ziTBnoRDg7W5QSsJV610QAAKNCAACBslxRbQAAYcebAl09D0E",
+    "telegram_msg": 607,
+    "prompts": [
+      "Cédulas de dinheiro aparecem sobre uma mesa em close, mostrando que são diferentes de folhas comuns",
+      "Uma folha de papel comum aparece representando a ideia errada que as pessoas têm",
+      "Um carimbo vermelho com sinal de erro aparece para desmentir a crença popular",
+      "Algodão aparece representando a verdadeira matéria-prima das notas de dinheiro",
+      "Uma nota de dinheiro real dobra e resiste, mostrando que e diferente do papel",
+      "Uma lupa gigante examina bem de perto a textura de uma cédula de dinheiro"
+    ],
+    "minutos_producao": 2.2,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "cozinha",
+      "sugestoes": [
+        "A close up of various banknotes resting on a wooden table, sharp focus",
+        "A close up of a sheet of standard paper on a desk",
+        "A red stamp with a cross symbol on a plain background",
+        "Raw cotton bolls and flax fibers placed side by side on a rustic wooden board",
+        "A durable banknote resting flat on a wooden surface, macro photography, realistic",
+        ""
+      ],
+      "ideias": [
+        "Cédulas de dinheiro aparecem sobre uma mesa em close, mostrando que são diferentes de folhas comuns",
+        "Uma folha de papel comum aparece representando a ideia errada que as pessoas têm",
+        "Um carimbo vermelho com sinal de erro aparece para desmentir a crença popular",
+        "Algodão aparece representando a verdadeira matéria-prima das notas de dinheiro",
+        "Uma nota de dinheiro real dobra e resiste, mostrando que e diferente do papel",
+        "Uma lupa gigante examina bem de perto a textura de uma cédula de dinheiro"
+      ],
+      "notas": [
+        9,
+        9,
+        9,
+        9,
+        5,
+        9
+      ],
+      "pedidos_ia": 3
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-25T16:39:44.338Z"
+  },
+  "mensagens": [
+    607
+  ]
+}

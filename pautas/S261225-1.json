@@ -1,0 +1,274 @@
+{
+  "id": "S261225-1",
+  "criada_em": "2026-12-25T16:28:43.036Z",
+  "status": "video_aprovado",
+  "tema": "A força dos dentes de castor",
+  "categoria": "animais",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "A força dos dentes de castor",
+    "categoria": "animais",
+    "fato": "Os dentes incisivos dos castores têm uma coloração alaranjada natural porque contêm ferro em sua composição química, o que os torna extremamente resistentes a impactos e ácidos produzidos pelas árvores que eles cortam.",
+    "por_que_surpreende": "Mostra que a natureza dotou esses animais de uma verdadeira ferramenta de metal biológico para realizar seu trabalho de engenharia.",
+    "busca": "beaver teeth iron orange enamel",
+    "nota_surpresa": 9,
+    "nota_visual": 8,
+    "nota_checavel": 9,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Os dentes incisivos dos castores têm uma coloração alaranjada natural devido à presença de ferro em sua composição química no esmalte.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 6,
+        "primaria": true
+      },
+      {
+        "texto": "O ferro presente no esmalte dos dentes torna-os incrivelmente resistentes a impactos, rachaduras e à erosão ácida.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "independentes": 5,
+        "primaria": true
+      },
+      {
+        "texto": "A resistência proporcionada pelo ferro ajuda os castores em sua atividade de roer madeira e cortar árvores.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "independentes": 5,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "Os dentes incisivos dos castores têm uma coloração alaranjada natural porque contêm ferro em seu esmalte, o que os torna resistentes a impactos, rachaduras e ácidos.",
+    "ressalvas": "As fontes mencionam que o esmalte com ferro protege contra ácidos, mas não especificam se são exatamente os 'ácidos produzidos pelas árvores' ou se são ácidos do consumo e da boca, embora confirmem a resistência geral a ácidos e ao desgaste da madeira.",
+    "veredito": "PASSA",
+    "motivo": "O fato central e as principais explicações sobre o ferro no esmalte e a resistência mecânica/ácida estão amplamente confirmados pelas fontes.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Why are beavers teeth yellow? - The Institute for Environmental Research and Education",
+      "url": "https://iere.org/why-are-beavers-teeth-yellow",
+      "dominio": "iere.org",
+      "trecho": "Why are beavers teeth yellow? Iron: The Secret to Beaver Teeth’s Strength The distinctive yellow-orange color of a beaver’s teeth isn’t due to poor hygiene; it’s a sign of strength. Beaver enamel is highly mineralized, and specifically, it incorporates iron into its structure. This iron is responsible for the color. Studies have shown that beaver enamel has a significantly higher iron content than that of other rodents, and even other mammals, including humans. The iron provides a significant increase in hardness and resistance to acid. [...] Common Misconceptions About Beaver Teeth They are always orange: While a yellow-orange hue is typical, the intensity can vary slightly depending on diet and the availability of iron in their environment. They are invincible: While remarkably strong, beaver teeth can still be damaged by trauma or disease. Their teeth are entirely made of iron: Iron i",
+      "completo": "Skip to content ![logo](https://iere.org/) ![logo](https://iere.org/) ![logo](https://iere.org/) ![logo](https://iere.org/) Home » Why are beavers teeth yellow? Why are beavers teeth yellow? By James Murray / June 4, 2026 Table of Contents Toggle Why Are Beavers Teeth Yellow? Beavers’ teeth are yellow because they’re heavily fortified with iron , which strengthens them and makes them incredibly resistant to acid erosion; the color is a direct result of this iron-rich enamel. This fortification is crucial for their lifestyle of gnawing through wood. The Busy Beaver and Its Ever-Growing Teeth Beavers are remarkable creatures, known for their industriousness and ability to transform landscapes by building dams and lodges. Central to their engineering prowess is their unique dentition. Unlike many mammals whose teeth stop growing at a certain point, beavers possess hypsodont teeth , meaning they grow continuously throughout their lives. This continuous growth is essential because their diet consists primarily of wood, which is abrasive and wears down teeth rapidly. If their teeth didn’t regrow, they would become blunted and useless, severely impacting their ability to eat and build. Iron: The Secret to Beaver Teeth’s Strength The distinctive yellow-orange color of a beaver’s teeth isn’t due to poor hygiene; it’s a sign of strength. Beaver enamel is highly mineralized, and specifically, it incorporates iron into its structure. This iron is responsible for the color. Studies have shown that beaver enamel has a significantly higher iron content than that of other rodents, and even other mammals, including humans. The iron provides a significant increase in hardness and resistance to acid. The Benefits of Iron-Reinforced Enamel Why are beavers teeth yellow? Because that yellow color signals a crucial survival advantage. The iron-enriched enamel offers several key benefits: Increased Hardness: The iron makes the enamel significantly harder, allowing beavers to gnaw through even tough hardwoods like oak and maple with relative ease. Acid Resistance: The iron enhances the enamel’s resistance to acids, which are present in the wood they consume and are also produced by bacteria in their mouths. This protects the teeth from decay and erosion. Resistance to Fracturing: The specialized enamel structure, reinforced with iron, reduces the risk of chipping or fracturing while gnawing. The Process of Iron Incorporation How beavers incorporate iron into their teeth isn’t entirely understood, but it’s believed to involve a specialized process during tooth development. The ameloblasts , the cells responsible for forming enamel, selectively incorporate iron ions into the enamel matrix. This process likely involves specific proteins that bind to iron and transport it to the developing enamel. The iron ions then become integrated into the hydroxyapatite crystals that make up the bulk of the enamel, making them stronger and more resistant to acid. Common Misconceptions About Beaver Teeth There are several misconceptions about beavers’ teeth: They are always orange: While a yellow-orange hue is typical, the intensity can vary slightly depending on diet and the availability of iron in their environment. They are invincible: While remarkably strong, beaver teeth can still be damaged by trauma or disease. Their teeth are entirely made of iron: Iron is a crucial component, but it’s integrated into the enamel matrix, which is primarily composed of hydroxyapatite. Dietary Influences on Tooth Color and Health While genetics primarily determines the iron uptake in beaver teeth, diet can also play a role. Beavers that have access to iron-rich foods in their diet may have teeth with a slightly deeper or more vibrant color. However, the primary factor is the beaver’s innate ability to incorporate iron into its enamel. A balanced diet is, of course, essential for overall dental health, preventing other dental issues. The Unique Arrangement of Beaver Teeth Beavers h"
+    },
+    {
+      "n": 2,
+      "titulo": "Beaver | Smithsonian's National Zoo and Conservation Biology Institute",
+      "url": "https://www.nationalzoo.si.edu/animals/beaver",
+      "dominio": "nationalzoo.si.edu",
+      "trecho": "Physical Description These teeth are self-sharpening and can cut a tree the size of a person's finger in a single bite! If the incisors become too long, they can prevent the beaver's mouth from closing enough for its grinding molars to meet, which could lead to starvation. Beavers' incisors appear dark orange due to the high amount of iron contained in the enamel, which is the hard outer layer of the teeth. The iron strengthens the enamel, helping prevent the teeth from breaking or cracking while the beaver gnaws.",
+      "completo": "Physical Description North American beavers have stocky bodies with a yellow-brown to almost black coat and a broad, flat, scaly tail. Their large, orange incisors grow continuously throughout their lifetime. They have webbed rear feet and digitated front paws. The beaver's stocky body enables it to conserve heat. Beavers have long, orange, visible front teeth, called incisors. These teeth grow continuously throughout its life and are worn down through daily use. These teeth are self-sharpening and can cut a tree the size of a person's finger in a single bite! If the incisors become too long, they can prevent the beaver's mouth from closing enough for its grinding molars to meet, which could lead to starvation. Beavers' incisors appear dark orange due to the high amount of iron contained in the enamel, which is the hard outer layer of the teeth. The iron strengthens the enamel, helping prevent the teeth from breaking or cracking while the beaver gnaws. Beavers regularly move between aquatic and terrestrial environments. Their small, dexterous front feet are well adapted to working on land. They walk on five digits, grasp sticks with their front paws and have well-developed digging claws. Their larger hind feet are webbed for swimming and void of fur, except on the dorsal surface. The hind feet also have a preening toe, the second from the inside, with a unique double toenail. Beavers are meticulous groomers. They use the preening toe as a comb to prevent their fine, soft fur from matting to maintain its waterproofing and insulating properties. These flexible toes also remove burrs and parasites. On land, a beaver's movements are extremely awkward, making them vulnerable to predators. In water, however, beavers can swim up to 6 mph (10 kilometers per hour). Their oversized lungs allow them to stay submerged for up to 15 minutes while traveling over half a mile. Whiskers help detect objects around a beaver's face and head, which is especially helpful in narrow passageways and dark water. The beaver's eyes have a thin, transparent membrane, called a nictitating membrane, which is pulled over the eyeball for underwater work. A beaver's sight is good only for short distances and at close range. Its ears are external, small and rounded, with valves that also close while submerged, and the beaver's auditory sense is well developed. The shape of the tail is an individual and family trait, varying from short and broad to long and narrow. It is practically hairless and covered with black scales. There is a sharp demarcation between the fur and the scales, the fur remaining at full length and density right up to this line. The tail is used as a rudder in swimming, as a balance prop while working on land and to signal danger when slapped on the water. Beavers will also store fat in their tails, eating more in the fall so they can survive off the fat stored in their tails through winter if food is not available. The beaver's vertebrae continue into and almost to the end of the tail. Size North American beavers are the largest rodents in North America and the second largest in the world (South America's capybaras being the heaviest). They weigh between 35 and 65 pounds (16 to 30 kilograms), with the heaviest beaver on record weighing 110 pounds (50 kilograms). They are 3 to 4 feet (1 to 1.2 meters) long and stand 1 to 1.5 feet (0.3 to 0.5 meters) tall. The shape of the beaver's tail varies but, in general, is about 2 inches (5 centimeters) thick at the base and tapers to about 0.24 inches (0.6 centimeters) at the tip. Native Habitat Beavers are found throughout North America with the exception of the California and Nevada deserts and parts of Utah and Arizona. They live in ponds, lakes, rivers, marshes, streams and adjacent wetland areas. Beavers are one of the few animals that modify their habitat; they build watertight dams of sticks woven with reeds, branches and saplings, which are caulked with mud. Dams reduce stream erosion by forming"
+    },
+    {
+      "n": 3,
+      "titulo": "Why do beavers have orange teeth?",
+      "url": "https://www.willyswilderness.org/post/beavers-orange-teeth",
+      "dominio": "willyswilderness.org",
+      "trecho": "Why do beavers have orange teeth? Words to know Metal mouth The reason their ever-growing incisors are yellow or orange or brown is because their tooth enamel has iron in it. Iron is strong stuff and makes their enamel super hard. It also makes their teeth resistant to acid. It turns out iron is better at preventing against cavities than the fluoride you get in the dentist office. Close-up of a beaver's skull with prominent orange incisors, set against a black background. The skull is beige and intricately detailed.",
+      "completo": "Why do beavers have orange teeth? Updated: Jul 24, 2025 Beavers chomp through trees with bright orange front teeth. Are beavers just forgetting to brush? Your dentist might not be happy to see a mouth full of orange, but beavers need their bright choppers. Wet beaver with open mouth and orange teeth stands in front of a blurred water background. Its fur is brown and spiky. Always growing Like all rodents, beavers have front teeth, called incisors, that never stop growing. To keep them in check, rodents must constantly gnaw on hard surfaces like wood. Beavers’ incisors can grow up to 4 feet per year. That is the size of most adult beavers’ bodies without the tail! Can you imagine your teeth growing all the way down to your toes? Words to know Cambium: Plant tissue found under the bark in trees. Dentin: Hard, dense bony tissue in the teeth. Enamel: The hard outer covering on teeth. Gorge: To eat a large amount. Incisors: A narrow-edged tooth at the front of the mouth that is adapted for cutting. This seems like a dental superpower, but it comes with a downside. Crooked teeth that can’t get shaved down will continue to grow and grow and grow, getting in the way of their mouths. If it gets too out of hand, they can starve because they can’t eat. Metal mouth The reason their ever-growing incisors are yellow or orange or brown is because their tooth enamel has iron in it. Iron is strong stuff and makes their enamel super hard. It also makes their teeth resistant to acid. It turns out iron is better at preventing against cavities than the fluoride you get in the dentist office. Close-up of a beaver's skull with prominent orange incisors, set against a black background. The skull is beige and intricately detailed. We have the hard enamel coating all over our teeth. Beavers only have it on the front of their incisors. The backs of their teeth are made from dentin, which we have under our enamel. Dentin is harder than bone, but softer than enamel. This means dentin wears away faster, creating a sloping angle that looks like a chisel. The very sharp edge helps with chewing wood. The perfect tool Beavers’ incisors are so incredibly sharp that people made tools out of them! The world’s oldest wooden statues were carved about 11,000 years ago. Found in the peat bogs of Russia’s Ural Mountains, they are three times older than the pyramids of Egypt. Ancient people carved the faces using beaver jaws with the teeth still intact. Teeth saws One of the main reasons beavers have such strong teeth is so they can eat. They gorge away on bark and cambium, the softer tissue just under the bark. Not just any tree will do. Their favorites are willow, maple, poplar, beech, birch and aspen. They also go for roots, buds, leaves, vines and twigs. As strict vegetarians, beavers will also treat themselves to softer meals like apples, grasses, water lilies, clover, cattails and watercress when they are around. When not chopping down trees to eat, they use the lumber to build dams and lodges. Domed lodges are where they live, and dams engineer deep ponds that protect their homes from coyotes and other predators. It’s quite convenient that they can snack while they build! Either way, one beaver can chop down 200 trees a year!"
+    },
+    {
+      "n": 4,
+      "titulo": "What Makes Beaver Teeth Super Strong? | Fantastic Facts",
+      "url": "https://fantasticfacts.net/what-makes-beaver-teeth-super-strong",
+      "dominio": "fantasticfacts.net",
+      "trecho": "What’s Unique About Beaver Teeth? Given that beavers can use their teeth to chop down trees, what makes beavers’ teeth so strong in the first place? The answer to the durability of beavers’ teeth lies in the color of their teeth. Known for the orange color of their teeth, one might think that it’s due to their diet, but in reality, it’s because there’s iron in the beavers’ teeth enamel. (Source: Contemporary Dentistry) [...] The front of their incisors is made from really tough enamel which contains iron compounds. This is the reason that they are rust-colored orange. These iron compounds make their teeth super strong durable and less likely to suffer any cracks or chips. So, the iron in their teeth means that beavers are capable of gnawing through tough wood really fast without any tooth problems. In fact, they’re so strong that a beaver can fall an eight-foot tree in only five minutes!",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Beaver Teeth: What Do They Look Like & Why Are They Orange?",
+      "url": "https://misfitanimals.com/beavers/beaver-teeth",
+      "dominio": "misfitanimals.com",
+      "trecho": "Beaver Teeth: What Do They Look Like & Why Are They Orange? Beaver Teeth Facts The combination of strong dentine and thick enamel makes beaver teeth resistant to wear and tear. Beaver teeth can withstand a force of up to 150 pounds per square inch. They use their teeth to gnaw through bark and wood. Beavers’ teeth are orange because of their enamel, which contains iron. [...] What Do Beaver Teeth Look Like? Why Do Beavers Have Orange Teeth? Beavers’ teeth are orange because of the iron-rich protective enamel on their teeth. This enamel keeps their teeth safe from excessive tear, and gives them an orange look, like rusted iron. What Are Beaver Teeth Made Of? Beavers’ teeth are made of dentin and enamel. The dentin covers the rear of their teeth, while the front is covered with enamel. The enamel makes them strong, as this consists of iron compounds. Beavers’ teeth are made of dentin and e",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Why Do Porcupines Have Orange Teeth? | PetMojo",
+      "url": "https://www.petmojo.com/why-do-porcupines-have-orange-teeth",
+      "dominio": "petmojo.com",
+      "trecho": "Do Other Animals Have Orange Teeth? Beaver Beavers have orange teeth due to the presence of iron oxide in their enamel. This unique trait gives beavers a distinct advantage in their environment, as it helps them build strong teeth necessary for felling trees and building dams. The presence of iron oxide also helps build resilience and protect the teeth from wear and tear. This is why beavers have evolved to have orange teeth, allowing them to survive and thrive in their environment.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "O castor tem dentes com ferro de verdade.",
+    "gancho_tela": "Dentes de ferro!",
+    "assunto_visual": "a beaver",
+    "gancho_imagem_prompt": "A close-up of a beaver showing its bright orange front teeth",
+    "cenas": [
+      {
+        "fala": "Os dentes incisivos dos castores têm uma coloração alaranjada natural.",
+        "tela": "Cor alaranjada natural",
+        "imagem_prompt": "A beaver chewing on wood with visible orange incisors"
+      },
+      {
+        "fala": "Isso acontece por causa da presença de ferro em sua composição química no esmalte.",
+        "tela": "Ferro no esmalte",
+        "imagem_prompt": "A macro shot of a beaver tooth showing the orange enamel surface"
+      },
+      {
+        "fala": "Esse ferro deixa os dentes muito resistentes a impactos, rachaduras e à erosão ácida.",
+        "tela": "Resistente a ácidos",
+        "imagem_prompt": "A beaver gnawing through a thick tree trunk in the forest"
+      },
+      {
+        "fala": "Toda essa resistência ajuda os castores em sua atividade de roer madeira e cortar árvores.",
+        "tela": "Cortar árvores",
+        "imagem_prompt": "A beaver cutting a tree near a river bank"
+      }
+    ],
+    "fechamento_fala": "Você teria coragem de roer uma árvore com isso?",
+    "fechamento_tela": "Dentes de ferro",
+    "titulo": "Por que os dentes do castor são laranjas?",
+    "descricao": "Os dentes incisivos dos castores têm uma cor alaranjada natural por causa de ferro no esmalte, o que os protege contra impactos e ácidos.",
+    "pergunta": "Você roeria uma árvore com dentes de ferro? 👇",
+    "hashtags": [
+      "castor",
+      "animais",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "Os dentes incisivos dos castores têm uma cor alaranjada natural por causa de ferro no esmalte, o que os protege contra impactos e ácidos.\n\nFontes:\n• iere.org — https://iere.org/why-are-beavers-teeth-yellow\n• nationalzoo.si.edu — https://www.nationalzoo.si.edu/animals/beaver\n• willyswilderness.org — https://www.willyswilderness.org/post/beavers-orange-teeth\n• fantasticfacts.net — https://fantasticfacts.net/what-makes-beaver-teeth-super-strong\n• misfitanimals.com — https://misfitanimals.com/beavers/beaver-teeth\n• petmojo.com — https://www.petmojo.com/why-do-porcupines-have-orange-teeth\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#castor #animais #curiosidades",
+    "serie": "Arquivo Bicho"
+  },
+  "duracao_estimada": 30,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-25T16:28:43.036Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-25T16:30:59.059Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- duração es"
+    },
+    {
+      "ts": "2026-12-25T16:31:04.585Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-25T16:31:24.137Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-25T16:31:24.138Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-25T16:36:28.634Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-25T16:36:28.647Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-25T16:36:28.652Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 1,
+    "em": "2026-12-25T16:31:04.585Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-25T16:31:24.137Z",
+  "producao_pedida": "2026-12-25T16:31:24.137Z",
+  "serie_numero": 20,
+  "video": {
+    "produzido_em": "2026-12-25T16:36:28.633Z",
+    "duracao": 29.666667,
+    "tamanho_mb": 7,
+    "file_id": "BAACAgEAAxkDAAICXmsum4ufJ9Xw7gOVt9JGebU1F5wsAAKMCAACBslxRYCb5lXU3w0YPQQ",
+    "telegram_msg": 606,
+    "prompts": [
+      "Um castor mostra seus dentes laranjas e fortes ao lado de uma barra de ferro.",
+      "O dente do castor ganha destaque com uma cor laranja brilhante.",
+      "Partículas de ferro entram na estrutura química do dente.",
+      "Um escudo protege o dente contra um martelo e ácido.",
+      "O castor corta uma árvore na floresta.",
+      "Um tronco de árvore e o castor se encaram com interrogação."
+    ],
+    "minutos_producao": 4.1,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-alegre.mp3",
+      "id": "propria-alegre",
+      "titulo": "Sabia Não? — alegre",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "ukulele com palmas (116 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "floresta",
+      "sugestoes": [
+        "A close-up of a beaver showing its bright orange front teeth",
+        "A beaver chewing on wood with visible orange incisors",
+        "A macro shot of a beaver tooth showing the orange enamel surface",
+        "A beaver gnawing through a thick tree trunk in the forest",
+        "A beaver cutting a tree near a river bank",
+        ""
+      ],
+      "ideias": [
+        "Um castor mostra seus dentes laranjas e fortes ao lado de uma barra de ferro.",
+        "O dente do castor ganha destaque com uma cor laranja brilhante.",
+        "Partículas de ferro entram na estrutura química do dente.",
+        "Um escudo protege o dente contra um martelo e ácido.",
+        "O castor corta uma árvore na floresta.",
+        "Um tronco de árvore e o castor se encaram com interrogação."
+      ],
+      "notas": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "pedidos_ia": 3
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-25T16:36:28.647Z"
+  },
+  "mensagens": [
+    606
+  ]
+}

@@ -1070,6 +1070,24 @@ t('montagem animada: cenas, trechos de legenda, palavras com tempo e polvo por c
   assert.ok(an.htmlFilme(f).includes('Arquivo Bicho #2'));
 });
 
+t('montagem alternar: um vídeo no palco, o seguinte nos estilos; refazer não troca; sem cota vai no palco', () => {
+  const pr = require('./producao'), alt = { montagem: 'alternar' };
+  const p = (id, montagem, quando) => ({ id, video: { montagem, produzido_em: quando } });
+  const nova = { id: 'S261226-1' };
+  assert.strictEqual(pr.montagemDaVez(alt, nova, []), 'palco');
+  assert.strictEqual(pr.montagemDaVez(alt, nova, [p('A', 'palco', '2026-12-25')]), 'animada');
+  // vale a ordem de produção, não a do id
+  assert.strictEqual(pr.montagemDaVez(alt, nova, [p('B', 'animada', '2026-12-25'), p('Z', 'palco', '2026-12-24')]), 'palco');
+  assert.strictEqual(pr.montagemDaVez(alt, p('C', 'palco', '2026-12-25'), [p('A', 'palco', '2026-12-24')]), 'palco');
+  assert.strictEqual(pr.montagemDaVez(alt, nova, [p('A', 'palco', '2026-12-25')], true), 'palco');
+  assert.strictEqual(pr.montagemDaVez({ montagem: 'animada' }, nova, [], true), 'animada');
+  assert.strictEqual(pr.cotaPausada(Date.now(), alt), null);
+  // 16 vídeos seguidos: metade em cada montagem, nunca duas iguais em sequência
+  const feitos = [];
+  for (let i = 0; i < 16; i++) feitos.push(p('V' + i, pr.montagemDaVez(alt, { id: 'V' + i }, feitos), new Date(Date.UTC(2026, 11, 26 + i)).toISOString()));
+  feitos.forEach((v, i) => assert.ok(!i || v.video.montagem !== feitos[i - 1].video.montagem));
+});
+
 // ================================================================== montagem palco (24/12/2026)
 const PR = require('./palco-receita'), pal = require('./palco'), sin = require('./sincronia'), dir = require('./diretor');
 const receitaBoa = { cenario: 'dia', elementos: [{ id: 'a', peca: 'sloth', x: 50, tam: 40 }], passagem: 'onda', mascote: { humor: 'curioso', depois: 'surpreso' } };
@@ -1145,7 +1163,7 @@ t('palco longo: a capa mostra só a figura principal da 1ª curiosidade, parada'
 });
 t('palco: ligado no config, a falta de cota de imagens não segura a produção; desligado, segura', () => {
   const agora = Date.parse('2026-12-24T12:00:00Z'); assert.strictEqual(pr.cotaPausada(agora, { montagem: 'palco' }), null);
-  assert.ok(['animada', 'palco'].includes(cfg.montagem), 'config.yml → montagem');
+  assert.ok(['animada', 'palco', 'alternar'].includes(cfg.montagem), 'config.yml → montagem');
 });
 
 // Testes que esperam (async): a conferência das imagens, com gerador e conferente de mentira (sem internet)
@@ -1852,6 +1870,15 @@ async function testesBancoAuto() {
   t('estilos: notícia triste só leva estilo sóbrio, e desligado é sempre natural', () => {
     for (let i = 0; i < 20; i++) assertE.ok(['natural', 'jornal'].includes(est.escolher(cfgE, { id: 'P' + i, texto: 'Acidente deixa dois mortos na estrada' })));
     for (let i = 0; i < 20; i++) assertE.strictEqual(est.escolher({ estilos: { ativo: false, lista: ['pixel'] } }, { id: 'P' + i, texto: 'x' }), 'natural');
+  });
+  t('estilos: assunto sério (violência, crime, doença, preconceito, desaparecimento, demissão em massa, fome) só leva estilo sóbrio', () => {
+    for (const x of ['Homem é baleado no Rio', 'Tiroteio deixa feridos', 'Violência contra a mulher cresce', 'Casos de câncer aumentam', 'Jogador sofre racismo', 'Criança desaparecida', 'Agressão em escola',
+      'Empresa demite mil pessoas', 'Fome avança no país', 'Epidemia de dengue', 'Prisão por tráfico', 'Ex-prefeito é preso em Goiás', 'Jovem morre em acidente']) {
+      assertE.ok(est.assuntoSerio(x), 'escapou: ' + x);
+      for (let i = 0; i < 10; i++) assertE.ok(['natural', 'jornal'].includes(est.escolher({ estilos: { ativo: true, lista: ['bonecos', 'natural', 'quadrinho', 'jornal', 'palco'] } }, { id: 'P' + i, texto: x })));
+    }
+    for (const x of ['O goleiro cobra o tiro de meta', 'As cabras são presas fáceis para o leão', 'Técnico demitido após a derrota', 'Plantas utilizam a luz', 'O gasto do Senado subiu', 'Remédio para prisão de ventre', ''])
+      assertE.ok(!est.assuntoSerio(x), 'barrou à toa: ' + x);
   });
   t('estilos: foto de agência de notícias nunca é redesenhada', () => {
     assertE.strictEqual(est.podeAdaptar({ banco: 'agencias' }), false);

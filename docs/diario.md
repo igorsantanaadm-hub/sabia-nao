@@ -199,6 +199,11 @@
 - Motivo: em 20/12, 7 imagens saíram com defeito. O palco não usa foto nem imagem gerada.
 - Ensaio local com 6 das 14 curiosidades de 20/12 e a voz reserva (Kokoro). Não rodou no Actions.
 
+## 25/12/2026 — [motor] filtro de assunto sério ampliado nos estilos
+- Pedido do Igor: o filtro só pegava morte e tragédia; "homem é baleado" ou "casos de câncer" podiam sair com bonecos coloridos.
+- `estilos.assuntoSerio` agora pega também violência, crime, doença, preconceito, desaparecimento, demissão em massa e fome. Nesses, só os estilos sóbrios da lista do canal.
+- Ficam de fora de propósito: "tiro de meta", "presa" (bicho), técnico demitido. Mesmo `robo/estilos.js` nos cinco canais. Teste novo.
+
 ## 25/12/2026 — Compilado de domingo com o visual novo LIGADO (ok do Igor)
 - `config.yml → semana.montagem: palco`, a partir de 27/12. Um vídeo longo por semana. Para voltar: `animada`. Se o palco falhar, sai no formato antigo sozinho.
 
@@ -212,3 +217,9 @@
 - O visual do vídeo longo foi para Giro 60, VARzeiro e E Você? (`robo/longo` de lá). `palco-receita.js` e `diretor.js` continuam iguais aos da fábrica.
 - Conserto que vale aqui: contador com "265" numa fala de "duzentos e sessenta e cinco mil" agora mostra "265 mil".
 - O diretor aceita regras e peças proibidas por canal; aqui nada muda (o texto enviado à IA é o mesmo).
+
+## 25/12/2026 — Sabia Não alterna entre o palco e os estilos visuais (pedido do Igor)
+- Com `montagem: palco`, os estilos do rodízio (bonecos, desenho animado, peças 3D, cordel, pixel...) só apareciam quando o palco falhava.
+- Novo valor `config.yml → montagem: alternar`: um vídeo no palco, o seguinte num estilo do rodízio (`producao.montagemDaVez`). Refazer mantém a montagem da pauta.
+- Os vídeos de estilo voltam a gastar a cota de imagens da Cloudflare. Sem cota, a vez passa para o palco, e a produção não para.
+- O compilado de domingo não muda (`semana.montagem`). Para voltar: `montagem: palco`. Teste novo. Ainda não rodou no Actions.
