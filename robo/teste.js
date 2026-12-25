@@ -1125,6 +1125,18 @@ t('palco: a foto da última cena não pega a volta para o começo do vídeo', ()
   assert.strictEqual(f.length, 9); assert.ok(Math.max(...f) < 10.5 - pal.LOOP, String(f));
   for (let i = 1; i < 9; i++) assert.ok(f[i] > f[i - 1]);
 });
+t('palco longo: cena comprida vira uma cena por frase, sem perder palavra nem tempo', () => {
+  const pl = require('./palco-longo'), txt = 'A baleia não joga água do mar. Muita gente acha que o jato guarda água. O que sai é ar quente.';
+  const linha = [{ tipo: 'cena', cena: 0, cap: 0, tela: 'x', fala: txt, ini: 5, dur: 12, palavras: palavras(txt, 0.6).map(p => ({ p: p.p, ini: p.ini + 5, fim: p.fim + 5 })) }], q = pl.partirCenas(linha);
+  assert.strictEqual(q.length, 3); assert.strictEqual(q.map(x => x.fala).join(' '), txt); assert.ok(q.every(x => x.dur >= 3));
+  assert.ok(Math.abs(q.reduce((a, x) => a + x.dur, 0) - 12) < 1e-9); assert.strictEqual(pl.partirCenas([{ dur: 5 }]).length, 1);
+});
+t('palco longo: lotes não separam um capítulo e cobrem todas as cenas; barra soma o vídeo todo', () => {
+  const pl = require('./palco-longo'), linha = [-1, 0, 0, 0, 0, 1, 1, 1, 1, 1, 2, 2, 3, 3, 3, -2].map((cap, i) => ({ cap, ini: i * 4, dur: 4 })), l = pl.lotes(linha);
+  assert.deepStrictEqual(l.flat(), linha.map((_, i) => i)); assert.ok(l.every(x => x.length <= 10));
+  l.slice(1).forEach(x => assert.notStrictEqual(linha[x[0]].cap, linha[x[0] - 1].cap));
+  const caps = pl.capitulosDaLinha(linha, ['a', 'b', 'c', 'd']); assert.strictEqual(caps.length, 6); assert.strictEqual(caps.reduce((a, k) => a + k.fim - k.ini, 0), 64);
+});
 t('palco: ligado no config, a falta de cota de imagens não segura a produção; desligado, segura', () => {
   const agora = Date.parse('2026-12-24T12:00:00Z'); assert.strictEqual(pr.cotaPausada(agora, { montagem: 'palco' }), null);
   assert.ok(['animada', 'palco'].includes(cfg.montagem), 'config.yml → montagem');

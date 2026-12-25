@@ -12,6 +12,11 @@ on:
         description: 'Só testar: faz o vídeo e manda no Telegram, sem publicar e sem gravar nada'
         type: boolean
         default: true
+      montagem:
+        description: 'Só no teste: palco = cenas desenhadas na tela inteira; animada = o de sempre'
+        type: choice
+        options: [palco, animada]
+        default: palco
       forcar:
         description: 'Fazer mesmo se já saiu o desta semana ou se o compilado estiver desligado no config'
         type: boolean
@@ -72,6 +77,13 @@ jobs:
       - name: Instalar a voz (Kokoro, reserva)
         run: pip install --quiet kokoro-onnx soundfile
 
+      # figuras do palco (Fluent Emoji, licença MIT, ~100 MB): só quando ele vai ser usado. Se falhar, sai na montagem de sempre
+      - name: Instalar as figuras do palco (se for usar)
+        continue-on-error: true
+        env:
+          PEDIDO: ${{ inputs.teste == true && inputs.montagem || '' }}
+        run: if [ "$PEDIDO" = "palco" ] || sed -n '/^semana:/,/^[a-z]/p' config.yml | grep -qE '^  montagem:[[:space:]]*palco'; then npm install --no-save --no-audit --no-fund @iconify-json/fluent-emoji@1.2.7; fi
+
       - name: Fazer o compilado da semana
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -89,6 +101,7 @@ jobs:
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           # no domingo automático (schedule) não há "inputs": vale false (publica de verdade)
           SO_TESTE: ${{ inputs.teste == true }}
+          MONTAGEM: ${{ inputs.montagem }}
           FORCAR: ${{ inputs.forcar == true }}
         run: node robo/semana.js
 

@@ -45,23 +45,29 @@ const LONGE = {
   raiosol(g, c) { g.save(); g.translate(540, 760); for (let i = 0; i < 18; i++) { g.rotate(Math.PI / 9); g.fillStyle = c[0]; g.globalAlpha = .55; g.beginPath(); g.moveTo(0, 0); g.lineTo(-130, -1500); g.lineTo(130, -1500); g.fill(); } g.restore(); g.globalAlpha = 1; bola(g, 540, 760, 330, c[1]); },
   grade(g, c) { g.strokeStyle = c[0]; g.lineWidth = 3; g.globalAlpha = .6; for (let x = -240; x < L + 240; x += 72) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, HORIZ + 60); g.stroke(); } for (let y = 0; y < HORIZ + 60; y += 72) { g.beginPath(); g.moveTo(-240, y); g.lineTo(L + 240, y); g.stroke(); } g.globalAlpha = 1; },
 };
-const FOLGA = 200;   // sobra em volta, para a câmera poder andar
+let FOLGA = 200;   // sobra em volta, para a câmera poder andar
+// Tela DEITADA (1920×1080, vídeo longo): o mundo é o mesmo; a janela mostra mais dos lados e menos em cima e embaixo.
+// A página chama PALCO.deitar() antes de criar as cenas. OX e OY = onde o mundo de 1080×1920 entra na tela deitada.
+let DEITADO = false; const OX = 420, OY = -270;
+const deitar = () => { DEITADO = true; FOLGA = 640; };
 function pintarCenario(nome, semAstro) {
   const k = Object.assign({}, CEN[nome] || CEN.raios, semAstro ? { astro: null } : {}), W = L + FOLGA * 2;
   const lg = f => tela(W, A, g => { g.translate(FOLGA, 0); f(g); });
   const ceu = lg(g => { const s = g.createLinearGradient(0, 0, 0, HORIZ + 60); k.ceu.forEach((c, i) => s.addColorStop(i / (k.ceu.length - 1), c)); g.fillStyle = s; g.fillRect(-FOLGA, 0, W, A);
     for (let i = 0; i < (k.estrelas || 0); i++) { g.globalAlpha = .35 + ac(i) * .65; bola(g, ac(i + 1) * W - FOLGA, ac(i + 50) * HORIZ, 1.5 + ac(i + 9) * 4, '#fff'); } g.globalAlpha = 1;
     if (k.astro) { const [c, x, y, r] = k.astro, h = g.createRadialGradient(x, y, r * .5, x, y, r * 3.4); h.addColorStop(0, c); h.addColorStop(1, 'rgba(255,255,255,0)'); g.globalAlpha = .6; g.fillStyle = h; g.fillRect(-FOLGA, 0, W, HORIZ + 60); g.globalAlpha = 1; bola(g, x, y, r, c); } });
-  const longe = lg(g => LONGE[k.longe](g, k.cl));
+  // deitado: o que fica longe é espelhado para os dois lados (a emenda não aparece); os raios já alcançam tudo
+  const meio = !DEITADO || k.longe === 'raiosol' ? null : tela(L + 400, A, g => { g.translate(200, 0); LONGE[k.longe](g, k.cl); });
+  const longe = !meio ? lg(g => LONGE[k.longe](g, k.cl)) : tela(W, A, g => { const x = FOLGA - 200, w = L + 400; g.drawImage(meio, x, 0); [x, x + w * 2].forEach(q => { g.save(); g.translate(q, 0); g.scale(-1, 1); g.drawImage(meio, 0, 0); g.restore(); }); });
   const perto = lg(g => { const s = g.createLinearGradient(0, HORIZ, 0, A); s.addColorStop(0, k.chao[0]); s.addColorStop(1, k.chao[1]); g.fillStyle = s; g.beginPath(); g.moveTo(-FOLGA, A);
       const reto = k.enf === 'mesa' || k.enf === 'rua' || k.enf === 'pontos'; for (let x = -FOLGA; x <= L + FOLGA; x += 20) g.lineTo(x, HORIZ + 40 - (reto ? 0 : 14 * Math.sin(x / 130))); g.lineTo(L + FOLGA, A); g.fill();
       g.fillStyle = 'rgba(255,255,255,.28)'; if (reto) g.fillRect(-FOLGA, HORIZ + 40, W, 14);
-      for (let i = 0; i < 46; i++) { const x = ac(i) * W - FOLGA, y = HORIZ + 90 + ac(i + 77) * (A - HORIZ - 120), z = .6 + (y - HORIZ) / 900; g.globalAlpha = .5;
+      for (let i = 0; i < (DEITADO ? 78 : 46); i++) { const x = ac(i) * W - FOLGA, y = HORIZ + 90 + ac(i + 77) * (A - HORIZ - 120), z = .6 + (y - HORIZ) / 900; g.globalAlpha = .5;
         if (k.enf === 'grama' || k.enf === 'folhas') { g.strokeStyle = cx(k.chao[0], .25); g.lineWidth = 6 * z; g.lineCap = 'round'; [-1, 0, 1].forEach(j => { g.beginPath(); g.moveTo(x + j * 8 * z, y); g.quadraticCurveTo(x + j * 12 * z, y - 20 * z, x + j * 24 * z, y - 34 * z); g.stroke(); }); if (i % 5 === 0) { g.globalAlpha = .9; const f = ['#FFCB3D', '#FF5A6E', '#fff'][i % 3]; for (let q = 0; q < 5; q++) bola(g, x + Math.cos(q * 1.257) * 11 * z, y - 40 * z + Math.sin(q * 1.257) * 11 * z, 8 * z, f); bola(g, x, y - 40 * z, 7 * z, '#1B1446'); } }
         else if (k.enf === 'pedras' && i % 2) { g.fillStyle = cx(k.chao[1], .15); g.beginPath(); g.ellipse(x, y, 34 * z, 18 * z, 0, 0, 7); g.fill(); }
         else if (k.enf === 'crateras' && i % 3 === 0) { g.fillStyle = cx(k.chao[1], -.05); g.beginPath(); g.ellipse(x, y, 80 * z, 24 * z, 0, 0, 7); g.fill(); g.fillStyle = 'rgba(255,255,255,.25)'; g.beginPath(); g.ellipse(x, y + 7 * z, 74 * z, 20 * z, 0, 0, 3.14); g.fill(); }
         else if (k.enf === 'montes' && i % 4 === 0) { g.fillStyle = '#fff'; g.beginPath(); g.ellipse(x, y, 130 * z, 30 * z, 0, 0, 7); g.fill(); }
-        else if (k.enf === 'pontos') { g.globalAlpha = .16; bola(g, (i % 8) * 190 - FOLGA + (Math.floor(i / 8) % 2) * 95, HORIZ + 150 + Math.floor(i / 8) * 150, 26, '#fff'); }
+        else if (k.enf === 'pontos') { g.globalAlpha = .16; const n = DEITADO ? 13 : 8; bola(g, (i % n) * 190 - FOLGA + (Math.floor(i / n) % 2) * 95, HORIZ + 150 + Math.floor(i / n) * 150, 26, '#fff'); }
         g.globalAlpha = 1; }
       if (k.enf === 'mesa') { g.strokeStyle = 'rgba(0,0,0,.10)'; g.lineWidth = 7; for (let y = HORIZ + 170; y < A; y += 170) { g.beginPath(); g.moveTo(-FOLGA, y); g.lineTo(L + FOLGA, y); g.stroke(); } }
       if (k.enf === 'rua') { g.fillStyle = '#FFE08A'; for (let x = -FOLGA; x < L + FOLGA; x += 210) { rr(g, x, 1290, 120, 20, 10); g.fill(); } } });
@@ -69,10 +75,12 @@ function pintarCenario(nome, semAstro) {
 }
 
 // ------------------------------------------------------------------ objetos: figura com contorno branco de adesivo
+// algumas figuras têm um brilho borrado em volta; sem isto o contorno branco vira um clarão (o crocodilo, em 25/12)
+function semNevoa(q, W, H) { const im = q.getImageData(0, 0, W, H), d = im.data; for (let i = 3; i < d.length; i += 4) d[i] = d[i] < 90 ? 0 : Math.min(255, (d[i] - 90) * 3); q.putImageData(im, 0, 0); }
 function adesivo(img, larg, contorno, cor) {
   const R = 2, w = Math.min(1500, larg * R), prop = img.naturalHeight / img.naturalWidth, h = w * prop, m = contorno * R + 4;
   return tela(w + m * 2, h + m * 2, (g, W, H) => {
-    if (contorno) { const s = tela(W, H, q => { q.drawImage(img, m, m, w, h); q.globalCompositeOperation = 'source-in'; q.fillStyle = cor; q.fillRect(0, 0, W, H); }); for (let i = 0; i < 28; i++) g.drawImage(s, Math.cos(i / 28 * 6.283) * contorno * R, Math.sin(i / 28 * 6.283) * contorno * R); }
+    if (contorno) { const s = tela(W, H, q => { q.drawImage(img, m, m, w, h); semNevoa(q, W, H); q.globalCompositeOperation = 'source-in'; q.fillStyle = cor; q.fillRect(0, 0, W, H); }); for (let i = 0; i < 28; i++) g.drawImage(s, Math.cos(i / 28 * 6.283) * contorno * R, Math.sin(i / 28 * 6.283) * contorno * R); }
     g.drawImage(img, m, m, w, h);
   });
 }
@@ -134,6 +142,8 @@ function estado(e, t, dur) {
       case 'some': { const z = 1 - p(0, .3, q); sx *= z * (1 + .5 * Math.sin(z * 3.14)); sy *= z; if (z <= 0) return null; break; }
       case 'foge': x += (c.para_x < 50 ? -1 : 1) * Math.pow(p(0, .9, q), 2) * 1300; y -= Math.abs(Math.sin(q * 16)) * 40; break;
     } }
+  // deitado sobra menos altura: o objeto desce ou diminui para não cobrir o título
+  if (DEITADO) { const base = ar ? alt(e.altura) + h / 2 : CHAO + (e.frente || 0), desce = ar ? Math.max(0, 455 - (base - h)) : 0, cabe = Math.min(1, (base + desce - 455) / (h * Math.max(1, Math.abs(sy)))); y += desce; sx *= cabe; sy *= cabe; }
   return { x, y, sx, sy, r, a, w, h, ar };
 }
 const FILA = (e, i) => { const n = e.quantos, m = e.forma; if (n < 2) return [0, 0, 1]; const c = i - (n - 1) / 2; if (m === 'nuvem') return [(ac(i + 3) - .5) * 9.5, -ac(i + 31) * 4.4, .55 + ac(i + 7) * .5]; if (m === 'circulo') { const a = i / n * 6.283 - 1.57; return [Math.cos(a) * 1.5, Math.sin(a) * 1.25, .75]; } if (m === 'pilha') { const l = Math.floor((Math.sqrt(8 * i + 1) - 1) / 2); return [0, 0, 1, l]; } return [c * .92, (i % 2) * -.12, .95]; };
@@ -171,9 +181,24 @@ const PASSA = {
   bolhas(g, k, est) { for (let i = 0; i < 54; i++) { const x = (i % 6) * 210 + (Math.floor(i / 6) % 2) * 100 - 30, y = A - Math.floor(i / 6) * 235, z = lim(k * 1.9 - (Math.floor(i / 6)) * .1); bola(g, x, y, 215 * ei(z), cor3(est)[(i * 7) % 3]); } },
 };
 
+// efeito que ocupa a tela toda. Deitado: chuva, neve e folhas se repetem dos lados; cor e gelo esticam até as bordas
+function cheio(g, ef, t, onde, est) {
+  if (!DEITADO) return efeito(g, ef, t, onde, est);
+  if (['neve', 'chuva', 'folhas'].includes(ef.tipo)) { [-1080, 0, 1080].forEach(x => { g.save(); g.translate(x, 0); efeito(g, ef, t, onde, est); g.restore(); }); return; }
+  if (!['perigo', 'escurece', 'gela', 'esquenta'].includes(ef.tipo)) return efeito(g, ef, t, onde, est);
+  g.save(); g.setTransform(1920 / L, 0, 0, 1080 / A, 0, 0); efeito(g, ef, t, onde, est); g.restore();
+}
+function passar(g, nome, k, est, ab) {
+  if (!DEITADO) return PASSA[nome](g, k, est, ab);
+  const z = 1920 / L, redondo = nome === 'circulo' || nome === 'bolhas';   // círculo e bolha não podem virar ovo
+  g.save(); if (redondo) g.setTransform(z, 0, 0, z, 0, 540 - 800 * z); else g.setTransform(z, 0, 0, 1080 / A, 0, 0); PASSA[nome](g, k, est, ab); g.restore();
+}
+
 // ------------------------------------------------------------------ monta a cena
 function criar(canvas, est, r, dur, fig) {
   const g = canvas.getContext('2d'), E = {}, cor = est.contorno || '#FFFFFF';
+  // deitado: os objetos se abrem um pouco para os lados e deixam a direita livre para o mascote
+  if (DEITADO) { const abre = x => 50 + (x - 50) * 1.25 - 8; r.elementos.forEach(e => { e.x = abre(e.x); (e.acoes || []).forEach(a => { if (a.para_x != null) a.para_x = abre(a.para_x); }); }); }
   const temAstro = r.elementos.some(e => /^(sun|full-moon|crescent|.*-moon|globe|glowing-star)/.test(e.peca || ''));   // sol na receita = sem sol no fundo (senão saem dois)
   const cen = pintarCenario(r.cenario, temAstro), cen2 = r.cenario_depois ? pintarCenario(r.cenario_depois.qual, temAstro) : null;
   const lista = r.elementos.map((e, n) => { const sp = ESPECIAIS[e.especial], o = Object.assign({}, e, { n, est }); if (sp) { o.prop = sp.prop; o.esp = sp; if (e.peca) o.fig = adesivo(fig(e.peca), 160, 0, cor); if (e.pecas) o.figs = e.pecas.map(x => adesivo(fig(x), 220, 5, cor)); } else { const im = fig(e.peca); o.prop = im.naturalHeight / im.naturalWidth; o.im = adesivo(im, e.tam * 10.8, est.borda === undefined ? 7 : est.borda, cor); } return E[e.id] = o; });
@@ -183,7 +208,7 @@ function criar(canvas, est, r, dur, fig) {
   const boca = t => { const f = (r.falas || []).find(q => t >= q[0] - .03 && t < q[1]); return f ? (.35 + .65 * Math.abs(Math.sin((t - f[0]) * 15))) * Math.min(1, (f[1] - t) / .06) : 0; };
   // para onde o mascote olha: o último objeto que entrou ou fez alguma coisa
   const fatos = lista.flatMap(e => [[e.em, e]].concat((e.acoes || []).map(a => [a.em, e]))).sort((a, b) => a[0] - b[0]);
-  const alvo = (t, mx) => { let e = null; for (const f of fatos) if (f[0] <= t && f[1].cx) e = f[1]; return e ? [lim((e.cx.x - mx) / 420, -1, 1), lim((e.cx.y - e.cx.h / 2 - 1400) / 620, -1, .2)] : [0, -.5]; };
+  const alvo = (t, mx) => { let e = null; for (const f of fatos) if (f[0] <= t && f[1].cx) e = f[1]; if (e && DEITADO) return [lim((e.cx.x - mx) / 600, -1, 1), lim((e.cx.y - e.cx.h / 2 - 1130) / 420, -1, .2)]; return e ? [lim((e.cx.x - mx) / 420, -1, 1), lim((e.cx.y - e.cx.h / 2 - 1400) / 620, -1, .2)] : [0, -.5]; };
   function objeto(e, t) {
     const s = estado(e, t, dur); if (!s) { e.cx = null; return; }
     e.cx = { x: s.x, y: s.y, w: s.w * Math.abs(s.sx), h: s.h * s.sy };
@@ -201,12 +226,12 @@ function criar(canvas, est, r, dur, fig) {
   (r.fluxos || []).forEach(f => { if (f.peca) f.im = adesivo(fig(f.peca), 92, 4, cor); });
 
   function fundo(c, t, cam) { const X = f => -FOLGA - cam.dx * f; g.drawImage(c.ceu, X(.15), 0); const k = c.k;
-    for (let i = 0; i < (k.nuvens || 0); i++) { const x = ((ac(i) * 1500 + t * (14 + i * 5)) % 1560) - 240, y = 330 + ac(i + 6) * 330, z = .6 + ac(i + 2) * .7; g.globalAlpha = .85; const q = k.corNuvem || '#fff'; [[0, 0, 52], [52, 8, 42], [-52, 10, 38], [20, -26, 42]].forEach(b => bola(g, x + b[0] * z, y + b[1] * z, b[2] * z, q)); g.globalAlpha = 1; }
-    if (k.raios) for (let i = 0; i < 6; i++) { g.save(); g.translate(i * 230 - 40, -60); g.rotate(.22 + Math.sin(t * .5 + i) * .05); const d = g.createLinearGradient(0, 0, 0, 1000); d.addColorStop(0, 'rgba(255,255,255,.26)'); d.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = d; g.fillRect(-45, 0, 90 + i * 14, 1000); g.restore(); }
-    g.drawImage(c.longe, X(.45), 0); g.drawImage(c.perto, X(1), 0); if (k.bolhas) efeito(g, { tipo: 'bolhas', em: -3 }, t, { x: 540, y: 1200, w: 1000, h: 0 }, est); if (k.neve) efeito(g, { tipo: 'neve', em: -5 }, t, null, est); }
+    for (let i = 0; i < (k.nuvens || 0) * (DEITADO ? 1.6 : 1); i++) { const V = DEITADO ? 2300 : 1560, x = ((ac(i) * V * .96 + t * (14 + (i % 6) * 5)) % V) - (DEITADO ? 610 : 240), y = 330 + ac(i + 6) * 330, z = .6 + ac(i + 2) * .7; g.globalAlpha = .85; const q = k.corNuvem || '#fff'; [[0, 0, 52], [52, 8, 42], [-52, 10, 38], [20, -26, 42]].forEach(b => bola(g, x + b[0] * z, y + b[1] * z, b[2] * z, q)); g.globalAlpha = 1; }
+    if (k.raios) for (let i = 0; i < (DEITADO ? 10 : 6); i++) { g.save(); g.translate(i * 230 - (DEITADO ? 500 : 40), -60); g.rotate(.22 + Math.sin(t * .5 + i) * .05); const d = g.createLinearGradient(0, 0, 0, 1000); d.addColorStop(0, 'rgba(255,255,255,.26)'); d.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = d; g.fillRect(-45, 0, 90 + i * 14, 1000); g.restore(); }
+    g.drawImage(c.longe, X(.45), 0); g.drawImage(c.perto, X(1), 0); if (k.bolhas) efeito(g, { tipo: 'bolhas', em: -3 }, t, { x: 540, y: 1200, w: DEITADO ? 1900 : 1000, h: 0 }, est); if (k.neve) cheio(g, { tipo: 'neve', em: -5 }, t, null, est); }
   const ORDEM = lista.slice().sort((a, b) => (a.camada || 0) - (b.camada || 0));
   return t => {
-    t = lim(t, 0, dur); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.clearRect(0, 0, L, A);
+    t = lim(t, 0, dur); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.clearRect(0, 0, canvas.width, canvas.height); if (DEITADO) g.translate(OX, OY);
     // câmera: empurrão lento o tempo todo + movimentos pedidos na receita
     let z = 1 + .035 * t / dur, fx = 540, fy = 760, dx = Math.sin(t * .5) * 10;
     const c = r.camera; if (c && t > c.em) { const q = t - c.em, k = ei(p(0, c.faz === 'treme' ? .1 : .8, q)), al = E[c.em_quem], o = al && al.cx; if (c.faz === 'aproxima') { z = mix(z, 1.22, k); if (o) { fx = mix(540, lim(o.x, 480, 600), k); fy = mix(760, lim(o.y - o.h / 2, 560, 900), k); } } else if (c.faz === 'afasta') z = mix(1.25, 1, k); else if (c.faz === 'treme') { const m = Math.exp(-q * 2.4) * 26; dx += Math.sin(q * 70) * m; fy += Math.cos(q * 63) * m; } else if (c.faz === 'segue' && o) dx += (o.x - 540) * .35 * k; }
@@ -217,15 +242,15 @@ function criar(canvas, est, r, dur, fig) {
     lista.forEach(e => { const s = estado(e, t, dur); e.cx = s && { x: s.x, y: s.y, w: s.w * Math.abs(s.sx), h: s.h * s.sy }; });
     (r.efeitos || []).filter(f => atras.has(f.tipo)).forEach(f => { const o = E[f.em_quem]; if (!f.em_quem || (o && o.cx)) efeito(g, f, t, o && o.cx, est); });
     ORDEM.forEach(e => objeto(e, t)); (r.fluxos || []).forEach(f => fluxo(f, t)); g.restore();
-    (r.efeitos || []).filter(f => !atras.has(f.tipo)).forEach(f => { const o = E[f.em_quem]; efeito(g, f, t, o && o.cx, est); });
+    (r.efeitos || []).filter(f => !atras.has(f.tipo)).forEach(f => { const o = E[f.em_quem]; cheio(g, f, t, o && o.cx, est); });
     // mascote embaixo, reagindo (a parte de baixo pode ser coberta pelos botões da rede: nada importante mora aqui)
     if (mas) { const m = r.mascote, k = r.primeira ? 1 : mola(p(.12, .75, t)), w = 430, h = w * mas.im.naturalHeight / mas.im.naturalWidth, q = m.em != null ? t - m.em : -1, pul = q > 0 && q < 1.2 ? Math.abs(Math.sin(q * 5.2)) * 70 * (1 - q / 1.2) : 0, b = Math.sin(t * 3) * .018; g.save(); g.translate({ esquerda: 300, direita: 760, centro: 540 }[m.lugar] || 540, 1800 + (1 - k) * 600 - pul); g.fillStyle = 'rgba(11,6,48,.28)'; g.beginPath(); g.ellipse(0, pul + 4, w * .42, 26, 0, 0, 7); g.fill(); g.rotate(Math.sin(t * 1.6) * .03); g.scale(1 - b, 1 + b); const W = w * mas.ad.width / (mas.ad.width - 8); g.drawImage(mas.ad, -W / 2, -W * mas.ad.height / mas.ad.width, W, W * mas.ad.height / mas.ad.width); g.restore(); }
-    if (vivo) { const m = r.mascote, k = r.primeira ? 1 : mola(p(.12, .75, t)), mx = { esquerda: 300, direita: 760, centro: 540 }[m.lugar] || 540, a = alvo(t, mx), b = alvo(t - .22, mx), z = .5; g.save(); g.translate(mx, 1790 + (1 - k) * 640); vivo.desenhar(g, 470, t, m.momentos, boca(t), [mix(b[0], a[0], z), mix(b[1], a[1], z)]); g.restore(); }
+    if (vivo) { const m = r.mascote, k = r.primeira ? 1 : mola(p(.12, .75, t)), mx = DEITADO ? 1275 : { esquerda: 300, direita: 760, centro: 540 }[m.lugar] || 540, a = alvo(t, mx), b = alvo(t - .22, mx), z = .5; g.save(); g.translate(mx, (DEITADO ? 1300 : 1790) + (1 - k) * 640); vivo.desenhar(g, DEITADO ? 400 : 470, t, m.momentos, boca(t), [mix(b[0], a[0], z), mix(b[1], a[1], z)]); g.restore(); }
     // passagens: abre no começo, cobre no fim
     // fecha acelerando e abre freando: a tela fica coberta só um instante, sem parecer piscada
-    if (!r.primeira && t < .3) PASSA[r.passagem_antes || 'circulo'](g, Math.pow(1 - p(-.02, .3, t), 2), est, true);
-    if (!r.ultima && t > dur - .26) PASSA[r.passagem || 'circulo'](g, Math.pow(p(dur - .26, dur, t), 1.6), est, false);
+    if (!r.primeira && t < .3) passar(g, r.passagem_antes || 'circulo', Math.pow(1 - p(-.02, .3, t), 2), est, true);
+    if (!r.ultima && t > dur - .26) passar(g, r.passagem || 'circulo', Math.pow(p(dur - .26, dur, t), 1.6), est, false);
   };
 }
-window.PALCO = { criar, CEN, ESPECIAIS, PASSA };
+window.PALCO = { criar, deitar, CEN, ESPECIAIS, PASSA };
 })();

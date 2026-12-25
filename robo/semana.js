@@ -26,6 +26,7 @@ const PADRAO = {
   duracao_min_seg: 180,      // abaixo disso não sobe sozinho
   duracao_max_seg: 600,      // acima disso o código tira os últimos capítulos
   imagens_por_capitulo: 3,   // cenas seguidas da mesma curiosidade são juntadas até sobrar X imagens (economiza cota)
+  montagem: 'animada',       // animada = vídeo em pé + painel · palco = tela deitada inteira, cenas desenhadas pela IA (palco-longo.js)
   blocos_por_voz: 8,         // a narração é gravada em partes de X blocos (um pedido de 5 min ao Gemini é arriscado)
 };
 const cfgSemana = cfg => Object.assign({}, PADRAO, (cfg && cfg.semana) || {});
@@ -391,15 +392,29 @@ async function principal() {
       const lida = acervo.ler(o.pauta, acervo.chave(o.imagem, o.prompt), path.join(pasta, 'pronta' + i + '.jpg'));
       if (lida) { imagensProntas[i] = lida.arquivo; if (lida.foto) fotosProntas[i] = lida.foto; }
     });
-    c.log('3/5 vídeo em pé (produção de sempre): ' + Object.keys(imagensProntas).length + ' imagem(ns) do acervo dos Shorts');
     const inicio = Date.now();
-    const res = await pr.produzir(reg, pasta, { blocosPorVoz: sc.blocos_por_voz, imagensProntas, fotosProntas });
+    // 25/12: montagem "palco" = tela deitada inteira, com cenas desenhadas pela IA (robo/palco-longo.js). Falhou? Segue na
+    // montagem de sempre, com a MESMA narração. MONTAGEM vem do botão "Run workflow" (só vale no teste).
+    const montagem = (teste && process.env.MONTAGEM) || sc.montagem;
+    let res = null, narracao;
+    if (montagem === 'palco') {
+      const blocos = pr.montarBlocos(roteiro);
+      narracao = await pr.narrarEmPartes(blocos, cfg, pasta, sc.blocos_por_voz);
+      c.log('3/5 vídeo deitado no palco: ' + blocos.length + ' blocos de fala');
+      try { res = await require('./palco-longo').produzir(reg, blocos, narracao, pasta, cfg); }
+      catch (e) { c.log('palco falhou: ' + e.message); avisos.push('palco falhou, saiu na montagem de sempre: ' + e.message.slice(0, 160)); }
+    }
+    const noPalco = !!res;
+    if (!res) {
+      c.log('3/5 vídeo em pé (produção de sempre): ' + Object.keys(imagensProntas).length + ' imagem(ns) do acervo dos Shorts');
+      res = await pr.produzir(reg, pasta, { blocosPorVoz: sc.blocos_por_voz, imagensProntas, fotosProntas, narracao });
+    }
 
     // 4. vídeo deitado com painel de capítulos + capa
     c.log('4/5 vídeo deitado e capa');
     const caps = hz.capitulos(res.segs, roteiro);
     const titulos = roteiro.capitulos.map(cap => cap.titulo);
-    const mp4 = await hz.montar({ vertical: res.mp4, caps, titulos, semana: reg.semana, pasta, destino: path.join(pasta, id + '-16x9.mp4') });
+    const mp4 = noPalco ? res.mp4 : await hz.montar({ vertical: res.mp4, caps, titulos, semana: reg.semana, pasta, destino: path.join(pasta, id + '-16x9.mp4') });
     const duracao = video.sonda(mp4);
     const capa = await hz.capa({ imagem: res.imagens[0], texto: roteiro.capa_texto, semana: 'Semana de ' + reg.semana, destino: path.join(pasta, id + '-capa.jpg') });
     const minutos = ((Date.now() - inicio) / 60000).toFixed(1);
@@ -412,7 +427,7 @@ async function principal() {
     const creditos = require('./fotos').creditosDaLegenda(res.fotosBanco || []);
     const descricao = descricaoYoutube(roteiro, hz.textoCapitulos(caps.youtube), fontesDoCompilado(usadas.map(x => x.pauta)), creditos);
     reg.video = { produzido_em: new Date().toISOString(), duracao: Number(duracao.toFixed(1)), minutos_producao: Number(minutos), voz: res.voz,
-      trilha: res.trilha || null, capitulos: caps.youtube, problemas, fotos_banco: res.fotosBanco || [], imagens_do_acervo: Object.keys(imagensProntas).length };
+      trilha: res.trilha || null, montagem: noPalco ? 'palco' : 'animada', palco: res.palco, capitulos: caps.youtube, problemas, fotos_banco: res.fotosBanco || [], imagens_do_acervo: Object.keys(imagensProntas).length };
     reg.descricao_youtube = descricao;
     if (process.env.GITHUB_ENV) fs.appendFileSync(process.env.GITHUB_ENV, 'VIDEO_ID=' + id + '\nVIDEO_MP4=' + mp4 + '\nVIDEO_CAPA=' + capa + '\n');
 

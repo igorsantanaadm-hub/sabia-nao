@@ -49,6 +49,7 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 - `config.yml` editável pelo site do GitHub: categorias, nº de pautas, edições (10h/19h), agenda, revisor, palavras proibidas, modelo da IA.
 - **Montagens** (`config.yml → montagem`): `palco` (ligada em 24/12: cenas desenhadas pela IA, `robo/palco.js`) e `animada` (imagens; plano B do palco e compilado).
   `palco-kit.js`, `palco-polvo.js`, `palco-receita.js`, `palco-figuras.txt` e `diretor.js` são cópias da `fabrica` (pasta `motor/`): mude lá e copie.
+  Vídeo longo (25/12, desligado): `config.yml → semana.montagem: palco` usa `robo/palco-longo.js` (tela deitada inteira, capítulos); `animada` = vídeo em pé + painel.
 - **Agente revisor** (`robo/revisor.js`, portado do Giro 60): pautas (`pautas.js`/`encomenda.js`), vídeo (`producao.js`, o
   Gemini assiste o MP4; sem reserva Groq aqui). **Agenda automática** (`agenda.planoAgenda` + `cliques.completarAgenda`).
 
