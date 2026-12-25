@@ -93,6 +93,15 @@ async function folha(linha, receitas, pasta) {
   return [{ mime: 'image/jpeg', base64: fs.readFileSync(arq).toString('base64') }];
 }
 
+// imagem da capa: só a figura principal da 1ª curiosidade, grande e parada, no lado que o texto da capa não cobre
+// (em 25/12 a capa era um quadro do vídeo: o verme saiu cortado e o cérebro, no meio de um giro, virou um risco)
+function cenaDaCapa(cenas) {
+  const cap = cenas.filter(x => x.cap === 0), x = cap.find(y => y.receita.elementos.some(e => e.peca && !e.especial)) || cap[0] || cenas[0], r = x.receita;
+  const e = r.elementos.find(y => y.peca && !y.especial) || r.elementos[0];
+  const figura = Object.assign({}, e, { x: 64, tam: 46, quantos: 1, apoio: 'chao', altura: 0, entra: 'ja_esta', em: 0, sai: undefined, acoes: [] });
+  return Object.assign({}, x, { ini: 0, dur: 4, legendas: [], receita: Object.assign({}, r, { elementos: [figura], mascote: null, efeitos: [], fluxos: [], falas: [], camera: null, cenario_depois: null, primeira: true, ultima: true, passagem_antes: '' }) });
+}
+
 // ------------------------------------------------------------------ principal
 // reg.roteiro = { capitulos: [{ titulo }], cenas: [{ capitulo_n, fala, tela }], ... } · blocos e narr = como no Short
 // opcoes: { perguntar, receitas (teste: já prontas), semTrilha, soDirigir (teste: para antes do vídeo) }. Devolve { mp4, segs, capa (imagem limpa), ... }
@@ -108,9 +117,9 @@ async function produzir(reg, blocos, narr, pasta, cfg, opcoes = {}) {
     receitas = []; const ls = lotes(linha); c.log('diretor de cena: ' + linha.length + ' cenas em ' + ls.length + ' lotes');
     for (const [n, idx] of ls.entries()) {
       const parte = linha.slice(idx[0], idx[idx.length - 1] + 1), t0 = parte[0].ini, zerada = parte.map(x => Object.assign({}, x, { ini: x.ini - t0, palavras: x.palavras.map(p => ({ p: p.p, ini: p.ini - t0, fim: p.fim - t0 })) }));
-      // resposta quebrada da IA num lote não derruba o vídeo inteiro: pede aquele lote de novo (até 3 vezes)
+      // resposta quebrada da IA num lote não derruba o vídeo inteiro: pede aquele lote de novo (até 5 vezes: em 25/12 dois lotes chegaram à 3ª)
       let rs, relatorio;
-      for (let v = 1; v <= 3; v++) {
+      for (let v = 1; v <= 5; v++) {
         ({ receitas: rs, relatorio } = await dirigir({ titulo: k.titulo, cenas: parte.map(x => ({ fala: x.fala, tela: String(x.tela).replace(/\*/g, '') })) },
           { perguntar, evitar: receitas.slice(-3).map(r => r.cenario), fotografar: cfg.palco_olhar === false ? null : q => folha(zerada, q, pasta) }));
         if (!relatorio.erro && relatorio.reserva.length <= 1) break;
@@ -136,7 +145,7 @@ async function produzir(reg, blocos, narr, pasta, cfg, opcoes = {}) {
   const video = require('./video'), trilha = opcoes.semTrilha ? null : video.acharTrilha();
   const mp4 = video.finalizar(semSom, narr.audios.map(a => a.destino), pasta, path.join(pasta, reg.id + '-16x9.mp4'), trilha, { semFade: true });
   // imagem limpa (sem letras) da primeira curiosidade, para a capa
-  const alvo = cenas.find(x => x.cap === 0) || cenas[0], foto = path.join(pasta, 'capa'); await P.fotografar(html(cenas, caps, { limpo: true }), [alvo.ini + alvo.dur * 0.75], foto, 'c', undefined, TELA);
+  const foto = path.join(pasta, 'capa'); await P.fotografar(html([cenaDaCapa(cenas)], caps, { limpo: true }), [2], foto, 'c', undefined, TELA);
   return { mp4, montagem: 'palco', voz: narr.motor, trilha: trilha && trilha.info, checagem: conferir(mp4, total), imagens: [path.join(foto, 'c00000.jpg')], avisosImagem: [], fotosBanco: [], receitas, caps,
     segs: base.map(x => ({ tipo: x.tipo, cena: x.cena, duracao: x.dur })), palco: { cenas: linha.length, notas: rels.flatMap(r => r.notas), pedidos_ia: rels.reduce((a, r) => a + r.pedidos, 0) } };
 }
@@ -149,4 +158,4 @@ function conferir(mp4, esperado) {
   if (Math.abs(dur - esperado) > 1) problemas.push('duração ' + dur.toFixed(1) + ' s, esperado ' + esperado.toFixed(1) + ' s');
   return { problemas, duracao: dur };
 }
-module.exports = { produzir, conferir, partirCenas, lotes, preparar, capitulosDaLinha, html, TELA };
+module.exports = { produzir, conferir, partirCenas, lotes, preparar, capitulosDaLinha, cenaDaCapa, html, TELA };

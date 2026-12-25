@@ -201,3 +201,9 @@
 
 ## 25/12/2026 — Compilado de domingo com o visual novo LIGADO (ok do Igor)
 - `config.yml → semana.montagem: palco`, a partir de 27/12. Um vídeo longo por semana. Para voltar: `animada`. Se o palco falhar, sai no formato antigo sozinho.
+
+## 25/12/2026 — Vídeo longo: conferência do 1º teste completo no Actions (não publicado)
+- Funcionou: 7min15, 14 curiosidades, 78 cenas, voz do Gemini, som em −13,9 LUFS, 65 min de servidor. Nenhum lote caiu no formato antigo.
+- Capa corrigida: era um quadro do vídeo (verme cortado, cérebro virou um risco). Agora é só a figura principal da 1ª curiosidade, parada (`cenaDaCapa`).
+- Gemini recusou muitos pedidos (429). Se for a cota do DIA, o robô agora passa direto para o modelo reserva, sem esperar ~1min40 por pedido. O log também passa a dizer.
+- Resposta quebrada da IA: até 5 tentativas por lote (dois lotes tinham chegado à 3ª, que era a última).
