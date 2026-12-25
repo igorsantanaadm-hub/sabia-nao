@@ -1,7 +1,7 @@
 {
   "id": "S261225-1",
   "criada_em": "2026-12-25T16:28:43.036Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "A força dos dentes de castor",
   "categoria": "animais",
   "nota": 8.7,
@@ -179,6 +179,18 @@
     {
       "ts": "2026-12-25T16:31:24.138Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-25T16:36:28.634Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-25T16:36:28.647Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-25T16:36:28.652Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -192,5 +204,71 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-25T16:31:24.137Z",
-  "producao_pedida": "2026-12-25T16:31:24.137Z"
+  "producao_pedida": "2026-12-25T16:31:24.137Z",
+  "serie_numero": 20,
+  "video": {
+    "produzido_em": "2026-12-25T16:36:28.633Z",
+    "duracao": 29.666667,
+    "tamanho_mb": 7,
+    "file_id": "BAACAgEAAxkDAAICXmsum4ufJ9Xw7gOVt9JGebU1F5wsAAKMCAACBslxRYCb5lXU3w0YPQQ",
+    "telegram_msg": 606,
+    "prompts": [
+      "Um castor mostra seus dentes laranjas e fortes ao lado de uma barra de ferro.",
+      "O dente do castor ganha destaque com uma cor laranja brilhante.",
+      "Partículas de ferro entram na estrutura química do dente.",
+      "Um escudo protege o dente contra um martelo e ácido.",
+      "O castor corta uma árvore na floresta.",
+      "Um tronco de árvore e o castor se encaram com interrogação."
+    ],
+    "minutos_producao": 4.1,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-alegre.mp3",
+      "id": "propria-alegre",
+      "titulo": "Sabia Não? — alegre",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "ukulele com palmas (116 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "floresta",
+      "sugestoes": [
+        "A close-up of a beaver showing its bright orange front teeth",
+        "A beaver chewing on wood with visible orange incisors",
+        "A macro shot of a beaver tooth showing the orange enamel surface",
+        "A beaver gnawing through a thick tree trunk in the forest",
+        "A beaver cutting a tree near a river bank",
+        ""
+      ],
+      "ideias": [
+        "Um castor mostra seus dentes laranjas e fortes ao lado de uma barra de ferro.",
+        "O dente do castor ganha destaque com uma cor laranja brilhante.",
+        "Partículas de ferro entram na estrutura química do dente.",
+        "Um escudo protege o dente contra um martelo e ácido.",
+        "O castor corta uma árvore na floresta.",
+        "Um tronco de árvore e o castor se encaram com interrogação."
+      ],
+      "notas": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "pedidos_ia": 3
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-25T16:36:28.647Z"
+  },
+  "mensagens": [
+    606
+  ]
 }
