@@ -178,3 +178,7 @@
 - `config.yml → montagem: palco`. A prova da S261223-2 no Actions saiu no palco (6,2 min, checagem técnica limpa), sem cair no plano B.
 - O Gemini deu 503 na olhada das cenas e o modelo reserva assumiu. Vale para os próximos vídeos produzidos; os já prontos não mudam.
 - Para voltar: `montagem: animada`.
+
+## 24/12/2026 — Palco: foto da última cena sem o começo do vídeo por cima
+- Na olhada das cenas, a última foto caía na emenda do fim com o começo e a IA refazia uma cena boa (prova da S261223-2, nota 5).
+- `palco.instantesDasFotos` para a foto antes da emenda. Teste novo. O vídeo em si não muda.

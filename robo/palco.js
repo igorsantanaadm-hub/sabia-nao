@@ -107,9 +107,12 @@ async function fotografar(pagina, instantes, pasta, nome, aoAndar = () => {}) {
   } finally { await Promise.all(navs.map(x => x.close().catch(() => {}))); }
   return path.join(pasta, nome + '%05d.jpg');
 }
+// 3 momentos de cada cena (puro, testável). Na última, para antes da volta ao começo (LOOP): senão a foto mostra a 1ª cena
+// por cima e o diretor refaz uma cena boa à toa (aconteceu na prova de 24/12)
+const instantesDasFotos = cenas => cenas.flatMap((x, i) => [0.3, 0.62, 0.93].map(k => x.ini + Math.min(x.dur * k, x.dur - (i === cenas.length - 1 ? LOOP + 0.1 : 0.3))));
 // uma folha com 3 momentos de cada cena, para o diretor olhar
 async function folhaDeCenas(linha, receitas, pasta) {
-  const cenas = prepararCenas(linha, receitas), t = cenas.flatMap(x => [0.3, 0.62, 0.93].map(k => x.ini + Math.min(x.dur * k, x.dur - 0.3)));
+  const cenas = prepararCenas(linha, receitas), t = instantesDasFotos(cenas);
   const dir = path.join(pasta, 'olhar'), padrao = await fotografar(html(cenas), t, dir, 'o'), folha = path.join(dir, 'folha.jpg');
   execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', padrao, '-vf', 'scale=300:-2,crop=300:400:0:60,tile=3x' + cenas.length + ':margin=6:padding=6', '-frames:v', '1', '-q:v', '4', folha]);
   return [{ mime: 'image/jpeg', base64: fs.readFileSync(folha).toString('base64') }];
@@ -152,4 +155,4 @@ async function produzir(pauta, blocos, narr, pasta, cfg, opcoes = {}) {
     segs: linha.map(x => ({ tipo: x.tipo, cena: x.cena, duracao: x.dur })), receitas, relatorio,
     palco: { abertura: receitas[0].cenario, sugestoes: rot.sugestoes, ideias: receitas.map(r => r.ideia), notas: relatorio.notas, pedidos_ia: relatorio.pedidos }, checagem: video.conferir(mp4, cfg) };
 }
-module.exports = { produzir, linhaDoTempo, legendas, prepararCenas, html, roteiroDoDiretor, cenariosRecentes, fotografar };
+module.exports = { produzir, linhaDoTempo, legendas, prepararCenas, html, roteiroDoDiretor, cenariosRecentes, fotografar, instantesDasFotos, LOOP };
