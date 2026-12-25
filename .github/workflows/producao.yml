@@ -90,12 +90,12 @@ jobs:
         if: steps.fila.outputs.tem == 'sim'
         run: pip install --quiet kokoro-onnx soundfile
 
-      # Só quando config.yml → montagem: palco. São ~100 MB, por isso não entram no package.json (os outros workflows não precisam).
+      # Só quando config.yml → montagem: palco ou alternar. São ~100 MB, por isso não entram no package.json (os outros workflows não precisam).
       # Se a instalação falhar, o vídeo sai na montagem animada.
       - name: Instalar as figuras do palco (se estiver ligado)
         if: steps.fila.outputs.tem == 'sim'
         continue-on-error: true
-        run: if grep -qE '^montagem:[[:space:]]*palco' config.yml; then npm install --no-save --no-audit --no-fund @iconify-json/fluent-emoji@1.2.7; fi
+        run: if grep -qE '^montagem:[[:space:]]*(palco|alternar)' config.yml; then npm install --no-save --no-audit --no-fund @iconify-json/fluent-emoji@1.2.7; fi
 
       - name: Produzir o vídeo
         if: steps.fila.outputs.tem == 'sim'

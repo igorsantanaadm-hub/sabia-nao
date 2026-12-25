@@ -201,3 +201,9 @@
 
 ## 25/12/2026 — Compilado de domingo com o visual novo LIGADO (ok do Igor)
 - `config.yml → semana.montagem: palco`, a partir de 27/12. Um vídeo longo por semana. Para voltar: `animada`. Se o palco falhar, sai no formato antigo sozinho.
+
+## 25/12/2026 — Sabia Não alterna entre o palco e os estilos visuais (pedido do Igor)
+- Com `montagem: palco`, os estilos do rodízio (bonecos, desenho animado, peças 3D, cordel, pixel...) só apareciam quando o palco falhava.
+- Novo valor `config.yml → montagem: alternar`: um vídeo no palco, o seguinte num estilo do rodízio (`producao.montagemDaVez`). Refazer mantém a montagem da pauta.
+- Os vídeos de estilo voltam a gastar a cota de imagens da Cloudflare. Sem cota, a vez passa para o palco, e a produção não para.
+- O compilado de domingo não muda (`semana.montagem`). Para voltar: `montagem: palco`. Teste novo. Ainda não rodou no Actions.
