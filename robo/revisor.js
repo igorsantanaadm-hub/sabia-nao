@@ -147,7 +147,7 @@ const confirmadas = pauta => ((pauta.checagem || {}).afirmacoes || []).filter(a 
 // a decisão fica com a checagem técnica do código.
 async function assistirVideo(cfg, pauta, mp4, segs, montagem) {
   const k = pauta.roteiro || {};
-  const pedido = ['AFIRMAÇÕES CONFIRMADAS:', confirmadas(pauta), '', 'ROTEIRO:', textoRoteiro(k), '', 'LINHA DO TEMPO:']
+  const pedido = ['AFIRMAÇÕES CONFIRMADAS:', confirmadas(pauta), '', 'ROTEIRO:', textoRoteiro(k), '', require('./estilos').avisoAoRevisor(pauta.estilo), 'LINHA DO TEMPO:']
     .concat(linhaDoTempo(segs), montagem === 'palco' ? ['', 'VISUAL DESTE VÍDEO: desenho animado, com figuras e o polvo do canal embaixo, de propósito. Não aponte o estilo de desenho',
       'nem a falta de foto. Aponte cena que não explica a fala, objeto que engana, objeto cortado ou tapado e tom errado (figura alegre em fato sério).'] : []).join('\n');
   const schema = { type: 'OBJECT', properties: {

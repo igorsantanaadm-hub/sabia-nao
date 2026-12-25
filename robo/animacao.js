@@ -42,6 +42,8 @@ function montarFilme(segs, imagens, opcoes = {}) {
     else if (cena.tipo === 'fechamento') cena.polvo = 'rindo';
     else cena.polvo = n++ % 2 === 1 ? 'falando' : null;
   }
+  // imagem num estilo visual (robo/estilos.js): a sequência de quadros vai junto da cena
+  for (const cena of cenas) { const q = (opcoes.sequencias || {})[cena.imagem]; if (q) cena.sequencia = Object.assign({ inicio: require('./estilos').inicioDaSequencia(cena.tipo, q, cena.inicio) }, q); }
   return { total: t, fps: FPS, cenas, trechos, serie: opcoes.serie || '' };
 }
 
@@ -49,7 +51,8 @@ function montarFilme(segs, imagens, opcoes = {}) {
 function htmlFilme(filme) {
   const fonte = p => '@font-face{font-family:Fredoka;font-weight:' + p + ';src:url(' + arq(path.join(ASSETS, 'fontes', 'fredoka-latin-' + p + '-normal.woff2')) + ')}';
   const dados = Object.assign({}, filme, {
-    cenas: filme.cenas.map(x => Object.assign({}, x, { imagem: x.imagem ? arq(x.imagem) : null })),
+    cenas: filme.cenas.map(x => Object.assign({}, x, { imagem: x.imagem ? arq(x.imagem) : null },
+      x.sequencia ? { sequencia: Object.assign({}, x.sequencia, { quadros: x.sequencia.quadros.map(arq) }) } : {})),
     polvoJson: JSON.parse(fs.readFileSync(path.join(ASSETS, 'marca', 'polvo-animado.json'), 'utf8')),
     polvoPng: arq(path.join(ASSETS, 'marca', 'polvo-novo.png')),
     logo: arq(path.join(ASSETS, 'marca', 'logo-texto.png')),
@@ -90,7 +93,7 @@ html,body{width:${LARGURA}px;height:${ALTURA}px;overflow:hidden;background:#1B14
 <div id="barra"><i></i></div>
 <div id="medir" class="contorno"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
-<script>
+<script>${require('./estilos').SCRIPT_SEQUENCIA}
 const D = ${JSON.stringify(dados)};
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[x]));
@@ -122,6 +125,8 @@ if (window.lottie) anim = lottie.loadAnimation({ container: $('#polvo'), rendere
 else $('#polvo').innerHTML = '<img src="' + D.polvoPng + '">';
 
 let ultTitulo = '', ultTrecho = null, ultImgA = '', ultImgB = '';
+// endereço da imagem da cena no instante t (foto parada ou o quadro certo do estilo)
+const imagemEm = (cn, t) => cn.sequencia ? quadroDoEstilo(cn.sequencia, t) : cn.imagem;
 function renderAt(t) {
   const cenas = D.cenas;
   let ci = cenas.findIndex(x => t >= x.inicio && t < x.fim); if (ci < 0) ci = cenas.length - 1;
@@ -131,16 +136,17 @@ function renderAt(t) {
   // fundo: imagem em tela cheia, aproximando devagar e deslizando (cenas pares para um lado, ímpares para o outro)
   const anterior = cenas[ci - 1];
   const kb = (img, i, p) => { const lado = i % 2 ? -1 : 1;
+    img.style.width = (cenas[i].sequencia ? ${LARGURA} : ${ALTURA}) + 'px';   // foto natural é quadrada; o estilo já vem em pé (senão seria cortado e ampliado)
     img.style.transform = 'translate(-50%,-50%) translateX(' + (lado * 40 * p) + 'px) scale(' + (1.06 + 0.12 * p) + ')'; };
   const A = $('#bgA img'), B = $('#bgB img');
   if (!fechamento) {
-    if (cena.imagem !== ultImgB) { B.src = cena.imagem; ultImgB = cena.imagem; }
+    const daB = imagemEm(cena, t); if (daB !== ultImgB) { B.src = daB; ultImgB = daB; }
     kb(B, ci, (local / dur));
     const entra = ci === 0 ? 1 : sai(local / 0.35);
     // a cena nova entra deslizando por cima da anterior; o gancho entra com um "soco" de zoom
     $('#bgB').style.transform = ci === 0 ? 'scale(' + (1 + 0.18 * (1 - sai(local / 0.45))) + ')' : 'translateX(' + ((1 - entra) * ${LARGURA} * (ci % 2 ? -1 : 1)) + 'px)';
     if (anterior && anterior.imagem && entra < 1) {
-      if (anterior.imagem !== ultImgA) { A.src = anterior.imagem; ultImgA = anterior.imagem; }
+      const daA = imagemEm(anterior, t); if (daA !== ultImgA) { A.src = daA; ultImgA = daA; }
       $('#bgA').style.opacity = 1; kb(A, ci - 1, 1);
     } else $('#bgA').style.opacity = 0;
     $('#bgB').style.opacity = 1;
@@ -194,6 +200,8 @@ function renderAt(t) {
 
   // barra de progresso
   $('#barra i').style.width = (100 * limita(t / D.total)) + '%';
+  // imagem num estilo: só fotografa quando o quadro novo já carregou
+  if (cena.sequencia || (anterior && anterior.sequencia)) return Promise.all([A, B].map(i => i.src ? i.decode().catch(() => {}) : 0));
 }
 window.renderAt = renderAt;
 document.fonts.ready.then(() => { renderAt(0); document.body.dataset.pronto = '1'; });
