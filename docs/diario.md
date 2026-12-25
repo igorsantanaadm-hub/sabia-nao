@@ -199,5 +199,10 @@
 - Motivo: em 20/12, 7 imagens saíram com defeito. O palco não usa foto nem imagem gerada.
 - Ensaio local com 6 das 14 curiosidades de 20/12 e a voz reserva (Kokoro). Não rodou no Actions.
 
+## 25/12/2026 — [motor] filtro de assunto sério ampliado nos estilos
+- Pedido do Igor: o filtro só pegava morte e tragédia; "homem é baleado" ou "casos de câncer" podiam sair com bonecos coloridos.
+- `estilos.assuntoSerio` agora pega também violência, crime, doença, preconceito, desaparecimento, demissão em massa e fome. Nesses, só os estilos sóbrios da lista do canal.
+- Ficam de fora de propósito: "tiro de meta", "presa" (bicho), técnico demitido. Mesmo `robo/estilos.js` nos cinco canais. Teste novo.
+
 ## 25/12/2026 — Compilado de domingo com o visual novo LIGADO (ok do Igor)
 - `config.yml → semana.montagem: palco`, a partir de 27/12. Um vídeo longo por semana. Para voltar: `animada`. Se o palco falhar, sai no formato antigo sozinho.
