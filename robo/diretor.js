@@ -5,7 +5,11 @@
 // Quem chama entrega as funções: perguntar(sistema, texto, imagens) → JSON e fotografar(receitas) → [{ mime, base64 }].
 const { conferirReceita, figuras, HUMORES, TOM, CATALOGO: K } = require('./palco-receita');
 
-const instrucao = humores => `Você é diretor de animação de Shorts de curiosidades. Recebe um roteiro em cenas e inventa, para CADA cena, uma
+// regras = o que é só do canal (assunto, o que não pode); proibir.especiais = peças que nem são oferecidas à IA
+const instrucao = (humores, regras = '', proibir = {}) => { const fora = proibir.especiais || []; return TEXTO(humores).split('\n')
+  .filter(l => humores.length || !/^ "mascote":|^12\. MASCOTE/.test(l)).filter(l => !fora.some(x => l.startsWith('- ' + x + ' '))).join('\n')
+  .replace(/ ?· (balao|selo|termometro|multidao) [^·\n]*/g, (t, x) => (fora.includes(x) ? '' : t)).replace('|tentaculos', t => (humores.length ? t : '')) + (regras ? '\n\nREGRAS DESTE CANAL (valem mais que as de cima):\n' + regras : ''); };
+const TEXTO = humores => `Você é diretor de animação de Shorts de curiosidades. Recebe um roteiro em cenas e inventa, para CADA cena, uma
 pequena história visual que EXPLICA o que a fala diz. Quem assiste sem som tem que entender a ideia. Responda só JSON:
 {"cenas":[receita, receita, ...]} com uma receita por cena, na mesma ordem.
 
@@ -81,12 +85,12 @@ function variar(receitas, falas, humores = HUMORES) {
 
 // roteiro = { titulo, cenas: [{ fala, tela, sugestao? }] } (1ª = gancho, última = fechamento)
 // Devolve { receitas, relatorio }. relatorio.reserva lista as cenas que ficaram com a receita simples.
-async function dirigir(roteiro, { perguntar, fotografar = null, humores = HUMORES, evitar = [], recado = '' }) {
+async function dirigir(roteiro, { perguntar, fotografar = null, humores = HUMORES, evitar = [], recado = '', regras = '', proibir = {} }) {
   const falas = roteiro.cenas.map(c => c.fala), lista = Object.keys(figuras()).join(' ');
   const cenasTxt = roteiro.cenas.map((c, i) => `CENA ${i + 1}: fala "${c.fala}" | título na tela "${c.tela}"${TOM(c.fala) === 'serio' ? ' | FALA SÉRIA' : ''}${c.sugestao ? ` | ideia de imagem (opcional): ${c.sugestao}` : ''}${c.pedido ? ` | PEDIDO OBRIGATÓRIO para esta cena: mostre "${c.pedido}"` : ''}`).join('\n');
   const pedido = `FIGURAS DISPONÍVEIS:\n${lista}\n\n${evitar.length ? 'EVITE como cenário da primeira cena (usados nos últimos vídeos): ' + evitar.join(', ') + '\n\n' : ''}${recado ? 'RECADO DO REVISOR sobre a versão anterior deste vídeo (resolva):\n' + recado + '\n\n' : ''}ROTEIRO "${roteiro.titulo}":\n${cenasTxt}`;
-  const rel = { pedidos: 0, consertos: [], notas: [], refeitas: [], reserva: [] }, sis = instrucao(humores);
-  const conf = (r, i) => conferirReceita(r, falas[i], { primeira: i === 0, humores, tela: roteiro.cenas[i].tela });
+  const rel = { pedidos: 0, consertos: [], notas: [], refeitas: [], reserva: [] }, sis = instrucao(humores, regras, proibir);
+  const conf = (r, i) => conferirReceita(r, falas[i], { primeira: i === 0, humores, tela: roteiro.cenas[i].tela, proibir });
   const pedir = async (...a) => { rel.pedidos++; return perguntar(...a); };
   let cenas = null;
   try {

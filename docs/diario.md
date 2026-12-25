@@ -213,6 +213,11 @@
 - Gemini recusou muitos pedidos (429). Se for a cota do DIA, o robô agora passa direto para o modelo reserva, sem esperar ~1min40 por pedido. O log também passa a dizer.
 - Resposta quebrada da IA: até 5 tentativas por lote (dois lotes tinham chegado à 3ª, que era a última).
 
+## 2026-12-25 — Palco: o "mil" que faltava e regras por canal **[motor]**
+- O visual do vídeo longo foi para Giro 60, VARzeiro e E Você? (`robo/longo` de lá). `palco-receita.js` e `diretor.js` continuam iguais aos da fábrica.
+- Conserto que vale aqui: contador com "265" numa fala de "duzentos e sessenta e cinco mil" agora mostra "265 mil".
+- O diretor aceita regras e peças proibidas por canal; aqui nada muda (o texto enviado à IA é o mesmo).
+
 ## 25/12/2026 — Sabia Não alterna entre o palco e os estilos visuais (pedido do Igor)
 - Com `montagem: palco`, os estilos do rodízio (bonecos, desenho animado, peças 3D, cordel, pixel...) só apareciam quando o palco falhava.
 - Novo valor `config.yml → montagem: alternar`: um vídeo no palco, o seguinte num estilo do rodízio (`producao.montagemDaVez`). Refazer mantém a montagem da pauta.
