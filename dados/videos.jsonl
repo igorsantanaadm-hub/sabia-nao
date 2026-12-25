@@ -401,3 +401,5 @@
 {"video_id":"S261221-2","data":"2026-12-25T13:22:06.215Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-27T13:00:00.000Z","titulo":"Por que o bocejo é contagioso?"}
 {"video_id":"S261225-1","data":"2026-12-25T16:36:28.634Z","status":"aguardando_aprovacao","categoria":"animais","duracao":29.666667,"gancho":"O castor tem dentes com ferro de verdade.","titulo":"Por que os dentes do castor são laranjas?","cenas":4,"imagens":0,"minutos_producao":4.1,"trilha":"propria-alegre.mp3"}
 {"video_id":"S261225-1","data":"2026-12-25T16:36:28.647Z","status":"aprovado","titulo":"Por que os dentes do castor são laranjas?","duracao":29.666667,"categoria":"animais"}
+{"video_id":"S261225-2","data":"2026-12-25T16:39:44.328Z","status":"aguardando_aprovacao","categoria":"objetos do dia a dia","duracao":21.666667,"gancho":"O dinheiro que você usa não é papel!","titulo":"De que é feito o dinheiro?","cenas":4,"imagens":0,"minutos_producao":2.2,"trilha":"propria-espaco.mp3"}
+{"video_id":"S261225-2","data":"2026-12-25T16:39:44.338Z","status":"aprovado","titulo":"De que é feito o dinheiro?","duracao":21.666667,"categoria":"objetos do dia a dia"}

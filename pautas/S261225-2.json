@@ -1,7 +1,7 @@
 {
   "id": "S261225-2",
   "criada_em": "2026-12-25T16:28:43.036Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "O papel moeda de algodão",
   "categoria": "objetos do dia a dia",
   "nota": 8.3,
@@ -179,6 +179,18 @@
     {
       "ts": "2026-12-25T16:31:24.139Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-25T16:39:44.327Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-25T16:39:44.338Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-25T16:39:44.340Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -192,5 +204,71 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-25T16:31:24.138Z",
-  "producao_pedida": "2026-12-25T16:31:24.138Z"
+  "producao_pedida": "2026-12-25T16:31:24.138Z",
+  "serie_numero": 6,
+  "video": {
+    "produzido_em": "2026-12-25T16:39:44.327Z",
+    "duracao": 21.666667,
+    "tamanho_mb": 5,
+    "file_id": "BAACAgEAAxkDAAICX2sunE8ziTBnoRDg7W5QSsJV610QAAKNCAACBslxRbQAAYcebAl09D0E",
+    "telegram_msg": 607,
+    "prompts": [
+      "Cédulas de dinheiro aparecem sobre uma mesa em close, mostrando que são diferentes de folhas comuns",
+      "Uma folha de papel comum aparece representando a ideia errada que as pessoas têm",
+      "Um carimbo vermelho com sinal de erro aparece para desmentir a crença popular",
+      "Algodão aparece representando a verdadeira matéria-prima das notas de dinheiro",
+      "Uma nota de dinheiro real dobra e resiste, mostrando que e diferente do papel",
+      "Uma lupa gigante examina bem de perto a textura de uma cédula de dinheiro"
+    ],
+    "minutos_producao": 2.2,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "cozinha",
+      "sugestoes": [
+        "A close up of various banknotes resting on a wooden table, sharp focus",
+        "A close up of a sheet of standard paper on a desk",
+        "A red stamp with a cross symbol on a plain background",
+        "Raw cotton bolls and flax fibers placed side by side on a rustic wooden board",
+        "A durable banknote resting flat on a wooden surface, macro photography, realistic",
+        ""
+      ],
+      "ideias": [
+        "Cédulas de dinheiro aparecem sobre uma mesa em close, mostrando que são diferentes de folhas comuns",
+        "Uma folha de papel comum aparece representando a ideia errada que as pessoas têm",
+        "Um carimbo vermelho com sinal de erro aparece para desmentir a crença popular",
+        "Algodão aparece representando a verdadeira matéria-prima das notas de dinheiro",
+        "Uma nota de dinheiro real dobra e resiste, mostrando que e diferente do papel",
+        "Uma lupa gigante examina bem de perto a textura de uma cédula de dinheiro"
+      ],
+      "notas": [
+        9,
+        9,
+        9,
+        9,
+        5,
+        9
+      ],
+      "pedidos_ia": 3
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-25T16:39:44.338Z"
+  },
+  "mensagens": [
+    607
+  ]
 }
