@@ -1946,8 +1946,24 @@ async function testeCenasSemIA() {
   n++; console.log('✅ cenas: sem IA (ou com a IA fora do ar) a cena sai das palavras da fala, e dois assuntos dão cenas diferentes');
 }
 
+// 25/12/2026: nada de tela preta no começo/fim, e o título do gancho já nasce na tela (quadro 0 = capa nas redes)
+async function testeAberturaPronta() {
+  const an = require('./animacao'), video = require('./video');
+  assert.ok(!/fade/.test(video.filtroImagem()), 'a imagem não escurece no começo nem no fim');
+  const html = an.htmlFilme(an.montarFilme([{ tipo: 'gancho', cena: -1, tela: 'Peixe com *3* corações', legenda: 'um peixe', duracao: 2 }], ['/nao/existe.png'], {}));
+  let nav; try { nav = await require('./visual').abrirNavegador(); } catch (e) { console.log('   (sem Chrome aqui: a abertura é conferida no GitHub)'); return; }
+  try {
+    const p = await nav.newPage({ viewport: { width: 1080, height: 1920 } });
+    await p.setContent(html); await p.waitForFunction(() => document.body.dataset.pronto === '1', null, { timeout: 30000 });
+    const t = await p.evaluate(() => { const el = document.querySelector('#titulo'); return [Number(getComputedStyle(el).opacity), el.textContent]; });
+    assert.ok(t[0] === 1 && /3 corações/.test(t[1]), 'título pronto no quadro 0: ' + t);
+  } finally { await nav.close(); }
+  n++; console.log('✅ vídeo: título pronto no quadro 0 e sem escurecer');
+}
+
 // 22/12/2026: vídeo pronto e aprovado não se perde porque o Telegram caiu
 async function testeVideoSemTelegram() {
+  await testeAberturaPronta();
   await testeCenasSemIA();
   const caiu = async () => { throw new Error('Telegram (sendVideo): sem conexão (fetch failed)'); };
   assert.deepStrictEqual(await c.videoNoTelegram({}, 'v.mp4', true, caiu), {}, 'aprovado pelo editor: o vídeo segue');

@@ -143,7 +143,7 @@ async function produzir(reg, blocos, narr, pasta, cfg, opcoes = {}) {
   fs.writeFileSync(lista, partes.map(a => "file '" + a + "'").join('\n') + '\n');
   execFileSync('ffmpeg', ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lista, '-c', 'copy', semSom]);
   const video = require('./video'), trilha = opcoes.semTrilha ? null : video.acharTrilha();
-  const mp4 = video.finalizar(semSom, narr.audios.map(a => a.destino), pasta, path.join(pasta, reg.id + '-16x9.mp4'), trilha, { semFade: true });
+  const mp4 = video.finalizar(semSom, narr.audios.map(a => a.destino), pasta, path.join(pasta, reg.id + '-16x9.mp4'), trilha);
   // imagem limpa (sem letras) da primeira curiosidade, para a capa
   const foto = path.join(pasta, 'capa'); await P.fotografar(html([cenaDaCapa(cenas)], caps, { limpo: true }), [2], foto, 'c', undefined, TELA);
   return { mp4, montagem: 'palco', voz: narr.motor, trilha: trilha && trilha.info, checagem: conferir(mp4, total), imagens: [path.join(foto, 'c00000.jpg')], avisosImagem: [], fotosBanco: [], receitas, caps,
