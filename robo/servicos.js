@@ -43,13 +43,15 @@ async function gemini(cfg, sistema, pedido, schema, _temperatura, rotulo, anexos
           throw new Error(rotulo + ': a resposta da IA não veio em JSON');
         }
       }
-      ultimo = modelo + ': HTTP ' + resp.status + ' ' + (await resp.text()).slice(0, 300);
+      const erro = await resp.text(), acabouHoje = resp.status === 429 && cotas.ehCotaDiariaGoogle(erro);   // o "PerDay" vem no fim do texto do Google
+      ultimo = modelo + ': HTTP ' + resp.status + ' ' + erro.slice(0, 300);
       if (resp.status === 429 && cotas.ehCotaDiariaGoogle(ultimo)) cotas.esgotou('gemini', contaGemini());   // acabou a cota do dia
       if (resp.status === 400 || resp.status === 403) {
         if (/API key|API_KEY|PERMISSION_DENIED/i.test(ultimo)) throw new Error(rotulo + ': ' + ultimo + ' → confira o segredo GEMINI_API_KEY');
         break;   // pedido recusado por este modelo: tenta o reserva
       }
       if (resp.status === 404) { ultimo += ' → o modelo "' + modelo + '" do config.yml não existe mais; troque por um atual'; break; }
+      if (acabouHoje && modelo !== modelos[modelos.length - 1]) { c.log(rotulo, modelo + ': acabou a cota de hoje deste modelo'); break; }   // esperar não adianta: vai direto para o reserva
       if ([429, 500, 502, 503, 504].includes(resp.status) && t < 3) { c.log(rotulo, modelo, 'tentativa', t, 'falhou (' + resp.status + '), esperando'); await c.dormir(30000 * t); continue; }
       break;
     }
