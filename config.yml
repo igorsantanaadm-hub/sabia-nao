@@ -61,7 +61,8 @@ palavras_de_livro:
 duracao_min_seg: 25               # decisão de 25/11: entre 25 e 45 s, para caber o "por quê"
 duracao_max_seg: 45
 legenda_palavra: true             # legenda palavra por palavra (karaokê); false = em blocos, como antes de 26/11
-montagem: palco                  # ligado em 24/12 (Igor), depois da prova. Para voltar ao de antes: animada
+montagem: alternar               # 25/12 (Igor): um vídeo no "palco", o seguinte num dos estilos visuais (lista lá embaixo, em "estilos")
+                                  # Para ficar só num: palco ou animada
                                   # "animada" = formato novo (imagem em tela cheia, polvo animado, barra); teste antes com o workflow "Prova da montagem"
                                   # "palco" (24/12) = cenas desenhadas pela IA a partir do roteiro, sem foto nem imagem gerada; se falhar, sai na animada.
                                   # Teste antes com o workflow "Prova da montagem" (não publica nada)

@@ -207,3 +207,9 @@
 - Capa corrigida: era um quadro do vídeo (verme cortado, cérebro virou um risco). Agora é só a figura principal da 1ª curiosidade, parada (`cenaDaCapa`).
 - Gemini recusou muitos pedidos (429). Se for a cota do DIA, o robô agora passa direto para o modelo reserva, sem esperar ~1min40 por pedido. O log também passa a dizer.
 - Resposta quebrada da IA: até 5 tentativas por lote (dois lotes tinham chegado à 3ª, que era a última).
+
+## 25/12/2026 — Sabia Não alterna entre o palco e os estilos visuais (pedido do Igor)
+- Com `montagem: palco`, os estilos do rodízio (bonecos, desenho animado, peças 3D, cordel, pixel...) só apareciam quando o palco falhava.
+- Novo valor `config.yml → montagem: alternar`: um vídeo no palco, o seguinte num estilo do rodízio (`producao.montagemDaVez`). Refazer mantém a montagem da pauta.
+- Os vídeos de estilo voltam a gastar a cota de imagens da Cloudflare. Sem cota, a vez passa para o palco, e a produção não para.
+- O compilado de domingo não muda (`semana.montagem`). Para voltar: `montagem: palco`. Teste novo. Ainda não rodou no Actions.
