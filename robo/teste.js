@@ -1070,6 +1070,61 @@ t('montagem animada: cenas, trechos de legenda, palavras com tempo e polvo por c
   assert.ok(an.htmlFilme(f).includes('Arquivo Bicho #2'));
 });
 
+// ================================================================== montagem palco (24/12/2026)
+const PR = require('./palco-receita'), pal = require('./palco'), sin = require('./sincronia'), dir = require('./diretor');
+const receitaBoa = { cenario: 'dia', elementos: [{ id: 'a', peca: 'sloth', x: 50, tam: 40 }], passagem: 'onda', mascote: { humor: 'curioso', depois: 'surpreso' } };
+const palavras = (txt, passo = 0.4) => txt.split(' ').map((p, i) => ({ p, ini: i * passo, fim: (i + 1) * passo - 0.05 }));
+
+t('palco: receita quebrada nunca derruba, e número que ninguém falou não vai para a tela', () => {
+  for (const x of [null, {}, 'x', { elementos: 3 }, { elementos: [{ peca: 'blorg' }] }]) assert.ok(PR.conferirReceita(x, 'O polvo tem três corações.').problemas.length);
+  assert.deepStrictEqual(PR.numerosInventados(['1815'], 'Em mil oitocentos e quinze, o vulcão'), []);
+  assert.deepStrictEqual(PR.numerosInventados(['17.000 poros'], 'entre sete mil e dezessete mil.'), []);
+  assert.deepStrictEqual(PR.numerosInventados(['1932'], 'Em mil oitocentos e quinze'), ['1932']);
+  const r = PR.conferirReceita({ cenario: 'dia', elementos: [{ id: 'a', peca: 'sloth', x: 30, tam: 30 }, { id: 'c', especial: 'calendario', texto: '1999', x: 70, tam: 30 }] }, 'Uma vez por semana.');
+  assert.strictEqual(r.receita.elementos.length, 1); assert.ok(r.problemas.some(p => /1999/.test(p)));
+});
+t('palco: em fala séria não entra figura alegre nem polvo rindo', () => {
+  const r = PR.conferirReceita({ cenario: 'dia', elementos: [{ id: 'a', peca: 'sloth', x: 30, tam: 30 }, { id: 'b', peca: 'party-popper', x: 70, tam: 30 }], efeitos: [{ tipo: 'confete' }], mascote: { humor: 'rindo', depois: 'animado' } }, 'Uma grande parcela da mortalidade delas acontece aqui.');
+  assert.deepStrictEqual(r.receita.elementos.map(e => e.peca), ['sloth']); assert.strictEqual(r.receita.efeitos.length, 0);
+  assert.ok(!['rindo', 'animado'].includes(r.receita.mascote.humor) && !['rindo', 'animado'].includes(r.receita.mascote.depois));
+  assert.strictEqual(PR.TOM('O polvo tem três corações.'), 'leve');
+});
+t('palco: fórmula do gás só aparece se a fala disser o nome dele', () => {
+  const g = f => PR.conferirReceita({ cenario: 'dia', elementos: [{ id: 'g', especial: 'gas', gas: 'oxigenio', x: 50, tam: 30 }] }, f).receita.elementos[0].texto;
+  assert.strictEqual(g('O oxigênio entra.'), 'O₂'); assert.strictEqual(g('Ele respira fundo.'), undefined);
+});
+t('palco: polvo não repete a dupla de humores nem a passagem em cenas seguidas', () => {
+  const rs = Array.from({ length: 6 }, () => PR.conferirReceita(receitaBoa, 'O polvo tem três corações.').receita); dir.variar(rs, Array(6).fill('O polvo tem três corações.'));
+  for (let i = 1; i < 6; i++) { assert.notStrictEqual(rs[i].passagem, rs[i - 1].passagem); assert.notStrictEqual(rs[i].mascote.depois, rs[i - 1].mascote.depois); assert.notStrictEqual(rs[i].mascote.humor, rs[i].mascote.depois); }
+});
+t('sincronia: a pausa cai na pontuação, as palavras vêm em ordem e cobrem a fala toda', () => {
+  const h = sin.encaixar('Um ovo parece fechado, mas não é.'.split(' '), { ini: 0.2, fim: 3.2, pausas: [{ a: 1.7, b: 2.2 }] });
+  assert.strictEqual(h.length, 7); assert.ok(Math.abs(h[3].fim - 1.7) < 0.01 && Math.abs(h[4].ini - 2.2) < 0.01, JSON.stringify(h));
+  for (let i = 1; i < 7; i++) assert.ok(h[i].ini >= h[i - 1].fim - 0.002); assert.ok(Math.abs(h[0].ini - 0.2) < 0.01 && Math.abs(h[6].fim - 3.2) < 0.01);
+  // volume: silêncio, fala, pausa, fala
+  const s = sin.acharPausas([].concat(Array(20).fill(0.001), Array(60).fill(0.2), Array(30).fill(0.001), Array(60).fill(0.2), Array(10).fill(0.001)));
+  assert.strictEqual(s.pausas.length, 1); assert.ok(Math.abs(s.pausas[0].a - 0.8) < 0.05 && Math.abs(s.pausas[0].b - 1.1) < 0.05);
+});
+t('palco: legenda tem todas as palavras, na ordem, em pedaços curtos', () => {
+  const w = palavras('A casca de um ovo de galinha comum tem milhares de poros microscópicos.'), l = pal.legendas(w);
+  assert.strictEqual(l.flatMap(x => x.w.map(y => y.p)).join(' '), w.map(x => x.p).join(' ')); assert.ok(l.every(x => x.w.length <= 5));
+  for (let i = 1; i < l.length; i++) assert.ok(l[i].ini >= l[i - 1].fim - 1e-9);
+});
+t('palco: roteiro vira linha do tempo sem buraco, e "cena 2: ..." vira pedido obrigatório', () => {
+  const blocos = pr.montarBlocos(roteiroBom), linha = pal.linhaDoTempo(blocos, blocos.map(() => 4), blocos.map(b => palavras(b.texto, 0.2)));
+  for (let i = 1; i < linha.length; i++) assert.ok(Math.abs(linha[i].ini - linha[i - 1].ini - linha[i - 1].dur) < 1e-9);
+  const pauta = { roteiro: JSON.parse(JSON.stringify(roteiroBom)) }, a = pal.roteiroDoDiretor(pauta, linha);
+  assert.ok(a.cenas.every(x => !x.pedido)); pauta.video = { palco: { sugestoes: a.sugestoes } };
+  require('./cliques').trocarImagem(pauta, 'cena 2: um micro-ondas antigo'); const b = pal.roteiroDoDiretor(pauta, linha);
+  assert.deepStrictEqual(b.cenas.map(x => x.pedido).filter(Boolean), ['um micro-ondas antigo']);
+  const cenas = pal.prepararCenas(linha, blocos.map(() => receitaBoa)); assert.ok(cenas[0].receita.primeira && cenas[cenas.length - 1].receita.ultima);
+  assert.ok(pal.html(cenas, { serie: 'Arquivo Bicho #2' }).includes('Arquivo Bicho #2'));
+});
+t('palco: ligado no config, a falta de cota de imagens não segura a produção; desligado, segura', () => {
+  const agora = Date.parse('2026-12-24T12:00:00Z'); assert.strictEqual(pr.cotaPausada(agora, { montagem: 'palco' }), null);
+  assert.ok(['animada', 'palco'].includes(cfg.montagem), 'config.yml → montagem');
+});
+
 // Testes que esperam (async): a conferência das imagens, com gerador e conferente de mentira (sem internet)
 // ================================================================== agente revisor (07/12/2026)
 const rv = require('./revisor');

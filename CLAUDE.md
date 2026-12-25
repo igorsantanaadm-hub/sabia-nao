@@ -47,6 +47,8 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 - **MP4 nunca no repo.** Fica no Telegram (`file_id`) e, no lote semanal, como artefato do Actions.
 - Node 22. Dependências mínimas. FFmpeg pela linha de comando. Playwright para cenas (e para gerar PDF no futuro).
 - `config.yml` editável pelo site do GitHub: categorias, nº de pautas, edições (10h/19h), agenda, revisor, palavras proibidas, modelo da IA.
+- **Montagens** (`config.yml → montagem`): `animada` (imagens, a de hoje) e `palco` (24/12, desligada: cenas desenhadas pela IA, `robo/palco.js`).
+  `palco-kit.js`, `palco-polvo.js`, `palco-receita.js`, `palco-figuras.txt` e `diretor.js` são cópias da `fabrica` (pasta `motor/`): mude lá e copie.
 - **Agente revisor** (`robo/revisor.js`, portado do Giro 60): pautas (`pautas.js`/`encomenda.js`), vídeo (`producao.js`, o
   Gemini assiste o MP4; sem reserva Groq aqui). **Agenda automática** (`agenda.planoAgenda` + `cliques.completarAgenda`).
 

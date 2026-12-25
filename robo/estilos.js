@@ -145,6 +145,22 @@ async function sequenciaDoVideo(pag, arquivo, estilo, pasta, nome, o) {
 const podeAdaptar = f => !!f && f.banco !== 'agencias' && f.tipo !== 'materia' && !f.materia;
 // Cores, fonte e faixa livre de texto do canal (config.yml → estilos → cena), para os estilos que criam a cena
 const daCena = o => { const e = (o.cfg || {}).estilos || {}, k = e.cena || {}; return Object.assign({}, o, { cores: k.cores, foco: k.foco, neutro: !!k.neutro, segundos: Number(k.segundos) || undefined }); };
+// Notícia em cartão de texto (25/12/2026, pedido do Igor): com um estilo que CRIA a cena, ela também ganha desenho.
+// Só o cartão simples; o de modelo (cartao.desenho, com dados) fica. Devolve os índices: se o estilo falhar, devolverCartoes.
+function cartoesParaCena(estilo, fotos, cartoes, quantas, pasta) {
+  if (!(CATALOGO[estilo] || {}).cria) return [];
+  return cartoes.map((k, i) => i).filter(i => cartoes[i] && !cartoes[i].desenho && !(fotos[i] || []).length).map(i => {
+    fotos[i] = Array.from({ length: Math.max(1, quantas(i) || 1) }, (_, n) => {
+      const arquivo = path.join(pasta, 'cartao' + i + '-' + n + '.txt'); fs.writeFileSync(arquivo, '');   // só marca o lugar: a cena é criada pela fala
+      return { arquivo, credito: '' };
+    });
+    return i;
+  });
+}
+// Deu certo: sai o cartão e entra a cena. Falhou: some o marcador e o cartão continua.
+function fecharCartoes(indices, estilo, fotos, cartoes) {
+  indices.forEach(i => { if ((CATALOGO[estilo] || {}).cria) cartoes[i] = null; else fotos[i] = []; });
+}
 async function estilizarFotos(fotos, estilo, pasta, opcoes = {}) {
   const cria = !!(CATALOGO[estilo] || {}).cria;   // cena nova não usa a foto: vale também no lugar da foto de agência
   const lista = [...new Set((fotos || []).filter(f => (cria ? !!f : podeAdaptar(f)) && f.arquivo && fs.existsSync(f.arquivo)))];
@@ -208,4 +224,4 @@ function quadroDoEstilo(s,t){ let k=Math.max(0,Math.floor((t-(s.inicio||0))*s.fp
 function aplicarSequencias(SEQ,t){ return Promise.all([...document.querySelectorAll('img[data-seq]')].map(im=>{ const s=SEQ[+im.dataset.seq]; if(!s) return null;
   const q=quadroDoEstilo(s,t); if(im.dataset.q===q) return null; im.dataset.q=q; im.src=q; return im.decode().catch(()=>{}); })); }`;
 
-module.exports = { CATALOGO, FPS, escolher, rodizio, decidir, textoDaPauta, avisoAoRevisor, usadosNasPautas, nomeDoEstilo, creditoModificado, estilizarImagem, estilizarFotos, podeAdaptar, clipeDaSequencia, inicioDaSequencia, CSS_ESTILO, SCRIPT_SEQUENCIA, TRISTE, semente };
+module.exports = { cartoesParaCena, fecharCartoes, CATALOGO, FPS, escolher, rodizio, decidir, textoDaPauta, avisoAoRevisor, usadosNasPautas, nomeDoEstilo, creditoModificado, estilizarImagem, estilizarFotos, podeAdaptar, clipeDaSequencia, inicioDaSequencia, CSS_ESTILO, SCRIPT_SEQUENCIA, TRISTE, semente };

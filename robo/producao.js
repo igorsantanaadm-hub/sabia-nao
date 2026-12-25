@@ -120,14 +120,26 @@ async function narrarEmPartes(blocos, cfg, pasta, porVez) {
 
 // ------------------------------------------------------------------ principal
 // opcoes (todas opcionais): imagensProntas { índice: arquivo } · fotosProntas { índice: crédito da foto pronta }
-// · blocosPorVoz (narração em partes, vídeo longo) · semAcervo · semTrilha · montagem
+// · narracao (já gravada: { audios, motor }) · perguntar (IA de mentira, nos testes) · blocosPorVoz (narração em partes, vídeo longo) · semAcervo · semTrilha · montagem
 async function produzir(pauta, pasta, opcoes = {}) {
   const k = pauta.roteiro;
   const blocos = montarBlocos(k);
 
   // 1. narração: uma gravação por bloco (define a duração de tudo)
   c.log('1/4 narração: ' + blocos.length + ' blocos');
-  const narr = opcoes.blocosPorVoz ? await narrarEmPartes(blocos, c.lerConfig(), pasta, opcoes.blocosPorVoz) : await voz.gerar(blocos, c.lerConfig(), pasta);
+  const narr = opcoes.narracao || (opcoes.blocosPorVoz ? await narrarEmPartes(blocos, c.lerConfig(), pasta, opcoes.blocosPorVoz) : await voz.gerar(blocos, c.lerConfig(), pasta));
+  const serie = k.serie && pauta.serie_numero ? k.serie + ' #' + pauta.serie_numero : '';
+
+  // montagem PALCO (24/12): cenas desenhadas pela IA a partir do roteiro, sem imagem gerada. Só no Short (o compilado da semana
+  // continua com as imagens). Se falhar, segue para a montagem animada com a MESMA narração: o vídeo não deixa de sair.
+  let montagem = opcoes.montagem || c.lerConfig().montagem, avisoPalco = '';
+  if (montagem === 'palco') {
+    montagem = 'animada';
+    if (!opcoes.blocosPorVoz) try {
+      return await require('./palco').produzir(pauta, blocos, narr, pasta, c.lerConfig(), { serie, semTrilha: opcoes.semTrilha, perguntar: opcoes.perguntar,
+        recentes: require('./palco').cenariosRecentes(lerPautas(), pauta.id) });
+    } catch (e) { avisoPalco = 'palco falhou, saiu na montagem animada: ' + String(e.message).slice(0, 200); c.log(avisoPalco); }
+  }
   const frases = [];
   blocos.forEach((b, i) => {
     const durs = voz.repartirDuracao(b.frases.map(f => f.texto), narr.audios[i].duracao);
@@ -141,7 +153,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // se a IA não acertar, entra uma foto de banco em domínio público (Openverse), também conferida.
   // sem pedido de texto escrito: o gerador erra número e letra, e o texto certo já vai por cima (11/12, S261121-1)
   const semTexto = require('./revisor').semTextoNaImagem;
-  const animada = (opcoes.montagem || c.lerConfig().montagem) === 'animada';
+  const animada = montagem === 'animada';
   const prompts = [r.promptGancho(k)].concat((k.cenas || []).map(x => r.promptCena(k, x.imagem_prompt))).map(semTexto);
   const imagens = [];
   const avisosImagem = [];   // imagens que continuaram com defeito depois de todas as tentativas
@@ -188,10 +200,9 @@ async function produzir(pauta, pasta, opcoes = {}) {
     }
   }
   const imagemDoSegmento = s => s.tipo === 'gancho' ? imagens[0] : imagens[Math.min(s.cena + 1, imagens.length - 1)];
-  const serie = k.serie && pauta.serie_numero ? k.serie + ' #' + pauta.serie_numero : '';
 
   // montagem ANIMADA (prova de 27/11): config.yml → montagem: animada, ou opcoes.montagem = 'animada'
-  if (animada) {
+  if (montagem === 'animada') {
     const anim = require('./animacao');
     const filme = anim.montarFilme(segs, imagens, { serie, sequencias });
     c.log('3/4 quadros: ' + Math.ceil(filme.total * anim.FPS) + ' (' + filme.total.toFixed(1) + ' s)');
@@ -199,7 +210,7 @@ async function produzir(pauta, pasta, opcoes = {}) {
     c.log('4/4 montagem');
     const trilha = opcoes.semTrilha ? null : video.acharTrilha();
     const mp4 = video.montarDeQuadros(q.padrao, narr.audios.map(a => a.destino), pasta, path.join(pasta, pauta.id + '.mp4'), trilha);
-    return { mp4, segs, frases, prompts, imagens, avisosImagem, fotosBanco, voz: narr.motor, trilha: trilha && trilha.info, montagem: 'animada',
+    return { mp4, segs, frases, prompts, imagens, avisosImagem, fotosBanco, voz: narr.motor, trilha: trilha && trilha.info, montagem: 'animada', avisoPalco,
       checagem: video.conferir(mp4, c.lerConfig()) };
   }
 
@@ -282,6 +293,7 @@ function pausaDaCota(estado, agora, horas) {
 function cotaPausada(agora = Date.now(), cfg = c.lerConfig()) {
   // 10/12: com a reserva do Gemini ligada (imagem_reserva_modelo), a falta de cota da Cloudflare não pausa a produção
   if (String(cfg.imagem_reserva_modelo || '').trim()) return null;
+  if (cfg.montagem === 'palco') return null;   // o palco não usa imagem gerada
   return pausaDaCota(c.lerJson(ARQ_COTA, null), agora, cfg.pausa_cota_imagens_horas);
 }
 // grava a falta de cota; diz se é preciso avisar no Telegram (só 1 aviso a cada 24 h)
@@ -348,7 +360,7 @@ async function principal() {
     let decisao = null;
     if (modoRev !== 'desligado') {
       c.log('revisor: assistindo o vídeo');
-      const visao = await rv.assistirVideo(cfg, pauta, res.mp4, res.segs);
+      const visao = await rv.assistirVideo(cfg, pauta, res.mp4, res.segs, res.montagem);
       decisao = rv.decidirVideo(pauta, res, cfg, visao);
       c.log('revisor do vídeo: ' + decisao.acao + (decisao.motivos.length ? ' — ' + decisao.motivos.join(' | ').slice(0, 300) : ''));
     }
@@ -404,7 +416,7 @@ async function principal() {
     pauta.video = {
       produzido_em: new Date().toISOString(), duracao: res.checagem.duracao, tamanho_mb: res.checagem.tamanho_mb,
       file_id: msg.video && msg.video.file_id, telegram_msg: msg.message_id, prompts: res.prompts,
-      minutos_producao: Number(minutos), voz: res.voz, trilha: res.trilha || null, problemas: res.checagem.problemas, avisos_fabrica: res.checagem.avisos || [], avisos_imagem: res.avisosImagem || [], fotos_banco: res.fotosBanco || [], versao: (pauta.video ? pauta.video.versao : 0) + 1,
+      minutos_producao: Number(minutos), voz: res.voz, trilha: res.trilha || null, problemas: res.checagem.problemas, avisos_fabrica: res.checagem.avisos || [], avisos_imagem: res.avisosImagem || [], montagem: res.montagem || '', palco: res.palco, aviso_palco: res.avisoPalco || undefined, fotos_banco: res.fotosBanco || [], versao: (pauta.video ? pauta.video.versao : 0) + 1,
     };
     if (msg.message_id) (pauta.mensagens = pauta.mensagens || []).push(msg.message_id);
     (pauta.historico = pauta.historico || []).push({ ts: new Date().toISOString(), acao: 'vídeo produzido' });

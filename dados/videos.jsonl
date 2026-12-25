@@ -392,3 +392,6 @@
 {"video_id":"S261220-2","data":"2026-12-24T13:22:04.600Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-26T13:00:00.000Z","titulo":"A curiosa origem das batatas chips"}
 {"video_id":"S261224-1","data":"2026-12-24T16:31:09.501Z","status":"aguardando_aprovacao","categoria":"objetos do dia a dia","duracao":22.8,"gancho":"Essa árvore produz rolhas sem morrer.","titulo":"De onde vem a rolha do vinho?","cenas":3,"imagens":4,"minutos_producao":3.8,"trilha":"propria-saltitante.mp3"}
 {"video_id":"S261224-1","data":"2026-12-24T16:31:09.516Z","status":"aprovado","titulo":"De onde vem a rolha do vinho?","duracao":22.8,"categoria":"objetos do dia a dia"}
+{"video_id":"S261219-2","data":"2026-12-24T22:00:51.803Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DhWOdphtTZo/","agendada":true,"titulo":"O peixe que tem paladar no corpo todo!"}
+{"video_id":"S261219-2","data":"2026-12-24T22:01:02.837Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/2299355813944972/","agendada":true,"titulo":"O peixe que tem paladar no corpo todo!"}
+{"video_id":"S261221-1","data":"2026-12-24T22:01:07.811Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-26T22:00:00.000Z","titulo":"Qual é o cheiro do espaço?"}

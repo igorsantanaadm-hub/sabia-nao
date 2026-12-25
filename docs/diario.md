@@ -177,3 +177,9 @@
 - Pedido do Igor: estilo é código no robô, não cena pronta. Três estilos novos (`robo/encena/`) criam uma cena NOVA pela fala de cada parte: bonecos em cenário 3D, desenho animado e peças 3D (painel, dominó, balança, contador, mergulho, placar).
 - 1 pedido de IA grátis por vídeo; o código confere a receita (texto na tela só se estiver no roteiro). IA fora do ar: a cena sai pelas palavras da fala. Leva menos de 1 min por 2 cenas.
 - Notícia triste não usa esses estilos. Falhou: fotos naturais. Cores e faixa livre de texto: `config.yml` → `estilos` → `cena`.
+
+## 24/12/2026 — Montagem "palco": cenas desenhadas pela IA a partir do roteiro (DESLIGADA; pedido do Igor)
+- Novo valor em `config.yml → montagem: palco`. A IA escreve a receita de cada cena, olha as fotos e refaz as fracas (`diretor.js`); o robô desenha (`palco.js`). Não gasta a Cloudflare. Falhou? Sai na `animada`, com a mesma narração.
+- Travas novas em código: figura alegre em fala séria, número que ninguém falou, fórmula de gás sem o nome na fala. Polvo em partes, com 9 humores e boca que segue a voz.
+- `sincronia.js` ouve a narração e acha as pausas para acertar a hora de cada palavra. Só o palco usa. O compilado da semana segue na `animada`.
+- Testar com o workflow "Prova da montagem" (vai só para o Telegram). Ainda não rodou no servidor: o ensaio foi local, com a narração de vídeos já publicados.
