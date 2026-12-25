@@ -198,3 +198,6 @@
 - Liga em `config.yml → semana.montagem: palco`. Se falhar, sai no formato de sempre com a mesma narração. Teste: "Compilado da semana" → Run workflow → "Só testar" + `palco`.
 - Motivo: em 20/12, 7 imagens saíram com defeito. O palco não usa foto nem imagem gerada.
 - Ensaio local com 6 das 14 curiosidades de 20/12 e a voz reserva (Kokoro). Não rodou no Actions.
+
+## 25/12/2026 — Compilado de domingo com o visual novo LIGADO (ok do Igor)
+- `config.yml → semana.montagem: palco`, a partir de 27/12. Um vídeo longo por semana. Para voltar: `animada`. Se o palco falhar, sai no formato antigo sozinho.
