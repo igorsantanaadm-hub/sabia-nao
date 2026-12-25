@@ -192,3 +192,9 @@
 ## 24/12/2026 — Palco: foto da última cena sem o começo do vídeo por cima
 - Na olhada das cenas, a última foto caía na emenda do fim com o começo e a IA refazia uma cena boa (prova da S261223-2, nota 5).
 - `palco.instantesDasFotos` para a foto antes da emenda. Teste novo. O vídeo em si não muda.
+
+## 25/12/2026 — Vídeo longo com as cenas desenhadas pela IA (teste, DESLIGADO; pedido do Igor)
+- `robo/palco-longo.js`: tela deitada inteira, faixa em cada capítulo e barra de progresso. Fala comprida vira uma cena por frase; a IA cria as cenas em lotes de até 10.
+- Liga em `config.yml → semana.montagem: palco`. Se falhar, sai no formato de sempre com a mesma narração. Teste: "Compilado da semana" → Run workflow → "Só testar" + `palco`.
+- Motivo: em 20/12, 7 imagens saíram com defeito. O palco não usa foto nem imagem gerada.
+- Ensaio local com 6 das 14 curiosidades de 20/12 e a voz reserva (Kokoro). Não rodou no Actions.

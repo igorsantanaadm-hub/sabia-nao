@@ -116,4 +116,4 @@ function conferir(arquivo, cfg) {
   return { problemas, duracao: dur, tamanho_mb: Number(mb.toFixed(1)), avisos: require('./fabrica').avisos(arquivo) };
 }
 
-module.exports = { montar, montarDeQuadros, conferir, acharTrilha, sonda, FPS };
+module.exports = { montar, montarDeQuadros, finalizar, conferir, acharTrilha, sonda, FPS };

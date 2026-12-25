@@ -83,7 +83,7 @@ Promise.all([document.fonts.load('700 40px Fredoka'),document.fonts.load('600 40
 }
 
 // ------------------------------------------------------------------ Chrome: fotografa os instantes pedidos
-async function fotografar(pagina, instantes, pasta, nome, aoAndar = () => {}) {
+async function fotografar(pagina, instantes, pasta, nome, aoAndar = () => {}, tela = { width: L, height: A }) {
   const { chromium } = require('playwright-core');
   const CHROME = process.env.CHROME_PATH || ['/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser'].find(p => fs.existsSync(p));
   fs.mkdirSync(pasta, { recursive: true }); const arq = path.join(pasta, nome + '.html'); fs.writeFileSync(arq, pagina);
@@ -92,7 +92,7 @@ async function fotografar(pagina, instantes, pasta, nome, aoAndar = () => {}) {
   try {
     await Promise.all(Array.from({ length: n }, async (_, k) => {
       const nav = await chromium.launch({ executablePath: CHROME }); navs.push(nav);
-      const pag = await nav.newPage({ viewport: { width: L, height: A } }), erros = []; pag.on('pageerror', e => erros.push(e.message));
+      const pag = await nav.newPage({ viewport: tela }), erros = []; pag.on('pageerror', e => erros.push(e.message));
       await pag.goto('file://' + arq);
       await pag.waitForFunction(() => document.body.dataset.pronto === '1' || document.body.dataset.erro, null, { timeout: 90000 });
       const erro = await pag.evaluate(() => document.body.dataset.erro); if (erro) throw new Error('palco: a página não abriu (' + erro + ')');
@@ -128,6 +128,12 @@ function roteiroDoDiretor(pauta, linha) {
 // cenários que abriram os últimos vídeos, para o próximo começar diferente
 const cenariosRecentes = (pautas, id, n = 4) => pautas.filter(p => p.id !== id && p.video && p.video.palco).sort((a, b) => String(b.video.produzido_em).localeCompare(String(a.video.produzido_em))).slice(0, n).map(p => p.video.palco.abertura);
 
+// o jeito de o diretor falar com a IA (modelo do palco; se faltar, o modelo de sempre do robô)
+function perguntarAoGemini(cfg) {
+  const s = require('./servicos'), cfgIA = Object.assign({}, cfg, { modelo: cfg.palco_modelo || cfg.modelo, modelo_reserva: cfg.modelo });
+  return (sis, texto, imgs) => s.gemini(cfgIA, sis, texto, undefined, 0, 'Diretor de cena', (imgs || []).map(i => ({ inlineData: { mimeType: i.mime, data: i.base64 } })));
+}
+
 // ------------------------------------------------------------------ principal: narração pronta → MP4
 // narr = resultado de voz.gerar (um áudio por bloco). opcoes: { serie, semTrilha, recentes, perguntar (teste) }
 async function produzir(pauta, blocos, narr, pasta, cfg, opcoes = {}) {
@@ -137,8 +143,7 @@ async function produzir(pauta, blocos, narr, pasta, cfg, opcoes = {}) {
   const sobra = audios[ult].duracao - horas[ult][horas[ult].length - 1].fim, falta = LOOP + 0.25 - sobra;
   if (falta > 0) { const d = path.join(pasta, 'voz-fim.wav'); execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', audios[ult].destino, '-af', 'apad=pad_dur=' + falta.toFixed(3), '-c:a', 'pcm_s16le', d]); audios[ult] = { destino: d, duracao: audios[ult].duracao + falta }; }
   const linha = linhaDoTempo(blocos, audios.map(a => a.duracao), horas);
-  const s = require('./servicos'), cfgIA = Object.assign({}, cfg, { modelo: cfg.palco_modelo || cfg.modelo, modelo_reserva: cfg.modelo });
-  const perguntar = opcoes.perguntar || ((sis, texto, imgs) => s.gemini(cfgIA, sis, texto, undefined, 0, 'Diretor de cena', (imgs || []).map(i => ({ inlineData: { mimeType: i.mime, data: i.base64 } }))));
+  const perguntar = opcoes.perguntar || perguntarAoGemini(cfg);
   const rot = roteiroDoDiretor(pauta, linha), rv = pauta.revisor_video || {}, motivos = [].concat(rv.motivos || [], rv.trocas || []).join('\n');
   c.log('2/4 diretor de cena: ' + linha.length + ' cenas');
   const { receitas, relatorio } = await dirigir(rot, { perguntar, evitar: opcoes.recentes || [], recado: motivos,
@@ -155,4 +160,4 @@ async function produzir(pauta, blocos, narr, pasta, cfg, opcoes = {}) {
     segs: linha.map(x => ({ tipo: x.tipo, cena: x.cena, duracao: x.dur })), receitas, relatorio,
     palco: { abertura: receitas[0].cenario, sugestoes: rot.sugestoes, ideias: receitas.map(r => r.ideia), notas: relatorio.notas, pedidos_ia: relatorio.pedidos }, checagem: video.conferir(mp4, cfg) };
 }
-module.exports = { produzir, linhaDoTempo, legendas, prepararCenas, html, roteiroDoDiretor, cenariosRecentes, fotografar, instantesDasFotos, LOOP };
+module.exports = { produzir, linhaDoTempo, legendas, prepararCenas, html, roteiroDoDiretor, cenariosRecentes, fotografar, instantesDasFotos, LOOP, FPS, EST, ASSETS, b64, perguntarAoGemini };
