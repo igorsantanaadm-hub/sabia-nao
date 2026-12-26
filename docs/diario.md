@@ -227,3 +227,7 @@
 ## 26/12/2026 — Sabia Não só no palco (pedido do Igor)
 - `config.yml → montagem: palco` (antes `alternar`). Os 16 estilos do rodízio ficam guardados: para voltar, `montagem: alternar`.
 - Se o palco falhar num vídeo, ele ainda sai na `animada`, para o canal não ficar sem vídeo. O compilado de domingo já era `palco`.
+
+## 26/12/2026 — canal novo: YouTube direto vira passo padrão (pedido do Igor)
+- `docs/novo-canal.md`: criar as 3 chaves do YouTube entra na lista de contas de todo canal novo, porque o Buffer grátis só aceita 1 vídeo por dia no YouTube.
+- Só documentação. O envio direto dos vídeos curtos está no E Você? (PR 26, esperando OK) e ainda não existe no Sabia Não?.
