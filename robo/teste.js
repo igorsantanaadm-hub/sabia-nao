@@ -1886,7 +1886,7 @@ async function testesBancoAuto() {
     assertE.strictEqual(est.podeAdaptar(null), false);
   });
   t('estilos: o cenário do papel 3D sai do assunto e o crédito avisa que a imagem foi adaptada', () => {
-    const { cenarioDe } = require('./papel3d/papel3d');
+    const { cenarioDe } = require('fabrica/robos/papel3d/papel3d');
     assertE.strictEqual(cenarioDe('Flamengo vence no estádio'), 'estadio');
     assertE.strictEqual(cenarioDe('Dólar cai e juros sobem'), 'dinheiro');
     assertE.strictEqual(cenarioDe('Salário mínimo sobe em janeiro'), 'dinheiro');   // já caiu no mar: "salá" + "rio"
@@ -1902,7 +1902,7 @@ async function testesBancoAuto() {
 
 // ------------------------------------------------------------------ cenas criadas pela fala (24/12/2026): bonecos, palco e peças 3D
 {
-  const d = require('./encena/diretor'), est = require('./estilos'), assertC = require('assert');
+  const d = require('fabrica/robos/encena/diretor'), est = require('./estilos'), assertC = require('assert');
   const ITENS = [{ fala: 'O salário mínimo sobe para 1.743 reais em janeiro.', tela: 'Salário *sobe*' }, { fala: 'O Flamengo venceu o Santos por 3 a 2 no estádio.', tela: 'Virada' }];
   t('cenas: texto na tela só se estiver no roteiro, e com o acento do roteiro', () => {
     assertC.strictEqual(d.textoDito('SALARIO', ITENS[0], 12), 'Salário'); assertC.strictEqual(d.textoDito('1.743', ITENS[0], 12), '1.743');
@@ -1919,7 +1919,7 @@ async function testesBancoAuto() {
     assertC.strictEqual(d.conferirPecas(r, it, { neutro: true }).pesos, 3); assertC.deepStrictEqual(d.conferirPecas(r, it).pesos, [4, 2]);
   });
   t('cenas: tudo que o diretor pode pedir existe no desenho, e as figuras existem', () => {
-    const src = fs.readFileSync(path.join(__dirname, 'encena', 'bonecos.js'), 'utf8'), palco = fs.readFileSync(path.join(__dirname, 'encena', 'palco.js'), 'utf8'), kit = fs.readFileSync(path.join(__dirname, 'encena', 'pecas3d.js'), 'utf8');
+    const src = fs.readFileSync(require.resolve('fabrica/robos/encena/bonecos.js'), 'utf8'), palco = fs.readFileSync(require.resolve('fabrica/robos/encena/palco.js'), 'utf8'), kit = fs.readFileSync(require.resolve('fabrica/robos/encena/pecas3d.js'), 'utf8');
     d.LUGARES.concat(d.PAPEIS, d.ACOES, d.HUMORES).forEach(x => assertC.ok(new RegExp('\\b' + x + ':').test(src), x));
     d.CENARIOS.forEach(x => assertC.ok(new RegExp('\\b' + x + ':').test(palco), x)); d.PECAS.forEach(x => assertC.ok(kit.includes('CENAS.' + x + ' ='), x));
     const lugares = src.slice(src.indexOf('const LUGARES')), pecas = [...lugares.matchAll(/tem: \[([^\]]+)\]/g)].flatMap(m => m[1].replace(/'/g, '').split(', ')); pecas.forEach(x => assertC.ok(new RegExp('\\b' + x + '\\(G\\)').test(src), x));
@@ -1936,7 +1936,7 @@ async function testesBancoAuto() {
   });
 }
 async function testeCenasSemIA() {
-  const d = require('./encena/diretor'), assertC = require('assert'), ITENS = [{ fala: 'O salário mínimo sobe para 1.743 reais em janeiro.', tela: 'Salário *sobe*' }, { fala: 'O Flamengo venceu o Santos por 3 a 2 no estádio.', tela: 'Virada' }];
+  const d = require('fabrica/robos/encena/diretor'), assertC = require('assert'), ITENS = [{ fala: 'O salário mínimo sobe para 1.743 reais em janeiro.', tela: 'Salário *sobe*' }, { fala: 'O Flamengo venceu o Santos por 3 a 2 no estádio.', tela: 'Virada' }];
     for (const ia of [null, async () => { throw new Error('fora do ar'); }, async () => ({ partes: [{ lugar: 'xis', pessoas: 'oi' }, null] })]) {
       const b = await d.receitas('bonecos', ITENS, { id: 'P1', ia }), p = await d.receitas('palco', ITENS, { id: 'P1', ia }), k = await d.receitas('pecas3d', ITENS, { id: 'P1', ia });
       assertC.deepStrictEqual(b.map(r => r.lugar), ['escritorio', 'estadio']); assertC.ok(b.every(r => r.pessoas.length + r.objetos.length));
@@ -1946,8 +1946,41 @@ async function testeCenasSemIA() {
   n++; console.log('✅ cenas: sem IA (ou com a IA fora do ar) a cena sai das palavras da fala, e dois assuntos dão cenas diferentes');
 }
 
+// 25/12/2026: nada de tela preta no começo/fim, e o título do gancho já nasce na tela (quadro 0 = capa nas redes)
+async function testeAberturaPronta() {
+  const an = require('./animacao'), video = require('./video');
+  assert.ok(!/fade/.test(video.filtroImagem()), 'a imagem não escurece no começo nem no fim');
+  const html = an.htmlFilme(an.montarFilme([{ tipo: 'gancho', cena: -1, tela: 'Peixe com *3* corações', legenda: 'um peixe', duracao: 2 }], ['/nao/existe.png'], {}));
+  let nav; try { nav = await require('./visual').abrirNavegador(); } catch (e) { console.log('   (sem Chrome aqui: a abertura é conferida no GitHub)'); return; }
+  try {
+    const p = await nav.newPage({ viewport: { width: 1080, height: 1920 } });
+    await p.setContent(html); await p.waitForFunction(() => document.body.dataset.pronto === '1', null, { timeout: 30000 });
+    const t = await p.evaluate(() => { const el = document.querySelector('#titulo'); return [Number(getComputedStyle(el).opacity), el.textContent]; });
+    assert.ok(t[0] === 1 && /3 corações/.test(t[1]), 'título pronto no quadro 0: ' + t);
+  } finally { await nav.close(); }
+  n++; console.log('✅ vídeo: título pronto no quadro 0 e sem escurecer');
+}
+
+// 25/12/2026: melhorias que vêm da fábrica (conserto do vídeo, aprender com os números)
+function testeMelhorias() {
+  const rv = require('./revisor'), cfg0 = Object.assign({}, c.lerConfig(), { revisor: 'sozinho' });
+  const pauta = refeitos => ({ id: 'X1', status: 'aprovada', roteiro: { cenas: [{ noticia: 1, fala: 'a', tela: 'b' }] }, noticias: [], revisor_video: { refeitos } });
+  const res = refazer => ({ checagem: { problemas: [], avisos: refazer, refazer } });
+  assert.strictEqual(rv.decidirVideo(pauta(0), res([]), cfg0).acao, 'aprovar');
+  const d = rv.decidirVideo(pauta(0), res(['imagem parada por 9,0 s (a partir de 3,0 s)']), cfg0);
+  assert.ok(d.acao === 'refazer' && /conserto não resolveu/.test(d.motivos[0]), 'defeito que ficou refaz o vídeo');
+  assert.strictEqual(rv.decidirVideo(pauta(1), res(['imagem parada por 9,0 s (a partir de 3,0 s)']), cfg0).acao, 'aprovar', 'só refaz uma vez: depois publica com aviso');
+  assert.strictEqual(typeof c.lerConfig().aprender, 'boolean');
+  const texto = fs.readFileSync(path.join(__dirname, 'pautas.js'), 'utf8');
+  for (const para of ['tema', 'abertura']) assert.ok(texto.includes("licoesDoRobo(c, '" + para + "'"), 'a IA recebe o que rendeu: ' + para);
+  assert.strictEqual(typeof require('fabrica/robos/aprender').licoesDoRobo(c, 'tema', { log: () => {} }), 'string');
+  n++; console.log('✅ melhorias: defeito que sobra refaz uma vez, e a IA recebe o que rendeu no canal');
+}
+
 // 22/12/2026: vídeo pronto e aprovado não se perde porque o Telegram caiu
 async function testeVideoSemTelegram() {
+  testeMelhorias();
+  await testeAberturaPronta();
   await testeCenasSemIA();
   const caiu = async () => { throw new Error('Telegram (sendVideo): sem conexão (fetch failed)'); };
   assert.deepStrictEqual(await c.videoNoTelegram({}, 'v.mp4', true, caiu), {}, 'aprovado pelo editor: o vídeo segue');

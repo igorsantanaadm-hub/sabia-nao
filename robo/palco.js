@@ -155,7 +155,7 @@ async function produzir(pauta, blocos, narr, pasta, cfg, opcoes = {}) {
   const padrao = await fotografar(html(cenas, { serie: opcoes.serie || '' }), Array.from({ length: quadros }, (_, q) => q / FPS), path.join(pasta, 'quadros'), 'q', (a, b) => c.log('  quadro ' + a + '/' + b));
   c.log('4/4 montagem');
   const video = require('./video'), trilha = opcoes.semTrilha ? null : video.acharTrilha();
-  const mp4 = video.montarDeQuadros(padrao, audios.map(a => a.destino), pasta, path.join(pasta, pauta.id + '.mp4'), trilha, { semFade: true });
+  const mp4 = video.montarDeQuadros(padrao, audios.map(a => a.destino), pasta, path.join(pasta, pauta.id + '.mp4'), trilha);
   return { mp4, montagem: 'palco', voz: narr.motor, trilha: trilha && trilha.info, prompts: receitas.map(r => r.ideia), imagens: [], avisosImagem: [], fotosBanco: [], frases: blocos.flatMap(b => b.frases),
     segs: linha.map(x => ({ tipo: x.tipo, cena: x.cena, duracao: x.dur })), receitas, relatorio,
     palco: { abertura: receitas[0].cenario, sugestoes: rot.sugestoes, ideias: receitas.map(r => r.ideia), notas: relatorio.notas, pedidos_ia: relatorio.pedidos }, checagem: video.conferir(mp4, cfg) };

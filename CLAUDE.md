@@ -63,6 +63,10 @@ for apontado volta ao texto padrão do código (alerta herdado do Short vira avi
 capítulos, 1920×1080, capa 1280×720) → YouTube (público, marcado como IA, categoria 27) só se tudo limpo e com os segredos;
 senão, Telegram + artefato. Registro em `semana/C<AAMMDD>.json` (C de compilado; o S é das pautas).
 
+## Peças da fábrica (fase 1, 25/12/2026)
+`robo/{cotas,aviso,youtube,fabrica,estilos}.js` são só ligações: o código mora em `github.com/igorsantanaadm-hub/fabrica`, pasta `robos/`
+(com `encena/` e `papel3d/`), e o `npm ci` baixa a versão presa ao commit do `package.json`. Para mudar uma peça, leia o `robos/README.md` de lá.
+
 ## Convenções
 - Fuso: `America/Sao_Paulo`. Cron em UTC e **fora da hora cheia** (ex.: `7 9 * * *` = 6h07).
 - IDs: pauta `S<AAMMDD>-<n>` (ex.: `S261120-2`); vídeo = mesmo id da pauta; compilado da semana `C<AAMMDD>` (pasta `semana/`).

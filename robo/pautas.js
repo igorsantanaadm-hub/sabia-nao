@@ -61,7 +61,8 @@ async function ideias(cfg, usados, sugestoes = []) {
   const pedido = 'Proponha ' + (cfg.ideias_por_dia || 10) + ' ideias.\nCATEGORIAS: ' + cfg.categorias.join(', ') +
     '\nASSUNTOS JÁ USADOS (não repita):\n' + (usados.slice(-150).map(u => '- ' + u.slice(0, 120)).join('\n') || '(nenhum ainda)') +
     (sugestoes.length ? '\nSUGESTÕES DO DONO DO CANAL (transforme cada uma em uma ideia com fato checável e marque sugestao_do_dono = true):\n' +
-      sugestoes.map(t => '- ' + t).join('\n') : '');
+      sugestoes.map(t => '- ' + t).join('\n') : '') +
+    require('fabrica/robos/aprender').licoesDoRobo(c, 'tema', { ativo: cfg.aprender !== false });
   const resp = await s.gemini(cfg, P.IDEIAS, pedido, schema, 0.9, 'Ideias');
   return resp.ideias || [];
 }
@@ -113,6 +114,7 @@ async function escrever(cfg, ideia, checagem, extra, evitar = []) {
   const pedido = 'FATO CHECADO: ' + checagem.fato_corrigido + '\nAFIRMAÇÕES CONFIRMADAS:\n' + confirmadas +
     (checagem.ressalvas ? '\nRESSALVAS (não afirme o contrário disso): ' + checagem.ressalvas : '') + '\nCATEGORIA: ' + ideia.categoria +
     (evitar.length ? '\nEVITE estes modelos: ' + evitar.join(', ') : '') +
+    require('fabrica/robos/aprender').licoesDoRobo(c, 'abertura', { ativo: cfg.aprender !== false }) +
     (extra ? '\n\n' + extra : '');
   const sistema = P.ROTEIRO.replace('{MIN}', cfg.duracao_min_seg).replace('{MAX}', cfg.duracao_max_seg);
   return s.gemini(cfg, sistema, pedido, schema, 0.7, 'Roteiro');
