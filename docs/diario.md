@@ -223,3 +223,7 @@
 - Novo valor `config.yml → montagem: alternar`: um vídeo no palco, o seguinte num estilo do rodízio (`producao.montagemDaVez`). Refazer mantém a montagem da pauta.
 - Os vídeos de estilo voltam a gastar a cota de imagens da Cloudflare. Sem cota, a vez passa para o palco, e a produção não para.
 - O compilado de domingo não muda (`semana.montagem`). Para voltar: `montagem: palco`. Teste novo. Ainda não rodou no Actions.
+
+## 26/12/2026 — Sabia Não só no palco (pedido do Igor)
+- `config.yml → montagem: palco` (antes `alternar`). Os 16 estilos do rodízio ficam guardados: para voltar, `montagem: alternar`.
+- Se o palco falhar num vídeo, ele ainda sai na `animada`, para o canal não ficar sem vídeo. O compilado de domingo já era `palco`.
