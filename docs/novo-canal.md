@@ -22,7 +22,7 @@ Tempo estimado: **cerca de 1 dia** de configuração (contas e segredos), mais o
 | Recepção na Cloudflare (clique na hora + despertador da agenda), instalada por botão | `cloudflare/`, `.github/workflows/recepcao.yml` |
 | Agendamento (próximo horário do canal, 12h/19h, horário escrito) | `robo/agenda.js` |
 | Publicação de Reels no Instagram e no Facebook | `robo/meta.js`, `.github/workflows/meta.yml` |
-| Pacote diário do Buffer (YouTube e TikTok) e lote de sábado como rede de segurança | `robo/cliques.js`, `robo/lote.js` |
+| Pacote diário do Buffer (TikTok; o YouTube vai direto, ver parte 2, item 5) e lote de sábado como rede de segurança | `robo/cliques.js`, `robo/lote.js` |
 | Voz (Gemini + Kokoro de reserva), montagem com FFmpeg, checagem técnica | `robo/voz.js`, `ferramentas/voz.py`, `robo/video.js` |
 | Resumo diário, workflows com testes antes, aviso quando o git push falha | `robo/rotina.js`, `.github/workflows/` |
 | Testes sem internet | `robo/teste.js` (ajustar os que citam o Sabia) |
@@ -38,8 +38,15 @@ Novas para cada canal:
 3. **E-mail:** `industria.digital.go+NOMEDOCANAL@gmail.com` (cai na mesma caixa).
 4. **Página do Facebook + Instagram profissional** ligados entre si → `META_TOKEN` (token da Página **nova**,
    tirado de `me/accounts`; marcar todas as Páginas antigas também, senão os outros robôs param). Ver `docs/meta.md`.
-5. **YouTube:** canal de marca na conta do Google (não precisa de celular novo).
-6. **TikTok** (conta comercial se o Buffer pedir) e conexão no Buffer.
+5. **YouTube:** canal de marca na conta do Google (não precisa de celular novo). **Padrão desde 26/12/2026: o robô sobe
+   direto no YouTube, não pelo Buffer** (o Buffer grátis só aceita 1 vídeo por dia no YouTube). Faça logo na criação do canal:
+   - Precisa de **computador** (uns 15 min, grátis). Passo a passo: `docs/youtube-automatico.md`.
+   - Pode usar o **mesmo app do Google** dos outros robôs (mesmo ID do cliente e mesma chave secreta): pule a parte 1.
+   - A **autorização é uma por canal**: rode `node ferramentas/youtube-autorizar.js` e escolha o canal **novo**.
+   - Grave no GitHub do repositório novo: `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET` e `YOUTUBE_REFRESH_TOKEN`.
+   - No código, os vídeos curtos precisam da parte "YouTube direto" do E Você? (PR 26 do `e-voce`: `youtube_direto` no
+     `config.yml` e `enviarYoutube` no `robo/cliques.js`). O Sabia Não? ainda não tem essa parte.
+6. **TikTok** (conta comercial se o Buffer pedir) e conexão no Buffer (o Buffer fica só para o TikTok).
 7. Segredos reaproveitados: `GEMINI_API_KEY`, `TAVILY_API_KEY`, `CF_ACCOUNT_ID`, `CF_API_TOKEN`, `CF_WORKERS_TOKEN`.
 8. Segredos novos da recepção: `SABIA_PAT` (renomear) com acesso **só ao repositório novo**, e uma senha nova
    em `SABIA_WORKER_SECRET` (renomear).
@@ -71,6 +78,8 @@ Novas para cada canal:
 - **Voz robótica:** gravar por bloco (cena inteira), não frase por frase.
 - **Imagem que não mostra o assunto / roteiro que inventa detalhe:** manter a revisão automática e o
   `assunto_visual` (ou o equivalente do novo formato).
+- **Buffer e YouTube (26/12/2026):** o plano grátis só aceita 1 vídeo por dia no YouTube, e a recusa podia derrubar também o
+  TikTok. Por isso o YouTube vai direto pela API oficial (parte 2, item 5).
 - **Cron na hora cheia atrasa:** usar minutos quebrados (ex.: 7, 33, 37).
 - **Minutos do GitHub:** 2.000/mês somando todos os robôs privados da conta. Cada canal novo come uma parte:
   conferir em Settings → Billing antes de criar o próximo.
