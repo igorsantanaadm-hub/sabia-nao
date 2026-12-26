@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T15:39:45.212Z",
+  "atualizado_em": "2026-12-26T16:38:34.950Z",
   "cotas": [
     {
       "nome": "Imagens (Cloudflare)",
@@ -12,7 +12,7 @@
     },
     {
       "nome": "Texto (Gemini)",
-      "usado": 1,
+      "usado": 7,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": "2026-12-27T08:00:00.000Z",
@@ -30,7 +30,7 @@
     },
     {
       "nome": "Busca (Tavily)",
-      "usado": 41,
+      "usado": 43,
       "limite": 1000,
       "unidade": "créditos",
       "zera_em": "2027-01-01T00:00:00.000Z",

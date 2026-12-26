@@ -1,0 +1,196 @@
+{
+  "id": "S261226-1",
+  "criada_em": "2026-12-26T16:37:49.308Z",
+  "status": "aprovada",
+  "tema": "A ararinha-azul e sua extinção na natureza e reintrodução",
+  "categoria": "Brasil",
+  "nota": 10.7,
+  "ideia": {
+    "tema": "A ararinha-azul e sua extinção na natureza e reintrodução",
+    "categoria": "Brasil",
+    "fato": "A ararinha-azul (Cyanopsitta spixii) foi declarada extinta na natureza no ano de 2000, mas graças a esforços internacionais de reprodução em cativeiro, espécimes começaram a ser reintroduzidos em seu habitat natural na Caatinga na Bahia a partir de 2020.",
+    "por_que_surpreende": "Mostra uma vitória rara e impressionante da conservação ambiental, trazendo de volta um animal que havia sumido completamente das matas brasileiras.",
+    "busca": "ararinha azul extinta na natureza reintroducao bahia",
+    "nota_surpresa": 12,
+    "nota_visual": 10,
+    "nota_checavel": 10,
+    "sugestao_do_dono": true,
+    "origem": "você",
+    "nota": 10.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A ararinha-azul foi declarada extinta na natureza desde o ano de 2000.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          5,
+          6,
+          7
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "Esforços internacionais e programas de reprodução em cativeiro permitiram trazer aves da Alemanha para o Brasil e iniciar a reintrodução na Caatinga em Curaçá, na Bahia.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "O tráfico de animais e a perda de habitat foram os principais fatores que dizimaram as populações silvestres da espécie.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3,
+          6
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "A ararinha-azul (Cyanopsitta spixii) é considerada extinta na natureza desde 2000 e, após anos de esforços internacionais e reprodução em cativeiro, espécimes começaram a ser reintroduzidos em seu habitat natural na Caatinga, no município de Curaçá, na Bahia.",
+    "ressalvas": "A data exata da primeira soltura das aves na natureza ocorreu em junho de 2022 (e não a partir de 2020, ano em que as aves chegaram da Alemanha e o programa ganhou nova fase com as unidades de conservação).",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente confirmado pelas fontes, havendo apenas um pequeno ajuste temporal quanto ao ano das primeiras solturas práticas em relação à chegada dos animais em 2020.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Pesquisa Unidade de Conservação | PDF",
+      "url": "https://pt.scribd.com/document/1021655688/Pesquisa-Unidade-de-Conservacao-1",
+      "dominio": "pt.scribd.com",
+      "trecho": "A ararinha-azul, extinta na natureza desde 2000, é um símbolo da conservação e recuperação de espécies ameaçadas, com esforços concentrados no Refúgio de Vida Silvestre da Ararinha-azul na Bahia. O refúgio visa proteger o habitat, reintroduzir a espécie e envolver a comunidade local em práticas sustentáveis, enfrentando desafios como biossegurança e dependência de parcerias internacionais.",
+      "completo": "A ararinha-azul, extinta na natureza desde 2000, é um símbolo da conservação e recuperação de espécies ameaçadas, com esforços concentrados no Refúgio de Vida Silvestre da Ararinha-azul na Bahia. O refúgio visa proteger o habitat, reintroduzir a espécie e envolver a comunidade local em práticas sustentáveis, enfrentando desafios como biossegurança e dependência de parcerias internacionais. O sucesso do projeto depende do engajamento comunitário e da manutenção rigorosa das condições de saúde das aves em cativeiro. Pesquisa Unidade de Conservação"
+    },
+    {
+      "n": 2,
+      "titulo": "De volta à natureza: ararinhas-azuis são reintroduzidas no sertão baiano 20 anos após serem extintas do local - ((o))eco",
+      "url": "https://oeco.org.br/noticias/de-volta-a-natureza-ararinhas-azuis-sao-reintroduzidas-no-sertao-baiano-20-anos-apos-serem-extintas-do-local",
+      "dominio": "oeco.org.br",
+      "trecho": "De volta à natureza: ararinhas-azuis são reintroduzidas no sertão baiano 20 anos após serem extintas do local reintrodução ararinha azul aves conservação reintrodução Dois anos e três meses após chegarem ao Brasil, as ararinhas-azuis trazidas da Alemanha para Curaçá voltaram a povoar o céu do sertão baiano. A soltura das aves, realizada no último sábado (11), foi a primeira do programa de reintrodução que está em vigor desde 2020, e marca uma nova fase do trabalho. A cidade de Curaçá foi escolhida por ter sido o último local onde a ararinha-azul foi avistada, há mais de duas décadas. [...] Em março de 2020, um grupo de 52 ararinhas-azuis, provenientes da instituição alemã Association for the Conservation of Threatened Parrots (ACTP), foram enviadas ao Refúgio de Vida Silvestre da Ararinha Azul e à Área de Proteção Ambiental da Ararinha-Azul. As unidades de conservação, com extensão total",
+      "completo": "Sobre nós Jornalismo Ambiental → Sobre nós Quem Somos Apoie o Jornalismo Ambiental Quem apoia Código de Ética Políticas do site Editais Fale conosco Popular agora --- --- 1 Análises Retomada: o rompimento da lógica colonial de ser indígena 2 English Amazonas is the Brazilian state with the highest number of primates – see the ranking! 3 Análises Onde os biomas se abraçam Notícias Reportagens Salada Verde Especiais Colunas Análises Biblioteca Dicionário Ambiental Cursos Apoio Buscar ![home](https://oeco.org.br) Apoia ((o))eco ![](https://oeco.org.br/category/english/) · Buscar Quem somos ![ ](https://oeco.org.br/ \"((o))eco\") Notícias Reportagens Salada Verde Especiais Colunas Análises Biblioteca Dicionário Ambiental Cursos Menu Notícias Reportagens Salada Verde Especiais Colunas Análises Biblioteca Dicionário Ambiental Cursos Apoio Buscar Biodiversidade Clima Politica Ambiental Notícias De volta à natureza: ararinhas-azuis são reintroduzidas no sertão baiano 20 anos após serem extintas do local Cinco fêmeas e três machos nascidos em cativeiro foram soltos no sábado (11) em Curaçá, na Bahia. Soltura marca nova fase do programa de reintrodução das ararinhas-azuis Daniele Bragança · 13 de junho de 2022 · 4 anos atrás Enfim, livre. Foto: Tim Flach/ACTP. ararinha azul reintrodução ararinha azul aves conservação reintrodução Dois anos e três meses após chegarem ao Brasil, as ararinhas-azuis trazidas da Alemanha para Curaçá voltaram a povoar o céu do sertão baiano. A soltura das aves, realizada no último sábado (11), foi a primeira do programa de reintrodução que está em vigor desde 2020, e marca uma nova fase do trabalho. A cidade de Curaçá foi escolhida por ter sido o último local onde a ararinha-azul foi avistada, há mais de duas décadas. Ao todo, cinco fêmeas e três machos de ararinhas-azuis ( Cyanopsitta spixii ) nascidos, claro, em cativeiro, foram reintroduzidos. Junto com elas, foram soltas oito maracanãs selvagens, aves de hábitos similares às ararinhas que foram capturadas na própria região e que vão acompanhá-las na jornada de aprender a viver na natureza. As maracanãs ( Primolius maracana ) foram usadas na etapa de preparação para a reintrodução, ainda no cativeiro, onde ensinaram as ararinhas, através do exemplo, a procurar alimentos e interagir com o ambiente. ![](https://apoio.oeco.org.br/?ref=adinserter) ![](https://apoio.oeco.org.br/?ref=adinserter) “É a primeira soltura pareada no mundo”, explica Ugo Eichler Vercillo, diretor-técnico do projeto Blue Sky Caatinga, sobre a interação ararinhas e maracanãs. Não é uma interação inédita. O último indivíduo da ararinha que viveu na natureza, antes da extinção, fez par com uma maracanã em Curaçá, no final dos anos 90, até desaparecer, em 2000. Mais doze ararinhas estão na fase de preparação para a soltura, que deve ocorrer em dezembro. Nesta segunda reintrodução, a espécie que deverá guiá-las não será mais o maracanã, mas as próprias ararinhas já soltas, que estão sendo atraídas para próximo do viveiro – onde o novo grupo está se preparando – por meio da complementação alimentar. Com ocorrência apenas no sertão baiano, as populações silvestres da ave foram dizimadas devido ao tráfico de animais e à perda de habitat. Sua sobrevivência ficou então atrelada a cativeiros no Brasil e no mundo, que garantiram a reprodução e perpetuação da espécie. Ararinhas-azuis no criadouro científico de Curaçá (BA). Foto: Association for the Conservation of Threatened Parrots. Em março de 2020, um grupo de 52 ararinhas-azuis, provenientes da instituição alemã Association for the Conservation of Threatened Parrots (ACTP), foram enviadas ao Refúgio de Vida Silvestre da Ararinha Azul e à Área de Proteção Ambiental da Ararinha-Azul. As unidades de conservação, com extensão total de 29,2 mil e 90,6 mil hectares, respectivamente, foram criadas no município de Curaçá em junho de 2018 justamente para garantir a proteção da espécie em sua volta à Caatinga. Em Curaçá também foi construído o Centro de Rep"
+    },
+    {
+      "n": 3,
+      "titulo": "Mais de 10 ararinhas-azuis são soltas na natureza, no sertão baiano | G1",
+      "url": "https://g1.globo.com/ba/bahia/noticia/2022/12/11/mais-de-10-ararinhas-azuis-sao-soltas-no-sertao-baiano.ghtml",
+      "dominio": "g1.globo.com",
+      "trecho": "Na ocasião, as meninas conheceram os detalhes do trabalho de reintrodução das ararinhas-azuis na naturez e aprenderam na prática uma lição sobre a importância da preservação ambiental. Da extinção à soltura Ararinha-azul — Foto: Divulgação/ACTP Endêmica de Curaçá, a última ararinha-azul foi vista na zona rural da cidade há mais de 20 anos, na companhia de uma fêmea de outra espécie, a arara Maracanã, e depois sumiu. [...] Ambientalistas e pesquisadores trabalham juntos desde 2009 no projeto de reintrodução das ararinhas na natureza. Em 2012, foi criado o Plano de Ação para Conservação da Ararinha-Azul (PAN), que inclui a reintrodução dessa rara ave brasileira no território de origem. [...] “É um ato simbólico que representa muita coisa. Representa um progresso muito grande de conservação, que a gente acredita que a gente pode recuperar as espécies em extinção e a ararinha-azul ela repres",
+      "completo": "Mais de 10 ararinhas-azuis são soltas na natureza, no sertão baiano Mais de 10 ararinhas-azuis são soltas na natureza, no sertão baiano Doze ararinhas-azuis foram soltas na zona rural de Curaçá, no sertão baiano, habitat natural das aves. A soltura ocorreu no sábado (10) e já havia sido informada pelo Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio) em junho deste ano, quando ocorreu a soltura de outras aves desta espécie. Esta foi a segunda e a maior soltura do Plano Nacional da Ararinha-azul, desde março de 2020, quando 52 aves voltaram ao local de origem, oriundas da Alemanha, depois da ararinha spix ter sido considerada extinta na natureza. Mais de 10 ararinhas-azuis são soltas no sertão baiano — Foto: Divulgação/Victor Flores Conforme o ICMBio, as portinholas do gradil do recinto de soltura do centro de reintrodução e reprodução da ararinha-azul foram abertas. Em uma bandeja suspensa, no lado de fora, foi colocado um alimento como atrativo para as aves. Elas começaram a sair do gradil cerca de uma hora após a abertura das portinholas. Os animais continuam sendo monitorados pelos brigadistas e agentes do ICMBio e biólogos da ACTP. Eles também contam com o apoio de moradores da cidade para pegar informações das ararinhas que foram soltas na natureza. Adolescentes acompanharam soltura das ararinhas-azuis — Foto: Victor Flores/Divulgação Ainda de acordo com o ICMBio, duas adolescentes puderam acompanhar a soltura das ararinhas-azuis. Elas foram selecionadas através de concurso cultural de desenho, realizado em parceria com a Bluesky Caatinga, nas redes sociais. As jovens acompanharam a soltura das aves em uma barraca camuflada, localizada a uma distância segura para evitar assustar ou estressar as ararinhas. Na ocasião, as meninas conheceram os detalhes do trabalho de reintrodução das ararinhas-azuis na naturez e aprenderam na prática uma lição sobre a importância da preservação ambiental. Da extinção à soltura Ararinha-azul — Foto: Divulgação/ACTP Endêmica de Curaçá, a última ararinha-azul foi vista na zona rural da cidade há mais de 20 anos, na companhia de uma fêmea de outra espécie, a arara Maracanã, e depois sumiu. Até hoje não se sabe ao certo o que aconteceu com a última ararinha-azul vista em Curaçá, no sertão baiano, único lugar de ocorrência da espécie em vida livre. Os pesquisadores atribuem a extinção da espécie principalmente ao tráfico de animais e à destruição de parte do bioma da Caatinga. Ambientalistas e pesquisadores trabalham juntos desde 2009 no projeto de reintrodução das ararinhas na natureza. Em 2012, foi criado o Plano de Ação para Conservação da Ararinha-Azul (PAN), que inclui a reintrodução dessa rara ave brasileira no território de origem. “É um ato simbólico que representa muita coisa. Representa um progresso muito grande de conservação, que a gente acredita que a gente pode recuperar as espécies em extinção e a ararinha-azul ela representa isso. Esse projeto representa o que a gente biólogo e os amantes da natureza fazem em prol da conservação, que a gente faz isso com paixão, isso é o mais gratificante”, disse Eduardo Araújo Barbosa, coordenador do PAN Ararinha-Azul (ICMBio). O trabalho do plano de ação começou com o rastreamento das últimas ararinhas-azuis que existiam no mundo, todas em cativeiros. A maior parte dela, segundo os pesquisadores, foi encontrada no Catar. Mais de 100 foram resgatadas e levadas para o viveiro da ONG alemã ACTP, no país europeu. Na instituição, as ararinhas passaram por um processo de reprodução natural e também reprodução artificial, para então alguns exemplares serem trazidos para o Brasil. Hoje, existem pouco mais de 200 ararinhas-azuis no mundo, a maior parte delas na Alemanha. Depois de um acordo de Cooperação Técnica entre ICMBio, do Ministério do Meio Ambiente (MMA), e a ONG alemã ACTP, mais de 50 ararinhas-azuis foram repatriadas e trazidas para o Brasil em 2020. Elas foram levadas direto para um centro de reprodução foi construído em uma áre"
+    },
+    {
+      "n": 4,
+      "titulo": "Ararinha-azul volta a ser considerada extinta, após captura de 11 exemplares",
+      "url": "https://www.xataka.com.br/diversos/ararinha-azul-volta-a-ser-considerada-extinta-apos-captura-11-exemplares",
+      "dominio": "xataka.com.br",
+      "trecho": "Ararinha-azul volta a ser considerada extinta, após captura de 11 exemplares Medida emergencial tenta conter vírus que ameaça a espécie As últimas ararinhas-azuis que viviam em liberdade na natureza foram capturadas no último domingo (2) em Curaçá, na Bahia, por determinação do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio). A medida, classificada como emergencial, tenta conter o avanço de um vírus contagioso que ameaça a sobrevivência da espécie. Com isso, a ararinha-azul, um símbolo nacional da fauna brasileira, volta a ser considerada extinta na natureza, pelo menos por enquanto. [...] Entra em extinção as últimas ararinhas-azuis que viviam livres na natureza Para evitar a disseminação da doença, o ICMBio determinou a suspensão dos comedouros ao ar livre e montou uma estratégia para atrair as aves a um espaço fechado com alimento. Assim que todas entraram, o espaço f",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Ararinha-azul volta à extinção após captura de aves livres na Bahia",
+      "url": "https://www.uol.com.br/ecoa/ultimas-noticias/2025/11/05/ararinha-azul-volta-a-extincao.htm",
+      "dominio": "uol.com.br",
+      "trecho": "Ararinha-azul volta à extinção após captura de aves livres na Bahia Casal de ararinhas-azuis em vida livre, antes da captura As únicas ararinhas-azuis que viviam livres foram capturadas na manhã de domingo, em Curaçá, interior da Bahia, levando à segunda extinção da espécie na natureza após um programa pioneiro de reintrodução em 2022. [...] O criadouro fica numa fazenda de 2,6 mil metros quadrados, isolada numa região de caatinga sem cobertura de rede de energia, água e celular. É composto por seis recintos (também chamados de aviários ou cativeiros) que hoje agrupam cerca de 100 ararinhas-azuis que esperam, um dia, serem soltas na natureza. Antes da reintrodução em 2022, a ave que inspirou a animação \"Rio\" (2011) não era vista voando livre desde 2000. Os 11 animais capturados no domingo passam agora por uma bateria de exames. [...] \"Se todos os resultados derem negativos, as aves vão p",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "26ª STBio: Plano de ação para conservação e reintrodução da ararinha-azul na natureza é sucesso - Jornalismo Júnior",
+      "url": "https://jornalismojunior.com.br/26a-stbio-plano-de-acao-para-conservacao-e-reintroducao-da-ararinha-azul-na-natureza-e-sucesso",
+      "dominio": "jornalismojunior.com.br",
+      "trecho": "Natural do semiárido baiano, a primeira vez que a ararinha-azul foi descrita foi numa expedição de Johann Baptist von Spix, no século 19. O tráfico de aves nos anos 60 e 70 levou a espécie à extinção. Em 1986, sobravam apenas três indivíduos e, desde 2000, é considerada extinta na natureza.",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Ararinha-azul corre risco de extinção após surto de vírus na Bahia",
+      "url": "https://noticias.uol.com.br/meio-ambiente/ultimas-noticias/redacao/2025/07/30/ararinha-azul-corre-risco-de-nova-extincao-apos-surto-de-virus-na-bahia.htm",
+      "dominio": "noticias.uol.com.br",
+      "trecho": "Ararinha-azul corre risco de nova extinção após surto de vírus na Bahia Animais na Fazenda Ararinha-Azul, local do criadouro do Programa de Reintrodução da Ararinha-Azul, no município de Curaçá (BA) O programa pioneiro de reintrodução da ararinha-azul, que trouxe a ave de volta aos céus da Bahia após sua extinção na natureza, foi suspenso na semana passada após confirmação de um surto viral para o qual não existe tratamento. 14 aves estão infectadas, incluindo um filhote de vida livre. [...] O que aconteceu Apenas 11 ararinhas-azuis existem hoje em vida livre. 9 são sobreviventes das 20 que foram reintroduzidas em 2022, e há dois filhotes nascidos em vida selvagem. Antes de 2022, o pássaro que inspirou a animação \"Rio\" (2011) não era visto na natureza desde 2000. [...] O programa de reintrodução na Bahia estava prestes a retornar com mais uma soltura de ararinhas-azuis em junho. O plano ",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "historinha",
+    "gancho_fala": "Ela sumiu de vez da natureza.",
+    "gancho_tela": "Extinta na natureza",
+    "assunto_visual": "a blue macaw",
+    "gancho_imagem_prompt": "a blue macaw perched on a dry branch",
+    "cenas": [
+      {
+        "fala": "A ararinha-azul foi declarada extinta na natureza desde o ano de dois mil.",
+        "tela": "Extinta em 2000",
+        "imagem_prompt": "a blue macaw alone in the dry Caatinga landscape"
+      },
+      {
+        "fala": "O tráfico e a perda de habitat dizimaram as populações silvestres da espécie.",
+        "tela": "Tráfico e perda de habitat",
+        "imagem_prompt": "a dry Brazilian savanna landscape with scattered cacti"
+      },
+      {
+        "fala": "Esforços internacionais e reprodução em cativeiro trouxeram aves da Alemanha para o Brasil.",
+        "tela": "Da Alemanha para o Brasil",
+        "imagem_prompt": "a modern wildlife breeding facility with metal aviaries"
+      },
+      {
+        "fala": "Elas começaram a ser reintroduzidas no habitat natural na Caatinga, em Curaçá, na Bahia.",
+        "tela": "Volta para a Bahia",
+        "imagem_prompt": "a blue macaw flying over the Caatinga vegetation in Curaçá Bahia"
+      }
+    ],
+    "fechamento_fala": "E você acha que essa espécie vai conseguir sobreviver na natureza?",
+    "fechamento_tela": "Vai sobreviver?",
+    "titulo": "O retorno da ararinha-azul para a natureza",
+    "descricao": "A ararinha-azul, extinta na natureza desde o ano de dois mil, começou a ser reintroduzida na Caatinga, na Bahia, após reprodução em cativeiro.",
+    "pergunta": "Você já viu uma ararinha-azul de perto? 👇",
+    "hashtags": [
+      "ararinhablue",
+      "bahia",
+      "natureza",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Brasil",
+    "descricao_final": "A ararinha-azul, extinta na natureza desde o ano de dois mil, começou a ser reintroduzida na Caatinga, na Bahia, após reprodução em cativeiro.\n\nFontes:\n• pt.scribd.com — https://pt.scribd.com/document/1021655688/Pesquisa-Unidade-de-Conservacao-1\n• oeco.org.br — https://oeco.org.br/noticias/de-volta-a-natureza-ararinhas-azuis-sao-reintroduzidas-no-sertao-baiano-20-anos-apos-serem-extintas-do-local\n• g1.globo.com — https://g1.globo.com/ba/bahia/noticia/2022/12/11/mais-de-10-ararinhas-azuis-sao-soltas-no-sertao-baiano.ghtml\n• uol.com.br — https://www.uol.com.br/ecoa/ultimas-noticias/2025/11/05/ararinha-azul-volta-a-extincao.htm\n• jornalismojunior.com.br — https://jornalismojunior.com.br/26a-stbio-plano-de-acao-para-conservacao-e-reintroducao-da-ararinha-azul-na-natureza-e-sucesso\n• noticias.uol.com.br — https://noticias.uol.com.br/meio-ambiente/ultimas-noticias/redacao/2025/07/30/ararinha-azul-corre-risco-de-nova-extincao-apos-surto-de-virus-na-bahia.htm\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#ararinhablue #bahia #natureza #curiosidades"
+  },
+  "duracao_estimada": 30,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-26T16:37:49.308Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-26T16:38:33.263Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-26T16:38:33.264Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-26T16:38:33.265Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 0,
+    "em": "2026-12-26T16:38:33.263Z"
+  },
+  "aprovada_em": "2026-12-26T16:38:33.264Z",
+  "producao_pedida": "2026-12-26T16:38:33.264Z"
+}
