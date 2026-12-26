@@ -1248,6 +1248,20 @@ t('revisor do vídeo: limpo aprova; com problema refaz até o limite; depois, qu
   assert.strictEqual(rv.decidirVideo(pautaTeste(), { checagem: { problemas: [] }, avisosImagem: ['cena 1: cabra com duas cabeças'] }, cfgSozinho, naoViu).acao, 'refazer');
 });
 
+t('revisor do vídeo (26/12): imagem contra o fato refaz e, no limite, não vai ao ar (ararinha-azul rosa)', () => {
+  const k = { cenas: [{}, {}] };
+  const l = rv.contraFato([{ parte: 0, tipo: 'cor', fato: 'ararinha-azul é azul', aparece: 'papagaio rosa e amarelo' }, { parte: 3, tipo: 'tom', fato: 'extinção', aparece: 'festa' },
+    { parte: 9, tipo: 'cor', fato: 'x', aparece: 'y' }, { parte: 1, tipo: 'gosto', fato: 'x', aparece: 'y' }, { parte: 1, tipo: 'cor', fato: '', aparece: 'y' }], k);
+  assert.strictEqual(l.length, 2);
+  assert.ok(/gancho contra o fato \(cor\).*azul.*rosa/.test(l[0]) && /fim contra o fato \(tom\)/.test(l[1]));
+  const limpo = { checagem: { problemas: [], duracao: 30 }, avisosImagem: [] }, visao = p => ({ problemas: [p], trocas: [], avisos: [] });
+  assert.strictEqual(rv.decidirVideo(pautaTeste(), limpo, cfgSozinho, visao(l[0])).acao, 'refazer');
+  const p = Object.assign(pautaTeste(), { revisor_video: { refeitos: 2 } });
+  assert.strictEqual(rv.decidirVideo(p, limpo, cfgSozinho, visao(l[0])).acao, 'descartar');
+  assert.strictEqual(rv.decidirVideo(p, limpo, cfgSozinho, visao(l[1])).acao, 'aprovar', 'tom errado não descarta');
+  assert.deepStrictEqual(rv.contraFato(undefined, k), []);
+});
+
 t('revisor do vídeo (09/12): problema só de arquivo não refaz (refazer não muda a duração e gasta a cota)', () => {
   // curto demais sozinho: decide já, sem refazer (antes refazia 2 vezes e esgotava a cota de imagens)
   assert.strictEqual(rv.decidirVideo(pautaTeste(), { checagem: { problemas: ['curto demais: 15.9 s'] }, avisosImagem: [] }, cfgSozinho, null).acao, 'descartar');
