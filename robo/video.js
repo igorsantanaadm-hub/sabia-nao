@@ -92,6 +92,7 @@ function finalizar(semSom, audios, pasta, destino, trilha) {
     filtroImagem();
   ff(args.concat(['-filter_complex', filtro, '-map', '[video]', '-map', '[audio]',
     '-c:v', 'libx264', '-preset', 'medium', '-crf', '23', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-level', '4.1',
+    ...require('./fabrica').tetoDeTamanho(total),   // 26/12/2026: estilo pontilhado passava dos 50 MB do Telegram e o vídeo era refeito sem o estilo
     '-c:a', 'aac', '-b:a', '160k', '-ar', '44100', '-ac', '2', '-movflags', '+faststart', '-shortest', destino]), 'montagem final');
   return destino;
 }

@@ -144,7 +144,9 @@ async function produzir(pauta, blocos, narr, pasta, cfg, opcoes = {}) {
   if (falta > 0) { const d = path.join(pasta, 'voz-fim.wav'); execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', audios[ult].destino, '-af', 'apad=pad_dur=' + falta.toFixed(3), '-c:a', 'pcm_s16le', d]); audios[ult] = { destino: d, duracao: audios[ult].duracao + falta }; }
   const linha = linhaDoTempo(blocos, audios.map(a => a.duracao), horas);
   const perguntar = opcoes.perguntar || perguntarAoGemini(cfg);
-  const rot = roteiroDoDiretor(pauta, linha), rv = pauta.revisor_video || {}, motivos = [].concat(rv.motivos || [], rv.trocas || []).join('\n');
+  const rot = roteiroDoDiretor(pauta, linha), rv = pauta.revisor_video || {}, motivos = [].concat(rv.motivos || [], rv.trocas || [],
+    // figura do catálogo não muda de cor: sem o bicho certo, repetir a figura dá o mesmo erro (ararinha-azul rosa, 26/12)
+    (rv.motivos || []).some(m => /contra o fato \((cor|especie)\)/.test(m)) ? ['A figura apontada tem cor ou espécie errada e não dá para pintar: NÃO use essa figura em nenhuma cena. Conte sem mostrar o bicho (ovo, ninho, pena, árvore, gaiola, calendário, mapa).'] : []).join('\n');
   c.log('2/4 diretor de cena: ' + linha.length + ' cenas');
   const { receitas, relatorio } = await dirigir(rot, { perguntar, evitar: opcoes.recentes || [], recado: motivos,
     fotografar: cfg.palco_olhar === false ? null : rs => folhaDeCenas(linha, rs, pasta) });

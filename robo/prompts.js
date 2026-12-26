@@ -159,7 +159,15 @@ Em "trocar_imagem", para cada imagem ruim, diga a parte (0 = gancho, 1 = cena 1,
 imagem EM INGLÊS, concreta, com o nome exato do bicho ou objeto e um sujeito só (ex.: "a single octopus on the sea floor").
 A nova descrição NUNCA pede texto, número, letra, rótulo ou placa dentro da imagem: o texto da tela é escrito por cima pelo
 código. Se o problema era número ou palavra desenhada errada na imagem, descreva a mesma cena sem nada escrito.
-Se o vídeo estiver bom para ir ao ar, devolva as duas listas vazias. Não invente problema nem aponte questão de gosto.`;
+Em "contra_fato", COMPARE parte por parte o que APARECE com o que o FATO pede. Vale também para desenho: o estilo é livre, o
+fato não. Um item por erro, com a parte, o que o fato pede ("fato") e o que você vê ("aparece"), só nestes tipos:
+- cor: o bicho, planta, objeto ou astro citado tem cor própria conhecida e aparece com outra (ex.: a ararinha-azul, que é azul,
+  aparece vermelha). Olhe a cor de verdade na imagem, não a que o nome sugere. Sombra, luz e tom mais claro ou escuro não contam;
+- especie: aparece outro bicho, planta ou objeto no lugar do citado;
+- lugar: o fato diz onde é, e a paisagem é claramente de outro lugar (ex.: montanha europeia com neve num monte de Roraima);
+- tom: figura alegre ou festiva em fato de morte, doença, extinção ou tragédia.
+Cenário simples ou genérico que não contradiz o fato não é erro. Na dúvida, não aponte.
+Se o vídeo estiver bom para ir ao ar, devolva as três listas vazias. Não invente problema nem aponte questão de gosto.`;
 
 // Compilado da semana (16/12/2026): vídeo LONGO e DEITADO no YouTube, aos domingos, com as curiosidades que já foram ao ar
 // na semana. As falas e telas de cada curiosidade são as do Short (já checadas e aprovadas) e NÃO mudam. A IA só escreve
