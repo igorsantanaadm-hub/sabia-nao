@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>Sabia Não? (teste HyperFrames)</title>
+<!-- VISUAL do vídeo. Nenhum texto do vídeo mora aqui: tudo vem de assets/dados.js, que o montar.js gera do conteudo.json.
+     Textos ficam em x 192–888 e y 288–1248: a área que Shorts e Reels não cobrem com botões e descrição. -->
+<style>
+@font-face{font-family:Fredoka;font-weight:500;src:url(assets/fredoka-500.woff2)}
+@font-face{font-family:Fredoka;font-weight:600;src:url(assets/fredoka-600.woff2)}
+@font-face{font-family:Fredoka;font-weight:700;src:url(assets/fredoka-700.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1B1446}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Fredoka,sans-serif;font-weight:700;color:#fff;background:#1B1446}
+.foto{position:absolute;inset:0;overflow:hidden}
+.foto img{position:absolute;left:-420px;top:0;width:1920px;height:1920px;object-fit:cover}
+#sombra{position:absolute;inset:0;background:linear-gradient(#1B1446d9 0,#1B1446b0 20%,#1B144600 38%,#1B144600 46%,#1B1446c8 56%,#1B1446b8 64%,#1B144640 74%,#1B144600 86%,#1B144699 100%)}
+#fim{position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,#2ED3C6 0%,#19B5A9 58%,#109488 100%)}
+#fim img{position:absolute;left:240px;top:1010px;width:600px}
+#fim span{position:absolute;left:192px;width:696px;top:1166px;background:#1B1446;border-radius:999px;padding:14px 0;font-size:38px;font-weight:600;text-align:center}
+#serie{position:absolute;left:192px;width:696px;top:300px;text-align:center}
+#serie span{display:inline-block;background:#FF5A6E;font-size:42px;letter-spacing:2px;padding:8px 34px;border-radius:999px}
+.caixa{position:absolute;left:192px;width:696px;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.1;-webkit-text-stroke:14px #1B1446;paint-order:stroke fill}
+.titulo{top:380px;height:270px}
+.titulo b{color:#FFCB3D}
+.titulo.final{top:300px;height:200px}
+.legenda{top:1010px;height:230px;-webkit-text-stroke-width:12px}
+.legenda.final{top:850px;height:160px}
+.palavra{display:inline-block;padding:0 8px;border-radius:18px;margin:3px 0}
+#polvo{position:absolute;left:0;top:0;width:560px;height:560px;transform-origin:0 0}
+#barra{position:absolute;left:0;bottom:0;width:1080px;height:14px;background:#ffffff40}
+#barra i{display:block;width:100%;height:100%;background:#FFCB3D;transform-origin:0 50%}
+</style>
+<script src="assets/gsap.min.js"></script>
+<script src="assets/lottie.min.js"></script>
+<script src="assets/dados.js"></script>
+</head>
+<body>
+<div id="root" data-composition-id="curiosidade" data-start="0" data-duration="{{DURACAO}}" data-width="1080" data-height="1920" data-fps="30">
+  <div id="fotos"></div>
+  <div id="sombra"></div>
+  <div id="fim"><img src="assets/logo-texto.png" alt=""><span id="chamada">Sabia Não?</span></div>
+  <div id="serie"><span>Sabia Não?</span></div>
+  <div id="polvo"></div>
+  <div id="textos"></div>
+  <div id="barra"><i></i></div>
+  <audio id="som" src="assets/audio.wav" data-start="0" data-duration="{{DURACAO}}" data-track-index="0" data-volume="1"></audio>
+</div>
+<script>
+const V = window.VIDEO, $ = s => document.querySelector(s);
+const tl = gsap.timeline({ paused: true });
+const esc = s => String(s).replace(/[&<>]/g, x => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[x]));
+function novo(pai, classe, html) { const e = document.createElement('div'); e.className = classe; e.innerHTML = html; $(pai).appendChild(e); return e; }
+// diminui a letra até o texto caber na caixa
+function caber(el, maximo) { let t = maximo; const d = el.firstElementChild; el.style.fontSize = t + 'px';
+  while ((d.offsetHeight > el.clientHeight || d.scrollWidth > el.clientWidth) && t > 30) el.style.fontSize = (t -= 2) + 'px'; }
+// chama fn(segundos) em cada quadro do trecho (o HyperFrames pula direto para qualquer instante)
+function acompanhar(inicio, dur, ate, fn) { let v = 0; tl.fromTo({ get x() { return v; }, set x(n) { v = n; fn(n); } }, { x: 0 }, { x: ate, duration: dur, ease: 'none', immediateRender: false }, inicio); }
+function mostrar(el, inicio, fim) { gsap.set(el, { autoAlpha: 0 }); tl.set(el, { autoAlpha: 1 }, inicio); if (fim < V.total - 0.01) tl.set(el, { autoAlpha: 0 }, fim); }
+
+$('#serie span').textContent = V.serie; $('#chamada').textContent = V.chamada;
+const polvo = lottie.loadAnimation({ container: $('#polvo'), renderer: 'svg', loop: false, autoplay: false, animationData: window.POLVO });
+const humor = Object.fromEntries(window.POLVO.markers.map(m => [m.cm, m]));
+gsap.set(['#polvo', '#fim'], { autoAlpha: 0 });
+
+V.cenas.forEach((c, i) => {
+  const dur = c.fim - c.inicio, final = c.tipo === 'fechamento', lado = i % 2 ? -1 : 1;
+  // foto: movimento lento o tempo todo (uma aproxima, a outra afasta); a troca é um deslize curto
+  if (c.imagem) {
+    const f = novo('#fotos', 'foto', '<img src="assets/' + esc(c.imagem) + '" alt="">'), img = f.firstElementChild;
+    mostrar(f, c.inicio, c.fim + 0.4);
+    tl.fromTo(img, { scale: lado > 0 ? 1.06 : 1.2, x: -30 * lado }, { scale: lado > 0 ? 1.2 : 1.06, x: 30 * lado, duration: dur + 0.4, ease: 'none' }, c.inicio);
+    if (i) tl.fromTo(f, { x: 1080 * lado }, { x: 0, duration: 0.4, ease: 'power3.out' }, c.inicio);
+  } else tl.fromTo('#fim', { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.35, ease: 'power2.out' }, c.inicio);
+
+  // título: pula na tela; *palavra* e números em amarelo, e o número conta até o valor
+  const t = novo('#textos', 'caixa titulo' + (final ? ' final' : ''), '<div>' + esc(c.tela).replace(/\*([^*]+)\*/g, '<b>$1</b>').replace(/\d[\d.,]*/g, '<b class="num">$&</b>') + '</div>');
+  caber(t, 112); mostrar(t, c.inicio, c.fim);
+  tl.fromTo(t, { scale: 0.5 }, { scale: 1, duration: 0.4, ease: 'back.out(1.7)' }, c.inicio);
+  t.querySelectorAll('.num').forEach(n => { const texto = n.textContent, casas = (texto.split(',')[1] || '').length, valor = Number(texto.replace(/\./g, '').replace(',', '.'));
+    n.style.display = 'inline-block'; n.style.minWidth = n.offsetWidth + 'px';
+    acompanhar(c.inicio, 0.8, 1, x => { n.textContent = x >= 1 ? texto : (valor * (1 - Math.pow(1 - x, 3))).toLocaleString('pt-BR', { minimumFractionDigits: casas, maximumFractionDigits: casas }); }); });
+
+  // polvo: surpreso no gancho, falando em cenas alternadas, rindo no fim (como no motor atual)
+  const nome = final ? 'rindo' : c.tipo === 'gancho' ? 'surpreso' : i % 2 === 0 ? 'falando' : null;
+  if (nome) {
+    const m = humor[nome], x = final ? 360 : 20, y = final ? 490 : 690, escala = final ? 0.64 : 0.55;
+    tl.set('#polvo', { autoAlpha: 1, y, scale: escala }, c.inicio);
+    tl.fromTo('#polvo', { x: final ? x : x - 400 }, { x, duration: 0.4, ease: 'power3.out', immediateRender: false }, c.inicio);
+    acompanhar(c.inicio, dur, dur, s => polvo.goToAndStop(m.tm + Math.floor(s * 30) % m.dr, true));
+  } else tl.set('#polvo', { autoAlpha: 0 }, c.inicio);
+});
+mostrar('#serie', 0, V.cenas[0].fim);
+
+// legenda palavra por palavra: a palavra falada acende e dá um pulinho
+const inicioFim = V.cenas[V.cenas.length - 1].inicio;
+V.legendas.forEach(l => {
+  const el = novo('#textos', 'caixa legenda' + (l.inicio >= inicioFim ? ' final' : ''), '<div>' + l.palavras.map(w => '<span class="palavra">' + esc(w.p) + '</span>').join(' ') + '</div>');
+  caber(el, 76); mostrar(el, l.inicio, l.fim);
+  el.querySelectorAll('.palavra').forEach((s, k) => { const w = l.palavras[k], prox = l.palavras[k + 1];
+    tl.set(s, { backgroundColor: '#FF5A6E' }, w.ini);
+    tl.fromTo(s, { y: 0 }, { y: -10, duration: 0.08, yoyo: true, repeat: 1, ease: 'sine.out' }, w.ini);
+    tl.set(s, { backgroundColor: 'rgba(255,90,110,0)' }, prox ? prox.ini : l.fim); });
+});
+tl.fromTo('#barra i', { scaleX: 0 }, { scaleX: 1, duration: V.total, ease: 'none' }, 0);
+window.__timelines = window.__timelines || {};
+window.__timelines.curiosidade = tl;
+</script>
+</body>
+</html>

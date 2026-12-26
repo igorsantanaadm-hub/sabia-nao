@@ -1,0 +1,40 @@
+{
+  "id": "S261215-1",
+  "titulo": "O animal mais barulhento do mundo para o seu tamanho",
+  "serie": "Arquivo Bicho #16",
+  "voz": {
+    "nome": "pf_dora",
+    "velocidade": 1.05
+  },
+  "trilha": "propria-saltitante.mp3",
+  "gancho": {
+    "fala": "Este inseto pequeno faz um barulho enorme.",
+    "tela": "Barulho enorme",
+    "imagem": "foto1.jpg"
+  },
+  "cenas": [
+    {
+      "fala": "O percevejo aquático da espécie Micronecta scholtzi é o animal mais barulhento do mundo em relação ao seu tamanho.",
+      "tela": "Mais barulhento do mundo",
+      "imagem": "foto1.jpg"
+    },
+    {
+      "fala": "Ele produz um som que pode alcançar até noventa e nove vírgula dois decibéis.",
+      "tela": "Até 99,2 decibéis",
+      "imagem": "foto2.jpg"
+    },
+    {
+      "fala": "O som é gerado por um processo de estridulação no qual os machos esfregam os genitais contra o abdômen.",
+      "tela": "Som gerado no corpo",
+      "imagem": "foto2.jpg"
+    }
+  ],
+  "fechamento": {
+    "fala": "Já imaginou ouvir esse som ao vivo?",
+    "tela": "Você *ouviria*?",
+    "chamada": "Siga para uma curiosidade por dia"
+  },
+  "creditos": [
+    "Fotos: Sawyer Baran / CC BY 4.0 — https://www.inaturalist.org/photos/189771536 e https://www.inaturalist.org/photos/189771550"
+  ]
+}
