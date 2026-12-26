@@ -47,7 +47,7 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 - **MP4 nunca no repo.** Fica no Telegram (`file_id`) e, no lote semanal, como artefato do Actions.
 - Node 22. Dependências mínimas. FFmpeg pela linha de comando. Playwright para cenas (e para gerar PDF no futuro).
 - `config.yml` editável pelo site do GitHub: categorias, nº de pautas, edições (10h/19h), agenda, revisor, palavras proibidas, modelo da IA.
-- **Montagens** (`config.yml → montagem`): `alternar` (ligada em 25/12: um vídeo em cada uma das duas a seguir), `palco` (24/12: cenas desenhadas pela IA, `robo/palco.js`) e `animada` (imagens; plano B do palco e compilado).
+- **Montagens** (`config.yml → montagem`): `palco` (ligada; 26/12, Igor: só ela por enquanto), `alternar` (um vídeo em cada uma, palco e animada). O `palco` são cenas desenhadas pela IA (`robo/palco.js`) e `animada` (imagens; plano B do palco e compilado).
   `palco-kit.js`, `palco-polvo.js`, `palco-receita.js`, `palco-figuras.txt` e `diretor.js` são cópias da `fabrica` (pasta `motor/`): mude lá e copie.
   Vídeo longo (25/12, ligado): `config.yml → semana.montagem: palco` usa `robo/palco-longo.js` (tela deitada inteira, capítulos); `animada` = vídeo em pé + painel.
 - **Agente revisor** (`robo/revisor.js`, portado do Giro 60): pautas (`pautas.js`/`encomenda.js`), vídeo (`producao.js`, o
