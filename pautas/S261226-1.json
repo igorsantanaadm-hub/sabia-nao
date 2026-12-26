@@ -144,7 +144,7 @@
       {
         "fala": "Elas começaram a ser reintroduzidas no habitat natural na Caatinga, em Curaçá, na Bahia.",
         "tela": "Volta para a Bahia",
-        "imagem_prompt": "a blue macaw flying over the Caatinga vegetation in Curaçá Bahia"
+        "imagem_prompt": "a single blue macaw flying over the Caatinga vegetation in Curaça Bahia"
       }
     ],
     "fechamento_fala": "E você acha que essa espécie vai conseguir sobreviver na natureza?",
@@ -180,6 +180,10 @@
     {
       "ts": "2026-12-26T16:38:33.265Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-26T16:48:07.702Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: a descrição pede uma arara sozinha e aparecem várias araras · no vídeo: No segundo 20, a imagem most)"
     }
   ],
   "revisor": {
@@ -192,5 +196,18 @@
     "em": "2026-12-26T16:38:33.263Z"
   },
   "aprovada_em": "2026-12-26T16:38:33.264Z",
-  "producao_pedida": "2026-12-26T16:38:33.264Z"
+  "producao_pedida": "2026-12-26T16:48:07.702Z",
+  "serie_numero": 7,
+  "estilo": "jornal",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: cena 1: a descrição pede uma arara sozinha e aparecem várias araras",
+      "no vídeo: No segundo 20, a imagem mostra uma ave de rapina que não é uma ararinha-azul."
+    ],
+    "trocas": [
+      "cena 4: a single blue macaw flying over the Caatinga vegetation in Curaça Bahia"
+    ],
+    "sem_acervo": false
+  }
 }
