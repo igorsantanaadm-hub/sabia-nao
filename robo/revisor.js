@@ -93,6 +93,7 @@ function leituraErradaDaTela(problema, roteiro) {
 
 function decidirVideo(pauta, res, cfg, visao = null) {
   const tecnicos = ((res.checagem && res.checagem.problemas) || []).slice()
+    .concat(require('fabrica/robos/conserto').motivosParaRefazer(res.checagem, (pauta.revisor_video && pauta.revisor_video.refeitos) || 0))
     .concat((res.avisosImagem || []).map(a => 'imagem com defeito depois da conferência: ' + a));
   const roteiro = (pauta && pauta.roteiro) || {};
   const leuErrado = ((visao && visao.problemas) || []).filter(m => !NAO_ASSISTIU.test(m) && leituraErradaDaTela(m, roteiro));

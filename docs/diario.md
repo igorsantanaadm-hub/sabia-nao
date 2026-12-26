@@ -233,3 +233,7 @@
 ## 25/12/2026 — sem tela preta e sem tela parada
 - Causa da tela preta: a montagem escurecia 0,25 s no começo e no fim (`robo/video.js`). O Giro 60 já tinha tirado. O 1º quadro é a capa nas redes.
 - A abertura nasce com o título na tela (quadro 0), em vez de ele entrar depois.
+
+## 25/12/2026 — melhorias que vêm da fábrica
+- Conserto (`fabrica/robos/conserto`): tela preta, imagem parada e volume são arrumados no vídeo pronto. O que sobrar refaz o vídeo 1 vez; depois ele sai com aviso.
+- Aprender (`fabrica/robos/aprender`, `config.yml` → `aprender`): a escolha do assunto e a abertura recebem o que rendeu mais e menos. Só desempata. Horário não muda sozinho.

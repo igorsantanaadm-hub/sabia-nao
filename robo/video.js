@@ -99,6 +99,8 @@ function finalizar(semSom, audios, pasta, destino, trilha) {
 // ------------------------------------------------------------------ 3. checagem técnica
 // Confere o que as redes exigem. Devolve a lista de problemas (vazia = tudo certo).
 function conferir(arquivo, cfg) {
+  // 25/12/2026: a fábrica arruma o que dá (tela preta, imagem parada, volume) ANTES da conferência; o que sobrar volta em "refazer"
+  const conserto = require('fabrica/robos/conserto').consertar(arquivo);
   const problemas = [];
   const dados = execFileSync('ffprobe', ['-v', 'error', '-show_entries',
     'stream=width,height,codec_type,codec_name,r_frame_rate:format=duration,size', '-of', 'json', arquivo], { encoding: 'utf8' });
@@ -115,8 +117,7 @@ function conferir(arquivo, cfg) {
   if (dur < minimo) problemas.push('curto demais: ' + dur.toFixed(1) + ' s');
   if (dur > cfg.duracao_max_seg + 5) problemas.push('longo demais: ' + dur.toFixed(1) + ' s');
   if (mb > 45) problemas.push('arquivo grande: ' + mb.toFixed(1) + ' MB (o bot do Telegram envia até 50 MB)');
-  // proteções da fábrica (21/12/2026): só avisam; ficam fora de "problemas" para o revisor não barrar por elas
-  return { problemas, duracao: dur, tamanho_mb: Number(mb.toFixed(1)), avisos: require('./fabrica').avisos(arquivo) };
+  return { problemas, duracao: dur, tamanho_mb: Number(mb.toFixed(1)), avisos: conserto.avisos, consertos: conserto.consertos, refazer: conserto.refazer };
 }
 
 module.exports = { montar, montarDeQuadros, finalizar, filtroImagem, conferir, acharTrilha, sonda, FPS };
