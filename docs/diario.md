@@ -227,3 +227,9 @@
 ## 26/12/2026 — Sabia Não só no palco (pedido do Igor)
 - `config.yml → montagem: palco` (antes `alternar`). Os 16 estilos do rodízio ficam guardados: para voltar, `montagem: alternar`.
 - Se o palco falhar num vídeo, ele ainda sai na `animada`, para o canal não ficar sem vídeo. O compilado de domingo já era `palco`.
+
+## 26/12/2026 — revisor compara a imagem com o fato
+- Pedido do Igor: a ararinha-azul saiu rosa na S261226-1 e o revisor aprovou (ele era avisado para não reclamar do desenho).
+- O revisor agora responde à parte `contra_fato`: cor, espécie, lugar ou tom. Refaz o vídeo; cor, espécie ou lugar ainda errados depois das tentativas = descarta. Tom só refaz.
+- No refazer do palco, o diretor é avisado para não usar a figura de cor ou espécie errada (as figuras não mudam de cor).
+- Falta ver com o Gemini de verdade: a chave desta sessão foi recusada. Não cobre fato desatualizado (as aves foram recapturadas em 11/2025).

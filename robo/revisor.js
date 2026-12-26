@@ -26,7 +26,8 @@ const NAO_ASSISTIU = /não conseguiu assistir/i;
 const GRAVE = /palavra proibida|sem fonte|não aparece nas fontes|contradi|além das afirma|engan|isca|promete|promessa|cura|saúde|médic|medo|marca|logotipo|pessoa real|personagem|sem cenas|sem descrição de imagem/i;
 // problema do VÍDEO que não pode ir ao ar mesmo depois de refazer
 const QUEBRADO = /sem áudio|sem imagem|tamanho \d|curto demais|longo demais|arquivo grande/i;
-const GRAVE_VIDEO = /outr[oa] (bicho|espécie|objeto|animal)|não mostra|não combina|anatomia|duas cabeças|fundid|deformad|rosto|pessoa real|marca|logotipo|personagem|número diferente|diferente das afirma|ilegível|cortad|mud[ao]|tela preta|travad/i;
+// 26/12/2026: "contra o fato" de cor, espécie ou lugar engana quem assiste (ararinha-azul rosa na S261226-1); o tom só refaz
+const GRAVE_VIDEO = /contra o fato \((cor|especie|lugar)\)|outr[oa] (bicho|espécie|objeto|animal)|não mostra|não combina|anatomia|duas cabeças|fundid|deformad|rosto|pessoa real|marca|logotipo|personagem|número diferente|diferente das afirma|ilegível|cortad|mud[ao]|tela preta|travad/i;
 // quantas correções (pauta) e quantas vezes refazer o vídeo (config.yml → revisor_tentativas; vazio = 2)
 const tentativasMax = cfg => (cfg.revisor_tentativas == null || cfg.revisor_tentativas === '') ? 2 : (Number(cfg.revisor_tentativas) || 0);
 const unicos = l => [...new Set(l)];
@@ -141,6 +142,17 @@ function textoRoteiro(k) {
 }
 const confirmadas = pauta => ((pauta.checagem || {}).afirmacoes || []).filter(a => a.status === 'CONFIRMADO').map(a => '- ' + a.texto).join('\n');
 
+// Imagem x fato (26/12/2026): o revisor aponta por tipo o que a imagem contradiz; aqui vira motivo de refazer (puro, testável).
+// Cor, espécie e lugar errados não vão ao ar nem depois das tentativas (GRAVE_VIDEO); tom errado refaz, mas não descarta.
+const TIPOS_CONTRA = ['cor', 'especie', 'lugar', 'tom'];
+function contraFato(lista, roteiro) {
+  const total = ((roteiro && roteiro.cenas) || []).length;
+  return (lista || []).filter(x => x && TIPOS_CONTRA.includes(x.tipo) && Number.isInteger(x.parte) && x.parte >= 0 && x.parte <= total + 1 &&
+      String(x.fato || '').trim() && String(x.aparece || '').trim())
+    .map(x => 'no vídeo: ' + (x.parte === 0 ? 'gancho' : x.parte > total ? 'fim' : 'cena ' + x.parte) + ' contra o fato (' + x.tipo + '): o fato pede ' +
+      String(x.fato).trim().slice(0, 90) + '; aparece ' + String(x.aparece).trim().slice(0, 90));
+}
+
 // ------------------------------------------------------------------ o revisor ASSISTE o vídeo (IA)
 // Sobe o MP4 para o Gemini (grátis, mesma chave), pede a opinião de editor e apaga o arquivo.
 // Sem reserva de vídeo aqui (o Sabia não usa Groq): se falhar, devolve um aviso "não conseguiu assistir" e
@@ -149,16 +161,18 @@ async function assistirVideo(cfg, pauta, mp4, segs, montagem) {
   const k = pauta.roteiro || {};
   const pedido = ['AFIRMAÇÕES CONFIRMADAS:', confirmadas(pauta), '', 'ROTEIRO:', textoRoteiro(k), '', require('./estilos').avisoAoRevisor(pauta.estilo), 'LINHA DO TEMPO:']
     .concat(linhaDoTempo(segs), montagem === 'palco' ? ['', 'VISUAL DESTE VÍDEO: desenho animado, com figuras e o polvo do canal embaixo, de propósito. Não aponte o estilo de desenho',
-      'nem a falta de foto. Aponte cena que não explica a fala, objeto que engana, objeto cortado ou tapado e tom errado (figura alegre em fato sério).'] : []).join('\n');
+      'nem a falta de foto. O desenho pode ser simples, mas cor, espécie, lugar e tom têm de respeitar o fato. Aponte cena que não explica a fala, objeto que engana, objeto cortado ou tapado e tom errado (figura alegre em fato sério).'] : []).join('\n');
   const schema = { type: 'OBJECT', properties: {
     problemas: { type: 'ARRAY', items: { type: 'STRING' } },
     trocar_imagem: { type: 'ARRAY', items: { type: 'OBJECT', properties: { parte: { type: 'INTEGER' }, descricao: { type: 'STRING' } }, required: ['parte', 'descricao'] } },
-  }, required: ['problemas', 'trocar_imagem'] };
+    contra_fato: { type: 'ARRAY', items: { type: 'OBJECT', properties: { parte: { type: 'INTEGER' }, tipo: { type: 'STRING', enum: TIPOS_CONTRA },
+      fato: { type: 'STRING' }, aparece: { type: 'STRING' } }, required: ['parte', 'tipo', 'fato', 'aparece'] } },
+  }, required: ['problemas', 'trocar_imagem', 'contra_fato'] };
   let arquivo = null;
   try {
     arquivo = await s.enviarArquivo(mp4, 'video/mp4', pauta.id + '.mp4');
     const v = await s.gemini(cfg, P.REVISOR_VIDEO, pedido, schema, 0, 'Revisor do vídeo', [s.parteArquivo(arquivo)]);
-    return { problemas: (v.problemas || []).map(p => 'no vídeo: ' + String(p).slice(0, 200)), avisos: [], trocas: trocasValidas(v.trocar_imagem, k) };
+    return { problemas: (v.problemas || []).map(p => 'no vídeo: ' + String(p).slice(0, 200)).concat(contraFato(v.contra_fato, k)), avisos: [], trocas: trocasValidas(v.trocar_imagem, k) };
   } catch (e) {
     return { problemas: [], trocas: [], avisos: ['o revisor não conseguiu assistir o vídeo (' + e.message.slice(0, 120) + '): decidido pela checagem técnica'] };
   } finally { if (arquivo) await s.apagarArquivo(arquivo); }
@@ -231,5 +245,5 @@ function textoDecisao(d, m) {
   return '🤖 Editor: ' + d.acao + '\n' + lista(d.motivos);
 }
 
-module.exports = { precisaTodasImagens, MODOS, modo, GRAVE, tentativasMax, decidirPauta, decidirSemRevisor, excedentes, decidirVideo, linhaDoTempo,
+module.exports = { contraFato, precisaTodasImagens, MODOS, modo, GRAVE, tentativasMax, decidirPauta, decidirSemRevisor, excedentes, decidirVideo, linhaDoTempo,
   trocasValidas, semTextoNaImagem, leituraErradaDaTela, assistirVideo, leituraFinal, revisarPauta, textoDecisao };
