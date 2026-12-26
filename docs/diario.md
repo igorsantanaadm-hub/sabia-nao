@@ -218,6 +218,12 @@
 - Conserto que vale aqui: contador com "265" numa fala de "duzentos e sessenta e cinco mil" agora mostra "265 mil".
 - O diretor aceita regras e peças proibidas por canal; aqui nada muda (o texto enviado à IA é o mesmo).
 
+## 25/12/2026 — [motor] fase 1: peças iguais vêm da fábrica
+- Pedido do Igor: passar os canais antigos para o esquema novo. `cotas`, `aviso`, `youtube`, `fabrica`, `estilos`, `encena` e `papel3d` saíram daqui e moram em `fabrica/robos/`; aqui ficou só a ligação.
+- O `npm ci` baixa a fábrica presa a um commit (`package.json`). Mudança lá só chega aqui quando esse commit for trocado; voltar atrás = commit antigo.
+- Conferido: os 15 estilos e a conferência do MP4 saem idênticos, byte a byte, aos de antes. Falta ver rodando no Actions.
+- Cuidado: não fechar o repositório `fabrica` sem dar chave de leitura aos robôs; o `npm ci` falha e o robô para.
+
 ## 25/12/2026 — Sabia Não alterna entre o palco e os estilos visuais (pedido do Igor)
 - Com `montagem: palco`, os estilos do rodízio (bonecos, desenho animado, peças 3D, cordel, pixel...) só apareciam quando o palco falhava.
 - Novo valor `config.yml → montagem: alternar`: um vídeo no palco, o seguinte num estilo do rodízio (`producao.montagemDaVez`). Refazer mantém a montagem da pauta.

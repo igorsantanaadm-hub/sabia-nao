@@ -1886,7 +1886,7 @@ async function testesBancoAuto() {
     assertE.strictEqual(est.podeAdaptar(null), false);
   });
   t('estilos: o cenário do papel 3D sai do assunto e o crédito avisa que a imagem foi adaptada', () => {
-    const { cenarioDe } = require('./papel3d/papel3d');
+    const { cenarioDe } = require('fabrica/robos/papel3d/papel3d');
     assertE.strictEqual(cenarioDe('Flamengo vence no estádio'), 'estadio');
     assertE.strictEqual(cenarioDe('Dólar cai e juros sobem'), 'dinheiro');
     assertE.strictEqual(cenarioDe('Salário mínimo sobe em janeiro'), 'dinheiro');   // já caiu no mar: "salá" + "rio"
@@ -1902,7 +1902,7 @@ async function testesBancoAuto() {
 
 // ------------------------------------------------------------------ cenas criadas pela fala (24/12/2026): bonecos, palco e peças 3D
 {
-  const d = require('./encena/diretor'), est = require('./estilos'), assertC = require('assert');
+  const d = require('fabrica/robos/encena/diretor'), est = require('./estilos'), assertC = require('assert');
   const ITENS = [{ fala: 'O salário mínimo sobe para 1.743 reais em janeiro.', tela: 'Salário *sobe*' }, { fala: 'O Flamengo venceu o Santos por 3 a 2 no estádio.', tela: 'Virada' }];
   t('cenas: texto na tela só se estiver no roteiro, e com o acento do roteiro', () => {
     assertC.strictEqual(d.textoDito('SALARIO', ITENS[0], 12), 'Salário'); assertC.strictEqual(d.textoDito('1.743', ITENS[0], 12), '1.743');
@@ -1919,7 +1919,7 @@ async function testesBancoAuto() {
     assertC.strictEqual(d.conferirPecas(r, it, { neutro: true }).pesos, 3); assertC.deepStrictEqual(d.conferirPecas(r, it).pesos, [4, 2]);
   });
   t('cenas: tudo que o diretor pode pedir existe no desenho, e as figuras existem', () => {
-    const src = fs.readFileSync(path.join(__dirname, 'encena', 'bonecos.js'), 'utf8'), palco = fs.readFileSync(path.join(__dirname, 'encena', 'palco.js'), 'utf8'), kit = fs.readFileSync(path.join(__dirname, 'encena', 'pecas3d.js'), 'utf8');
+    const src = fs.readFileSync(require.resolve('fabrica/robos/encena/bonecos.js'), 'utf8'), palco = fs.readFileSync(require.resolve('fabrica/robos/encena/palco.js'), 'utf8'), kit = fs.readFileSync(require.resolve('fabrica/robos/encena/pecas3d.js'), 'utf8');
     d.LUGARES.concat(d.PAPEIS, d.ACOES, d.HUMORES).forEach(x => assertC.ok(new RegExp('\\b' + x + ':').test(src), x));
     d.CENARIOS.forEach(x => assertC.ok(new RegExp('\\b' + x + ':').test(palco), x)); d.PECAS.forEach(x => assertC.ok(kit.includes('CENAS.' + x + ' ='), x));
     const lugares = src.slice(src.indexOf('const LUGARES')), pecas = [...lugares.matchAll(/tem: \[([^\]]+)\]/g)].flatMap(m => m[1].replace(/'/g, '').split(', ')); pecas.forEach(x => assertC.ok(new RegExp('\\b' + x + '\\(G\\)').test(src), x));
@@ -1936,7 +1936,7 @@ async function testesBancoAuto() {
   });
 }
 async function testeCenasSemIA() {
-  const d = require('./encena/diretor'), assertC = require('assert'), ITENS = [{ fala: 'O salário mínimo sobe para 1.743 reais em janeiro.', tela: 'Salário *sobe*' }, { fala: 'O Flamengo venceu o Santos por 3 a 2 no estádio.', tela: 'Virada' }];
+  const d = require('fabrica/robos/encena/diretor'), assertC = require('assert'), ITENS = [{ fala: 'O salário mínimo sobe para 1.743 reais em janeiro.', tela: 'Salário *sobe*' }, { fala: 'O Flamengo venceu o Santos por 3 a 2 no estádio.', tela: 'Virada' }];
     for (const ia of [null, async () => { throw new Error('fora do ar'); }, async () => ({ partes: [{ lugar: 'xis', pessoas: 'oi' }, null] })]) {
       const b = await d.receitas('bonecos', ITENS, { id: 'P1', ia }), p = await d.receitas('palco', ITENS, { id: 'P1', ia }), k = await d.receitas('pecas3d', ITENS, { id: 'P1', ia });
       assertC.deepStrictEqual(b.map(r => r.lugar), ['escritorio', 'estadio']); assertC.ok(b.every(r => r.pessoas.length + r.objetos.length));
