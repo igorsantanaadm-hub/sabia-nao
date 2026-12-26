@@ -410,3 +410,5 @@
 {"video_id":"S261220-2","data":"2026-12-26T13:01:03.453Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1540529974656224/","agendada":true,"titulo":"A curiosa origem das batatas chips"}
 {"video_id":"S261218-2","data":"2026-12-26T13:01:15.084Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-28T13:00:00.000Z","titulo":"O ano em que o verão sumiu"}
 {"video_id":"S261218-2","data":"2026-12-26T13:01:20.731Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-28T13:00:00.000Z","titulo":"O ano em que o verão sumiu"}
+{"video_id":"S261226-1","data":"2026-12-26T16:57:48.479Z","status":"aguardando_aprovacao","categoria":"Brasil","duracao":30.933333,"gancho":"Ela sumiu de vez da natureza.","titulo":"O retorno da ararinha-azul para a natureza","cenas":4,"imagens":0,"minutos_producao":3.5,"trilha":"propria-descoberta.mp3"}
+{"video_id":"S261226-1","data":"2026-12-26T16:57:48.485Z","status":"aprovado","titulo":"O retorno da ararinha-azul para a natureza","duracao":30.933333,"categoria":"Brasil"}

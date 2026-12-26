@@ -1,7 +1,7 @@
 {
   "id": "S261226-1",
   "criada_em": "2026-12-26T16:37:49.308Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "A ararinha-azul e sua extinção na natureza e reintrodução",
   "categoria": "Brasil",
   "nota": 10.7,
@@ -188,6 +188,18 @@
     {
       "ts": "2026-12-26T16:53:22.754Z",
       "acao": "revisor: refazer vídeo (no vídeo: A parte 3 mostra frascos de laboratório químicos em vez de instalações de reprodução de aves (14s).)"
+    },
+    {
+      "ts": "2026-12-26T16:57:48.479Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-26T16:57:48.485Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-26T16:57:48.488Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -212,5 +224,70 @@
       "cena 3: a modern wildlife breeding facility with metal aviaries"
     ],
     "sem_acervo": false
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-26T16:57:48.479Z",
+    "duracao": 30.933333,
+    "tamanho_mb": 8.2,
+    "file_id": "BAACAgEAAxkDAAICZmsv8guHCO40kV0bV2be3AWKdUV_AALiCQACLxh4RY2xM2ZuI2uPPQQ",
+    "telegram_msg": 614,
+    "prompts": [
+      "A ararinha-azul está num galho na Caatinga e desaparece completamente da vista.",
+      "A arara recebe a marca de X enquanto o calendário do ano 2000 reforça o momento da extinção.",
+      "Árvore derrubada por machado e correntes prendendo a arara explicam a perda de habitat e o tráfico.",
+      "Um avião traz as aves criadas em cativeiro da Alemanha diretamente para o Brasil.",
+      "A ararinha voa livre sobre o sol e cactos de Curaçá na Bahia.",
+      "A arara reaparece ao lado de um selo de pergunta para instigar a opinião do espectador."
+    ],
+    "minutos_producao": 3.5,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-descoberta.mp3",
+      "id": "propria-descoberta",
+      "titulo": "Sabia Não? — descoberta",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "deserto",
+      "sugestoes": [
+        "a blue macaw perched on a dry branch",
+        "a blue macaw alone in the dry Caatinga landscape",
+        "a dry Brazilian savanna landscape with scattered cacti",
+        "a modern wildlife breeding facility with metal aviaries",
+        "a single blue macaw flying over the Caatinga vegetation in Curaça Bahia",
+        ""
+      ],
+      "ideias": [
+        "A ararinha-azul está num galho na Caatinga e desaparece completamente da vista.",
+        "A arara recebe a marca de X enquanto o calendário do ano 2000 reforça o momento da extinção.",
+        "Árvore derrubada por machado e correntes prendendo a arara explicam a perda de habitat e o tráfico.",
+        "Um avião traz as aves criadas em cativeiro da Alemanha diretamente para o Brasil.",
+        "A ararinha voa livre sobre o sol e cactos de Curaçá na Bahia.",
+        "A arara reaparece ao lado de um selo de pergunta para instigar a opinião do espectador."
+      ],
+      "notas": [
+        9,
+        5,
+        5,
+        8,
+        9,
+        6
+      ],
+      "pedidos_ia": 2
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-26T16:57:48.485Z"
+  },
+  "mensagens": [
+    614
+  ]
 }
