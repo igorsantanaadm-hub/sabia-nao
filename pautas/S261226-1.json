@@ -1,7 +1,7 @@
 {
   "id": "S261226-1",
   "criada_em": "2026-12-26T16:37:49.308Z",
-  "status": "video_aprovado",
+  "status": "guardada",
   "tema": "A ararinha-azul e sua extinção na natureza e reintrodução",
   "categoria": "Brasil",
   "nota": 10.7,
@@ -200,6 +200,10 @@
     {
       "ts": "2026-12-26T16:57:48.488Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-26T18:11:58.000Z",
+      "acao": "guardada a pedido do Igor: ave saiu rosa (é azul) e o final está desatualizado (aves recapturadas em 11/2025)"
     }
   ],
   "revisor": {
