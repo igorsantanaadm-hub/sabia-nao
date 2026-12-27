@@ -155,6 +155,10 @@
     {
       "ts": "2026-12-27T16:03:58.948Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-27T16:26:00.908Z",
+      "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: letras e palavras visíveis · imagem com defeito depois da conferência: cena 3: presenca de letras e )"
     }
   ],
   "revisor": {
@@ -168,5 +172,16 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-27T16:03:58.947Z",
-  "producao_pedida": "2026-12-27T16:03:58.947Z"
+  "producao_pedida": "2026-12-27T16:26:00.908Z",
+  "serie_numero": 7,
+  "estilo": "pecas3d",
+  "revisor_video": {
+    "refeitos": 1,
+    "motivos": [
+      "imagem com defeito depois da conferência: cena 1: letras e palavras visíveis",
+      "imagem com defeito depois da conferência: cena 3: presenca de letras e numeros visiveis no relogio"
+    ],
+    "trocas": [],
+    "sem_acervo": false
+  }
 }
