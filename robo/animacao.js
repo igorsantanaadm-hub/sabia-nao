@@ -154,12 +154,14 @@ function renderAt(t) {
   $('#fim').style.opacity = fechamento ? sai(local / 0.35) : 0;
 
   // título da cena: pula na tela; números contam nos primeiros 0,8 s
-  const html = tituloHtml(cena.tela, local / 0.8);
+  // 25/12/2026: no gancho o título já nasce pronto (o quadro 0 é a capa nas redes)
+  const lt = ci === 0 ? local + 5 : local;
+  const html = tituloHtml(cena.tela, lt / 0.8);
   if (html !== ultTitulo) { const tam = caber(tituloHtml(cena.tela, 1), 960, 300, 124);
     $('#titulo .contorno').style.fontSize = tam + 'px'; $('#titulo .contorno').innerHTML = html; ultTitulo = html; }
-  const pt = fechamento ? 1 : pula(local / 0.35);
+  const pt = fechamento ? 1 : pula(lt / 0.35);
   $('#titulo').style.transform = 'scale(' + (0.5 + 0.5 * pt) + ')';
-  $('#titulo').style.opacity = limita(local / 0.12);
+  $('#titulo').style.opacity = limita(lt / 0.12);
   $('#titulo').style.top = fechamento ? '210px' : '150px';
 
   // etiqueta da série: só no gancho

@@ -218,11 +218,25 @@
 - Conserto que vale aqui: contador com "265" numa fala de "duzentos e sessenta e cinco mil" agora mostra "265 mil".
 - O diretor aceita regras e peças proibidas por canal; aqui nada muda (o texto enviado à IA é o mesmo).
 
+## 25/12/2026 — [motor] fase 1: peças iguais vêm da fábrica
+- Pedido do Igor: passar os canais antigos para o esquema novo. `cotas`, `aviso`, `youtube`, `fabrica`, `estilos`, `encena` e `papel3d` saíram daqui e moram em `fabrica/robos/`; aqui ficou só a ligação.
+- O `npm ci` baixa a fábrica presa a um commit (`package.json`). Mudança lá só chega aqui quando esse commit for trocado; voltar atrás = commit antigo.
+- Conferido: os 15 estilos e a conferência do MP4 saem idênticos, byte a byte, aos de antes. Falta ver rodando no Actions.
+- Cuidado: não fechar o repositório `fabrica` sem dar chave de leitura aos robôs; o `npm ci` falha e o robô para.
+
 ## 25/12/2026 — Sabia Não alterna entre o palco e os estilos visuais (pedido do Igor)
 - Com `montagem: palco`, os estilos do rodízio (bonecos, desenho animado, peças 3D, cordel, pixel...) só apareciam quando o palco falhava.
 - Novo valor `config.yml → montagem: alternar`: um vídeo no palco, o seguinte num estilo do rodízio (`producao.montagemDaVez`). Refazer mantém a montagem da pauta.
 - Os vídeos de estilo voltam a gastar a cota de imagens da Cloudflare. Sem cota, a vez passa para o palco, e a produção não para.
 - O compilado de domingo não muda (`semana.montagem`). Para voltar: `montagem: palco`. Teste novo. Ainda não rodou no Actions.
+
+## 25/12/2026 — sem tela preta e sem tela parada
+- Causa da tela preta: a montagem escurecia 0,25 s no começo e no fim (`robo/video.js`). O Giro 60 já tinha tirado. O 1º quadro é a capa nas redes.
+- A abertura nasce com o título na tela (quadro 0), em vez de ele entrar depois.
+
+## 25/12/2026 — melhorias que vêm da fábrica
+- Conserto (`fabrica/robos/conserto`): tela preta, imagem parada e volume são arrumados no vídeo pronto. O que sobrar refaz o vídeo 1 vez; depois ele sai com aviso.
+- Aprender (`fabrica/robos/aprender`, `config.yml` → `aprender`): a escolha do assunto e a abertura recebem o que rendeu mais e menos. Só desempata. Horário não muda sozinho.
 
 ## 26/12/2026 — Sabia Não só no palco (pedido do Igor)
 - `config.yml → montagem: palco` (antes `alternar`). Os 16 estilos do rodízio ficam guardados: para voltar, `montagem: alternar`.
@@ -233,3 +247,7 @@
 - O revisor agora responde à parte `contra_fato`: cor, espécie, lugar ou tom. Refaz o vídeo; cor, espécie ou lugar ainda errados depois das tentativas = descarta. Tom só refaz.
 - No refazer do palco, o diretor é avisado para não usar a figura de cor ou espécie errada (as figuras não mudam de cor).
 - A pauta S261226-1 foi para guardada (pedido do Igor). Falta ver com o Gemini de verdade: a chave da sessão foi recusada. Não cobre fato desatualizado (as aves foram recapturadas em 11/2025).
+
+## 26/12/2026 — vídeo com estilo pontilhado não passa mais do tamanho
+- No Giro 60, "risografia" e "jornal em retícula" deram 96 e 56 MB (o limite do Telegram é 50). O robô refazia no visual natural: perdia o estilo e gastava o dobro.
+- A montagem final agora tem teto de tamanho (`fabrica` → `tetoDeTamanho`). Vídeo leve sai igual.

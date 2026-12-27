@@ -134,6 +134,7 @@ youtube_categoria: 27
 # (já checadas); a IA só escreve a abertura, os títulos dos capítulos e pontes curtas. Nenhuma pesquisa nova.
 # Sobe direto pela API do YouTube (o Buffer só publica Shorts). Antes, crie os 3 segredos: docs/youtube-automatico.md.
 # Sem os segredos, ou com algum problema, o vídeo chega no Telegram e fica na aba Actions para você subir à mão.
+aprender: true                    # manda à IA, na escolha do assunto e na abertura, o que rendeu mais e menos no canal (25/12); false = não manda
 semana:
   ligado: true                    # false = não faz o compilado (o botão "Run workflow" com "forçar" ainda faz)
   publicar: youtube               # youtube = sobe sozinho (com os segredos) · telegram = só manda o vídeo para você subir
