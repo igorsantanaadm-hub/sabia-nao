@@ -419,3 +419,5 @@
 {"video_id":"S261221-2","data":"2026-12-27T13:01:26.204Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/2750963728713308/","agendada":true,"titulo":"Por que o bocejo é contagioso?"}
 {"video_id":"S261225-1","data":"2026-12-27T13:01:32.985Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-29T13:00:00.000Z","titulo":"Por que os dentes do castor são laranjas?"}
 {"video_id":"S261225-1","data":"2026-12-27T13:01:34.011Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-29T13:00:00.000Z","titulo":"Por que os dentes do castor são laranjas?"}
+{"video_id":"S261227-2","data":"2026-12-27T16:35:04.767Z","status":"aguardando_aprovacao","categoria":"comida","duracao":28.6,"gancho":"De onde veio o quinto gosto básico?","titulo":"A descoberta do umami","cenas":4,"imagens":5,"minutos_producao":6.9,"trilha":"propria-saltitante.mp3"}
+{"video_id":"S261227-2","data":"2026-12-27T16:35:04.773Z","status":"aprovado","titulo":"A descoberta do umami","duracao":28.6,"categoria":"comida"}

@@ -1,7 +1,7 @@
 {
   "id": "S261227-2",
   "criada_em": "2026-12-27T16:01:45.915Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "A origem da borracha na culinária japonesa",
   "categoria": "comida",
   "nota": 8.3,
@@ -177,6 +177,18 @@
     {
       "ts": "2026-12-27T16:03:58.948Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-27T16:35:04.766Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-27T16:35:04.773Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-27T16:35:04.775Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -190,5 +202,55 @@
   },
   "versao": 2,
   "aprovada_em": "2026-12-27T16:03:58.948Z",
-  "producao_pedida": "2026-12-27T16:03:58.948Z"
+  "producao_pedida": "2026-12-27T16:03:58.948Z",
+  "serie_numero": 5,
+  "estilo": "colagem",
+  "video": {
+    "produzido_em": "2026-12-27T16:35:04.766Z",
+    "duracao": 28.6,
+    "tamanho_mb": 23.4,
+    "file_id": "BAACAgEAAxkDAAICa2sxPjicoBx8gEvkFttwD0wj5fAWAAKtCAACLxiIRXLB5dsiCBM_PQQ",
+    "telegram_msg": 619,
+    "prompts": [
+      "a bowl of steaming kelp seaweed broth on a wooden table",
+      "a bowl of kelp seaweed broth next to a glass beaker on a wooden laboratory desk",
+      "white crystal powder on a small glass plate next to kelp seaweed leaves",
+      "fresh green kelp seaweed leaves lying on a dark stone surface",
+      "scientific research papers and old books resting on a wooden desk"
+    ],
+    "minutos_producao": 6.9,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-saltitante.mp3",
+      "id": "propria-saltitante",
+      "titulo": "Sabia Não? — saltitante",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "animada",
+    "aviso_palco": "palco falhou, saiu na montagem animada: o diretor não montou as cenas (Expected ',' or ']' after array element in JSON at position 4741 (line 1 column 4742))",
+    "fotos_banco": [
+      {
+        "imagem": "cena 3",
+        "titulo": "seaweed, kelp, wrack, shore, coast, seashore, rock, stone, water, shallow, clear, underwater, marine, tidal, nature, brown, texture, closeup, sea, coastal",
+        "autor": "Pixabay / KRiemer",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/algae-baltic-sea-coast-beach-sea-1614647/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / KRiemer"
+      }
+    ],
+    "versao": 1,
+    "aprovado_em": "2026-12-27T16:35:04.773Z"
+  },
+  "mensagens": [
+    619
+  ]
 }
