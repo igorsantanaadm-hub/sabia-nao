@@ -1,0 +1,194 @@
+{
+  "id": "S261227-2",
+  "criada_em": "2026-12-27T16:01:45.915Z",
+  "status": "aprovada",
+  "tema": "A origem da borracha na culinária japonesa",
+  "categoria": "comida",
+  "nota": 8.3,
+  "ideia": {
+    "tema": "A origem da borracha na culinária japonesa",
+    "categoria": "comida",
+    "fato": "O umami, o quinto gosto básico reconhecido oficialmente, foi descoberto em 1908 pelo químico japonês Kikunae Ikeda ao analisar o caldo de algas kombu usado na culinária tradicional.",
+    "por_que_surpreende": "Embora o sabor seja ancestral, a humanidade levou milhares de anos para classificar cientificamente o umami como o quinto gosto básico, ao lado de doce, salgado, azedo e amargo.",
+    "busca": "Kikunae Ikeda discovery umami 1908 kombu",
+    "nota_surpresa": 8,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "sugestao_do_dono": false,
+    "nota": 8.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O umami foi identificado em 1908 pelo cientista japonês Kikunae Ikeda ao analisar o caldo de algas kombu.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "independentes": 5,
+        "primaria": true
+      },
+      {
+        "texto": "O gosto umami é conferido pelo glutamato ou ácido glutâmico, um tipo de aminoácido presente no kombu.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "independentes": 5,
+        "primaria": true
+      },
+      {
+        "texto": "O reconhecimento internacional do umami como o quinto gosto básico ocorreu posteriormente através de estudos científicos realizados em décadas seguintes, como na década de 1980 e no início dos anos 2000.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          5
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O umami foi identificado em 1908 pelo cientista japonês Kikunae Ikeda ao analisar o caldo de algas kombu e isolar o glutamato responsável por seu sabor, tendo seu reconhecimento oficial como o quinto gosto básico se consolidado internacionalmente em estudos posteriores.",
+    "ressalvas": "As fontes indicam que Kikunae Ikeda era químico e professor da Universidade Imperial de Tóquio, mas a consolidação do umami como o quinto gosto básico ocorreu em estudos décadas após a sua descoberta inicial.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a descoberta do umami em 1908 por Kikunae Ikeda analisando o kombu está totalmente respaldado pelas fontes.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "History | Ajinomoto Vietnam",
+      "url": "https://www.ajinomoto.com.vn/en/history",
+      "dominio": "ajinomoto.com.vn",
+      "trecho": "History icon facebook ​Eat Well, Live Well. Dr. Kikunae Ikeda Discovers Umami in 1908 Our journey of discovery began with a bowl of boiled tofu in kombu dashi (a broth made from a kind of kelp.) While savoring the broth, Dr. Ikeda became convinced that there was another basic taste altogether different from sweet, salty, sour, and bitter. Intrigued by this thought, he began analyzing the composition of kombu dashi. [...] Around the same time, Hiizu Miyake, Japan’s first doctor of medicine, hypothesized that good taste stimulates digestion. Encouraged by this idea, Dr. Ikeda redoubled his efforts. He ultimately discovered what gave kombu its distinctive taste: It was glutamic acid, a type of amino acid. He named the taste umami, and developed a method to produce seasoning with glutamate as its key component. The glutamic acid extracted from kombu by Dr. Kikunae Ikeda (1908)",
+      "completo": "History icon facebook ​Eat Well, Live Well. Dr. Kikunae Ikeda Discovers Umami in 1908 Our journey of discovery began with a bowl of boiled tofu in kombu dashi (a broth made from a kind of kelp.) While savoring the broth, Dr. Ikeda became convinced that there was another basic taste altogether different from sweet, salty, sour, and bitter. Intrigued by this thought, he began analyzing the composition of kombu dashi. Around the same time, Hiizu Miyake, Japan’s first doctor of medicine, hypothesized that good taste stimulates digestion. Encouraged by this idea, Dr. Ikeda redoubled his efforts. He ultimately discovered what gave kombu its distinctive taste: It was glutamic acid, a type of amino acid. He named the taste umami, and developed a method to produce seasoning with glutamate as its key component. The glutamic acid extracted from kombu by Dr. Kikunae Ikeda (1908) Improved nutrition for the Japanese people Dr. Ikeda went to study in Germany in 1899. The physiques and overall good health of the Germans impressed him and fostered a strong desire to improve the nutrition of the Japanese people. Another individual who shared this dream was Saburosuke Suzuki II. In 1909, he launched a business venture to begin selling AJI-NO-MOTO®, the world’s first umami seasoning. The origins of the Ajinomoto Group lie in this ideal: “Eat Well, Live Well.” The original AJI-NO-MOTO® (1909) Eat Well, Live Well. In 2000, researchers at the University of Miami reported the presence of umami receptors on the tongue. Six years later, Ajinomoto’s Institute of Life Sciences discovered that similar receptors were also present in the stomach. The importance of glutamate—not only to our sense of taste but also for nutritional and physiological well-being—is being demonstrated more and more through our recent research. Our corporate slogan, “Eat Well, Live Well.” is actually an ideal that has been scientifically proven. Dr. Ikeda's research notes (1918–1929) Today, the Ajinomoto Group continues to pursue this goal by contributing to society in our spheres of Life Support, Healthcare, Food Science, and Amino Science, and by continuing to explore the potential of amino acids in every aspect of life. AMBITION - Umami discovery history"
+    },
+    {
+      "n": 2,
+      "titulo": "Who Identified Umami and When? | Everything about umami | Umami | The Ajinomoto Group Global Website - Eat Well, Live Well.",
+      "url": "http://www.ajinomoto.com/umami/discovery-of-umami",
+      "dominio": "ajinomoto.com",
+      "trecho": "Who Identified Umami and When? When and how umami was discovered In 1907, Professor Kikunae Ikeda while savoring a bowl of boiled tofu in kombu dashi (a broth made from a kind of kelp.), he became convinced that there was another basic taste altogether different from sweet, salty, sour, and bitter. Intrigued by this thought, he began analyzing the composition of kombu dashi and by 1908 he isolated crystals that conveyed the taste he had detected. These crystals were made of glutamate—one of the most common amino acids in foods, and in the human body. [...] Watch this video of umami discovery story In 1908, Prof. Kikunae Ikeda identified glutamate as the key compound that gives kombu seaweed its umami flavor. The difference between Japanese and European soup stock Dr. Ikeda may have been first to identify umami, but he wasn’t the only person in the world who was trying to decipher the mys",
+      "completo": "![Ajinomoto Logo](https://www.ajinomoto.com)the Ajinomoto Group Global Website Home Umami Who Identified Umami and When? Who Identified Umami and When? Umami was first identified by Japanese scientist Dr. Kikunae Ikeda in 1908. Dr. Kikunae found umami was made of glutamate, an amino acid that was one of the building blocks of protein. What is Umami? When and how umami was discovered In 1907, Professor Kikunae Ikeda while savoring a bowl of boiled tofu in kombu dashi (a broth made from a kind of kelp.), he became convinced that there was another basic taste altogether different from sweet, salty, sour, and bitter. Intrigued by this thought, he began analyzing the composition of kombu dashi and by 1908 he isolated crystals that conveyed the taste he had detected. These crystals were made of glutamate—one of the most common amino acids in foods, and in the human body. What are the Five Basic Tastes? Watch this video of umami discovery story AMBITION - Umami discovery history Glutamate is most abundant amino acids in the nature By 1909,Ikeda and his partner Saburosuke Suzuki Senior had figured out the means of mass production of this substance, in part by learning how to combine the glutamate with sodium, which is tasty, easy to use as a seasoning, and easy to digest. He had invented monosodium glutamate, MSG. He gave the taste of MSG a temporary name until he thought of a better one. He called the taste “umami.” What is MSG and How is it Made? In 1908, Prof. Kikunae Ikeda identified glutamate as the key compound that gives kombu seaweed its umami flavor. The difference between Japanese and European soup stock Dr. Ikeda may have been first to identify umami, but he wasn’t the only person in the world who was trying to decipher the mysteries of soup stock. Around the same time, but half a world away, a pioneer in the food industry named Julius Maggi was hard at work developing rapid-cooking dehydrated soups. Maggi’s work eventually resulted in the creation of bouillon cubes made from hydrolyzed vegetable proteins—it was the hydrolysates that produced the bouillon’s meaty flavor. Both Ikeda and Maggi were working with soup stock to determine its component parts. But there was one crucial difference. Japanese soup stock was based on kombu, and European soup stock was based on vegetables. Although both men had developed products based on soup stock, the component amino acids of their soups were different. Ikeda wanted his identification of umami to lead to the development of something useful for people’s lives. He isolated glutamate from an amino acids mixture based on wheat protein hydrolysate, and went on to create a business to bring its umami taste to Japan, and then to the world. Maggi developed a bouillon cube using a protein hydrolysate that was a mixture of amino acids. The difference between the two inventions, based on a single amino acid or amino acid mixture, reflects differences in food culture between Japan and Europe. Umami is Found in Every World Cuisine Professor Ikeda and Mr. Maggi were working with soup stock to determine its component parts. Japanese soup stock was based on kombu, and European soup stock was based on vegetables. The Ajinomoto Group is contributing to the well-being of all human beings, our society and our planet with \"AminoScience\". --- Content you may like ![Combination Of Meat And Cheese What is Umami?](https://www.ajinomoto.com/umami/5-facts) Umami, which is also known as monosodium glutamate is one of the basic five tastes including sweet, sour, salty, and bitter. Umami means “delicious savory ... ![Flavor Full Umami Cuisines Umami is Found in Every World Cuisine](https://www.ajinomoto.com/umami/every-world-cuisine) Umami (“essence of deliciousness”) may be a Japanese word, but the taste is not limited to Japanese cuisine. You can find umami in foods prepared ... ![Food With Mom What are the Five Basic Tastes?](https://www.ajinomoto.com/umami/why-is-umami-important-to-us) The five basic tastes—"
+    },
+    {
+      "n": 3,
+      "titulo": "what's umami - ART OF UMAMI",
+      "url": "https://artofumami.weebly.com/whats-umami.html",
+      "dominio": "artofumami.weebly.com",
+      "trecho": "Kikunae Ikeda of Tokyo Imperial University, now the University of Tokyo, and he undertook research to ascertain the true nature of this 'deliciousness'. In 1908, Ikeda succeeded in extracting glutamate from kombu. He discovered that glutamate (or glutamic acid) was the main active ingredient in kombu and coined the term 'umami' to describe its taste.",
+      "completo": "--- --- --- --- ART OF UMAMI --- --- CARLOS DALISAY home about me photos press menu's what's umami resvervation contact Blog events What exactly is umami? Taking its name from Japanese, umami is a pleasant savoury taste imparted by glutamate, a type of amino acid, and ribonucleotides, including inosinate and guanylate, which occur naturally in many foods including meat, fish, vegetables and dairy products. As the taste of umami itself is subtle and blends well with other tastes to expand and round out flavors, most people don't recognize umami when they encounter it, but it plays an important role making food taste delicious. Food Acceptability and umami When humans eat, they use all of their senses (sight, hearing, smell, touch and taste) to form general judgments about their food, but it is taste that is the most influential in determining how delicious a food is. Conventionally, it has been thought that our sense of taste is comprised of four basic, or 'primary', tastes, which cannot be replicated by mixing together any of the other primaries: sweet, sour, salt and bitter. However, it is now known that there is actually the fifth primary taste: umami. The discovery of umami- the fifth taste Umami discovered by a Japanese scientist Dr. Kikunae Ikeda of Tokyo Imperial University Dashi stock made from kombu (kelp) has long been an indispensable part of Japanese cuisine. It has also long been known that the active ingredients contained within kombu hold the key to its delicious taste. This did not escape the attention of Dr. Kikunae Ikeda of Tokyo Imperial University, now the University of Tokyo, and he undertook research to ascertain the true nature of this 'deliciousness'. In 1908, Ikeda succeeded in extracting glutamate from kombu. He discovered that glutamate (or glutamic acid) was the main active ingredient in kombu and coined the term 'umami' to describe its taste. He was sure that this taste was held in common by other foods that a savory flavor, including those used in Western meals such as tomatoes and meat, and, indeed, upon investigation it was discovered that these foodstuffs also contained umami. \"Those who pay careful attention to their tastebuds will discover in the complex flavour of asparagus, tomatoes, cheese and meat, a common and yet absolutely singular taste which cannot be called sweet, or sour, or salty, or bitter...\" Dr. Kikunae Ikeda, Eighth International Congress of Applied Chemistry, Washington 1912 Turning umami into a globally-recognized term In the wake of glutamate, other ingredients that offer the umami taste, namely inosinate which is found in bonito flakes, and guanylate which is present in shiitake mushroom stock, were discovered. The four basic tastes of sweet, sour, salty and bitter have been widely recognized for hundreds of years, but it wasn't until the 1980's that various studies proved that umami, found in glutamate, actually constituted a legitimate fifth basic taste. Since then, umami's status as 'the fifth taste' has been recognized internationally. Umami is actually used in various forms all over the world. In Asia, umami is mainly found in beans and grain, fermented seafood-based products, shiitake mushrooms, kombu and dried seafood. In Western cuisine, there are also fermented or cured products derived from meat and dairy products, namely ham and cheese. The most well-known ingredient is the tomato. Asian fermented seasonings Different types of fermented seasoning can be found throughout the world. Fish sauces such as Num Pla in Thailand and Nuoc Mum in Vietnam, along with a range of fermented products typified by miso and soy sauce, have long been used and appreciated in Asian countries. Fermented condiments are made by adding salt to fish, beans, grains, etc., and allowing them to ferment. During the fermentation process, proteins are broken down into their constituent amino acids, and a condiment which contains high quantities of glutamate is produced. Particularly in Asian cou"
+    },
+    {
+      "n": 4,
+      "titulo": "https://www.ajinomoto.co.th/en/well-being/umami-story/",
+      "url": "https://www.ajinomoto.co.th/en/well-being/umami-story",
+      "dominio": "ajinomoto.co.th",
+      "trecho": "UMAMI The Source of Deliciousness Umami was first scientifically identified in 1908 by Prof. Dr. Kikunae Ikeda from Tokyo Imperial University. He noticed that the taste of kombu dashi soup was distinct from sweet, sour, bitter, and salty, leading to the research which was founded that this taste in the broth of Kombu seaweed is from “Glutamate” , a kind of Amino Acid, widely present in Kombu seaweed and finally named it as… “Umami” is from two Japanesewords; [...] Umai (Delicious) and Mi (Essence) “If you consciously taste food, we'll find that there's a distinct unique taste in asparagus, tomato, cheese, and meat which cannot identify as sweet, sour, salty, nor bitter.” In 1908 Prof. Dr.Kikunae Ikeda , a teacher of Tokyo Imperial University founded “Umami” taste from Kombu seaweed. In 1909",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Umami : définition, sources et science du 5ᵉ goût",
+      "url": "https://wabimiso.com/umami",
+      "dominio": "wabimiso.com",
+      "trecho": "Umami L'umami (旨味, « essence délicieuse ») est le cinquième goût de base, aux côtés du sucré, du salé, de l'acide et de l'amer. Il correspond à la saveur savoureuse et prolongée du glutamate libre — l'acide aminé présent naturellement dans le kombu, la tomate mûre, le parmesan ou le miso. Identifié en 1908 par le chimiste japonais Kikunae Ikeda, il n'a été confirmé physiologiquement, via la découverte de récepteurs gustatifs dédiés sur la langue, qu'au début des années 2000. [...] 02 · HistoireKikunae Ikeda et la découverte de 1908 En 1908, le chimiste Kikunae Ikeda, professeur à l'université impériale de Tokyo, cherche à comprendre pourquoi le dashi — le bouillon de base japonais à base de kombu — possède une saveur qu'aucun des quatre goûts connus (sucré, salé, acide, amer) ne suffit à décrire. En analysant le kombu, il isole l'acide glutamique comme composé responsable de cette saveur",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Glutamate: from discovery as a food flavor to role as a basic taste (umami) - PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19640953",
+      "dominio": "pubmed.ncbi.nlm.nih.gov",
+      "trecho": "Glutamate: from discovery as a food flavor to role as a basic taste (umami) Affiliation Format Abstract In 1908 Kikunae Ikeda identified the unique taste component of konbu (kelp) as the salt of glutamic acid and coined the term umami to describe this taste. After Ikeda's discovery, other umami taste substances, such as inosinate and guanylate, were identified. Over the past several decades, the properties of these umami substances have been characterized. Recently, umami has been shown to be the fifth basic taste, in addition to sweet, sour, salty, and bitter.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "De onde veio o quinto gosto básico?",
+    "gancho_tela": "O quinto gosto!",
+    "assunto_visual": "kelp seaweed broth",
+    "gancho_imagem_prompt": "a bowl of steaming kelp seaweed broth on a wooden table",
+    "cenas": [
+      {
+        "fala": "Em mil novecentos e oito, o cientista japonês Kikunae Ikeda analisou o caldo de algas kombu.",
+        "tela": "1908",
+        "imagem_prompt": "a bowl of kelp seaweed broth next to a glass beaker on a wooden laboratory desk"
+      },
+      {
+        "fala": "Ele isolou o glutamato responsável por esse sabor.",
+        "tela": "Glutamato",
+        "imagem_prompt": "white crystal powder on a small glass plate next to kelp seaweed leaves"
+      },
+      {
+        "fala": "Esse aminoácido presente no kombu confere o gosto chamado de umami.",
+        "tela": "Sabor umami",
+        "imagem_prompt": "fresh green kelp seaweed leaves lying on a dark stone surface"
+      },
+      {
+        "fala": "Estudos científicos em décadas seguintes consolidaram o reconhecimento internacional desse gosto básico.",
+        "tela": "Reconhecimento",
+        "imagem_prompt": "scientific research papers and old books resting on a wooden desk"
+      }
+    ],
+    "fechamento_fala": "Você já conhecia essa história do umami?",
+    "fechamento_tela": "Conhecia?",
+    "titulo": "A descoberta do umami",
+    "descricao": "O umami foi identificado em 1908 pelo cientista Kikunae Ikeda ao analisar o caldo de algas kombu e isolar o glutamato.",
+    "pergunta": "Qual sua comida com sabor umami favorita? 👇",
+    "hashtags": [
+      "comida",
+      "ciencia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "O umami foi identificado em 1908 pelo cientista Kikunae Ikeda ao analisar o caldo de algas kombu e isolar o glutamato.\n\nFontes:\n• ajinomoto.com.vn — https://www.ajinomoto.com.vn/en/history\n• ajinomoto.com — http://www.ajinomoto.com/umami/discovery-of-umami\n• artofumami.weebly.com — https://artofumami.weebly.com/whats-umami.html\n• ajinomoto.co.th — https://www.ajinomoto.co.th/en/well-being/umami-story\n• wabimiso.com — https://wabimiso.com/umami\n• pubmed.ncbi.nlm.nih.gov — https://pubmed.ncbi.nlm.nih.gov/19640953\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#comida #ciencia #curiosidades",
+    "serie": "Arquivo Cozinha"
+  },
+  "duracao_estimada": 26,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-27T16:01:45.915Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-27T16:03:54.179Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- duração es"
+    },
+    {
+      "ts": "2026-12-27T16:03:58.946Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-27T16:03:58.948Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-27T16:03:58.948Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 1,
+    "em": "2026-12-27T16:03:58.946Z"
+  },
+  "versao": 2,
+  "aprovada_em": "2026-12-27T16:03:58.948Z",
+  "producao_pedida": "2026-12-27T16:03:58.948Z"
+}
