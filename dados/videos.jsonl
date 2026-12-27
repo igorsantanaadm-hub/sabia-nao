@@ -421,3 +421,5 @@
 {"video_id":"S261225-1","data":"2026-12-27T13:01:34.011Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-29T13:00:00.000Z","titulo":"Por que os dentes do castor são laranjas?"}
 {"video_id":"S261227-2","data":"2026-12-27T16:35:04.767Z","status":"aguardando_aprovacao","categoria":"comida","duracao":28.6,"gancho":"De onde veio o quinto gosto básico?","titulo":"A descoberta do umami","cenas":4,"imagens":5,"minutos_producao":6.9,"trilha":"propria-saltitante.mp3"}
 {"video_id":"S261227-2","data":"2026-12-27T16:35:04.773Z","status":"aprovado","titulo":"A descoberta do umami","duracao":28.6,"categoria":"comida"}
+{"video_id":"S261227-1","data":"2026-12-27T16:45:03.245Z","status":"aguardando_aprovacao","categoria":"objetos do dia a dia","duracao":35.833333,"gancho":"Para que serve o mini bolso jeans?","titulo":"Para que serve o mini bolso da calça jeans?","cenas":5,"imagens":0,"minutos_producao":8.9,"trilha":"propria-curioso.mp3"}
+{"video_id":"S261227-1","data":"2026-12-27T16:45:03.252Z","status":"aprovado","titulo":"Para que serve o mini bolso da calça jeans?","duracao":35.833333,"categoria":"objetos do dia a dia"}

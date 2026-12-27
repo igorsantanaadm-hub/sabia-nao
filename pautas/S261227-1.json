@@ -1,7 +1,7 @@
 {
   "id": "S261227-1",
   "criada_em": "2026-12-27T16:01:45.915Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "O pequeno bolso da calça jeans",
   "categoria": "objetos do dia a dia",
   "nota": 10,
@@ -159,6 +159,18 @@
     {
       "ts": "2026-12-27T16:26:00.908Z",
       "acao": "revisor: refazer vídeo (imagem com defeito depois da conferência: cena 1: letras e palavras visíveis · imagem com defeito depois da conferência: cena 3: presenca de letras e )"
+    },
+    {
+      "ts": "2026-12-27T16:45:03.244Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-27T16:45:03.252Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-27T16:45:03.257Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -183,5 +195,75 @@
     ],
     "trocas": [],
     "sem_acervo": false
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-27T16:45:03.244Z",
+    "duracao": 35.833333,
+    "tamanho_mb": 8.7,
+    "file_id": "BAACAgEAAxkDAAICbGsxQI5k6fwzz0U0DWC_yIxCyvyVAAKwCAACLxiIRa3AyHLQk42ZPQQ",
+    "telegram_msg": 620,
+    "prompts": [
+      "Uma calça jeans surge no centro e uma moeda cai em direção ao mini bolso para chamar a atenção sobre sua função",
+      "O projeto da calça é acompanhado por um documento de patente e o ano de 1873 surge em destaque",
+      "Dois homens surgem lado a lado com tesoura e linha de costura para representar a parceria de alfaiataria",
+      "A calça jeans fica no centro e o relógio desce direto para a entrada do mini bolso",
+      "Um camponês sem colete manuseia uma ferramenta enquanto uma peça de roupa aparece e desaparece para indicar a ausência do colete",
+      "Um relógio fica seguro atrás de um escudo enquanto chaves pontiagudas se afastam",
+      "Uma moeda e uma chave voam para dentro do bolso da calça jeans enquanto o mascote pergunta ao espectador"
+    ],
+    "minutos_producao": 8.9,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-curioso.mp3",
+      "id": "propria-curioso",
+      "titulo": "Sabia Não? — curioso",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "pizzicato na ponta dos pés + marimba (104 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.203Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "quadro",
+      "sugestoes": [
+        "a close up of a pair of blue jeans showing the small extra pocket on the front",
+        "an old paper document patent illustration showing a pair of blue jeans with a front pocket",
+        "two men working as tailors in an old workshop with fabrics and sewing tools",
+        "an old pocket watch resting next to the small front pocket of a pair of blue jeans",
+        "a worker wearing a work shirt and denim pants outdoors in the nineteenth century",
+        "an old pocket watch safely tucked inside the small front pocket of a pair of blue jeans",
+        ""
+      ],
+      "ideias": [
+        "Uma calça jeans surge no centro e uma moeda cai em direção ao mini bolso para chamar a atenção sobre sua função",
+        "O projeto da calça é acompanhado por um documento de patente e o ano de 1873 surge em destaque",
+        "Dois homens surgem lado a lado com tesoura e linha de costura para representar a parceria de alfaiataria",
+        "A calça jeans fica no centro e o relógio desce direto para a entrada do mini bolso",
+        "Um camponês sem colete manuseia uma ferramenta enquanto uma peça de roupa aparece e desaparece para indicar a ausência do colete",
+        "Um relógio fica seguro atrás de um escudo enquanto chaves pontiagudas se afastam",
+        "Uma moeda e uma chave voam para dentro do bolso da calça jeans enquanto o mascote pergunta ao espectador"
+      ],
+      "notas": [
+        8,
+        8,
+        4,
+        5,
+        3,
+        8,
+        8
+      ],
+      "pedidos_ia": 2
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-27T16:45:03.252Z"
+  },
+  "mensagens": [
+    620
+  ]
 }
