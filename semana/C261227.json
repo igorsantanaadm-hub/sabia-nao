@@ -1,0 +1,995 @@
+{
+  "id": "C261227",
+  "formato": "compilado",
+  "criada_em": "2026-12-27T20:59:25.019Z",
+  "status": "para_subir",
+  "semana": "21 a 27/12",
+  "tema": "Compilado da semana 21 a 27/12",
+  "curiosidades": [
+    {
+      "n": 1,
+      "pauta": "S261213-1",
+      "tema": "O cérebro das abelhas e reconhecimento",
+      "ao_ar": "2026-12-20T22:00:44.000Z"
+    },
+    {
+      "n": 2,
+      "pauta": "S261214-1",
+      "tema": "O superpoder de regeneração das planárias",
+      "ao_ar": "2026-12-21T13:00:00.000Z"
+    },
+    {
+      "n": 3,
+      "pauta": "S261215-2",
+      "tema": "A digestão das plantas carnívoras",
+      "ao_ar": "2026-12-21T22:00:49.000Z"
+    },
+    {
+      "n": 4,
+      "pauta": "S261215-1",
+      "tema": "O animal que produz som mais alto",
+      "ao_ar": "2026-12-22T13:00:00.000Z"
+    },
+    {
+      "n": 5,
+      "pauta": "S261216-1",
+      "tema": "A função biológica real das listras da zebra",
+      "ao_ar": "2026-12-22T22:00:47.000Z"
+    },
+    {
+      "n": 6,
+      "pauta": "S261217-2",
+      "tema": "Fuso horário do Oiapoque ao Chuí",
+      "ao_ar": "2026-12-23T13:00:00.000Z"
+    },
+    {
+      "n": 7,
+      "pauta": "S261216-2",
+      "tema": "Por que o espaguete cru quebra em mais de dois pedaços",
+      "ao_ar": "2026-12-23T22:00:59.950Z"
+    },
+    {
+      "n": 8,
+      "pauta": "S261217-1",
+      "tema": "Enrugamento dos dedos na água",
+      "ao_ar": "2026-12-24T13:00:00.000Z"
+    },
+    {
+      "n": 9,
+      "pauta": "S261219-2",
+      "tema": "As papilas gustativas dos bagres",
+      "ao_ar": "2026-12-24T22:00:46.000Z"
+    },
+    {
+      "n": 10,
+      "pauta": "S261219-1",
+      "tema": "Origem do nome Rio de Janeiro",
+      "ao_ar": "2026-12-25T13:00:00.000Z"
+    },
+    {
+      "n": 11,
+      "pauta": "S261220-1",
+      "tema": "O hábito semanal de defecar do bicho-preguiça",
+      "ao_ar": "2026-12-25T22:00:42.000Z"
+    },
+    {
+      "n": 12,
+      "pauta": "S261220-2",
+      "tema": "A invenção das batatas chips",
+      "ao_ar": "2026-12-26T13:00:00.000Z"
+    },
+    {
+      "n": 13,
+      "pauta": "S261221-1",
+      "tema": "O cheiro do espaço",
+      "ao_ar": "2026-12-26T22:00:49.000Z"
+    },
+    {
+      "n": 14,
+      "pauta": "S261221-2",
+      "tema": "Bocejo contagioso",
+      "ao_ar": "2026-12-27T13:00:00.000Z"
+    }
+  ],
+  "roteiro": {
+    "gancho_fala": "Um verme que regenera o próprio cérebro e o cheiro curioso que o espaço tem: as curiosidades da semana estão aqui.",
+    "gancho_tela": "As curiosidades da semana",
+    "gancho_imagem_prompt": "a zebra showing black and white stripes standing in the savanna",
+    "gancho_assunto_visual": "a zebra",
+    "gancho_origem": {
+      "pauta": "S261216-1",
+      "imagem": 0,
+      "prompt": "a zebra showing black and white stripes standing in the savanna"
+    },
+    "assunto_visual": "",
+    "capitulos": [
+      {
+        "curiosidade": 2,
+        "pauta": "S261214-1",
+        "titulo": "O verme que regenera o cérebro",
+        "titulo_original": "O verme chato que regenera o cérebro em dias",
+        "ponte": ""
+      },
+      {
+        "curiosidade": 13,
+        "pauta": "S261221-1",
+        "titulo": "Qual é o cheiro do espaço?",
+        "titulo_original": "Qual é o cheiro do espaço?",
+        "ponte": "Vamos direto para o espaço."
+      },
+      {
+        "curiosidade": 6,
+        "pauta": "S261217-2",
+        "titulo": "O verdadeiro extremo norte do Brasil",
+        "titulo_original": "O verdadeiro extremo norte do Brasil",
+        "ponte": "Voltando aqui para o nosso país."
+      },
+      {
+        "curiosidade": 9,
+        "pauta": "S261219-2",
+        "titulo": "O peixe com paladar no corpo todo",
+        "titulo_original": "O peixe que tem paladar no corpo todo!",
+        "ponte": "Olha só essa curiosidade dos animais."
+      },
+      {
+        "curiosidade": 3,
+        "pauta": "S261215-2",
+        "titulo": "Como plantas carnívoras digerem presas",
+        "titulo_original": "Como as plantas carnívoras digerem presas?",
+        "ponte": "Essa outra planta vai te surpreender."
+      },
+      {
+        "curiosidade": 10,
+        "pauta": "S261219-1",
+        "titulo": "Por que o Rio de Janeiro tem esse nome",
+        "titulo_original": "Por que o Rio de Janeiro tem esse nome?",
+        "ponte": "Mais uma sobre o Brasil."
+      },
+      {
+        "curiosidade": 8,
+        "pauta": "S261217-1",
+        "titulo": "Por que seus dedos enrugam na água",
+        "titulo_original": "Por que seus dedos enrugam na água?",
+        "ponte": "Agora vamos falar do corpo humano."
+      },
+      {
+        "curiosidade": 4,
+        "pauta": "S261215-1",
+        "titulo": "O animal mais barulhento para o tamanho",
+        "titulo_original": "O animal mais barulhento do mundo para o seu",
+        "ponte": "Segura essa sobre o mundo animal."
+      },
+      {
+        "curiosidade": 11,
+        "pauta": "S261220-1",
+        "titulo": "Por que a preguiça arrisca a vida",
+        "titulo_original": "Por que o bicho-preguiça arrisca a vida para ir ao",
+        "ponte": "Continuando nos bichos."
+      },
+      {
+        "curiosidade": 7,
+        "pauta": "S261216-2",
+        "titulo": "Por que o espaguete não quebra em dois",
+        "titulo_original": "Por que o espaguete nunca quebra em dois pedaços?",
+        "ponte": "Essa aqui envolve física e macarrão."
+      },
+      {
+        "curiosidade": 14,
+        "pauta": "S261221-2",
+        "titulo": "Por que o bocejo é contagioso",
+        "titulo_original": "Por que o bocejo é contagioso?",
+        "ponte": "Mais uma sobre o corpo humano."
+      },
+      {
+        "curiosidade": 1,
+        "pauta": "S261213-1",
+        "titulo": "Abelhas reconhecem rostos humanos",
+        "titulo_original": "Abelhas conseguem reconhecer rostos humanos em",
+        "ponte": "Olha o que as abelhas conseguem fazer."
+      },
+      {
+        "curiosidade": 12,
+        "pauta": "S261220-2",
+        "titulo": "A curiosa origem das batatas chips",
+        "titulo_original": "A curiosa origem das batatas chips",
+        "ponte": "Vamos para a história da comida."
+      },
+      {
+        "curiosidade": 5,
+        "pauta": "S261216-1",
+        "titulo": "Para que servem as listras da zebra",
+        "titulo_original": "Para que servem as listras da zebra?",
+        "ponte": "Para fechar, uma curiosidade sobre as zebras."
+      }
+    ],
+    "cenas": [
+      {
+        "capitulo_n": 0,
+        "fala_short": "Como esse verme regenera o próprio cérebro? As planárias são vermes chatos capazes de regenerar qualquer parte do corpo.",
+        "tela": "Cérebro novo em dias",
+        "imagem_prompt": "a flatworm on a wet stone close up",
+        "assunto_visual": "a flatworm",
+        "origem": {
+          "pauta": "S261214-1",
+          "imagem": 0,
+          "prompt": "a flatworm on a wet stone close up"
+        },
+        "fala": "Como esse verme regenera o próprio cérebro? As planárias são vermes chatos capazes de regenerar qualquer parte do corpo."
+      },
+      {
+        "capitulo_n": 0,
+        "fala_short": "Isso inclui o sistema nervoso central e o cérebro. O cérebro da planária se regenera completamente de forma nova a partir de uma lesão em poucos dias.",
+        "tela": "Até o cérebro",
+        "imagem_prompt": "a flatworm underwater on sandy bottom",
+        "assunto_visual": "a flatworm",
+        "origem": {
+          "pauta": "S261214-1",
+          "imagem": 2,
+          "prompt": "a flatworm underwater on sandy bottom"
+        },
+        "fala": "Isso inclui o sistema nervoso central e o cérebro. O cérebro da planária se regenera completamente de forma nova a partir de uma lesão em poucos dias."
+      },
+      {
+        "capitulo_n": 0,
+        "fala_short": "Tudo isso acontece graças a uma grande população de células-tronco adultas chamadas neoblastos. Esses neoblastos ficam distribuídos por todo o corpo do verme.",
+        "tela": "Células-tronco neoblastos",
+        "imagem_prompt": "a flatworm on a wet wooden log",
+        "assunto_visual": "a flatworm",
+        "origem": {
+          "pauta": "S261214-1",
+          "imagem": 4,
+          "prompt": "a flatworm on a wet wooden log"
+        },
+        "fala": "Tudo isso acontece graças a uma grande população de células-tronco adultas chamadas neoblastos. Esses neoblastos ficam distribuídos por todo o corpo do verme."
+      },
+      {
+        "capitulo_n": 1,
+        "fala_short": "O espaço tem um cheiro bem estranho! Quando astronautas voltam de caminhadas espaciais, os trajes carregam um odor forte.",
+        "tela": "Cheiro do espaço",
+        "imagem_prompt": "A white space suit standing inside a modern spaceship airlock chamber",
+        "assunto_visual": "a space suit",
+        "origem": {
+          "pauta": "S261221-1",
+          "imagem": 0,
+          "prompt": "A white space suit standing inside a modern spaceship airlock chamber"
+        },
+        "fala": "Vamos direto para o espaço. O espaço tem um cheiro bem estranho! Quando astronautas voltam de caminhadas espaciais, os trajes carregam um odor forte."
+      },
+      {
+        "capitulo_n": 1,
+        "fala_short": "Eles dizem que o cheiro lembra carne queimada, metal quente, pólvora ou solda. Isso só é sentido quando entram na câmara de ar e o compartimento é repressurizado.",
+        "tela": "Carne e pólvora",
+        "imagem_prompt": "A close up of a space suit helmet with metallic reflections without any face inside",
+        "assunto_visual": "a space suit",
+        "origem": {
+          "pauta": "S261221-1",
+          "imagem": 2,
+          "prompt": "A close up of a space suit helmet with metallic reflections without any face inside"
+        },
+        "fala": "Eles dizem que o cheiro lembra carne queimada, metal quente, pólvora ou solda. Isso só é sentido quando entram na câmara de ar e o compartimento é repressurizado."
+      },
+      {
+        "capitulo_n": 1,
+        "fala_short": "A culpa é do oxigênio atômico que interage com o traje e forma ozônio na cabine.",
+        "tela": "Ozônio e oxigênio",
+        "imagem_prompt": "A close up of a white space suit fabric illuminated by bright light inside a spacecraft cabin without any text",
+        "assunto_visual": "a space suit",
+        "origem": {
+          "pauta": "S261221-1",
+          "imagem": 4,
+          "prompt": "A close up of a white space suit fabric illuminated by bright light inside a spacecraft cabin without any text"
+        },
+        "fala": "A culpa é do oxigênio atômico que interage com o traje e forma ozônio na cabine."
+      },
+      {
+        "capitulo_n": 2,
+        "fala_short": "A gente fala Oiapoque ao Chuí errado. Muita gente acha que o ponto mais ao norte do Brasil fica no Oiapoque.",
+        "tela": "Fim do mito",
+        "imagem_prompt": "the Monte Caburaí mountain landscape in Roraima Brazil",
+        "assunto_visual": "the Monte Caburaí mountain",
+        "origem": {
+          "pauta": "S261217-2",
+          "imagem": 0,
+          "prompt": "the Monte Caburaí mountain landscape in Roraima Brazil"
+        },
+        "fala": "Voltando aqui para o nosso país. A gente fala Oiapoque ao Chuí errado. Muita gente acha que o ponto mais ao norte do Brasil fica no Oiapoque."
+      },
+      {
+        "capitulo_n": 2,
+        "fala_short": "Mas na verdade, o extremo norte brasileiro fica no Monte Caburaí, em Roraima. Ele fica a oitenta e quatro quilômetros e meio mais ao norte que a referência do Oiapoque.",
+        "tela": "Monte Caburaí em Roraima",
+        "imagem_prompt": "the Monte Caburaí mountain view from Roraima",
+        "assunto_visual": "the Monte Caburaí mountain",
+        "origem": {
+          "pauta": "S261217-2",
+          "imagem": 2,
+          "prompt": "the Monte Caburaí mountain view from Roraima"
+        },
+        "fala": "Mas na verdade, o extremo norte brasileiro fica no Monte Caburaí, em Roraima. Ele fica a oitenta e quatro quilômetros e meio mais ao norte que a referência do Oiapoque."
+      },
+      {
+        "capitulo_n": 2,
+        "fala_short": "O ponto exato é a nascente do Rio Ailã, no município de Uiramutã.",
+        "tela": "nascente do Rio Ailã",
+        "imagem_prompt": "a clear water stream flowing over rocks in the brazilian amazon rainforest",
+        "assunto_visual": "the Monte Caburaí mountain",
+        "origem": {
+          "pauta": "S261217-2",
+          "imagem": 4,
+          "prompt": "a clear water stream flowing over rocks in the brazilian amazon rainforest"
+        },
+        "fala": "O ponto exato é a nascente do Rio Ailã, no município de Uiramutã."
+      },
+      {
+        "capitulo_n": 3,
+        "fala_short": "Esse peixe sente gosto no corpo todo. Os bagres têm sensores de sabor espalhados pela superfície de todo o corpo externo.",
+        "tela": "Gosto no corpo todo",
+        "imagem_prompt": "a catfish swimming underwater in a river",
+        "assunto_visual": "a catfish",
+        "origem": {
+          "pauta": "S261219-2",
+          "imagem": 0,
+          "prompt": "a catfish swimming underwater in a river"
+        },
+        "fala": "Olha só essa curiosidade dos animais. Esse peixe sente gosto no corpo todo. Os bagres têm sensores de sabor espalhados pela superfície de todo o corpo externo."
+      },
+      {
+        "capitulo_n": 3,
+        "fala_short": "Isso inclui a pele, as nadadeiras e os barbilhões. Essa distribuição transforma o corpo do bagre em um grande aparelho sensorial.",
+        "tela": "Pele, nadadeiras e barbilhões",
+        "imagem_prompt": "a catfish showing its fins and barbels",
+        "assunto_visual": "a catfish",
+        "origem": {
+          "pauta": "S261219-2",
+          "imagem": 2,
+          "prompt": "a catfish showing its fins and barbels"
+        },
+        "fala": "Isso inclui a pele, as nadadeiras e os barbilhões. Essa distribuição transforma o corpo do bagre em um grande aparelho sensorial."
+      },
+      {
+        "capitulo_n": 3,
+        "fala_short": "Assim, ele detecta compostos químicos e acha comida sem precisar ingerir a substância. Tudo isso é uma adaptação para águas turvas, lamacentas ou de baixa visibilidade.",
+        "tela": "Acha comida sem ingerir",
+        "imagem_prompt": "a catfish searching for food in the river mud",
+        "assunto_visual": "a catfish",
+        "origem": {
+          "pauta": "S261219-2",
+          "imagem": 4,
+          "prompt": "a catfish searching for food in the river mud"
+        },
+        "fala": "Assim, ele detecta compostos químicos e acha comida sem precisar ingerir a substância. Tudo isso é uma adaptação para águas turvas, lamacentas ou de baixa visibilidade."
+      },
+      {
+        "capitulo_n": 4,
+        "fala_short": "Plantas carnívoras têm estômago de verdade? As plantas carnívoras utilizam mecanismos que incluem ácidos e enzimas digestivas para decompor suas presas.",
+        "tela": "Estômago vegetal",
+        "imagem_prompt": "a carnivorous plant standing open in a green forest",
+        "assunto_visual": "a carnivorous plant",
+        "origem": {
+          "pauta": "S261215-2",
+          "imagem": 0,
+          "prompt": "a carnivorous plant standing open in a green forest"
+        },
+        "fala": "Essa outra planta vai te surpreender. Plantas carnívoras têm estômago de verdade? As plantas carnívoras utilizam mecanismos que incluem ácidos e enzimas digestivas para decompor suas presas."
+      },
+      {
+        "capitulo_n": 4,
+        "fala_short": "Elas usam esses ácidos e enzimas para decompor presas e absorver nutrientes. As glândulas digestivas dessas plantas funcionam de maneira semelhante a células animais fisiologicamente importantes.",
+        "tela": "Nutrientes absorvidos",
+        "imagem_prompt": "a carnivorous plant close up on green leaves",
+        "assunto_visual": "a carnivorous plant",
+        "origem": {
+          "pauta": "S261215-2",
+          "imagem": 2,
+          "prompt": "a carnivorous plant close up on green leaves"
+        },
+        "fala": "Elas usam esses ácidos e enzimas para decompor presas e absorver nutrientes. As glândulas digestivas dessas plantas funcionam de maneira semelhante a células animais fisiologicamente importantes."
+      },
+      {
+        "capitulo_n": 4,
+        "fala_short": "Essas glândulas funcionam de maneira parecida com as células parietais do estômago.",
+        "tela": "Células parietais",
+        "imagem_prompt": "a single carnivorous plant under bright sunlight",
+        "assunto_visual": "a carnivorous plant",
+        "origem": {
+          "pauta": "S261215-2",
+          "imagem": 4,
+          "prompt": "a single carnivorous plant under bright sunlight"
+        },
+        "fala": "Essas glândulas funcionam de maneira parecida com as células parietais do estômago."
+      },
+      {
+        "capitulo_n": 5,
+        "fala_short": "Um erro deu nome ao Rio! No dia primeiro de janeiro de mil quinhentos e dois, navegadores portugueses chegaram à Baía de Guanabara.",
+        "tela": "Nome de um erro",
+        "imagem_prompt": "Close-up of a bay as the clear main subject, aerial view of Baia de Guanabara with blue water and mountains under a sunny sky",
+        "assunto_visual": "a bay",
+        "origem": {
+          "pauta": "S261219-1",
+          "imagem": 0,
+          "prompt": "Close-up of a bay as the clear main subject, aerial view of Baia de Guanabara with blue water and mountains under a sunny sky"
+        },
+        "fala": "Mais uma sobre o Brasil. Um erro deu nome ao Rio! No dia primeiro de janeiro de mil quinhentos e dois, navegadores portugueses chegaram à Baía de Guanabara."
+      },
+      {
+        "capitulo_n": 5,
+        "fala_short": "A expedição foi liderada por Gaspar de Lemos. Eles acharam que a baía era a foz de um grande rio e batizaram o local com esse nome.",
+        "tela": "Gaspar de Lemos",
+        "imagem_prompt": "a wooden ship captain looking through a spyglass on the deck of a sailing ship",
+        "assunto_visual": "a bay",
+        "origem": {
+          "pauta": "S261219-1",
+          "imagem": 2,
+          "prompt": "a wooden ship captain looking through a spyglass on the deck of a sailing ship"
+        },
+        "fala": "A expedição foi liderada por Gaspar de Lemos. Eles acharam que a baía era a foz de um grande rio e batizaram o local com esse nome."
+      },
+      {
+        "capitulo_n": 5,
+        "fala_short": "Mas historiadores apontam que na época a palavra rio era usada de forma ampla para qualquer corpo d'água.",
+        "tela": "Uso antigo da palavra",
+        "imagem_prompt": "an ancient parchment map with old drawings and a drawing of a bay",
+        "assunto_visual": "a bay",
+        "origem": {
+          "pauta": "S261219-1",
+          "imagem": 4,
+          "prompt": "an ancient parchment map with old drawings and a drawing of a bay"
+        },
+        "fala": "Mas historiadores apontam que na época a palavra rio era usada de forma ampla para qualquer corpo d'água."
+      },
+      {
+        "capitulo_n": 6,
+        "fala_short": "Por que seu dedo enruga na água? A pele dos dedos das mãos e dos pés enruga após imersão prolongada na água.",
+        "tela": "Dedos enrugados",
+        "imagem_prompt": "human fingers submerged in a clear pool of water",
+        "assunto_visual": "human fingers in water",
+        "origem": {
+          "pauta": "S261217-1",
+          "imagem": 0,
+          "prompt": "human fingers submerged in a clear pool of water"
+        },
+        "fala": "Agora vamos falar do corpo humano. Por que seu dedo enruga na água? A pele dos dedos das mãos e dos pés enruga após imersão prolongada na água."
+      },
+      {
+        "capitulo_n": 6,
+        "fala_short": "Isso acontece por causa de uma resposta do sistema nervoso que aperta os vasos sanguíneos. Isso diminui o volume de tecido sob a pele, fazendo a superfície puxar para dentro e criar rugas.",
+        "tela": "Vasos apertados",
+        "imagem_prompt": "a close up of human fingers underwater showing wrinkled skin texture",
+        "assunto_visual": "human fingers in water",
+        "origem": {
+          "pauta": "S261217-1",
+          "imagem": 2,
+          "prompt": "a close up of human fingers underwater showing wrinkled skin texture"
+        },
+        "fala": "Isso acontece por causa de uma resposta do sistema nervoso que aperta os vasos sanguíneos. Isso diminui o volume de tecido sob a pele, fazendo a superfície puxar para dentro e criar rugas."
+      },
+      {
+        "capitulo_n": 6,
+        "fala_short": "Estudos sugerem que isso melhora a aderência a objetos molhados, igualzinho a um pneu.",
+        "tela": "Melhor aderência",
+        "imagem_prompt": "a human hand holding a wet glass slippery object securely",
+        "assunto_visual": "human fingers in water",
+        "origem": {
+          "pauta": "S261217-1",
+          "imagem": 4,
+          "prompt": "a human hand holding a wet glass slippery object securely"
+        },
+        "fala": "Estudos sugerem que isso melhora a aderência a objetos molhados, igualzinho a um pneu."
+      },
+      {
+        "capitulo_n": 7,
+        "fala_short": "Este inseto pequeno faz um barulho enorme. O percevejo aquático da espécie Micronecta scholtzi é o animal mais barulhento do mundo em relação ao seu tamanho.",
+        "tela": "Barulho enorme",
+        "imagem_prompt": "Close-up macro photo of an aquatic bug on a green plant stem underwater",
+        "assunto_visual": "an aquatic bug",
+        "origem": {
+          "pauta": "S261215-1",
+          "imagem": 0,
+          "prompt": "Close-up macro photo of an aquatic bug on a green plant stem underwater"
+        },
+        "fala": "Segura essa sobre o mundo animal. Este inseto pequeno faz um barulho enorme. O percevejo aquático da espécie Micronecta scholtzi é o animal mais barulhento do mundo em relação ao seu tamanho."
+      },
+      {
+        "capitulo_n": 7,
+        "fala_short": "Ele produz um som que pode alcançar até noventa e nove vírgula dois decibéis.",
+        "tela": "Até 99,2 decibéis",
+        "imagem_prompt": "Close-up macro photo of a water bug underwater on a submerged twig",
+        "assunto_visual": "an aquatic bug",
+        "origem": {
+          "pauta": "S261215-1",
+          "imagem": 2,
+          "prompt": "Close-up macro photo of a water bug underwater on a submerged twig"
+        },
+        "fala": "Ele produz um som que pode alcançar até noventa e nove vírgula dois decibéis."
+      },
+      {
+        "capitulo_n": 7,
+        "fala_short": "O som é gerado por um processo de estridulação no qual os machos esfregam os genitais contra o abdômen.",
+        "tela": "Som gerado no corpo",
+        "imagem_prompt": "a single Micronecta scholtzi aquatic bug underwater showing body details",
+        "assunto_visual": "an aquatic bug",
+        "origem": {
+          "pauta": "S261215-1",
+          "imagem": 3,
+          "prompt": "a single Micronecta scholtzi aquatic bug underwater showing body details"
+        },
+        "fala": "O som é gerado por um processo de estridulação no qual os machos esfregam os genitais contra o abdômen."
+      },
+      {
+        "capitulo_n": 8,
+        "fala_short": "Uma vez por semana a preguiça desce. O bicho-preguiça desce da árvore em média apenas uma vez por semana.",
+        "tela": "Descida semanal",
+        "imagem_prompt": "a sloth hanging from a branch in a rainforest tree",
+        "assunto_visual": "a sloth",
+        "origem": {
+          "pauta": "S261220-1",
+          "imagem": 0,
+          "prompt": "a sloth hanging from a branch in a rainforest tree"
+        },
+        "fala": "Continuando nos bichos. Uma vez por semana a preguiça desce. O bicho-preguiça desce da árvore em média apenas uma vez por semana."
+      },
+      {
+        "capitulo_n": 8,
+        "fala_short": "Ele faz essa viagem ao solo só para defecar. Essa ida ao chão expõe o animal a um grande risco de predação.",
+        "tela": "Defecar no solo",
+        "imagem_prompt": "a single sloth on the ground near the base of a rainforest tree",
+        "assunto_visual": "a sloth",
+        "origem": {
+          "pauta": "S261220-1",
+          "imagem": 2,
+          "prompt": "a single sloth on the ground near the base of a rainforest tree"
+        },
+        "fala": "Ele faz essa viagem ao solo só para defecar. Essa ida ao chão expõe o animal a um grande risco de predação."
+      },
+      {
+        "capitulo_n": 8,
+        "fala_short": "Uma grande parcela da mortalidade delas acontece justamente durante essas expedições.",
+        "tela": "Mortalidade alta",
+        "imagem_prompt": "a sloth alone on the soil in a dark tropical rainforest",
+        "assunto_visual": "a sloth",
+        "origem": {
+          "pauta": "S261220-1",
+          "imagem": 4,
+          "prompt": "a sloth alone on the soil in a dark tropical rainforest"
+        },
+        "fala": "Uma grande parcela da mortalidade delas acontece justamente durante essas expedições."
+      },
+      {
+        "capitulo_n": 9,
+        "fala_short": "Por que o espaguete nunca quebra em dois? Quando você tenta curvar uma barra de espaguete crua pelas pontas até ela quebrar, ela se estilhaça em três ou mais pedaços.",
+        "tela": "Espaguete quebrado",
+        "imagem_prompt": "a long piece of dry spaghetti held by hands",
+        "assunto_visual": "a piece of dry spaghetti",
+        "origem": {
+          "pauta": "S261216-2",
+          "imagem": 0,
+          "prompt": "a long piece of dry spaghetti held by hands"
+        },
+        "fala": "Essa aqui envolve física e macarrão. Por que o espaguete nunca quebra em dois? Quando você tenta curvar uma barra de espaguete crua pelas pontas até ela quebrar, ela se estilhaça em três ou mais pedaços."
+      },
+      {
+        "capitulo_n": 9,
+        "fala_short": "Até o físico Richard Feynman tentou entender esse comportamento do espaguete. Isso acontece porque a primeira fratura libera energia acumulada que se propaga pelos fragmentos em forma de ondas elásticas.",
+        "tela": "Richard Feynman",
+        "imagem_prompt": "an old photograph of a smiling physicist in a laboratory",
+        "assunto_visual": "a piece of dry spaghetti",
+        "origem": {
+          "pauta": "S261216-2",
+          "imagem": 2,
+          "prompt": "an old photograph of a smiling physicist in a laboratory"
+        },
+        "fala": "Até o físico Richard Feynman tentou entender esse comportamento do espaguete. Isso acontece porque a primeira fratura libera energia acumulada que se propaga pelos fragmentos em forma de ondas elásticas."
+      },
+      {
+        "capitulo_n": 9,
+        "fala_short": "Essa propagação gera novas rupturas e foi explicada por dois físicos franceses que ganharam um Prêmio Ig Nobel em dois mil e cinco.",
+        "tela": "Prêmio em 2005",
+        "imagem_prompt": "a dry piece of spaghetti against a neutral grey background",
+        "assunto_visual": "a piece of dry spaghetti",
+        "origem": {
+          "pauta": "S261216-2",
+          "imagem": 4,
+          "prompt": "a dry piece of spaghetti against a neutral grey background"
+        },
+        "fala": "Essa propagação gera novas rupturas e foi explicada por dois físicos franceses que ganharam um Prêmio Ig Nobel em dois mil e cinco."
+      },
+      {
+        "capitulo_n": 10,
+        "fala_short": "Por que você boceja ao ver alguém? Muita gente acha que bocejar só dá sono.",
+        "tela": "Bocejo contagioso",
+        "imagem_prompt": "a yawning person sitting on a chair indoors, close-up shot",
+        "assunto_visual": "a yawning person",
+        "origem": {
+          "pauta": "S261221-2",
+          "imagem": 0,
+          "prompt": "a yawning person sitting on a chair indoors, close-up shot"
+        },
+        "fala": "Mais uma sobre o corpo humano. Por que você boceja ao ver alguém? Muita gente acha que bocejar só dá sono."
+      },
+      {
+        "capitulo_n": 10,
+        "fala_short": "Errado. Isso tem a ver com os neurônios-espelho e com a sua empatia social. Cerca de quarenta a sessenta por cento das pessoas bocejam por causa disso.",
+        "tela": "Neurônios-espelho",
+        "imagem_prompt": "brain scan glowing illustration on a dark background",
+        "assunto_visual": "a yawning person",
+        "origem": {
+          "pauta": "S261221-2",
+          "imagem": 2,
+          "prompt": "brain scan glowing illustration on a dark background"
+        },
+        "fala": "Errado. Isso tem a ver com os neurônios-espelho e com a sua empatia social. Cerca de quarenta a sessenta por cento das pessoas bocejam por causa disso."
+      },
+      {
+        "capitulo_n": 10,
+        "fala_short": "E o vínculo emocional manda muito: você pega mais o bocejo de amigos e familiares do que de desconhecidos.",
+        "tela": "Família e amigos",
+        "imagem_prompt": "a family sitting together on a living room sofa smiling",
+        "assunto_visual": "a yawning person",
+        "origem": {
+          "pauta": "S261221-2",
+          "imagem": 4,
+          "prompt": "a family sitting together on a living room sofa smiling"
+        },
+        "fala": "E o vínculo emocional manda muito: você pega mais o bocejo de amigos e familiares do que de desconhecidos."
+      },
+      {
+        "capitulo_n": 11,
+        "fala_short": "Abelhas conseguem reconhecer rostos humanos? Elas aprendem a distinguir rostos humanos em fotografias quando treinadas.",
+        "tela": "Rostos em fotos",
+        "imagem_prompt": "a honeybee resting on a wooden surface, close-up, macro photography",
+        "assunto_visual": "a honeybee",
+        "origem": {
+          "pauta": "S261213-1",
+          "imagem": 0,
+          "prompt": "a honeybee resting on a wooden surface, close-up, macro photography"
+        },
+        "fala": "Olha o que as abelhas conseguem fazer. Abelhas conseguem reconhecer rostos humanos? Elas aprendem a distinguir rostos humanos em fotografias quando treinadas."
+      },
+      {
+        "capitulo_n": 11,
+        "fala_short": "O segredo é usar uma recompensa de açúcar para ensinar os insetos. Nos testes sem açúcar, elas acertaram o rosto alvo mais de oitenta por cento das vezes.",
+        "tela": "Recompensa de açúcar",
+        "imagem_prompt": "a honeybee near a tiny drop of sugar syrup on a wooden board",
+        "assunto_visual": "a honeybee",
+        "origem": {
+          "pauta": "S261213-1",
+          "imagem": 2,
+          "prompt": "a honeybee near a tiny drop of sugar syrup on a wooden board"
+        },
+        "fala": "O segredo é usar uma recompensa de açúcar para ensinar os insetos. Nos testes sem açúcar, elas acertaram o rosto alvo mais de oitenta por cento das vezes."
+      },
+      {
+        "capitulo_n": 11,
+        "fala_short": "Isso acontece porque os animais associam a imagem ao doce que ganham.",
+        "tela": "Associação com doce",
+        "imagem_prompt": "a honeybee crawling near a small white sugar cube on a wooden table",
+        "assunto_visual": "a honeybee",
+        "origem": {
+          "pauta": "S261213-1",
+          "imagem": 4,
+          "prompt": "a honeybee crawling near a small white sugar cube on a wooden table"
+        },
+        "fala": "Isso acontece porque os animais associam a imagem ao doce que ganham."
+      },
+      {
+        "capitulo_n": 12,
+        "fala_short": "Uma pegadinha com um cliente irritado. Em mil oitocentos e cinquenta e três, um cliente reclamou que as batatas fritas tradicionais estavam muito grossas.",
+        "tela": "Nasceu a batata chips",
+        "imagem_prompt": "a bowl of golden crispy potato chips on a wooden table",
+        "assunto_visual": "potato chips",
+        "origem": {
+          "pauta": "S261220-2",
+          "imagem": 0,
+          "prompt": "a bowl of golden crispy potato chips on a wooden table"
+        },
+        "fala": "Vamos para a história da comida. Uma pegadinha com um cliente irritado. Em mil oitocentos e cinquenta e três, um cliente reclamou que as batatas fritas tradicionais estavam muito grossas."
+      },
+      {
+        "capitulo_n": 12,
+        "fala_short": "O chef George Crum resolveu cortar as batatas de forma extremamente fina em Saratoga Springs, Nova York.",
+        "tela": "Corte extremamente fino",
+        "imagem_prompt": "a chef cutting a potato into ultra thin slices on a wooden cutting board",
+        "assunto_visual": "potato chips",
+        "origem": {
+          "pauta": "S261220-2",
+          "imagem": 2,
+          "prompt": "a chef cutting a potato into ultra thin slices on a wooden cutting board"
+        },
+        "fala": "O chef George Crum resolveu cortar as batatas de forma extremamente fina em Saratoga Springs, Nova York."
+      },
+      {
+        "capitulo_n": 12,
+        "fala_short": "Ele fritou tudo até ficar crocante e adicionou sal, esperando que o cliente rejeitasse a versão.",
+        "tela": "Frito e crocante",
+        "imagem_prompt": "thin potato slices frying in hot oil in a metal pan",
+        "assunto_visual": "potato chips",
+        "origem": {
+          "pauta": "S261220-2",
+          "imagem": 3,
+          "prompt": "thin potato slices frying in hot oil in a metal pan"
+        },
+        "fala": "Ele fritou tudo até ficar crocante e adicionou sal, esperando que o cliente rejeitasse a versão."
+      },
+      {
+        "capitulo_n": 13,
+        "fala_short": "Por que a zebra tem tantas listras? Afinal, a principal função dessas listras é espantar e afastar moscas e insetos que mordem.",
+        "tela": "Listras misteriosas",
+        "imagem_prompt": "a zebra showing black and white stripes standing in the savanna",
+        "assunto_visual": "a zebra",
+        "origem": {
+          "pauta": "S261216-1",
+          "imagem": 0,
+          "prompt": "a zebra showing black and white stripes standing in the savanna"
+        },
+        "fala": "Para fechar, uma curiosidade sobre as zebras. Por que a zebra tem tantas listras? Afinal, a principal função dessas listras é espantar e afastar moscas e insetos que mordem."
+      },
+      {
+        "capitulo_n": 13,
+        "fala_short": "O padrão listrado de alto contraste confunde e atrapalha esses insetos na hora de pousar. Insetos hematófagos citados nas pesquisas incluem tabanos e moscas tsé tsé.",
+        "tela": "Confunde insetos",
+        "imagem_prompt": "a horsefly flying near a zebra",
+        "assunto_visual": "a zebra",
+        "origem": {
+          "pauta": "S261216-1",
+          "imagem": 2,
+          "prompt": "a horsefly flying near a zebra"
+        },
+        "fala": "O padrão listrado de alto contraste confunde e atrapalha esses insetos na hora de pousar. Insetos hematófagos citados nas pesquisas incluem tabanos e moscas tsé tsé."
+      },
+      {
+        "capitulo_n": 13,
+        "fala_short": "Evitar essas picadas é vantajoso evolutivamente porque protege os animais contra a perda de sangue e a transmissão de doenças.",
+        "tela": "Protege contra doenças",
+        "imagem_prompt": "a healthy zebra standing alone",
+        "assunto_visual": "a zebra",
+        "origem": {
+          "pauta": "S261216-1",
+          "imagem": 4,
+          "prompt": "a healthy zebra standing alone"
+        },
+        "fala": "Evitar essas picadas é vantajoso evolutivamente porque protege os animais contra a perda de sangue e a transmissão de doenças."
+      }
+    ],
+    "fechamento_fala": "Essas foram as curiosidades da semana. Todo dia tem curiosidade nova no Sabia Não, e no domingo tem compilado. Se inscreve no canal e conta nos comentários: qual dessas você não sabia?",
+    "fechamento_tela": "Uma curiosidade *por dia*",
+    "serie": "Compilado da semana",
+    "titulo": "O verme que regenera o cérebro e mais curiosidades da semana | Sabia Não?",
+    "capa_texto": "Verme regenera o cérebro",
+    "descricao": "Juntamos as melhores curiosidades que passaram por aqui nesta semana. Tem bicho estranho, ciência do dia a dia, espaço e muito mais.",
+    "pergunta": "Qual dessas você não sabia?",
+    "hashtags": [
+      "curiosidades",
+      "ciencia",
+      "compiladodasemana"
+    ]
+  },
+  "duracao_estimada": 411,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-27T20:59:25.019Z",
+      "acao": "roteiro montado"
+    },
+    {
+      "ts": "2026-12-27T22:03:42.779Z",
+      "acao": "para subir à mão (faltam os segredos do YouTube (docs/youtube-automatico.md))"
+    }
+  ],
+  "estilo": "risografia",
+  "video": {
+    "produzido_em": "2026-12-27T22:03:42.766Z",
+    "duracao": 362.5,
+    "minutos_producao": 63.5,
+    "voz": "Kokoro (reserva: acabou a cota grátis de voz do Gemini de hoje (HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded you)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "montagem": "animada",
+    "capitulos": [
+      {
+        "inicio": 0,
+        "titulo": "O verme que regenera o cérebro"
+      },
+      {
+        "inicio": 32.43199999999999,
+        "titulo": "Qual é o cheiro do espaço?"
+      },
+      {
+        "inicio": 55.62500000000002,
+        "titulo": "O verdadeiro extremo norte do Brasil"
+      },
+      {
+        "inicio": 77.64599999999999,
+        "titulo": "O peixe com paladar no corpo todo"
+      },
+      {
+        "inicio": 105.383,
+        "titulo": "Como plantas carnívoras digerem presas"
+      },
+      {
+        "inicio": 134.208,
+        "titulo": "Por que o Rio de Janeiro tem esse nome"
+      },
+      {
+        "inicio": 156.80399999999986,
+        "titulo": "Por que seus dedos enrugam na água"
+      },
+      {
+        "inicio": 181.5549999999999,
+        "titulo": "O animal mais barulhento para o tamanho"
+      },
+      {
+        "inicio": 203.70299999999992,
+        "titulo": "Por que a preguiça arrisca a vida"
+      },
+      {
+        "inicio": 223.50400000000008,
+        "titulo": "Por que o espaguete não quebra em dois"
+      },
+      {
+        "inicio": 255.1240000000001,
+        "titulo": "Por que o bocejo é contagioso"
+      },
+      {
+        "inicio": 276.80299999999994,
+        "titulo": "Abelhas reconhecem rostos humanos"
+      },
+      {
+        "inicio": 300.16699999999986,
+        "titulo": "A curiosa origem das batatas chips"
+      },
+      {
+        "inicio": 323.2109999999995,
+        "titulo": "Para que servem as listras da zebra"
+      }
+    ],
+    "problemas": [
+      "imagem com defeito: cena 6: presença de textos e logotipos, nao mostra o close up do tecido do traje espacial · cena 17: mao com anatomia errada segurando a luneta · cena 18: letras e palavras visíveis · cena 20: dedos com dobras estranhas parecendo bocas · cena 21: maos com dedos deformados e anatomia incorreta, imagem com multiplos recortes de maos · cena 30: pediu um pedaco de espaguete e veio um feixe amarrado · cena 31: aparecem mais pessoas do que o pedido, pessoas extras ao fundo · cena 33: anatomia incorreta com membros fundidos"
+    ],
+    "fotos_banco": [
+      {
+        "imagem": "gancho",
+        "titulo": "zebra, plains-zebra, equine, wildlife, savanna, grassland, africa, animal, mammal, stripe, striped, ungulate, nature, outdoor, sunset, golden-hour, portrait, standing, safari, wilderness",
+        "autor": "Pixabay / Wolfgang_Hasselmann",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/zebra-south-africa-national-park-9944593/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Wolfgang_Hasselmann"
+      },
+      {
+        "imagem": "cena 1",
+        "titulo": "hammerhead-worm, land-planarian, flatworm, planarian, worm, invertebrate, wildlife, fauna, terrestrial, black, rock, stone, soil, ground, natural-habitat, macro, close-up, outdoors, nature, ecology",
+        "autor": "Pixabay / nikhildev",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/worm-wildlife-hammer-head-worm-5046173/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / nikhildev"
+      },
+      {
+        "imagem": "cena 2",
+        "titulo": "marine-flatworm, flatworm, marine-life, underwater, ocean, sea, invertebrate, worm, reef, seabed, rock, algae, wildlife, aquatic, macro, close-up, orange, brown, speckled, nature",
+        "autor": "Pixabay / Jackdrafahl",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sea-slug-slug-nature-sea-beach-8858113/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Jackdrafahl"
+      },
+      {
+        "imagem": "cena 5",
+        "titulo": "Spacesuit helmet from NASA on exhibit at Chemical Heritage Foundation 2014 DSCF0483",
+        "autor": "Mary Mark Ockerbloom",
+        "licenca": "cc0",
+        "pagina": "https://commons.wikimedia.org/w/index.php?curid=38362533",
+        "acervo": "wikimedia"
+      },
+      {
+        "imagem": "cena 7",
+        "titulo": "mountain, dolomite, dolomites, peak, cliff, rock, limestone, alpine, landscape, nature, italy, cortina-dampezzo, passo-giau, monte-averau, monte-nuvolau, monte-gusela, blue-sky, summer, ridge, travel",
+        "autor": "Pixabay / Hans",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/mountains-mountain-group-2799635/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Hans"
+      },
+      {
+        "imagem": "cena 10",
+        "titulo": "catfish, fish, underwater, water, freshwater, pond, aquatic, whisker, barbel, closeup, portrait, swimming, surface, wildlife, animal, marine-life, fauna, dark, head-on, nature",
+        "autor": "Pixabay / Pexels",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/catfish-animal-fish-pond-swimming-1853610/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Pexels"
+      },
+      {
+        "imagem": "cena 11",
+        "titulo": "channel-catfish, catfish, fish, underwater, freshwater, river, lake, aquatic, wildlife, nature, whisker, barbel, close-up, submerged, seabed, stone, green, murky, swimming, fauna",
+        "autor": "Pixabay / 12019",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/channel-catfish-river-lake-water-86584/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / 12019"
+      },
+      {
+        "imagem": "cena 12",
+        "titulo": "catfish",
+        "autor": "denn / CC BY-SA 2.0",
+        "licenca": "CC BY-SA 2.0",
+        "pagina": "https://www.flickr.com/photos/42902413@N00/4462735322",
+        "acervo": "openverse",
+        "credito": "denn / CC BY-SA 2.0"
+      },
+      {
+        "imagem": "cena 13",
+        "titulo": "sundew, drosera, drosera-rotundifolia, carnivorous-plant, insectivorous-plant, round-leaved-sundew, macro, close-up, plant, botanical, tentacle, gland, dew, sticky, red, leaf, nature, wildflower, wetland, bog",
+        "autor": "Pixabay / Hans",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/sundew-catch-leaves-3528465/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Hans"
+      },
+      {
+        "imagem": "cena 14",
+        "titulo": "sundew, drosera-spatulata, carnivorous-plant, insectivorous, plant, flower, flora, botanical, macro, close-up, leaf, rosette, dew, sticky, tentacle, trap, green, red, wet, nature",
+        "autor": "Pixabay / Bergadder",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/plant-flower-sundew-142084/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Bergadder"
+      },
+      {
+        "imagem": "cena 15",
+        "titulo": "cape-sundew, drosera-capensis, sundew, carnivorous-plant, insectivorous, plant, leaf, tentacle, droplet, sticky, gland, mucilage, botanical, botany, macro, closeup, nature, green, pink, detail",
+        "autor": "Pixabay / TheUjulala",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/cape-sundew-plant-droplets-1170128/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / TheUjulala"
+      },
+      {
+        "imagem": "cena 19",
+        "titulo": "hand, finger, arm, red, blue, water, underwater, reaching, dangling, gesture, human, skin, dramatic lighting, color contrast, abstract, surreal, isolation, minimalism, close-up, background",
+        "autor": "Pixabay / Engin_Akyurt",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/hand-fingers-underwater-red-hand-5907533/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Engin_Akyurt"
+      },
+      {
+        "imagem": "cena 23",
+        "titulo": "insect, water-bug, macro, closeup, aquatic, arthropod, predator, beetlelike, brown, green, shell, wing, leg, eye, nature, wildlife, pond, surface, detail, entomology",
+        "autor": "Pixabay / DenisDoukhan",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/insect-cockroach-eye-animal-622415/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / DenisDoukhan"
+      },
+      {
+        "imagem": "cena 25",
+        "titulo": "sloth, three-toed-sloth, mammal, wildlife, arboreal, tree, branch, claw, fur, tropical, rainforest, nature, animal, close-up, portrait, hanging, sleepy, camouflage, panama, pygmy-sloth",
+        "autor": "Pixabay / WikiImages",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/pygmy-sloth-sloth-bradypus-pygmaeus-62869/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / WikiImages"
+      },
+      {
+        "imagem": "cena 40",
+        "titulo": "zebra, equid, mammal, wildlife, safari, savanna, grassland, africa, kenya, striped, ungulate, herbivore, standing, nature, animal, outdoor, mane, tail, field, portrait",
+        "autor": "Pixabay / Alpcem",
+        "licenca": "Pixabay",
+        "pagina": "https://pixabay.com/photos/animal-zebra-wild-wild-life-africa-4917802/",
+        "acervo": "pixabay",
+        "credito": "Pixabay / Alpcem"
+      }
+    ],
+    "imagens_do_acervo": 0
+  },
+  "descricao_youtube": "Juntamos as melhores curiosidades que passaram por aqui nesta semana. Tem bicho estranho, ciência do dia a dia, espaço e muito mais.\n\nCapítulos:\n0:00 O verme que regenera o cérebro\n0:32 Qual é o cheiro do espaço?\n0:55 O verdadeiro extremo norte do Brasil\n1:17 O peixe com paladar no corpo todo\n1:45 Como plantas carnívoras digerem presas\n2:14 Por que o Rio de Janeiro tem esse nome\n2:36 Por que seus dedos enrugam na água\n3:01 O animal mais barulhento para o tamanho\n3:23 Por que a preguiça arrisca a vida\n3:43 Por que o espaguete não quebra em dois\n4:15 Por que o bocejo é contagioso\n4:36 Abelhas reconhecem rostos humanos\n5:00 A curiosa origem das batatas chips\n5:23 Para que servem as listras da zebra\n\nFontes:\n• spacedaily.com — https://spacedaily.com/d-honeybees-can-recognize-human-faces-they-can-be-trained-to-distinguish-between-individual-humans-by-face-and-continue-to-recognize-them-across-different-viewpoints-despite-having-a-brain-sm\n• timesofindia.indiatimes.com — https://timesofindia.indiatimes.com/articleshowprint/133087851.cms\n• researchgate.net — https://www.researchgate.net/publication/7442267_Honeybee_Apis_mellifera_vision_can_discriminate_between_and_recognise_images_of_human_faces\n• knowanimals.com — https://knowanimals.com/do-honey-bees-recognize-you-4\n• science.gov — https://www.science.gov/topicpages/c/controls+planarian+regeneration.html\n• pmc.ncbi.nlm.nih.gov — https://pmc.ncbi.nlm.nih.gov/articles/PMC3014342\n• frontiersin.org — https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2017.00289/full\n• science.org — https://www.science.org/doi/abs/10.1126/science.1203983?adobe_mc=MCMID%3D37000037841860946489208149054056839995%7CMCORGID%3D242B6472541199F70A4C98A6%2540AdobeOrg%7CTS%3D1711152000\n• pmc.ncbi.nlm.nih.gov — https://pmc.ncbi.nlm.nih.gov/articles/PMC5441136\n• journals.biologists.com — https://journals.biologists.com/dmm/article/4/1/12/53435/The-planarian-flatworm-an-in-vivo-model-for-stem\n• pmc.ncbi.nlm.nih.gov — https://pmc.ncbi.nlm.nih.gov/articles/PMC9434158\n• gardeningbank.com — https://gardeningbank.com/types-of-carnivorous-plants\n• kids.britannica.com — https://kids.britannica.com/scholars/article/carnivorous-plant/20414\n• jesmond.com — https://jesmond.com/insect-records-the-loudest-insects\n• sknvibes.com — https://www.sknvibes.com/news/newsdetails.cfm/32105\n• animalsaroundtheglobe.com — https://www.animalsaroundtheglobe.com/the-loudest-animal-relative-to-body-size-is-tinier-than-a-thumbtack-4-342796\n• science.time.com — https://science.time.com/2011/07/01/meet-the-loudest-animal-in-the-world\n• naturespot.org — https://www.naturespot.org/species/micronecta-scholtzi\n• theworld.org — https://theworld.org/stories/2016/08/01/study-tiny-water-bug-singing-penis-sets-noise-record\n• newsbreak.com — https://www.newsbreak.com/animals-around-the-globe-312249899/4560180751410-the-loudest-animal-relative-to-body-size-is-tinier-than-a-thumbtack\n• tagvault.org — https://tagvault.org/blog/why-do-zebras-have-stripes\n• vdci.net — https://www.vdci.net/blog/why-do-zebras-have-stripes\n• news.mongabay.com — https://news.mongabay.com/2019/02/we-know-why-zebras-got-their-stripes-but-how-do-they-work/amp\n• sites.dartmouth.edu — https://sites.dartmouth.edu/dujs/2014/04/21/why-the-zebra-has-stripes\n• popsci.com — https://www.popsci.com/zebra-stripes-confuse-horseflies\n• folhabv.com.br — https://www.folhabv.com.br/cotidiano/expedicao-que-confirmou-extremo-norte-brasileiro-completa-18-anos\n• brasil247.com — https://www.brasil247.com/tendencias/2026/10/24/rondon-mediu-em-1930-o-gps-confirmou-em-1998-em-uiramuta-a-nascente-de-um-rio-marca-o-ponto-onde-o-brasil-comeca\n• al.rr.leg.br — https://al.rr.leg.br/2023/09/08/do-caburai-ao-chui-monte-caburai-revisao-historica-do-extremo-norte-do-brasil\n• portalamazonia.com — https://portalamazonia.com/amazonia/do-caburai-ao-chui-conheca-o-verdadeiro-extremo-norte-do-brasil\n• oantagonista.com.br — https://oantagonista.com.br/ladooa/turismo/o-ponto-mais-ao-norte-do-brasil-nao-fica-no-oiapoque-uma-cidade-de-roraima-guarda-o-verdadeiro-extremo-do-pais\n• improbable.com — https://improbable.com/2018/08/13/breakthough-snapping-a-spaghetti-strand-into-2-not-3-pieces\n• cookist.com — https://www.cookist.com/physics-explains-why-spaghetti-will-almost-never-break-in-two-perfect-halves\n• physics.stackexchange.com — https://physics.stackexchange.com/questions/71661/why-does-dry-spaghetti-break-into-three-pieces-as-opposed-to-only-two\n• npr.org — https://www.npr.org/2018/08/16/639149643/researchers-figure-out-how-to-break-spaghetti-into-only-2-pieces\n• zdnet.com — https://www.zdnet.com/article/why-spaghetti-does-not-break-in-half\n\nImagens: denn / CC BY-SA 2.0\n\nVídeo feito com IA. Fatos checados antes da publicação. Cada curiosidade já saiu em Short no canal, com 2 fontes independentes ou 1 fonte primária.\n\nQual dessas você não sabia?\n\n#curiosidades #ciencia #compiladodasemana #sabianao"
+}

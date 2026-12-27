@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-27T16:45:04.436Z",
+  "atualizado_em": "2026-12-27T22:04:25.329Z",
   "cotas": [
     {
       "nome": "Imagens (Cloudflare)",
-      "usado": 812,
+      "usado": 3132,
       "limite": 10000,
       "unidade": "neurons",
       "zera_em": "2026-12-28T00:00:00.000Z",
@@ -12,7 +12,7 @@
     },
     {
       "nome": "Texto (Gemini)",
-      "usado": 84,
+      "usado": 269,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": "2026-12-28T08:00:00.000Z",
@@ -39,7 +39,7 @@
     },
     {
       "nome": "Fotos (Pixabay)",
-      "usado": 15,
+      "usado": 66,
       "limite": null,
       "unidade": "pedidos",
       "zera_em": null,
