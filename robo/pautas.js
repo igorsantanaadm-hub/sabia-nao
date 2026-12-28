@@ -93,7 +93,7 @@ async function checar(cfg, ideia, fontes) {
     veredito: { type: 'STRING', enum: ['PASSA', 'NÃO PUBLICAR'] }, motivo: { type: 'STRING' },
   }, required: ['afirmacoes', 'fato_corrigido', 'ressalvas', 'veredito', 'motivo'] };
   const resp = await s.gemini(cfg, P.CHECAGEM, 'FATO PROPOSTO: ' + ideia.fato + '\n\nFONTES ENCONTRADAS:\n' + texto, schema, 0.1, 'Checagem');
-  return r.aplicarRegras(resp, fontes);
+  return r.aplicarRegras(resp, fontes, c.lerConfig().fontes_unicas_confiaveis || []);
 }
 
 // ------------------------------------------------------------------ 4. roteiro

@@ -184,6 +184,15 @@ t('checagem: 1 fonte primária confirma sozinha; veto da IA é respeitado', () =
   assert.strictEqual(veto.veredito, 'NÃO PUBLICAR');
 });
 
+t('checagem: fonte única confiável aprova (28/12/2026); site comum sozinho não; veto da IA vale', () => {
+  const ok = r.aplicarRegras(copia({ veredito: 'PASSA', afirmacoes: [{ texto: 'nove cérebros', status: 'FONTE ÚNICA', fontes: [4] }] }), fontesTeste);
+  assert.strictEqual(ok.veredito, 'PASSA'); assert.strictEqual(ok.afirmacoes[0].fonte_unica_confiavel, 'nationalgeographic.com');
+  const comum = r.aplicarRegras(copia({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1] }] }), fontesTeste);
+  assert.strictEqual(comum.veredito, 'NÃO PUBLICAR');
+  assert.strictEqual(r.aplicarRegras(copia({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1] }] }), fontesTeste, ['globo.com']).veredito, 'PASSA', 'nome a mais no config.yml vale');
+  assert.strictEqual(r.aplicarRegras(copia({ veredito: 'NÃO PUBLICAR', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [4] }] }), fontesTeste).veredito, 'NÃO PUBLICAR');
+});
+
 t('checagem: fonte que não existe na lista é ignorada', () => {
   const ch = r.aplicarRegras(copia({ veredito: 'PASSA', afirmacoes: [{ texto: 'x', status: 'CONFIRMADO', fontes: [1, 99] }] }), fontesTeste);
   assert.deepStrictEqual(ch.afirmacoes[0].fontes, [1]);

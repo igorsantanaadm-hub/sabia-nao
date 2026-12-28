@@ -23,6 +23,11 @@ const PRIMARIAS = ['nasa.gov', 'esa.int', 'noaa.gov', 'nih.gov', 'cdc.gov', 'who
   'pnas.org', 'plos.org', 'scielo.br', 'scielo.org', 'arxiv.org', 'royalsocietypublishing.org', 'fapesp.br',
   'embrapa.br', 'fiocruz.br', 'ibge.gov.br', 'inpe.br', 'butantan.gov.br', 'museunacional.ufrj.br', 'britishmuseum.org',
   'loc.gov', 'archives.gov', 'cern.ch', 'iau.org', 'icmbio.gov.br', 'nps.gov', 'usgs.gov', 'metmuseum.org'];
+// 28/12/2026 (pedido do Igor): fonte única CONFIÁVEL pode aprovar. Para curiosidade: enciclopédia e divulgação científica com
+// revisão editorial. Sites comuns (g1, blogs, Wikipedia) continuam precisando de um 2º site. Mais nomes: config.yml → fontes_unicas_confiaveis.
+const FONTES_UNICAS_CONFIAVEIS = ['britannica.com', 'nationalgeographic.com', 'nationalgeographicbrasil.com', 'smithsonianmag.com',
+  'scientificamerican.com', 'newscientist.com', 'sciencenews.org', 'bbc.com', 'bbc.co.uk'];
+const ehConfiavel = (dominio, extras = []) => ehDe(String(dominio || '').toLowerCase().replace(/^www\d*\./, ''), FONTES_UNICAS_CONFIAVEIS.concat(extras || []));
 function ehPrimaria(dominio) {
   const d = String(dominio || '').toLowerCase();
   if (ehDe(d, PRIMARIAS)) return true;
@@ -76,7 +81,8 @@ function escolherCandidatas(ideias, usados, categorias, quantas) {
 const STATUS = ['CONFIRMADO', 'FONTE ÚNICA', 'DIVERGENTE', 'NÃO ENCONTRADO'];
 // Confere a resposta da IA: CONFIRMADO só com 2 grupos de sites independentes OU 1 fonte primária.
 // O fato central (o primeiro) precisa estar CONFIRMADO, senão a pauta cai.
-function aplicarRegras(c, fontes) {
+// confiaveis: nomes a mais para a fonte única confiável (config.yml → fontes_unicas_confiaveis)
+function aplicarRegras(c, fontes, confiaveis = []) {
   const porN = new Map(fontes.map(f => [f.n, f]));
   const ajustes = [];
   c.afirmacoes = c.afirmacoes || [];
@@ -86,7 +92,12 @@ function aplicarRegras(c, fontes) {
     const primaria = a.fontes.some(n => ehPrimaria(porN.get(n).dominio));
     a.independentes = grupos.size;
     a.primaria = primaria;
-    if (a.status === 'CONFIRMADO' && grupos.size < 2 && !primaria) {
+    // um site só, e ele é confiável: vale como confirmado (fica anotado em a.fonte_unica_confiavel)
+    const unicaConfiavel = grupos.size === 1 && !primaria && a.fontes.some(n => ehConfiavel(porN.get(n).dominio, confiaveis));
+    if (unicaConfiavel && (a.status === 'CONFIRMADO' || a.status === 'FONTE ÚNICA')) {
+      if (a.status === 'FONTE ÚNICA') ajustes.push('aceitei "' + String(a.texto).slice(0, 50) + '…" com fonte única confiável');
+      a.status = 'CONFIRMADO'; a.fonte_unica_confiavel = [...grupos][0];
+    } else if (a.status === 'CONFIRMADO' && grupos.size < 2 && !primaria) {
       a.status = grupos.size === 1 ? 'FONTE ÚNICA' : 'NÃO ENCONTRADO';
       ajustes.push('rebaixei "' + String(a.texto).slice(0, 50) + '…" (só ' + grupos.size + ' site independente, sem fonte primária)');
     }
@@ -95,7 +106,7 @@ function aplicarRegras(c, fontes) {
   const central = c.afirmacoes[0];
   if (c.veredito === 'PASSA' && (!central || central.status !== 'CONFIRMADO')) {
     c.veredito = 'NÃO PUBLICAR';
-    c.motivo = 'O fato central não foi confirmado (2 sites independentes ou 1 fonte primária). ' + (c.motivo || '');
+    c.motivo = 'O fato central não foi confirmado (2 sites independentes, 1 fonte primária ou 1 fonte única confiável). ' + (c.motivo || '');
     ajustes.push('veredito trocado para NÃO PUBLICAR');
   }
   // o veto da IA (NÃO PUBLICAR) é sempre respeitado
@@ -299,7 +310,7 @@ function aplicarImagensCorrigidas(roteiro, lista) {
   return trocadas;
 }
 
-module.exports = {
+module.exports = { ehConfiavel, FONTES_UNICAS_CONFIAVEIS,
   norm, palavras, host, naoConta, ehPrimaria, grupoSite, chaves, mesmoAssunto, escolherCandidatas,
   STATUS, aplicarRegras, promptGancho, promptCena, aplicarImagensCorrigidas, PALAVRAS_POR_SEG, estimarDuracao, numeros, travas, montarDescricao, fontesUsadas,
   legendaRede, hashtagsFinais, AVISO_IA,
