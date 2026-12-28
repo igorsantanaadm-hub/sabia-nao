@@ -430,3 +430,6 @@
 {"video_id":"S261218-2","data":"2026-12-28T13:01:29.750Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1188169347030979/","agendada":true,"titulo":"O ano em que o verão sumiu"}
 {"video_id":"S261227-2","data":"2026-12-28T13:01:45.383Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-30T13:00:00.000Z","titulo":"A descoberta do umami"}
 {"video_id":"S261227-2","data":"2026-12-28T13:01:49.883Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-30T13:00:00.000Z","titulo":"A descoberta do umami"}
+{"video_id":"S261224-1","data":"2026-12-28T22:01:08.936Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DhghqpQCb9s/","agendada":true,"titulo":"De onde vem a rolha do vinho?"}
+{"video_id":"S261224-1","data":"2026-12-28T22:01:20.287Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1492331575687898/","agendada":true,"titulo":"De onde vem a rolha do vinho?"}
+{"video_id":"S261227-1","data":"2026-12-28T22:01:24.987Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-30T22:00:00.000Z","titulo":"Para que serve o mini bolso da calça jeans?"}
