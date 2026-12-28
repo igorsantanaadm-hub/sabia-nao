@@ -97,6 +97,8 @@ async function fotografar(pagina, instantes, pasta, nome, aoAndar = () => {}, te
       await pag.waitForFunction(() => document.body.dataset.pronto === '1' || document.body.dataset.erro, null, { timeout: 90000 });
       const erro = await pag.evaluate(() => document.body.dataset.erro); if (erro) throw new Error('palco: a página não abriu (' + erro + ')');
       const de = Math.floor(instantes.length * k / n), ate = Math.floor(instantes.length * (k + 1) / n);
+      // a 1ª foto pode sair antes de a página pintar (o vídeo abria com 1 quadro preto, 25/12): tira fotos de ensaio até ter desenho
+      for (let v = 0; v < 8 && de < ate; v++) { await pag.evaluate(t => window.renderAt(t), instantes[de]); const f = await pag.screenshot({ type: 'jpeg', quality: 92 }); if (v && f.length > 45000) break; await pag.waitForTimeout(100); }
       for (let q = de; q < ate; q++) {
         await pag.evaluate(t => window.renderAt(t), instantes[q]);
         await pag.screenshot({ path: path.join(pasta, nome + String(q).padStart(5, '0') + '.jpg'), type: 'jpeg', quality: 92 });

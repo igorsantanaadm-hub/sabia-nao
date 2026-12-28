@@ -261,3 +261,8 @@
 - Pedido do Igor: "se tiver uma fonte única e ela for confiável, pode aprovar". Antes, fato com 1 site só (sem fonte primária) era rebaixado e o fato central derrubava a pauta.
 - Agora vale se o site for de confiança: Britannica, National Geographic, Smithsonian, Scientific American, New Scientist, Science News e BBC (`regras.js → FONTES_UNICAS_CONFIAVEIS`; mais nomes em `config.yml → fontes_unicas_confiaveis`).
 - Sites comuns e Wikipedia continuam precisando de um 2º site; o veto da IA continua valendo. +1 teste.
+
+## 28/12/2026 — [motor] voz sem áudio e quadro preto (conserto de 25/12 trazido para a versão de hoje)
+- O Gemini às vezes responde "ok" sem áudio, e o vídeo saía com a voz de reserva à toa: `voz.js` pede mais 1 vez antes. Vale para todo vídeo.
+- Palco: fotos de ensaio antes da primeira, para não abrir com 1 quadro preto. Aqui o palco está ligado, no vídeo do dia e no compilado de domingo.
+- Falta ver no Actions: o quadro preto só aparece lá.
