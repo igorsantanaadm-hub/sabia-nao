@@ -256,3 +256,8 @@
 - Pedido do Igor: o Buffer grátis só aceita 1 vídeo por dia no YouTube, e o Sabia publica 2. Agora o curto sobe pela API oficial (`youtube_direto: true`, `cliques.js → enviarYoutube`), logo depois do horário; a produção (`--vencidos`) também envia.
 - O Buffer fica de reserva: sem os 3 segredos, vai por ele como antes; API recusou (token, canal, cota) ou falhou 3 vezes → Buffer na hora; Buffer recusou → pacote à mão. Uma rede recusada no Buffer não derruba mais a outra.
 - Números do vídeo que subiu direto: direto do YouTube (`metricas.js`). Falta: o Igor criar os 3 segredos (`docs/youtube-automatico.md`). +1 teste.
+
+## 28/12/2026 — [motor] fonte única confiável aprova
+- Pedido do Igor: "se tiver uma fonte única e ela for confiável, pode aprovar". Antes, fato com 1 site só (sem fonte primária) era rebaixado e o fato central derrubava a pauta.
+- Agora vale se o site for de confiança: Britannica, National Geographic, Smithsonian, Scientific American, New Scientist, Science News e BBC (`regras.js → FONTES_UNICAS_CONFIAVEIS`; mais nomes em `config.yml → fontes_unicas_confiaveis`).
+- Sites comuns e Wikipedia continuam precisando de um 2º site; o veto da IA continua valendo. +1 teste.
