@@ -126,6 +126,9 @@ buffer_auto:
 # buffer_manual: redes que ainda vão no pacote manual (você sobe no Buffer e toca em "✅ Agendado no Buffer").
 buffer_manual: []                 # vazio: YouTube e TikTok no automático, o lote de sábado não tem nada a fazer
 # Categoria do vídeo no YouTube (obrigatória: sem ela o post é recusado). 27 = Educação, 28 = Ciência e tecnologia.
+# YouTube direto (28/12/2026): true = os vídeos curtos sobem pela API oficial do YouTube, assim que os 3 segredos estiverem
+# no GitHub (docs/youtube-automatico.md). O Buffer fica de reserva: sem os segredos, ou se a API recusar, vai por ele.
+youtube_direto: true
 youtube_categoria: 27
 
 # ---------------------------------------------------------------- compilado da semana (16/12/2026)
