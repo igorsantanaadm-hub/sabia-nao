@@ -1,0 +1,189 @@
+{
+  "id": "S261228-1",
+  "criada_em": "2026-12-28T19:58:00.237Z",
+  "status": "descartada",
+  "tema": "A força de sustentação das teias de aranha",
+  "categoria": "animais",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "A força de sustentação das teias de aranha",
+    "categoria": "animais",
+    "fato": "A seda produzida por certas espécies de aranhas é proporcionalmente mais resistente que o aço do mesmo diâmetro e extremamente elástica.",
+    "por_que_surpreende": "Desafia a nossa percepção ao provar que um material biológico frágil na aparência é mais forte que ligas metálicas industriais.",
+    "busca": "spider silk strength compared to steel scientific study",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "sugestao_do_dono": false,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Gramatura por gramatura (ou por peso), a seda de arrasto produzida por certas espécies de aranhas é aproximadamente cinco vezes mais forte que o aço.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "A seda de arrasto de aranhas consegue esticar dezenas de porcento do seu comprimento original antes de romper.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Gramatura por gramatura (ou por peso), a seda de arrasto produzida por certas espécies de aranhas é aproximadamente cinco vezes mais forte que o aço, além de apresentar grande elasticidade.",
+    "ressalvas": "A seda não é absolutamente mais forte que o aço em uma comparação direta de espessura (fio a fio de mesmo diâmetro), mas sim em uma comparação baseada no peso (resistência por densidade).",
+    "veredito": "PASSA",
+    "motivo": "O fato central está devidamente respaldado pelas fontes ao especificar a proporção por peso e a elasticidade da seda de certas aranhas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Is Spider Silk Really Stronger Than Steel? - ScienceInsights",
+      "url": "https://scienceinsights.org/is-spider-silk-really-stronger-than-steel",
+      "dominio": "scienceinsights.org",
+      "trecho": "Spider silk is stronger than steel when you compare equal weights of the two materials. A strand of dragline silk, the type spiders use as a structural frame and safety line, has a tensile strength around 1.1 to 1.7 GPa. Mild steel sits around 400 MPa, roughly three times weaker. But the full picture is more nuanced than that headline suggests, because “stronger” can mean several different things. [...] Tensile Strength: Silk Versus Steel Tensile strength measures how much pulling force a material can withstand before it breaks. Dragline spider silk ranges from about 1.1 to 1.7 GPa depending on the species. Mild structural steel, the kind used in buildings and bridges, has a tensile strength around 400 MPa, and high-strength structural steel tops out around 345 to 360 MPa yield strength. So strand for strand at the same thickness, spider silk wins handily. [...] So Is It Actually Stronge",
+      "completo": "Spider silk is stronger than steel when you compare equal weights of the two materials. A strand of dragline silk, the type spiders use as a structural frame and safety line, has a tensile strength around 1.1 to 1.7 GPa. Mild steel sits around 400 MPa, roughly three times weaker. But the full picture is more nuanced than that headline suggests, because “stronger” can mean several different things. Tensile Strength: Silk Versus Steel Tensile strength measures how much pulling force a material can withstand before it breaks. Dragline spider silk ranges from about 1.1 to 1.7 GPa depending on the species. Mild structural steel, the kind used in buildings and bridges, has a tensile strength around 400 MPa, and high-strength structural steel tops out around 345 to 360 MPa yield strength. So strand for strand at the same thickness, spider silk wins handily. High-performance steel alloys can reach into the 1.0 to 2.0 GPa range, which overlaps with spider silk. So the claim “spider silk is stronger than steel” is true for common structural steels but becomes a closer contest against specialty alloys. The University of Cambridge’s engineering department has pointed out that silk is not categorically stronger than all steel, just most everyday grades of it. Where silk pulls decisively ahead is weight. Spider silk is nearly six times less dense than steel. On a per-weight basis, the strength-to-density ratio of silk far exceeds steel’s. If you could somehow weave a cable out of spider silk that weighed the same as a steel cable, the silk version would be dramatically stronger. Toughness: Why Silk Outperforms Almost Everything Strength and toughness are different things. Strength is resistance to breaking under tension. Toughness is the total energy a material can absorb before it fails, accounting for both how strong it is and how far it can stretch. This is where spider silk truly has no equal among common materials. Steel is strong but barely stretches. It deforms a few percent before snapping. Dragline silk, by contrast, can stretch 35 to 43% of its original length before breaking. Darwin’s bark spider, which builds the largest known orb webs across rivers in Madagascar, produces silk with a toughness of roughly 284 to 354 megajoules per cubic meter and can stretch over 50%. That combination of strength and elasticity makes it one of the toughest materials ever measured, natural or synthetic. This toughness is exactly why a web can stop a flying insect without shattering. The silk absorbs the kinetic energy by stretching, then holds. A material that was strong but brittle would simply snap on impact. Not All Spider Silk Is the Same A single spider can produce at least seven different types of silk, each tuned for a specific job. The differences in performance are dramatic. - Dragline silk (major ampullate) is the strongest type. It forms the frame of a web and the lifeline a spider dangles from. Tensile strength reaches up to 1.7 GPa with about 35% elasticity. - Minor ampullate silk is used for temporary scaffolding during web construction. It is roughly a quarter as strong as dragline silk and stretches only about 5%. - Flagelliform silk (capture spiral) is the sticky spiral thread that actually traps prey. It is far less strong and stiff than dragline silk, but it can stretch 200 to 300% of its original length before breaking. Very little force is needed to start extending it, and it gradually stiffens as it stretches further. When people compare spider silk to steel, they almost always mean dragline silk. The capture spiral, while weaker in raw strength, is remarkable for its rubber-like elasticity and contributes to the overall toughness of a web. What Makes Silk So Strong Spider silk is a protein fiber, and its strength comes from its internal architecture. At the molecular level, silk contains tiny crystal structures just a few nanometers across, made of tightly folded protein sheets held together by dense networks of hydrogen bo"
+    },
+    {
+      "n": 2,
+      "titulo": "Nanofibrils study successfully measures strength of spider web 'super fibers'",
+      "url": "https://phys.org/news/2024-10-nanofibrils-successfully-strength-spider-web.html",
+      "dominio": "phys.org",
+      "trecho": "Nanofibrils study successfully measures strength of spider web 'super fibers' By weight, spider silk is approximately five times stronger than steel, but Schniepp points out that what makes the material even more impressive is its extensibility. The combination of strength and stretchiness allows it to absorb large amounts of energy. If humans find a way to replicate the structure of spider silk, it could be manufactured for use in practical applications.",
+      "completo": "Nanofibrils study successfully measures strength of spider web 'super fibers' This article has been reviewed according to Science X's editorial process and policies. Editors have highlighted the following attributes while ensuring the content's credibility: fact-checked peer-reviewed publication trusted source proofread Researchers progress in unraveling mysteries of invisible spider web 'super fibers' Optical image of the cribellate composite. The primary reserve warp (r1) forms helical loops around the central foundation fiber (f). b) Schematic of the cribellate strand. c–e) SEM images displaying the flattened primary reserve warp (r1), cylindrical secondary reserve warp (r2), and fibril mesh (m) components of a capture thread. Credit: Advanced Functional Materials (2024). DOI: 10.1002/adfm.202408409\") Advanced Functional Materials (2024). DOI: 10.1002/adfm.202408409 How small is \"small?\" Spider silk nanofibrils are just a few molecular layers thick, equivalent to approximately one ten-thousandth the diameter of a human hair. They're invisible to the naked eye and cannot be seen under an ordinary microscope. At the College of William & Mary, applied science doctoral candidate Jake Silliman recently measured the strength and stretchability of these miniscule nanofibrils, a feat that his advisor, long term researcher of spider silk VMEC Professor Hannes Schniepp, had previously considered nearly impossible. The findings are published in the journal Advanced Functional Materials . \"Other people have tried,\" Schniepp said. \"Most gave up, but Jake didn't, and he succeeded. If you understand a little bit about what it takes to do what he did, it's really impressive. It's actually kind of crazy to think that it's even possible.\" Innovative research like this highlights the promise of W&M's new School of Computing, Data Sciences & Physics. Additionally, the research partnership between Silliman and Schniepp serves as an example of the university's efforts to provide the most personal education of any public university in the United States. \"It's been one of my greater missions to come up with new materials and new technologies that are inspired by nature,\" said Schniepp, who has been studying spider silk for nearly 15 years. \"We humans think we're so great and we can invent things, but if you just take a step outside, you find so many things that are more exciting.\" By weight, spider silk is approximately five times stronger than steel, but Schniepp points out that what makes the material even more impressive is its extensibility. The combination of strength and stretchiness allows it to absorb large amounts of energy. If humans find a way to replicate the structure of spider silk, it could be manufactured for use in practical applications. \"You could make a super bungee cord from it,\" said Schniepp. \"Or a shield around a structure where you have something incoming at high velocity and you need to absorb a lot of energy. Things like that.\" Spider web strands may seem simple to the casual observer, but closer inspection reveals that they're complex structures of interwoven components. Schniepp explained that there are approximately 50,000 different species of spiders, and each produces its own unique silk. The silk of the southern house spider was used for this experiment due to the nanofibril mesh found in its structure. The spinning apparatus of the southern house spider consists of hundreds of nozzles that—with the help of the spider's back legs—construct a complicated, three-dimensional strand. The core of the strand is composed of two distinct warps that form helical loops around a central foundation fiber. The tiniest fibers, nanofibrils, are simultaneously spun into a mesh that surrounds those supporting structures. While webs of some spiders capture prey by way of glue drops spaced regularly along strands, cribellate strands like those spun by the southern house spider ensnare prey in the mesh by way of entanglement, van der "
+    },
+    {
+      "n": 3,
+      "titulo": "Spider Silk Stronger Than Steel: The Molecular Trick | CuriosityFields",
+      "url": "https://www.curiosityfields.com/article/spider-silk-stronger-than-steel-molecular-bond",
+      "dominio": "curiosityfields.com",
+      "trecho": "Gram for gram, spider dragline silk is roughly five times stronger than high grade steel, and scientists only recently figured out why. A December 2025 study in the Proceedings of the National Academy of Sciences traced the advantage to a specific pair of amino acids. Those amino acids lock silk proteins into an ordered structure as the fiber forms, and that ordering step is the part researchers had never fully explained until now. [...] How \"Stronger Than Steel\" Is Actually Measured The comparison only makes sense once you separate two different numbers. Tensile strength measures how much stress a material can take before it snaps, and here spider silk and steel are surprisingly close. Dragline silk from an orb weaver typically tests around 1.1 to 1.3 gigapascals, while structural steel ranges from about 0.4 to 2 gigapascals depending on the alloy used. [...] The gap opens up once densi",
+      "completo": "Gram for gram, spider dragline silk is roughly five times stronger than high grade steel, and scientists only recently figured out why. A December 2025 study in the Proceedings of the National Academy of Sciences traced the advantage to a specific pair of amino acids. Those amino acids lock silk proteins into an ordered structure as the fiber forms, and that ordering step is the part researchers had never fully explained until now. Steel gets its strength from densely packed metal atoms, which makes it heavy for what it delivers. Spider silk reaches comparable strength through a lightweight protein chain that assembles itself with almost no wasted material, which is the real reason a single strand can support far more than its own weight. How \"Stronger Than Steel\" Is Actually Measured The comparison only makes sense once you separate two different numbers. Tensile strength measures how much stress a material can take before it snaps, and here spider silk and steel are surprisingly close. Dragline silk from an orb weaver typically tests around 1.1 to 1.3 gigapascals, while structural steel ranges from about 0.4 to 2 gigapascals depending on the alloy used. The gap opens up once density enters the picture. Steel is close to six times denser than spider silk, so a steel cable and a silk thread with the same tensile rating do not weigh the same. Dividing strength by density gives a strength to weight ratio, and here silk pulls well ahead of steel. That ratio is why headlines say silk \"beats\" steel, even though a thick steel beam will always out muscle a single silk strand in raw force. The comparison is about efficiency per gram, not about which material wins a straight tug of war. The Molecular Trick Behind Silk's Strength For decades, researchers knew spider silk proteins started out as a liquid inside the spider's silk gland, then hardened into fiber as the spider pulled it out. What they did not know was the exact molecular step that triggered this liquid to solid transition. A team from King's College London and San Diego State University closed that gap using molecular dynamics simulations, AlphaFold3 structural modeling, and nuclear magnetic resonance spectroscopy. They found that two amino acids, arginine and tyrosine, form a chemical attraction that pulls silk proteins into ordered clusters before the fiber ever takes shape. That attraction behaves like a reversible molecular bond, a mechanism similar to the self-repairing chemistry now used in some newer synthetic polymers designed to knit themselves back together after damage. Crucially, the same arginine tyrosine interaction persists as the fiber solidifies, guiding the proteins into the dense nanostructure that gives silk its final strength. Chris Lorenz, who led the UK side of the research, called it an atomistic level explanation of how disordered proteins assemble into high performance structures. Crystalline Beta-Sheets Meet a Flexible Protein Chain Once the arginine tyrosine bonds pull the proteins into clusters, the fiber organizes into two distinct zones. Rigid, tightly packed sections called beta-sheet nanocrystals form first, giving the fiber its raw tensile strength by resisting the pull of tension. Surrounding those crystals is a looser, amorphous protein tangle rich in the amino acid glycine. This flexible region lets the fiber stretch up to 1.4 times its resting length without breaking, absorbing energy the way a suspension spring does. The combination means silk resists snapping and resists permanent deformation at the same time, a pairing that is unusually difficult for a single synthetic fiber to reproduce on its own. Where Steel Still Has the Advantage None of this makes steel obsolete. Rust and corrosion resistance vary widely by alloy, and high-carbon steel can reach absolute tensile strengths well beyond what any known spider silk achieves. Steel also performs far better under compression, which is why bridges and skyscrapers are still built from i"
+    },
+    {
+      "n": 4,
+      "titulo": "Is Spider Silk Stronger Than Steel? Science Explained | ClearHowGuide",
+      "url": "https://clearhowguide.com/en/science/is-spider-silk-stronger-than-steel",
+      "dominio": "clearhowguide.com",
+      "trecho": "Quick answer Spider silk is not simply stronger than steel in every sense. Some high-performance dragline silks reach tensile strengths in the same broad gigapascal range as strong steels, while specialized ultrahigh-strength steels can exceed them in absolute tensile strength. Steel is also dramatically stiffer. [...] What does “stronger than steel” actually mean? By absolute tensile strength For perspective, experimental high-carbon martensitic steels have reported ultimate tensile strengths around 2.4–2.6 GPa. That exceeds the approximately 1.65–1.85 GPa values reported for Darwin’s bark spider dragline silk in the 2010 study. So the statement “spider silk always has a higher tensile strength than steel” is false. By strength-to-weight This is where the picture changes. [...] Spider silk has a density of roughly 1.3 g/cm³, while steel is around 7.8 g/cm³. Steel is therefore about six ",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Spider Silk: 5x Stronger than Steel | PDF | Silk | Spider",
+      "url": "https://www.scribd.com/document/708306239/SILK-IS-5-TIMES-STRONGER-THAN-STEEL",
+      "dominio": "scribd.com",
+      "trecho": "Spider silk is stronger than steel despite appearing delicate. Scientists discovered that spider silk is composed of nanostrands that are thinner than a human hair but looped together in a way that makes each strand over 50 times longer than it is wide, giving silk incredible strength. Tests found that spider silk can hold five times more weight than steel. Additionally, silk's elasticity allows it to stretch over four times its length without breaking, unlike rigid steel.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Why This Spider’s Web Is Stronger Than Steel - Animals Around The Globe",
+      "url": "https://www.animalsaroundtheglobe.com/why-this-spiders-web-is-stronger-than-steel-4-338821",
+      "dominio": "animalsaroundtheglobe.com",
+      "trecho": "Why This Spider’s Web Is Stronger Than Steel The Remarkable Strength of Spider Silk Spider silk represents one of nature’s most impressive engineering feats. Gram for gram, the dragline silk of certain spider species is approximately five times stronger than steel. The Darwin’s bark spider (Caerostris darwini), discovered in Madagascar in 2009, produces the toughest biological material ever studied—with a tensile strength up to 520 MJ/m³, far exceeding that of steel at approximately 6 MJ/m³. [...] The Elasticity Factor: Why It Matters This remarkable combination of strength and elasticity gives spider silk its exceptional toughness—measured as the amount of energy absorbed per unit volume before breaking. Spider silk’s toughness can exceed 180 MJ/m³, compared to Kevlar at approximately 50 MJ/m³ and steel at around 6 MJ/m³. This property makes spider silk particularly valuable for applica",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "How Strong Are Spider Webs? The Science of Spider Silk - ScienceInsights",
+      "url": "https://scienceinsights.org/how-strong-are-spider-webs-the-science-of-spider-silk",
+      "dominio": "scienceinsights.org",
+      "trecho": "Is Spider Silk Really Stronger Than Steel Darwin’s bark spider shares a spidroin repertoire with Caerostris extrusa but achieves extraordinary silk toughness through gene expression That is also why “stronger than steel” needs the words “by weight.” A silk thread is far thinner than a steel cable, so strand for strand, steel holds more. Compare equal weights, though, and silk carries a similar load to strong steel. The claim is true in a fair comparison, not for a single strand. [...] No single number crowns a winner either. Strength, stiffness and toughness are three separate measurements, and a material can lead in one while trailing in another. Steel is far stiffer than silk, meaning it barely stretches under load, so the two suit different jobs. Silk’s edge shows up in energy absorbed, where its mix of strength and stretch pays off. Record-holders show the upper limit. [...] Darwin’s",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "A teia de aranha ganha do aço?",
+    "gancho_tela": "Mais forte que o aço?",
+    "assunto_visual": "an orb-weaver spider",
+    "gancho_imagem_prompt": "a detailed macro photo of an orb-weaver spider resting on its web",
+    "cenas": [
+      {
+        "fala": "Gramatura por gramatura, a seda de certas espécies de aranhas é aproximadamente cinco vezes mais forte que o aço.",
+        "tela": "cinco vezes mais forte",
+        "imagem_prompt": "a metallic steel bar and a thin spider silk thread side by side on a neutral surface"
+      },
+      {
+        "fala": "Essa seda de arrasto que o bicho produz consegue aguentar muita carga.",
+        "tela": "seda de arrasto",
+        "imagem_prompt": "an orb-weaver spider on its web outdoors with green background"
+      },
+      {
+        "fala": "Além de toda essa força por peso, ela consegue esticar dezenas de porcento do seu comprimento original antes de romper.",
+        "tela": "estica dezenas de porcento",
+        "imagem_prompt": "a thin spider silk thread stretching between two small wooden posts against a plain background"
+      }
+    ],
+    "fechamento_fala": "Você teria coragem de segurar um fio desses?",
+    "fechamento_tela": "Seguraria esse fio?",
+    "titulo": "A seda de aranha mais forte que o aço",
+    "descricao": "Gramatura por gramatura, a seda de arrasto de certas aranhas é cinco vezes mais forte que o aço e muito elástica.",
+    "pergunta": "Você teria coragem de segurar um fio desses? 👇",
+    "hashtags": [
+      "aranha",
+      "natureza",
+      "curiosidades",
+      "animais"
+    ],
+    "produto": "",
+    "descricao_final": "Gramatura por gramatura, a seda de arrasto de certas aranhas é cinco vezes mais forte que o aço e muito elástica.\n\nFontes:\n• scienceinsights.org — https://scienceinsights.org/is-spider-silk-really-stronger-than-steel\n• phys.org — https://phys.org/news/2024-10-nanofibrils-successfully-strength-spider-web.html\n• curiosityfields.com — https://www.curiosityfields.com/article/spider-silk-stronger-than-steel-molecular-bond\n• animalsaroundtheglobe.com — https://www.animalsaroundtheglobe.com/why-this-spiders-web-is-stronger-than-steel-4-338821\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#aranha #natureza #curiosidades #animais",
+    "serie": "Arquivo Bicho"
+  },
+  "duracao_estimada": 28,
+  "alertas": [
+    "detalhe sem fonte: aguentar muita carga"
+  ],
+  "historico": [
+    {
+      "ts": "2026-12-28T19:58:00.237Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-28T20:02:12.668Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- duração es"
+    },
+    {
+      "ts": "2026-12-28T20:02:29.883Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- detalhe se"
+    },
+    {
+      "ts": "2026-12-28T20:02:34.466Z",
+      "acao": "revisor (sozinho): descartar"
+    },
+    {
+      "ts": "2026-12-28T20:02:34.468Z",
+      "acao": "descartada"
+    },
+    {
+      "ts": "2026-12-28T20:02:34.468Z",
+      "acao": "descartada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "descartar",
+    "motivos": [
+      "detalhe sem fonte: aguentar muita carga"
+    ],
+    "avisos": [],
+    "correcoes": 2,
+    "em": "2026-12-28T20:02:34.466Z"
+  },
+  "versao": 3
+}
