@@ -59,6 +59,12 @@ function paraColetarBuffer(pautas, agora = new Date(), dias = DIAS) {
     if (!quando || agora - quando > dias * 86400000 || quando > +agora) continue;
     lista.push({ pauta: p, rede, id: String(b.id), horas: Math.round((agora - quando) / 3600000), quando: new Date(quando).toISOString() });
   }
+  // 28/12/2026: vídeo que subiu direto pela API do YouTube (não está no Buffer): números direto do YouTube
+  for (const p of pautas) {
+    const y = (p.redes || {}).youtube, quando = y && y.via === 'youtube' ? Date.parse(y.quando || '') : 0;
+    if (!quando || agora - quando > dias * 86400000 || quando > +agora) continue;
+    lista.push({ pauta: p, rede: 'youtube', id: String(y.id), horas: Math.round((agora - quando) / 3600000), quando: new Date(quando).toISOString(), direto: true });
+  }
   return lista;
 }
 
@@ -102,13 +108,15 @@ async function lerBuffer(b, id) {
 async function coletarBuffer(pautas) {
   const itens = paraColetarBuffer(pautas);
   if (!itens.length) return 0;
-  if (!process.env.BUFFER_API_KEY) { c.log('Buffer: sem BUFFER_API_KEY, TikTok e YouTube ficam de fora'); return 0; }
-  const b = require('./buffer');
+  if (!process.env.BUFFER_API_KEY && !itens.some(it => it.direto)) { c.log('Buffer: sem BUFFER_API_KEY, TikTok e YouTube ficam de fora'); return 0; }
+  const b = process.env.BUFFER_API_KEY ? require('./buffer') : null;
   const cfg = c.lerConfig();
   let gravados = 0;
   for (const it of itens) {
     const linha = registro(it, {});
     try {
+      if (it.direto) throw new Error('subiu direto pelo YouTube');   // não está no Buffer: vai direto ao YouTube abaixo
+      if (!b) throw new Error('sem BUFFER_API_KEY');
       const r = await lerBuffer(b, it.id);
       Object.assign(linha, { post: it.id, numeros: r.numeros, bruto: r.bruto, buffer_atualizado: r.atualizado });
       gravados++;

@@ -1996,6 +1996,7 @@ async function testeVideoSemTelegram() {
   testeMelhorias();
   await testeAberturaPronta();
   await testeCenasSemIA();
+  await testeYoutubeDireto();
   const caiu = async () => { throw new Error('Telegram (sendVideo): sem conexão (fetch failed)'); };
   assert.deepStrictEqual(await c.videoNoTelegram({}, 'v.mp4', true, caiu), {}, 'aprovado pelo editor: o vídeo segue');
   await assert.rejects(c.videoNoTelegram({}, 'v.mp4', false, caiu), /sem conexão/, 'quem aprova é o Igor: sem mensagem não há botão');
@@ -2005,3 +2006,55 @@ async function testeVideoSemTelegram() {
 
 testesAssincronos().then(testesBancoAuto).then(testesFotos).then(testeVideoSemTelegram).then(() => console.log('\n' + n + ' testes passaram.'))
   .catch(e => { console.error('❌ ' + ((e && e.stack) || e)); process.exit(1); });
+
+// 28/12/2026: YouTube pela API primeiro, Buffer de reserva (veio do E Você?)
+async function testeYoutubeDireto() {
+  const k = require('./cliques'), avisos = [], enviados = [], reg = [];
+  const nova = x => Object.assign(pautaTeste(), { id: 'X261226-9', status: 'video_aprovado', video: { duracao: 40 }, vence_em: '2026-12-27T03:00:00Z', roteiro: Object.assign({}, pautaTeste().roteiro, { titulo: 'Curiosidade de teste' }) }, x);
+  const base = { salvar: () => {}, avisar: async t => avisos.push(t), registrar: d => reg.push(d), buscarVideo: async () => ({ arquivo: 'v.mp4' }) };
+  const antesJ = c.acrescentarJsonl; c.acrescentarJsonl = () => {};
+  try {
+    // o YouTube recusado pelo Buffer não impede o TikTok
+    let p = nova();
+    const buffer = { canais: async () => [{ id: 'y', service: 'youtube', name: 'Y' }, { id: 't', service: 'tiktok', name: 'T' }], linkPublico: async () => 'u',
+      criarPost: async d => { if (d.servico === 'youtube') throw new Error('LimitReachedError (1)'); return { id: 'tt' }; } };
+    const rec = await k.bufferAutomatico(p, '2026-12-26T22:00:00Z', [{ servico: 'youtube', nome: 'Y' }, { servico: 'tiktok', nome: 'T' }], false, Object.assign({ buffer }, base));
+    assert.deepStrictEqual(rec.map(x => x.servico), ['youtube']); assert.strictEqual(p.buffer_auto.tiktok.id, 'tt'); assert.ok(!p.buffer_auto.youtube);
+    // marca o horário; o que já está no Buffer nesse horário fica lá; mudou o horário, sai do Buffer
+    p = nova({ buffer_auto: { youtube: { id: 'a', quando: '2026-12-26T15:00:00Z' } } }); const apagados = [], apagar = async id => apagados.push(id);
+    assert.strictEqual(await k.marcarYoutube(p, '2026-12-26T15:00:00Z', apagar), false); assert.ok(!p.youtube_pendente);
+    assert.strictEqual(await k.marcarYoutube(p, '2026-12-26T22:00:00Z', async () => { throw new Error('caiu'); }), false, 'não apagou: não duplica');
+    assert.strictEqual(await k.marcarYoutube(p, '2026-12-26T22:00:00Z', apagar), true); assert.deepStrictEqual(apagados, ['a']);
+    // antes da hora não vai; na hora vai uma vez só
+    const m = Object.assign({ pautas: [p], publicar: async d => { enviados.push(d); return { id: 'yt1', url: 'https://youtu.be/yt1' }; } }, base);
+    await k.enviarYoutube(cfg, new Date('2026-12-26T21:00:00Z'), m); assert.strictEqual(enviados.length, 0);
+    await k.enviarYoutube(cfg, new Date('2026-12-26T22:01:00Z'), m); await k.enviarYoutube(cfg, new Date('2026-12-26T22:30:00Z'), m);
+    assert.strictEqual(enviados.length, 1); assert.strictEqual(p.redes.youtube.id, 'yt1'); assert.ok(enviados[0].descricao.length > 20);
+    assert.strictEqual(reg[0].via, 'youtube_api');
+    // API falhou: tenta de novo e, na 3ª, vai pelo Buffer; erro sem jeito vai na 1ª; Buffer recusou, pacote à mão
+    const reservas = [], manuais = [];
+    const falha = (msg, extra) => Object.assign({}, m, { publicar: async () => { throw new Error(msg); }, pacoteManual: async (pp, qq, redes) => manuais.push(redes),
+      reservaBuffer: async pp => { reservas.push(pp.id); return { ok: true }; } }, extra);
+    const q = nova({ youtube_pendente: { quando: '2026-12-26T22:00:00Z' } }); avisos.length = 0;
+    for (let i = 0; i < 7; i++) await k.enviarYoutube(cfg, new Date('2026-12-26T22:05:00Z'), falha('caiu', { pautas: [q] }));
+    assert.strictEqual(reservas.length, 1); assert.ok(!q.youtube_pendente); assert.strictEqual(avisos.length, 2); assert.ok(/Buffer, publicando agora/.test(avisos[1]));
+    const q2 = nova({ youtube_pendente: { quando: '2026-12-26T22:00:00Z' } }); reservas.length = 0;
+    await k.enviarYoutube(cfg, new Date('2026-12-26T22:05:00Z'), falha('login no Google: 400 invalid_grant', { pautas: [q2] }));
+    assert.strictEqual(reservas.length, 1);
+    const q3 = nova({ youtube_pendente: { quando: '2026-12-26T22:00:00Z', falhas: 2 } });
+    await k.enviarYoutube(cfg, new Date('2026-12-26T22:05:00Z'), falha('caiu', { pautas: [q3], reservaBuffer: async () => ({ ok: false, motivo: 'LimitReachedError' }) }));
+    assert.deepStrictEqual(manuais, [['youtube']]);
+    assert.ok(k.semJeitoNaApi('envio: 403 quotaExceeded') && !k.semJeitoNaApi('fetch failed'));
+    // a reserva de verdade publica agora só o YouTube
+    const criados = [], bufOk = Object.assign({}, buffer, { criarPost: async d => { criados.push(d); return { id: 'yb' }; } });
+    const res = await k.youtubePeloBuffer(nova(), { buffer_auto: { youtube: 'Y', tiktok: 'T' } }, Object.assign({ buffer: bufOk }, base));
+    assert.ok(res.ok); assert.strictEqual(criados.length, 1); assert.strictEqual(criados[0].quando, null);
+    // cancelou o agendamento: o YouTube direto também não sai
+    const s = nova({ agendado: '2026-12-26T22:00:00Z', youtube_pendente: { quando: '2026-12-26T22:00:00Z' } });
+    k.aplicarAcao(s, 'a0', '09h00', '2026-12-26T12:00:00Z'); assert.ok(!s.youtube_pendente);
+  } finally { c.acrescentarJsonl = antesJ; }
+  // números: o vídeo que subiu direto entra na coleta, marcado para ir ao YouTube (não ao Buffer)
+  const col = require('./metricas').paraColetarBuffer([{ id: 'S1', redes: { youtube: { id: 'v1', quando: '2026-12-26T22:01:00Z', via: 'youtube' } } }], new Date('2026-12-27T12:00:00Z'));
+  assert.ok(col.length === 1 && col[0].direto && col[0].rede === 'youtube');
+  n++; console.log('✅ YouTube direto: API primeiro, uma vez só; API recusou → Buffer; Buffer recusou → pacote à mão');
+}

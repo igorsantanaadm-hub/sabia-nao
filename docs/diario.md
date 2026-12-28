@@ -251,3 +251,8 @@
 ## 26/12/2026 — vídeo com estilo pontilhado não passa mais do tamanho
 - No Giro 60, "risografia" e "jornal em retícula" deram 96 e 56 MB (o limite do Telegram é 50). O robô refazia no visual natural: perdia o estilo e gastava o dobro.
 - A montagem final agora tem teto de tamanho (`fabrica` → `tetoDeTamanho`). Vídeo leve sai igual.
+
+## 28/12/2026 — [motor] YouTube: API primeiro, Buffer de reserva (veio do E Você?)
+- Pedido do Igor: o Buffer grátis só aceita 1 vídeo por dia no YouTube, e o Sabia publica 2. Agora o curto sobe pela API oficial (`youtube_direto: true`, `cliques.js → enviarYoutube`), logo depois do horário; a produção (`--vencidos`) também envia.
+- O Buffer fica de reserva: sem os 3 segredos, vai por ele como antes; API recusou (token, canal, cota) ou falhou 3 vezes → Buffer na hora; Buffer recusou → pacote à mão. Uma rede recusada no Buffer não derruba mais a outra.
+- Números do vídeo que subiu direto: direto do YouTube (`metricas.js`). Falta: o Igor criar os 3 segredos (`docs/youtube-automatico.md`). +1 teste.
