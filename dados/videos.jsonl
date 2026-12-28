@@ -426,3 +426,7 @@
 {"video_id":"S261223-2","data":"2026-12-27T22:00:59.979Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1153617420846164/","agendada":true,"titulo":"Ovo respira? Descubra o segredo da casca"}
 {"video_id":"S261223-2","data":"2026-12-27T22:21:56.069Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/Dhd_QfIhmRQ/","agendada":true,"titulo":"Ovo respira? Descubra o segredo da casca"}
 {"video_id":"S261225-2","data":"2026-12-27T22:21:58.866Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-29T22:00:00.000Z","titulo":"De que é feito o dinheiro?"}
+{"video_id":"S261218-2","data":"2026-12-28T13:01:22.159Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/Dhfj54QO5Qy/","agendada":true,"titulo":"O ano em que o verão sumiu"}
+{"video_id":"S261218-2","data":"2026-12-28T13:01:29.750Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1188169347030979/","agendada":true,"titulo":"O ano em que o verão sumiu"}
+{"video_id":"S261227-2","data":"2026-12-28T13:01:45.383Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-30T13:00:00.000Z","titulo":"A descoberta do umami"}
+{"video_id":"S261227-2","data":"2026-12-28T13:01:49.883Z","status":"agendado","via":"buffer_api","rede":"youtube","publica_em":"2026-12-30T13:00:00.000Z","titulo":"A descoberta do umami"}
