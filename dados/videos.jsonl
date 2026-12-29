@@ -440,3 +440,6 @@
 {"video_id":"S261229-1","data":"2026-12-29T17:37:01.050Z","status":"aguardando_aprovacao","categoria":"comida","duracao":28.4,"gancho":"O doce brigadeiro nasceu de uma eleição.","titulo":"A verdadeira origem do doce brigadeiro","cenas":3,"imagens":0,"minutos_producao":4.7,"trilha":"propria-espaco.mp3"}
 {"video_id":"S261229-1","data":"2026-12-29T17:37:01.062Z","status":"aprovado","titulo":"A verdadeira origem do doce brigadeiro","duracao":28.4,"categoria":"comida"}
 {"video_id":"S261229-2","data":"2026-12-29T17:37:31.805Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-31T13:00:00.000Z","titulo":"Onde o pica-pau guarda a língua?"}
+{"video_id":"S261225-2","data":"2026-12-29T22:01:26.537Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DhjGgMxgVT3/","agendada":true,"titulo":"De que é feito o dinheiro?"}
+{"video_id":"S261225-2","data":"2026-12-29T22:01:35.485Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1662420435015203/","agendada":true,"titulo":"De que é feito o dinheiro?"}
+{"video_id":"S261229-1","data":"2026-12-29T22:01:41.256Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-31T22:00:00.000Z","titulo":"A verdadeira origem do doce brigadeiro"}
