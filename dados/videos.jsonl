@@ -439,3 +439,4 @@
 {"video_id":"S261229-2","data":"2026-12-29T17:25:41.575Z","status":"aprovado","titulo":"Onde o pica-pau guarda a língua?","duracao":28.4,"categoria":"animais"}
 {"video_id":"S261229-1","data":"2026-12-29T17:37:01.050Z","status":"aguardando_aprovacao","categoria":"comida","duracao":28.4,"gancho":"O doce brigadeiro nasceu de uma eleição.","titulo":"A verdadeira origem do doce brigadeiro","cenas":3,"imagens":0,"minutos_producao":4.7,"trilha":"propria-espaco.mp3"}
 {"video_id":"S261229-1","data":"2026-12-29T17:37:01.062Z","status":"aprovado","titulo":"A verdadeira origem do doce brigadeiro","duracao":28.4,"categoria":"comida"}
+{"video_id":"S261229-2","data":"2026-12-29T17:37:31.805Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-31T13:00:00.000Z","titulo":"Onde o pica-pau guarda a língua?"}
