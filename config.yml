@@ -116,6 +116,7 @@ agenda_min_seg: 10                # 08/12/2026: o Igor pediu para todos os víde
 # desligado = como antes de 07/12 (você aprova tudo)
 revisor: sozinho
 revisor_tentativas: 2             # quantas correções do roteiro e quantas vezes refazer o vídeo antes de decidir
+redator_final: true               # 29/12/2026: última leitura do texto antes da voz; conserta português e frase sem sentido (1 pedido a mais à IA por pauta). false = desliga
 revisor_por_rodada: 2             # quantas pautas da rodada das 6h07 viram vídeo no máximo (as outras ficam guardadas)
 revisor_nota_minima: 0            # nota da ideia (0 a 10) abaixo da qual o editor descarta; 0 = não usa
 

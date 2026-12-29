@@ -85,3 +85,8 @@ senão, Telegram + artefato. Registro em `semana/C<AAMMDD>.json` (C de compilado
 Ao terminar cada tarefa: acrescente em `docs/diario.md` uma entrada com data, o que foi feito,
 decisões e problemas (máximo 5 linhas). Mensagens de commit em português, explicando o porquê.
 Se usou um serviço novo, anote em `docs/custos.md` (serviço, plano, limite grátis).
+
+## Redator final (29/12/2026)
+`robo/redator.js` (igual nos 5 canais, testes em `robo/teste-redator.js`): última leitura do texto antes da voz ou da arte. Limpeza pelo código + 1 pedido
+à IA, que devolve só trechos. O código recusa troca de número, nome, negação ou ressalva; o que contradiz os fatos volta para o editor (`revisor.js`).
+Mudou aqui? Leve o mesmo arquivo para os outros canais (`[motor]`). Desliga em `config.yml` → `redator_final`.
