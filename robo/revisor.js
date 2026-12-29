@@ -161,7 +161,7 @@ function contraFato(lista, roteiro) {
 async function assistirVideo(cfg, pauta, mp4, segs, montagem) {
   const k = pauta.roteiro || {};
   const pedido = ['AFIRMAÇÕES CONFIRMADAS:', confirmadas(pauta), '', 'ROTEIRO:', textoRoteiro(k), '', require('./estilos').avisoAoRevisor(pauta.estilo), 'LINHA DO TEMPO:']
-    .concat(linhaDoTempo(segs), montagem === 'palco' ? ['', 'VISUAL DESTE VÍDEO: desenho animado, com figuras e o polvo do canal embaixo, de propósito. Não aponte o estilo de desenho',
+    .concat(linhaDoTempo(segs), ['palco', 'palito'].includes(montagem) ? ['', 'VISUAL DESTE VÍDEO: desenho animado, com ' + (montagem === 'palito' ? 'bonecos de palito num papel quadriculado, figuras' : 'figuras') + ' e o polvo do canal embaixo, de propósito. Não aponte o estilo de desenho',
       'nem a falta de foto. O desenho pode ser simples, mas cor, espécie, lugar e tom têm de respeitar o fato. Aponte cena que não explica a fala, objeto que engana, objeto cortado ou tapado e tom errado (figura alegre em fato sério).'] : []).join('\n');
   const schema = { type: 'OBJECT', properties: {
     problemas: { type: 'ARRAY', items: { type: 'STRING' } },
