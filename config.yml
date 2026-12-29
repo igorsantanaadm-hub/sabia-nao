@@ -61,11 +61,13 @@ palavras_de_livro:
 duracao_min_seg: 25               # decisão de 25/11: entre 25 e 45 s, para caber o "por quê"
 duracao_max_seg: 45
 legenda_palavra: true             # legenda palavra por palavra (karaokê); false = em blocos, como antes de 26/11
-montagem: palco                  # 26/12 (Igor): só o palco por enquanto. Outros valores: animada, ou alternar (um no palco,
-                                  # o seguinte num dos 16 estilos visuais da lista lá embaixo, em "estilos")
+montagem: palco                  # 26/12 (Igor): só o palco por enquanto. Outros valores: animada, ou alternar (um
+                                  # vídeo em cada montagem da lista "alternar", logo abaixo)
                                   # "animada" = formato novo (imagem em tela cheia, polvo animado, barra); teste antes com o workflow "Prova da montagem"
                                   # "palco" (24/12) = cenas desenhadas pela IA a partir do roteiro, sem foto nem imagem gerada; se falhar, sai na animada.
                                   # Teste antes com o workflow "Prova da montagem" (não publica nada)
+alternar: [palco, palito]         # 28/12: só vale com "montagem: alternar". Um vídeo em cada montagem, nesta ordem. Pode ter palco, palito
+                                  # (bonecos de palito, robo/palito.js) e animada. Só palito: montagem: alternar e alternar: [palito]
 palco_modelo: gemini-3.6-flash    # modelo que inventa as cenas do palco (até 3 pedidos por vídeo)
 palco_olhar: true                 # a IA olha as cenas prontas e refaz as fracas antes de montar (false = economiza 1 pedido)
 # Voz da narração: "gemini" (mais natural; 1 pedido por vídeo na cota grátis) ou "kokoro" (roda no servidor).
@@ -114,6 +116,7 @@ agenda_min_seg: 10                # 08/12/2026: o Igor pediu para todos os víde
 # desligado = como antes de 07/12 (você aprova tudo)
 revisor: sozinho
 revisor_tentativas: 2             # quantas correções do roteiro e quantas vezes refazer o vídeo antes de decidir
+redator_final: true               # 29/12/2026: última leitura do texto antes da voz; conserta português e frase sem sentido (1 pedido a mais à IA por pauta). false = desliga
 revisor_por_rodada: 2             # quantas pautas da rodada das 6h07 viram vídeo no máximo (as outras ficam guardadas)
 revisor_nota_minima: 0            # nota da ideia (0 a 10) abaixo da qual o editor descarta; 0 = não usa
 

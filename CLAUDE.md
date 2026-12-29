@@ -47,7 +47,8 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 - **MP4 nunca no repo.** Fica no Telegram (`file_id`) e, no lote semanal, como artefato do Actions.
 - Node 22. Dependências mínimas. FFmpeg pela linha de comando. Playwright para cenas (e para gerar PDF no futuro).
 - `config.yml` editável pelo site do GitHub: categorias, nº de pautas, edições (10h/19h), agenda, revisor, palavras proibidas, modelo da IA.
-- **Montagens** (`config.yml → montagem`): `palco` (ligada; 26/12, Igor: só ela por enquanto), `alternar` (um vídeo em cada uma, palco e animada). O `palco` são cenas desenhadas pela IA (`robo/palco.js`) e `animada` (imagens; plano B do palco e compilado).
+- **Montagens** (`config.yml → montagem`): `palco` (ligada; 26/12, Igor: só ela por enquanto), `alternar` (um vídeo em cada montagem da lista `alternar`: palco, palito, animada).
+  `palito` (28/12) = o palco com bonecos de palito que agem (`robo/palito.js` confere e dirige, `robo/palito-kit.js` desenha; só deste canal). Falhou? Tenta o palco, depois a animada. O `palco` são cenas desenhadas pela IA (`robo/palco.js`) e `animada` (imagens; plano B do palco e compilado).
   `palco-kit.js`, `palco-polvo.js`, `palco-receita.js`, `palco-figuras.txt` e `diretor.js` são cópias da `fabrica` (pasta `motor/`): mude lá e copie.
   Vídeo longo (25/12, ligado): `config.yml → semana.montagem: palco` usa `robo/palco-longo.js` (tela deitada inteira, capítulos); `animada` = vídeo em pé + painel.
 - **Agente revisor** (`robo/revisor.js`, portado do Giro 60): pautas (`pautas.js`/`encomenda.js`), vídeo (`producao.js`, o
@@ -84,3 +85,8 @@ senão, Telegram + artefato. Registro em `semana/C<AAMMDD>.json` (C de compilado
 Ao terminar cada tarefa: acrescente em `docs/diario.md` uma entrada com data, o que foi feito,
 decisões e problemas (máximo 5 linhas). Mensagens de commit em português, explicando o porquê.
 Se usou um serviço novo, anote em `docs/custos.md` (serviço, plano, limite grátis).
+
+## Redator final (29/12/2026)
+`robo/redator.js` (igual nos 5 canais, testes em `robo/teste-redator.js`): última leitura do texto antes da voz ou da arte. Limpeza pelo código + 1 pedido
+à IA, que devolve só trechos. O código recusa troca de número, nome, negação ou ressalva; o que contradiz os fatos volta para o editor (`revisor.js`).
+Mudou aqui? Leve o mesmo arquivo para os outros canais (`[motor]`). Desliga em `config.yml` → `redator_final`.
