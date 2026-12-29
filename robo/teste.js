@@ -1705,11 +1705,13 @@ async function testesAssincronos() {
     assert.strictEqual(f.pedidos.length, 3);
     assert.deepStrictEqual(res.problemas, ['cavalo no lugar da cabra']);
   });
-  await ta('conferência fora do ar (cota, internet): o vídeo segue e para de tentar conferir', async () => {
+  await ta('conferência fora do ar (cota, internet): a imagem volta marcada para ser desenhada e para de tentar conferir', async () => {
     im.CONFERENCIA.desligada = false;
     const f = falso([new Error('HTTP 429')]);
     const res = await im.gerarConferida('a goat', 'x.jpg', { cfg: cfgImg(), gerar: f.gerar, conferir: f.conferir });
     assert.deepStrictEqual(res.problemas, []);
+    assert.strictEqual(res.semConferencia, true, '28/12/2026: sem conferência, sem imagem');
+    assert.ok(require('./estilos').CATALOGO.palco.cria, 'o estilo que entra no lugar desenha a cena, sem mostrar a imagem');
     assert.strictEqual(im.CONFERENCIA.desligada, true);
     const f2 = falso([]);   // próxima imagem: nem chama a conferência
     await im.gerarConferida('a sheep', 'y.jpg', { cfg: cfgImg(), gerar: f2.gerar, conferir: f2.conferir });
