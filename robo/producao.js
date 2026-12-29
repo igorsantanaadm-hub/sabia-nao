@@ -134,6 +134,7 @@ function montagemDaVez(cfg, pauta, pautas, semCota = false) {
 // ------------------------------------------------------------------ principal
 // opcoes (todas opcionais): imagensProntas { índice: arquivo } · fotosProntas { índice: crédito da foto pronta }
 // · narracao (já gravada: { audios, motor }) · perguntar (IA de mentira, nos testes) · blocosPorVoz (narração em partes, vídeo longo) · semAcervo · semTrilha · montagem
+const ESTILO_SEM_IMAGEM = 'palco';   // desenho animado criado pela fala (fabrica/robos/estilos.js)
 async function produzir(pauta, pasta, opcoes = {}) {
   const k = pauta.roteiro;
   const blocos = montarBlocos(k);
@@ -168,9 +169,10 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // se a IA não acertar, entra uma foto de banco em domínio público (Openverse), também conferida.
   // sem pedido de texto escrito: o gerador erra número e letra, e o texto certo já vai por cima (11/12, S261121-1)
   const semTexto = require('./revisor').semTextoNaImagem;
-  const animada = montagem === 'animada';
+  let animada = montagem === 'animada';
   const prompts = [r.promptGancho(k)].concat((k.cenas || []).map(x => r.promptCena(k, x.imagem_prompt))).map(semTexto);
   const imagens = [];
+  let precisaDesenho = false;   // alguma imagem ficou sem conferência ou foi reprovada até o fim (28/12/2026)
   const avisosImagem = [];   // imagens que continuaram com defeito depois de todas as tentativas
   const fotosBanco = [];     // fotos de banco que entraram no lugar da IA (guardadas na pauta, com o link)
   const fotosUsadas = new Set();   // 09/12: a mesma foto real não aparece duas vezes no vídeo
@@ -199,16 +201,22 @@ async function produzir(pauta, pasta, opcoes = {}) {
     const feita = await im.gerarConferida(p, destino, { busca, evitar: fotosUsadas });
     imagens.push(feita.arquivo);
     if (feita.foto) fotosBanco.push(Object.assign({ imagem: i ? 'cena ' + i : 'gancho' }, feita.foto));
+    if (feita.semConferencia || feita.problemas.length) precisaDesenho = true;
+    if (feita.semConferencia) continue;   // não vai para o acervo: ninguém aprovou
     if (feita.problemas.length) avisosImagem.push((i ? 'cena ' + i : 'gancho') + ': ' + feita.problemas.join(', '));
     else acervo.guardar(pauta.id, chave, feita.arquivo, feita.foto ? { foto: feita.foto } : {});   // só a aprovada fica guardada
   }
   // estilo visual (24/12/2026, robo/estilos.js): redesenha as imagens num estilo diferente a cada vídeo; falhou, ficam as naturais.
   const est = require('./estilos'), sequencias = {};
+  // sem conferência, sem imagem (28/12/2026): as cenas são DESENHADAS pela fala (estilo que cria a cena) e nenhuma foto aparece
+  if (precisaDesenho) { montagem = 'animada'; animada = true; }
   if (animada) {
     const fotos = [...new Set(imagens)].map(arquivo => { const i = imagens.indexOf(arquivo), x = i ? k.cenas[i - 1] || {} : {}; return { arquivo, fala: i ? x.fala : k.gancho_fala, tela: i ? x.tela : k.gancho_tela }; });
-    pauta.estilo = await est.estilizarFotos(fotos, est.decidir(c.lerConfig(), pauta, c.ARQ.pautas, { rapido: !!opcoes.blocosPorVoz }), pasta,
+    pauta.estilo = await est.estilizarFotos(fotos, precisaDesenho ? ESTILO_SEM_IMAGEM : est.decidir(c.lerConfig(), pauta, c.ARQ.pautas, { rapido: !!opcoes.blocosPorVoz }), pasta,
       { id: pauta.id, texto: est.textoDaPauta(pauta), abrirNavegador: v.abrirNavegador, log: c.log, cfg: c.lerConfig(),
         ia: (sistema, pedido, esquema) => require('./servicos').gemini(c.lerConfig(), sistema, pedido, esquema, null, 'diretor de cena') });
+    if (precisaDesenho && pauta.estilo === 'natural') throw new Error('imagens sem conferência e o desenho das cenas falhou: o vídeo não sai com imagem que ninguém olhou');
+    if (precisaDesenho && avisosImagem.length) c.log('2/4 reprovadas que não aparecem (cenas desenhadas): ' + avisosImagem.splice(0).join(' · '));
     for (const f of fotos) if (f.quadros) {
       sequencias[f.arquivo] = { quadros: f.quadros, laco: f.laco, fps: f.quadros_fps, inteira: f.inteira };
       imagens.forEach((a, i) => { if (a === f.original) imagens[i] = f.arquivo; });

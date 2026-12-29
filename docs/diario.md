@@ -261,3 +261,4 @@
 - Pedido do Igor: "se tiver uma fonte única e ela for confiável, pode aprovar". Antes, fato com 1 site só (sem fonte primária) era rebaixado e o fato central derrubava a pauta.
 - Agora vale se o site for de confiança: Britannica, National Geographic, Smithsonian, Scientific American, New Scientist, Science News e BBC (`regras.js → FONTES_UNICAS_CONFIAVEIS`; mais nomes em `config.yml → fontes_unicas_confiaveis`).
 - Sites comuns e Wikipedia continuam precisando de um 2º site; o veto da IA continua valendo. +1 teste.
+- 28/12/2026: [motor] evitar imagem fora do assunto. Pedido do Igor. Conferência fora do ar ou imagem reprovada até o fim: as cenas são DESENHADAS pela fala (estilo palco) e nenhuma foto aparece. Antes a imagem ia ao ar sem ninguém olhar, ou com defeito e aviso. O desenho funciona mesmo sem a IA. Se ele falhar, a produção dá erro e avisa, em vez de publicar imagem não conferida.

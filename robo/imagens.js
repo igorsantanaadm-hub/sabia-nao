@@ -153,7 +153,8 @@ async function gerarComReserva(prompt, destino, opcoes = {}, { cloudflare = gera
 // ------------------------------------------------------------------ conferência da imagem
 // O Gemini (o mesmo da pauta, cota grátis) olha a imagem pronta e diz se ela bate com a descrição:
 // bicho certo, nenhum bicho a mais, anatomia normal, sem letras. Reprovou: gera de novo (até tentativas_imagem do config.yml).
-// Se a conferência não responder (cota, internet), o vídeo segue sem ela: melhor imagem sem conferir do que vídeo parado.
+// Se a conferência não responder (cota, internet), a imagem volta marcada (semConferencia) e a produção DESENHA a cena pela
+// fala no lugar dela (28/12/2026: sem conferência, sem imagem). Antes ela ia ao ar sem ninguém olhar.
 const CONFERENCIA = { desligada: false };
 const SCHEMA_CONFERE = { type: 'OBJECT', properties: {
   aprovada: { type: 'BOOLEAN' },
@@ -288,12 +289,12 @@ async function gerarConferida(prompt, destino, { cfg, busca, gerar = gerarComRes
       if (barrada || !String(busca || '').trim()) { barrada = true; problemas = ['o filtro da Cloudflare barrou a descrição']; break; }
       barrada = true; continue;
     }
-    if (!usar || CONFERENCIA.desligada) return { arquivo: destino, tentativas: t, problemas: [] };
+    if (!usar || CONFERENCIA.desligada) return { arquivo: destino, tentativas: t, problemas: [], semConferencia: cfg.conferir_imagens !== false };
     let v;
     try { v = await conferir(destino, prompt, cfg); } catch (e) {
       CONFERENCIA.desligada = true;   // não insiste nas próximas imagens deste vídeo
-      c.log('conferência das imagens indisponível (' + e.message + '): o vídeo segue sem ela');
-      return { arquivo: destino, tentativas: t, problemas: [] };
+      c.log('conferência das imagens indisponível (' + e.message + '): as cenas serão desenhadas pela fala');
+      return { arquivo: destino, tentativas: t, problemas: [], semConferencia: true };
     }
     if (v.aprovada) return { arquivo: destino, tentativas: t, problemas: [] };
     problemas = v.problemas;
