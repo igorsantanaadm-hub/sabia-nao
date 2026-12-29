@@ -2107,3 +2107,4 @@ async function testeYoutubeDireto() {
   console.log('✅ palito: diretor aceita a receita boa e não cai com a IA fora do ar');
 })().catch(e => { console.error('❌ palito (diretor):', e); process.exitCode = 1; });
 require('./teste-redator');   // redator final (29/12/2026)
+require('./teste-retencao');   // retenção no YouTube (28/12/2026)
