@@ -2106,3 +2106,4 @@ async function testeYoutubeDireto() {
   const ruim = await pt.dirigir(rot, { perguntar: async () => { throw new Error('fora do ar'); } }); assert.ok(ruim.relatorio.erro && ruim.receitas.every(x => x.bonecos.length));
   console.log('✅ palito: diretor aceita a receita boa e não cai com a IA fora do ar');
 })().catch(e => { console.error('❌ palito (diretor):', e); process.exitCode = 1; });
+require('./teste-redator');   // redator final (29/12/2026)

@@ -366,6 +366,9 @@ async function principal() {
       const usadas = curiosidades.filter(x => roteiro.capitulos.some(cap => cap.curiosidade === x.n)).map(x => x.pauta);
       graves = separarAlertas(travasNovas(roteiro, [].concat(...usadas.map(p => p.fontes || [])), cfg, sc)).graves;
     } else graves = [];
+    // redator final (29/12/2026, robo/redator.js): as curiosidades já foram ao ar; o que ele não consegue consertar vira aviso
+    const rd = await require('./redator').passar(roteiro, { cfg, log: c.log, fatos: blocoParaIA(curiosidades), ia: (a, b, e) => require('./servicos').gemini(cfg, a, b, e, 0, 'Redator final') });
+    avisos.push(...rd.graves, ...rd.avisos);
     if (cortados.length) avisos.push('longo demais: ficaram de fora as curiosidades ' + cortados.join(', '));
     const usadas = curiosidades.filter(x => roteiro.capitulos.some(cap => cap.curiosidade === x.n));
 

@@ -137,6 +137,9 @@ function montagemDaVez(cfg, pauta, pautas, semCota = false) {
 // · narracao (já gravada: { audios, motor }) · perguntar (IA de mentira, nos testes) · blocosPorVoz (narração em partes, vídeo longo) · semAcervo · semTrilha · montagem
 const ESTILO_SEM_IMAGEM = 'palco';   // desenho animado criado pela fala (fabrica/robos/estilos.js)
 async function produzir(pauta, pasta, opcoes = {}) {
+  // redator final (29/12/2026): limpeza pelo código logo antes da voz; pega também texto ajustado à mão, placar e história
+  const rd = require('./redator');
+  if (rd.ligado(c.lerConfig())) { const f = rd.limpar(pauta.roteiro); if (f.length) c.log('redator final (código): ' + f.map(x => '"' + x.antes.slice(0, 60) + '" → "' + x.depois.slice(0, 60) + '"').join(' | ')); }
   const k = pauta.roteiro;
   const blocos = montarBlocos(k);
 
