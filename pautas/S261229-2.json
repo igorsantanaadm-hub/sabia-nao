@@ -1,0 +1,199 @@
+{
+  "id": "S261229-2",
+  "criada_em": "2026-12-29T17:08:59.253Z",
+  "status": "aprovada",
+  "tema": "A língua dos pica-paus envolve todo o crânio",
+  "categoria": "animais",
+  "nota": 9.3,
+  "ideia": {
+    "tema": "A língua dos pica-paus envolve todo o crânio",
+    "categoria": "animais",
+    "fato": "A língua de um pica-pau é tão longa que, quando não está sendo usada para capturar insetos, ela se enrola completamente por dentro do crânio do animal, passando por trás da cabeça e ficando ancorada na cavidade nasal.",
+    "por_que_surpreende": "Surpreende saber que o animal guarda a própria língua dentro da cabeça, abraçando o cérebro como um cinto de segurança natural contra o impacto.",
+    "busca": "woodpecker tongue wraps around skull anatomy",
+    "nota_surpresa": 9,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "sugestao_do_dono": false,
+    "nota": 9.3
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "A língua de um pica-pau é extremamente longa e, quando não está sendo usada para capturar insetos, ela se enrola ao redor do crânio do animal.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "O aparelho hióide passa pela parte posterior da cabeça, podendo contornar o crânio e terminar na região entre os olhos ou na cavidade nasal.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "A ponta da língua é equipada com farpas e saliva pegajosa para capturar presas dentro de árvores.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "A língua de um pica-pau é tão longa que, quando não está sendo usada para capturar insetos, ela se enrola ao redor do crânio do animal, passando por estruturas ósseas do aparelho hióide que podem contornar a cabeça e chegar até a região entre os olhos ou fossas nasais.",
+    "ressalvas": "A fonte 5 traz uma tese isolada e divergente sobre o fluxo sanguíneo que não é o foco principal da afirmação tradicional sobre o caminho da língua.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a língua longa que se enrola ao redor do crânio está amplamente confirmado pelas fontes científicas e biológicas apresentadas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Why do woodpeckers wrap their tongues? - Birdful",
+      "url": "https://www.birdful.org/why-do-woodpeckers-wrap-their-tongues",
+      "dominio": "birdful.org",
+      "trecho": "But why do woodpeckers have such unusually long tongues, and why do they wrap them around their skulls? Woodpecker Tongue Anatomy The woodpecker’s tongue is very long, often longer than the length of its entire body. It is spear-tipped and barbed to help impale prey. The tongue originates near the back of the woodpecker’s head, passes through its right nostril, goes over the top of its skull, and then curles underneath before exiting the beak. [...] When not in use, the woodpecker’s tongue retracts and wraps snugly around the skull, just barely squeezing into a special groove. There it is anchored to the mandible by small muscles and connective tissues. Stored in this compact fashion, the entire tongue lies protected, occupying very little space within the beak. [...] Conclusion The exceedingly long tongue of woodpeckers is an amazing anatomical adaptation that allows them to extract woo",
+      "completo": "Woodpeckers are unique birds that are instantly recognizable by their sharp, chisel-like beaks and their distinctive pecking behavior as they search for insects hidden in trees. One of the woodpecker’s most fascinating anatomical adaptations is its unusually long tongue, which wraps around its skull when not in use. This extraordinary tongue allows woodpeckers to extract insects and larvae from deep within trees. But why do woodpeckers have such unusually long tongues, and why do they wrap them around their skulls? Woodpecker Tongue Anatomy The woodpecker’s tongue is very long, often longer than the length of its entire body. It is spear-tipped and barbed to help impale prey. The tongue originates near the back of the woodpecker’s head, passes through its right nostril, goes over the top of its skull, and then curles underneath before exiting the beak. When not in use, the woodpecker’s tongue retracts and wraps snugly around the skull, just barely squeezing into a special groove. There it is anchored to the mandible by small muscles and connective tissues. Stored in this compact fashion, the entire tongue lies protected, occupying very little space within the beak. Why Do Woodpeckers Have Such Long Tongues? The woodpecker’s extra long tongue allows it to reach deep into holes and crevices within trees, accessing tunnels bored by beetle larvae and other wood-dwelling insects. Their unique tongue functions like a spear, darting in and out to skewer prey items. Most other bird species have tongues much shorter in proportion to their beak size. But woodpeckers rely on chiseling into and probing solid wood to find food, tasks that require specialized tools. The woodpecker’s spear-like tongue can extend 2 to 3 times the length of its bill, giving it an impressive reach. Slow-motion analysis shows their tongues can protract and retract at speeds over 7 meters per second, with incredible accuracy. This allows them to seize fast-moving, deep-burrowing insects. Key Advantages of the Woodpecker Tongue – Greatly extended reach into tunnels and crevices – Spear-tipped with backward-facing barbs to hook prey – Fast protraction/retraction to catch fast-moving insects – Sticky saliva helps collect and retrieve insects Why Do Woodpeckers Wrap Their Tongues Around Their Skulls? When not being used to capture prey, the woodpecker retracts its tongue back into a specialized sheath-like groove that conformingly wraps around its skull. There are several advantages to storing the tongue in this unusual fashion: Protection With the tongue wrapped safely around the skull, it is protected from damage while the woodpecker is pecking and chiseling. Hard pecks against wood could potentially harm the tongue if it was loose in the beak cavity. Space Savings By tightly wrapping around the skull, the tongue occupies minimal space when retracted. This is important since the woodpecker skull needs ample room for large muscles to control the powerful beak/tongue actions. Support The sheath provides a scaffold to brace the tongue on the skull. This allows woodpeckers to protract their tongues with great speed and force without damaging muscles or surrounding tissues. Isolation Keeping the tongue isolated in its own separate groove also helps prevent accidental swallowing of wood debris and splinters while the bird is drilling into trees. Interesting Facts About Woodpecker Tongues The specialized tongue of woodpeckers is an amazing adaptation. Here are some fascinating facts: – The bones at the tip of the tongue (called the hyoid apparatus) extend from the throat up through the nostrils to the forehead. – The tongue starts out as cartilage but gradually ossifies into bone. – The tongue wraps at least halfway around the skull in a 360-degree spiral. – The tongue sheath has additional grooves and flanges to match the shape of the tongue. – Muscles allow the tongue to be extended up to 5 times its resting length. – Large salivary glands coat the tongue with sticky mu"
+    },
+    {
+      "n": 2,
+      "titulo": "What Do Woodpeckers Eat? Full Diet Breakdown",
+      "url": "https://woodpeckerguide.com/what-do-woodpeckers-eat",
+      "dominio": "woodpeckerguide.com",
+      "trecho": "The Tongue: A Genuinely Strange Tool A woodpecker’s tongue is extraordinarily long relative to its body — long enough that it doesn’t simply retract into the mouth the way a human tongue does. Instead, it wraps around the back of the skull via a specialized structure called the hyoid apparatus, coiling around the braincase before extending forward. The tip is barbed and coated in sticky saliva, built specifically for spearing and extracting insect larvae from deep inside narrow tunnels. [...] Suet as a Feeder Substitute Suet isn’t a natural food, but its high fat and protein content closely mimics the energy density of the insect larvae woodpeckers naturally seek out, which is exactly why it works so well as a feeder attractant. See our suet guide for how to offer it well. Everything about how a woodpecker eats traces back to one piece of anatomy: a barbed, sticky tongue long enough to w",
+      "completo": "A woodpecker’s bill gets most of the attention, but the tongue is doing the real work. Nearly everything about how these birds eat — and what they’re capable of eating — comes down to a genuinely strange piece of anatomy most people never think about. The Core Diet: Wood-Boring Insects Beetle larvae, carpenter ants, and other insects living inside bark and dead wood make up the bulk of the diet for most species. Woodpeckers locate prey by sound and by probing, then excavate through bark and wood to reach tunnels and galleries most other birds can’t access at all. The Tongue: A Genuinely Strange Tool A woodpecker’s tongue is extraordinarily long relative to its body — long enough that it doesn’t simply retract into the mouth the way a human tongue does. Instead, it wraps around the back of the skull via a specialized structure called the hyoid apparatus, coiling around the braincase before extending forward. The tip is barbed and coated in sticky saliva, built specifically for spearing and extracting insect larvae from deep inside narrow tunnels. Pileated Woodpecker: A Carpenter Ant Specialist The Pileated Woodpecker in particular relies heavily on carpenter ants, and its large, rectangular excavation holes are often targeted directly at ant galleries deep inside dead wood — a big part of why this species leaves such distinctly larger excavation damage than the smaller woodpeckers on this list. Northern Flicker: The Ground-Foraging Exception Unlike the other four common backyard species, Northern Flickers spend a large share of their foraging time on the ground rather than working tree bark, digging for ants with a slightly curved bill suited to soil rather than wood. This behavior is unusual enough among woodpeckers that a Flicker on a lawn is sometimes mistaken for an entirely different kind of bird by people unfamiliar with the species. Beyond Insects - Fruit and berries, taken opportunistically across most species - Nuts and acorns — Red-bellied Woodpeckers in particular cache acorns and other nuts into bark crevices for later use - Tree sap, more central to the diet of sapsuckers, close relatives of the five species covered on this site, than to Downy, Hairy, Red-bellied, Flicker, or Pileated specifically Suet as a Feeder Substitute Suet isn’t a natural food, but its high fat and protein content closely mimics the energy density of the insect larvae woodpeckers naturally seek out, which is exactly why it works so well as a feeder attractant. See our suet guide for how to offer it well. Everything about how a woodpecker eats traces back to one piece of anatomy: a barbed, sticky tongue long enough to wrap around the back of its own skull. A simple covered cage like the Kingsyard Suet Feeder with Roof and Perch is an inexpensive way to start offering suet. Our readers get 15% off at Kingsyard with code BYB15 . Seasonal Diet Shifts Insect availability drops sharply in winter, pushing most species toward a higher reliance on cached nuts, remaining fruit, and feeder suet during the coldest months. This is when a well-stocked suet feeder tends to see its heaviest activity of the year. Ready to set up a feeder? See our feeder setup guide for the design details that make suet genuinely accessible to woodpeckers. Why Pesticide Use Matters Because insects make up such a large share of the natural diet for most of the year, heavy pesticide use directly reduces the food supply woodpeckers depend on, particularly the wood-boring beetle larvae and carpenter ants that most species rely on most heavily. Retaining dead or dying trees wherever it’s safe to do so preserves this food source far more effectively than any feeder can replace on its own. How Woodpeckers Find Hidden Prey Locating insects buried inside solid wood, invisible from the outside, requires more than random excavation. Woodpeckers are believed to detect the presence of larvae and tunnels partly by sound — tapping and listening for subtle differences in resonance between so"
+    },
+    {
+      "n": 3,
+      "titulo": "What a Woodpecker Xray Reveals About Their Skull | Woodpecker Xray",
+      "url": "https://woodpecker-xray.pages.dev",
+      "dominio": "woodpecker-xray.pages.dev",
+      "trecho": "The Famous Wrapping Tongue One of the most mind-blowing things you'll see in a woodpecker xray is the hyoid bone. In humans, the hyoid is a small U-shaped bone in the neck in order to us swallow and move our tongues. In a woodpecker, though, this bone continues a wild journey. It starts at the base of the beak, goes under the jaw, wraps all the way around the back of the skull, and often meets right between the eyes or even extends into the nostril. [...] This isn't just a weird quirk of evolution. The hyoid bone acts as a sort of \"safety belt\" for the brain. When the bird strikes a tree, this bony structure helps distribute the mechanical stress around the skull instead of letting the impact go straight to the braincase. It's a fantastic bit of natural engineering. When you see it with an X-ray, it appears to be a thin, delicate wire cage protecting the most important parts of the bird'",
+      "completo": "Looking at a woodpecker xray the first time is a bit of a trip because their internal anatomy looks a lot more like something out of a sci-fi movie than the usual backyard bird. If you've ever watched a woodpecker hammer away at a tree trunk, you've probably wondered how they don't end up with a massive headache—or worse, a completely scrambled brain. It turns out that the secret isn't just in their thick skulls, but in a complex internal structure that scientists have only recently begun to completely understand through advanced imaging. Most of us grew up hearing that woodpeckers have \"shock absorbers\" in their heads. While that's a good way to explain it to a kid, a high-resolution woodpecker xray shows that the reality is a lot more nuanced and, frankly, much cooler. They aren't just cushioning the blow; they are built to withstand forces that would easily kill most other living creatures. The Famous Wrapping Tongue One of the most mind-blowing things you'll see in a woodpecker xray is the hyoid bone. In humans, the hyoid is a small U-shaped bone in the neck in order to us swallow and move our tongues. In a woodpecker, though, this bone continues a wild journey. It starts at the base of the beak, goes under the jaw, wraps all the way around the back of the skull, and often meets right between the eyes or even extends into the nostril. This isn't just a weird quirk of evolution. The hyoid bone acts as a sort of \"safety belt\" for the brain. When the bird strikes a tree, this bony structure helps distribute the mechanical stress around the skull instead of letting the impact go straight to the braincase. It's a fantastic bit of natural engineering. When you see it with an X-ray, it appears to be a thin, delicate wire cage protecting the most important parts of the bird's head. The tongue itself is attached to this apparatus. Because the bone is so long, the tongue can extend incredibly far out from the beak to grab grubs and insects hidden deep inside wood. It's a dual-purpose system: a specialized feeding tool and also a structural support system all in one. Debunking the Shock Absorber Myth For decades, the common wisdom was that woodpeckers had a \"spongy\" bone layer that acted like a literal spring. However, recent studies using micro-CT scans—which are basically hyper-detailed versions of a woodpecker xray —have challenged this idea. Scientists at institutions like the University of Antwerp found that if the skull actually functioned like a shock absorber, it would can even make the bird's job harder. Think about it this way: if you try to hammer a nail with a mallet made of rubber, the mallet is going to bounce back, and the nail isn't going anywhere. You'd need to swing way harder to get any work done. The same logic applies to the woodpecker. If their skull absorbed all the energy from the impact, they wouldn't be able to crack the wood efficiently. Instead, the woodpecker xray shows that their skulls are remarkably stiff and hard. The \"shock absorption\" isn't about softening the blow; it's about managing the vibration and ensuring the brain stays put. The brain is packed so tightly inside the skull that there's no room for it to \"slosh\" around. Since there's no fluid-filled space for the brain to go, it doesn't collide with the interior from the skull during the impact. The Brain's Surprising Orientation Another fascinating detail that pops up inside a woodpecker xray is the orientation from the brain itself. In humans, our brain sits vertically within our head. In a woodpecker, the brain is tilted toward the back and sits at a specific angle. This helps increase the surface area that makes contact with the skull during a front-end impact. By spreading the force across a bigger area, the pressure on any single point of the brain is minimized. It's exactly the same reason you'd rather someone step in your foot with a flat sneaker than a stiletto heel. The woodpecker xray confirms that the brain's position is perfectly "
+    },
+    {
+      "n": 4,
+      "titulo": "A woodpecker slams its beak into solid wood twenty times a second, and the surprising thing keeping its brain intact is not its tongue — it is the small size of its brain",
+      "url": "https://spacedaily.com/k-a-woodpecker-slams-its-beak-into-solid-wood-twenty-times-a-second-and-the-bizarre-thing-keeping-its-brain-intact-is-its-own-tongue",
+      "dominio": "spacedaily.com",
+      "trecho": "The strange anatomical fact It has four distinct bony sections connected by three joints. Two of those sections, the elongated ceratobranchial and epibranchial bones, curve backward from the base of the tongue, wrap around the back of the skull, run up over the top of the cranium, and finish somewhere between the bird’s eyes. [...] The tongue, in other words, is anchored around the outside of the skull. It goes the long way around. And when a woodpecker retracts its tongue after catching an insect, the entire hyoid apparatus, which is normally used to extend the tongue several times the length of the beak to reach prey deep inside the wood, cinches around the back of the head like a strap. For decades, the observation drove a specific and elegant hypothesis. [...] What the tongue is actually for It exists to catch food. Woodpeckers eat insects that live deep inside the galleries of dead ",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "How much wood can a woodpecker peck? The Science Behind a Woodpecker’s Anatomy | Biomechanics in the Wild",
+      "url": "https://sites.nd.edu/biomechanics-in-the-wild/2019/09/30/how-much-wood-can-a-woodpecker-peck-the-science-behind-a-woodpeckers-anatomy",
+      "dominio": "sites.nd.edu",
+      "trecho": "How is this possible you may ask? Scientists have studied the anatomy of a woodpecker and have come across an extraordinary discovery: the tongue of a woodpecker wraps completely around its neck before exiting the mouth, constricting the blood flow to and from the brain. This increases the amount of blood volume in the skull, making it, and its precious cargo, filled to the brim with fluid.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Does woodpecker's tongue protect its brain? We drilled into research | Snopes.com",
+      "url": "https://www.snopes.com/news/2026/06/05/woodpecker-tounge-brain-studies",
+      "dominio": "snopes.com",
+      "trecho": "Early studies suggest tongue provides some shock absorption According to Bond, the tongue of a woodpecker wraps around the hyoid apparatus — a set of bones and muscles that start at the front of the skull by the upper beak — and runs between the woodpecker's eyes and around the skull before meeting at the base of the lower beak.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Onde o pica-pau guarda a língua?",
+    "gancho_tela": "Língua gigante",
+    "assunto_visual": "a woodpecker",
+    "gancho_imagem_prompt": "a woodpecker perched on a tree trunk in a forest",
+    "cenas": [
+      {
+        "fala": "A língua de um pica-pau é extremamente longa.",
+        "tela": "Língua muito longa",
+        "imagem_prompt": "a woodpecker perched on a tree branch"
+      },
+      {
+        "fala": "Quando não está sendo usada para capturar insetos, ela se enrola ao redor do crânio do animal.",
+        "tela": "Enrolada no crânio",
+        "imagem_prompt": "a woodpecker resting on a tree"
+      },
+      {
+        "fala": "Isso acontece porque o aparelho hióide passa pela parte posterior da cabeça, contornando o crânio.",
+        "tela": "Aparelho hióide",
+        "imagem_prompt": "close-up of a bird skull showing bone structure"
+      },
+      {
+        "fala": "Essa estrutura pode terminar na região entre os olhos ou na cavidade nasal.",
+        "tela": "Chega até os olhos",
+        "imagem_prompt": "a woodpecker looking closely at tree bark"
+      }
+    ],
+    "fechamento_fala": "O que mais será que o corpo desse animal consegue fazer?",
+    "fechamento_tela": "Corpo surpreendente",
+    "titulo": "Onde o pica-pau guarda a língua?",
+    "descricao": "A língua de um pica-pau é tão longa que se enrola ao redor do crânio do animal, passando pelo aparelho hióide.",
+    "pergunta": "Você sabia que a língua do pica-pau dá a volta na cabeça? 👇",
+    "hashtags": [
+      "picapau",
+      "passaros",
+      "curiosidades",
+      "animais"
+    ],
+    "produto": "",
+    "descricao_final": "A língua de um pica-pau é tão longa que se enrola ao redor do crânio do animal, passando pelo aparelho hióide.\n\nFontes:\n• birdful.org — https://www.birdful.org/why-do-woodpeckers-wrap-their-tongues\n• woodpeckerguide.com — https://woodpeckerguide.com/what-do-woodpeckers-eat\n• woodpecker-xray.pages.dev — https://woodpecker-xray.pages.dev\n• spacedaily.com — https://spacedaily.com/k-a-woodpecker-slams-its-beak-into-solid-wood-twenty-times-a-second-and-the-bizarre-thing-keeping-its-brain-intact-is-its-own-tongue\n• snopes.com — https://www.snopes.com/news/2026/06/05/woodpecker-tounge-brain-studies\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#picapau #passaros #curiosidades #animais",
+    "serie": "Arquivo Bicho"
+  },
+  "duracao_estimada": 30,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-29T17:08:59.253Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-29T17:11:12.815Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- final bati"
+    },
+    {
+      "ts": "2026-12-29T17:11:26.529Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-29T17:12:20.718Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-29T17:12:20.718Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 1,
+    "em": "2026-12-29T17:11:26.529Z"
+  },
+  "versao": 2,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-29T17:11:26.529Z",
+    "vez": 1
+  },
+  "aprovada_em": "2026-12-29T17:12:20.718Z",
+  "producao_pedida": "2026-12-29T17:12:20.718Z"
+}

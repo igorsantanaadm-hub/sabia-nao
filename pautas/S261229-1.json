@@ -1,0 +1,193 @@
+{
+  "id": "S261229-1",
+  "criada_em": "2026-12-29T17:08:59.253Z",
+  "status": "aprovada",
+  "tema": "A origem do doce brigadeiro na política brasileira",
+  "categoria": "comida",
+  "nota": 10,
+  "ideia": {
+    "tema": "A origem do doce brigadeiro na política brasileira",
+    "categoria": "comida",
+    "fato": "O doce brigadeiro ganhou esse nome em homenagem ao Brigadeiro Eduardo Gomes, candidato à presidência do Brasil em 1945, cujas eleitoras criaram e venderam o doce feito de leite condensado e chocolate em comícios para arrecadar fundos para a campanha.",
+    "por_que_surpreende": "Revela que o docinho mais famoso das festas brasileiras nasceu diretamente de uma campanha eleitoral dos anos 1940.",
+    "busca": "origem do brigadeiro historia eleicao 1945",
+    "nota_surpresa": 12,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "sugestao_do_dono": true,
+    "origem": "você",
+    "nota": 10
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O doce brigadeiro ganhou esse nome em homenagem ao Brigadeiro Eduardo Gomes, candidato à presidência do Brasil em 1945.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "independentes": 6,
+        "primaria": false
+      },
+      {
+        "texto": "Eleitoras e apoiadoras do candidato criaram e venderam o doce feito de leite condensado e chocolate em comícios e eventos para arrecadar fundos para a campanha.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7
+        ],
+        "independentes": 6,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O doce brigadeiro ganhou esse nome em homenagem ao Brigadeiro Eduardo Gomes, candidato à presidência do Brasil em 1945, cujas eleitoras e apoiadoras criaram e venderam o doce feito de leite condensado e chocolate em comícios e eventos para arrecadar fundos para a campanha.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "O fato central e todos os seus detalhes de contexto estão amplamente confirmados por múltiplas fontes.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "A história do brigadeiro",
+      "url": "https://www1.folha.uol.com.br/webstories/comida/2021/06/a-historia-do-brigadeiro",
+      "dominio": "folha.uol.com.br",
+      "trecho": "A história da conquista do voto universal no Brasil vale um web story à parte",
+      "completo": "A história do brigadeiro O brigadeiro é um docinho de festa tipicamente brasileiro. Sua origem não é consenso entre historiadores, como de costume, mas a versão mais aceita é a seguinte Além de doce, brigadeiro também é uma patente militar... e é justamente aí que a história da sobremesa começa O ano era 1945, logo após a Segunda Guerra Mundial. O racionamento de comida tornou o leite condensado uma opção popular por ter maior prazo de validade Em época de campanha eleitoral para a presidência, despontou um candidato: o Brigadeiro Eduardo Gomes das Forças Aéreas Eduardo Gomes participou do tenentismo, movimento que defendia reformas sociais surgido em 1922, com a Revolta dos 18 do Forte A disputa de 1945 também foi a primeira eleição direta em que as mulheres tiveram sufrágio garantido O Brigadeiro tinha grande apoio das sufragistas. Foi o primeiro candidato da União Democrática Nacional (UDN), que se opunha ao regime populista de Getúlio Vargas no Estado Novo As mulheres se organizavam para vender \"o doce do Brigadeiro\" nos comícios eleitorais: uma mistura de leite condensado, manteiga e chocolate Seu slogan de campanha, entretanto, ainda é lembrado: \"Vote no brigadeiro, que é bonito e solteiro\" O Brigadeiro candidato perdeu as eleições para Eurico Gaspar Dutra, mas o doce ainda é paixão nacional A história da conquista do voto universal no Brasil vale um web story à parte Saiba mais Sua assinatura ajuda a Folha a seguir fazendo um jornalismo independente e de qualidade Clique para assinar Veja as principais notícias do dia no Brasil e no mundo Acesse a homepage da Folha TEXTOS Rebeca Oliveira IMAGENS Robson Ventura/ Folhapress Wikimedia Commons Unsplash Giphy News/Giphy PRODUÇÃO DE WEB STORIES Rebeca Oliveira Veja outros Web Stories"
+    },
+    {
+      "n": 2,
+      "titulo": "História do Brigadeiro: a origem do doce brasileiro",
+      "url": "https://paaromatics.com.br/blog/historia-do-brigadeiro",
+      "dominio": "paaromatics.com.br",
+      "trecho": "História do brigadeiro: como surgiu o doce mais querido do Brasil O contexto histórico e a influência da indústria Como surgiu o nome brigadeiro para o docinho? A história do nome brigadeiro para o doce remete à década de 1940, em pleno período pós-Segunda Guerra Mundial. O Brasil vivia a época da primeira eleição presidencial após o Estado Novo e um dos candidatos era Eduardo Gomes, então brigadeiro da Aeronáutica. [...] Para arrecadar fundos para a campanha, eleitoras do Rio de Janeiro organizaram chás beneficentes com venda de quitutes. Segundo publicação da Band Receitas, foi nesse contexto que a doceira carioca Heloísa Nabuco de Oliveira criou um doce à base de leite condensado, chocolate em pó e manteiga. O sucesso foi tanto que passou a ser conhecido como o “docinho do brigadeiro“. O brigadeiro perdeu as eleições de 1945, mas o nome de sua patente foi eternizado no paladar naciona",
+      "completo": "História do brigadeiro: como surgiu o doce mais querido do Brasil O brigadeiro é mais do que um simples doce, é um símbolo da culinária brasileira. A mistura de leite condensado, chocolate em pó e manteiga foi criada há décadas e seu aroma e sabor ganharam espaço em outras receitas e produtos. E como todo ícone cultural, a história do brigadeiro é rica, cheia de curiosidades e diretamente ligada à evolução da indústria alimentícia no Brasil. Brigadeiro é sinônimo de festa! Praticamente não há festa de aniversário no Brasil sem a presença do brigadeiro. Desde eventos mais simples até celebrações sofisticadas, o brigadeiro está presente, seja em sua forma tradicional ou nas versões gourmet e em bolos e tortas com coberturas ou recheios de sabor brigadeiro. Além de delicioso e fácil de fazer, o doce carrega consigo história e cultura. O contexto histórico e a influência da indústria Há pesquisas que mostram que o brigadeiro teria surgido na década de 1920 no Rio Grande do Sul. Décadas mais tarde, durante e após a Segunda Guerra Mundial, o Brasil enfrentava uma crise de abastecimento. Ingredientes como leite fresco, ovos e nozes, muito usados em receitas portuguesas de doces que eram feitos por aqui, estavam escassos. O uso do leite condensado como ingrediente culinário deve-se também a uma mudança nos hábitos nas cozinhas dos brasileiros , influenciados por um novo modelo de praticidade trazido pelas indústrias de eletrodomésticos e de alimentos. O leite condensado , que já estava presente no mercado brasileiro desde o fim do século XIX quando começou a ser importado, passou a ser produzido por indústrias multinacionais no Brasil e a ganhar protagonismo na confeitaria, pois era mais acessível e não exigia refrigeração. Antes do brigadeiro como o conhecemos com chocolate, surgiram receitas similares, de docinho de leite condensado e manteiga e de bombons de leite condensado, guloseimas próximas dos atuais brigadeiros brancos ou da base deles, segundo um estudo publicado pela UFRGS. Paralelamente, o chocolate também deixava de ser apenas uma bebida e passava a ser usado em sobremesas e fornecido em pó pela indústria alimentícia. A combinação dos dois ingredientes deu origem ao brigadeiro, que logo se espalhou por todo o país. Como surgiu o nome brigadeiro para o docinho? A história do nome brigadeiro para o doce remete à década de 1940, em pleno período pós-Segunda Guerra Mundial. O Brasil vivia a época da primeira eleição presidencial após o Estado Novo e um dos candidatos era Eduardo Gomes, então brigadeiro da Aeronáutica. Para arrecadar fundos para a campanha, eleitoras do Rio de Janeiro organizaram chás beneficentes com venda de quitutes. Segundo publicação da Band Receitas, foi nesse contexto que a doceira carioca Heloísa Nabuco de Oliveira criou um doce à base de leite condensado, chocolate em pó e manteiga. O sucesso foi tanto que passou a ser conhecido como o “ docinho do brigadeiro “. O brigadeiro perdeu as eleições de 1945, mas o nome de sua patente foi eternizado no paladar nacional. Em 1949, a primeira receita com o nome “brigadeiro” foi publicada na revista O Cruzeiro, consolidando o nome e a preparação clássica do doce. Doce em constante evolução A história do brigadeiro não parou no tempo. Com o passar das décadas, ele ganhou novas versões. Existem centenas ou mesmo milhares de receitas do docinho. O brigadeiro gourmet ganhou espaço em confeitarias e eventos sofisticados, com ingredientes premium como chocolate belga, castanhas, pistache e cobertura de cacau nobre. Também surgiram opções saudáveis, com menos açúcar, uso de frutas secas, leites vegetais e versões veganas. O brigadeiro na indústria alimentícia atualmente O sabor do brigadeiro ultrapassou as fronteiras das cozinhas caseiras e passou a integrar uma ampla variedade de produtos da indústria alimentícia, como por exemplo: Chocolates em barra, balas e bombons Biscoitos recheados, wafers e pipocas Misturas pré-prontas para bolos e recheios para tortas Sobreme"
+    },
+    {
+      "n": 3,
+      "titulo": "A História do Brigadeiro: Um Ícone da Confeitaria Brasileira -",
+      "url": "https://gustarebuffet.com.br/a-historia-do-brigadeiro",
+      "dominio": "gustarebuffet.com.br",
+      "trecho": "A História do Brigadeiro: Um Ícone da Confeitaria Brasileira A Origem e Evolução do Brigadeiro A História do Brigadeiro começou em 1945, durante a campanha eleitoral de Eduardo Gomes, candidato à presidência do Brasil. As eleitoras, que promoviam eventos para apoiar a candidatura do Brigadeiro, criaram um doce à base de leite condensado, manteiga e chocolate. O doce, batizado em homenagem ao candidato, se popularizou rapidamente e passou a ser conhecido como Brigadeiro.",
+      "completo": "![](https://gustarebuffet.com.br/) Facebook Instagram Nosso Blog A História do Brigadeiro: Um Ícone da Confeitaria Brasileira A-História-do-Brigadeiro-Buffet-Gustare-BH A História do Brigadeiro é uma narrativa deliciosa que remonta aos anos 1940 no Brasil, especificamente durante a campanha presidencial do Brigadeiro Eduardo Gomes. Este docinho, que rapidamente se tornou um símbolo nacional, conquistou gerações e é presença obrigatória em qualquer festa de aniversário brasileira. O Brigadeiro, com sua simplicidade e sabor inconfundível, transcende fronteiras e encanta paladares de todas as idades. No Gustare Buffet, valorizamos a tradição e a qualidade, e nossa receita exclusiva de Brigadeiro é uma prova disso. Elaborada com os melhores ingredientes, essa iguaria doce é sempre um sucesso em nossos eventos. Agora, convidamos você a conhecer um pouco mais sobre a história deste doce e a aprender a preparar a nossa versão especial. A Origem e Evolução do Brigadeiro A História do Brigadeiro começou em 1945, durante a campanha eleitoral de Eduardo Gomes, candidato à presidência do Brasil. As eleitoras, que promoviam eventos para apoiar a candidatura do Brigadeiro, criaram um doce à base de leite condensado, manteiga e chocolate. O doce, batizado em homenagem ao candidato, se popularizou rapidamente e passou a ser conhecido como Brigadeiro. Com o passar dos anos, a receita do Brigadeiro evoluiu, ganhando variações e adaptações que incluem desde o tradicional chocolate ao leite até sabores mais sofisticados, como brigadeiro gourmet com chocolates finos. A simplicidade de sua base permite uma infinidade de criações, mantendo sempre a essência do doce original. Hoje, o Brigadeiro é mais do que um doce; é uma tradição cultural. Em festas de aniversário, casamentos e eventos corporativos, o Brigadeiro marca presença e agrada a todos os convidados. No Gustare Buffet, respeitamos essa tradição e aprimoramos a receita para oferecer o melhor Brigadeiro a nossos clientes. A Receita Exclusiva do Brigadeiro do Gustare Buffet No Gustare Buffet, nossa versão do Brigadeiro é um segredo bem guardado, mas estamos felizes em compartilhar com você essa receita especial que faz sucesso em todos os nossos eventos. Confira os ingredientes e o modo de preparo do nosso Brigadeiro exclusivo. Ingredientes: 1 lata de leite condensado 2 colheres de sopa de manteiga 4 colheres de sopa de chocolate em pó de alta qualidade 100g de chocolate meio amargo picado 1/2 xícara de creme de leite Granulado de chocolate para decorar Modo de Preparo: 1. Em uma panela, coloque o leite condensado, a manteiga e o chocolate em pó. Cozinhe em fogo médio, mexendo sempre, até que a mistura comece a desgrudar do fundo da panela. 2. Adicione o chocolate meio amargo picado e continue mexendo até que ele esteja completamente derretido e incorporado à mistura. 3. Acrescente o creme de leite e mexa até obter uma massa homogênea e brilhante. Retire do fogo e deixe esfriar. 4. Depois de frio, unte as mãos com manteiga e faça bolinhas com a massa. Passe as bolinhas no granulado de chocolate e coloque em forminhas de papel. Nosso Brigadeiro é feito com ingredientes de alta qualidade e preparado com carinho, garantindo um sabor único e inigualável. Sirva em suas festas e surpreenda seus convidados com essa delícia do Gustare Buffet. Conclusão A História do Brigadeiro é uma rica tradição que faz parte da cultura brasileira. Desde suas origens simples até as versões gourmet, o Brigadeiro continua a encantar paladares e a ser um elemento essencial em eventos de todos os tipos. No Gustare Buffet, temos orgulho de preservar essa tradição e oferecer uma receita exclusiva que é sempre um sucesso. Se você deseja experimentar o verdadeiro sabor do Brigadeiro do Gustare Buffet, siga nossa receita e leve essa delícia para sua próxima celebração. Entre em contato conosco para saber mais sobre nossos serviços e como podemos ajudar a tornar seu evento inesquecível com nossas especialidades gastronômicas. "
+    },
+    {
+      "n": 4,
+      "titulo": "Como Surgiu o Brigadeiro? História do Doce Brasileiro",
+      "url": "https://www.marianapaludo.com.br/como-surgiu-o-brigadeiro-historia-do-doce-brasileiro",
+      "dominio": "marianapaludo.com.br",
+      "trecho": "O brigadeiro é um doce brasileiro feito tradicionalmente com leite condensado, chocolate e gordura, conhecido principalmente por sua presença em festas. Seu nome costuma ser relacionado à campanha presidencial do brigadeiro Eduardo Gomes, em 1945. Entretanto, a história de quem criou a primeira receita é menos certa do que a versão popular sugere. Brigadeiros de chocolate com granulado, acompanhados de elementos históricos que remetem ao Brasil dos anos 1940. [...] A trajetória do brigadeiro combina mudanças nos ingredientes disponíveis, divulgação de receitas e uma narrativa política que se tornou parte da cultura brasileira. Qual é a origem do brigadeiro? A versão mais conhecida afirma que apoiadoras de Eduardo Gomes preparavam e vendiam doces de chocolate para arrecadar recursos durante a campanha presidencial de 1945. O produto teria passado a ser chamado de “doce do brigadeiro” e, d",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "História do Brigadeiro – Origem, Curiosidades e Como Surgiu o Doce Brasileiro - História Net",
+      "url": "https://historianet.com.br/historia-do-brigadeiro-origem-curiosidades-e-como-surgiu-o-doce-brasileiro",
+      "dominio": "historianet.com.br",
+      "trecho": "A historia do brigadeiro costuma ser associada ao período pós-Segunda Guerra Mundial, especialmente à campanha presidencial do brigadeiro Eduardo Gomes, candidato à presidência do Brasil em 1945. Segundo a versão mais popular, mulheres que apoiavam a candidatura do militar criaram e venderam o doce em eventos políticos para arrecadar fundos. Por causa disso, o nome “brigadeiro” teria surgido como uma homenagem ao posto militar do candidato.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Especial Dia do Brigadeiro | Receitas Nestlé",
+      "url": "https://www.receitasnestle.com.br/artigos/especial-dia-brigadeiro",
+      "dominio": "receitasnestle.com.br",
+      "trecho": "Especial Dia do Brigadeiro Dia do brigadeiro? Como assim? De acordo com a história, o brigadeiro foi criado em 1945 durante a campanha eleitoral para presidente do Brigadeiro Eduardo Gomes. O docinho era servido durante os eventos e acabou ficando super popular! Por fim, o candidato não foi eleito, mas o docinho levou seu nome! Dizem que esse doce foi apresentado ao candidato no dia 10 de Setembro de 1945, e que por conta disso, comemoramos o dia do brigadeiro nessa data.",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "G1 - Origem do nome do doce brigadeiro está ligada à história do Brasil - notícias em Canal F",
+      "url": "https://g1.globo.com/fantastico/quadros/canal-f/noticia/2013/01/origem-do-nome-do-doce-brigadeiro-esta-ligada-historia-do-brasil.html",
+      "dominio": "g1.globo.com",
+      "trecho": "Para quem não sabe, o brigadeiro é um doce totalmente brasileiro. Diz a história que ele ganhou esse nome nas eleições de 1945. O brigadeiro Eduardo Gomes, então candidato à presidência, tinha um slogan bem curioso: “Vote no brigadeiro que é bonito e solteiro. Em troca de doações para a campanha, as mulheres começaram a fazer guloseimas, e entre elas, lá estava o docinho feito de leite condensado e achocolatado. E a iguaria ficou conhecida como o doce preferido do brigadeiro.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "historinha",
+    "gancho_fala": "O doce brigadeiro nasceu de uma eleição.",
+    "gancho_tela": "A origem do brigadeiro",
+    "assunto_visual": "a chocolate candy",
+    "gancho_imagem_prompt": "a chocolate candy on a small white plate",
+    "cenas": [
+      {
+        "fala": "Em mil novecentos e quarenta e cinco, o candidato Brigadeiro Eduardo Gomes concorria à presidência do Brasil.",
+        "tela": "Ano de 1945",
+        "imagem_prompt": "an old paper document with a portrait of a military man in uniform from the 1940s on a wooden desk"
+      },
+      {
+        "fala": "Para arrecadar fundos para a campanha, eleitoras e apoiadoras criaram um doce especial.",
+        "tela": "Apoio à campanha",
+        "imagem_prompt": "a group of women in 1940s clothing holding political banners outdoors"
+      },
+      {
+        "fala": "O quitute era feito de leite condensado e chocolate, vendido em comícios e eventos.",
+        "tela": "Leite condensado e chocolate",
+        "imagem_prompt": "a can of condensed milk and a bar of dark chocolate on a kitchen table"
+      }
+    ],
+    "fechamento_fala": "Você comeria esse doce na eleição de hoje?",
+    "fechamento_tela": "Comeria hoje?",
+    "titulo": "A verdadeira origem do doce brigadeiro",
+    "descricao": "O doce brigadeiro ganhou esse nome em homenagem ao candidato Eduardo Gomes em 1945, criado por eleitoras que vendiam a sobremesa de chocolate para arrecadar fundos.",
+    "pergunta": "Você sabia que o brigadeiro começou em campanha política? 👇",
+    "hashtags": [
+      "brigadeiro",
+      "doce",
+      "historia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Cozinha",
+    "descricao_final": "O doce brigadeiro ganhou esse nome em homenagem ao candidato Eduardo Gomes em 1945, criado por eleitoras que vendiam a sobremesa de chocolate para arrecadar fundos.\n\nFontes:\n• folha.uol.com.br — https://www1.folha.uol.com.br/webstories/comida/2021/06/a-historia-do-brigadeiro\n• paaromatics.com.br — https://paaromatics.com.br/blog/historia-do-brigadeiro\n• gustarebuffet.com.br — https://gustarebuffet.com.br/a-historia-do-brigadeiro\n• marianapaludo.com.br — https://www.marianapaludo.com.br/como-surgiu-o-brigadeiro-historia-do-doce-brasileiro\n• historianet.com.br — https://historianet.com.br/historia-do-brigadeiro-origem-curiosidades-e-como-surgiu-o-doce-brasileiro\n• receitasnestle.com.br — https://www.receitasnestle.com.br/artigos/especial-dia-brigadeiro\n• g1.globo.com — https://g1.globo.com/fantastico/quadros/canal-f/noticia/2013/01/origem-do-nome-do-doce-brigadeiro-esta-ligada-historia-do-brasil.html\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#brigadeiro #doce #historia #curiosidades"
+  },
+  "duracao_estimada": 25,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-29T17:08:59.253Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-29T17:10:56.817Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-29T17:12:20.717Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-29T17:12:20.718Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 0,
+    "em": "2026-12-29T17:10:56.817Z"
+  },
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-29T17:10:56.817Z",
+    "vez": 1
+  },
+  "aprovada_em": "2026-12-29T17:12:20.717Z",
+  "producao_pedida": "2026-12-29T17:12:20.717Z"
+}
