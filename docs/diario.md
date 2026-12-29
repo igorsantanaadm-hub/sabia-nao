@@ -274,3 +274,8 @@
 - `robo/redator.js` (igual nos 5 canais): 1) limpeza pelo código (acento que falta, palavra dobrada, pontuação), que roda também logo antes de gravar a voz (pega placar, história e ajuste à mão); 2) 1 pedido à IA por pauta, que devolve só o trecho errado e o certo. O código recusa correção que mexa em número, nome, negação ou "segundo/investigado", e desfaz a que cria alerta.
 - O que contradiz os fatos volta para o editor: 1 chance de corrigir; insistiu, vale a regra de sempre (corta ou descarta).
 - Fica gravado em `pauta.redator` o que ele mudou, recusou e barrou. IA fora do ar: vale a limpeza do código. Desliga em `config.yml → redator_final`. Testes em `robo/teste-redator.js`.
+
+## 29/12/2026 — [motor] legenda na hora da fala
+- O Igor viu no E Você? (E261229-1): legenda fora da voz. O corte entre os trechos caía na pausinha de uma vírgula, e a 1ª palavra de um trecho ia parar no anterior. `voz.escolherCortes`: a pausa comprida vale mais que a mais perto, sem saltar para uma longe.
+- A hora de cada palavra era aproximada: pelas pausas no palco (erro de uns 0,14 s) e pelo tamanho na montagem animada. Agora o faster-whisper (grátis, no próprio servidor) escuta cada trecho: `robo/palavras.js` + `ferramentas/palavras.py`. O texto na tela segue sendo o do roteiro.
+- Falhou o faster-whisper: usa as pausas do áudio (`sincronia.js`), e o vídeo sai igual. +2 testes. Falta ver o primeiro vídeo no Actions.

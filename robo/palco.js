@@ -143,7 +143,7 @@ function perguntarAoGemini(cfg) {
 async function produzir(pauta, blocos, narr, pasta, cfg, opcoes = {}) {
   const modo = opcoes.modo || PALCO;
   if (!R.temDesenhos()) throw new Error('as figuras não estão instaladas (@iconify-json/fluent-emoji)');
-  const horas = blocos.map((b, i) => sinc.horarios(b.texto, narr.audios[i].destino)), ult = blocos.length - 1, audios = narr.audios.slice();
+  const horas = require('./palavras').medir(blocos.map(b => b.texto), narr.audios.map(a => a.destino), pasta).map((h, i) => h || sinc.horarios(blocos[i].texto, narr.audios[i].destino)), ult = blocos.length - 1, audios = narr.audios.slice();
   // respiro depois da última palavra: a volta para o primeiro quadro não pode passar por cima da fala
   const sobra = audios[ult].duracao - horas[ult][horas[ult].length - 1].fim, falta = LOOP + 0.25 - sobra;
   if (falta > 0) { const d = path.join(pasta, 'voz-fim.wav'); execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', audios[ult].destino, '-af', 'apad=pad_dur=' + falta.toFixed(3), '-c:a', 'pcm_s16le', d]); audios[ult] = { destino: d, duracao: audios[ult].duracao + falta }; }

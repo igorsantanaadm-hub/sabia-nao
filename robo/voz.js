@@ -82,25 +82,39 @@ function repartirDuracao(pedacos, duracao) {
 // O Gemini devolve o vídeo inteiro num áudio só. Para sincronizar as legendas, cortamos nos silêncios
 // entre os blocos: para cada divisa esperada (pelo tamanho do texto), pega o silêncio mais perto.
 // silencios = [{ inicio, fim }] (segundos) · pesos = tamanho do texto de cada bloco → devolve os pontos de corte
+// 29/12/2026 [motor] (E Você?, E261229-1): pegar o silêncio mais PERTO cortava na pausinha de uma vírgula, e a 1ª palavra de uma
+// parte ia parar no fim da anterior. Agora a pausa comprida vale mais, e as divisas são escolhidas em conjunto, em ordem.
 function escolherCortes(silencios, total, pesos) {
   const soma = pesos.reduce((a, b) => a + b, 0) || 1;
-  const cortes = [];
-  let acumulado = 0, anterior = 0;
-  for (let i = 0; i < pesos.length - 1; i++) {
-    acumulado += pesos[i];
-    const esperado = total * acumulado / soma;
-    const folga = Math.max(1.5, total * 0.12);   // até onde aceitamos procurar um silêncio
-    let melhor = null;
-    for (const s of silencios) {
-      const meio = (s.inicio + s.fim) / 2;
-      if (meio <= anterior + 0.3 || Math.abs(meio - esperado) > folga) continue;
-      if (!melhor || Math.abs(meio - esperado) < Math.abs(melhor - esperado)) melhor = meio;
+  const folga = Math.max(1.5, total * 0.12);
+  let acumulado = 0;
+  const esperados = pesos.slice(0, -1).map(p => { acumulado += p; return total * acumulado / soma; });
+  const meio = s => (s.inicio + s.fim) / 2;
+  const sil = silencios.filter(s => meio(s) > 0.3 && s.fim < total - 0.05);   // o silêncio das pontas não separa fala
+  // a mais de 3 s do esperado, só se não houver nada mais perto: sem pausa na divisa certa, a regra saltava 7 s (G261229-3)
+  const perto = Math.min(3, folga);
+  const nota = (s, esp) => { const longe = Math.abs(meio(s) - esp); return longe > folga ? 0 : Math.min(1.5, s.fim - s.inicio) / (1 + longe / perto) * (longe > 3 ? 0.1 : 1); };
+  // melhor[j] = a melhor escolha para as divisas já vistas usando só os silêncios antes do j
+  let melhor = Array.from({ length: sil.length + 1 }, () => ({ pontos: 0, usa: [] }));
+  for (const esp of esperados) {
+    const novo = [];
+    for (let j = 0; j <= sil.length; j++) {
+      let op = { pontos: melhor[j].pontos, usa: melhor[j].usa.concat(null) };   // esta divisa fica sem silêncio
+      if (j > 0) {
+        const n = nota(sil[j - 1], esp);
+        if (novo[j - 1].pontos > op.pontos) op = novo[j - 1];
+        if (n > 0 && melhor[j - 1].pontos + n > op.pontos) op = { pontos: melhor[j - 1].pontos + n, usa: melhor[j - 1].usa.concat(sil[j - 1]) };
+      }
+      novo.push(op);
     }
-    const corte = melhor != null ? melhor : Math.max(esperado, anterior + 0.3);
-    cortes.push(Number(corte.toFixed(3)));
-    anterior = corte;
+    melhor = novo;
   }
-  return cortes;
+  const usa = melhor[sil.length].usa;
+  let anterior = 0;
+  return esperados.map((esp, i) => {
+    anterior = usa[i] ? Math.max(meio(usa[i]), anterior) : Math.max(esp, anterior + 0.3);
+    return Number(anterior.toFixed(3));
+  });
 }
 // Lê a saída do filtro "silencedetect" do FFmpeg
 function lerSilencios(texto) {

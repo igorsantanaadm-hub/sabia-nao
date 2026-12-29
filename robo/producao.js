@@ -169,7 +169,10 @@ async function produzir(pauta, pasta, opcoes = {}) {
     b.frases.forEach((f, j) => { f.duracao = durs[j]; frases.push(f); });
   });
   // config.yml → legenda_palavra: true = karaokê (palavra por palavra); false = legenda em blocos, como antes
-  const segs = quadrosAcumulados(calcularZoom(montarSegmentos(frases, c.lerConfig().legenda_palavra !== false)), video.FPS);
+  // 29/12/2026: cada legenda entra na hora em que a palavra é dita (robo/palavras.js)
+  const horas = require('./palavras').medir(blocos.map(b => b.texto), narr.audios.map(a => a.destino), pasta);
+  const legendas = blocos.flatMap((b, i) => require('./palavras').acertar(montarSegmentos(b.frases, c.lerConfig().legenda_palavra !== false), horas[i], narr.audios[i].duracao));
+  const segs = quadrosAcumulados(calcularZoom(legendas), video.FPS);
 
   // 2. imagens: uma para o gancho e uma por cena (reaproveitadas se já existirem).
   // Cada imagem é conferida pelo Gemini e refeita se vier com bicho errado ou deformado (imagens.gerarConferida);
