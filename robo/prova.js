@@ -1,4 +1,4 @@
-// 🧪 PROVA da montagem: refaz o vídeo de uma pauta no formato escolhido (MONTAGEM = palco ou animada) e manda no Telegram para comparar.
+// 🧪 PROVA da montagem: refaz o vídeo de uma pauta no formato escolhido (MONTAGEM = palco, palito ou animada) e manda no Telegram para comparar.
 // NÃO muda a pauta, NÃO publica, NÃO entra na fila. Gera a narração de novo (gasta 1 voz do Gemini) e,
 // na palco, até 3 pedidos de texto; na animada, as imagens da Cloudflare, como um 🔁 Refazer.
 // Uso: MONTAGEM=palco PAUTA=S261125-3 node robo/prova.js   (workflow "Prova da montagem")
@@ -22,7 +22,7 @@ async function principal() {
   }
   const pasta = fs.mkdtempSync(path.join(os.tmpdir(), 'prova-'));
   const inicio = Date.now();
-  const montagem = process.env.MONTAGEM === 'animada' ? 'animada' : 'palco';
+  const montagem = ['animada', 'palito'].includes(process.env.MONTAGEM) ? process.env.MONTAGEM : 'palco';
   c.log('prova da montagem ' + montagem + ': ' + id + ' — ' + pauta.tema);
   const res = await pr.produzir(pauta, pasta, { montagem });
   const minutos = ((Date.now() - inicio) / 60000).toFixed(1);

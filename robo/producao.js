@@ -119,16 +119,17 @@ async function narrarEmPartes(blocos, cfg, pasta, porVez) {
 }
 
 // ------------------------------------------------------------------ alternância de montagem (25/12/2026, pedido do Igor)
-// config.yml → montagem: alternar = um vídeo no palco, o seguinte nos estilos visuais (robo/estilos.js), e assim por diante.
+// config.yml → montagem: alternar = uma montagem por vídeo, na ordem da lista "alternar" (sem lista: palco, animada). 28/12: entrou palito.
 // Olha a montagem do último vídeo produzido. Refazer mantém a da própria pauta. Sem cota de imagem, vai no palco (não usa imagem).
 function montagemDaVez(cfg, pauta, pautas, semCota = false) {
   if (cfg.montagem !== 'alternar') return cfg.montagem;
-  if (semCota) return 'palco';
-  const de = p => ['palco', 'animada'].includes(((p || {}).video || {}).montagem) ? p.video.montagem : '';
+  const existe = m => ['palco', 'palito', 'animada'].includes(m), pedida = [].concat(cfg.alternar || []).filter(existe), lista = pedida.length ? pedida : ['palco', 'animada'];
+  if (semCota) return lista.find(m => m !== 'animada') || 'palco';
+  const de = p => (existe(((p || {}).video || {}).montagem) ? p.video.montagem : '');
   if (de(pauta)) return de(pauta);
   const ultimo = pautas.filter(p => p.id !== pauta.id && de(p))
     .sort((a, b) => String(b.video.produzido_em || '').localeCompare(String(a.video.produzido_em || '')))[0];
-  return de(ultimo) === 'palco' ? 'animada' : 'palco';
+  return lista[(lista.indexOf(de(ultimo)) + 1) % lista.length];
 }
 
 // ------------------------------------------------------------------ principal
@@ -136,6 +137,9 @@ function montagemDaVez(cfg, pauta, pautas, semCota = false) {
 // · narracao (já gravada: { audios, motor }) · perguntar (IA de mentira, nos testes) · blocosPorVoz (narração em partes, vídeo longo) · semAcervo · semTrilha · montagem
 const ESTILO_SEM_IMAGEM = 'palco';   // desenho animado criado pela fala (fabrica/robos/estilos.js)
 async function produzir(pauta, pasta, opcoes = {}) {
+  // redator final (29/12/2026): limpeza pelo código logo antes da voz; pega também texto ajustado à mão, placar e história
+  const rd = require('./redator');
+  if (rd.ligado(c.lerConfig())) { const f = rd.limpar(pauta.roteiro); if (f.length) c.log('redator final (código): ' + f.map(x => '"' + x.antes.slice(0, 60) + '" → "' + x.depois.slice(0, 60) + '"').join(' | ')); }
   const k = pauta.roteiro;
   const blocos = montarBlocos(k);
 
@@ -149,12 +153,15 @@ async function produzir(pauta, pasta, opcoes = {}) {
   const cfgMontagem = c.lerConfig();
   let montagem = opcoes.montagem || montagemDaVez(cfgMontagem, pauta, lerPautas(), !!pausaDaCota(c.lerJson(ARQ_COTA, null), Date.now(), cfgMontagem.pausa_cota_imagens_horas)), avisoPalco = '';
   c.log('montagem deste vídeo: ' + montagem);
-  if (montagem === 'palco') {
+  if (['palco', 'palito'].includes(montagem)) {
+    // bonecos de palito falharam? Tenta o palco com a mesma narração, antes da animada
+    const tentar = montagem === 'palito' ? ['palito', 'palco'] : ['palco'];
     montagem = 'animada';
-    if (!opcoes.blocosPorVoz) try {
-      return await require('./palco').produzir(pauta, blocos, narr, pasta, c.lerConfig(), { serie, semTrilha: opcoes.semTrilha, perguntar: opcoes.perguntar,
-        recentes: require('./palco').cenariosRecentes(lerPautas(), pauta.id) });
-    } catch (e) { avisoPalco = 'palco falhou, saiu na montagem animada: ' + String(e.message).slice(0, 200); c.log(avisoPalco); }
+    if (!opcoes.blocosPorVoz) for (const m of tentar) try {
+      const res = await require('./palco').produzir(pauta, blocos, narr, pasta, c.lerConfig(), { serie, semTrilha: opcoes.semTrilha, perguntar: opcoes.perguntar,
+        modo: m === 'palito' ? require('./palito').MODO : undefined, recentes: require('./palco').cenariosRecentes(lerPautas(), pauta.id) });
+      return avisoPalco ? Object.assign(res, { avisoPalco }) : res;
+    } catch (e) { avisoPalco += (avisoPalco ? ' · ' : '') + m + ' falhou, saiu na montagem ' + (m === 'palito' ? 'palco' : 'animada') + ': ' + String(e.message).slice(0, 200); c.log(avisoPalco); }
   }
   const frases = [];
   blocos.forEach((b, i) => {

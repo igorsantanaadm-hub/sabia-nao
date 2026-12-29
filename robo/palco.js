@@ -44,7 +44,7 @@ function prepararCenas(linha, receitas) {
 }
 
 // ------------------------------------------------------------------ a página que se desenha em qualquer instante
-function html(cenas, { serie = '' } = {}) {
+function html(cenas, { serie = '', scripts = [] } = {}) {
   const nomes = [...new Set(cenas.flatMap(x => x.figs))], js = o => JSON.stringify(o).replace(/</g, '\\u003c');
   const fonte = p => '@font-face{font-family:Fredoka;font-weight:' + p + ';src:url(' + b64(path.join(ASSETS, 'fontes', 'fredoka-latin-' + p + '-normal.woff2'), 'font/woff2') + ')}';
   const script = a => '<script>' + fs.readFileSync(path.join(__dirname, a), 'utf8') + '</script>';
@@ -61,7 +61,7 @@ canvas{position:absolute;left:0;top:0}
 <div id="leg"><div class="ct"></div></div><div id="fim"><span>Siga para uma curiosidade por dia</span></div>
 <canvas id="volta" width="${L}" height="${A}" style="opacity:0"></canvas><div class="ct tit" id="tit0" style="opacity:0"></div>
 ${nomes.map(n => `<img data-peca="${n}" style="display:none" src="data:image/svg+xml;base64,${Buffer.from(R.svgDaFigura(n)).toString('base64')}">`).join('')}
-${script('palco-polvo.js')}${script('palco-kit.js')}<script>
+${script('palco-polvo.js')}${script('palco-kit.js')}${scripts.map(script).join('')}<script>
 const C=${js(cenas.map(x => ({ tipo: x.tipo, ini: x.ini, dur: x.dur, tela: x.tela, receita: x.receita, legendas: x.legendas })))},EST=${js(EST)},SERIE=${js(serie)},LOOP=${LOOP};
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[x])),lim=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
 const mola=k=>k<=0?0:k>=1?1:1-Math.exp(-6.5*k)*Math.cos(k*11),TOTAL=C[C.length-1].ini+C[C.length-1].dur;
@@ -112,10 +112,11 @@ async function fotografar(pagina, instantes, pasta, nome, aoAndar = () => {}, te
 // 3 momentos de cada cena (puro, testável). Na última, para antes da volta ao começo (LOOP): senão a foto mostra a 1ª cena
 // por cima e o diretor refaz uma cena boa à toa (aconteceu na prova de 24/12)
 const instantesDasFotos = cenas => cenas.flatMap((x, i) => [0.3, 0.62, 0.93].map(k => x.ini + Math.min(x.dur * k, x.dur - (i === cenas.length - 1 ? LOOP + 0.1 : 0.3))));
+const PALCO = { nome: 'palco', dirigir, preparar: prepararCenas, scripts: [] };   // o modo de sempre (o outro é palito.js)
 // uma folha com 3 momentos de cada cena, para o diretor olhar
-async function folhaDeCenas(linha, receitas, pasta) {
-  const cenas = prepararCenas(linha, receitas), t = instantesDasFotos(cenas);
-  const dir = path.join(pasta, 'olhar'), padrao = await fotografar(html(cenas), t, dir, 'o'), folha = path.join(dir, 'folha.jpg');
+async function folhaDeCenas(linha, receitas, pasta, modo = PALCO) {
+  const cenas = modo.preparar(linha, receitas), t = instantesDasFotos(cenas);
+  const dir = path.join(pasta, 'olhar'), padrao = await fotografar(html(cenas, { scripts: modo.scripts }), t, dir, 'o'), folha = path.join(dir, 'folha.jpg');
   execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', padrao, '-vf', 'scale=300:-2,crop=300:400:0:60,tile=3x' + cenas.length + ':margin=6:padding=6', '-frames:v', '1', '-q:v', '4', folha]);
   return [{ mime: 'image/jpeg', base64: fs.readFileSync(folha).toString('base64') }];
 }
@@ -128,7 +129,7 @@ function roteiroDoDiretor(pauta, linha) {
   return { titulo: k.titulo || pauta.tema, sugestoes: sug, cenas: linha.map((x, i) => Object.assign({ fala: x.fala, tela: String(x.tela).replace(/\*/g, '') }, antes.length === sug.length && sug[i] !== antes[i] ? { pedido: sug[i] } : sug[i] ? { sugestao: sug[i] } : {})) };
 }
 // cenários que abriram os últimos vídeos, para o próximo começar diferente
-const cenariosRecentes = (pautas, id, n = 4) => pautas.filter(p => p.id !== id && p.video && p.video.palco).sort((a, b) => String(b.video.produzido_em).localeCompare(String(a.video.produzido_em))).slice(0, n).map(p => p.video.palco.abertura);
+const cenariosRecentes = (pautas, id, n = 4) => pautas.filter(p => p.id !== id && p.video && p.video.palco && p.video.palco.abertura).sort((a, b) => String(b.video.produzido_em).localeCompare(String(a.video.produzido_em))).slice(0, n).map(p => p.video.palco.abertura);
 
 // o jeito de o diretor falar com a IA (modelo do palco; se faltar, o modelo de sempre do robô)
 function perguntarAoGemini(cfg) {
@@ -138,7 +139,9 @@ function perguntarAoGemini(cfg) {
 
 // ------------------------------------------------------------------ principal: narração pronta → MP4
 // narr = resultado de voz.gerar (um áudio por bloco). opcoes: { serie, semTrilha, recentes, perguntar (teste) }
+// modo = quem escreve a receita e o que entra na página: PALCO (o de sempre) ou o de palito.js (bonecos de palito, 28/12)
 async function produzir(pauta, blocos, narr, pasta, cfg, opcoes = {}) {
+  const modo = opcoes.modo || PALCO;
   if (!R.temDesenhos()) throw new Error('as figuras não estão instaladas (@iconify-json/fluent-emoji)');
   const horas = blocos.map((b, i) => sinc.horarios(b.texto, narr.audios[i].destino)), ult = blocos.length - 1, audios = narr.audios.slice();
   // respiro depois da última palavra: a volta para o primeiro quadro não pode passar por cima da fala
@@ -150,18 +153,18 @@ async function produzir(pauta, blocos, narr, pasta, cfg, opcoes = {}) {
     // figura do catálogo não muda de cor: sem o bicho certo, repetir a figura dá o mesmo erro (ararinha-azul rosa, 26/12)
     (rv.motivos || []).some(m => /contra o fato \((cor|especie)\)/.test(m)) ? ['A figura apontada tem cor ou espécie errada e não dá para pintar: NÃO use essa figura em nenhuma cena. Conte sem mostrar o bicho (ovo, ninho, pena, árvore, gaiola, calendário, mapa).'] : []).join('\n');
   c.log('2/4 diretor de cena: ' + linha.length + ' cenas');
-  const { receitas, relatorio } = await dirigir(rot, { perguntar, evitar: opcoes.recentes || [], recado: motivos,
-    fotografar: cfg.palco_olhar === false ? null : rs => folhaDeCenas(linha, rs, pasta) });
+  const { receitas, relatorio } = await modo.dirigir(rot, { perguntar, evitar: opcoes.recentes || [], recado: motivos,
+    fotografar: cfg.palco_olhar === false ? null : rs => folhaDeCenas(linha, rs, pasta, modo) });
   c.log('  pedidos à IA: ' + relatorio.pedidos + ' · notas: ' + (relatorio.notas.join(', ') || '-') + (relatorio.refeitas.length ? ' · refeitas: ' + relatorio.refeitas.join(' | ') : '') + (relatorio.aviso ? ' · aviso: ' + relatorio.aviso : ''));
   if (relatorio.erro || relatorio.reserva.length > 1) throw new Error('o diretor não montou as cenas (' + (relatorio.erro || 'cenas sem receita: ' + relatorio.reserva.join(', ')) + ')');
-  const cenas = prepararCenas(linha, receitas), total = linha.reduce((a, x) => a + x.dur, 0), quadros = Math.ceil(total * FPS);
+  const cenas = modo.preparar(linha, receitas), total = linha.reduce((a, x) => a + x.dur, 0), quadros = Math.ceil(total * FPS);
   c.log('3/4 quadros: ' + quadros + ' (' + total.toFixed(1) + ' s)');
-  const padrao = await fotografar(html(cenas, { serie: opcoes.serie || '' }), Array.from({ length: quadros }, (_, q) => q / FPS), path.join(pasta, 'quadros'), 'q', (a, b) => c.log('  quadro ' + a + '/' + b));
+  const padrao = await fotografar(html(cenas, { serie: opcoes.serie || '', scripts: modo.scripts }), Array.from({ length: quadros }, (_, q) => q / FPS), path.join(pasta, 'quadros'), 'q', (a, b) => c.log('  quadro ' + a + '/' + b));
   c.log('4/4 montagem');
   const video = require('./video'), trilha = opcoes.semTrilha ? null : video.acharTrilha();
   const mp4 = video.montarDeQuadros(padrao, audios.map(a => a.destino), pasta, path.join(pasta, pauta.id + '.mp4'), trilha);
-  return { mp4, montagem: 'palco', voz: narr.motor, trilha: trilha && trilha.info, prompts: receitas.map(r => r.ideia), imagens: [], avisosImagem: [], fotosBanco: [], frases: blocos.flatMap(b => b.frases),
+  return { mp4, montagem: modo.nome, voz: narr.motor, trilha: trilha && trilha.info, prompts: receitas.map(r => r.ideia), imagens: [], avisosImagem: [], fotosBanco: [], frases: blocos.flatMap(b => b.frases),
     segs: linha.map(x => ({ tipo: x.tipo, cena: x.cena, duracao: x.dur })), receitas, relatorio,
-    palco: { abertura: receitas[0].cenario, sugestoes: rot.sugestoes, ideias: receitas.map(r => r.ideia), notas: relatorio.notas, pedidos_ia: relatorio.pedidos }, checagem: video.conferir(mp4, cfg) };
+    palco: { abertura: modo === PALCO ? receitas[0].cenario : '', sugestoes: rot.sugestoes, ideias: receitas.map(r => r.ideia), notas: relatorio.notas, pedidos_ia: relatorio.pedidos }, checagem: video.conferir(mp4, cfg) };
 }
 module.exports = { produzir, linhaDoTempo, legendas, prepararCenas, html, roteiroDoDiretor, cenariosRecentes, fotografar, instantesDasFotos, LOOP, FPS, EST, ASSETS, b64, perguntarAoGemini };

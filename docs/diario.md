@@ -267,3 +267,10 @@
 - O Gemini às vezes responde "ok" sem áudio, e o vídeo saía com a voz de reserva à toa: `voz.js` pede mais 1 vez antes. Vale para todo vídeo.
 - Palco: fotos de ensaio antes da primeira, para não abrir com 1 quadro preto. Aqui o palco está ligado, no vídeo do dia e no compilado de domingo.
 - Falta ver no Actions: o quadro preto só aparece lá.
+- 28/12/2026: montagem com bonecos de palito (pedido do Igor; nasceu do protótipo do Jararaca de 11/12). Os bonecos agem na palavra certa da fala, em papel quadriculado, e o polvo narra embaixo. São 20 ações, 9 caras e 12 acessórios (`robo/palito.js` e `robo/palito-kit.js`). Usa o relógio, os objetos e a página do palco; sem imagem gerada, sem programa novo e sem custo. Entra DESLIGADA: para ligar, `montagem: alternar` (lista `alternar: [palco, palito]`). Se falhar, tenta o palco e depois a animada. Falta ver com a IA de verdade escrevendo as cenas; a prévia usou cenas escritas à mão. A opção no workflow "Prova da montagem" também falta (o acesso usado não muda workflows).
+
+## 29/12/2026 — Redator final: a última leitura do texto antes da voz **[motor]**
+- Pedido do Igor: um passo de redator/editor final em todos os canais, para prevenir erro. O editor apontava o defeito, mas quem consertava era a reescrita do roteiro inteiro; se o defeito voltava, saía com "ficou assim". Foi ao ar, no E Você?, "Agora e com voce", sem nenhum acento.
+- `robo/redator.js` (igual nos 5 canais): 1) limpeza pelo código (acento que falta, palavra dobrada, pontuação), que roda também logo antes de gravar a voz (pega placar, história e ajuste à mão); 2) 1 pedido à IA por pauta, que devolve só o trecho errado e o certo. O código recusa correção que mexa em número, nome, negação ou "segundo/investigado", e desfaz a que cria alerta.
+- O que contradiz os fatos volta para o editor: 1 chance de corrigir; insistiu, vale a regra de sempre (corta ou descarta).
+- Fica gravado em `pauta.redator` o que ele mudou, recusou e barrou. IA fora do ar: vale a limpeza do código. Desliga em `config.yml → redator_final`. Testes em `robo/teste-redator.js`.
