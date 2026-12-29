@@ -123,7 +123,7 @@
       {
         "fala": "Em mil novecentos e quarenta e cinco, o candidato Brigadeiro Eduardo Gomes concorria à presidência do Brasil.",
         "tela": "Ano de 1945",
-        "imagem_prompt": "an old paper document with a portrait of a military man in uniform from the 1940s on a wooden desk"
+        "imagem_prompt": "a retro military portrait in uniform from the 1940s on a wooden desk"
       },
       {
         "fala": "Para arrecadar fundos para a campanha, eleitoras e apoiadoras criaram um doce especial.",
@@ -173,6 +173,10 @@
     {
       "ts": "2026-12-29T17:18:42.085Z",
       "acao": "revisor: refazer vídeo (no vídeo: A lata de leite condensado na cena 3 mostra um tomate desenhado na embalagem em vez de leite condensado.)"
+    },
+    {
+      "ts": "2026-12-29T17:30:58.058Z",
+      "acao": "revisor: refazer vídeo (no vídeo: Na cena 1, o boneco do candidato militar usa um chapéu que parece um gorro da Guarda Real Britânica, incorreto para o contexto brasileiro da)"
     }
   ],
   "revisor": {
@@ -193,15 +197,15 @@
     "vez": 1
   },
   "aprovada_em": "2026-12-29T17:12:20.717Z",
-  "producao_pedida": "2026-12-29T17:18:42.085Z",
+  "producao_pedida": "2026-12-29T17:30:58.058Z",
   "serie_numero": 6,
   "revisor_video": {
-    "refeitos": 1,
+    "refeitos": 2,
     "motivos": [
-      "no vídeo: A lata de leite condensado na cena 3 mostra um tomate desenhado na embalagem em vez de leite condensado."
+      "no vídeo: Na cena 1, o boneco do candidato militar usa um chapéu que parece um gorro da Guarda Real Britânica, incorreto para o contexto brasileiro da época."
     ],
     "trocas": [
-      "cena 3: a can of condensed milk and a bar of dark chocolate on a kitchen table"
+      "cena 1: a retro military portrait in uniform from the 1940s on a wooden desk"
     ],
     "sem_acervo": false
   }
