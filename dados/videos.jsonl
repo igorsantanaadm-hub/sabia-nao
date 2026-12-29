@@ -435,3 +435,5 @@
 {"video_id":"S261227-1","data":"2026-12-28T22:01:24.987Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2026-12-30T22:00:00.000Z","titulo":"Para que serve o mini bolso da calça jeans?"}
 {"video_id":"S261225-1","data":"2026-12-29T13:01:02.501Z","status":"publicado","rede":"instagram","url":"https://www.instagram.com/reel/DhiIp1nObPi/","agendada":true,"titulo":"Por que os dentes do castor são laranjas?"}
 {"video_id":"S261225-1","data":"2026-12-29T13:01:11.867Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1226716553640803/","agendada":true,"titulo":"Por que os dentes do castor são laranjas?"}
+{"video_id":"S261229-2","data":"2026-12-29T17:25:41.560Z","status":"aguardando_aprovacao","categoria":"animais","duracao":28.4,"gancho":"Onde o pica-pau guarda a língua?","titulo":"Onde o pica-pau guarda a língua?","cenas":4,"imagens":0,"minutos_producao":5.6,"trilha":"propria-alegre.mp3"}
+{"video_id":"S261229-2","data":"2026-12-29T17:25:41.575Z","status":"aprovado","titulo":"Onde o pica-pau guarda a língua?","duracao":28.4,"categoria":"animais"}
