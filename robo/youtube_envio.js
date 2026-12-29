@@ -7,7 +7,8 @@
 // (O robo/youtube.js é outra coisa: só LÊ os números dos vídeos, com a chave YOUTUBE_API_KEY.)
 const fs = require('fs');
 
-const ESCOPOS = ['https://www.googleapis.com/auth/youtube.upload', 'https://www.googleapis.com/auth/youtube.readonly'];
+const ESCOPOS = ['https://www.googleapis.com/auth/youtube.upload', 'https://www.googleapis.com/auth/youtube.readonly',
+  'https://www.googleapis.com/auth/yt-analytics.readonly'];   // 28/12/2026: retenção (robo/retencao.js). Autorização antiga continua enviando vídeo
 const env = n => String(process.env[n] || '').trim();
 const configurado = () => !!(env('YOUTUBE_CLIENT_ID') && env('YOUTUBE_CLIENT_SECRET') && env('YOUTUBE_REFRESH_TOKEN'));
 
@@ -87,4 +88,4 @@ async function publicar({ arquivo, titulo, descricao, capa, categoria, tags, can
   return res;
 }
 
-module.exports = { ESCOPOS, configurado, metadados, publicar, limpo };
+module.exports = { ESCOPOS, configurado, tokenDeAcesso, metadados, publicar, limpo };
