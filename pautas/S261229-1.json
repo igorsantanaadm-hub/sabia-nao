@@ -1,7 +1,7 @@
 {
   "id": "S261229-1",
   "criada_em": "2026-12-29T17:08:59.253Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "A origem do doce brigadeiro na política brasileira",
   "categoria": "comida",
   "nota": 10,
@@ -177,6 +177,18 @@
     {
       "ts": "2026-12-29T17:30:58.058Z",
       "acao": "revisor: refazer vídeo (no vídeo: Na cena 1, o boneco do candidato militar usa um chapéu que parece um gorro da Guarda Real Britânica, incorreto para o contexto brasileiro da)"
+    },
+    {
+      "ts": "2026-12-29T17:37:01.049Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-29T17:37:01.062Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-29T17:37:01.067Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -208,5 +220,67 @@
       "cena 1: a retro military portrait in uniform from the 1940s on a wooden desk"
     ],
     "sem_acervo": false
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-29T17:37:01.049Z",
+    "duracao": 28.4,
+    "tamanho_mb": 6.5,
+    "file_id": "BAACAgEAAxkDAAICe2sz77xHCZVKb25BokB9kMcwIdtVAAKcCQACdnyhRWwxSOqUiq5FPQQ",
+    "telegram_msg": 635,
+    "prompts": [
+      "Um grande doce aparece ao lado de uma urna eleitoral para mostrar o surgimento do brigadeiro nas eleições.",
+      "Um calendário com o ano 1945 acompanha o candidato em trajes formais e sua condecoração militar.",
+      "Uma apoiadora envia moedas para um saco de fundos ao lado do doce especial criado.",
+      "Gotas de leite caem sobre o chocolate, enquanto ingressos de eventos entram na cena.",
+      "O doce pula festivo ao lado de uma urna moderna com chuva de confete."
+    ],
+    "minutos_producao": 4.7,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "sala",
+      "sugestoes": [
+        "a chocolate candy on a small white plate",
+        "a retro military portrait in uniform from the 1940s on a wooden desk",
+        "a group of women in 1940s clothing holding political banners outdoors",
+        "a can of condensed milk and a bar of dark chocolate on a kitchen table",
+        ""
+      ],
+      "ideias": [
+        "Um grande doce aparece ao lado de uma urna eleitoral para mostrar o surgimento do brigadeiro nas eleições.",
+        "Um calendário com o ano 1945 acompanha o candidato em trajes formais e sua condecoração militar.",
+        "Uma apoiadora envia moedas para um saco de fundos ao lado do doce especial criado.",
+        "Gotas de leite caem sobre o chocolate, enquanto ingressos de eventos entram na cena.",
+        "O doce pula festivo ao lado de uma urna moderna com chuva de confete."
+      ],
+      "notas": [
+        9,
+        9,
+        9,
+        8,
+        9
+      ],
+      "pedidos_ia": 2
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-29T17:37:01.062Z"
+  },
+  "mensagens": [
+    635
+  ]
 }
