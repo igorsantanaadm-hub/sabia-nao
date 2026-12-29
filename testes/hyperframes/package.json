@@ -1,0 +1,8 @@
+{
+  "name": "teste-hyperframes",
+  "private": true,
+  "description": "Teste do HyperFrames como motor de vídeo (isolado: o robô não usa esta pasta)",
+  "engines": { "node": ">=22.19.0" },
+  "scripts": { "montar": "node montar.js" },
+  "dependencies": { "gsap": "3.15.1", "hyperframes": "0.10.75", "lottie-web": "5.12.2" }
+}

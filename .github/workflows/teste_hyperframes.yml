@@ -1,0 +1,81 @@
+name: Teste do HyperFrames
+
+# 🧪 Teste isolado (testes/hyperframes): renderiza um vídeo com o HyperFrames e guarda o MP4 por 3 dias.
+# Só roda à mão. Não publica, não manda no Telegram, não grava nada no repositório e não usa nenhum segredo.
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: 'Pasta do vídeo em testes/hyperframes/videos'
+        required: false
+        default: 'S261215-1'
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      HYPERFRAMES_NO_TELEMETRY: '1'
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v4
+
+      - name: Preparar o Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22.x'       # o HyperFrames exige 22.19 ou mais novo (conferido no passo seguinte)
+          check-latest: true
+
+      - name: Conferir a versão do Node
+        run: node -e "const [a,b]=process.versions.node.split('.').map(Number); if (a<22||(a===22&&b<19)) throw new Error('Node '+process.versions.node+' é antigo demais'); console.log(process.version)"
+
+      - name: Instalar dependências do robô
+        run: npm ci --no-audit --no-fund
+
+      - name: Testar as regras (se falhar, o teste não roda)
+        run: npm test
+
+      - name: Instalar o HyperFrames (versão fixa)
+        working-directory: testes/hyperframes
+        run: npm ci --no-audit --no-fund
+
+      - name: Preparar o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Trazer o modelo de voz guardado (só lê o cache do robô)
+        uses: actions/cache/restore@v4
+        with:
+          path: .kokoro
+          key: kokoro-v1.0-fp32
+
+      - name: Instalar o FFmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Instalar a voz (Kokoro)
+        run: pip install --quiet kokoro-onnx soundfile
+
+      - name: Preparar o navegador do HyperFrames
+        working-directory: testes/hyperframes
+        run: npx hyperframes browser ensure
+
+      - name: Montar o vídeo
+        working-directory: testes/hyperframes
+        env:
+          VIDEO: ${{ inputs.video || 'S261215-1' }}
+        run: node montar.js "$VIDEO"
+
+      - name: Guardar o MP4 e as medidas por 3 dias
+        uses: actions/upload-artifact@v4
+        with:
+          name: teste-hyperframes
+          path: |
+            testes/hyperframes/saida/*/*.mp4
+            testes/hyperframes/saida/*/medidas.json
+            testes/hyperframes/saida/*/tempos.json
+          retention-days: 3
+          if-no-files-found: error
