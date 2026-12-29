@@ -131,7 +131,12 @@ async function gerarGemini(blocos, cfg, pasta, voz) {
       method: 'POST', headers: { 'content-type': 'application/json', 'x-goog-api-key': c.segredo('GEMINI_API_KEY') },
       body: JSON.stringify(corpo),
     }, 240000);
-    if (r.ok) { cotas.contar('voz', 1, cotas.apelido('gemini', process.env.GEMINI_API_KEY)); j = await r.json(); break; }
+    if (r.ok) { cotas.contar('voz', 1, cotas.apelido('gemini', process.env.GEMINI_API_KEY)); j = await r.json();
+      // às vezes o Gemini responde "ok" sem áudio nenhum (E Você?, 25/12: caiu na voz de reserva à toa): pede mais 1 vez
+      if (((((j.candidates || [])[0] || {}).content || {}).parts || []).some(p => p.inlineData && p.inlineData.data)) break;
+      j = null; ultimo = 'resposta sem áudio'; if (t < 2) { c.log('Gemini (voz): resposta sem áudio; pedindo de novo'); await c.dormir(5000); }
+      continue;
+    }
     ultimo = 'HTTP ' + r.status + ' ' + (await r.text()).slice(0, 200);
     // só a cota do DIA conta como esgotada (o limite por minuto passa sozinho)
     if (r.status === 429 && cotas.ehCotaDiariaGoogle(ultimo)) cotas.esgotou('voz', cotas.apelido('gemini', process.env.GEMINI_API_KEY));

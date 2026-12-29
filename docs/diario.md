@@ -262,6 +262,11 @@
 - Agora vale se o site for de confiança: Britannica, National Geographic, Smithsonian, Scientific American, New Scientist, Science News e BBC (`regras.js → FONTES_UNICAS_CONFIAVEIS`; mais nomes em `config.yml → fontes_unicas_confiaveis`).
 - Sites comuns e Wikipedia continuam precisando de um 2º site; o veto da IA continua valendo. +1 teste.
 - 28/12/2026: [motor] evitar imagem fora do assunto. Pedido do Igor. Conferência fora do ar ou imagem reprovada até o fim: as cenas são DESENHADAS pela fala (estilo palco) e nenhuma foto aparece. Antes a imagem ia ao ar sem ninguém olhar, ou com defeito e aviso. O desenho funciona mesmo sem a IA. Se ele falhar, a produção dá erro e avisa, em vez de publicar imagem não conferida.
+
+## 28/12/2026 — [motor] voz sem áudio e quadro preto (conserto de 25/12 trazido para a versão de hoje)
+- O Gemini às vezes responde "ok" sem áudio, e o vídeo saía com a voz de reserva à toa: `voz.js` pede mais 1 vez antes. Vale para todo vídeo.
+- Palco: fotos de ensaio antes da primeira, para não abrir com 1 quadro preto. Aqui o palco está ligado, no vídeo do dia e no compilado de domingo.
+- Falta ver no Actions: o quadro preto só aparece lá.
 - 28/12/2026: montagem com bonecos de palito (pedido do Igor; nasceu do protótipo do Jararaca de 11/12). Os bonecos agem na palavra certa da fala, em papel quadriculado, e o polvo narra embaixo. São 20 ações, 9 caras e 12 acessórios (`robo/palito.js` e `robo/palito-kit.js`). Usa o relógio, os objetos e a página do palco; sem imagem gerada, sem programa novo e sem custo. Entra DESLIGADA: para ligar, `montagem: alternar` (lista `alternar: [palco, palito]`). Se falhar, tenta o palco e depois a animada. Falta ver com a IA de verdade escrevendo as cenas; a prévia usou cenas escritas à mão. A opção no workflow "Prova da montagem" também falta (o acesso usado não muda workflows).
 
 ## 29/12/2026 — Redator final: a última leitura do texto antes da voz **[motor]**
