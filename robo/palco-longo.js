@@ -108,7 +108,7 @@ function cenaDaCapa(cenas) {
 async function produzir(reg, blocos, narr, pasta, cfg, opcoes = {}) {
   if (!R.temDesenhos()) throw new Error('as figuras não estão instaladas (@iconify-json/fluent-emoji)');
   const k = reg.roteiro, titulos = k.capitulos.map(x => String(x.titulo).replace(/\*/g, ''));
-  const horas = blocos.map((b, i) => sinc.horarios(b.texto, narr.audios[i].destino));
+  const horas = require('./palavras').medir(blocos.map(b => b.texto), narr.audios.map(a => a.destino), pasta).map((h, i) => h || sinc.horarios(blocos[i].texto, narr.audios[i].destino));
   const base = P.linhaDoTempo(blocos, narr.audios.map(a => a.duracao), horas).map(x => Object.assign(x, { cap: x.tipo === 'cena' ? k.cenas[x.cena].capitulo_n : x.tipo === 'gancho' ? -1 : -2 }));
   const linha = partirCenas(base), caps = capitulosDaLinha(linha, titulos), total = linha.reduce((a, x) => a + x.dur, 0);
   const perguntar = opcoes.perguntar || P.perguntarAoGemini(cfg), rels = [];

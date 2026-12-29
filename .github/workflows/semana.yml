@@ -57,6 +57,12 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Guardar o modelo que escuta a voz (legenda) entre as execuções
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: faster-whisper-base
+
       - name: Guardar o modelo de voz entre as execuções
         uses: actions/cache@v4
         with:
@@ -75,7 +81,9 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
       - name: Instalar a voz (Kokoro, reserva)
-        run: pip install --quiet kokoro-onnx soundfile
+        run: |
+          pip install --quiet kokoro-onnx soundfile
+          pip install --quiet faster-whisper || echo "sem o faster-whisper: legenda pelas pausas do áudio"
 
       # figuras do palco (Fluent Emoji, licença MIT, ~100 MB): só quando ele vai ser usado. Se falhar, sai na montagem de sempre
       - name: Instalar as figuras do palco (se for usar)
