@@ -1147,6 +1147,35 @@ t('palco: roteiro vira linha do tempo sem buraco, e "cena 2: ..." vira pedido ob
   const cenas = pal.prepararCenas(linha, blocos.map(() => receitaBoa)); assert.ok(cenas[0].receita.primeira && cenas[cenas.length - 1].receita.ultima);
   assert.ok(pal.html(cenas, { serie: 'Arquivo Bicho #2' }).includes('Arquivo Bicho #2'));
 });
+t('palito: receita da IA é conferida: gente vira boneco, plaquinha só com palavra da fala, ação que não existe sai', () => {
+  const pt = require('./palito'), fala = 'O vínculo com os amigos faz você bocejar mais.';
+  for (const x of [null, {}, 'x', { bonecos: 3 }, { bonecos: [null] }, { bonecos: [{ acoes: 5 }], elementos: 'x' }]) assert.ok(pt.conferir(x, fala).problemas.length);
+  const q = pt.conferir({ bonecos: [{ id: 'a', x: 50, rotulo: 'amigo', acoes: [{ faz: 'boceja', quando: 'bocejar' }, { faz: 'voa' }] }, { id: 'b', x: 52, rotulo: 'presidente', acoes: [{ faz: 'aponta', alvo: 'zzz' }] }],
+    elementos: [{ id: 'h', peca: 'busts-in-silhouette', x: 50, tam: 40 }, { id: 'c', peca: 'brain', x: 50, tam: 40 }] }, fala, { primeira: true });
+  assert.deepStrictEqual(q.receita.bonecos.map(b => b.rotulo), ['AMIGO', '']); assert.deepStrictEqual(q.receita.elementos.map(e => e.peca), ['brain']);
+  assert.ok(['voa', 'presidente', 'busts'].every(x => q.problemas.some(y => y.includes(x))) && !q.receita.bonecos[1].acoes[0].alvo);
+  assert.ok(Math.abs(q.receita.bonecos[0].x - q.receita.bonecos[1].x) >= 18, 'um boneco não fica em cima do outro'); assert.strictEqual(q.receita.bonecos[0].entra, 'ja_esta', 'a capa já tem alguém');
+  assert.ok(pt.GENTE.test('grinning-face') && pt.GENTE.test('woman-scientist') && !pt.GENTE.test('dog-face') && !pt.GENTE.test('full-moon-face') && !pt.GENTE.test('mantelpiece-clock'));
+  const s = pt.conferir({ bonecos: [{ cara: 'rindo', acoes: [{ faz: 'comemora' }, { faz: 'triste' }] }] }, 'Muitas pessoas morreram na guerra.'); assert.strictEqual(s.receita.bonecos[0].cara, 'neutro'); assert.deepStrictEqual(s.receita.bonecos[0].acoes.map(a => a.faz), ['triste']);
+});
+t('palito: ações na hora da palavra, objeto empurrado vai junto, e o catálogo é o mesmo que a página desenha', () => {
+  const pt = require('./palito'), fala = 'Ele empurra a caixa pesada até o outro lado da sala.', w = palavras(fala), linha = [{ tipo: 'gancho', cena: -1, fala, tela: 'Força', ini: 0, dur: 4.6, palavras: w }];
+  const r = pt.conferir({ bonecos: [{ id: 'a', x: 20, acoes: [{ faz: 'empurra', quando: 'empurra', alvo: 'c', para_x: 60 }] }], elementos: [{ id: 'c', peca: 'package', x: 40, tam: 20 }] }, fala, { primeira: true }).receita;
+  const e = pt.preparar(linha, [r])[0].receita, a = e.bonecos[0].acoes[0], m = e.elementos[0].acoes.find(x => x.faz === 'anda');
+  assert.ok(Math.abs(a.em - 0.4) < 0.15, 'na palavra "empurra"'); assert.ok(m && m.em === a.em && m.dura === a.dura && m.para_x > a.para_x); assert.ok(e.bonecos[0].acoes.length > 1, 'não fica parado depois');
+  // quem cai vai para o lado vazio, e quem anda não para em cima do outro
+  const g = pt.preparar(linha, [pt.conferir({ bonecos: [{ id: 'a', x: 20, acoes: [{ faz: 'anda', para_x: 72 }] }, { id: 'b', x: 72, acoes: [{ faz: 'cai' }] }] }, fala, { primeira: true }).receita])[0].receita.bonecos;
+  assert.ok(g[0].acoes[0].para_x <= 56); assert.strictEqual(g[1].acoes[0].lado, -1); assert.strictEqual(pt.preparar(linha, [pt.conferir({ bonecos: [{ id: 'a', x: 40, acoes: [{ faz: 'pensa' }] }, { id: 'b', x: 62, acoes: [{ faz: 'cai' }] }] }, fala).receita])[0].receita.bonecos[1].acoes[0].lado, 1);
+  const win = { PALCO: { CEN: {} }, PALCO_MASCOTES: { polvo: {} } }; new Function('window', fs.readFileSync(path.join(__dirname, 'palito-kit.js'), 'utf8'))(win);
+  assert.deepStrictEqual(win.PALITO.ACOES.slice().sort(), pt.ACOES.slice().sort()); assert.deepStrictEqual(win.PALITO.ACESSORIOS.slice().sort(), pt.ACESSORIOS.slice().sort()); assert.ok(pt.PAPEIS.every(x => win.PALCO.CEN[x]));
+  assert.ok(pal.html(pt.preparar(linha, [r]), { scripts: pt.MODO.scripts }).includes('PALCO_MASCOTES.palito') && !pal.html(pal.prepararCenas(linha, [receitaBoa])).includes('PALCO_MASCOTES.palito'));
+});
+t('palito: alternar segue a lista do config, e refazer mantém a montagem', () => {
+  const pr = require('./producao'), cf = { montagem: 'alternar', alternar: ['palco', 'palito'] }, p = (id, m, d) => ({ id, video: { montagem: m, produzido_em: d } }), n = { id: 'N' };
+  assert.strictEqual(pr.montagemDaVez(cf, n, []), 'palco'); assert.strictEqual(pr.montagemDaVez(cf, n, [p('A', 'palco', '2026-12-28')]), 'palito'); assert.strictEqual(pr.montagemDaVez(cf, n, [p('A', 'palito', '2026-12-28')]), 'palco');
+  assert.strictEqual(pr.montagemDaVez(cf, p('N', 'palito', '2026-12-27'), [p('A', 'palito', '2026-12-28')]), 'palito'); assert.strictEqual(pr.montagemDaVez({ montagem: 'alternar', alternar: ['palito'] }, n, [p('A', 'palito', '2026-12-28')]), 'palito');
+  assert.ok([].concat(cfg.alternar).every(m => ['palco', 'palito', 'animada'].includes(m)), 'config.yml → alternar');
+});
 t('palco: a foto da última cena não pega a volta para o começo do vídeo', () => {
   const cenas = [{ ini: 0, dur: 3 }, { ini: 3, dur: 4 }, { ini: 7, dur: 3.5 }], f = pal.instantesDasFotos(cenas);
   assert.strictEqual(f.length, 9); assert.ok(Math.max(...f) < 10.5 - pal.LOOP, String(f));
@@ -2069,3 +2098,11 @@ async function testeYoutubeDireto() {
   assert.ok(col.length === 1 && col[0].direto && col[0].rede === 'youtube');
   n++; console.log('✅ YouTube direto: API primeiro, uma vez só; API recusou → Buffer; Buffer recusou → pacote à mão');
 }
+// diretor do palito com IA de mentira: resposta boa entra, resposta quebrada cai na reserva sem derrubar
+(async () => {
+  const pt = require('./palito'), rot = { titulo: 'T', cenas: [{ fala: 'Você boceja sempre.', tela: 'Bocejo' }, { fala: 'O amigo boceja também.', tela: 'Amigo' }] }, b = q => ({ bonecos: [{ id: 'a', x: 30, acoes: [{ faz: 'boceja', quando: q }] }] });
+  let sis = ''; const bom = await pt.dirigir(rot, { perguntar: async x => { sis = x; return { cenas: [b('boceja'), b('amigo')] }; } });
+  assert.ok(bom.relatorio.pedidos === 1 && !bom.relatorio.reserva.length && /BONECOS DE PALITO/.test(sis)); assert.notStrictEqual(bom.receitas[0].passagem, bom.receitas[1].passagem);
+  const ruim = await pt.dirigir(rot, { perguntar: async () => { throw new Error('fora do ar'); } }); assert.ok(ruim.relatorio.erro && ruim.receitas.every(x => x.bonecos.length));
+  console.log('✅ palito: diretor aceita a receita boa e não cai com a IA fora do ar');
+})().catch(e => { console.error('❌ palito (diretor):', e); process.exitCode = 1; });
