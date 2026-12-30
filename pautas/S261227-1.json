@@ -183,6 +183,10 @@
     {
       "ts": "2026-12-28T22:01:24.987Z",
       "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2026-12-30T12:58:16.393Z",
+      "acao": "youtube marcado para envio direto (API)"
     }
   ],
   "revisor": {
@@ -286,5 +290,8 @@
       "conta": "canal.sabia.nao",
       "criado_em": "2026-12-28T22:01:24.987Z"
     }
+  },
+  "youtube_pendente": {
+    "quando": "2026-12-30T22:00:00.000Z"
   }
 }
