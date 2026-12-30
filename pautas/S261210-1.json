@@ -223,6 +223,10 @@
     {
       "ts": "2026-12-19T13:21:51.756Z",
       "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-30T13:02:14.303Z",
+      "acao": "youtube: vídeo de arquivo marcado para 2027-01-02T17:30:00.000Z (não tinha saído pelo Buffer)"
     }
   ],
   "revisor": {
@@ -306,12 +310,6 @@
       "quando": "2026-12-19T13:00:00.000Z",
       "conta": "canal.sabia.nao",
       "criado_em": "2026-12-17T13:22:10.554Z"
-    },
-    "youtube": {
-      "id": "6b23e203eec4f32944cd004e",
-      "quando": "2026-12-19T13:00:00.000Z",
-      "conta": "Canal Sabia Não",
-      "criado_em": "2026-12-17T13:22:11.377Z"
     }
   },
   "redes": {
@@ -325,5 +323,8 @@
       "permalink": "https://www.instagram.com/reel/DhIbFelo_On/",
       "quando": "2026-12-19T13:21:45+0000"
     }
+  },
+  "youtube_pendente": {
+    "quando": "2027-01-02T17:30:00.000Z"
   }
 }

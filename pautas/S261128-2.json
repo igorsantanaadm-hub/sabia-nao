@@ -193,6 +193,10 @@
     {
       "ts": "2026-11-29T15:00:54.407Z",
       "acao": "publicado no facebook"
+    },
+    {
+      "ts": "2026-12-30T13:02:14.306Z",
+      "acao": "youtube: vídeo de arquivo marcado para 2027-01-07T17:30:00.000Z (não tinha saído pelo Buffer)"
     }
   ],
   "telegram_msg": 221,
@@ -238,12 +242,6 @@
       "quando": "2026-11-29T15:00:00.000Z",
       "conta": "canal.sabia.nao",
       "criado_em": "2026-11-28T11:24:02.108Z"
-    },
-    "youtube": {
-      "id": "6b0ab9d2e897dadb1d77ce4a",
-      "quando": "2026-11-29T15:00:00.000Z",
-      "conta": "Canal Sabia Não",
-      "criado_em": "2026-11-28T11:24:02.778Z"
     }
   },
   "redes": {
@@ -253,5 +251,8 @@
       "quando": "2026-11-29T15:00:54.407Z"
     }
   },
-  "falhas_publicacao": 0
+  "falhas_publicacao": 0,
+  "youtube_pendente": {
+    "quando": "2027-01-07T17:30:00.000Z"
+  }
 }
