@@ -449,3 +449,4 @@
 {"video_id":"S261230-2","data":"2026-12-30T18:28:34.954Z","status":"aprovado","titulo":"O coração incrível do beija-flor","duracao":36.1,"categoria":"animais"}
 {"video_id":"S261230-1","data":"2026-12-30T18:35:07.488Z","status":"aguardando_aprovacao","categoria":"objetos do dia a dia","duracao":29.233333,"gancho":"A camisa feminina tem botão do lado errado.","titulo":"Por que o botão da camisa feminina é na esquerda?","cenas":4,"imagens":0,"minutos_producao":5.1,"trilha":"propria-curioso.mp3"}
 {"video_id":"S261230-1","data":"2026-12-30T18:35:07.499Z","status":"aprovado","titulo":"Por que o botão da camisa feminina é na esquerda?","duracao":29.233333,"categoria":"objetos do dia a dia"}
+{"video_id":"S261230-2","data":"2026-12-30T18:35:37.215Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2027-01-01T13:00:00.000Z","titulo":"O coração incrível do beija-flor"}
