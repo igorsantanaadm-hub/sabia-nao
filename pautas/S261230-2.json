@@ -1,7 +1,7 @@
 {
   "id": "S261230-2",
   "criada_em": "2026-12-30T17:58:30.072Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "Batimentos cardíacos do beija-flor",
   "categoria": "animais",
   "nota": 10,
@@ -193,6 +193,18 @@
     {
       "ts": "2026-12-30T18:07:14.801Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-30T18:28:34.943Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-30T18:28:34.954Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-30T18:28:34.957Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -214,5 +226,76 @@
     "vez": 1
   },
   "aprovada_em": "2026-12-30T18:07:14.801Z",
-  "producao_pedida": "2026-12-30T18:07:14.801Z"
+  "producao_pedida": "2026-12-30T18:07:14.801Z",
+  "serie_numero": 22,
+  "video": {
+    "produzido_em": "2026-12-30T18:28:34.943Z",
+    "duracao": 36.1,
+    "tamanho_mb": 8.5,
+    "file_id": "BAACAgEAAxkDAAICf2s1TVKtElK9fzDDbq6OE7CFeS6jAAJ8DQACdnypRa4Dj_qUc1g7PQQ",
+    "telegram_msg": 639,
+    "prompts": [
+      "O beija-flor paira no ar enquanto um contador dispara até 1200 batidas por minuto ao lado de uma flor.",
+      "Uma balança compara o beija-flor com um leão, mostrando o troféu de maior proporção cardíaca.",
+      "Um gráfico de barras claro contrasta os 2,5% do coração com o resto do corpo do beija-flor ao lado.",
+      "Um termômetro sobe ao máximo mostrando a frequência cardíaca extrema do beija-flor.",
+      "O beija-flor atravessa o vento velozmente enquanto um gráfico indica a máxima de 1260.",
+      "O beija-flor se alimenta do néctar de uma flor verdadeira enquanto uma ampulheta marca o ritmo frequente.",
+      "O beija-flor se expande e solta faíscas de energia ao lado de uma bateria completamente carregada."
+    ],
+    "minutos_producao": 10,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-descoberta.mp3",
+      "id": "propria-descoberta",
+      "titulo": "Sabia Não? — descoberta",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "floresta",
+      "sugestoes": [
+        "a hummingbird hovering near a bright flower",
+        "a hummingbird perched on a small tree branch",
+        "a hummingbird sitting on a green leaf",
+        "a hummingbird drinking nectar from a red flower",
+        "a hummingbird flying fast near a green bush",
+        "a hummingbird hovering near a yellow flower",
+        ""
+      ],
+      "ideias": [
+        "O beija-flor paira no ar enquanto um contador dispara até 1200 batidas por minuto ao lado de uma flor.",
+        "Uma balança compara o beija-flor com um leão, mostrando o troféu de maior proporção cardíaca.",
+        "Um gráfico de barras claro contrasta os 2,5% do coração com o resto do corpo do beija-flor ao lado.",
+        "Um termômetro sobe ao máximo mostrando a frequência cardíaca extrema do beija-flor.",
+        "O beija-flor atravessa o vento velozmente enquanto um gráfico indica a máxima de 1260.",
+        "O beija-flor se alimenta do néctar de uma flor verdadeira enquanto uma ampulheta marca o ritmo frequente.",
+        "O beija-flor se expande e solta faíscas de energia ao lado de uma bateria completamente carregada."
+      ],
+      "notas": [
+        9,
+        9,
+        5,
+        8,
+        9,
+        4,
+        5
+      ],
+      "pedidos_ia": 3
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-30T18:28:34.954Z"
+  },
+  "mensagens": [
+    639
+  ]
 }
