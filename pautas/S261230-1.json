@@ -1,7 +1,7 @@
 {
   "id": "S261230-1",
   "criada_em": "2026-12-30T17:58:30.072Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "Botões em camisas femininas",
   "categoria": "objetos do dia a dia",
   "nota": 10,
@@ -189,6 +189,18 @@
     {
       "ts": "2026-12-30T18:16:59.406Z",
       "acao": "revisor: refazer vídeo (no vídeo: Na parte 2, a imagem mostra uma blusa sem nenhum botão visível. · no vídeo: Na parte 4, a imagem mostra apenas uma rainha e uma pessoa, sem )"
+    },
+    {
+      "ts": "2026-12-30T18:35:07.487Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-30T18:35:07.499Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-30T18:35:07.502Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -222,5 +234,71 @@
       "cena 4: a human hand holding a button on a piece of fabric, close up"
     ],
     "sem_acervo": false
-  }
+  },
+  "video": {
+    "produzido_em": "2026-12-30T18:35:07.487Z",
+    "duracao": 29.233333,
+    "tamanho_mb": 7.3,
+    "file_id": "BAACAgEAAxkDAAICgGs1TtpzG1KgIAVXQdQ8d21bm9meAAJ9DQACdnypRRgMb1c3-2HdPQQ",
+    "telegram_msg": 640,
+    "prompts": [
+      "Uma blusa feminina aparece no centro da tela enquanto um indicador aponta para o lado esquerdo onde ficam os botões.",
+      "Uma camisa feminina e uma masculina aparecem juntas enquanto a opinião pública imagina que são iguais.",
+      "Uma blusa grande no centro recebe um indicador apontando exatamente para a sua borda esquerda.",
+      "Uma coroa simboliza a riqueza da nobreza enquanto a mulher nobre é vestida por uma criada.",
+      "A criada se aproxima da nobre para ajustar os botões do lado esquerdo com a mão destra.",
+      "Olhos atentos analisam a roupa para verificar a presença do botão do lado esquerdo."
+    ],
+    "minutos_producao": 5.1,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-curioso.mp3",
+      "id": "propria-curioso",
+      "titulo": "Sabia Não? — curioso",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "pizzicato na ponta dos pés + marimba (104 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.203Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "cidade",
+      "sugestoes": [
+        "a classic woman shirt hanging on a hanger, close up, neutral background",
+        "a classic woman shirt and a classic man shirt hanging side by side, distinct and well separated",
+        "a close up of buttons on the left side of a classic woman shirt",
+        "a historic interior room with a classic woman dress on a wooden mannequin",
+        "a human hand holding a button on a piece of fabric, close up",
+        ""
+      ],
+      "ideias": [
+        "Uma blusa feminina aparece no centro da tela enquanto um indicador aponta para o lado esquerdo onde ficam os botões.",
+        "Uma camisa feminina e uma masculina aparecem juntas enquanto a opinião pública imagina que são iguais.",
+        "Uma blusa grande no centro recebe um indicador apontando exatamente para a sua borda esquerda.",
+        "Uma coroa simboliza a riqueza da nobreza enquanto a mulher nobre é vestida por uma criada.",
+        "A criada se aproxima da nobre para ajustar os botões do lado esquerdo com a mão destra.",
+        "Olhos atentos analisam a roupa para verificar a presença do botão do lado esquerdo."
+      ],
+      "notas": [
+        8,
+        8,
+        5,
+        8,
+        4,
+        7
+      ],
+      "pedidos_ia": 3
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-30T18:35:07.499Z"
+  },
+  "mensagens": [
+    640
+  ]
 }
