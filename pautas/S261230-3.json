@@ -1,0 +1,198 @@
+{
+  "id": "S261230-3",
+  "criada_em": "2026-12-30T17:58:30.072Z",
+  "status": "guardada",
+  "tema": "A maior árvore genealógica de abelhas sem ferrão no Brasil",
+  "categoria": "Brasil",
+  "nota": 9,
+  "ideia": {
+    "tema": "A maior árvore genealógica de abelhas sem ferrão no Brasil",
+    "categoria": "Brasil",
+    "fato": "O Brasil abriga mais de 300 espécies descritas de abelhas nativas sem ferrão (como a jataí e a uruçu), cujas colônias armazenam mel em potes de cerume formados por cera e resina vegetal, e não em favos hexagonais verticais tradicionais.",
+    "por_que_surpreende": "Muitos brasileiros associam abelhas apenas ao modelo europeu com ferrão e favos padronizados, desconhecendo a imensa biodiversidade e arquitetura interna das nossas nativas.",
+    "busca": "abelhas sem ferrao meliponine brazil cerume pots",
+    "nota_surpresa": 8,
+    "nota_visual": 9,
+    "nota_checavel": 10,
+    "sugestao_do_dono": false,
+    "nota": 9
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O Brasil abriga centenas de espécies de abelhas nativas sem ferrão, cujas colônias armazenam mel em potes de cerume formados por cera e resina vegetal, em vez de favos hexagonais.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3,
+          4
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "As abelhas nativas sem ferrão possuem o ferrão atrofiado e não oferecem riscos aos seres humanos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          4
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "O cerume utilizado para construir os potes de armazenamento é uma mistura de cera produzida pelas abelhas e resinas vegetais coletadas.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          4
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O Brasil abriga centenas de espécies de abelhas nativas sem ferrão (como a jataí e a uruçu), cujas colônias armazenam mel em potes de cerume formados por cera e resina vegetal, e não em favos hexagonais tradicionais.",
+    "ressalvas": "A quantidade exata de \"mais de 300 espécies\" não foi especificada pelas fontes, que citam apenas \"centenas de espécies\".",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente confirmado pelas fontes, que comprovam a existência de centenas de espécies no Brasil, o armazenamento em potes de cerume (cera e resina) e a ausência de favos hexagonais tradicionais para essas abelhas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Como as Abelhas Sem Ferrão Produzem Mel? Do Néctar aos Potes de Cerume | Meliponário Lançoni",
+      "url": "https://meliponariolanconi.com.br/como-as-abelhas-produzem-mel-um-processo-fascinante",
+      "dominio": "meliponariolanconi.com.br",
+      "trecho": "Como as Abelhas Sem Ferrão Produzem Mel? Do Néctar aos Potes de Cerume Diferentemente do que acontece com a abelha-europeia (Apis mellifera), as abelhas sem ferrão armazenam seu mel principalmente em pequenos potes feitos de cerume, uma mistura de cera e resinas vegetais. Neste artigo, vamos conhecer cada etapa desse processo e entender por que o mel produzido por espécies como Jataí, Mandaçaia e Mandaguari apresenta características próprias. [...] 3. Como o néctar se transforma em mel? Portanto, a formação do mel não acontece de uma só vez: é resultado de diferentes processos realizados pelas abelhas ao longo do tempo. 4. Os potes de cerume: onde o mel é armazenado Uma das características mais interessantes das abelhas sem ferrão é a forma como elas armazenam seus alimentos. Em vez de utilizar os favos hexagonais de cera típicos da abelha Apis mellifera, muitas espécies de abelhas nativ",
+      "completo": "Meliponário Lançoni logoMeliponário Lançoni logo Como as Abelhas Sem Ferrão Produzem Mel? Do Néctar aos Potes de Cerume Descubra como as abelhas nativas sem ferrão coletam o néctar, transformam esse recurso em mel e armazenam o alimento em potes de cerume. Conheça cada etapa desse processo fascinante. MEL E PRODUTOS DAS ABELHAS André Lançoni 1/20/20257 min read Abelhas sem ferrão trabalhando nos potes de cerume onde armazenam o melAbelhas sem ferrão trabalhando nos potes de cerume onde armazenam o mel O mel é um dos produtos mais conhecidos das abelhas, mas você já parou para pensar em como ele é produzido? No caso das abelhas nativas sem ferrão, esse processo envolve coleta de néctar, transformação por enzimas, redução da umidade e armazenamento em estruturas especiais construídas dentro da colônia. Diferentemente do que acontece com a abelha-europeia ( Apis mellifera ), as abelhas sem ferrão armazenam seu mel principalmente em pequenos potes feitos de cerume, uma mistura de cera e resinas vegetais. Neste artigo, vamos conhecer cada etapa desse processo e entender por que o mel produzido por espécies como Jataí, Mandaçaia e Mandaguari apresenta características próprias. 1. Tudo começa com a coleta do néctar A produção do mel começa quando as abelhas operárias saem da colônia em busca de alimento nas flores. O néctar é um líquido açucarado produzido pelas plantas e representa uma importante fonte de energia para as abelhas. Ao visitar diferentes flores, as operárias utilizam suas peças bucais para retirar esse líquido e armazená-lo em uma estrutura interna chamada vesícula melífera. Durante as visitas às flores, as abelhas também podem transportar grãos de pólen, contribuindo para a polinização das plantas. A quantidade e a composição do néctar variam conforme a espécie vegetal, a época do ano e as condições ambientais. Por isso, a disponibilidade de flores influencia diretamente a produção de mel de uma colônia. 2. O transporte do néctar até a colônia Depois de coletar o néctar, a abelha retorna ao ninho transportando o líquido em sua vesícula melífera. Essa estrutura funciona como uma espécie de bolsa de transporte, permitindo que o alimento seja levado até a colônia sem ser imediatamente encaminhado ao sistema digestivo utilizado para a alimentação da própria abelha. Durante o processo, o néctar entra em contato com substâncias produzidas pelas abelhas, incluindo enzimas que participam da transformação dos açúcares. Ao chegar ao ninho, o alimento pode ser transferido entre operárias e passa por novas etapas de processamento. 3. Como o néctar se transforma em mel? O néctar recém-coletado ainda não apresenta todas as características do mel maduro. Ele contém água e diferentes açúcares, principalmente sacarose, glicose e frutose. Durante o processamento, as abelhas adicionam enzimas que ajudam a modificar sua composição. Uma dessas enzimas é a invertase, que participa da quebra da sacarose em açúcares mais simples, como glicose e frutose. Além das transformações químicas, ocorre uma redução da quantidade de água presente no alimento. Esse processo contribui para concentrar os açúcares e desenvolver as características do mel. Nas abelhas sem ferrão, a maturação também pode envolver a participação de microrganismos presentes no ambiente da colônia. A importância e a participação desses microrganismos podem variar conforme a espécie e as condições de armazenamento. Portanto, a formação do mel não acontece de uma só vez: é resultado de diferentes processos realizados pelas abelhas ao longo do tempo. 4. Os potes de cerume: onde o mel é armazenado Uma das características mais interessantes das abelhas sem ferrão é a forma como elas armazenam seus alimentos. Em vez de utilizar os favos hexagonais de cera típicos da abelha Apis mellifera , muitas espécies de abelhas nativas guardam o mel em potes arredondados construídos com cerume. O cerume é formado pela combinação de cera produzida pelas abelhas com resinas vegetais coletadas no am"
+    },
+    {
+      "n": 2,
+      "titulo": "https://pdfs.semanticscholar.org/588a/2698f349f30ecf63a66ae665f088d4ccab24.pdf",
+      "url": "https://pdfs.semanticscholar.org/588a/2698f349f30ecf63a66ae665f088d4ccab24.pdf",
+      "dominio": "pdfs.semanticscholar.org",
+      "trecho": "O samburá é o pólen armazenado em potes de cerume construído pelas abelhas sem ferrão para estocagem de alimentos, conhecido como “pólen de pote” é um produto fermentado, rico em nutrientes, oriundo da meliponicultura, atividade tradicional e milenar que consiste na criação racional de abelhas sem ferrão, atividade econômica e sustentável (Francisco et al., 2016). [...] Este material armazenado pelas abelhas sociais sem ferrão em potes construídos de cerume que passam por transformações físico-química e biológica (Alves & Santos, 2018; Nogueira Neto, 1997). Samburá, o que é? As abelhas visitam as flores para a coleta do pólen de acordo com suas necessidades nutricionais. Durante a visitação de flor em flor, o pólen fica grudado nos pêlos do corpo das abelhas no momento do contato com os estames. Após a coleta são escovados com os pentes tibiais. [...] As enzimas salivares digerem os grân",
+      "completo": "https://doi.org/10.31533/pubvet.v15n12a979.1-8 PUBVET v.15, n.12, a979, p.1-8, Dez., 2021 Samburá: O alimento fermentado das abelhas sem ferrão na sua mesa Jonival Santos Nascimento Mendonça Neto1 , Ney Tiago Bezerra Xavier1 , Adcléia Pereira Pires2 , Brena Peleja Vinholte3 , Andria Tavares Galvão4 1Acadêmico do Curso de Medicina veterinária, Universidade da Amazônia – Unama. Santarém-PA. Brasil. 2Mestranda em Ciências Ambientais, Instituto de Engenharia e Geociências, Programa de Pós-graduação em Recursos Naturais da Amazônia, Universidade Federal do Oeste do Pará. 3Professora da Universidade da Amazônia, Departamento de Medicina Veterinária. Santarém – PA, Brasil. 4Graduada em Zootecnia, Universidade Federal do Oeste do Pará, Santarém, Pará. Autor para correspondência, E-mail: jonivalmendonca@gmail.com Resumo. As abelhas sem ferrão estocam os alimentos de interesse como: mel e samburá, uma estratégia que as abelhas utilizam para aproveitar as épocas de florada, disponibilidade do néctar e pólen, e assim é possível garantir alimentos para toda a colônia, permitindo a produção, reprodução e sobrevivência das colônias em períodos de escassez. As informações sobre a composição, qualidade e consumo do samburá ainda são poucas comparadas ao pólen de Apis mellífera. Desta forma, o objetivo deste estudo foi realizar uma pesquisa dos estudos relacionados às propriedades físico-química e biológicas do samburá, produto das abelhas sem ferrão. A metodologia dotada para realizar a revisão baseou-se em busca de publicações em: E-Books Backlist, capítulos de livro, artigos científicos. A pesquisa foi realizada com base nos dados da Web of Science, Science Direct, Scientific Electronic Library Online, Google Acadêmico e PubMed, assim como em rede social voltada à pesquisa como a Research Gate e sites de vendas do produto. Foram utilizados como palavras-chave: samburá, pão proteico de abelhas, pão-de-abelhas, pólen, pólen armazenado, pólen de abelhas, pólen de abelhas sem ferrão, potes de pólen e produtos da colônia de abelhas nativas. O samburá, pólen de pote ainda não possui uma regulamentação e muito menos a padronização estabelecida pelo Ministério da Agricultura e pecuária – MAPA, sendo um produto comercializado de forma direta, geralmente do meliponicultor ao consumidor e hoje em redes sociais e sites de vendas de algumas empresas da cadeia da meliponicultora. Assim, são necessárias mais pesquisas de sua caracterização por biomas e regiões geográficas, estímulo de políticas públicas para legalizar o produto. As características químicas do samburá favorecem à saúde e bem-estar quando usados continuamente, com alto potencial biológico, atividades antioxidantes, mas ressaltando que ainda necessita de regulamento técnico. Palavras-chave: Pólen, proteínas, segurança alimentar, suplemento alimentar Samburá: The fermented food of stingless bees on your table Abstract. Stingless bees’ stock the foods of interest such as honey and samburá, a strategy that bees use to take advantage of flowering times, availability of nectar and pollen, and thus it is possible to guarantee food for the entire colony, allowing production and reproduction and survival of colonies in periods of scarcity. Information on composition, quality and consumption of samburá is still limited compared to Apis mellifera pollen. Thus, the aim of this study was to carry out a search for studies related to physicochemical and biological properties of samburá, a product of stingless bees. The methodology used to carry out the review was based on the search for publications in: E-Books Backlist, book chapters, scientific articles. The research was conducted in databases from the Web of Science, Science Direct, Scientific Electronic Library Online, Academic Google and Mendonça Neto et al. 2 PUBVET DOI: 10.31533/pubvet.v15n12a979.1-8 PubMed, as well as in a social network dedicated to research such as ResearchGate and product sales sites. Keywords were used as: samburá, bee protein "
+    },
+    {
+      "n": 3,
+      "titulo": "Com mel que pode custar R$ 300, criação de abelha sem ferrão é feita até em armário de apartamento na BA: 'Reprodução fácil' | G1",
+      "url": "https://g1.globo.com/ba/bahia/noticia/2019/09/29/com-mel-que-pode-custar-r-300-criacao-de-abelha-sem-ferrao-e-feita-ate-em-armario-de-apartamento-na-ba-reproducao-facil.ghtml",
+      "dominio": "g1.globo.com",
+      "trecho": "\"Essa especificação de mais água é pela abelha, o homem não tem interferência nisso. E no mel de abelha sem ferrão tem própolis. Tudo que ela faz dentro da colmeia é com cerume \\[cera mais própolis]. Se ela coloca mel em um pote de cerume, o mel absorve o própolis e fica com frações de própolis de forma natural”, explica o meliponicultor. Pedro Viana, 61 anos. Litro do mel da abelha sem ferrão chega a custar R$ 600 — Foto: Lílian Marques/ G1",
+      "completo": "Criação de abelhas sem ferrão ganha espaço na Bahia; litro do mel chega a R$ 300 Criação de abelhas sem ferrão ganha espaço na Bahia; litro do mel chega a R$ 300 Adicione o g1 como Fonte Preferida no Google Adicionar Criar abelhas em casa, no quintal, no apartamento. Sim, isso já é uma realidade em Salvador e em outras cidades baianas, como Mata de São João e São Gonçalo dos Campos. Mas não é uma abelha comum. Chamada de “abelha social” ou do bem, ela tem o ferrão atrofiado e não oferece riscos ao ser humano. Além disso, é nativa do Brasil. A mais comum das abelhas deste tipo, apelidadas de sem ferrão, é a uruçu. O mel produzido por ela tem encantado os produtores (meliponicultores), consumidores e chefs de cozinha. Na Bahia, o litro chega a custar R$ 300, dez vezes mais do que o mel comum, que pode ser encontrado a preços entre R$ 30 e R$ 50 (o litro). O motivo? Elas estão na lista de animais em risco de extinção na natureza. Portanto, são raras, o que torna o que é produzido por elas bem valorizado. Com 28% de água na composição, 10% a mais do que o comum, o mel produzido pela abelha sem ferrão é mais fluido, mais claro e tem uma leve acidez. \"Essa especificação de mais água é pela abelha, o homem não tem interferência nisso. E no mel de abelha sem ferrão tem própolis. Tudo que ela faz dentro da colmeia é com cerume \\[cera mais própolis]. Se ela coloca mel em um pote de cerume, o mel absorve o própolis e fica com frações de própolis de forma natural”, explica o meliponicultor. Pedro Viana, 61 anos. Litro do mel da abelha sem ferrão chega a custar R$ 600 — Foto: Lílian Marques/ G1 Pedro, já foi petroquímico, representante comercial e empresário, mas há dez anos se dedica às abelhas. Ele tem criações no apartamento em que mora, no bairro de Boa Viagem, em Salvador, e em um sítio na Costa do Sauípe, no litoral norte baiano. \"\\[Quando comecei] comprei quatro matrizes. Depois que você domina, que tem conhecimento, a reprodução é muito fácil. Uma você consegue, de setembro a maio, fazer 15 novas caixas. Você faz quatro divisões nesse período e de uma caixa você faz 15. As abelhas são meu novo desafio\", diz o meliponicultor, que produz cerca de 200 litros de mel por ano. Pedro Viana \\[de camiseta amarela] no meliponário em Sauípe, litoral norte da Bahia — Foto: Pedro Viana/ Arquivo Pessoal Viana detalha as características do mel da abelha sem ferrão que despertaram o interesse dos chefs da chamada alta gastronomia. “Por ele conter mais água, propicia a fermentação. Mas a fermentação não evolui até a desmaturação, apodrecimento, algo que venha a desqualificar o produto. Quando ele fica fermentado, acrescenta outro sabor ao mel. E isso deixou os chefes da gastronomia encantados com as possibilidades de combinações que podem fazer nos pratos, sobremesas, drinks e tudo mais. Além disso, é um produto artesanal. Não existe, no Brasil, em escala industrial, ainda\", disse. Manteiga de mel de uruçu é servida em uma entra com pães, no restaurante do chef Ricardo Silva, em Salvador — Foto: Ricardo Silva/ Arquivo Pessoal O produto já é usado em restaurantes da capital baiana e de outros lugares do país. O chef de cozinha Ricardo Silva, do restaurante Carvão, em Salvador, usa o mel da uruçu no estabelecimento dele e diz que o produto é muito apreciado pelos clientes. O chef criou uma manteiga de mel de uruçu, que é servida em uma entrada com pães, e também usa o produto em drinks e refeições. “Primeiro, uso pela valorização da história das abelhas nativas. A abelha africana foi introduzida aqui no Brasil. Claro que se o mel \\[da abelha sem ferrão] não fosse muito bom a gente não usaria. Ele tem um sabor diferente, dulçor diferente, são sensações diferentes do mel comum”, disse o chef, que mantém o mel comum em outras receitas. Abelha sem ferrão da espécie jataí 'vigiando' colmeia — Foto: Lílian Marques/ G1 Ricardo contou que cria abelha sem ferrão no próprio restaurante, que fica no bairro de Ondina. Ele escolheu a espécie jataí, que também é b"
+    },
+    {
+      "n": 4,
+      "titulo": "Mel de abelha sem ferrão: o que é e por que é diferente - Supramel",
+      "url": "https://supramel.com.br/mel-de-abelha-sem-ferrao",
+      "dominio": "supramel.com.br",
+      "trecho": "Mel de abelha sem ferrão: o que é e por que é diferente O que é abelha sem ferrão As abelhas sem ferrão (meliponíneos) são abelhas nativas das regiões tropicais, e o Brasil tem centenas de espécies. O ferrão delas é atrofiado: elas não ferroam. Para se defender, no máximo mordem ou grudam no cabelo. A criação dessas abelhas tem nome próprio: meliponicultura. [...] O mel que você encontra no mercado, inclusive o da nossa loja, vem de outra abelha: a Apis mellifera, a abelha com ferrão, trazida ao Brasil e criada em caixas de apicultura no país inteiro. As duas guardam o mel de jeitos diferentes. A Apis constrói favos de alvéolos hexagonais. A abelha sem ferrão guarda o mel em potes de cerume, pequenas bolsas feitas de cera misturada com resina. Só esse detalhe já muda a colheita, a quantidade e o preço.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Abelhas sem ferrão: 5 curiosidades sobre as espécies que vivem na UPF - UPF | Universidade de Passo Fundo",
+      "url": "https://www.upf.br/noticia/abelhas-sem-ferrao-5-curiosidades-sobre-as-especies-que-vivem-na-upf",
+      "dominio": "upf.br",
+      "trecho": "Enquanto abelhas com ferrão (melíferas) armazenam o mel em favos, construídos no sentido vertical, as melíponas constroem potes para armazenar o pólen e o mel, feitos horizontalmente. “É uma característica biológica das melíponas construir ninhos de formatos irregulares e diferenciados em cada espécie e é a entrada que projetam que as caracterizam. Pode ser um simples tubo, construído de cerume, por onde elas entram e saem e onde as abelhas guardiãs ficam de prontidão. [...] Dentro dos ninhos, os alimentos utilizados pelas abelhas (pólen e néctar) são guardados nestes potes redondos ou ovais, feitos de cerume. “Pólen e néctar, geralmente, são armazenados em potes separados, mas há espécies que misturam os dois em um mesmo pote. E também podem ter forma diferente, sendo que os potes de pólen são cilíndricos e bem maiores que os de néctar, que são esféricos”, destaca Gessi. 3) Comunicam-se",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Como Tirar Mel de Abelha Sem Ferrão: Guia Prático",
+      "url": "https://apiculturar.com.br/blog/como-tirar-mel-abelha-sem-ferrao-jatai-mandacaia-urucu",
+      "dominio": "apiculturar.com.br",
+      "trecho": "Resposta Rápida: Colheita de Mel em Meliponíneos Ponto Resposta prática --- --- Higiene mínima Luvas limpas, utensílios sanitizados, frasco de vidro seco e tampado Maior risco Abrir demais, furar cria, deixar mel exposto e atrair forídeos Diferença de Apis Não há melgueira de favo para centrifugar; o mel fica em potes de cerume Umidade Costuma ser mais alta que no mel de Apis; meça e envase rápido [...] Se a sua dúvida é colheita de Apis mellifera com melgueira, quadro e extrator, use o guia de como colher mel. Aqui o foco é mel de abelha sem ferrão. Por Que Não Se Tira Mel de Jataí Como de Apis Em Apis mellifera, as operárias armazenam mel em favos de cera que o apicultor leva à casa do mel, desopercula e centrifuga. Em meliponíneos, o mel fica em potes de cerume ao redor da área de cria. Esses potes são frágeis, irregulares e misturados a pólen, batume e estruturas delicadas. [...] Pas",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "A abelha brasileira guarda mel sem favo!",
+    "gancho_tela": "Mel sem favo",
+    "assunto_visual": "a stingless bee",
+    "gancho_imagem_prompt": "a stingless bee resting on a green leaf",
+    "cenas": [
+      {
+        "fala": "O Brasil abriga centenas de espécies de abelhas nativas sem ferrão.",
+        "tela": "Centenas de espécies no Brasil",
+        "imagem_prompt": "a close up of a stingless bee on a flower"
+      },
+      {
+        "fala": "Elas têm o ferrão atrofiado e não oferecem riscos aos seres humanos.",
+        "tela": "Ferrão atrofiado e sem risco",
+        "imagem_prompt": "a small stingless bee on a wooden surface"
+      },
+      {
+        "fala": "Por isso, as colônias armazenam mel em potes de cerume em vez de favos hexagonais.",
+        "tela": "Potes de cerume",
+        "imagem_prompt": "small pots made of dark cerumen wax containing honey"
+      },
+      {
+        "fala": "O cerume é uma mistura de cera produzida pelas abelhas e resinas vegetais coletadas.",
+        "tela": "Cera e resina vegetal",
+        "imagem_prompt": "a close up of dark brown cerumen wax texture"
+      }
+    ],
+    "fechamento_fala": "Você já conhecia *essas* abelhas?",
+    "fechamento_tela": "Essas abelhas",
+    "titulo": "Como abelhas sem ferrão guardam o mel no Brasil",
+    "descricao": "O Brasil abriga centenas de espécies de abelhas nativas sem ferrão que guardam mel em potes de cerume e não em favos.",
+    "pergunta": "Você já viu um pote de cerume de perto? 👇",
+    "hashtags": [
+      "abelhas",
+      "brasil",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "O Brasil abriga centenas de espécies de abelhas nativas sem ferrão que guardam mel em potes de cerume e não em favos.\n\nFontes:\n• meliponariolanconi.com.br — https://meliponariolanconi.com.br/como-as-abelhas-produzem-mel-um-processo-fascinante\n• g1.globo.com — https://g1.globo.com/ba/bahia/noticia/2019/09/29/com-mel-que-pode-custar-r-300-criacao-de-abelha-sem-ferrao-e-feita-ate-em-armario-de-apartamento-na-ba-reproducao-facil.ghtml\n• supramel.com.br — https://supramel.com.br/mel-de-abelha-sem-ferrao\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#abelhas #brasil #curiosidades",
+    "serie": "Arquivo Brasil"
+  },
+  "duracao_estimada": 27,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-30T17:58:30.072Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-30T18:05:06.183Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- fala com c"
+    },
+    {
+      "ts": "2026-12-30T18:07:01.730Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- revisor: g"
+    },
+    {
+      "ts": "2026-12-30T18:07:14.799Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-30T18:07:14.802Z",
+      "acao": "guardada"
+    },
+    {
+      "ts": "2026-12-30T18:07:14.802Z",
+      "acao": "guardada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 2,
+    "em": "2026-12-30T18:07:14.799Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-30T18:07:14.799Z",
+    "vez": 1
+  }
+}

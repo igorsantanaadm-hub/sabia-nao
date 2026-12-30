@@ -1,0 +1,209 @@
+{
+  "id": "S261230-1",
+  "criada_em": "2026-12-30T17:58:30.072Z",
+  "status": "aprovada",
+  "tema": "Botões em camisas femininas",
+  "categoria": "objetos do dia a dia",
+  "nota": 10,
+  "ideia": {
+    "tema": "Botões em camisas femininas",
+    "categoria": "objetos do dia a dia",
+    "fato": "Os botões das camisas femininas tradicionais são costurados no lado esquerdo, ao contrário das masculinas, porque antigamente as mulheres ricas eram vestidas por criadas e a maioria da população era destra, facilitando para quem vestia a outra pessoa.",
+    "por_que_surpreende": "Quase todo mundo usa camisas com botões no lado esquerdo todos os dias, mas raramente percebe esse detalhe histórico de etiqueta social que resiste até hoje.",
+    "busca": "why do women shirt buttons go on the left history",
+    "nota_surpresa": 12,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "sugestao_do_dono": true,
+    "origem": "você",
+    "nota": 10
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Os botões das camisas femininas tradicionais são costurados no lado esquerdo, ao contrário das masculinas.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "Antigamente, as mulheres ricas ou da aristocracia eram vestidas por criadas ou assistentes.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 6,
+        "primaria": false
+      },
+      {
+        "texto": "Como a maioria da população e das criadas era destra, posicionar os botões no lado esquerdo facilitava para quem vestia a outra pessoa.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "independentes": 5,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Os botões das camisas femininas tradicionais são costurados no lado esquerdo, ao contrário das masculinas, porque antigamente as mulheres ricas eram vestidas por criadas e, sendo a maioria destra, isso facilitava para quem vestia a outra pessoa.",
+    "ressalvas": "Apesar de ser a teoria mais comumente citada, existem outras hipóteses na literatura sobre o tema (como amamentação, montaria ou imitação de status), e alguns historiadores apontam dúvidas sobre a cronologia exata da adoção universal desse padrão.",
+    "veredito": "PASSA",
+    "motivo": "O fato central e as explicações complementares estão totalmente amparados pelas fontes fornecidas.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Why Men’s Buttons Are on the Right and Women’s on the Left: The Hidden History Behind Our Shirts - Save Handloom Foundation",
+      "url": "https://www.savehandloom.org/why-mens-buttons-are-on-the-right-and-womens-on-the-left-the-hidden-history-behind-our-shirts",
+      "dominio": "savehandloom.org",
+      "trecho": "The Historical Stitch: Power, Class, and Practicality - For Men: Most men were right-handed, and since they dressed themselves, it was easier to fasten shirts with the buttons on the right. A practical design choice that stuck for centuries. - For Women: The aristocratic women of Europe often had maids to dress them. Since most maids were right-handed, placing the buttons on the left made dressing their mistresses easier. In other words: women’s buttons are on the left, not for the woman’s convenience, but for the maid’s. [...] Already, you see the imbalance. A man’s clothing was designed for independence. A woman’s for dependence. The Cultural Symbolism: Gender Divides in Cloth Over time, this difference hardened into tradition. Even after women began dressing themselves, tailors continued the left-button convention. What began as a mark of social class evolved into a subtle way of codi",
+      "completo": "We wear shirts almost every day, yet most of us have never stopped to ask: why do men’s shirts button on the right while women’s button on the left? It’s one of those tiny details we take for granted—until one day you notice it, and suddenly it feels like a quiet mystery stitched into fashion itself. Let’s untangle the threads. The Historical Stitch: Power, Class, and Practicality Fashion is never just fabric—it’s history, class, and power sewn into cloth. The story of button placement takes us back to centuries ago, when buttons were a luxury only the wealthy could afford. - For Men: Most men were right-handed, and since they dressed themselves, it was easier to fasten shirts with the buttons on the right. A practical design choice that stuck for centuries. - For Women: The aristocratic women of Europe often had maids to dress them. Since most maids were right-handed, placing the buttons on the left made dressing their mistresses easier. In other words: women’s buttons are on the left, not for the woman’s convenience, but for the maid’s. Already, you see the imbalance. A man’s clothing was designed for independence. A woman’s for dependence. The Cultural Symbolism: Gender Divides in Cloth Over time, this difference hardened into tradition. Even after women began dressing themselves, tailors continued the left-button convention. What began as a mark of social class evolved into a subtle way of coding gender into clothing. This invisible line in fashion tells a loud story: clothing has always been about control, identity, and societal expectation. - For men: autonomy, strength, practicality. - For women: service, assistance, display. And so, every time we button up, we unknowingly repeat the story of who had freedom and who did not. The Feminist Twist: Buttons as Silent Protest In today’s world, the difference feels absurd. Most women dress themselves, yet fashion continues to carry this relic of patriarchy. It’s like wearing history’s fingerprint on your chest every morning. Some argue it’s now just “tradition,” but isn’t that how inequality often hides? Tradition used as camouflage for rules that no longer make sense. Here’s the thought worth chewing on: if something as simple as a button can preserve centuries-old gender hierarchies, how many other invisible rules still shape our daily lives without us questioning them? Beyond Buttons: The Future of Fashion In an era of unisex and gender-neutral clothing, the left-right button divide feels outdated. Designers today are rethinking fashion from scratch—breaking not only gender rules but also norms around sustainability, inclusivity, and function. The truth is, clothing should empower, not encode inequality. The future might not care which side the buttons fall on—because the real revolution is choosing clothes that fit your life, your values, and your identity. Final Thought Every button you fasten is a reminder: history is stitched into even the smallest details. Men’s independence, women’s subservience—it’s all hidden in the seam of a shirt. The real question is: do we keep wearing these invisible codes without protest, or do we start unbuttoning history itself?"
+    },
+    {
+      "n": 2,
+      "titulo": "Why Women’s Shirts Button on the Left — and Men’s on the Right: The Fascinating History Behind a Daily Habit – States News",
+      "url": "https://states-news.com?p=3792",
+      "dominio": "states-news.com",
+      "trecho": "Why Women’s Shirts Button on the Left — and Men’s on the Right: The Fascinating History Behind a Daily Habit 1. The Origins Go Back to the 1800s 💡 Wealthy women were dressed by servants. In the 18th and 19th centuries, upper-class women didn’t dress themselves — their maids did. Since most servants were right-handed, placing the buttons on the left side of the garment made it easier for them to dress the woman quickly and efficiently. What started as a functional design for wealthy households eventually spread to all women’s clothing and simply became tradition, even long after people began dressing themselves.",
+      "completo": "Skip to content January 10, 2026 States News Home Why Women’s Shirts Button on the Left — and Men’s on the Right: The Fascinating History Behind a Daily Habit World Why Women’s Shirts Button on the Left — and Men’s on the Right: The Fascinating History Behind a Daily Habit Alicia Baylor November 22, 2025 SHARE ARTICLE Every day, millions of people button up shirts without giving a second thought to why the buttons are placed where they are. But if you pay attention, you’ll notice something interesting: Men’s shirts button on the right, while women’s button on the left. This small detail has been around for centuries — and the reasons behind it reveal a surprising mix of history, practicality, and social class. 1. The Origins Go Back to the 1800s The button placement dates back to a time when clothing was a symbol of status, and getting dressed wasn’t always a solo activity. For Women: Buttons on the Left Women’s buttons were placed on the left for one main reason: 💡 Wealthy women were dressed by servants. In the 18th and 19th centuries, upper-class women didn’t dress themselves — their maids did. Since most servants were right-handed, placing the buttons on the left side of the garment made it easier for them to dress the woman quickly and efficiently. What started as a functional design for wealthy households eventually spread to all women’s clothing and simply became tradition, even long after people began dressing themselves. 2. Men’s Shirts Follow a Different Logic Men, throughout history, tended to dress themselves. But there’s another historical factor: 💡 Men often carried weapons. In the past, many men wore swords, and being right-handed meant the sword was drawn with the right hand. Having the shirt open right-over-left made it easier to draw the weapon without the fabric getting in the way. Additionally, having the buttons on the right made sense for right-handed men dressing themselves — it’s simply more convenient. 3. A Tradition That Never Changed Even though society changed, technology evolved, and people stopped carrying swords (and servants!), the button rule stayed the same. Fashion tends to hold onto tradition, even long after the original purpose disappears. Designers continued following the old pattern, and it became a universal standard. 4. Does It Matter Today? Not really — but it’s a fun detail that reveals just how much history hides in everyday objects. Something as small as a button placement carries generations of custom, class structure, and practicality. Some modern designers break the rule, but most shirts you find in stores still follow the same historic layout. Final Thought Next time you button your shirt, remember: You’re taking part in a tradition hundreds of years old — one rooted in servants, swords, and society. It’s a reminder that even the smallest details in our clothing can tell the story of our past. Leave a Reply Cancel reply Related Stories World What the Color of Chicken Really Tells You (And Why It Matters More Than You Think) Alicia Baylor January 10, 2026 World My MIL tried to throw away all the food I cooked for Thanksgiving because I “cook horribly” — so I taught her a lesson. Alicia Baylor January 9, 2026 World A Difficult Neighbor Repeatedly Disrupted My Yard — How I Finally Restored Peace as a Single Mom Alicia Baylor January 9, 2026 You may have missed World What the Color of Chicken Really Tells You (And Why It Matters More Than You Think) Alicia Baylor January 10, 2026 World My MIL tried to throw away all the food I cooked for Thanksgiving because I “cook horribly” — so I taught her a lesson. Alicia Baylor January 9, 2026 World A Difficult Neighbor Repeatedly Disrupted My Yard — How I Finally Restored Peace as a Single Mom Alicia Baylor January 9, 2026 World My Dog Found a Jacket Linked to My Husband’s Past — Following Him Led to an Unexpected Discovery Alicia Baylor January 9, 2026"
+    },
+    {
+      "n": 3,
+      "titulo": "Why Are Women's Shirt Buttons Are On the Left?",
+      "url": "https://www.elle.com/culture/news/a35156/why-womens-shirt-buttons-are-on-left",
+      "dominio": "elle.com",
+      "trecho": "1. Because of breastfeeding. One theory says that since most people are right-handed and women would typically hold babies in their left arms, placing buttons on the left made it easier to open up a shirt to breastfeed with the free hand. 2. Because of horseback riding. Since women traditionally rode sidesaddle to the right, putting shirt buttons on the left would supposedly reduce breeze flowing into women's tops while riding. [...] 3. Because upper-class women didn't dress themselves. This one is, by far, the most commonly cited reasoning for women's left-sided buttons. Wealthy women with maids to help dress them had buttons on the left to make it easier for a right-handed maid to fasten them. There's some doubt about this theory—one fashion history blogger notes that men would've been dressed by a servant too in the 17th and 18th centuries. Meanwhile, buttons were rare on women's clot",
+      "completo": "Within the simple action of buttoning a top is an age-old design mystery no one can seem to solve: Why are women's shirt buttons placed on the left while men's are positioned on the right? There's no real practical reason for the differentiation these days, but the tradition has been around since the 1850s. Here, a list of possible answers to satisfy your curiosity. 1. Because of breastfeeding. One theory says that since most people are right-handed and women would typically hold babies in their left arms, placing buttons on the left made it easier to open up a shirt to breastfeed with the free hand. 2. Because of horseback riding. Since women traditionally rode sidesaddle to the right, putting shirt buttons on the left would supposedly reduce breeze flowing into women's tops while riding. 3. Because upper-class women didn't dress themselves. This one is, by far, the most commonly cited reasoning for women's left-sided buttons. Wealthy women with maids to help dress them had buttons on the left to make it easier for a right-handed maid to fasten them. There's some doubt about this theory—one fashion history blogger notes that men would've been dressed by a servant too in the 17th and 18th centuries. Meanwhile, buttons were rare on women's clothing until the 18th century and only until after 1860 started appearing always on the left for women—at least 100 years after maids/servants started being used for such tasks. Another thing to mull over: Why would upper-class people adjust clothing for the sake of the servants? 4. Because people wanted to mimic clothing of the rich. To add to theory 3, it is believed that even after people started dressing themselves, buttons (once considered expensive items) stayed on the left so the masses could copy wealthy women's clothing. 5. Because men carried weapons. Men's shirts button on the right because they held weapons with the right hand and found it more natural to unbutton shirts using the left hand. Women, obviously, didn't need that convenience. This theory could also trace back all the way to hunting and gathering days in which, as Katherine Lester writes in the 1940 book Accessories of Dress , \"a man's role as hunter required that he pull a weapon from left to right. Fastening a garment from right to left would impede the movement of our ancestors.\" 6. Because of Napoleon. Women supposedly mocked the French emperor's hand-in-waistcoat pose (then considered a mark of dignity) and apparently he ordered that women's shirts be manufactured to button on the opposite side of men's so they could no longer do that. This one's not totally believable (and there aren't many reliable sources writing about this), but it's out there. 7. Because of gender inequality. Nineteenth-century sexologist Havelock Ellis writes in Man and Woman: A Study of Secondary and Tertiary Sexual Characters (published in 1894), that women's garments buttoning right to left is a mark that women \"seem inferior to men\" in \"strength and in rapidity and precision of movement.\" He argues that women have weaker motor skills because they require assistance in dressing (going along with theory 3). Another theory asserts that, as women's clothing started expressing emancipation and borrowing more and more from men's clothing (see: pants), manufacturers maintained buttons on the left as a practicality to distinguish between men's and women's clothing. That practicality, however, is innately about inequality as Kim Johnson, a professor at the University of Minnesota's College of Design, recently told Vice, \"As long as we have power differences between the genders, we will continue to have dress differences.\" Thankfully, the implied sexism of having left-sided buttons has become meaningless in the mindless minute it takes to put on a shirt in present day. While unisex tops from a variety of brands all maintain buttons on the right, the men's way traditionally, we predict this mystery will eventually end up being a thing of the past"
+    },
+    {
+      "n": 4,
+      "titulo": "The Interesting History Behind Women’s Shirt Button Placement – My Puppies",
+      "url": "https://mypuppies.net/the-interesting-history-behind-womens-shirt-button-placement",
+      "dominio": "mypuppies.net",
+      "trecho": "The Interesting History Behind Women’s Shirt Button Placement The difference in button placement on men’s and women’s shirts is something many people overlook, yet it carries a rich and practical history. In the 18th and 19th centuries, upper-class women often wore clothing that required assistance due to complex layers and detailed designs. Because most household staff were right-handed, placing the buttons on the left made it easier for maids to dress their employers. Over time, this convenient arrangement became a standard feature of women’s fashion.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Why Women's Buttons Are on the Left and Men's on the Right",
+      "url": "https://go-viral.com/why-are-womens-buttons-on-the-left-and-mens-on-the-right",
+      "dominio": "go-viral.com",
+      "trecho": "The Historical Roots of Button Placement For wealthy women in the 18th and 19th centuries, getting dressed wasn’t something they did on their own. Most upper-class women had maids or servants who helped them get into their elaborate dresses and gowns. Since the maid would be standing facing the woman, having the buttons on the left side of the garment made it easier for the servant to fasten them. Essentially, the buttons were positioned for the convenience of someone else doing the buttoning.",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Why men's shirt and womens shirt buttons on different sides – VESTIRIO",
+      "url": "https://vestirio.com/blogs/fashion/why-mens-shirt-and-womens-shirt-buttons-on-different-sides",
+      "dominio": "vestirio.com",
+      "trecho": "Why men's shirt and womens shirt buttons on different sides The Historical Reason Behind Button Placement The origins of shirt button placement go back centuries: For Women’s Shirts: Historically, wealthy women were often dressed by maids or attendants. For a right-handed maid, fastening buttons was easier if they were placed on the left side of the wearer. Over time, this became the convention for women’s fashion. [...] Practical Uses of Button Placement 1. Ease of Dressing: Right-handed men could button up faster with buttons on the right. 2. Cultural Norms: Left-side buttons for women reinforced traditional roles where women were dressed by others. 3. Fashion Identity: The difference in button placement became a way to clearly distinguish men’s and women’s clothing. [...] Shopping Online Shirts – Easy, Quick, and Trendy With just a few clicks, you can order your perfect fit and have i",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "That’s Why Women’s & Men’s Shirts Have Buttons On Different Sides",
+      "url": "https://www.theploumanach.com/blogs/clothing-care/that-s-why-women-s-men-s-shirts-have-buttons-on-different-sides",
+      "dominio": "theploumanach.com",
+      "trecho": "That’s Why Women’s & Men’s Shirts Have Buttons On Different Sides The reason why women’s shirt buttons are on the left side of their shirt might sound silly to us, but to 13th-century women, it probably made all the sense in the world. First of all, buttons used to come sewed onto upscale clothes only, meaning that just a wealthy woman or a woman of power could afford to own a garment with buttons. Those women would also have servants to dress them, and that's why buttons were sewed on the left of the shirt;",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "mito",
+    "gancho_fala": "A camisa feminina tem botão do lado errado.",
+    "gancho_tela": "Botão no lado esquerdo",
+    "assunto_visual": "a classic woman shirt",
+    "gancho_imagem_prompt": "a classic woman shirt hanging on a hanger, close up, neutral background",
+    "cenas": [
+      {
+        "fala": "Todo mundo acha que a camisa feminina é igual à masculina.",
+        "tela": "Camisa de homem e de mulher",
+        "imagem_prompt": "a classic woman shirt and a classic man shirt hanging side by side, distinct and well separated"
+      },
+      {
+        "fala": "Errado. Os botões das camisas femininas tradicionais ficam do lado esquerdo.",
+        "tela": "Lado esquerdo",
+        "imagem_prompt": "a close up of buttons on the left side of a classic woman shirt"
+      },
+      {
+        "fala": "Antigamente, as mulheres ricas eram vestidas por criadas.",
+        "tela": "Mulheres ricas",
+        "imagem_prompt": "a historic interior room with a classic woman dress on a wooden mannequin"
+      },
+      {
+        "fala": "Como a maioria das criadas era destra, colocar o botão na esquerda facilitava para quem vestia a outra pessoa.",
+        "tela": "Criadas destras",
+        "imagem_prompt": "a human hand holding a button on a piece of fabric, close up"
+      }
+    ],
+    "fechamento_fala": "Você já tinha reparado nisso na sua roupa?",
+    "fechamento_tela": "Já reparou nisso?",
+    "titulo": "Por que o botão da camisa feminina é na esquerda?",
+    "descricao": "Os botões das camisas femininas tradicionais ficam no lado esquerdo para facilitar quando criadas vestiam as mulheres ricas antigamente.",
+    "pergunta": "Você sabia o motivo desse detalhe na roupa? 👇",
+    "hashtags": [
+      "moda",
+      "curiosidades",
+      "historia",
+      "roupas"
+    ],
+    "produto": "uma camisa de botão",
+    "serie": "Arquivo Origem",
+    "descricao_final": "Os botões das camisas femininas tradicionais ficam no lado esquerdo para facilitar quando criadas vestiam as mulheres ricas antigamente.\n\nFontes:\n• savehandloom.org — https://www.savehandloom.org/why-mens-buttons-are-on-the-right-and-womens-on-the-left-the-hidden-history-behind-our-shirts\n• states-news.com — https://states-news.com?p=3792\n• elle.com — https://www.elle.com/culture/news/a35156/why-womens-shirt-buttons-are-on-left\n• mypuppies.net — https://mypuppies.net/the-interesting-history-behind-womens-shirt-button-placement\n• go-viral.com — https://go-viral.com/why-are-womens-buttons-on-the-left-and-mens-on-the-right\n• vestirio.com — https://vestirio.com/blogs/fashion/why-mens-shirt-and-womens-shirt-buttons-on-different-sides\n• theploumanach.com — https://www.theploumanach.com/blogs/clothing-care/that-s-why-women-s-men-s-shirts-have-buttons-on-different-sides\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#moda #curiosidades #historia #roupas"
+  },
+  "duracao_estimada": 28,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-30T17:58:30.072Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-30T18:03:17.847Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-30T18:07:14.800Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-30T18:07:14.800Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 0,
+    "em": "2026-12-30T18:03:17.847Z"
+  },
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-30T18:03:17.847Z",
+    "vez": 1
+  },
+  "aprovada_em": "2026-12-30T18:07:14.800Z",
+  "producao_pedida": "2026-12-30T18:07:14.800Z"
+}

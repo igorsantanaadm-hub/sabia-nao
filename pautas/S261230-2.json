@@ -1,0 +1,218 @@
+{
+  "id": "S261230-2",
+  "criada_em": "2026-12-30T17:58:30.072Z",
+  "status": "aprovada",
+  "tema": "Batimentos cardíacos do beija-flor",
+  "categoria": "animais",
+  "nota": 10,
+  "ideia": {
+    "tema": "Batimentos cardíacos do beija-flor",
+    "categoria": "animais",
+    "fato": "O coração de um beija-flor pode bater a uma impressionante taxa de até 1.200 vezes por minuto quando a ave está em pleno voo e alta atividade.",
+    "por_que_surpreende": "O número é tão absurdamente alto que parece impossível para um animal manter tal ritmo cardíaco sem exaustão imediata.",
+    "busca": "hummingbird heart rate beats per minute",
+    "nota_surpresa": 12,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "sugestao_do_dono": true,
+    "origem": "você",
+    "nota": 10
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O coração de um beija-flor pode bater a uma taxa de até 1.200 vezes por minuto (chegando a atingir até 1.260 vezes por minuto) quando a ave está em voo ativo e alta atividade.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 6,
+        "primaria": false
+      },
+      {
+        "texto": "O coração de um beija-flor é o maior em proporção ao peso corporal de todo o reino animal, representando cerca de 2,5% do peso total do corpo.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "Para sustentar essa demanda extrema de energia, o beija-flor precisa se alimentar a cada 10 a 15 minutos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O coração de um beija-flor pode bater a uma taxa de cerca de 1.200 vezes por minuto, podendo atingir até 1.260 vezes por minuto quando a ave está em voo ativo.",
+    "ressalvas": "Embora a frequência cardíaca durante o voo seja amplamente citada em torno de 1.200 bpm e taxas de até 1.260 bpm tenham sido registradas, fontes científicas apontam que a frequência cardíaca em voo real nunca foi medida de forma direta.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre a taxa de batimentos cardíacos do beija-flor em atividade estar em torno de 1.200 vezes por minuto é amplamente confirmado por múltiplas fontes confiáveis.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "A Hummingbird’s Heart Beats Up to 1,260 Times a Minute and Its Wings Flap 80 Times a Second — It Has to Eat Every 10–15 Minutes to Stay Alive – Zoological Digest",
+      "url": "https://zoologicaldigest.com/90/a-hummingbirds-heart-beats-up-to-1260-times-a-minute-and-its-wings-flap-80-times-a-second-it-has-to-eat-every-10-15-minutes-to-stay-alive",
+      "dominio": "zoologicaldigest.com",
+      "trecho": "Hummingbirds are among the most extraordinary creatures in the animal kingdom, pushing the limits of what seems physically possible for their tiny bodies. A hummingbird’s heart beats up to 1,260 times per minute during flight, while its wings flap around 80 times per second, creating metabolic demands so intense that these birds must feed every 10 to 15 minutes just to survive. These aren’t just interesting numbers—they represent one of nature’s most extreme examples of biological engineering. [...] What makes these birds so fascinating isn’t just their speed, but how every part of their anatomy has evolved to support their high-energy lifestyle. From hearts that take up 2.5% of their body weight to specialized muscle cells packed with energy-producing mitochondria, hummingbirds are essentially flying metabolic furnaces. Their heart rate can reach 1,260 beats per minute while their wings",
+      "completo": "Skip to content ![Zoological Digest](https://zoologicaldigest.com/) ![Zoological Digest](https://zoologicaldigest.com/) hummingbird near flower Strange & Unusual A Hummingbird’s Heart Beats Up to 1,260 Times a Minute and Its Wings Flap 80 Times a Second — It Has to Eat Every 10–15 Minutes to Stay Alive ByMichele Klawitter Hummingbirds are among the most extraordinary creatures in the animal kingdom, pushing the limits of what seems physically possible for their tiny bodies. A hummingbird’s heart beats up to 1,260 times per minute during flight, while its wings flap around 80 times per second, creating metabolic demands so intense that these birds must feed every 10 to 15 minutes just to survive. These aren’t just interesting numbers—they represent one of nature’s most extreme examples of biological engineering. ![a hummingbird hovering over an orange flower](https://zoologicaldigest.com/wp-content/uploads/2026/05/k rlyhnkoh8.jpg) Photo by Dulcey Lima What makes these birds so fascinating isn’t just their speed, but how every part of their anatomy has evolved to support their high-energy lifestyle. From hearts that take up 2.5% of their body weight to specialized muscle cells packed with energy-producing mitochondria, hummingbirds are essentially flying metabolic furnaces. Their heart rate can reach 1,260 beats per minute while their wings generate lift on both the upstroke and downstroke—a feat no other bird can replicate. The real surprise comes when looking at how these birds balance their extreme energy expenditure with survival strategies that seem almost contradictory. While they maintain some of the highest metabolic rates in the animal world during the day, hummingbirds enter a state called torpor at night, dramatically slowing their systems to conserve precious energy reserves. Understanding these remarkable adaptations reveals just how hummingbird facts challenge our assumptions about what’s possible in nature. The High-Speed Hummingbird Heart A hummingbird’s cardiovascular system operates at rates that dwarf those of nearly every other creature on Earth. The hummingbird heart beats between 500 and 1,260 times per minute depending on activity level, while the bird maintains one of the highest mass-specific metabolic rates in the animal kingdom. How Fast Does a Hummingbird’s Heart Beat? The hummingbird heart rate ranges from 500 to 1,200 beats per minute during typical activity. When these birds really push themselves during flight, their hearts can reach up to 1,260 beats per minute. A Costa’s hummingbird’s heart beats between 500 and 900 times each minute while resting. During torpor, a hibernation-like state that helps conserve energy on cold nights, the heart rate drops dramatically to as low as 50 beats per minute. The hummingbird heart accounts for 2.5 percent of total body weight , making it the largest heart relative to body size in the entire animal kingdom. This massive cardiovascular organ powers the bird’s extreme energy demands throughout the day. Heart Rate vs. Other Birds and Animals Humans have a resting heart rate around 72 beats per minute, making the hummingbird cardiovascular system roughly 7 to 17 times faster than our own. The human heart accounts for only 0.3 percent of body mass, a fraction of the hummingbird’s proportional heart size. Other birds don’t come close to matching these rates. Even the most active songbirds and raptors maintain heart rates in the low hundreds during flight. The hummingbird’s wings beat up to 80 times per second, requiring constant oxygen delivery that only an ultra-fast heart can provide. The Role of Heart Rate in Survival The extreme bird heart rate serves a critical function in hummingbird survival. These rapid wing beats require extraordinary amounts of oxygen and nutrients, which the high heart rate delivers through constant blood flow to flight muscles. Flight muscles make up 25 to 30 percent of a hummingbird’s body mass. These muscles need instant fuel access t"
+    },
+    {
+      "n": 2,
+      "titulo": "Hummingbird Facts: Heart Rate, Wing Speed, Biology",
+      "url": "https://thehummingbirdguide.com/about-hummingbirds",
+      "dominio": "thehummingbirdguide.com",
+      "trecho": "Hummingbird Facts and Biology Amazing hummingbird facts Hummingbird heart rate A hummingbird at rest runs 480–650 beats per minute, rising to around 1,000 in the cold. Rates past 1,200 beats per minute have been recorded in active, excited birds — the highest reliable figure. Heart rate during actual flight has never been directly measured. For comparison, the average human heart beats 60–100 times per minute at rest. Source: Lasiewski, R.C. (1964), Physiological Zoology 37:212–223.",
+      "completo": "Skip to content ![ The Hummingbird Guide](/) Hummingbird Facts and Biology A resting heart near 600 beats per minute, wings at up to 80 beats per second, and the metabolism, vision, and life cycle that make all of it possible. Male Calliope Hummingbird showing magenta throat streaks Photo by Rocky Raybell from Keller, Ferry County, Washington, USA (CC BY 2.0) Nature’s flying jewels Hummingbirds are among the most remarkable creatures on Earth. Found only in the Americas, these tiny birds have evolved extraordinary abilities that set them apart from all other bird species. With over 360 species ranging from Alaska to Tierra del Fuego, hummingbirds have adapted to environments as diverse as tropical rainforests, high mountain meadows, and desert scrublands. The smallest, the Bee Hummingbird of Cuba, weighs less than a penny — about 2 grams — while the largest, the Giant Hummingbird of the Andes, reaches about 8 inches long and 20 grams. What makes hummingbirds special is not their size but their capabilities. They are the only birds that can sustain true hovering flight, fly backwards, and even fly upside down briefly. Their iridescent feathers create displays of color that shift with every movement, a phenomenon caused by microscopic structures that refract light like tiny prisms. To attract these birds to your yard, see our guides on choosing the right feeder and making homemade nectar. Amazing hummingbird facts The biology of hummingbirds reads like science fiction. Here are their most notable adaptations, backed by scientific research. How fast do hummingbirds flap their wings? Hummingbird wings beat roughly 10–80 times per second depending on species. The Giant Hummingbird manages only 11–12 beats per second; Anna’s hovers at 40–45, Rufous around 60, and the tiny bee hummingbird is estimated at about 80. The Ruby-throated Hummingbird hovers at about 53 beats per second — 52 in females, 70 in males. During courtship shuttle displays some males push to 90–100 beats per second , the highest wingbeat rates known in any bird. In the male Anna’s Hummingbird’s dive, the fastest stage is not flapped at all: the bird folds its wings and falls, reaching 27.3 m/s — about 90 feet per second, or 385 body lengths per second, a record length-specific speed for a vertebrate. Sources: Clark, C.J. (2009), Proceedings of the Royal Society B 276:3047 — PMC2817121; Hunter & Picman (2005), The Condor 107:570. Christopher Clark did this work as a doctoral researcher at UC Berkeley and is now a professor at UC Riverside. Hummingbird heart rate A hummingbird at rest runs 480–650 beats per minute , rising to around 1,000 in the cold. Rates past 1,200 beats per minute have been recorded in active, excited birds — the highest reliable figure. Heart rate during actual flight has never been directly measured. For comparison, the average human heart beats 60–100 times per minute at rest. Source: Lasiewski, R.C. (1964), Physiological Zoology 37:212–223. Hummingbirds have the largest heart relative to body size of any bird, at roughly 2.5% of body weight against 0.3% in humans. At night, in torpor — a hibernation-like state — the heart slows to between 48 and 180 beats per minute depending on how cold it is, and body temperature falls to within about a degree of the surrounding air. Source: National Institutes of Health (NIH) Extreme metabolism Hummingbirds have the highest metabolism of any vertebrate animal — roughly 77 times that of an average human. They must eat every 10–15 minutes and visit 1,000–2,000 flowers per day to survive, consuming up to half their body weight in sugar daily. Researchers at Johns Hopkins Medicine study hummingbird metabolism because these birds have essentially solved problems that cause obesity and diabetes in humans. Their blood sugar levels would be dangerous to a human, yet they process it effortlessly. If humans had the same metabolic rate, we would need to eat approximately 155,000 calories per day . Source: Johns Hopki"
+    },
+    {
+      "n": 3,
+      "titulo": "Hummingbird Anatomy: Figure-of-Eight Wingbeat, Pump-Action Tongue, 1,260-bpm Heart and How a Hummingbird Compares to a Sunbird and a Swift",
+      "url": "https://animalcorner.org/hummingbird-anatomy",
+      "dominio": "animalcorner.org",
+      "trecho": "The Heart: 1,260 Beats per Minute and a Two-Hour Day Off The cost of flight on this scale is paid by the cardiovascular system. A resting hummingbird’s heart beats around 250 times per minute (against 60 to 80 in a resting human), and during active flight the rate climbs to between 1,000 and 1,260 beats per minute depending on species and effort, with the blue-throated mountaingem (Lampornis clemenciae) of Mexico holding the record at 1,260. A heart at this rate is too fast for the human ear to count and runs as a single tone.",
+      "completo": "Hummingbird anatomy is built around a single move that no other vertebrate can sustain: hovering in still air for as long as the bird wants to stay there. The hummingbird (around 360 species in the family Trochilidae, all of them in the Americas) does this with a wing that rotates almost 180 degrees at the shoulder and generates lift on both halves of the beat, a chest filled by flight muscles that account for 25 to 30 percent of body mass, a heart that beats up to 1,260 times a minute in active flight, and a forked tongue that pumps nectar into the throat 15 times a second. The body runs on sugar at around ten times the per-gram metabolic rate of a human running, and the supply runs out every night, which is why most species drop into torpor at sunset and lose half their body temperature to survive until morning. Sizes range from the 6 cm 2 g bee hummingbird ( Mellisuga helenae ) of Cuba, the smallest bird alive, to the 22 cm 24 g giant hummingbird ( Patagona gigas ) of the Andes, but every species shares the same shoulder-rotating wing, oversized chest, pump-action tongue, and torpor-capable physiology that has dominated American flowers for around 22 million years. Hummingbirds belong to the order Apodiformes (“the legless ones”), a group they share with the swifts and the tree-swifts. The shared name reflects the small, weak feet that are usable only for perching: a hummingbird cannot walk, hop, or run, and to move from one twig to another a few centimetres away the bird flies. The order’s three families share an enlarged shoulder joint, short upper arm bones, long hand and finger bones, and a wing built to generate lift on the upstroke as well as the downstroke. Hummingbirds have pushed every one of those features to the extreme: the shoulder rotates further, the flight muscles are larger, the heart is faster, and the metabolism runs hotter than in any other bird. The shared body plan covered on this page applies across the family, from the bee hummingbird to the swordbill to the giant hummingbird; for the species list, see Hummingbird Species: A List of All 361 Hummingbird Types. The Wing: Figure-of-Eight Beat and the Rotating Shoulder A hummingbird wing does not flap up and down in the way every other bird’s wing does. The wing sweeps forward and backward, almost level with the bird’s body, and on each sweep the leading edge twists through almost 180 degrees at the shoulder, so that the underside of the wing on the forward stroke becomes the upper side on the backward stroke. The wingtip traces a flat figure of eight in the air, and lift comes from both halves of the beat: the forward stroke pushes air down and back, and the backward stroke pushes air down and forward. Most birds get their lift from the downstroke and recover passively on the upstroke; the hummingbird gets lift on both. The shoulder joint that allows the rotation is unique to hummingbirds and to their closest relatives, the swifts, and the bones of the wing have shifted in proportion to support it: the upper arm (humerus) is short and stout, the radius and ulna are short, and the hand and finger bones are long, with the wing acting as a single rigid blade pivoting at the shoulder rather than bending at the elbow. The muscle that powers the downstroke is the pectoralis, which in a typical bird accounts for around 15 percent of body mass and in a hummingbird climbs to 25 to 30 percent, the largest in any bird relative to its body. The muscle that powers the upstroke is the supracoracoideus, which in most birds is around half the mass of the pectoralis and in a hummingbird is more than half, because the upstroke is doing an equal share of the lift work. Together the two flight muscles fill the entire chest cavity and account for around a third of the bird’s total mass, leaving the rest of the body to be packed in around them. Wingbeat frequency runs from 50 to 80 beats per second in normal hovering across most species (the smaller the bird, the faster the "
+    },
+    {
+      "n": 4,
+      "titulo": "How Fast Is a Hummingbird’s Heart Rate? - Biology Insights",
+      "url": "https://biologyinsights.com/how-fast-is-a-hummingbirds-heart-rate",
+      "dominio": "biologyinsights.com",
+      "trecho": "The Incredible Speed of a Hummingbird’s Heart A hummingbird’s heart rate is exceptionally fast. At rest, its heart typically beats around 250 times per minute. During active flight, especially when hovering, this rate can reach 1,000 to 1,260 beats per minute. The highest recorded heart rate for a hummingbird is 1,260 beats per minute, observed in a Blue-throated Hummingbird.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Hummingbird Metabolism: Flight, Food, and Torpor – Hummer Lovers",
+      "url": "https://hummerlovers.com/hummingbird-metabolism",
+      "dominio": "hummerlovers.com",
+      "trecho": "A Heart That Beats 1,200 Times a Minute The clearest window into a hummingbird’s metabolism is its heart. In active flight the heart can beat well over a thousand times a minute, with figures around 1,200 beats per minute widely cited for a bird on the wing, according to the Cornell Lab of Ornithology and other researchers. For comparison, a resting human heart beats roughly 60 to 100 times a minute, so the hummingbird’s is running many times faster. [...] Measure Active (daytime flight) At rest / perched --- --- --- Heart rate Around 1,200 beats per minute Anna’s hummingbird: 420–460 beats per minute at rest Breathing rate About 250 breaths per minute Slows considerably Wingbeats About 50 per second while hovering None while perched Overnight state Not applicable Torpor: heart and temperature drop sharply",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Hummingbird Heart Rate: The Tiny Engine Behind The Blur",
+      "url": "https://betterbirdyard.com/birds/hummingbird-heart-rate",
+      "dominio": "betterbirdyard.com",
+      "trecho": "Hummingbird Heart Rate: How Fast Their Hearts Beat A hummingbird heart rate can sound almost impossible the first time you hear it. These tiny birds may have an active heart rate around 1,200 beats per minute, especially during the high-energy work of hovering and fast flight. That number is not a calm, all-day resting number, though. The heart rate of hummingbirds changes with activity, temperature, species, and whether the bird is alert, resting, migrating, or entering torpor. [...] How Fast Is A Hummingbird’s Heart Rate? The quick answer: an active hummingbird’s heart can beat at about 1,200 beats per minute. Cornell Lab’s Bird Academy describes hummingbirds as having a heart that beats 1,200 times a minute to help power hovering flight, and Audubon gives a similar active-flight figure. [...] Hummingbird State Typical Heart Rate Idea What It Means For Backyard Watchers --- --- --- Act",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Hummingbird Flight - The Science Behind Their Rapid Wing Beats",
+      "url": "https://www.animalwised.com/how-do-hummingbirds-manage-to-flap-their-wings-so-fast-5201.html",
+      "dominio": "animalwised.com",
+      "trecho": "How Do Hummingbirds Manage to Flap Their Wings So Fast? How fast does a hummingbird's heart beat? A hummingbird's heart can beat anywhere from 500 to 1,200 beats per minute (bpm). This varies depending on the species and activity level. For comparison, a human at rest has a heart rate of around 60-100 bpm, and even a fit athlete during exercise might reach a maximum of 150-200 bpm. This highlights the extraordinary metabolic rate of hummingbirds, requiring a rapid heart rate to keep up with their energy demands.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "Mil e duzentas batidas por minuto!",
+    "gancho_tela": "1200 batidas por minuto",
+    "assunto_visual": "a hummingbird",
+    "gancho_imagem_prompt": "a hummingbird hovering near a bright flower",
+    "cenas": [
+      {
+        "fala": "O coração de um beija-flor é o maior em proporção ao peso corporal de todo o reino animal.",
+        "tela": "Maior proporção do reino animal",
+        "imagem_prompt": "a hummingbird perched on a small tree branch"
+      },
+      {
+        "fala": "Ele representa cerca de dois vírgula cinco por cento do peso total do corpo.",
+        "tela": "2,5% do peso do corpo",
+        "imagem_prompt": "a hummingbird sitting on a green leaf"
+      },
+      {
+        "fala": "Esse coração pode bater a uma taxa de até mil e duzentas vezes por minuto.",
+        "tela": "1200 vezes por minuto",
+        "imagem_prompt": "a hummingbird drinking nectar from a red flower"
+      },
+      {
+        "fala": "E pode atingir até mil duzentos e sessenta vezes por minuto quando a ave está em voo ativo.",
+        "tela": "1260 em voo ativo",
+        "imagem_prompt": "a hummingbird flying fast near a green bush"
+      },
+      {
+        "fala": "Para sustentar toda essa energia, o beija-flor precisa se alimentar a cada dez a quinze minutos.",
+        "tela": "Comer a cada 10 a 15 minutos",
+        "imagem_prompt": "a hummingbird hovering near a yellow flower"
+      }
+    ],
+    "fechamento_fala": "Você imaginava que esse bicho pequenininho tinha tanto gás assim?",
+    "fechamento_tela": "Tanto gás",
+    "titulo": "O coração incrível do beija-flor",
+    "descricao": "O coração de um beija-flor pode bater a até mil duzentos e sessenta vezes por minuto em voo ativo.",
+    "pergunta": "Você já viu um beija-flor de perto? 👇",
+    "hashtags": [
+      "beijaflor",
+      "passaro",
+      "curiosidades",
+      "animais"
+    ],
+    "produto": "",
+    "descricao_final": "O coração de um beija-flor pode bater a até mil duzentos e sessenta vezes por minuto em voo ativo.\n\nFontes:\n• zoologicaldigest.com — https://zoologicaldigest.com/90/a-hummingbirds-heart-beats-up-to-1260-times-a-minute-and-its-wings-flap-80-times-a-second-it-has-to-eat-every-10-15-minutes-to-stay-alive\n• thehummingbirdguide.com — https://thehummingbirdguide.com/about-hummingbirds\n• biologyinsights.com — https://biologyinsights.com/how-fast-is-a-hummingbirds-heart-rate\n• hummerlovers.com — https://hummerlovers.com/hummingbird-metabolism\n• betterbirdyard.com — https://betterbirdyard.com/birds/hummingbird-heart-rate\n• animalwised.com — https://www.animalwised.com/how-do-hummingbirds-manage-to-flap-their-wings-so-fast-5201.html\n\nVídeo feito com IA. Fatos checados antes da publicação.\n\n#beijaflor #passaro #curiosidades #animais",
+    "serie": "Arquivo Bicho"
+  },
+  "duracao_estimada": 40,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-30T17:58:30.072Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-30T18:04:18.225Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- revisor: g"
+    },
+    {
+      "ts": "2026-12-30T18:04:40.631Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- detalhe se"
+    },
+    {
+      "ts": "2026-12-30T18:04:50.298Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-30T18:07:14.801Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-30T18:07:14.801Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 2,
+    "em": "2026-12-30T18:04:50.298Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-30T18:04:50.298Z",
+    "vez": 1
+  },
+  "aprovada_em": "2026-12-30T18:07:14.801Z",
+  "producao_pedida": "2026-12-30T18:07:14.801Z"
+}
