@@ -187,6 +187,18 @@
     {
       "ts": "2026-12-30T12:58:16.393Z",
       "acao": "youtube marcado para envio direto (API)"
+    },
+    {
+      "ts": "2026-12-30T22:01:02.764Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2026-12-30T22:01:10.027Z",
+      "acao": "publicado no facebook"
+    },
+    {
+      "ts": "2026-12-30T22:01:10.032Z",
+      "acao": "publicado no youtube"
     }
   ],
   "revisor": {
@@ -282,7 +294,6 @@
   "mensagens": [
     620
   ],
-  "agendado": "2026-12-30T22:00:00.000Z",
   "buffer_auto": {
     "tiktok": {
       "id": "6b32dc34342c77b88159b46b",
@@ -291,7 +302,22 @@
       "criado_em": "2026-12-28T22:01:24.987Z"
     }
   },
-  "youtube_pendente": {
-    "quando": "2026-12-30T22:00:00.000Z"
+  "redes": {
+    "instagram": {
+      "id": "17927976246453436",
+      "permalink": "https://www.instagram.com/reel/DhlrQNNu9oZ/",
+      "quando": "2026-12-30T22:00:56+0000"
+    },
+    "facebook": {
+      "id": "2441283643371229",
+      "permalink": "https://www.facebook.com/reel/2441283643371229/",
+      "quando": "2026-12-30T22:01:10.026Z"
+    },
+    "youtube": {
+      "id": "99FlSp1anXA",
+      "permalink": "https://youtu.be/99FlSp1anXA",
+      "quando": "2026-12-30T22:01:10.032Z",
+      "via": "youtube"
+    }
   }
 }
