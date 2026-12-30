@@ -279,3 +279,9 @@
 - O Igor viu no E Você? (E261229-1): legenda fora da voz. O corte entre os trechos caía na pausinha de uma vírgula, e a 1ª palavra de um trecho ia parar no anterior. `voz.escolherCortes`: a pausa comprida vale mais que a mais perto, sem saltar para uma longe.
 - A hora de cada palavra era aproximada: pelas pausas no palco (erro de uns 0,14 s) e pelo tamanho na montagem animada. Agora o faster-whisper (grátis, no próprio servidor) escuta cada trecho: `robo/palavras.js` + `ferramentas/palavras.py`. O texto na tela segue sendo o do roteiro.
 - Falhou o faster-whisper: usa as pausas do áudio (`sincronia.js`), e o vídeo sai igual. +2 testes. Falta ver o primeiro vídeo no Actions.
+
+## 30/12/2026 — sai "Vídeo feito com IA" das descrições
+- Pedido do Igor: a frase saiu das legendas de todas as redes e do compilado. Fica "Fatos checados antes da publicação." e as fontes (`regras.js → AVISO_FATOS`, um lugar só).
+- A marcação oficial de IA continua: `containsSyntheticMedia` no YouTube e `isAiGenerated` no Buffer. No Instagram e no Facebook o robô não manda marcação nenhuma: lá a frase era o único aviso.
+- 51 pautas ainda não publicadas foram limpas; vídeos no ar não mudaram. No Buffer ficaram 4 posts do TikTok com o texto antigo (S261227-1, S261229-1, S261229-2, S261230-2): não foram recriados, para não duplicar.
+- `docs/youtube-auditoria.md` corrigido: se o formulário já foi enviado, o Igor precisa avisar o Google.

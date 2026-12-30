@@ -51,7 +51,7 @@ function montarEntrada({ canalId, servico, texto, titulo, videoUrl, quando, cate
   const entrada = { channelId: canalId, text: String(texto || ''), assets: [{ video: { url: videoUrl } }],
     schedulingType: 'automatic', mode: quando ? 'customScheduled' : 'shareNow', needsApproval: false, tagIds: [] };
   if (quando) entrada.dueAt = new Date(quando).toISOString();
-  // marcação "conteúdo gerado por IA" da própria rede (regra do canal: sempre avisar que o vídeo é feito com IA)
+  // marcação "conteúdo gerado por IA" da própria rede (regra do canal: sempre ligada; desde 30/12/2026 a legenda não traz mais a frase)
   if (servico === 'tiktok') entrada.metadata = { tiktok: { isAiGenerated: true } };
   if (servico === 'youtube') entrada.metadata = { youtube: { title: String(titulo || '').replace(/[<>]/g, '').slice(0, 100) || 'Sabia Não?',
     isAiGenerated: true, madeForKids: false, privacy: 'public', notifySubscribers: true, categoryId: String(categoria || '27') } };

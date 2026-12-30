@@ -255,7 +255,7 @@ function fontesDoCompilado(pautas) {
 function descricaoYoutube(roteiro, capitulosTexto, fontes, creditos) {
   const fim = [];
   if ((creditos || []).length) fim.push('Imagens: ' + creditos.join(' · '));
-  fim.push(r.AVISO_IA + ' Cada curiosidade já saiu em Short no canal, com 2 fontes independentes ou 1 fonte primária.');
+  fim.push(r.AVISO_FATOS + ' Cada curiosidade já saiu em Short no canal, com 2 fontes independentes ou 1 fonte primária.');
   if (roteiro.pergunta) fim.push(roteiro.pergunta);
   fim.push(r.hashtagsFinais(roteiro.hashtags).join(' '));
   const montar = nFontes => {

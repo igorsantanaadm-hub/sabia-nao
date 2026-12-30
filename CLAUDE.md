@@ -36,7 +36,7 @@ Igor: pouca experiência com programação, constrói com IA. Portanto:
 - Séries "Arquivo" por categoria (`config.yml → series`), numeradas na produção. Fala de conversa, sem final fixo ("E você, sabia?").
 - Imagens sem marcas registradas, logotipos, pessoas reais ou personagens conhecidos.
 - Trilha só sem direitos autorais (pasta `assets/trilhas/` com a licença anotada).
-- Descrição sempre com as fontes e a frase "Vídeo feito com IA".
+- Descrição sempre com as fontes e a frase "Fatos checados antes da publicação." (30/12/2026: sem "Vídeo feito com IA"; a marcação oficial de IA das plataformas continua SEMPRE ligada).
 
 ## Arquitetura (padrão do Robô Jararaca)
 - **GitHub Actions** faz tudo: `pautas.yml`, `cliques.yml`, `producao.yml`, `publicar.yml`, `lote.yml`, `rotina.yml`, `semana.yml` (compilado).

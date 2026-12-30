@@ -86,5 +86,6 @@ Se der erro "não achei o endereço do Worker": abra **Workers & Pages** uma vez
   saiu em 07/12). Alguma rede falhou: chega um ⚠️ dizendo qual, e ele tenta de novo em 20 min (até 3 vezes).
 - O /fila mostra quantos estão agendados e quantos estão no estoque.
 - Se o robô estiver produzindo um vídeo na hora marcada, a publicação espera ele terminar (alguns minutos).
-- A legenda leva as fontes e "Vídeo feito com IA". Na primeira publicação, confira no app se a Meta mostrou o
+- A legenda leva as fontes e "Fatos checados antes da publicação." (desde 30/12/2026, sem a frase de IA). O robô não manda
+  marcação de IA para a Meta. Na primeira publicação, confira no app se a Meta mostrou o
   rótulo "Informações de IA"; se não, dá para marcar à mão no post.

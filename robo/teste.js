@@ -262,7 +262,7 @@ t('descrição: o código sempre põe as fontes e o aviso de IA', () => {
   const d = r.montarDescricao('O polvo tem três corações.', [fontesTeste[3], fontesTeste[4]].map(f => Object.assign({ url: 'https://' + f.dominio + '/x' }, f)), ['curiosidades', '#polvo']);
   assert.ok(d.includes('Fontes:'));
   assert.ok(d.includes('https://si.edu/x'));
-  assert.ok(d.includes('Vídeo feito com IA'));
+  assert.ok(d.includes('Fatos checados antes da publicação.') && !/feito com IA/i.test(d));
   assert.ok(d.includes('#curiosidades #polvo'));
 });
 
@@ -751,7 +751,7 @@ t('publicação: resposta "🕗 horário para S…" e legenda com o aviso de IA'
   const p = pautaTeste();
   const leg = meta.legendaDaPauta(p);
   const site = r.fontesUsadas(p.checagem, p.fontes)[0].dominio;
-  assert.ok(leg.startsWith(p.roteiro.titulo) && leg.includes('Vídeo feito com IA') && leg.includes(site) && leg.length <= 2200);
+  assert.ok(leg.startsWith(p.roteiro.titulo) && leg.includes('Fatos checados antes da publicação.') && !/feito com IA/i.test(leg) && leg.includes(site) && leg.length <= 2200);
   assert.ok(meta.mesmaLegenda('a  b\nc', 'a b c') && !meta.mesmaLegenda('', ''));
 });
 
@@ -765,7 +765,7 @@ t('legenda por rede: nome do site no Instagram/TikTok, link completo no YouTube,
   assert.ok(ig.startsWith(p.roteiro.titulo) && tt.startsWith(p.roteiro.titulo) && !yt.includes(p.roteiro.titulo));
   assert.ok(ig.includes('Fontes: blog.lifedna.com, nature.com') && !ig.includes('https://'));
   assert.ok(yt.includes('https://blog.lifedna.com/a') && !yt.includes('https://lifedna.com/a') && !/[<>]/.test(yt));
-  for (const l of [ig, yt, tt]) assert.ok(l.includes(r.AVISO_IA) && l.includes('Você espirra no sol?'));
+  for (const l of [ig, yt, tt]) assert.ok(l.includes(r.AVISO_FATOS) && !/feito com IA/i.test(l) && l.includes('Você espirra no sol?'));
   assert.deepStrictEqual(r.hashtagsFinais(p.roteiro.hashtags), ['#espirro', '#genética', '#curiosidades', '#corpohumano', '#SabiaNao']);
   assert.deepStrictEqual(r.hashtagsFinais(['polvo']), ['#polvo', '#sabianao']);
   // pauta antiga sem checagem guardada: continua funcionando
@@ -1663,9 +1663,9 @@ t('cotas: grava dados/cotas.json no fim da rodada (arquivo de teste) e não grav
       sm.fontesDoCompilado([pautas[0], pautas[1], pautas[1]]), ['Ana / CC BY 2.0']);
     assert.ok(d.startsWith('Tudo da semana.') && d.includes('Capítulos:\n0:00 Polvo') && d.includes('• s261202-1.org — https://s261202-1.org/a1'));
     assert.strictEqual(d.split('s261202-1.org/a1').length, 2, 'fonte repetida entra uma vez');
-    assert.ok(d.includes('Imagens: Ana / CC BY 2.0') && d.includes(r.AVISO_IA) && d.includes('#sabianao'));
+    assert.ok(d.includes('Imagens: Ana / CC BY 2.0') && d.includes(r.AVISO_FATOS) && !/feito com IA/i.test(d) && d.includes('#sabianao'));
     const longa = sm.descricaoYoutube({ descricao: 'x' }, '', Array.from({ length: 40 }, (_, i) => ({ dominio: 'a.org', url: 'https://a.org/' + 'x'.repeat(200) + i })), []);
-    assert.ok(longa.length <= 5000 && longa.includes(r.AVISO_IA), 'cabe em 5.000 sem perder o aviso');
+    assert.ok(longa.length <= 5000 && longa.includes(r.AVISO_FATOS), 'cabe em 5.000 sem perder a frase dos fatos');
     const m = yt.metadados({ titulo: 'Compilado <da> semana', descricao: 'x', tags: ['curiosidades'] });
     assert.strictEqual(m.snippet.title, 'Compilado da semana');
     assert.strictEqual(m.snippet.categoryId, '27');

@@ -62,8 +62,8 @@ Extension Form"). Ele é em inglês; use as respostas abaixo, adaptando aos camp
 > and schedule the channel's own Shorts. Every video is reviewed and approved by the channel owner in a private
 > Telegram chat before it is uploaded. The tool calls videos.insert with the youtube.upload scope to upload the
 > approved MP4, setting title, description and a scheduled publish time (status.privacyStatus=private plus
-> status.publishAt). Descriptions always include the sources of the facts and the disclosure "Vídeo feito com IA",
-> and the upload sets the altered or synthetic content disclosure. The tool does not read, store or display data
+> status.publishAt). Descriptions always include the sources of the facts, and every upload sets YouTube's
+> official altered or synthetic content disclosure (status.containsSyntheticMedia=true). The tool does not read, store or display data
 > from other users or channels, does not download content from YouTube, and stores only the video ID and URL of
 > each upload for internal tracking. It runs in GitHub Actions; credentials are kept in encrypted secrets.
 
@@ -71,6 +71,9 @@ Extension Form"). Ele é em inglês; use as respostas abaixo, adaptando aos camp
 - **Screencast / documentation:** se pedirem, eu preparo um vídeo curto de tela mostrando o fluxo
   (aprovação no Telegram → envio → vídeo agendado no Studio). Para isso, o envio pela API precisa estar no robô
   (próximo passo, abaixo).
+
+> **30/12/2026:** o texto acima mudou (as descrições não trazem mais a frase "Vídeo feito com IA"; vale a marcação oficial do YouTube).
+> Se o formulário já foi enviado com o texto antigo, avise o Google respondendo ao e-mail de confirmação.
 
 Depois de enviar, guarde o e-mail de confirmação. O Google responde por e-mail, às vezes com perguntas.
 

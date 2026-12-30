@@ -203,11 +203,15 @@ function travas(roteiro, fontes, cfg, evitar = []) {
   return [...new Set(alertas)];
 }
 
-// Descrição final: o código sempre acrescenta as fontes e o aviso de IA (não depende da IA lembrar).
+// Frase do fim de toda descrição e legenda. 30/12/2026 (pedido do Igor): saiu o "Vídeo feito com IA"; quem avisa que é IA é a
+// marcação oficial da plataforma (containsSyntheticMedia no YouTube, isAiGenerated no Buffer), que continua sempre ligada.
+const AVISO_FATOS = 'Fatos checados antes da publicação.';
+
+// Descrição final: o código sempre acrescenta as fontes e a frase dos fatos checados (não depende da IA lembrar).
 function montarDescricao(texto, fontesUsadas, hashtags) {
   const linhas = [String(texto || '').trim(), '', 'Fontes:'];
   for (const f of fontesUsadas) linhas.push('• ' + f.dominio + ' — ' + f.url);
-  linhas.push('', 'Vídeo feito com IA. Fatos checados antes da publicação.');
+  linhas.push('', AVISO_FATOS);
   const tags = (hashtags || []).map(h => '#' + String(h).replace(/^#/, '').replace(/\s+/g, '')).filter(h => h.length > 1);
   if (tags.length) linhas.push('', tags.join(' '));
   return linhas.join('\n');
@@ -217,7 +221,6 @@ function montarDescricao(texto, fontesUsadas, hashtags) {
 // Instagram, Facebook e TikTok: link na legenda NÃO abre, então as fontes vão só com o nome do site (curto).
 // YouTube: o título vai em campo próprio (não repete) e os links abrem, então as fontes vão com o link completo.
 // O começo da legenda é o que aparece antes do "mais": título (menos no YouTube) e a frase com o fato.
-const AVISO_IA = 'Vídeo feito com IA. Fatos checados antes da publicação.';
 const TAG_MARCA = 'sabianao';
 const LIMITE_LEGENDA = { youtube: 5000, instagram: 2200, facebook: 2200, tiktok: 2200 };
 
@@ -260,7 +263,7 @@ function legendaRede(pauta, rede) {
   // 09/12: fotos reais com licença CC BY / CC BY-SA pedem crédito do autor
   const creditos = require('./fotos').creditosDaLegenda((pauta.video && pauta.video.fotos_banco) || []);
   if (creditos.length) linhas.push('', 'Imagens: ' + creditos.join(' · '));
-  linhas.push('', AVISO_IA, '', hashtagsFinais(k.hashtags).join(' '));
+  linhas.push('', AVISO_FATOS, '', hashtagsFinais(k.hashtags).join(' '));
   let texto = linhas.join('\n');
   if (rede === 'youtube') texto = texto.replace(/[<>]/g, '');   // o YouTube recusa descrição com < ou >
   return texto.slice(0, LIMITE_LEGENDA[rede] || 2200);
@@ -313,6 +316,6 @@ function aplicarImagensCorrigidas(roteiro, lista) {
 module.exports = { ehConfiavel, FONTES_UNICAS_CONFIAVEIS,
   norm, palavras, host, naoConta, ehPrimaria, grupoSite, chaves, mesmoAssunto, escolherCandidatas,
   STATUS, aplicarRegras, promptGancho, promptCena, aplicarImagensCorrigidas, PALAVRAS_POR_SEG, estimarDuracao, numeros, travas, montarDescricao, fontesUsadas,
-  legendaRede, hashtagsFinais, AVISO_IA,
+  legendaRede, hashtagsFinais, AVISO_FATOS,
   NOME_MODELO, MODELOS, GANCHO_MAX_PALAVRAS, modelosRecentes, serieDaCategoria, numeroDaSerie, tituloFinal,
 };
