@@ -149,7 +149,7 @@ function htmlPainel(dados) {
   });
   h += '</div>';
   h += `<div style="position:absolute;left:${X}px;right:80px;bottom:26px;font-size:22px;font-weight:500;color:rgba(27,20,70,.7);white-space:nowrap;overflow:hidden">` +
-    'Fatos checados em fontes confiáveis · narração por IA · imagens ilustrativas</div>';
+    'Fatos checados em fontes confiáveis · imagens ilustrativas</div>';
   return h + AJUSTE;
 }
 

@@ -285,3 +285,6 @@
 - A marcação oficial de IA continua: `containsSyntheticMedia` no YouTube e `isAiGenerated` no Buffer. No Instagram e no Facebook o robô não manda marcação nenhuma: lá a frase era o único aviso.
 - 51 pautas ainda não publicadas foram limpas; vídeos no ar não mudaram. No Buffer ficaram 4 posts do TikTok com o texto antigo (S261227-1, S261229-1, S261229-2, S261230-2): não foram recriados, para não duplicar.
 - `docs/youtube-auditoria.md` corrigido: se o formulário já foi enviado, o Igor precisa avisar o Google.
+
+## 31/12/2026 — tela dos vídeos longos sem "narração por IA"
+- Pedido do Igor: a frase saiu da tela dos vídeos longos, como já tinha saído das legendas. A marcação oficial de IA do YouTube continua ligada.
