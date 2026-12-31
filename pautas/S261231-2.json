@@ -1,7 +1,7 @@
 {
   "id": "S261231-2",
   "criada_em": "2026-12-31T17:06:53.579Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "O formato dos poços de bueiro",
   "categoria": "objetos do dia a dia",
   "nota": 8.7,
@@ -200,6 +200,18 @@
     {
       "ts": "2026-12-31T17:12:15.355Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-31T17:26:35.937Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-31T17:26:35.947Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-31T17:26:35.952Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -220,5 +232,76 @@
     "vez": 1
   },
   "aprovada_em": "2026-12-31T17:12:15.354Z",
-  "producao_pedida": "2026-12-31T17:12:15.354Z"
+  "producao_pedida": "2026-12-31T17:12:15.354Z",
+  "serie_numero": 9,
+  "video": {
+    "produzido_em": "2026-12-31T17:26:35.937Z",
+    "duracao": 33.633333,
+    "tamanho_mb": 7.7,
+    "file_id": "BAACAgEAAxkDAAICi2s2kEtAdVsCA2Ojmb6q0-gJAU1OAAKrCQACFnywRYjmqxLRWTj_PQQ",
+    "telegram_msg": 651,
+    "prompts": [
+      "Uma tampa redonda de ferro sobressai no bueiro enquanto o trabalhador da rua a observa.",
+      "A tampa fica posicionada sobre a abertura circular e, mesmo quando girada ou inclinada, apoia nas bordas e não cai.",
+      "Uma régua mede a tampa e mostra que sua largura não muda independentemente do ângulo.",
+      "A tampa muda de orientação diretamente na abertura do bueiro, mas trava na borda sem conseguir atravessar.",
+      "O operário empurra a tampa pelo chão como se fosse uma roda em direção ao caminhão.",
+      "A tampa desce da altura diretamente sobre o bueiro na rua e se encaixa perfeitamente em qualquer ângulo.",
+      "Um gráfico de barras compara a quantidade de material gasta, favorecendo o design redondo."
+    ],
+    "minutos_producao": 3.3,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "dia",
+      "sugestoes": [
+        "a heavy iron manhole cover on a city street",
+        "a round manhole cover slightly tilted over a circular hole on a sidewalk",
+        "a circular iron manhole cover seen from directly above showing its exact diameter",
+        "a round manhole cover resting perfectly over a matching circular opening",
+        "a round iron manhole cover rolling upright on an asphalt street",
+        "a round manhole cover being placed back onto a street opening from above",
+        ""
+      ],
+      "ideias": [
+        "Uma tampa redonda de ferro sobressai no bueiro enquanto o trabalhador da rua a observa.",
+        "A tampa fica posicionada sobre a abertura circular e, mesmo quando girada ou inclinada, apoia nas bordas e não cai.",
+        "Uma régua mede a tampa e mostra que sua largura não muda independentemente do ângulo.",
+        "A tampa muda de orientação diretamente na abertura do bueiro, mas trava na borda sem conseguir atravessar.",
+        "O operário empurra a tampa pelo chão como se fosse uma roda em direção ao caminhão.",
+        "A tampa desce da altura diretamente sobre o bueiro na rua e se encaixa perfeitamente em qualquer ângulo.",
+        "Um gráfico de barras compara a quantidade de material gasta, favorecendo o design redondo."
+      ],
+      "notas": [
+        8,
+        5,
+        8,
+        5,
+        9,
+        5,
+        8
+      ],
+      "pedidos_ia": 2
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-31T17:26:35.947Z"
+  },
+  "mensagens": [
+    651
+  ]
 }
