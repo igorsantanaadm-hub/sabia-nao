@@ -454,3 +454,5 @@
 {"video_id":"S261227-1","data":"2026-12-30T22:01:10.027Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/2441283643371229/","agendada":true,"titulo":"Para que serve o mini bolso da calça jeans?"}
 {"video_id":"S261227-1","data":"2026-12-30T22:01:10.032Z","status":"publicado","rede":"youtube","url":"https://youtu.be/99FlSp1anXA","via":"youtube_api","titulo":"Para que serve o mini bolso da calça jeans? | Arquivo Origem #7"}
 {"video_id":"S261230-1","data":"2026-12-30T22:01:16.644Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2027-01-01T22:00:00.000Z","titulo":"Por que o botão da camisa feminina é na esquerda?"}
+{"video_id":"S261230-4","data":"2026-12-31T02:12:46.812Z","status":"aguardando_aprovacao","categoria":"história","duracao":24,"gancho":"Pessoas já foram julgadas por virarem lobisomens.","titulo":"Quando pessoas eram julgadas por serem lobisomens","cenas":4,"imagens":0,"minutos_producao":2.8,"trilha":"propria-alegre.mp3"}
+{"video_id":"S261230-4","data":"2026-12-31T02:12:46.821Z","status":"aprovado","titulo":"Quando pessoas eram julgadas por serem lobisomens","duracao":24,"categoria":"história"}

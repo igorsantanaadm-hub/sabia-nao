@@ -1,7 +1,7 @@
 {
   "id": "S261230-4",
   "criada_em": "2026-12-31T02:04:21.569Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "Julgamentos de lobisomens na Idade Média",
   "categoria": "história",
   "nota": 8.7,
@@ -171,6 +171,18 @@
     {
       "ts": "2026-12-31T02:08:46.571Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-31T02:12:46.811Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-31T02:12:46.821Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-31T02:12:46.825Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "encomenda": {
@@ -198,8 +210,73 @@
   },
   "telegram_msg": 643,
   "mensagens": [
-    643
+    643,
+    644
   ],
   "aprovada_em": "2026-12-31T02:08:46.571Z",
-  "producao_pedida": "2026-12-31T02:08:46.571Z"
+  "producao_pedida": "2026-12-31T02:08:46.571Z",
+  "serie_numero": 5,
+  "video": {
+    "produzido_em": "2026-12-31T02:12:46.811Z",
+    "duracao": 24,
+    "tamanho_mb": 6.3,
+    "file_id": "BAACAgEAAxkDAAIChGs1uh7foIago4mOCvzPue_vDJR0AAI_CQACFnywRQsCqGwIfS4GPQQ",
+    "telegram_msg": 644,
+    "prompts": [
+      "Um lobisomem aparece ao lado de uma balança de justiça e do juiz encarregado do julgamento.",
+      "O tribunal medieval aparece sobre o continente europeu indicando onde ocorreram os processos.",
+      "Um documento oficial surge ao lado do réu Peter Stumpp com o ano de 1589 em destaque.",
+      "Correntes representando tortura surgem seguidas de chamas da execução do condenado.",
+      "Uma ampulheta gira ao lado de livros antigos simbolizando os séculos XV, XVI e XVII.",
+      "Sob a lua cheia o acusado se transforma em lobisomem diante do juiz."
+    ],
+    "minutos_producao": 2.8,
+    "voz": "Kokoro (reserva: acabou a cota grátis de voz do Gemini de hoje (HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded you)",
+    "trilha": {
+      "arquivo": "propria-alegre.mp3",
+      "id": "propria-alegre",
+      "titulo": "Sabia Não? — alegre",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "ukulele com palmas (116 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "noite",
+      "sugestoes": [
+        "an old wooden court room in Europe from the sixteenth century with a judge desk",
+        "an old medieval stone courtroom interior with wooden benches and a heavy wooden door",
+        "a historic european courtroom interior from the sixteenth century with wooden furniture",
+        "a historic cobblestone town square in Germany during the sixteenth century",
+        "an old leather bound historic book on a wooden table",
+        ""
+      ],
+      "ideias": [
+        "Um lobisomem aparece ao lado de uma balança de justiça e do juiz encarregado do julgamento.",
+        "O tribunal medieval aparece sobre o continente europeu indicando onde ocorreram os processos.",
+        "Um documento oficial surge ao lado do réu Peter Stumpp com o ano de 1589 em destaque.",
+        "Correntes representando tortura surgem seguidas de chamas da execução do condenado.",
+        "Uma ampulheta gira ao lado de livros antigos simbolizando os séculos XV, XVI e XVII.",
+        "Sob a lua cheia o acusado se transforma em lobisomem diante do juiz."
+      ],
+      "notas": [
+        9,
+        8,
+        9,
+        8,
+        8,
+        8
+      ],
+      "pedidos_ia": 2
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-31T02:12:46.821Z"
+  }
 }
