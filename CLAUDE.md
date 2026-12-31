@@ -65,7 +65,7 @@ capítulos, 1920×1080, capa 1280×720) → YouTube (público, marcado como IA, 
 senão, Telegram + artefato. Registro em `semana/C<AAMMDD>.json` (C de compilado; o S é das pautas).
 
 ## Peças da fábrica (fase 1, 25/12/2026)
-`robo/{cotas,aviso,youtube,fabrica,estilos}.js` são só ligações: o código mora em `github.com/igorsantanaadm-hub/fabrica`, pasta `robos/`
+`robo/{cotas,aviso,youtube,fabrica,estilos}.js` e, na fase 2, `robo/{voz,video,meta,buffer,youtube_envio}.js` são só ligações: o código mora em `github.com/igorsantanaadm-hub/fabrica`, pasta `robos/`
 (com `encena/` e `papel3d/`), e o `npm ci` baixa a versão presa ao commit do `package.json`. Para mudar uma peça, leia o `robos/README.md` de lá.
 
 ## Convenções

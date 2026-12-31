@@ -288,3 +288,8 @@
 
 ## 31/12/2026 — tela dos vídeos longos sem "narração por IA"
 - Pedido do Igor: a frase saiu da tela dos vídeos longos, como já tinha saído das legendas. A marcação oficial de IA do YouTube continua ligada.
+
+## 31/12/2026 — voz, montagem e publicação vêm da fábrica
+- `voz.js`, `video.js`, `meta.js`, `buffer.js` e `youtube_envio.js` viraram ligações: o código mora na fábrica (pasta `robos/`). Aqui fica só o que é do Sabia Não.
+- Conferido sem publicar nada: todos os testes e 39 situações com internet simulada, código antigo contra novo (áudios e MP4 saíram idênticos).
+- Só entra na vez dele: Giro 60, VARzeiro, E Você?, Sabia Não, com 3 dias de teste em cada. **Se der problema:** botão "Revert" do PR.
