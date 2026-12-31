@@ -15,6 +15,17 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+
+      - name: Baixar a receita do canal (cofre privado)
+        uses: actions/checkout@v4
+        with:
+          repository: igorsantanaadm-hub/cofre
+          ssh-key: ${{ secrets.COFRE_CHAVE }}   # chave que só lê o cofre
+          path: .cofre
+          sparse-checkout: sabia-nao
+          persist-credentials: false
+      - name: Pôr a receita no lugar
+        run: bash ferramentas/cofre.sh
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
