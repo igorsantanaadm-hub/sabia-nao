@@ -7,7 +7,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "fabrica": "github:igorsantanaadm-hub/fabrica#de9ed88b2d5606afef1cf5e1b52f3415ffe4bb9c",
+    "fabrica": "github:igorsantanaadm-hub/fabrica#9cb97294f0f2380f70ff83bfb5ad006ea93e3919",
     "js-yaml": "4.1.0",
     "playwright-core": "1.65.1",
     "three": "0.187.0"
