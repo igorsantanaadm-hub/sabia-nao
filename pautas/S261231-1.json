@@ -1,7 +1,7 @@
 {
   "id": "S261231-1",
   "criada_em": "2026-12-31T17:06:53.579Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "O som que o gelo antigo faz",
   "categoria": "ciência do cotidiano",
   "nota": 8.7,
@@ -166,6 +166,18 @@
     {
       "ts": "2026-12-31T17:12:15.354Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-31T17:22:07.361Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-31T17:22:07.374Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-31T17:22:07.379Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -186,5 +198,72 @@
     "vez": 1
   },
   "aprovada_em": "2026-12-31T17:12:15.353Z",
-  "producao_pedida": "2026-12-31T17:12:15.353Z"
+  "producao_pedida": "2026-12-31T17:12:15.353Z",
+  "serie_numero": 10,
+  "video": {
+    "produzido_em": "2026-12-31T17:22:07.361Z",
+    "duracao": 42.4,
+    "tamanho_mb": 9.8,
+    "file_id": "BAACAgEAAxkDAAICims2jz4g6JodJaKGtJDMV2jVJEHJAAKqCQACFnywRXvxOBr65PH4PQQ",
+    "telegram_msg": 650,
+    "prompts": [
+      "O bloco de gelo milenar flutua exibindo o ar antigo contido em seu interior.",
+      "Um grande bloco de gelo afunda na água provocando ruído e ondas sonoras.",
+      "Uma lupa revela o ar sob extrema pressão retido na neve que se compactou.",
+      "O peso de blocos de gelo/neve empurra para baixo aumentando a pressão interna.",
+      "O gelo esquenta e derrete, fazendo o gás aprisionado subir e escapar de estalo.",
+      "O mascote aponta para um copo com gelo e escuta atentamente o som de estalos."
+    ],
+    "minutos_producao": 8.7,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-saltitante.mp3",
+      "id": "propria-saltitante",
+      "titulo": "Sabia Não? — saltitante",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "neve",
+      "sugestoes": [
+        "A transparent glass filled with water and a large piece of glacier ice sitting on a wooden table",
+        "A glass of water with glacier ice melting inside, viewed up close",
+        "A close-up of glacier ice showing tiny trapped air bubbles inside the clear structure",
+        "Layers of packed snow and glacial ice viewed from the side",
+        "A transparent glass with melting glacier ice releasing tiny air bubbles",
+        ""
+      ],
+      "ideias": [
+        "O bloco de gelo milenar flutua exibindo o ar antigo contido em seu interior.",
+        "Um grande bloco de gelo afunda na água provocando ruído e ondas sonoras.",
+        "Uma lupa revela o ar sob extrema pressão retido na neve que se compactou.",
+        "O peso de blocos de gelo/neve empurra para baixo aumentando a pressão interna.",
+        "O gelo esquenta e derrete, fazendo o gás aprisionado subir e escapar de estalo.",
+        "O mascote aponta para um copo com gelo e escuta atentamente o som de estalos."
+      ],
+      "notas": [
+        9,
+        8,
+        8,
+        8,
+        8,
+        5
+      ],
+      "pedidos_ia": 3
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-31T17:22:07.374Z"
+  },
+  "mensagens": [
+    650
+  ]
 }
