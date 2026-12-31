@@ -1,0 +1,269 @@
+{
+  "id": "S261231-1",
+  "criada_em": "2026-12-31T17:06:53.579Z",
+  "status": "video_aprovado",
+  "tema": "O som que o gelo antigo faz",
+  "categoria": "ciência do cotidiano",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "O som que o gelo antigo faz",
+    "categoria": "ciência do cotidiano",
+    "fato": "Quando cubos de gelo muito antigo ou blocos de gelo de geleira são colocados em um copo com água, eles estalam e fazem um som estridente conhecido como 'estalo de gelo' devido à liberação de bolhas de ar comprimido há milhares de anos.",
+    "por_que_surpreende": "Conecta um hábito simples do dia a dia com a liberação física de gases presos desde a era glacial.",
+    "busca": "glacial ice pop sound trapped air bubbles",
+    "nota_surpresa": 8,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "sugestao_do_dono": false,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Blocos de gelo de geleira colocados em um copo com água estalam e fazem um som estridente devido à liberação de bolhas de ar que estavam presas sob alta pressão quando a neve foi compactada há milhares de anos.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          3,
+          7
+        ],
+        "independentes": 2,
+        "primaria": true
+      },
+      {
+        "texto": "O ar acumulado nos bolsões de neve compactada sob o peso de camadas superiores fica sob intensa pressão, gerando ruídos audíveis quando o gelo derrete e o ar escapa.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "independentes": 4,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "Quando blocos de gelo de geleira são colocados em um copo com água, eles estalam e fazem um som devido à liberação de bolhas de ar que ficaram presas e sob pressão durante a compactação da neve há milhares de anos.",
+    "ressalvas": "A fonte 4 aponta que cubos de gelo comuns de congelador fazem barulho principalmente por estresse estrutural e térmico, diferenciando-se do gelo de geleira (embora reconheça que o gelo de geleira faça o som devido às bolhas de ar comprimido).",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre o gelo de geleira estalar em copos com água devido à liberação de ar comprimido milenar está diretamente confirmado pelas fontes.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Sound of melting glaciers could help to better predict sea-level rise: NUS scientist | The Straits Times",
+      "url": "https://www.straitstimes.com/singapore/sound-of-melting-glaciers-could-help-to-better-predict-sea-level-rise-nus-scientist",
+      "dominio": "straitstimes.com",
+      "trecho": "Sound of melting glaciers could help to better predict sea-level rise: NUS scientist “When glaciers were formed thousands of years ago, they had air bubbles trapped in them. Because of the weight of the snow and ice above them, the air bubbles are under high pressure and stay trapped inside the ice,” Dr Chitre said. “But when the glaciers melt and the walls become thinner, the bubbles explode through the glacier wall as it is no longer able to contain the pressure, thus making the popping noise.”",
+      "completo": "Sound of melting glaciers could help to better predict sea-level rise: NUS scientist Sign up now: Get ST's newsletters delivered to your inbox Scientists are analysing the sounds of escaping air bubbles from melting glaciers to see if they can provide clues to the speed of the melt. PHOTO: AFP Cheryl Tan SINGAPORE - A colossal chunk of ice breaks from a glacier and plunges into the ocean, its thunderous splash punctuating the seemingly quiet and frigid landscape of the Arctic. The glacial ice continuously pops, crackles and bubbles underwater – almost like the sound of a frying egg – as it gradually turns into meltwater. This process usually occurs in the summer months from May to August and can be difficult to measure as much of the melting occurs underwater, said Dr Mandar Chitre, head of the Acoustic Research Laboratory at the National University of Singapore’s (NUS) Tropical Marine Science Institute. Warming seas, which trap more heat from greenhouse gases like carbon dioxide, have led to the world losing some 21 per cent of its glaciers over the last two decades. Through analysis of two decades’ worth of satellite data, a recent study has shown that even if the world were to limit its temperature rise to 1.5 deg C, it could still lose about half of its glaciers. This could go up to 68 per cent if global warming continues at its current rate, with a temperature increase of 2.7 deg C. With more glaciers disappearing over the century, the implications for sea-level rise could be all the more drastic for low-lying island states like Singapore. But how quickly is the ice melting, and how will this affect the extent of sea-level rise? To understand this, Dr Chitre embarked on a mission about five years ago – with researchers from the Institute of Geophysics in Poland and the Scripps Institution of Oceanography in the United States – in the Norwegian archipelago of Svalbard to eavesdrop on the secret language of oceans: the sound of melting glaciers. “When glaciers were formed thousands of years ago, they had air bubbles trapped in them. Because of the weight of the snow and ice above them, the air bubbles are under high pressure and stay trapped inside the ice,” Dr Chitre said. “But when the glaciers melt and the walls become thinner, the bubbles explode through the glacier wall as it is no longer able to contain the pressure, thus making the popping noise.” Dr Chitre and the team are analysing the sounds of these popping bubbles to see if they provide clues to the speed of glacial melt. But the terrain surrounding the glaciers in the warmer months tends to be unstable and dangerous. As these glaciers melt, large chunks of ice often break off and fall into the water as icebergs, he noted. Therefore, the researchers place underwater microphones, or hydrophones, about half a kilometre from the glaciers to monitor the sounds remotely. “Traditionally, researchers try to measure glacial melt by looking at satellite photographs to see how much the glacier is receding, but this often doesn’t give you a complete picture since most of the melting actually happens underwater,” Dr Chitre said. Turquoise water is seen in a large melt hole on top of an iceberg in Disko bay, Ilulissat, western Greenland, on June 29, 2022. Researchers use underwater microphones to listen to glaciers melting. The acoustic methods being developed are meant to complement other methods such as measuring the salinity of the water around the glacier, he said. “As the glacier is composed primarily of fresh water, when it melts into seawater, the salinity of the water in the glacier bay would be reduced.” But the most accurate way would be to develop a technique to directly measure how much the glacier has melted underwater, which the team is coming close to completing. They have gone on several expeditions to make sound recordings and other measurements, but at least one more remains – an important one that will enable them to derive a “formula” that equates the pop"
+    },
+    {
+      "n": 2,
+      "titulo": "Glaciers sizzle as they disappear into warmer water | ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2013/11/131127170103.htm",
+      "dominio": "sciencedaily.com",
+      "trecho": "Glaciers sizzle as they disappear into warmer water Scientists have recorded and identified one of the most prominent sounds of a warming planet: the sizzle of glacier ice as it melts into the sea. The noise, caused by trapped air bubbles squirting out of the disappearing ice, could provide clues to the rate of glacier melt and help researchers better monitor the fast-changing polar environments. [...] Scientists have known for decades that the bubbles in glaciers form when snow crystals trap pockets of air and then get slowly squashed down under the weight of more snow. As the snow is compacted it turns into ice and the air bubbles become pressurized. The regular way the bubbles form means that they are evenly distributed throughout the ice, an important characteristic if you want to use the sound intensity of bubble squirts to measure ice melt rate.",
+      "completo": "Skip to main content ![ScienceDaily](/ \"ScienceDaily\") Your source for the latest research news Follow: Facebook X/Twitter Subscribe: RSS Feeds Newsletter New! Sign up for our free email newsletter . Science News from research organizations Glaciers sizzle as they disappear into warmer water Date: November 28, 2013 Source: American Institute of Physics (AIP) Summary: The sounds of bubbles escaping from melting ice make underwater glacial fjords one of the loudest natural marine environments on earth, according to research. Share: Facebook Twitter Pinterest LinkedIN Email FULL STORY Scientists have recorded and identified one of the most prominent sounds of a warming planet: the sizzle of glacier ice as it melts into the sea. The noise, caused by trapped air bubbles squirting out of the disappearing ice, could provide clues to the rate of glacier melt and help researchers better monitor the fast-changing polar environments. Geophysicist Erin Pettit, a researcher at the University of Alaska, had often heard popping, crackling sounds while out kayaking in the frigid northern waters. The sounds were also picked up by underwater microphones Pettit set up off the Alaskan coast, and at a much louder volume than above the surface. “If you were underneath the water in a complete downpour, with the rain pounding the water, that’s one of the loudest natural ocean sounds out there,” she said. “In glacial fjords we record that level of sound almost continually.” While Pettit suspected the din was caused by melting ice, she couldn’t confirm that hypothesis without a more controlled experiment. So she enlisted the help of Kevin Lee and Preston Wilson, acoustics experts from the University of Texas. Pettit sent the Texas researchers chunks of glacier, which they mounted in a tank of chilled water. Lee and Wilson recorded video and audio of the ice as it melted and were able to match sounds on the recording to the escape of bubbles from the ice. “Most of the sound comes from the bubbles oscillating when they’re ejected,” Lee said. “A bubble when it is released from a nozzle or any orifice will naturally oscillate at a frequency that’s inversely proportional to the radius of the bubble,” he said, meaning the smaller the bubble, the higher the pitch. The researchers recorded sounds in the 1 – 3 kilohertz range, which is right in the middle of the frequencies humans hear. Scientists have known for decades that the bubbles in glaciers form when snow crystals trap pockets of air and then get slowly squashed down under the weight of more snow. As the snow is compacted it turns into ice and the air bubbles become pressurized. The regular way the bubbles form means that they are evenly distributed throughout the ice, an important characteristic if you want to use the sound intensity of bubble squirts to measure ice melt rate. While the symphony of melting ice might not carry the same emotional wallop as images, sound still has its own, sometimes very loud, story to tell. Pettit and Lee say they could imagine using hydrophone recordings in glacial fjords to monitor relative changes in glacier melting in response to one-time weather events, seasonal changes, and long-term climate trends. Because sound travels long distances underwater, recording microphones can be placed a safe distance from unstable ice sheets. The audio recordings would complement other measurements of ice melt, such as time-lapse photography and salinity readings. - RELATED TOPICS - Earth & Climate - Global Warming - Severe Weather - Weather - Environmental Issues - Climate - Air Quality - Snow and Avalanches - Environmental Awareness <!--THE END-- - RELATED TERMS - Ice sheet - Ice age - Greenland ice sheet - Ice core - Earth - Antarctic ice sheet - Larsen Ice Shelf - Underwater explosion Story Source: Materials provided by American Institute of Physics (AIP) . Note: Content may be edited for style and length. Cite This Page : - MLA - APA - Chicago American Institute of Physics (AIP)"
+    },
+    {
+      "n": 3,
+      "titulo": "Glacier Power: Why Do Scientists Study Glaciers? | NASA Earthdata",
+      "url": "https://www.earthdata.nasa.gov/topics/cryosphere/glaciers/glacier-power/why-do-scientists-study-glaciers",
+      "dominio": "earthdata.nasa.gov",
+      "trecho": "Climate So What’s in the Atmosphere? Air bubbles are trapped as porous snow becomes firn. As snow changes to glacier ice, there is more and more ice and less and less pore space. When glacier ice finally forms, the pore spaces are closed off. All of the things listed above are trapped in the air bubbles. Each pore contains a trapped sample of the atmosphere. [...] The trapped air is under pressure. That is why a popping sound can be heard on many glaciers; the sound is made as pressurized air escapes from the ice. If you put a piece of glacier ice into a glass of water, the glass might explode as the pressurized air blasts out of the melting ice! Global Warming Versus Ice Ages In the past million years there have been nine full glacial periods, separated by much shorter interglacials, or warm spells.",
+      "completo": "Think of a glacier as a huge ice box with the answers about how our world was a long time ago locked inside. All we have to do is open up the ice box and find the answers. We study glaciers for many reasons. We can find out how the atmosphere was and what kind of mammals lived thousands of years ago. Scientists also teach all of us about the wonders of glaciers. Geologic Processes In the segment Where Have Glaciers Been? we learned that glaciers are sculptors whose tools are the geologic processes of erosion and deposition. They sculpt and carve away the land, transport material, and create glacier landforms. These landforms are clues to let scientists know where glaciers have been and what processes contribute to making the Earth look like it does today. Here are two photos where a few noticeable glacier landforms appear together. The Brooks Range has several geologic features caused by glaciers. Glaciers can gradually scour or carve back into a mountain face. If this happens on three sides of a mountain, a sharp horn is left in the middle. A cirque is typically left at the base of the mountain, like someone used a giant ice cream scoop to scoop out a part. You can see a cirque in this photo from the Brooks Range. You can also see a tarn in this photo. It is the little lake at the base of the cirque. Tarns commonly occur with cirques. The fuzzy images are only mosquitoes flying in front of the photographer’s camera lens. Sometimes glacier movement results in a valley with a distinct u-shape. Any time scientists see a valley with a u-shape to it, they can comfortably guess that it was carved by a glacier. Rivers tend to give v-shapes to valleys, but glaciers give u-shapes to valleys. Climate How can glaciers be used to obtain information on long-term climate change? Snow is porous with lots of air pockets. Everything that was in the atmosphere when it snowed will be trapped and buried under more snow instead of getting washed away by rain. So What’s in the Atmosphere? - Trace Gasses - Volcanic Ash - Pollen - Dust Air bubbles are trapped as porous snow becomes firn. As snow changes to glacier ice, there is more and more ice and less and less pore space. When glacier ice finally forms, the pore spaces are closed off. All of the things listed above are trapped in the air bubbles. Each pore contains a trapped sample of the atmosphere. The trapped air is under pressure. That is why a popping sound can be heard on many glaciers; the sound is made as pressurized air escapes from the ice. If you put a piece of glacier ice into a glass of water, the glass might explode as the pressurized air blasts out of the melting ice! Global Warming Versus Ice Ages In the past million years there have been nine full glacial periods, separated by much shorter interglacials, or warm spells. - Each glacial period lasted about 100,000 years. - Each interglacial period lasted about 10,000 years. - Slow variations in Earth’s orbit, called Milankovitch cycles, effect the vast, slow changes in ice sheets, glaciers, and sea level. - The most recent great ice age existed some 18,000 years ago and buried over 30% of the world’s land surface under thick ice and snow. Today, humans burn hydrocarbon fuels releasing excessive carbon dioxide in the atmosphere and creating the greenhouse effect which can cause more melting of snow. The Earth’s atmosphere traps solar radiation because of gases present such as carbon dioxide, water vapor, and methane. Those gases allow sunlight to pass through but absorb the heat radiated back from the Earth’s surface. Scientists are examining possible relationships between glacial melting and rise in sea levels in order to determine how strong or long-lasting the greenhouse effect may become. If the greenhouse effect increases, Earth may undergo serious global warming. Our world’s climate is warmer now than at any other time since 6,000 B.C., the “Thermal Maximum,” but geologists say firmly that the Ice Age is still with us; we are "
+    },
+    {
+      "n": 4,
+      "titulo": "Why Your Ice Cubes Pop and Crackle in Drinks - HowAtlas",
+      "url": "https://www.howatlas.com/2026/05/why-ice-cubes-crackle-in-drinks.html",
+      "dominio": "howatlas.com",
+      "trecho": "Why Your Ice Cubes Pop and Crackle in Drinks Key Takeaways Ice is a poor thermal conductor, exacerbating the temperature gradient and increasing the likelihood of thermal shock and cracking. Unlike the 'bergy seltzer' of melting glaciers, which comes from trapped, ancient air bubbles, common drink ice sounds are predominantly due to structural stress. You can reduce ice crackling by using less cold ice, or by tempering it slightly before adding it to a drink. [...] Debunking the Myth: It's More Than Just Ice Breaking Another myth ties the sound to air bubbles escaping from the ice. This phenomenon does occur, especially with certain types of ice, but it's not the primary mechanism behind the consistent crackling of typical freezer-made ice cubes. For instance, the distinctive 'bergy seltzer' sound produced by melting glacier ice is indeed due to ancient, highly pressurized air bubbles tr",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Tiny air bubbles trapped in glacier ice accelerate the rate of melting",
+      "url": "https://www.earth.com/news/tiny-air-bubbles-trapped-in-glacier-ice-accelerate-the-rate-of-melting",
+      "dominio": "earth.com",
+      "trecho": "Tiny air bubbles trapped in glacier ice accelerate the rate of melting The research suggests that the rapid retreat of tidewater glaciers – glaciers that terminate at the sea – may be influenced by the bursting of pressurized air bubbles trapped in the ice. Melting behavior of glacier ice In the journal Nature Geoscience, the experts describe the melting behavior of glacier ice compared to other forms of ice. Unlike the bubble-free sea ice or manufactured ice typically used in research, glacier ice undergoes melting at a much faster rate. [...] Tiny air bubbles But what is the origin of these bubbles? As snow compacts to form glacier ice, the air pockets nestled between snowflakes find themselves trapped within the ice’s pores. With an estimated 200 bubbles per cubic centimeter, glacier ice consists of approximately 10% air. [...] Pressurized air As the bubbly glacier ice reaches the sea",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Air Bubbles Sound Climate Change's Impact on Glaciers #ASA181 | Newswise",
+      "url": "https://www.newswise.com/articles/air-bubbles-sound-climate-change-s-impact-on-glaciers-asa181",
+      "dominio": "newswise.com",
+      "trecho": "Air Bubbles Sound Climate Change's Impact on Glaciers ASA181 Newswise — SEATTLE, December 3, 2021 -- As the world's temperatures rise, tidewater glaciers are receding and melting, releasing air trapped in the ice. Scientists can listen to the release of the air and potentially use the sounds to help them gauge the impact of climate change on the ice floes. [...] Hari Vishnu, from the National University of Singapore, Grant Deane, from the Scripps Institute of Oceanography, and their research team investigated glacial ice melting that releases acoustically distinct pressurized underwater bubbles. [...] Air trapped with ice below the glacier surface becomes a compressed bubble-ice mixture that builds pressure during the long passage to the glacier terminus. The glacier ice holds ancient bubbles of air that can be up to 20 atmospheres of pressure and generate detectable sounds when they are",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Is it safe to drink glacial water? | Only Patagonia",
+      "url": "https://solopatagonia.com/en/Is-it-possible-to-drink-glacial-water",
+      "dominio": "solopatagonia.com",
+      "trecho": "Is it safe to drink glacial water? Myths and truths about ancient ice Glacial water: myths and truths What is said Myth or truth? The explanation --- --- --- “Glacial ice is thousands of years old” True, with nuances It is ice that is centuries old; the exact age of each piece cannot be determined with the naked eye. “It crackles in the glass” Truth Releases air bubbles trapped under pressure during compaction [...] Glacial ice in the glass: ice fishing What's most surprising isn't the taste, but the sound: the ice crackles and pops as it melts, because it releases air that was trapped when the snow compacted. We describe the entire ritual of ice fishing on the Viedma Glacier , and the physics of sound in our article \" Why Glaciers Crackle .\" [...] FAQ Why does glacial ice make noise in the glass? Because it contains air bubbles trapped under pressure. When it melts, the air is released ",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "superpoder",
+    "gancho_fala": "Esse gelo guarda ar de milhares de anos.",
+    "gancho_tela": "AR ANCIÃO NO GELO",
+    "assunto_visual": "a glass of water with glacier ice",
+    "gancho_imagem_prompt": "A transparent glass filled with water and a large piece of glacier ice sitting on a wooden table",
+    "cenas": [
+      {
+        "fala": "Quando blocos de gelo de geleira vão para a água, eles estalam e fazem um som estridente.",
+        "tela": "SOM ESTRIDENTE NA ÁGUA",
+        "imagem_prompt": "A glass of water with glacier ice melting inside, viewed up close"
+      },
+      {
+        "fala": "Isso acontece por causa de bolhas de ar presas sob alta pressão quando a neve foi compactada há milhares de anos.",
+        "tela": "MILHARES DE ANOS PRESO",
+        "imagem_prompt": "A close-up of glacier ice showing tiny trapped air bubbles inside the clear structure"
+      },
+      {
+        "fala": "O ar acumulado nos bolsões de neve compactada sob o peso de camadas superiores fica sob intensa pressão.",
+        "tela": "INTENSA PRESSÃO NO AR",
+        "imagem_prompt": "Layers of packed snow and glacial ice viewed from the side"
+      },
+      {
+        "fala": "O ruído audível acontece quando o gelo derrete e o ar finalmente escapa.",
+        "tela": "O AR ESCAPA",
+        "imagem_prompt": "A transparent glass with melting glacier ice releasing tiny air bubbles"
+      }
+    ],
+    "fechamento_fala": "Você já ouviu o som de um gelo milenar estalando no copo?",
+    "fechamento_tela": "Já ouviu isso? 👇",
+    "titulo": "O som secreto do gelo de geleira na água",
+    "descricao": "Blocos de gelo de geleira colocados em um copo com água estalam e fazem um som devido à liberação de bolhas de ar presas há milhares de anos.",
+    "pergunta": "Você já colocou gelo de geleira na água? 👇",
+    "hashtags": [
+      "ciencia",
+      "gelo",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Ciência",
+    "descricao_final": "Blocos de gelo de geleira colocados em um copo com água estalam e fazem um som devido à liberação de bolhas de ar presas há milhares de anos.\n\nFontes:\n• straitstimes.com — https://www.straitstimes.com/singapore/sound-of-melting-glaciers-could-help-to-better-predict-sea-level-rise-nus-scientist\n• sciencedaily.com — https://www.sciencedaily.com/releases/2013/11/131127170103.htm\n• earthdata.nasa.gov — https://www.earthdata.nasa.gov/topics/cryosphere/glaciers/glacier-power/why-do-scientists-study-glaciers\n• newswise.com — https://www.newswise.com/articles/air-bubbles-sound-climate-change-s-impact-on-glaciers-asa181\n• solopatagonia.com — https://solopatagonia.com/en/Is-it-possible-to-drink-glacial-water\n\nFatos checados antes da publicação.\n\n#ciencia #gelo #curiosidades"
+  },
+  "duracao_estimada": 37,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-31T17:06:53.579Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-31T17:10:45.875Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-31T17:12:15.353Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-31T17:12:15.354Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-31T17:22:07.361Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-31T17:22:07.374Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-31T17:22:07.379Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 0,
+    "em": "2026-12-31T17:10:45.875Z"
+  },
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-31T17:10:45.875Z",
+    "vez": 1
+  },
+  "aprovada_em": "2026-12-31T17:12:15.353Z",
+  "producao_pedida": "2026-12-31T17:12:15.353Z",
+  "serie_numero": 10,
+  "video": {
+    "produzido_em": "2026-12-31T17:22:07.361Z",
+    "duracao": 42.4,
+    "tamanho_mb": 9.8,
+    "file_id": "BAACAgEAAxkDAAICims2jz4g6JodJaKGtJDMV2jVJEHJAAKqCQACFnywRXvxOBr65PH4PQQ",
+    "telegram_msg": 650,
+    "prompts": [
+      "O bloco de gelo milenar flutua exibindo o ar antigo contido em seu interior.",
+      "Um grande bloco de gelo afunda na água provocando ruído e ondas sonoras.",
+      "Uma lupa revela o ar sob extrema pressão retido na neve que se compactou.",
+      "O peso de blocos de gelo/neve empurra para baixo aumentando a pressão interna.",
+      "O gelo esquenta e derrete, fazendo o gás aprisionado subir e escapar de estalo.",
+      "O mascote aponta para um copo com gelo e escuta atentamente o som de estalos."
+    ],
+    "minutos_producao": 8.7,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-saltitante.mp3",
+      "id": "propria-saltitante",
+      "titulo": "Sabia Não? — saltitante",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "baixo pulando + marimba, mais energia (122 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "neve",
+      "sugestoes": [
+        "A transparent glass filled with water and a large piece of glacier ice sitting on a wooden table",
+        "A glass of water with glacier ice melting inside, viewed up close",
+        "A close-up of glacier ice showing tiny trapped air bubbles inside the clear structure",
+        "Layers of packed snow and glacial ice viewed from the side",
+        "A transparent glass with melting glacier ice releasing tiny air bubbles",
+        ""
+      ],
+      "ideias": [
+        "O bloco de gelo milenar flutua exibindo o ar antigo contido em seu interior.",
+        "Um grande bloco de gelo afunda na água provocando ruído e ondas sonoras.",
+        "Uma lupa revela o ar sob extrema pressão retido na neve que se compactou.",
+        "O peso de blocos de gelo/neve empurra para baixo aumentando a pressão interna.",
+        "O gelo esquenta e derrete, fazendo o gás aprisionado subir e escapar de estalo.",
+        "O mascote aponta para um copo com gelo e escuta atentamente o som de estalos."
+      ],
+      "notas": [
+        9,
+        8,
+        8,
+        8,
+        8,
+        5
+      ],
+      "pedidos_ia": 3
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-31T17:22:07.374Z"
+  },
+  "mensagens": [
+    650
+  ]
+}

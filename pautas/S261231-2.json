@@ -1,0 +1,307 @@
+{
+  "id": "S261231-2",
+  "criada_em": "2026-12-31T17:06:53.579Z",
+  "status": "video_aprovado",
+  "tema": "O formato dos poços de bueiro",
+  "categoria": "objetos do dia a dia",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "O formato dos poços de bueiro",
+    "categoria": "objetos do dia a dia",
+    "fato": "As tampas de bueiro das ruas são tradicionalmente fabricadas em formato redondo para impedir matematicamente que a tampa caia para dentro do próprio buraco ao ser girada.",
+    "por_que_surpreende": "Apresenta uma solução geométrica genial e simples para um problema prático de segurança urbana.",
+    "busca": "why manhole covers are round geometric proof",
+    "nota_surpresa": 8,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "sugestao_do_dono": false,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "As tampas de bueiro das ruas são tradicionalmente fabricadas em formato redondo para impedir que a tampa caia para dentro do próprio buraco ao ser girada.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 7,
+        "primaria": false
+      },
+      {
+        "texto": "A largura ou diâmetro de uma tampa redonda é constante em todas as direções, de modo que nenhuma orientação permite que ela passe pela abertura circular que protege.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          4,
+          6,
+          7
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "Tampas redondas podem ser facilmente roladas para o transporte e recolocadas em qualquer ângulo, sem a necessidade de alinhamento.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          5,
+          6
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "Uma tampa circular requer menos material e possui menor área de superfície do que uma tampa quadrada de tamanho equivalente.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "As tampas de bueiro são fabricadas em formato redondo porque a sua largura é constante em qualquer direção, o que impede geometricamente que a tampa caia para dentro do buraco ao ser girada ou inclinada, além de facilitar o transporte por rolamento e a reinstalação sem alinhamento.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente confirmado pelas fontes científicas e de engenharia apresentadas, que detalham tanto a geometria quanto as vantagens práticas de manuseio e economia.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Why Are Manhole Covers Round? | Enviro Design Products",
+      "url": "https://www.envirodesignproducts.com/blogs/news/95979142-do-manhole-covers-have-to-be-round",
+      "dominio": "envirodesignproducts.com",
+      "trecho": "Why Are Manhole Covers Round? Firstly, there is the geometric fact that round manhole covers cannot fall through its own opening. Looking at this more technically, if you have a square cover the diagonal distance is 1.414 times the length of the sides. This means that if you were to drop a square cover onto its opening at a diagonal angle, it could easily fall through. [...] Geometrical reason why are manhole covers round is that it gives the strongest shape. Each point of its edge, sitting on a lip on top of the hole, is the same distance from the center of the cover. In many ways, each of these points has the same strength as the corners of a square of rectangular cover. Cylinder is the strongest shape for a hole, holding against the compression of the earth surrounding it. Thus, it is easier to dig and maintain round holes.",
+      "completo": "Why Are Manhole Covers Round? By Freddie Laker Why Are Manhole Covers Round? There is no immutable law demanding that manhole covers have to be round, so why are they? Indeed, there are some square or rectangular ones. However these are rare, generally only found in cases where there is a need for heavy equipment to go through them. The reality is that the vast majority of manhole covers are indeed round. Why are manhole covers round? There has to be some logic to it, surely. Alternatively, is it simply a case of manhole covers being made round today because they always have been round in the past? Actually, there are quite a few good reasons why. Firstly, there is the geometric fact that round manhole covers cannot fall through its own opening. Looking at this more technically, if you have a square cover the diagonal distance is 1.414 times the length of the sides. This means that if you were to drop a square cover onto its opening at a diagonal angle, it could easily fall through. 1. A circle is not the only shape that would solve this problem, by the way. A particular type of triangle called a Reuleaux Triangle, also fits the criteria, and would be just as suitable for stopping its cover from falling in. 2. Depending on the size of the hole being covered, and indeed, the material from which the cover is constructed, manhole covers may be heavy and difficult to remove. A round cover can be rolled away relatively easily. 3. When you do want to replace the cover there is no need to worry about alignment of a round cover - it can go on at any angle, unlike covers of other shapes. 4. Another factor in favour of circular manhole covers is that they are the most likely to drop back into position should they be bounced off by the forces of a heavy vehicle passing by. Geometrical reason why are manhole covers round is that it gives the strongest shape. Each point of its edge, sitting on a lip on top of the hole, is the same distance from the center of the cover. In many ways, each of these points has the same strength as the corners of a square of rectangular cover. Cylinder is the strongest shape for a hole, holding against the compression of the earth surrounding it. Thus, it is easier to dig and maintain round holes. However, not all manhole covers lead directly down to round holes - often they lead to a larger cavern. Many underground structures are square or rectangular because they meet up with an intersection of pipes, and this makes it easier to have straight, flat sides, rather than circular ones. Yet even in these cases, the actual manhole covers still tend to be round, because of all of the other reasons I’ve discussed here. There’s also an economic reason. There is less surface area than for an equivalent sized square cover, and, therefore, less material needed to manufacture it. So, as you can see, it is not just tradition that dictates why manholes are round. There are good practical reasons why manufacturers produce round sewer covers. photo credit: 2013-02-15\\ 12-47-31\\ 251via photopin (license) Continue reading Sewage Manholes: Types, Materials, Sizing, and How to Spec the Right Cover Sewage Manholes: Types, Materials, Sizing, and How to Spec the Right Cover Catch Basins: What They Are, How They Work, and What Hardware Keeps Them Functional Catch Basins: What They Are, How They Work, and What Hardware Keeps Them Functional Slab Leaks: What They Are, How They're Found, and Where Test Plugs Fit the Repair Slab Leaks: What They Are, How They're Found, and Where Test Plugs Fit the Repair"
+    },
+    {
+      "n": 2,
+      "titulo": "The Amazing Technical Reasons That Manhole Covers Are Round",
+      "url": "https://www.dekocommercial.com/news-technical-reasons-that-manhole-covers-are-round.html",
+      "dominio": "dekocommercial.com",
+      "trecho": "If you have ever thought that there must be some logic to it, then your intuition is correct. After all, the original design was the responsibility of the engineer! In fact, there are many reasons why the manhole cover is round, all of which are related to structure, safety and efficiency. 1\\. Geometry First, there is a geometric fact that a round manhole cover cannot fall from its own opening. [...] 5\\. More geometry Another geometric reason why the manhole cover is round is that the shape of the round manhole cover is the strongest, especially the manhole cover is only located on the shallow lip around the well head. The distance from each point on its edge to the center of the cover is the same. In many ways, each of these points has the same strength as the corners of a square or rectangular cover.",
+      "completo": "There is no immutable law requiring manhole covers to be round-why should they be round? Although some sewer covers are square or rectangular, there types are rare and are generally only found in cases where there is a need for heavy equipment to go through them. The answer to why manhole covers are round is relatively simple, but you need to understand their use and history. Where does the name \"manhole\" come from? What exactly is a manhole cover? As its name implies-there is nothing fun here. Manholes appeared in the mid-19th century as a way to enter the sewer system. In order to adapt to the growth of the sewer system, people began to build manholes underground. Initially, the entrance to the sewer system was only large enough to allow light to come in from the hole to see if the sewage was flowing normally. Ultimately, humans need to be able to enter the sewer system. So, to put it simply, the word \"manhole\" is short for a human-sized hole. So, what is the reason that the manhole covers are round instead of square? Is it just because they are always round? Round manhole covers are more popular than the less popular square manhole covers. Is there a complicated manufacturing reason? Did the original inventor of manhole covers have some sort of grudge against right angles? If you have ever thought that there must be some logic to it, then your intuition is correct. After all, the original design was the responsibility of the engineer! In fact, there are many reasons why the manhole cover is round, all of which are related to structure, safety and efficiency. 1\\. Geometry First, there is a geometric fact that a round manhole cover cannot fall from its own opening. For example, if you have a square cover, the diagonal distance of the square length is 1.414 times the side length. This means that if you put a square cover on its opening at a diagonal angle, it will fall off easily. For more visual thinkers, imagine a children's toy with a series of shapes, such as triangles, rectangles, squares, and circles, and a bucket with the same shape on the top. The square shape can fit into a square box not only when it is aligned with the corners, but also when it is tilted. However, the circular shape must be aligned around the edges to fit. 2\\. Ease of movement Depending on the size of the hole to be covered and the material of the cover, the manhole cover may be heavy and difficult to remove. The round cover can be rolled away relatively easily. 3\\. Easy to install When you want to replace the manhole cover, there is no need to worry about the alignment of the round manhole cover, it can be carried out at any angle, unlike other shapes of manhole covers. Another factor in favor of round manhole covers is that if they are bounced off by the force of a passing heavy vehicle, they are most likely to return to their original positions. 4\\. Economics Believe it or not, there is another economic reason for the round manhole cover. The surface area of a round sewer cover is smaller than that of a square cover of the same size, which means that the round cover also requires less material. 5\\. More geometry Another geometric reason why the manhole cover is round is that the shape of the round manhole cover is the strongest, especially the manhole cover is only located on the shallow lip around the well head. The distance from each point on its edge to the center of the cover is the same. In many ways, each of these points has the same strength as the corners of a square or rectangular cover. The cylindrical hole is the strongest because it can withstand the pressure of the surrounding earth. Therefore, it is easier to dig and maintain round holes. However, not all manhole covers lead directly to round holes-they usually lead to larger caves. Many underground buildings are square or rectangular because they intersect the pipe, which makes it easier to have straight, flat sides instead of round. Despite this unique situation of square or recta"
+    },
+    {
+      "n": 3,
+      "titulo": "Round manhole cover guide: types, sizes & how to choose the right one",
+      "url": "https://www.hengxingcasting.com/round-manhole-cover-guide-types-sizes-how-to-choose-the-right-one",
+      "dominio": "hengxingcasting.com",
+      "trecho": "Round manhole cover guide: types, sizes & how to choose the right one Why are manhole covers round? The engineering logic explained The short answer: a circle is the only shape whose minimum cross-sectional dimension equals its diameter in every orientation — meaning a round manhole cover physically cannot fall through its own opening. Every other regular polygon has at least one diagonal measurement smaller than the frame opening, creating a fall-through risk. [...] Think of it like a coin and a slot: if the slot is sized to the coin's diameter, the coin can only pass through face-on. But tilt a square tile against a square hole of the same side-length, and the diagonal — approximately 1.414× the side — allows it to drop through at an angle. That geometric fact, not aesthetics, is why round manhole cover design has dominated underground utility access for over 150 years. [...] Secondary",
+      "completo": "hengxing@hengxingzhuye.com +86 13113897558 language ![Hengxing Hengxing](/) - Home - Product - Cast-iron-v-belt-pulley - Ductile iron - Brake drum casting - Bearing cover castings - Forklift rear axle housing - Forklift wheel hub castings - Explosion-Proof Junction Box Cover - Cast Iron Cycloidal Gearbox Housing - About - Blog - Company News - Industry News - Application - Contact - Российская Quote Now ![Blog](javascript:;) Blog Company News Industry News - Home Round manhole cover guide: types, sizes & how to choose the right one Release Time: 24 Aug,2026 The complete 2026 guide to round manhole covers: why they're circular, US load ratings (AASHTO H-20/H-25), material comparison, ADA compliance, dimensions, and installation guidance for engineers and municipalities. Round manhole cover guide: types, sizes & how to choose the right one Round manhole cover guide: types, sizes & how to choose the right one Article overview This guide covers the engineering rationale, US load standards, material science, dimensional specs, ADA requirements, and installation practices behind round manhole covers — all in one place. Estimated reading time: 12 minutes. Table of contents - 1. What is a round manhole cover? - 2. Why are manhole covers round? - 3. US load classification standards - 4. Material comparison - 5. Manhole cover dimensions - 6. ADA compliance and slip resistance - 7. Installation and lifting guidance - 8. 2026 trends - 9. FAQ What is a round manhole cover? A round manhole cover is a circular utility hole cover installed over underground access points — including sewer systems, stormwater drains, water mains, and electrical vaults — to safely seal the opening while supporting vehicle and pedestrian loads above. The term is often used interchangeably with \"circular manhole cover,\" \"round sewer lid,\" or \"sewer access cover,\" depending on the application and municipality. In the context of municipal infrastructure, a round manhole cover works as a two-part system: the cover itself (the lid) and the manhole frame, collectively referred to as the manhole frame and cover assembly. The frame is set into the surrounding pavement or concrete; the cover seats within it. Both components must be engineered together — a mismatched pairing causes rocking, accelerated wear, and premature failure. According to 2026 industry data, circular manhole covers account for more than 65% of all municipal manhole cover installations globally. In the United States specifically, round cast iron manhole covers have been the standard for major roadway and sewer applications for well over a century. The global manhole cover market surpassed $3.2 billion in value as of 2025, with compound annual growth near 4.8% — driven largely by aging infrastructure replacement programs in American cities. Core function and application areas A round drain cover serves multiple simultaneous functions: it blocks unauthorized access, prevents debris ingress, maintains grade with the surrounding road surface, and carries dynamic traffic loads — sometimes exceeding 32,000 lbs per axle on heavy-traffic arterials. Applications span sanitary sewers, storm drain covers, gas and water utility vaults, telecom pull boxes, and electrical manholes. Round vs. other shapes: a quick orientation Square and rectangular covers do have their place — electrical utility vaults, telecom manholes, and stormwater catch basins in North America often use square drain covers because they align naturally with grid-based utility corridors. But for high-traffic roadway applications and sanitary sewer access, the round access hatch remains the engineering preference. The reason for that preference is more rigorous than most people assume. Why are manhole covers round? The engineering logic explained The short answer: a circle is the only shape whose minimum cross-sectional dimension equals its diameter in every orientation — meaning a round manhole cover physically cannot fall through its own opening."
+    },
+    {
+      "n": 4,
+      "titulo": "Why Are Manhole Covers Round? The Perfect Tech Design Explained - Techotv.com",
+      "url": "https://techotv.com/why-are-manhole-covers-round-the-perfect-tech-design-explained",
+      "dominio": "techotv.com",
+      "trecho": "Table of Contents Safety First: The Inherent Geometry of Trust The primary, undisputed reason for the roundness of manhole covers is simple geometry, directly translating to paramount safety. A round manhole cover, regardless of how it’s oriented, can never fall through its own circular opening. This is because the diameter of the cover is equal to the diameter of the opening, and a circle has a constant width across its entire form. [...] This isn’t a trivial detail. Manholes provide access to crucial underground utilities: sewers, telecommunication lines, electrical conduits, and more. Workers regularly enter these subterranean spaces. An unsecured or improperly seated cover that falls in could lead to catastrophic accidents, injuring workers below or creating dangerous open hazards for pedestrians and vehicles above. The round design eliminates this risk entirely, acting as a foolproo",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Why Are Manhole Covers Round? Geometry and Street Safety",
+      "url": "https://rabbitholepicnic.com/why-are-manhole-covers-round",
+      "dominio": "rabbitholepicnic.com",
+      "trecho": "Why Are Manhole Covers Round: The Geometric Secret Above City Streets Quick Answer: Round manhole covers are wider than the clear circular openings beneath them, so an intact, correctly fitted cover cannot fall through when tilted. Their circular shape also makes them easier to roll and replace without lining up corners. You probably walk over manhole covers without thinking about them. Then someone asks why so many are round, and a street fitting becomes a geometry puzzle. The useful answer starts with what happens when a worker lifts the lid. [...] Could a square cover fall through? A falling cover could seriously injure someone below. A round lid avoids that particular geometric trap: its diameter is the same in every direction, and the clear hole inside its supporting ledge is smaller than the lid. Tilting the intact cover does not give it a narrow side that can slip through. [...] T",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Why Are Manhole Covers Round? — How Its Built",
+      "url": "https://hib-site.vercel.app/why-are-manhole-covers-round.html",
+      "dominio": "hib-site.vercel.app",
+      "trecho": "Why Are Manhole Covers Round? The shape that cannot fall in A circle solves this perfectly. A circle has the same width in every direction — measure it across the middle, at an angle, any way you like, and the distance is always the diameter. The frame's opening is very slightly smaller than the cover itself, so there is no angle, no tilt, and no trick that lets the cover through. It is geometry, not care, that keeps it on the surface. [...] Built for the people who lift them There is a second, smaller kindness in the design: a round cover never needs to be aligned. A square or rectangular lid only fits one way, and workers would have to rotate it until the corners matched the frame. A circle drops in at any rotation, which matters when you are kneeling in a busy street with traffic waiting. [...] Strong, simple, and cheap to make Covers are cast, not machined — molten iron is poured int",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Why Manhole Cover Is Round | Engineering Explained - Nanjing Greentech Co.,ltd",
+      "url": "https://njgreentech.com/why-manhole-cover-is-round",
+      "dominio": "njgreentech.com",
+      "trecho": "Why Manhole Cover is Round / Engineering Explained The Physics of the Round Cover 1. The “Cannot Fall Through” Principle The most famous reason is that a round manhole cover cannot fall through its own circular opening. This is a geometric fact. The diameter of a circle is constant, meaning the cover’s width is the same in every direction. If you try to rotate a round cover, it will always be wider than the hole, so it cannot drop in.",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "porque",
+    "gancho_fala": "Por que as tampas de bueiro são redondas?",
+    "gancho_tela": "Tampas de bueiro redondas",
+    "assunto_visual": "a manhole cover",
+    "gancho_imagem_prompt": "a heavy iron manhole cover on a city street",
+    "cenas": [
+      {
+        "fala": "Elas são redondas para impedir que a tampa caia para dentro do próprio buraco ao ser girada.",
+        "tela": "Nunca caem no buraco",
+        "imagem_prompt": "a round manhole cover slightly tilted over a circular hole on a sidewalk"
+      },
+      {
+        "fala": "A largura de uma tampa redonda é constante em todas as direções.",
+        "tela": "Largura constante",
+        "imagem_prompt": "a circular iron manhole cover seen from directly above showing its exact diameter"
+      },
+      {
+        "fala": "Por isso nenhuma orientação permite que ela passe pela abertura circular que protege.",
+        "tela": "Não passa pela abertura",
+        "imagem_prompt": "a round manhole cover resting perfectly over a matching circular opening"
+      },
+      {
+        "fala": "Além disso, elas podem ser facilmente roladas para o transporte.",
+        "tela": "Fáceis de rolar",
+        "imagem_prompt": "a round iron manhole cover rolling upright on an asphalt street"
+      },
+      {
+        "fala": "E também podem ser recolocadas em qualquer ângulo, sem precisar de alinhamento.",
+        "tela": "Sem precisar de alinhamento",
+        "imagem_prompt": "a round manhole cover being placed back onto a street opening from above"
+      }
+    ],
+    "fechamento_fala": "Você já reparou que elas também gastam menos material do que uma tampa quadrada?",
+    "fechamento_tela": "Menos *material*",
+    "titulo": "Por que as tampas de bueiro são sempre redondas?",
+    "descricao": "As tampas de bueiro são fabricadas em formato redondo porque a largura é constante, impedindo que ela caia no buraco.",
+    "pergunta": "Você já tinha reparado nisso? 👇",
+    "hashtags": [
+      "bueiro",
+      "curiosidades",
+      "engenharia",
+      "cidade"
+    ],
+    "produto": "",
+    "serie": "Arquivo Origem",
+    "descricao_final": "As tampas de bueiro são fabricadas em formato redondo porque a largura é constante, impedindo que ela caia no buraco.\n\nFontes:\n• envirodesignproducts.com — https://www.envirodesignproducts.com/blogs/news/95979142-do-manhole-covers-have-to-be-round\n• dekocommercial.com — https://www.dekocommercial.com/news-technical-reasons-that-manhole-covers-are-round.html\n• hengxingcasting.com — https://www.hengxingcasting.com/round-manhole-cover-guide-types-sizes-how-to-choose-the-right-one\n• techotv.com — https://techotv.com/why-are-manhole-covers-round-the-perfect-tech-design-explained\n• rabbitholepicnic.com — https://rabbitholepicnic.com/why-are-manhole-covers-round\n• hib-site.vercel.app — https://hib-site.vercel.app/why-are-manhole-covers-round.html\n• njgreentech.com — https://njgreentech.com/why-manhole-cover-is-round\n\nFatos checados antes da publicação.\n\n#bueiro #curiosidades #engenharia #cidade"
+  },
+  "duracao_estimada": 36,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-31T17:06:53.579Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-31T17:10:55.339Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-31T17:12:15.354Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2026-12-31T17:12:15.355Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-31T17:26:35.937Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2026-12-31T17:26:35.947Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2026-12-31T17:26:35.952Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 0,
+    "em": "2026-12-31T17:10:55.339Z"
+  },
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-31T17:10:55.339Z",
+    "vez": 1
+  },
+  "aprovada_em": "2026-12-31T17:12:15.354Z",
+  "producao_pedida": "2026-12-31T17:12:15.354Z",
+  "serie_numero": 9,
+  "video": {
+    "produzido_em": "2026-12-31T17:26:35.937Z",
+    "duracao": 33.633333,
+    "tamanho_mb": 7.7,
+    "file_id": "BAACAgEAAxkDAAICi2s2kEtAdVsCA2Ojmb6q0-gJAU1OAAKrCQACFnywRYjmqxLRWTj_PQQ",
+    "telegram_msg": 651,
+    "prompts": [
+      "Uma tampa redonda de ferro sobressai no bueiro enquanto o trabalhador da rua a observa.",
+      "A tampa fica posicionada sobre a abertura circular e, mesmo quando girada ou inclinada, apoia nas bordas e não cai.",
+      "Uma régua mede a tampa e mostra que sua largura não muda independentemente do ângulo.",
+      "A tampa muda de orientação diretamente na abertura do bueiro, mas trava na borda sem conseguir atravessar.",
+      "O operário empurra a tampa pelo chão como se fosse uma roda em direção ao caminhão.",
+      "A tampa desce da altura diretamente sobre o bueiro na rua e se encaixa perfeitamente em qualquer ângulo.",
+      "Um gráfico de barras compara a quantidade de material gasta, favorecendo o design redondo."
+    ],
+    "minutos_producao": 3.3,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-espaco.mp3",
+      "id": "propria-espaco",
+      "titulo": "Sabia Não? — espaco",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "flutuante e brilhante, para espaço e natureza (78 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "dia",
+      "sugestoes": [
+        "a heavy iron manhole cover on a city street",
+        "a round manhole cover slightly tilted over a circular hole on a sidewalk",
+        "a circular iron manhole cover seen from directly above showing its exact diameter",
+        "a round manhole cover resting perfectly over a matching circular opening",
+        "a round iron manhole cover rolling upright on an asphalt street",
+        "a round manhole cover being placed back onto a street opening from above",
+        ""
+      ],
+      "ideias": [
+        "Uma tampa redonda de ferro sobressai no bueiro enquanto o trabalhador da rua a observa.",
+        "A tampa fica posicionada sobre a abertura circular e, mesmo quando girada ou inclinada, apoia nas bordas e não cai.",
+        "Uma régua mede a tampa e mostra que sua largura não muda independentemente do ângulo.",
+        "A tampa muda de orientação diretamente na abertura do bueiro, mas trava na borda sem conseguir atravessar.",
+        "O operário empurra a tampa pelo chão como se fosse uma roda em direção ao caminhão.",
+        "A tampa desce da altura diretamente sobre o bueiro na rua e se encaixa perfeitamente em qualquer ângulo.",
+        "Um gráfico de barras compara a quantidade de material gasta, favorecendo o design redondo."
+      ],
+      "notas": [
+        8,
+        5,
+        8,
+        5,
+        9,
+        5,
+        8
+      ],
+      "pedidos_ia": 2
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2026-12-31T17:26:35.947Z"
+  },
+  "mensagens": [
+    651
+  ]
+}

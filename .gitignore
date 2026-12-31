@@ -6,3 +6,11 @@ saida/
 saida/
 .confirmar.json
 .acervo/
+
+# receita do canal: fica no repositório privado "cofre" (ferramentas/cofre.sh copia para cá)
+.cofre/
+/config.yml
+/banco_temas.yml
+/CLAUDE.md
+/docs/
+/robo/prompts.js

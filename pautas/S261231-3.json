@@ -1,0 +1,198 @@
+{
+  "id": "S261231-3",
+  "criada_em": "2026-12-31T17:06:53.579Z",
+  "status": "guardada",
+  "tema": "A origem histórica do sinal de positivo",
+  "categoria": "história",
+  "nota": 8,
+  "ideia": {
+    "tema": "A origem histórica do sinal de positivo",
+    "categoria": "história",
+    "fato": "O sinal de adição (+) apareceu impresso pela primeira vez em um livro de matemática publicado em 1489 pelo matemático alemão Johannes Widmann.",
+    "por_que_surpreende": "Mostra que símbolos matemáticos fundamentais que usamos hoje são invenções relativamente recentes na história humana.",
+    "busca": "Johannes Widmann plus sign 1489 history",
+    "nota_surpresa": 7,
+    "nota_visual": 7,
+    "nota_checavel": 10,
+    "sugestao_do_dono": false,
+    "nota": 8
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O sinal de adição (+) apareceu impresso pela primeira vez em um livro de aritmética comercial publicado em 1489 pelo alemão Johannes Widmann.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "No livro publicado em 1489, Johannes Widmann não utilizou o sinal de adição como operador matemático, mas sim para indicar excesso ou surplus em marcas de inventário de armazém.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          5
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "O sinal de mais (+) originou-se como uma simplificação da palavra latina et, que significa 'e'.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3
+        ],
+        "independentes": 3,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O sinal de adição (+) apareceu impresso pela primeira vez em um livro de aritmética comercial publicado em 1489 pelo alemão Johannes Widmann, embora na época tenha sido usado para indicar excesso (surplus) em inventários, e não como um operador matemático.",
+    "ressalvas": "O fato original dizia que apareceu em um 'livro de matemática', mas as fontes especificam que se trata de um livro de aritmética comercial.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está totalmente respaldado pelas fontes, com a nuance correta sobre a finalidade original dos símbolos no livro de Widmann.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "The Evolution & History of Famous Mathematical Symbols | Symbols Keyboard Guides",
+      "url": "https://symbolskeyboard.com/guides/history-of-mathematical-symbols",
+      "dominio": "symbolskeyboard.com",
+      "trecho": "The Evolution & History of Famous Mathematical Symbols 2. The Plus (+) and Minus (-) Signs The first printed appearance of $+$ and $-$ in a mathematical text occurred in 1489 in Leipzig, in Johannes Widmann's arithmetic treatise Behende und hüpsche Rechenung auff allen Kauffmanschafft. However, Widmann did not use them as operational signs; he used them as warehouse inventory marks! A barrel stamped with $+$ indicated surplus weight over the standard measure, while a barrel marked with $-$ indicated a deficit. [...] 9. Chronological Timeline of Mathematical Notation Year Symbol Inventor / First User Milestone Publication --- --- --- --- 1489 $+$, $-$ Johannes Widmann Behende und hüpsche Rechenung 1525 $\\\\sqrt{}$ Christoph Rudolff Coss 1557 $=$ Robert Recorde The Whetstone of Witte 1591 Letters for Variables ($x, a$) François Viète In artem analyticem isagoge 1631 $\\\\times$ William Oughtr",
+      "completo": "The Evolution & History of Famous Mathematical Symbols Where did plus, minus, square root, pi, and infinity come from? Uncover the fascinating historical origins and inventors of the world's most recognizable math notation. Interactive Tools for this Guide: Today, mathematical symbols appear so natural and ubiquitous that we rarely pause to question where they came from. When we write $e^{i\\\\pi} + 1 = 0$ or $\\\\int\\ 0^\\\\infty e^{-x^2} dx = \\\\frac{\\\\sqrt{\\\\pi}}{2}$, we take for granted a compact, universal language shared across every continent, culture, and computational device. Yet for thousands of years, mathematics possessed virtually no symbols at all. Ancient Babylonian, Egyptian, Greek, and medieval Islamic mathematicians solved sophisticated quadratic equations, geometric theorems, and astronomical orbits entirely using prose sentences. This guide traces the dramatic evolutionary history of mathematical symbolism and the intellectual pioneers who freed mathematics from the shackles of verbal prose. 1. From Words to Symbols: The 3 Stages of Algebra Historian of mathematics G.H.F. Nesselmann categorized algebraic evolution into three great historical epochs: 1. Rhetorical Algebra (Pre-250 CE): All calculations and arguments were written out in ordinary spoken language. To express $x + 5 = 12$, a Mesopotamian or Roman scribe wrote: \"A certain quantity added to five units equals twelve units.\" 2. Syncopated Algebra (ca. 250 – 1591 CE): Pioneered by Diophantus of Alexandria and later Islamic and Italian Renaissance mathematicians (like Luca Pacioli). Mathematicians used standard words interspersed with abbreviations (such as p for plus and m for minus ). 3. Symbolic Algebra (1591 CE – Present): Initiated by French jurist and mathematician François Viète in 1591, who introduced vowels for unknown variables and consonants for known constants. This was completed by René Descartes in 1637, who introduced the modern convention of $x, y, z$ for unknowns and $a, b, c$ for constants. 2. The Plus (+) and Minus (-) Signs Before the plus and minus signs, Roman scribes wrote the Latin word et (meaning \"and\") to indicate addition. Over centuries of hurried handwriting, the cursive ligature for et was compressed until only the cross remained ($+$). The first printed appearance of $+$ and $-$ in a mathematical text occurred in 1489 in Leipzig, in Johannes Widmann's arithmetic treatise Behende und hüpsche Rechenung auff allen Kauffmanschafft . However, Widmann did not use them as operational signs; he used them as warehouse inventory marks! A barrel stamped with $+$ indicated surplus weight over the standard measure, while a barrel marked with $-$ indicated a deficit. Within decades, European algebraists recognized their utility as operational arithmetic operators, replacing the clumsy Italian abbreviations p̄ (più) and m̄ (meno). 3. The Equals Sign (=): Robert Recorde's Gemowe Lines For centuries, mathematicians wrote phrases like aequales , gleich , or is equal to between expressions. In 1557, Welsh scholar Robert Recorde grew exhausted of repeating these words while writing his algebra textbook, The Whetstone of Witte . He wrote: \"And to avoide the tediouse repetition of these woordes: is equalle to: I will sette as I doe often in woorke use, a paire of paralleles, or Gemowe \\[twin] lines of one lengthe, thus: ======, bicause noe 2 thynges, can be moare equalle.\" Recorde's original equals sign was significantly longer than our modern symbol. It took over a century to achieve universal adoption; rival mathematicians in France and the Netherlands continued using two vertical bars ($ $) or a crescent shape ($\\\\propto$) well into the 1700s. 4. Multiplication (×, ·) and Division (÷, /) The Multiplication Cross vs Centered Dot English mathematician William Oughtred (inventor of the slide rule) introduced the St. Andrew's cross ($\\\\times$) for multiplication in his 1631 work Clavis Mathematicae . However, Gottfried Wilhelm Leibniz violently obje"
+    },
+    {
+      "n": 2,
+      "titulo": "Plus and minus signs - HandWiki",
+      "url": "https://handwiki.org/wiki/Plus_and_minus_signs",
+      "dominio": "handwiki.org",
+      "trecho": "Plus and minus signs History In his 1489 treatise, Johannes Widmann referred to the symbols − and + as minus and mer (Modern German mehr; \"more\"): \"\\[...] was − ist das ist minus \\[...] und das + das ist mer das zu addirst\".[\\[9\\]]( cite note-widmann1489-9)[\\[10\\]]( cite note-widmann1508-10)[\\[11\\]]( cite note-OED-11) They were not used for addition and subtraction in the treatise, but were used to indicate surplus and deficit; usage in the modern sense is attested in a 1518 book by Henricus",
+      "completo": "Plus and minus signs : Mathematical symbols (+ and −) Short description \\+ − Plus and minus signs In UnicodeU+002B + PLUS SIGN (HTML & 43; ) U+2212 − MINUS SIGN (HTML & 8722; · &minus; ) Related See alsoU+00B1 ± PLUS–MINUS SIGN U+2213 ∓ MINUS-OR-PLUS SIGN Different from Different fromU+002D - U+2010 ‐ (many) – Dash The plus sign (+) and the minus sign (−) are mathematical symbols used to denote positive and negative functions, respectively. In addition, the symbol + represents the operation of addition, which results in a sum, while the symbol − represents subtraction, resulting in a difference.[\\[1\\]]( cite note-Weisstein-1) Their use has been extended to many other meanings, more or less analogous. Plus and minus are Latin terms meaning 'more' and 'less', respectively. The forms + and − are used in many countries around the world. Other designs include U+FB29 ﬩ \\[\\[ ]] for plus and U+2052 ⁒ \\[\\[ ]] for minus. History Though the signs now seem as familiar as the alphabet or the Arabic numerals, they are not of great antiquity. The Egyptian hieroglyphic sign for addition, for example, resembles a pair of legs walking in the direction in which the text was written (Egyptian could be written either from right to left or left to right), with the reverse sign indicating subtraction:[\\[2\\]]( cite note-2) --- &lt;hiero&gt;D54&lt;/hiero&gt; or &lt;hiero&gt;D55&lt;/hiero&gt; Nicole Oresme's manuscripts from the 14th century show what may be one of the earliest uses of + as a sign for plus.[\\[3\\]]( cite note-3) In early 15th century Europe, the letters \"P\" and \"M\" were generally used.[\\[4\\]]( cite note-ley196504-4)[\\[5\\]]( cite note-5) The symbols (P with overline, p̄, for più (more), i.e., plus, and M with overline, m̄, for meno (less), i.e., minus) appeared for the first time in Luca Pacioli's mathematics compendium, Summa de arithmetica, geometria, proportioni et proportionalità , first printed and published in Venice in 1494.[\\[6\\]]( cite note-6) The + sign is a simplification of the Latin: et (comparable to the evolution of the ampersand &).[\\[7\\]]( cite note-7) The − may be derived from a macron ◌̄ written over ⟨m⟩ when used to indicate subtraction; or it may come from a shorthand version of the letter ⟨m⟩ itself.[\\[8\\]]( cite note-8) A page from Johannes Widmann's book Johannes Widmann's book on \"handy and pretty arithmeticfor all merchants\" [\\[9\\]]( cite note-widmann1489-9)[\\[10\\]]( cite note-widmann1508-10) In his 1489 treatise, Johannes Widmann referred to the symbols − and + as minus and mer (Modern German mehr ; \"more\"): \"\\[...] was − ist das ist minus \\[...] und das + das ist mer das zu addirst\" .[\\[9\\]]( cite note-widmann1489-9)[\\[10\\]]( cite note-widmann1508-10)[\\[11\\]]( cite note-OED-11) They were not used for addition and subtraction in the treatise, but were used to indicate surplus and deficit; usage in the modern sense is attested in a 1518 book by Henricus Grammateus.[\\[12\\]]( cite note-12)[\\[13\\]]( cite note-13) Robert Recorde, the designer of the equals sign, introduced plus and minus to Britain in 1557 in The Whetstone of Witte :[\\[14\\]]( cite note-14) \"There be other 2 signes in often use of which the first is made thus + and betokeneth more: the other is thus made − and betokeneth lesse.\" Plus sign The plus sign (+) is a binary operator that indicates addition, as in 2 + 3 = 5. It can also serve as a unary operator that leaves its operand unchanged (+ x means the same as x ). This notation may be used when it is desired to emphasize the positiveness of a number, especially in contrast with the negative numbers (+5 versus −5). The plus sign can also indicate many other operations, depending on the mathematical system under consideration. Many algebraic structures, such as vector spaces and matrix rings, have some operation which is called, or is equivalent to, addition. It is though conventional to use the plus sign to only denote commutative operations.[\\[15\\]]( cite note-Fraleigh-15) The symbol is also used i"
+    },
+    {
+      "n": 3,
+      "titulo": "Math Symbols And Meanings: How Did We Start Using Math Symbols?",
+      "url": "https://www.scienceabc.com/pure-sciences/start-using-math-symbols.html",
+      "dominio": "scienceabc.com",
+      "trecho": "Table of Contents (click to expand) The first printed appearance of the plus (+) and minus (−) signs was in Johannes Widmann’s 1489 commercial arithmetic, though they only became operator symbols later. The equals sign (=) was introduced by Welsh mathematician Robert Recorde in 1557. The multiplication sign (×, Saint Andrew’s Cross) was popularised by William Oughtred in Clavis Mathematicae (1631), and the division sign (÷, the obelus) by Johann Rahn in 1659. [...] Plus And Minus Symbols The + and – signs gained popularity after Johannes Widmann used them in print in his 1489 work Behende und hubsche Rechenung auff allen Kauffmanschafft (often translated as Mercantile Arithmetic) — the first known printed appearance of the symbols. Importantly, Widmann used them not as operators, but to mark surplus (+) and deficit (–) in commercial calculations; their reinterpretation as addition and su",
+      "completo": "Table of Contents (click to expand) The first printed appearance of the plus (+) and minus (−) signs was in Johannes Widmann’s 1489 commercial arithmetic, though they only became operator symbols later. The equals sign (=) was introduced by Welsh mathematician Robert Recorde in 1557. The multiplication sign (×, Saint Andrew’s Cross) was popularised by William Oughtred in Clavis Mathematicae (1631), and the division sign (÷, the obelus) by Johann Rahn in 1659. Love it or hate it; math is all around us. Everything in the real world requires us to perform some kind of mathematical operation. However, operations aren’t the only daunting thing about math; it’s the symbols too! Math symbols come in all sizes and shapes. Does the ξ symbol not frighten you enough? Here, take a look at ∯. Mysterious symbols are just the beginning; math uses the Greek and Latin alphabets too. Memorizing which symbol signifies what is a whole different level of headache. Why couldn’t mathematicians just write what the symbol meant and avoided using these weird-looking things? Black mathematical symbol icon set on white background - Vector(Bankrx)s History Of Math Symbols Mathematicians originally wrote mathematical operations being carried out as proper sentences. So, every time they performed an operation, for example, adding, they would write: Add 2 to number 4. Add 72 to number 120 and so on. If they were to perform a long list of operations, the time they spent writing the operations would take longer than the time spent finding a solution. The symbols were therefore adopted to avoid this kind of redundancy and save time. Let’s take a look at how symbols for the four basic math operations (addition, subtraction, multiplication and division) came into being, but first, the “equals to” symbol! Equals To = Robert Recorde, a Welsh physician and mathematician, invented the “equals to” symbol (=). He introduced the = symbol in his book “ The Whetstone of Witte ” in 1557. An extract from Robert’s book “The Whetstone of Witte” introducing the “equals to” symbol. The Whetstone of Witte ” introducing the “equals to” symbol. The font and language in the above image might be a bit hard to understand. So here’s a transcription: “Howbeit, for easie alteration of equations. I will propounde a fewe exanples, bicause the extraction of their rootes, maie the more aptly bee wroughte. And to avoide the tediouse repetition of these woordes : is equalle to : I will sette as I doe often in woorke use, a pair of paralleles, or Gemowe lines of one lengthe, thus: =====, bicause noe .2. thynges, can be moare equalle.” Recorde was writing the book to teach English students algebra. He soon grew tired of repeating the words “is equal to” over and over again. To avoid the annoyance, he decided to make use of two long parallel horizontal lines of equal length. These lines represented “is equal to”. According to him, no two things could be more equal than the parallel lines. The book is also acknowledged as the first English book to use the plus and minus signs! Plus And Minus Symbols The symbols + and – are universally employed for addition and subtraction operations, respectively. The terms plus and minus come from the Latin language, not English. The Latin translation for Plus is “more”, while Minus translates to “less”. But what about the symbols? Where did they come from? The origins of + and – can be traced back to the 14th and 15th centuries. The + symbol is derived from the Latin word “Et” meaning “And”. A plus-like symbol may appear in a manuscript copy of Nicole Oresme’s Algorismus Proportionum (c. 1356–1361), though historians are not sure whether the French philosopher wrote it himself or a later copyist added it. The earliest secure manuscript appearance of “+” as an abbreviation for et is dated 1417. Either way, the + sign was not the universally accepted notation for addition during the 14th century. Et symbol Image(photka)s In Europe, Luca Pacioli used the symbols p"
+    },
+    {
+      "n": 4,
+      "titulo": "Plus sign_Baiduwiki",
+      "url": "https://baike.baidu.com/en/item/Plus%20sign/1538133",
+      "dominio": "baike.baidu.com",
+      "trecho": "The modern plus sign \"+\" first appeared in a manuscript in the Dresden Library in 1486, and the Czech Johannes Widmann first applied it to printed books in 1489. Thereafter, the symbol was popularized across European countries by Robert Recorde (1557), Robert Hooke (1637), and others, becoming a commonly used international symbol. Chinese name 加 Creator Johannes Widmann Symbol \\+ Type Operation symbol Scope of application Mathematical sciences [...] Usage In the last twenty years of the 15th century, Germans were the first to use the modern plus sign \"+\" and minus sign \"-\". In manuscript volume c.80 (1486) preserved in the Dresden Library in Germany, the \"+\" and \"-\" signs were formally used. The first to use the plus sign \"+\" and minus sign \"-\" in a printed book was the Czech Johannes Widmann (1489). - Italy",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Sign for Subtraction_Baiduwiki",
+      "url": "https://baike.baidu.com/en/item/Sign%20for%20Subtraction/1417466",
+      "dominio": "baike.baidu.com",
+      "trecho": "The modern “+” and “−” symbols underwent a long evolution. In 1489, the German mathematician Johannes Widmann used “+” and “−” together in printed form for the first time in a commercial arithmetic work. At that time, these two symbols mainly represented surplus and deficit in commercial calculation, and later gradually developed into the commonly accepted addition and subtraction operator symbols. 1 Chinese Name 减号 symbol − (U+2212, MINUS SIGN) Earliest use date 1489 [...] Historical evolution Formation of the modern plus and minus signs The modern “+” and “−” signs underwent a gradual process of formation and dissemination in European mathematics. In 1489, the German mathematician Johannes Widmann first used both “+” and “−” together in printed form in his commercial arithmetic work Behende und hüpsche Rechenung auff allen Kauffmanschafft, published in Leipzig. At that time, these two ",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "historinha",
+    "gancho_fala": "O sinal de mais nasceu bem diferente.",
+    "gancho_tela": "Sinal de mais",
+    "assunto_visual": "an old book",
+    "gancho_imagem_prompt": "an old book opened on a wooden table, shot from above, highly detailed",
+    "cenas": [
+      {
+        "fala": "Em mil quatrocentos e oitenta e nove, o alemão Johannes Widmann publicou um livro de aritmética comercial.",
+        "tela": "1489",
+        "imagem_prompt": "an old commercial arithmetic book with German text on aged paper, close-up shot"
+      },
+      {
+        "fala": "Foi ali que o sinal de adição apareceu impresso pela primeira vez.",
+        "tela": "Primeira vez",
+        "imagem_prompt": "an old book page showing a printed plus sign, macro shot"
+      },
+      {
+        "fala": "Mas ele não servia como operador matemático na época.",
+        "tela": "Não era matemática",
+        "imagem_prompt": "an old merchant warehouse with inventory crates, soft lighting"
+      },
+      {
+        "fala": "O símbolo era usado para indicar excesso em inventários de armazém.",
+        "tela": "Excesso no estoque",
+        "imagem_prompt": "piles of old wooden boxes inside a dark storage room, realistic lighting"
+      },
+      {
+        "fala": "Antes disso, o sinal originou-se como uma simplificação da palavra latina et, que significa e.",
+        "tela": "A palavra latina et",
+        "imagem_prompt": "an antique paper sheet with handwritten Latin letters"
+      }
+    ],
+    "fechamento_fala": "Você já reparou quantas vezes usa esse símbolo todo dia?",
+    "fechamento_tela": "Você usa *sempre*?",
+    "titulo": "De onde veio o sinal de mais?",
+    "descricao": "O sinal de adição apareceu impresso pela primeira vez em um livro de aritmética comercial em mil quatrocentos e oitenta e nove.",
+    "pergunta": "Você usa muito o sinal de mais no dia a dia? 👇",
+    "hashtags": [
+      "historia",
+      "matematica",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "O sinal de adição apareceu impresso pela primeira vez em um livro de aritmética comercial em mil quatrocentos e oitenta e nove.\n\nFontes:\n• symbolskeyboard.com — https://symbolskeyboard.com/guides/history-of-mathematical-symbols\n• handwiki.org — https://handwiki.org/wiki/Plus_and_minus_signs\n• scienceabc.com — https://www.scienceabc.com/pure-sciences/start-using-math-symbols.html\n• baike.baidu.com — https://baike.baidu.com/en/item/Sign%20for%20Subtraction/1417466\n\nFatos checados antes da publicação.\n\n#historia #matematica #curiosidades",
+    "serie": "Arquivo Passado"
+  },
+  "duracao_estimada": 34,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2026-12-31T17:06:53.579Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2026-12-31T17:11:14.026Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- gancho lon"
+    },
+    {
+      "ts": "2026-12-31T17:12:05.959Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- detalhe se"
+    },
+    {
+      "ts": "2026-12-31T17:12:15.352Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2026-12-31T17:12:15.355Z",
+      "acao": "guardada"
+    },
+    {
+      "ts": "2026-12-31T17:12:15.355Z",
+      "acao": "guardada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 2,
+    "em": "2026-12-31T17:12:15.352Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2026-12-31T17:12:15.352Z",
+    "vez": 1
+  }
+}

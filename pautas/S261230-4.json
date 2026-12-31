@@ -183,6 +183,18 @@
     {
       "ts": "2026-12-31T02:12:46.825Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2026-12-31T13:00:58.901Z",
+      "acao": "agendado para 2027-01-02T13:00:00.000Z"
+    },
+    {
+      "ts": "2026-12-31T13:00:58.902Z",
+      "acao": "agenda automática"
+    },
+    {
+      "ts": "2026-12-31T13:01:09.435Z",
+      "acao": "tiktok agendado pelo Buffer"
     }
   ],
   "encomenda": {
@@ -278,5 +290,17 @@
     "fotos_banco": [],
     "versao": 1,
     "aprovado_em": "2026-12-31T02:12:46.821Z"
+  },
+  "agendado": "2027-01-02T13:00:00.000Z",
+  "youtube_pendente": {
+    "quando": "2027-01-02T13:00:00.000Z"
+  },
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b3652141ce30ac4b778d289",
+      "quando": "2027-01-02T13:00:00.000Z",
+      "conta": "canal.sabia.nao",
+      "criado_em": "2026-12-31T13:01:09.435Z"
+    }
   }
 }

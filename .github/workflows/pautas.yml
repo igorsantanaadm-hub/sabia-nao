@@ -25,6 +25,17 @@ jobs:
         with:
           ref: ${{ github.ref_name }}
 
+      - name: Baixar a receita do canal (cofre privado)
+        uses: actions/checkout@v4
+        with:
+          repository: igorsantanaadm-hub/cofre
+          ssh-key: ${{ secrets.COFRE_CHAVE }}   # chave que só lê o cofre
+          path: .cofre
+          sparse-checkout: sabia-nao
+          persist-credentials: false
+      - name: Pôr a receita no lugar
+        run: bash ferramentas/cofre.sh
+
       - name: Preparar o Node
         uses: actions/setup-node@v4
         with:
