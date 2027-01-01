@@ -6,7 +6,7 @@
 // Os arquivos palco-kit, palco-polvo, palco-receita, palco-figuras e diretor são CÓPIAS da fábrica (repo fabrica, pasta motor/).
 const fs = require('fs'), os = require('os'), path = require('path');
 const { execFileSync } = require('child_process');
-const c = require('./comum'), R = require('./palco-receita'), { dirigir } = require('./diretor'), sinc = require('./sincronia');
+const c = require('./comum'), R = require('./palco-receita'), { dirigir } = require('./diretor'), sinc = require('./sincronia'), cortes = require('./cortes');
 const L = 1080, A = 1920, FPS = 30, LOOP = 0.4;   // no fim, o vídeo volta para o primeiro quadro em 0,4 s (repete sem corte)
 const ASSETS = path.join(c.RAIZ, 'assets');
 const EST = { escuro: '#1B1446', ouro: '#FFCB3D', lacre: '#FF5A6E', agua: '#2ED3C6', fonte_titulo: 'Fredoka' };   // cores do canal
@@ -34,12 +34,12 @@ function legendas(palavras, maxP = 4, maxL = 24) {
 function prepararCenas(linha, receitas) {
   return linha.map((x, i) => {
     const r = R.conferirReceita(receitas[i], x.fala, { primeira: i === 0, tela: x.tela }).receita;
-    const seg = (w, pad) => { const q = w && x.palavras.find(p => R.norm(p.p) === w); return q ? +(q.ini - x.ini - 0.08).toFixed(3) : pad; };
+    const seg = (w, pad) => { const q = w && x.palavras.find(p => R.norm(p.p) === w); return q ? cortes.naCena(x, q) : pad; };
     const figs = R.marcarTempos(r, x.dur, seg, i);
-    r.falas = x.palavras.map(p => [+(p.ini - x.ini).toFixed(2), +(p.fim - x.ini).toFixed(2)]);
+    r.falas = cortes.falasDaCena(x);
     if (r.mascote) r.mascote.desenho = 'polvo';
     Object.assign(r, { primeira: i === 0, ultima: i === linha.length - 1, passagem_antes: i ? receitas[i - 1].passagem : '' });
-    return { tipo: x.tipo, ini: x.ini, dur: x.dur, tela: x.tela, receita: r, figs, legendas: legendas(x.palavras) };
+    return { tipo: x.tipo, ini: x.ini, dur: x.dur, tela: x.tela, receita: r, figs, legendas: cortes.legendasDaCena(x, legendas) };
   });
 }
 
@@ -147,7 +147,7 @@ async function produzir(pauta, blocos, narr, pasta, cfg, opcoes = {}) {
   // respiro depois da última palavra: a volta para o primeiro quadro não pode passar por cima da fala
   const sobra = audios[ult].duracao - horas[ult][horas[ult].length - 1].fim, falta = LOOP + 0.25 - sobra;
   if (falta > 0) { const d = path.join(pasta, 'voz-fim.wav'); execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', audios[ult].destino, '-af', 'apad=pad_dur=' + falta.toFixed(3), '-c:a', 'pcm_s16le', d]); audios[ult] = { destino: d, duracao: audios[ult].duracao + falta }; }
-  const linha = linhaDoTempo(blocos, audios.map(a => a.duracao), horas);
+  const linha = cortes.atrasarImagem(linhaDoTempo(blocos, audios.map(a => a.duracao), horas), cortes.segundosDoJ(cfg));   // corte em J (config.yml → corte_j_seg)
   const perguntar = opcoes.perguntar || perguntarAoGemini(cfg);
   const rot = roteiroDoDiretor(pauta, linha), rv = pauta.revisor_video || {}, motivos = [].concat(rv.motivos || [], rv.trocas || [],
     // figura do catálogo não muda de cor: sem o bicho certo, repetir a figura dá o mesmo erro (ararinha-azul rosa, 26/12)

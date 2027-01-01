@@ -212,6 +212,18 @@
     {
       "ts": "2026-12-31T17:26:35.952Z",
       "acao": "vídeo aprovado pelo agente revisor"
+    },
+    {
+      "ts": "2027-01-01T13:22:17.542Z",
+      "acao": "agendado para 2027-01-03T13:00:00.000Z"
+    },
+    {
+      "ts": "2027-01-01T13:22:17.542Z",
+      "acao": "agenda automática"
+    },
+    {
+      "ts": "2027-01-01T13:22:22.658Z",
+      "acao": "tiktok agendado pelo Buffer"
     }
   ],
   "revisor": {
@@ -303,5 +315,17 @@
   },
   "mensagens": [
     651
-  ]
+  ],
+  "agendado": "2027-01-03T13:00:00.000Z",
+  "youtube_pendente": {
+    "quando": "2027-01-03T13:00:00.000Z"
+  },
+  "buffer_auto": {
+    "tiktok": {
+      "id": "6b37a88e57624d7ef7bfd7df",
+      "quando": "2027-01-03T13:00:00.000Z",
+      "conta": "canal.sabia.nao",
+      "criado_em": "2027-01-01T13:22:22.658Z"
+    }
+  }
 }

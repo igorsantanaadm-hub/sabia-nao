@@ -1,0 +1,293 @@
+{
+  "id": "S270101-1",
+  "criada_em": "2027-01-01T17:16:55.421Z",
+  "status": "video_aprovado",
+  "tema": "O uso de tapa-olho por piratas",
+  "categoria": "história",
+  "nota": 10,
+  "ideia": {
+    "tema": "O uso de tapa-olho por piratas",
+    "categoria": "história",
+    "fato": "Muitos piratas usavam tapa-olho não necessariamente por terem perdido um olho em combate, mas para manter a visão noturna adaptada ao escuro ao descer para o convés inferior.",
+    "por_que_surpreende": "Desmistifica um estereótipo clássico de pirataria com uma explicação lógica e tática fascinante.",
+    "busca": "why pirates wore eye patches dark adaptation",
+    "nota_surpresa": 12,
+    "nota_visual": 9,
+    "nota_checavel": 9,
+    "sugestao_do_dono": true,
+    "origem": "você",
+    "nota": 10
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "Muitos piratas usavam tapa-olho para manter a visão noturna adaptada ao escuro ao descer para o convés inferior.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          5,
+          7
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "Embora a ciência por trás da adaptação ao escuro seja real e viável, não existem registros históricos diretos comprovando que os piratas usavam tapa-olhos especificamente para esse propósito.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          6
+        ],
+        "independentes": 4,
+        "primaria": false
+      },
+      {
+        "texto": "O uso do tapa-olho também estava associado a ferimentos reais sofridos em combates navais ou trabalhos pesados no mar.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      },
+      {
+        "texto": "A forte popularidade visual do tapa-olho pirata foi amplamente impulsionada por obras de ficção e pela literatura posterior, como o romance Ilha do Tesouro.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3
+        ],
+        "independentes": 2,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "Muitos piratas podiam usar o tapa-olho para manter a visão noturna adaptada ao escuro ao descer para o convés inferior (teoria da adaptação à escuridão), embora não existam registros históricos diretos que comprovem que essa era uma prática real dos piratas da época.",
+    "ressalvas": "Não há evidências históricas diretas em documentos, cartas ou diários da época que comprovem que os piratas usavam o tapa-olho para enxergar no escuro; a teoria é cientificamente plausível e testada na prática moderna, mas permanece no campo das hipóteses.",
+    "veredito": "PASSA",
+    "motivo": "O fato central está amplamente confirmado pelas fontes quanto à teoria e sua plausibilidade científica, acompanhado da devida ressalva histórica exigida pelas evidências.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Beyond the Stereotype: Why Are Pirates Typically Depicted Wearing Eye Patches? | UsefulBS",
+      "url": "https://usefulbs.com/blog/why-are-pirates-typically-depicted-wearing-eye-patches",
+      "dominio": "usefulbs.com",
+      "trecho": "Beyond the Stereotype: Why Are Pirates Typically Depicted Wearing Eye Patches The Glare of the Sun, The Dark Below Deck Moving from bright sunlight into darkness can leave you effectively blind for several minutes until your pupils dilate and your photoreceptors adapt. The Dark Adaptation Theory This leads to the most plausible and widely cited functional reason for a sailor – pirate or otherwise – to wear an eye patch: preserving night vision in one eye. [...] - The Science: By keeping one eye covered with a patch while on the bright deck, that eye would remain fully adapted to the dark. - The Advantage: If the sailor needed to go below deck quickly, especially during combat or urgent maneuvers, they could simply switch the patch to the other eye. The previously covered eye would provide instant clear vision in the dim conditions, eliminating the dangerous temporary blindness. [...] - P",
+      "completo": "Beyond the Stereotype: Why Are Pirates Typically Depicted Wearing Eye Patches The eye patch is as synonymous with pirates as buried treasure. But is this iconic accessory just a dramatic invention, or is there a surprising, practical reason behind it? UsefulBSBeyond the Stereotype: Why Are Pirates Typically Depicted Wearing Eye Patches? Too Long; Didn't Read Pirates may have worn eye patches not just for lost eyes, but to keep one eye adjusted to the dark, allowing for quick vision when moving between the bright ship deck and dark cabins below. Beyond the Stereotype: Why Are Pirates Typically Depicted Wearing Eye Patches? Ahoy, matey! Picture a pirate. Chances are, your mental image includes a weathered face, perhaps a tricorn hat, maybe a parrot, and almost certainly... an eye patch. This accessory is as synonymous with pirates as buried treasure and walking the plank. But have you ever wondered why this particular piece of cloth became such a defining feature? Is it purely a dramatic invention, or is there a more practical, historical reason behind the iconic pirate eye patch? This post delves into the fascinating theories and realities surrounding this enduring symbol, separating swashbuckling myth from potential nautical fact. The Glare of the Sun, The Dark Below Deck Life aboard a sailing ship during the Golden Age of Piracy (roughly 1650s to 1730s) involved constant movement between two vastly different environments: the blindingly bright upper deck exposed to the sun and sea glare, and the near-total darkness below deck in the cargo holds, cabins, or powder rooms. Human eyes take time to adjust to significant changes in light. Moving from bright sunlight into darkness can leave you effectively blind for several minutes until your pupils dilate and your photoreceptors adapt. The Dark Adaptation Theory This leads to the most plausible and widely cited functional reason for a sailor – pirate or otherwise – to wear an eye patch: preserving night vision in one eye. - The Science: By keeping one eye covered with a patch while on the bright deck, that eye would remain fully adapted to the dark. - The Advantage: If the sailor needed to go below deck quickly, especially during combat or urgent maneuvers, they could simply switch the patch to the other eye. The previously covered eye would provide instant clear vision in the dim conditions, eliminating the dangerous temporary blindness. - Practicality: This technique would be invaluable for navigating treacherous stairs, locating supplies, manning cannons below deck, or engaging enemies in close quarters where split-second reactions were crucial. While direct historical documentation proving pirates specifically used patches for this purpose is scarce, the principle is sound and was even tested and found effective by shows like MythBusters . It remains the most compelling practical explanation. Injuries and Limited Medicine at Sea Of course, the sea was a dangerous place, and combat was brutal. Eye injuries were certainly a real risk for anyone living a life of maritime conflict and hard labor. - Sources of Injury: Splinters from cannon fire, sword fights, grappling hooks, accidents with rigging, or even infections could all lead to the loss or damage of an eye. - Medical Reality: Medical care aboard ships was rudimentary at best. If an eye was severely injured or lost, a simple patch would serve a practical purpose: - Protecting the damaged socket from infection or further injury. - Serving a cosmetic function, concealing a potentially gruesome wound. So, yes, some pirates likely did wear eye patches because they had actually lost an eye. However, there's little evidence to suggest this was significantly more common among pirates than other sailors of the era facing similar dangers, or that it was the primary reason for the stereotype. The Power of Storytelling While practicalities like dark adaptation or actual injury offer logical reasons, the overwhelming prevalence of the ey"
+    },
+    {
+      "n": 2,
+      "titulo": "The Real Reason Why Pirates Wore Eye Patches - AOL",
+      "url": "https://www.aol.com/articles/real-reason-why-pirates-wore-134654965.html",
+      "dominio": "aol.com",
+      "trecho": "The Real Reason Why Pirates Wore Eye Patches Image via Getty Images/LPETTET One of the most widely repeated explanations is that pirates used an eye patch to help their eyes adjust faster when moving between bright sunlight and the dark interior of a ship. Life on deck meant intense daylight, while the lower levels were cramped and poorly lit. Human vision handles these differences through two systems in the eye: cones, which function in bright conditions, and rods, which take over in low light. [...] Rods adapt slowly and need about twenty minutes to reach complete sensitivity in darkness. Cones recover much more quickly and can adjust to bright light within a few minutes. The idea behind the patch is that covering one eye keeps its rods ready for dark conditions, which allows a pirate to move below deck and see immediately without waiting for complete adaptation.",
+      "completo": "The Real Reason Why Pirates Wore Eye Patches Far & Wide When people picture a pirate, the eye patch is usually part of the image. It's such a familiar detail that most of us accept it without questioning where it came from. In reality, the story behind the eye patch is simpler than the myths that grew around it. Historians and eye-care experts have offered several explanations, ranging from injury to practical navigation needs, and the topic has been debated for years in both academic and everyday settings.The Origin of The Night-Vision Theory Image via Getty Images/LPETTET One of the most widely repeated explanations is that pirates used an eye patch to help their eyes adjust faster when moving between bright sunlight and the dark interior of a ship. Life on deck meant intense daylight, while the lower levels were cramped and poorly lit. Human vision handles these differences through two systems in the eye: cones, which function in bright conditions, and rods, which take over in low light. Rods adapt slowly and need about twenty minutes to reach complete sensitivity in darkness. Cones recover much more quickly and can adjust to bright light within a few minutes. The idea behind the patch is that covering one eye keeps its rods ready for dark conditions, which allows a pirate to move below deck and see immediately without waiting for complete adaptation. Modern flight guidance materials have even recommended similar tactics for pilots trying to preserve their night vision when exposed to sudden light. The concept received extra fuel when a popular TV experiment in 2007 tested it. A patch shielded one eye, and the results showed that the covered eye adjusted much faster once returned to darkness.History Never Backed It Advertisement As attractive as the theory sounds, historians point out that no verified records connect real pirates to this tactic. There are no woodcuts, letters, diaries, or artwork showing crews walking around with these accessories. That alone throws a significant wrench into the idea. If the trick worked well, sailors across the era would likely have adopted it in large numbers, yet other maritime groups of the period show no such pattern either. This absence doesn't erase the science, but it does shape how much weight the theory should carry.How Fiction Took Over Image via Wikimedia Commons/William Nicholson If pirates didn't rely on night-vision hacks, why is the image so iconic? The answer comes from a much more modern source: popular fiction. Long John Silver, in the 1883 adventure novel Treasure Island, helped define the pirate aesthetic that carried over into movies, stage plays, and eventually Halloween costumes. Later depictions expanded that visual identity with dramatic clothing, exaggerated accents, and props that boosted the drama. Real pirates rarely looked like that. They dressed like ordinary sailors, often wearing clothes taken from captured ships. Captains sometimes upgraded their outfits to signal success, but the style we see today is essentially a costume maker's dream. The fictional influence also absorbed traits rumored about a notorious historical figure called Blackbeard. Accounts described him adding sparks and smoke to his beard during attacks, a choice designed to intimidate rivals. Writers loved details like that, and they shaped how pirates were portrayed in the decades that followed. The eye patch became part of the toolbox that turned everyday criminals into larger-than-life characters."
+    },
+    {
+      "n": 3,
+      "titulo": "Why do pirates wear eye patches? The surprising truth - The Times of India",
+      "url": "https://timesofindia.indiatimes.com/etimes/trending/why-do-pirates-wear-eye-patches-the-surprising-truth/articleshow/132459505.cms",
+      "dominio": "timesofindia.indiatimes.com",
+      "trecho": "Why do pirates wear eye patches? The surprising truth A practical solution for changing light conditions Dark adaptation occurs because the eye's rod cells, which are responsible for vision in low-light conditions, need time to regenerate a light-sensitive pigment called rhodopsin after exposure to bright light.While the first stage of adaptation happens within a few minutes, complete dark adaptation can take up to 30 minutes.By covering one eye with a patch while on the sunny deck, a pirate could preserve that eye's night vision.",
+      "completo": "![Times Entertainment](https://timesofindia.indiatimes.com/etimes) Sign In News Why do pirates wear eye patches? The surprising truth Why do pirates wear eye patches? The surprising truth TOI Lifestyle Desk / etimes.in / Jul 17, 2026, 16:34 IST Comments Share AA Text Size Small Medium Large Why do pirates wear eye patches? The surprising truth Image Credit: Canva When people imagine pirates, a few familiar images instantly come to mind - a tricorn hat, a wooden leg, a hook for a hand, a parrot on the shoulder and of course, an eye patch. While many assume pirates wore eye patches because they had lost an eye during battles, historians suggest there may be another, far more practical reason behind this enduring symbol.While some pirates surely did suffer injuries to their eyes during battles, there is also a popular idea that the famous eye patch was used because of the difficulty of engaging in combat and performing work on a ship where lighting was poor. This hypothesis has been particularly interesting for many historians and vision researchers. A practical solution for changing light conditions Ship in dark Image Credit: Canva One of the most widely discussed explanations is that pirates wore an eye patch to keep one eye adjusted to darkness. Sailors frequently moved between the bright sunlight on the ship's deck and the dimly lit lower decks, where ammunition, supplies and weapons were stored. Human eyes take time to adapt when moving from bright light to darkness - a process known as dark adaptation. Dark adaptation occurs because the eye's rod cells, which are responsible for vision in low-light conditions, need time to regenerate a light-sensitive pigment called rhodopsin after exposure to bright light.While the first stage of adaptation happens within a few minutes, complete dark adaptation can take up to 30 minutes.By covering one eye with a patch while on the sunny deck, a pirate could preserve that eye's night vision. Upon descending below deck, the pirate could simply switch the patch to the other eye, allowing the previously covered eye to see clearly in the darkness almost immediately after exposure to extreme darkness. In situations where speed mattered, such as during naval battles, this could provide a valuable advantage.Although there is no direct historical evidence proving that pirates commonly used eye patches specifically for this purpose, the idea is supported by modern understanding of human vision. The concept has also been demonstrated in educational experiments by vision researchers and has been discussed by ophthalmologists and experts as a scientifically plausible explanation. Did pirates really lose their eyes? Pirate wearing eye patch Image Credit: Canva According to traditional explanations, pirates wore eye patches because they were missing an eye, which is also partly true. Life at sea during the 17th and 18th centuries was extremely dangerous. Naval battles, sword fights, cannon explosions, flying wood splinters and accidents aboard ships frequently caused severe injuries, including damage to the eyes.However, historians note that there is limited evidence suggesting that eye patches were universally worn by pirates. Much of the popular image comes from literature, theatre and later Hollywood films, which exaggerated pirate fashion to create memorable characters.The darkness-adaptation theory gained widespread public attention in recent decades after it was featured in educational programmes, which demonstrated that keeping one eye covered allowed participants to adjust to darkness much faster after moving from bright light into a dark environment. While the experiment did not prove historical pirate behaviour, it showed that the technique works from a scientific standpoint. In contemporary times, the eye patch is considered one of the most identifiable symbols associated with pirates. Regardless of whether it was used due to an injury or simply as an adaptation to different lighting situatio"
+    },
+    {
+      "n": 4,
+      "titulo": "The Truth About Why Some Pirates May Have Worn Eye Patches",
+      "url": "https://www.cleareyes.com/eye-care-blog/201804/why-pirates-use-eye-patches",
+      "dominio": "cleareyes.com",
+      "trecho": "Why Pirates Use Eye Patches Nifty night vision Your eyes, while capable of doing amazing things, have a built-in delay when trying to switch from light to darkness. It actually takes 20 minutes for your eyes to adjust to night vision. One flash of light restarts the clock. This occurs because of the rhodopsin that naturally exists in your rods. Rhodopsin is a biological pigment that is extremely sensitive to light. [...] Chemical reaction When you are in a brightly lit room and shut off the light, the first thing that happens is your pupil gets bigger (dilates) to let in more light. Even though your pupil lets in more light, it’s not enough to see in the dark. This is when the chemical rhodopsin in your rods splits into a few other chemicals and sends a message to the optic nerve, allowing your eyes to process even the faintest of light. Yet in total darkness, the chemical rhodopsin isn’",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "https://epichistoryfacts.com/why-pirates-wore-eyepatches/",
+      "url": "https://epichistoryfacts.com/why-pirates-wore-eyepatches",
+      "dominio": "epichistoryfacts.com",
+      "trecho": "The idea that pirates wore eyepatches to help them see in the dark sounds like it was ripped straight from a Hollywood script—but, surprisingly, there’s some science to back it up. Known as the “night vision trick,” this theory suggests that pirates used eyepatches not just to cover a missing eye, but to give one eye a head start on adjusting to darkness. Life aboard a ship meant constantly moving between the sun-drenched upper deck and the dim, often candlelit spaces below. [...] In high-stakes moments—like boarding an enemy vessel or chasing down a mutiny—waiting 20 minutes for your eyes to adapt to the dark simply wasn’t an option. Here’s how it worked: by keeping one eye covered during daylight, that eye remained adapted to low-light conditions. When a pirate needed to head below deck, he could switch the patch to the other eye, instantly granting himself night vision with the previo",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "为什么海盗要戴眼罩？真不是因为少了只眼睛！ - Chinadaily.com.cn",
+      "url": "https://language.chinadaily.com.cn/a/202403/22/WS65fd47b3a31082fc043be324.html",
+      "dominio": "language.chinadaily.com.cn",
+      "trecho": "为什么海盗要戴眼罩？真不是因为少了只眼睛！ Why did pirates wear eye patches? 从早到晚，海盗需要频繁地在轮船甲板上下穿梭，希迪指出，聪明的海盗会“在一只眼睛上蒙上眼罩，让其适应黑暗”。当海盗进入甲板时，他会将眼罩移到刚才在甲板上用来看东西的那只眼睛上，从而可以很容易地看清黑暗环境中的东西。（这意味着海盗在登上另一艘船只抢劫时可以随时进入战斗状态。） Though there are no first-person sources from history that state this as fact, there’s no question that keeping one eye dark-adapted works. MythBusters tested this hypothesis in their pirate special in 2007 and determined that it was plausible. 尽管关于这个说法在历史上没有直接佐证，但是蒙上一只眼无疑是有效的。《流言终结者》曾经在2007年的海盗特别节目中测试了这一猜想，并确定这是可行的。",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "https://wearstylecorner.com/why-did-pirates-wear-eyepatches/",
+      "url": "https://wearstylecorner.com/why-did-pirates-wear-eyepatches",
+      "dominio": "wearstylecorner.com",
+      "trecho": "Whatever the reason, the eyepatch has become synonymous with pirate culture and remains an enduring symbol of maritime adventure.Pirates are often depicted wearing eyepatches, and there are several reasons why they may have worn them. The most common explanation is that pirates wore eyepatches to maintain better vision in dark environments. By covering one eye with an eyepatch, a pirate could quickly adjust their eyesight when switching from a dimly lit area to a brightly lit area. [...] Another popular theory suggests that some pirates used the eyepatch to help them see better in dark environments, such as during night battles on board ship or when raiding a coastal town. By keeping one eye covered, they would be able to adjust their vision more quickly when entering a dark area – allowing them to spot hidden enemies or potential victims quicker than if both eyes were uncovered. [...] C",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "mito",
+    "gancho_fala": "Todo pirata usava tapa-olho para enxergar?",
+    "gancho_tela": "Tapa-olho de pirata",
+    "assunto_visual": "an eye patch",
+    "gancho_imagem_prompt": "a leather eye patch resting on a wooden pirate table",
+    "cenas": [
+      {
+        "fala": "Muita gente acha que eles usavam para manter a visão noturna ao descer para o convés inferior.",
+        "tela": "Visão noturna no navio",
+        "imagem_prompt": "a dark wooden ship lower deck illuminated by a single lantern"
+      },
+      {
+        "fala": "Mas a verdade é que não existem registros históricos diretos comprovando essa prática.",
+        "tela": "Sem registros históricos",
+        "imagem_prompt": "old weathered historical documents on a wooden desk"
+      },
+      {
+        "fala": "O uso do tapa-olho estava ligado a ferimentos reais em combates navais ou trabalhos pesados no mar.",
+        "tela": "Ferimentos em combates",
+        "imagem_prompt": "a sailor with a bandage on his eye on a ship"
+      },
+      {
+        "fala": "A fama disso tudo foi criada mesmo por obras de ficção e livros como Ilha do Tesouro.",
+        "tela": "Fama na ficção",
+        "imagem_prompt": "an old adventure book open on a wooden table"
+      }
+    ],
+    "fechamento_fala": "Você imaginava que a fama do tapa-olho vinha dos livros?",
+    "fechamento_tela": "Ficção ou *realidade*?",
+    "titulo": "O verdadeiro motivo do tapa-olho pirata",
+    "descricao": "Muitos piratas usavam tapa-olho, mas a ideia de enxergar no escuro é só uma teoria sem registros históricos.",
+    "pergunta": "Você achava que era por causa do escuro? 👇",
+    "hashtags": [
+      "piratas",
+      "historia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "serie": "Arquivo Passado",
+    "descricao_final": "Muitos piratas usavam tapa-olho, mas a ideia de enxergar no escuro é só uma teoria sem registros históricos.\n\nFontes:\n• usefulbs.com — https://usefulbs.com/blog/why-are-pirates-typically-depicted-wearing-eye-patches\n• aol.com — https://www.aol.com/articles/real-reason-why-pirates-wore-134654965.html\n• timesofindia.indiatimes.com — https://timesofindia.indiatimes.com/etimes/trending/why-do-pirates-wear-eye-patches-the-surprising-truth/articleshow/132459505.cms\n• epichistoryfacts.com — https://epichistoryfacts.com/why-pirates-wore-eyepatches\n• language.chinadaily.com.cn — https://language.chinadaily.com.cn/a/202403/22/WS65fd47b3a31082fc043be324.html\n• wearstylecorner.com — https://wearstylecorner.com/why-did-pirates-wear-eyepatches\n\nFatos checados antes da publicação.\n\n#piratas #historia #curiosidades"
+  },
+  "duracao_estimada": 34,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2027-01-01T17:16:55.421Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2027-01-01T17:18:06.863Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2027-01-01T17:18:06.864Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2027-01-01T17:18:06.865Z",
+      "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2027-01-01T17:24:46.057Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2027-01-01T17:24:46.067Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2027-01-01T17:24:46.072Z",
+      "acao": "vídeo aprovado pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [],
+    "correcoes": 0,
+    "em": "2027-01-01T17:18:06.863Z"
+  },
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2027-01-01T17:18:06.863Z",
+    "vez": 1
+  },
+  "aprovada_em": "2027-01-01T17:18:06.864Z",
+  "producao_pedida": "2027-01-01T17:18:06.864Z",
+  "serie_numero": 6,
+  "video": {
+    "produzido_em": "2027-01-01T17:24:46.057Z",
+    "duracao": 33.866016,
+    "tamanho_mb": 8,
+    "file_id": "BAACAgEAAxkDAAICkGs34V114dc6PhF4_3cLnKT7rMoDAAIoCgACOdLARYTHBEih6LnGPQQ",
+    "telegram_msg": 656,
+    "prompts": [
+      "Um pirata com barba e seu barco no mar ao pôr do sol mostram a origem da lenda do tapa-olho.",
+      "O marinheiro desce no cenário noturno enquanto segura uma fonte de luz para adaptar a visão.",
+      "Um pergaminho antigo recebe um selo de sem provas e um sinal de negação",
+      "Espadas se cruzam em combate e um curativo surge para cobrir a lesão",
+      "Um livro aberto ganha vida com elementos de ficção e fama",
+      "Um livro de aventuras se abre mostrando o pirata ao lado para questionar o público sem usar símbolos vagos."
+    ],
+    "minutos_producao": 5,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-curioso.mp3",
+      "id": "propria-curioso",
+      "titulo": "Sabia Não? — curioso",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "pizzicato na ponta dos pés + marimba (104 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.203Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "por_do_sol",
+      "sugestoes": [
+        "a leather eye patch resting on a wooden pirate table",
+        "a dark wooden ship lower deck illuminated by a single lantern",
+        "old weathered historical documents on a wooden desk",
+        "a sailor with a bandage on his eye on a ship",
+        "an old adventure book open on a wooden table",
+        ""
+      ],
+      "ideias": [
+        "Um pirata com barba e seu barco no mar ao pôr do sol mostram a origem da lenda do tapa-olho.",
+        "O marinheiro desce no cenário noturno enquanto segura uma fonte de luz para adaptar a visão.",
+        "Um pergaminho antigo recebe um selo de sem provas e um sinal de negação",
+        "Espadas se cruzam em combate e um curativo surge para cobrir a lesão",
+        "Um livro aberto ganha vida com elementos de ficção e fama",
+        "Um livro de aventuras se abre mostrando o pirata ao lado para questionar o público sem usar símbolos vagos."
+      ],
+      "notas": [
+        4,
+        6,
+        8,
+        9,
+        8,
+        3
+      ],
+      "pedidos_ia": 2
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2027-01-01T17:24:46.067Z"
+  },
+  "mensagens": [
+    656
+  ]
+}

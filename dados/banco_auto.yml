@@ -1,0 +1,35 @@
+# 🤖 Temas gerados pelo robô quando o banco_temas.yml estava acabando (robo/banco.js).
+# O robô reescreve este arquivo: para guardar um tema seu, use o banco_temas.yml. Pode apagar daqui o que não gostar.
+
+animais:
+  - O peixe que consegue andar na terra e subir em árvores
+  - Como as corujas conseguem girar a cabeça quase em um círculo completo
+corpo humano:
+  - Por que a nossa voz soa tão diferente quando ouvimos em gravações
+  - A razão pela qual esquecemos o que íamos fazer ao entrar em um cômodo
+  - Por que algumas pessoas espirram quando olham para a luz forte
+espaço:
+  - O estranho fenômeno em que os astronautas crescem no espaço
+  - Por que a Lua parece muito maior quando está perto do horizonte
+história:
+  - A curiosa razão pela qual os piratas usavam tapa-olho
+  - Quando o ketchup era vendido como remédio na farmácia
+  - O dia em que o relógio oficial da Inglaterra atrasou por causa de pássaros
+  - Por que os castelos medievais tinham escadas em espiral no sentido horário
+objetos do dia a dia:
+  - Para que serve aquele pequeno espelho nos elevadores antigos
+  - Por que os cadeados têm um pequeno furo na parte de baixo
+  - Qual é a função real das cerdas azuis nas escovas de dente
+comida:
+  - Por que o mel nunca estraga nem mesmo após milhares de anos
+  - Como o queijo parmesão original é testado para garantir sua qualidade
+  - O surpreendente ingrediente secreto usado antigamente para fazer gelatina
+  - Por que a pimenta arde mais na língua se bebermos água logo depois
+Brasil:
+  - A história por trás da famosa ilha brasileira que é cheia de caranguejos
+  - Por que o estado do Acre tem esse nome curioso
+  - A origem surpreendente do nome da cidade de Curitiba
+  - Por que o elevador Lacerda na Bahia foi construído inicialmente
+ciência do cotidiano:
+  - Por que o café quente parece mudar de sabor quando esfria
+  - Por que os balões de festa murcham mais rápido no dia seguinte
