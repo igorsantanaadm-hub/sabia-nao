@@ -1,7 +1,7 @@
 {
   "id": "S270101-1",
   "criada_em": "2027-01-01T17:16:55.421Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "O uso de tapa-olho por piratas",
   "categoria": "história",
   "nota": 10,
@@ -190,6 +190,18 @@
     {
       "ts": "2027-01-01T17:18:06.865Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2027-01-01T17:24:46.057Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2027-01-01T17:24:46.067Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2027-01-01T17:24:46.072Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -210,5 +222,72 @@
     "vez": 1
   },
   "aprovada_em": "2027-01-01T17:18:06.864Z",
-  "producao_pedida": "2027-01-01T17:18:06.864Z"
+  "producao_pedida": "2027-01-01T17:18:06.864Z",
+  "serie_numero": 6,
+  "video": {
+    "produzido_em": "2027-01-01T17:24:46.057Z",
+    "duracao": 33.866016,
+    "tamanho_mb": 8,
+    "file_id": "BAACAgEAAxkDAAICkGs34V114dc6PhF4_3cLnKT7rMoDAAIoCgACOdLARYTHBEih6LnGPQQ",
+    "telegram_msg": 656,
+    "prompts": [
+      "Um pirata com barba e seu barco no mar ao pôr do sol mostram a origem da lenda do tapa-olho.",
+      "O marinheiro desce no cenário noturno enquanto segura uma fonte de luz para adaptar a visão.",
+      "Um pergaminho antigo recebe um selo de sem provas e um sinal de negação",
+      "Espadas se cruzam em combate e um curativo surge para cobrir a lesão",
+      "Um livro aberto ganha vida com elementos de ficção e fama",
+      "Um livro de aventuras se abre mostrando o pirata ao lado para questionar o público sem usar símbolos vagos."
+    ],
+    "minutos_producao": 5,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-curioso.mp3",
+      "id": "propria-curioso",
+      "titulo": "Sabia Não? — curioso",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "pizzicato na ponta dos pés + marimba (104 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.203Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "por_do_sol",
+      "sugestoes": [
+        "a leather eye patch resting on a wooden pirate table",
+        "a dark wooden ship lower deck illuminated by a single lantern",
+        "old weathered historical documents on a wooden desk",
+        "a sailor with a bandage on his eye on a ship",
+        "an old adventure book open on a wooden table",
+        ""
+      ],
+      "ideias": [
+        "Um pirata com barba e seu barco no mar ao pôr do sol mostram a origem da lenda do tapa-olho.",
+        "O marinheiro desce no cenário noturno enquanto segura uma fonte de luz para adaptar a visão.",
+        "Um pergaminho antigo recebe um selo de sem provas e um sinal de negação",
+        "Espadas se cruzam em combate e um curativo surge para cobrir a lesão",
+        "Um livro aberto ganha vida com elementos de ficção e fama",
+        "Um livro de aventuras se abre mostrando o pirata ao lado para questionar o público sem usar símbolos vagos."
+      ],
+      "notas": [
+        4,
+        6,
+        8,
+        9,
+        8,
+        3
+      ],
+      "pedidos_ia": 2
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2027-01-01T17:24:46.067Z"
+  },
+  "mensagens": [
+    656
+  ]
 }
