@@ -12,6 +12,10 @@ on:
         description: 'Vozes do Gemini, separadas por vírgula (cada uma gasta 1 pedido da cota do dia)'
         required: false
         default: 'Kore, Puck, Aoede'
+      modelos_gemini:
+        description: 'Comparar MODELOS em vez de vozes (ex.: gemini-3.8-flash-tts, gemini-2.5-flash-preview-tts). Vazio = compara vozes'
+        required: false
+        default: ''
 
 permissions:
   contents: read
@@ -64,8 +68,10 @@ jobs:
       - name: Gerar e mandar as amostras
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}   # reserva de texto (opcional)
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PAUTA: ${{ inputs.pauta }}
           VOZES_GEMINI: ${{ inputs.vozes_gemini }}
+          MODELOS_GEMINI: ${{ inputs.modelos_gemini }}
         run: node robo/amostra_voz.js

@@ -13,7 +13,13 @@ const USO = { gemini: 0, tavily: 0 };
 // Se o Google estiver sobrecarregado (503) ou no limite (429), tenta 3 vezes e depois passa para o modelo reserva do config.yml.
 // Obs.: a partir do Gemini 3.5 Flash-Lite o Google descontinuou o ajuste de "temperatura"; por isso ele não é mais enviado.
 // anexos (opcional): imagens para a IA olhar junto com o pedido, ex.: [{ inlineData: { mimeType: 'image/jpeg', data: base64 } }]
-async function gemini(cfg, sistema, pedido, schema, _temperatura, rotulo, anexos) {
+const reservaGroq = require('fabrica/robos/groq')(c, { cotas });
+// 01/01/2027: o Gemini falhou de vez? A mesma pergunta (só texto) vai para o Groq, grátis (peça da fábrica). Sem o segredo GROQ_API_KEY,
+// nada muda. Para trocar o modelo ou desligar: groq_modelo no config.yml (vazio = desligado).
+const gemini = (cfg, sistema, pedido, schema, temperatura, rotulo, anexos) => reservaGroq.comReserva(
+  { cfg: Object.assign({ groq_modelo: 'openai/gpt-oss-120b' }, cfg), sistema, pedido, schema, rotulo, anexos },
+  () => geminiSo(cfg, sistema, pedido, schema, temperatura, rotulo, anexos));
+async function geminiSo(cfg, sistema, pedido, schema, _temperatura, rotulo, anexos) {
   const body = {
     systemInstruction: { parts: [{ text: sistema }] },
     contents: [{ role: 'user', parts: [{ text: pedido }].concat(anexos || []) }],

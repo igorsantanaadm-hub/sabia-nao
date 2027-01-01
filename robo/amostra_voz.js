@@ -30,7 +30,10 @@ async function principal() {
   const p = escolherPauta();
   const blocos = montarBlocos(p.roteiro);
   const vozesGemini = String(process.env.VOZES_GEMINI || 'Kore, Puck, Aoede').split(',').map(x => x.trim()).filter(Boolean);
-  const testes = vozesGemini.map(v => ({ nome: 'Gemini ' + v, gerar: pasta => voz.gerarGemini(blocos, cfg, pasta, v) }))
+  // MODELOS_GEMINI (01/01/2027): em vez de comparar vozes, compara modelos do Gemini com a voz do canal (para ouvir as reservas)
+  const modelos = String(process.env.MODELOS_GEMINI || '').split(',').map(x => x.trim()).filter(Boolean);
+  const testes = modelos.length ? modelos.map(m => ({ nome: m + ' (' + (cfg.voz_gemini || 'Kore') + ')', gerar: pasta => voz.gerarGemini(blocos, Object.assign({}, cfg, { voz_gemini_modelo: m }), pasta) }))
+    : vozesGemini.map(v => ({ nome: 'Gemini ' + v, gerar: pasta => voz.gerarGemini(blocos, cfg, pasta, v) }))
     .concat(['pf_dora', 'pm_alex'].map(v => ({ nome: 'Kokoro ' + v, gerar: pasta => voz.gerarKokoro(blocos, cfg, pasta, v) })));
   await c.telegram('🎧 Amostras de voz — pauta ' + p.id + ' (' + p.roteiro.titulo + ')\n' +
     'Vêm ' + testes.length + ' áudios com o mesmo texto. Diga qual gostou mais (ou troque voz_gemini no config.yml).');
