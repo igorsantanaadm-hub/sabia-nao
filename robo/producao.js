@@ -146,6 +146,11 @@ async function produzir(pauta, pasta, opcoes = {}) {
   // 1. narração: uma gravação por bloco (define a duração de tudo)
   c.log('1/4 narração: ' + blocos.length + ' blocos');
   const narr = opcoes.narracao || (opcoes.blocosPorVoz ? await narrarEmPartes(blocos, c.lerConfig(), pasta, opcoes.blocosPorVoz) : await voz.gerar(blocos, c.lerConfig(), pasta));
+  // corte zero (config.yml → corte_zero): o vídeo começa na 1ª palavra. Só no Short; falhou, segue com o áudio como veio
+  if (c.lerConfig().corte_zero === true && !opcoes.blocosPorVoz) try {
+    const a = require('./cortes').tirarSilencioInicial(narr.audios[0], pasta);
+    narr.audios[0] = { destino: a.destino, duracao: a.duracao }; c.log('corte zero: tirei ' + a.tirado.toFixed(2) + ' s de silêncio do começo');
+  } catch (e) { c.log('corte zero falhou, o começo fica como veio: ' + String(e.message).slice(0, 160)); }
   const serie = k.serie && pauta.serie_numero ? k.serie + ' #' + pauta.serie_numero : '';
 
   // montagem PALCO (24/12): cenas desenhadas pela IA a partir do roteiro, sem imagem gerada. Só no Short (o compilado da semana
