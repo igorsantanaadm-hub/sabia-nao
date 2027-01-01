@@ -13,6 +13,32 @@ for (const certo of ['Só que tinha um detalhe...', 'moscas tsé tsé', 'Ele dis
 assert.ok(rd.defeitos('Preço de undefined reais')[0].grave && rd.defeitos('SÃ£o Paulo')[0].grave && !rd.defeitos('A conta não para').length);
 ok('a limpeza conserta acento, palavra dobrada e pontuação, e não mexe no que está certo');
 
+// 01/01/2027: cartão da cena (destaque + contexto) e números da tela. Os textos são de vídeos que foram ao ar.
+{
+  const cena = (destaque, contexto, fala) => ({ cenas: [{ noticia: 1, tela: 'Tela', destaque, contexto, fala }] });
+  const a = cena('1 ano', 'libertada apos prisao na Russia', 'Ela passou mais de um ano presa.'); rd.limpar(a);
+  assert.strictEqual(a.cenas[0].contexto, 'libertada após prisão na Rússia');
+  assert.strictEqual(rd.limparTexto('vitoria pela Premier League'), 'vitória pela Premier League');
+  for (const certo of ['Ele publica a noticia que pratica', 'A secretaria analise o caso', 'O jogo varia e a media sobe', 'esta e a hora']) assert.strictEqual(rd.limparTexto(certo), certo, certo);
+  ok('o cartão também é lido e ganha os acentos que faltam');
+
+  for (const [t, v] of [['dois mil e vinte e sete', 2027], ['trinta e dois vírgula cinco milhões', 32.5e6], ['R$ 1.743', 1743], ['mil setecentos e quarenta e três', 1743], ['R$ 100 mi', 1e8], ['cem milhões', 1e8], ['sétima colocação', 7], ['R$ 22,9 mil', 22900], ['setenta por cento', 70]])
+    assert.deepStrictEqual(rd.numerosDe(t), [v], t);
+  const soltos = (d, x, f, fatos = 'O clube perdeu.') => rd.numerosSoltos(cena(d, x, f), fatos).map(s => s.numero);
+  assert.deepStrictEqual(soltos('R$ 97 mi', 'impacto nas receitas', 'O impacto será superior a cem milhões de reais.'), [97e6]);
+  assert.deepStrictEqual(soltos('R$ 100 mi', 'impacto nas receitas', 'O impacto será superior a cem milhões de reais.'), []);
+  assert.deepStrictEqual(soltos('R$ 100 mi', '', 'Serão cem bilhões de reais.'), [1e8], 'a grandeza também conta');
+  assert.deepStrictEqual(soltos('31 mil candidatos', '', 'São trinta e um mil seiscentos e oitenta e dois candidatos.'), [], 'arredondar pode');
+  assert.deepStrictEqual(soltos('21/12', '', 'A votação é em vinte e um de dezembro.'), []);
+  assert.deepStrictEqual(rd.numerosSoltos(cena('97', '', 'Nada.'), ''), [], 'sem fatos não há o que comparar');
+  ok('número na tela que não está na fala nem nos fatos é apontado');
+
+  const fatos = 'O Goiás encaminhou a contratação do volante Patrick de Paula, de 27 anos, para a temporada 2027.', on = 'cenas.0.contexto';
+  assert.strictEqual(rd.recusa('para a temporada 2027', 'idade do novo volante', fatos, on), '');
+  assert.ok(/número novo/.test(rd.recusa('para a temporada 2027', 'idade do volante até 2029', fatos, on)) && /nome novo/.test(rd.recusa('para a temporada 2027', 'idade do volante Neymar', fatos, on)));
+  ok('a frase do cartão pode ser trocada, sem número nem nome novo');
+}
+
 // 2. a guarda: a IA conserta português, não conteúdo
 const f = 'Segundo a Anvisa, dois lotes do remédio não podem ser vendidos em São Paulo.';
 assert.strictEqual(rd.recusa('Os morador reclama da fila no posto.', 'Os moradores reclamam da fila no posto.', ''), '');
