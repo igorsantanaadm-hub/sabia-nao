@@ -217,6 +217,14 @@
     {
       "ts": "2026-12-30T18:35:37.215Z",
       "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2027-01-01T13:01:07.333Z",
+      "acao": "publicado no facebook"
+    },
+    {
+      "ts": "2027-01-01T13:01:08.413Z",
+      "acao": "publicado no youtube"
     }
   ],
   "revisor": {
@@ -310,10 +318,7 @@
   "mensagens": [
     639
   ],
-  "agendado": "2027-01-01T13:00:00.000Z",
-  "youtube_pendente": {
-    "quando": "2027-01-01T13:00:00.000Z"
-  },
+  "agendado": "2027-01-01T13:21:07.561Z",
   "buffer_auto": {
     "tiktok": {
       "id": "6b354ef92d966fc1e3c30d47",
@@ -321,5 +326,19 @@
       "conta": "canal.sabia.nao",
       "criado_em": "2026-12-30T18:35:37.214Z"
     }
-  }
+  },
+  "redes": {
+    "facebook": {
+      "id": "1168264909160116",
+      "permalink": "https://www.facebook.com/reel/1168264909160116/",
+      "quando": "2027-01-01T13:01:07.333Z"
+    },
+    "youtube": {
+      "id": "D32nH_tA_Ec",
+      "permalink": "https://youtu.be/D32nH_tA_Ec",
+      "quando": "2027-01-01T13:01:08.413Z",
+      "via": "youtube"
+    }
+  },
+  "falhas_publicacao": 1
 }

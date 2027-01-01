@@ -469,3 +469,5 @@
 {"video_id":"S261225-1","data":"2026-12-31T22:01:05.402Z","status":"publicado","rede":"youtube","url":"https://youtu.be/Q8QO02r4bO4","via":"youtube_api","titulo":"Por que os dentes do castor são laranjas? | Arquivo Bicho #20"}
 {"video_id":"S261229-1","data":"2026-12-31T22:01:05.402Z","status":"publicado","rede":"youtube","url":"https://youtu.be/CKCRrqM08vs","via":"youtube_api","titulo":"A verdadeira origem do doce brigadeiro | Arquivo Cozinha #6"}
 {"video_id":"S261231-1","data":"2026-12-31T22:01:18.712Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2027-01-02T22:00:00.000Z","titulo":"O som secreto do gelo de geleira na água"}
+{"video_id":"S261230-2","data":"2027-01-01T13:01:07.333Z","status":"publicado","rede":"facebook","url":"https://www.facebook.com/reel/1168264909160116/","agendada":true,"titulo":"O coração incrível do beija-flor"}
+{"video_id":"S261230-2","data":"2027-01-01T13:01:08.413Z","status":"publicado","rede":"youtube","url":"https://youtu.be/D32nH_tA_Ec","via":"youtube_api","titulo":"O coração incrível do beija-flor | Arquivo Bicho #22"}
