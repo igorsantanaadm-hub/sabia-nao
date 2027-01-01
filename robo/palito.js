@@ -2,7 +2,7 @@
 // É o palco (palco.js) com atores: usa o mesmo relógio da fala, os mesmos objetos e a mesma página; muda a receita (bonecos que
 // AGEM) e entra palito-kit.js para desenhá-los. Sem imagem gerada, sem programa novo, sem custo. Falhou? producao.js tenta o palco.
 // Ligar: config.yml → montagem: alternar e pôr palito na lista "alternar".
-const R = require('./palco-receita'), D = require('./diretor'), P = require('./palco');
+const R = require('./palco-receita'), D = require('./diretor'), P = require('./palco'), cortes = require('./cortes');
 
 const ACOES = ['parado', 'anda', 'corre', 'empurra', 'puxa', 'abraca', 'aponta', 'pensa', 'coca', 'boceja', 'explica', 'da_de_ombros', 'acena', 'comemora', 'pula', 'susto', 'segura', 'cai', 'dorme', 'triste'];
 const CARAS = ['neutro', 'feliz', 'rindo', 'susto', 'triste', 'bravo', 'pensativo', 'bocejo', 'dormindo'];
@@ -109,7 +109,7 @@ async function dirigir(roteiro, { perguntar, fotografar = null, recado = '' }) {
 function preparar(linha, receitas) {
   return linha.map((x, i) => {
     const r = conferir(receitas[i], x.fala, { primeira: i === 0, tela: x.tela }).receita;
-    const seg = (w, pad) => { const q = w && x.palavras.find(p => R.norm(p.p) === w); return q ? +(q.ini - x.ini - 0.08).toFixed(3) : pad; };
+    const seg = (w, pad) => { const q = w && x.palavras.find(p => R.norm(p.p) === w); return q ? cortes.naCena(x, q) : pad; };
     const figs = R.marcarTempos(r, x.dur, seg, i), onde = id => { const o = r.bonecos.concat(r.elementos).find(q => q.id === id); return o ? o.x : null; };
     r.bonecos.forEach((b, n) => { b.em = b.quando ? seg(b.quando, .3) : b.entra === 'ja_esta' ? 0 : .12 + n * .25; let pos = b.x, antes = b.em + (b.entra === 'ja_esta' ? .1 : .5);
       b.acoes.forEach((a, k) => { a.em = Math.max(a.quando ? seg(a.quando, 1) : antes + (k ? 1 : 0), antes); antes = a.em + .35; if (a.alvo) a.alvo_x = onde(a.alvo);
@@ -125,10 +125,10 @@ function preparar(linha, receitas) {
         pos = a.para_x; antes = a.em + a.dura; });
       // ritmo: quem ficou parado no fim da cena volta a gesticular
       const ult = b.acoes[b.acoes.length - 1]; if (ult.para_x != null && x.dur - antes > 1.2) b.acoes.push({ faz: 'explica', em: antes + .15 }); });
-    r.cenario = PAPEIS[i % PAPEIS.length]; r.falas = x.palavras.map(p => [+(p.ini - x.ini).toFixed(2), +(p.fim - x.ini).toFixed(2)]);
+    r.cenario = PAPEIS[i % PAPEIS.length]; r.falas = cortes.falasDaCena(x);
     Object.assign(r.mascote, { desenho: 'palito', momentos: { bonecos: r.bonecos, dur: x.dur, humores: r.mascote.momentos } });
     Object.assign(r, { primeira: i === 0, ultima: i === linha.length - 1, passagem_antes: i ? receitas[i - 1].passagem : '' });
-    return { tipo: x.tipo, ini: x.ini, dur: x.dur, tela: x.tela, receita: r, figs, legendas: P.legendas(x.palavras) };
+    return { tipo: x.tipo, ini: x.ini, dur: x.dur, tela: x.tela, receita: r, figs, legendas: cortes.legendasDaCena(x, P.legendas) };
   });
 }
 // o que palco.produzir precisa para fazer o vídeo com bonecos

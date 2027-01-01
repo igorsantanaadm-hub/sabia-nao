@@ -1194,6 +1194,35 @@ t('palito: alternar segue a lista do config, e refazer mantém a montagem', () =
   assert.strictEqual(pr.montagemDaVez(cf, p('N', 'palito', '2026-12-27'), [p('A', 'palito', '2026-12-28')]), 'palito'); assert.strictEqual(pr.montagemDaVez({ montagem: 'alternar', alternar: ['palito'] }, n, [p('A', 'palito', '2026-12-28')]), 'palito');
   assert.ok([].concat(cfg.alternar).every(m => ['palco', 'palito', 'animada'].includes(m)), 'config.yml → alternar');
 });
+t('corte zero: tira o silêncio e o estalo do começo, sem comer a consoante fraca', () => {
+  const ct = require('./cortes'), mudo = n => Array(n).fill(0.0005), fala = n => Array(n).fill(0.2);
+  assert.ok(Math.abs(ct.inicioDaFala(mudo(30).concat(fala(100))) - (0.3 - ct.FOLGA)) < 0.011);
+  // "s" fraquinho por 0,08 s antes da vogal: o corte fica antes dele
+  assert.ok(ct.inicioDaFala(mudo(30).concat(Array(8).fill(0.012), fala(100))) <= 0.3);
+  // estalo aos 0,05 s não conta como fala
+  assert.ok(ct.inicioDaFala(mudo(5).concat([0.2], mudo(24), fala(100))) > 0.2);
+  assert.strictEqual(ct.inicioDaFala(fala(100)), 0); assert.strictEqual(ct.inicioDaFala(mudo(0)), 0); assert.strictEqual(ct.inicioDaFala(Array(50).fill(0)), 0);
+});
+t('corte em J: desligado não muda nada; ligado, a imagem troca depois da voz e a soma continua igual', () => {
+  const ct = require('./cortes'), blocos = pr.montarBlocos(roteiroBom), linha = pal.linhaDoTempo(blocos, blocos.map(() => 6), blocos.map(b => palavras(b.texto, 0.2).map(p => ({ p: p.p, ini: p.ini + 0.2, fim: p.fim + 0.2 }))));
+  assert.strictEqual(ct.segundosDoJ({}), 0); assert.strictEqual(ct.segundosDoJ({ corte_j_seg: 0 }), 0); assert.strictEqual(ct.segundosDoJ({ corte_j_seg: 3 }), 0.5); assert.strictEqual(ct.segundosDoJ({ corte_j_seg: 0.4 }), 0.4);
+  assert.strictEqual(ct.atrasarImagem(linha, 0), linha);
+  const j = ct.atrasarImagem(linha, 0.4), fim = l => l[l.length - 1].ini + l[l.length - 1].dur;
+  assert.strictEqual(j[0].ini, 0); assert.ok(Math.abs(fim(j) - fim(linha)) < 1e-6);
+  for (let i = 1; i < j.length; i++) { assert.ok(Math.abs(j[i].ini - j[i].palavras[0].ini - 0.4) < 0.002); assert.ok(Math.abs(j[i].ini - j[i - 1].ini - j[i - 1].dur) < 1e-6); assert.deepStrictEqual(j[i].palavras, linha[i].palavras, 'a voz não sai do lugar'); }
+  // em qualquer instante, a legenda na tela é a mesma com e sem o corte em J, e a boca segue a voz
+  for (const m of [pal.prepararCenas, require('./palito').preparar]) {
+    const rec = blocos.map(() => receitaBoa), a = m(linha, rec), b = m(j, rec), na = (cs, q) => { const x = cs.find(y => q < y.ini + y.dur); const l = x && x.legendas.find(z => q >= z.ini - 0.04 && q < z.fim - 0.04); return l ? l.w.map(w => w.p).join(' ') : ''; };
+    for (let q = 0; q < fim(linha) - 0.01; q += 0.05) { const falando = linha.some(x => x.palavras.some(w => q >= w.ini && q < w.fim)); if (falando) assert.strictEqual(na(b, q), na(a, q), 'legenda em ' + q.toFixed(2) + ' s'); }
+    assert.ok(b[0].receita.falas.length > a[0].receita.falas.length);
+    b.forEach(x => x.receita.elementos.forEach(e => assert.ok(e.em >= 0)));
+  }
+});
+t('corte em J: cena curta atrasa menos e nunca some; a última guarda tempo para a volta ao começo', () => {
+  const ct = require('./cortes'), cena = (ini, dur) => ({ ini, dur, palavras: [{ p: 'oi', ini: ini + 0.1, fim: ini + 0.5 }] });
+  const j = ct.atrasarImagem([cena(0, 3), cena(3, 1.7), cena(4.7, 1), cena(5.7, 2.4)], 0.5);
+  assert.ok(Math.abs(j[1].ini - 3.2) < 0.002); assert.strictEqual(j[2].ini, 4.7); assert.ok(Math.abs(j[3].ini - 5.9) < 0.002); assert.ok(j[3].dur >= ct.ULTIMA_MIN - 1e-6 && j.every(x => x.dur > 0));
+});
 t('palco: a foto da última cena não pega a volta para o começo do vídeo', () => {
   const cenas = [{ ini: 0, dur: 3 }, { ini: 3, dur: 4 }, { ini: 7, dur: 3.5 }], f = pal.instantesDasFotos(cenas);
   assert.strictEqual(f.length, 9); assert.ok(Math.max(...f) < 10.5 - pal.LOOP, String(f));
