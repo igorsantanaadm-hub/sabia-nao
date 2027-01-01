@@ -1,5 +1,6 @@
 // 🌐 Serviços externos: Gemini (IA) e Tavily (busca). Aqui sim usa internet e as chaves.
 const c = require('./comum');
+const buscaReserva = require('fabrica/robos/busca')(c);   // Parallel, You.com e Firecrawl (este, só com o segredo)
 const r = require('./regras');
 const cotas = require('./cotas');   // anota o gasto das cotas grátis em dados/cotas.json (a Central lê)
 const contaGemini = () => cotas.apelido('gemini', process.env.GEMINI_API_KEY);
@@ -12,7 +13,13 @@ const USO = { gemini: 0, tavily: 0 };
 // Se o Google estiver sobrecarregado (503) ou no limite (429), tenta 3 vezes e depois passa para o modelo reserva do config.yml.
 // Obs.: a partir do Gemini 3.5 Flash-Lite o Google descontinuou o ajuste de "temperatura"; por isso ele não é mais enviado.
 // anexos (opcional): imagens para a IA olhar junto com o pedido, ex.: [{ inlineData: { mimeType: 'image/jpeg', data: base64 } }]
-async function gemini(cfg, sistema, pedido, schema, _temperatura, rotulo, anexos) {
+const reservaGroq = require('fabrica/robos/groq')(c, { cotas });
+// 01/01/2027: o Gemini falhou de vez? A mesma pergunta (só texto) vai para o Groq, grátis (peça da fábrica). Sem o segredo GROQ_API_KEY,
+// nada muda. Para trocar o modelo ou desligar: groq_modelo no config.yml (vazio = desligado).
+const gemini = (cfg, sistema, pedido, schema, temperatura, rotulo, anexos) => reservaGroq.comReserva(
+  { cfg: Object.assign({ groq_modelo: 'openai/gpt-oss-120b' }, cfg), sistema, pedido, schema, rotulo, anexos },
+  () => geminiSo(cfg, sistema, pedido, schema, temperatura, rotulo, anexos));
+async function geminiSo(cfg, sistema, pedido, schema, _temperatura, rotulo, anexos) {
   const body = {
     systemInstruction: { parts: [{ text: sistema }] },
     contents: [{ role: 'user', parts: [{ text: pedido }].concat(anexos || []) }],
@@ -67,19 +74,22 @@ const limpa = t => String(t || '').replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1').rep
 async function pesquisar(consulta) {
   const q = String(consulta || '').slice(0, 380);
   if (!q.trim()) return [];
-  USO.tavily += 1;
-  const resp = await c.buscar('https://api.tavily.com/search', {
-    method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + c.segredo('TAVILY_API_KEY') },
-    body: JSON.stringify({ query: q, topic: 'general', search_depth: 'basic', max_results: 8, include_answer: false, include_raw_content: true }),
-  }, 90000);
-  cotas.contar('tavily', 1, cotas.apelido('tavily', process.env.TAVILY_API_KEY));
-  if (!resp.ok) {
-    const txt = (await resp.text()).slice(0, 200);
-    if (resp.status === 432) cotas.esgotou('tavily', cotas.apelido('tavily', process.env.TAVILY_API_KEY));   // 432 = acabou o plano do mês
-    throw new Error('Tavily: HTTP ' + resp.status + ' ' + txt + (resp.status === 401 ? ' → confira o segredo TAVILY_API_KEY' : '') +
-      (resp.status === 432 || resp.status === 429 ? ' → acabou a cota do mês da Tavily' : ''));
-  }
-  const j = await resp.json();
+  // 31/12/2026: a Tavily falhou (cota, fora do ar)? Entram as buscas grátis da fábrica, no mesmo formato.
+  const j = await buscaReserva.comReserva({ consulta: q }, async () => {
+    USO.tavily += 1;
+    const resp = await c.buscar('https://api.tavily.com/search', {
+      method: 'POST', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + c.segredo('TAVILY_API_KEY') },
+      body: JSON.stringify({ query: q, topic: 'general', search_depth: 'basic', max_results: 8, include_answer: false, include_raw_content: true }),
+    }, 90000);
+    cotas.contar('tavily', 1, cotas.apelido('tavily', process.env.TAVILY_API_KEY));
+    if (!resp.ok) {
+      const txt = (await resp.text()).slice(0, 200);
+      if (resp.status === 432) cotas.esgotou('tavily', cotas.apelido('tavily', process.env.TAVILY_API_KEY));   // 432 = acabou o plano do mês
+      throw new Error('Tavily: HTTP ' + resp.status + ' ' + txt + (resp.status === 401 ? ' → confira o segredo TAVILY_API_KEY' : '') +
+        (resp.status === 432 || resp.status === 429 ? ' → acabou a cota do mês da Tavily' : ''));
+    }
+    return resp.json();
+  });
   return (j.results || []).filter(x => x && x.url).map(x => ({
     titulo: x.title || '', url: x.url, dominio: r.host(x.url),
     trecho: limpa(x.content).slice(0, 900), completo: limpa(x.raw_content).slice(0, 4000),

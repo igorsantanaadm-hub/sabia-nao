@@ -121,6 +121,7 @@ jobs:
         if: steps.fila.outputs.tem == 'sim'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}   # reserva de texto (opcional)
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}   # 09/12: fotos reais do Pixabay (opcional, grátis); sem ele, Wikimedia e Openverse
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
