@@ -487,3 +487,4 @@
 {"video_id":"S270102-1","data":"2027-01-02T16:34:09.190Z","status":"aprovado","titulo":"O espelho não inverte a esquerda com a direita","duracao":34.8,"categoria":"ciência do cotidiano"}
 {"video_id":"S270102-2","data":"2027-01-02T16:39:42.065Z","status":"aguardando_aprovacao","categoria":"objetos do dia a dia","duracao":35.466016,"gancho":"Você já reparou que as letras do teclado parecem aleatórias?","titulo":"Por que o teclado é QWERTY?","cenas":4,"imagens":0,"minutos_producao":4.1,"trilha":"propria-descoberta.mp3"}
 {"video_id":"S270102-2","data":"2027-01-02T16:39:42.071Z","status":"aprovado","titulo":"Por que o teclado é QWERTY?","duracao":35.466016,"categoria":"objetos do dia a dia"}
+{"video_id":"S270102-1","data":"2027-01-02T16:40:49.163Z","status":"agendado","via":"buffer_api","rede":"tiktok","publica_em":"2027-01-04T13:00:00.000Z","titulo":"O espelho não inverte a esquerda com a direita"}
