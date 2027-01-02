@@ -1,7 +1,7 @@
 {
   "id": "S270102-2",
   "criada_em": "2027-01-02T16:10:46.738Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "A razão por trás do layout do teclado QWERTY",
   "categoria": "objetos do dia a dia",
   "nota": 8.7,
@@ -192,6 +192,18 @@
     {
       "ts": "2027-01-02T16:20:58.215Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2027-01-02T16:39:42.064Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2027-01-02T16:39:42.071Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2027-01-02T16:39:42.073Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -226,5 +238,72 @@
     "vez": 1
   },
   "aprovada_em": "2027-01-02T16:20:58.215Z",
-  "producao_pedida": "2027-01-02T16:20:58.215Z"
+  "producao_pedida": "2027-01-02T16:20:58.215Z",
+  "serie_numero": 10,
+  "video": {
+    "produzido_em": "2027-01-02T16:39:42.064Z",
+    "duracao": 35.466016,
+    "tamanho_mb": 8.3,
+    "file_id": "BAACAgEAAxkDAAICl2s5KE0vOnJYcp0JL-MTpn5Ar-XKAALACQACOdLIRRR56cVTa7alPQQ",
+    "telegram_msg": 663,
+    "prompts": [
+      "Um teclado surge em destaque na tela enquanto uma pessoa observa intrigada a disposição aleatória das teclas",
+      "O inventor aparece ao lado de um calendário de 1870 criando o novo formato",
+      "Dois papéis representando caracteres usados juntos se afastam para mostrar a separação na máquina",
+      "Duas garras metálicas simulam as hastes da máquina tentando se tocar mas travando com faíscas",
+      "Um pergaminho oficial recebe o carimbo de patente concedida",
+      "Um calendário com a data de 1878 recebe um selo oficial de aprovação para marcar a conquista formal"
+    ],
+    "minutos_producao": 4.1,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-descoberta.mp3",
+      "id": "propria-descoberta",
+      "titulo": "Sabia Não? — descoberta",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "sininhos em arpejo sobre cordas macias (92 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "palco",
+    "palco": {
+      "abertura": "sala",
+      "sugestoes": [
+        "An old typewriter sitting on a wooden desk",
+        "an inventor working on a mechanical typewriter in a vintage workshop",
+        "metal typebars inside a vintage typewriter mechanism",
+        "metal typebars colliding inside an old typewriter",
+        "an old paper patent document with a vintage typewriter next to it",
+        ""
+      ],
+      "ideias": [
+        "Um teclado surge em destaque na tela enquanto uma pessoa observa intrigada a disposição aleatória das teclas",
+        "O inventor aparece ao lado de um calendário de 1870 criando o novo formato",
+        "Dois papéis representando caracteres usados juntos se afastam para mostrar a separação na máquina",
+        "Duas garras metálicas simulam as hastes da máquina tentando se tocar mas travando com faíscas",
+        "Um pergaminho oficial recebe o carimbo de patente concedida",
+        "Um calendário com a data de 1878 recebe um selo oficial de aprovação para marcar a conquista formal"
+      ],
+      "notas": [
+        8,
+        8,
+        6,
+        5,
+        8,
+        5
+      ],
+      "pedidos_ia": 3
+    },
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2027-01-02T16:39:42.071Z"
+  },
+  "mensagens": [
+    663
+  ]
 }
