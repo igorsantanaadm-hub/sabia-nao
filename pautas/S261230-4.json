@@ -195,6 +195,18 @@
     {
       "ts": "2026-12-31T13:01:09.435Z",
       "acao": "tiktok agendado pelo Buffer"
+    },
+    {
+      "ts": "2027-01-02T13:01:10.336Z",
+      "acao": "publicado no instagram"
+    },
+    {
+      "ts": "2027-01-02T13:01:17.849Z",
+      "acao": "publicado no facebook"
+    },
+    {
+      "ts": "2027-01-02T13:01:17.854Z",
+      "acao": "publicado no youtube"
     }
   ],
   "encomenda": {
@@ -291,16 +303,30 @@
     "versao": 1,
     "aprovado_em": "2026-12-31T02:12:46.821Z"
   },
-  "agendado": "2027-01-02T13:00:00.000Z",
-  "youtube_pendente": {
-    "quando": "2027-01-02T13:00:00.000Z"
-  },
   "buffer_auto": {
     "tiktok": {
       "id": "6b3652141ce30ac4b778d289",
       "quando": "2027-01-02T13:00:00.000Z",
       "conta": "canal.sabia.nao",
       "criado_em": "2026-12-31T13:01:09.435Z"
+    }
+  },
+  "redes": {
+    "instagram": {
+      "id": "17874584382662121",
+      "permalink": "https://www.instagram.com/reel/Dhsb2tguChl/",
+      "quando": "2027-01-02T13:01:04+0000"
+    },
+    "facebook": {
+      "id": "1940673937286901",
+      "permalink": "https://www.facebook.com/reel/1940673937286901/",
+      "quando": "2027-01-02T13:01:17.849Z"
+    },
+    "youtube": {
+      "id": "_JOu3Ci9NL4",
+      "permalink": "https://youtu.be/_JOu3Ci9NL4",
+      "quando": "2027-01-02T13:01:17.854Z",
+      "via": "youtube"
     }
   }
 }
