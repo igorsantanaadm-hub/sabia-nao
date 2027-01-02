@@ -1,7 +1,7 @@
 {
   "id": "S270102-1",
   "criada_em": "2027-01-02T16:10:46.738Z",
-  "status": "aprovada",
+  "status": "video_aprovado",
   "tema": "A física por trás do reflexo do espelho",
   "categoria": "ciência do cotidiano",
   "nota": 10,
@@ -180,6 +180,18 @@
     {
       "ts": "2027-01-02T16:20:58.214Z",
       "acao": "aprovada pelo agente revisor"
+    },
+    {
+      "ts": "2027-01-02T16:34:09.177Z",
+      "acao": "vídeo produzido"
+    },
+    {
+      "ts": "2027-01-02T16:34:09.190Z",
+      "acao": "vídeo aprovado"
+    },
+    {
+      "ts": "2027-01-02T16:34:09.194Z",
+      "acao": "vídeo aprovado pelo agente revisor"
     }
   ],
   "revisor": {
@@ -205,5 +217,45 @@
     "vez": 1
   },
   "aprovada_em": "2027-01-02T16:20:58.214Z",
-  "producao_pedida": "2027-01-02T16:20:58.214Z"
+  "producao_pedida": "2027-01-02T16:20:58.214Z",
+  "serie_numero": 11,
+  "estilo": "palco",
+  "video": {
+    "produzido_em": "2027-01-02T16:34:09.176Z",
+    "duracao": 34.8,
+    "tamanho_mb": 6.3,
+    "file_id": "BAACAgEAAxkDAAIClms5JwABHk6Xs8Lsy7TsrCf9LP53fQACvwkAAjnSyEV-hE6LXg4-bz0E",
+    "telegram_msg": 662,
+    "prompts": [
+      "a flat mirror hanging on a clean wall",
+      "a flat mirror hanging on a plain white wall",
+      "a flat mirror mounted on a plain white wall showing depth",
+      "a flat mirror mounted vertically on a plain wall",
+      "a flat mirror reflecting a plain white wall surface"
+    ],
+    "minutos_producao": 11.8,
+    "voz": "Gemini (Kore)",
+    "trilha": {
+      "arquivo": "propria-alegre.mp3",
+      "id": "propria-alegre",
+      "titulo": "Sabia Não? — alegre",
+      "autor": "Robô Sabia Não? (ferramentas/compor.py)",
+      "licenca": "propria",
+      "fonte": "composta por código, sem direito autoral de terceiros",
+      "descricao": "ukulele com palmas (116 bpm)",
+      "adicionada_em": "2026-11-22T16:08:06.208Z"
+    },
+    "problemas": [],
+    "avisos_fabrica": [],
+    "consertos_fabrica": [],
+    "avisos_imagem": [],
+    "montagem": "animada",
+    "aviso_palco": "palco falhou, saiu na montagem animada: o diretor não montou as cenas (Expected ',' or ']' after array element in JSON at position 3165 (line 1 column 3166))",
+    "fotos_banco": [],
+    "versao": 1,
+    "aprovado_em": "2027-01-02T16:34:09.190Z"
+  },
+  "mensagens": [
+    662
+  ]
 }
