@@ -1,0 +1,209 @@
+{
+  "id": "S270102-1",
+  "criada_em": "2027-01-02T16:10:46.738Z",
+  "status": "aprovada",
+  "tema": "A física por trás do reflexo do espelho",
+  "categoria": "ciência do cotidiano",
+  "nota": 10,
+  "ideia": {
+    "tema": "A física por trás do reflexo do espelho",
+    "categoria": "ciência do cotidiano",
+    "fato": "O espelho plano não inverte a imagem no eixo horizontal (esquerda/direita) nem no vertical (cima/baixo), mas sim no eixo de profundidade (frente e trás), espelhando a direção perpendicular à sua superfície.",
+    "por_que_surpreende": "Temos a ilusão de que o espelho troca a esquerda pela direita porque nossa mente tenta se projetar mentalmente girando na horizontal para encarar o reflexo.",
+    "busca": "why mirrors invert front to back not left to right physics",
+    "nota_surpresa": 12,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "sugestao_do_dono": true,
+    "origem": "você",
+    "nota": 10
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O espelho plano não inverte a imagem no eixo horizontal nem no vertical, mas sim no eixo de profundidade, espelhando a direção perpendicular à sua superfície.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "independentes": 6,
+        "primaria": true
+      },
+      {
+        "texto": "Coordenadas paralelas à superfície do espelho (como cima/baixo e esquerda/direita) não são trocadas fisicamente pelo espelho.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          4,
+          6
+        ],
+        "independentes": 3,
+        "primaria": false
+      },
+      {
+        "texto": "A aparente inversão entre esquerda e direita ocorre porque o cérebro humano mentalmente imagina uma rotação ou compara a imagem com uma pessoa virada de frente.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          2,
+          3
+        ],
+        "independentes": 2,
+        "primaria": true
+      }
+    ],
+    "fato_corrigido": "O espelho plano não inverte a imagem fisicamente no eixo horizontal (esquerda/direita) nem no vertical (cima/baixo), mas sim no eixo de profundidade (frente e trás), invertendo a direção perpendicular à sua superfície.",
+    "ressalvas": "",
+    "veredito": "PASSA",
+    "motivo": "O fato proposto está totalmente correto de acordo com as leis da física e todas as fontes fornecidas, que explicam detalhadamente que o espelho atua invertendo apenas o eixo perpendicular (frente-verso) e que a sensação de inversão lateral é uma interpretação mental.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Images in plane mirrors — ICSE Class 9 Physics · Fermi",
+      "url": "https://fermi.ai/wiki/ndli-icse-9-physics-images-in-plane-mirrors",
+      "dominio": "fermi.ai",
+      "trecho": "Images in plane mirrors Common traps Why does a mirror flip left and right but not flip me upside down? A plane mirror does not actually swap left and right in any special way; it reverses whatever direction points straight into the mirror, which is front-to-back, not left-to-right. When you face the mirror, your front becomes your image's front pointing back at you, and because your image is a mirrored version of you along that front-back axis, your right hand ends up on the same side as the image's left hand. Up stays up because nothing about the mirror touches the vertical direction at all.",
+      "completo": "Images in plane mirrors Every time you check your reflection before leaving the house, you are watching the laws of reflection at work. A plane mirror is nothing more than a flat, polished surface, yet the image it throws back has a precise, predictable set of properties — same size, same way up, but strangely reversed left to right. Nothing about this is magic: every property of the image follows directly from one rule, the angle of incidence equals the angle of reflection, applied ray by ray to the light leaving the object. This section pins down exactly what that image looks like, proves geometrically why it sits as far behind the mirror as the object stands in front, and extends the idea to two facing mirrors, which multiply a single object into a receding corridor of images. Because every ray from an object obeys at a plane mirror, the reflected rays only appear to diverge from a point behind the mirror at the same perpendicular distance as the object — giving a virtual, erect, same-size, laterally inverted image. The core idea A plane mirror does not bend or absorb the geometry of light; it simply reflects each incident ray so that the angle of incidence equals the angle of reflection, measured from the normal at the point of striking: where: is the angle of incidence and is the angle of reflection, both measured from the normal (the perpendicular to the mirror at the point of reflection), and both lying in the same plane as the incident ray. Every characteristic of a mirror image is just this one rule, applied to a whole bundle of rays leaving the same point on the object. Characteristics of the image formed by a single plane mirror. The image is virtual : the reflected rays only appear to come from a point behind the mirror, so nothing real is present there and the image cannot be caught on a screen. It is erect , standing the same way up as the object, never upside down. It is the same size as the object, so the magnification is exactly . The image distance behind the mirror equals the object distance in front of it — proved below. And it shows lateral inversion : left and right are interchanged, which is why text held up to a mirror reads backwards and your right hand looks like the image's left hand. Two plane mirrors facing each other. Stand an object between two parallel plane mirrors and each mirror reflects not just the object but also the image already formed in the other mirror, so mirror one images the object, mirror two images that image, mirror one images that , and so on. Geometrically this produces an infinite series of images , receding into the distance. In practice only a limited number stay visible, because no real mirror reflects all the light hitting it — each successive image loses a little more brightness, exactly what you notice in a barber's shop or a two-mirror dressing room. Everyday uses. Plane mirrors serve as looking glasses for grooming, as the flat reflecting elements inside a periscope, in shop and room design to make a space feel larger, and in optical instruments wherever a beam of light must be redirected without changing its size or shape. The goal is to show, using nothing beyond the law of reflection and simple triangle geometry, that the perpendicular distance of the virtual image behind a plane mirror is always exactly equal to the perpendicular distance of the object in front of it, for any position of the object and any ray chosen from it. Step 1. Set up the object and the normal ray. Let be a point object, and let be the foot of the perpendicular dropped from onto the mirror, so is the normal distance . A ray from travelling exactly along this normal strikes the mirror at and, since its angle of incidence is zero, reflects straight back along the same line. Step 2. Take a second ray from at some angle. Let a second ray leave and strike the mirror at a different point , making angle of incidence with the normal at . By the law of reflection this ray leaves at angle on the other"
+    },
+    {
+      "n": 2,
+      "titulo": "eduKate Learning Manual: Mirrors | Why a Mirror Does Not Really Reverse Left and Right",
+      "url": "https://edukatesingapore.com/science-world/physical-world-science/edukate-learning-manual-mirror-left-right-reversal-reflection",
+      "dominio": "edukatesingapore.com",
+      "trecho": "Mirrors Did You Know a Mirror Does Not Swap Your Left Hand and Right Hand? Point to your left. The image is still on the left side of the mirror from the mirror’s own surface coordinates. What changed most directly is the direction perpendicular to the mirror. A plane mirror reverses front-to-back, not left-to-right. The apparent left-right swap happens because we mentally compare the mirror image with a person who has turned around to face us. The mirror follows reflection geometry. Our brain adds the imagined rotation. [...] Quick Answer Coordinates parallel to the mirror surface are not swapped. The coordinate perpendicular to the mirror changes sign: points in front appear equally far behind. - up stays up; - left along the mirror surface stays left; - front becomes apparent back. The left-right confusion appears because when we imagine facing the mirror image as another person, we m",
+      "completo": "eduKate Learning ManualScience Physical WorldUnderstand → Teach → Learn → Memorize → Test → Go Deeper Mirrors Why a Mirror Does Not Really Reverse Left and Right Did You Know a Mirror Does Not Swap Your Left Hand and Right Hand? Raise your right hand in front of a mirror. The image seems to raise its left hand. So we say the mirror reverses left and right. But now point upward. Your image still points upward. Point to your left. The image is still on the left side of the mirror from the mirror’s own surface coordinates. What changed most directly is the direction perpendicular to the mirror. A plane mirror reverses front-to-back, not left-to-right. The apparent left-right swap happens because we mentally compare the mirror image with a person who has turned around to face us. The mirror follows reflection geometry. Our brain adds the imagined rotation. Someone Turned Reflection Into Geometry: Ibn al-Haytham More than a thousand years ago, Ibn al-Haytham studied vision, light and reflection systematically. He rejected the old idea that vision worked mainly by rays leaving the eyes and instead developed an account in which light from objects reaches the eye. His work on reflection connected observation with geometry: the path of reflected light obeys a regular relationship between incoming and outgoing angles. see the image → trace the ray → build the geometry → test the rule. The useful human lesson is that a familiar illusion often becomes clearer when we stop asking “What does it look like?” and ask “What path did the light take?” Big Question: How can a mirror make an image that looks reversed without physically swapping left and right? Quick Answer A plane mirror reflects incoming light so that the angle of reflection equals the angle of incidence, measured relative to a line perpendicular to the surface. Your eye receives reflected rays and interprets them as though they travelled in straight lines from behind the mirror. That creates a virtual image located the same apparent distance behind the mirror as the object is in front. Coordinates parallel to the mirror surface are not swapped. The coordinate perpendicular to the mirror changes sign: points in front appear equally far behind. - up stays up; - left along the mirror surface stays left; - front becomes apparent back. The left-right confusion appears because when we imagine facing the mirror image as another person, we mentally rotate ourselves around a vertical axis. That imagined rotation swaps which hand occupies which side relative to us. What You Will Learn - How light reflects from a plane mirror. - What angle of incidence and reflection mean. - Why the image appears behind the mirror. - What a virtual image is. - Why mirror images are the same size in an ideal plane mirror. - Why apparent image distance equals object distance. - Why mirrors do not literally reverse left and right. - Why written words look reversed. - Why two mirrors can change orientation in different ways. - How ray diagrams test mirror explanations. Part 1 — Light Must Reach Your Eye You see an object when light from a source reaches the object, is emitted or reflected, and then enters your eyes. A mirror does not copy the object. It changes the direction of light that reaches it. Part 2 — The Law of Reflection Draw a line perpendicular to the mirror at the point where a ray arrives. This line is called the normal. For an ideal reflecting surface: angle of incidence = angle of reflection. Both angles are measured from the normal, not from the mirror surface. Part 3 — Why the Image Appears Behind the Mirror Reflected rays enter your eye from different points on the mirror. Your visual system interprets light as travelling in straight lines unless there is evidence otherwise. If you extend the reflected rays backward, they appear to meet behind the mirror. No light actually needs to pass through the mirror to that point. That is why the image is called virtual. Part 4 — Why Image Distance Equa"
+    },
+    {
+      "n": 3,
+      "titulo": "Mirrors and images: Physclips - Light",
+      "url": "https://www.animations.physics.unsw.edu.au/jw/light/mirrors-and-images.htm",
+      "dominio": "animations.physics.unsw.edu.au",
+      "trecho": "Mirrors and images Why does a mirror seem to invert left to right, but not top to bottom? The answer is that I am approximately symmetrical: my left side (one arm, one hand, half a head etc) is very much like my right. So, when we look at my front-to-back reflection in the photo at left, we could imagine that it is just me, but rotated 180° about a vertical axis. Except for one thing: my imagined rotation would have to put down the right hand and extend the left. For that reason, we imagine the front-to-back inverted reflection as a 180° rotation plus a left-to-right inversion.",
+      "completo": "--- --- --- --- Mirrors and images Mirrors, whether plane, concave or convex, produce images. Usually, they also produce aberration. This page supports the multimedia tutorial Geometrical Optics . --- Setting fire to paper at the focus of a concave mirror Plane mirrors: virtual images Our reflection in a (plane) mirror is a familiar example of a virtual image . The image is called virtual because the light does not really come from the position of the image. Two rays of light are traced in the diagram: at each reflection, angle of incidence equals angle of reflection. From simple geometry, we see that the image is the same size as the object (ab = a'b'). So the magnification is +1, where the '+' indicates that it is right way up. If the object were in a plane at the same distance from the mirror, we could observe that the line AB is half the length of ab. So, to see yourself in the mirror from head to toe, you need a mirror that is (at least) half as tall as you are. In the photo, you'll notice that my image appears to be smaller than me. In fact, the image is the same size, but it looks smaller because it is further away from the camera. I am about half a metre from the mirror, and, in the geometry used for this photo, the mirror and I are both the same distance from the camera. But the image is half a metre behind the mirror, so it is half a metre more distant from the camera than I am. On the sketch, the normal direction from the mirror is labelled as the x axis. Looking at the object, the nose has the least negative value of x , and the back of the head has the most negative x . Looking at the image, the reflection's nose has the smallest positive value of x , and the back of the head the most positive. So we can see that, while the image is right way up (not inverted in the plane of the mirror) it is invervted in the x direction, i.e. in the normal direction to the mirror. Why does a mirror seem to invert left to right, but not top to bottom? In the photo at left below, my mirror image seems to offer his/my left hand to shake\\ . Hence the puzzle posed in the multimedia tutorial: Why should the mirror (seem to) invert left and right, but not top and bottom? My image seems to off his/my left hand to shake In this photo, the mirror really does invert left to right As above, let's call the normal direction from the mirror the x axis. As we saw in the diagram above, the image in the mirror is inverted in the x axis. In the photo at right, the mirror really does invert left to right: my extended right hand is closest to the mirror (least positive x ) while the reflection's extended hand is also closest to the mirror. In the photo at left, the image is also inverted in the x direction, so here it is inverted front to back . Why do we look at this reflection and think that it is inverted left to right? The answer is that I am approximately symmetrical: my left side (one arm, one hand, half a head etc) is very much like my right. So, when we look at my front-to-back reflection in the photo at left, we could imagine that it is just me, but rotated 180° about a vertical axis. Except for one thing: my imagined rotation would have to put down the right hand and extend the left. For that reason, we imagine the front-to-back inverted reflection as a 180° rotation plus a left-to-right inversion. Finally, we should note that a mirror can invert top to bottom: all I'd have to do is to lie on the floor with my feet towards the mirror! Two diversions about reflections and symmetry. The photo avove left reminds me of an interesting theme from science fiction. If you meet your Doppelganger (and if you are not an identical twin), take note of which hand s/he offers. Perhaps, if you are offered a left hand, your twin really is your symmetric image, and therefore (so the sci-fi story goes) may be made of antimatter. What if the twin's atoms are made of antiprotons, neutrons and positrons? If you combine 70 kg of matter with 70 kg of antimatter, t"
+    },
+    {
+      "n": 4,
+      "titulo": "How a Mirror Works",
+      "url": "https://neoneye.github.io/vibe-coding-lab/mirror",
+      "dominio": "neoneye.github.io",
+      "trecho": "How a Mirror Works Why it is Flip X that is the mirror 1. A mirror swaps front and back, not left and right A point that is higher stays higher, a point farther to the left stays farther to the left. The one thing that changes is the distance into the mirror: what was closest to the glass on your side is closest on the other side too, so the reflection faces back toward you. In coordinates with the mirror in the x–y plane, a point (x, y, z) is reflected to (x, y, −z). Front and back are swapped. Left and right are not.",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "Why Do Mirrors Flip Left-Right? — A Simple Breakdown",
+      "url": "https://bingweeklyquiz.net/trivia-explained/why-do-mirrors-flip-left-right-a-simple-breakdown",
+      "dominio": "bingweeklyquiz.net",
+      "trecho": "Why Do Mirrors Flip Left-Right? — A Simple Breakdown The Curious Case of Mirror Reversals Understanding Symmetry and Perspective So, when you face someone, their left is your right and vice versa. The mirror reflection is essentially you turned backward—your front faces the mirror, so your reflection faces you. This flipping along the front-back axis means what’s nearest to the mirror appears closest on the reflection. So the right side of your body is still your right side in the mirror; it’s just positioned on the side nearest to the glass. [...] Why Mirrors Don’t Flip Up and Down The mirror reflection happens along the axis perpendicular to its surface—the front-back direction. It doesn’t inherently swap the vertical direction. Why? Because the mirror plane is vertical, running up and down, left and right horizontally. Reflection flips your depth dimension front-to-back, not your vert",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "[Why is the reflection in the mirror reversed left-to-right but not top-to-bottom?] The Mirror-Image Self: Deconstructing the Illusion of Left-Right Reversal Caused by Mirrors｜とまとの気分次第研究所",
+      "url": "https://note.com/lyco_pene/n/n457af32c14b2?hl=en",
+      "dominio": "note.com",
+      "trecho": "The Unwavering Law of Light: What a Mirror Physically Reverses The True Axis of Reversal This is the most important point: physically speaking, a plane mirror does not reverse left and right (x-axis) or top and bottom (y-axis). What a mirror reverses is the single axis perpendicular to the mirror surface: the front-to-back (depth, z-axis) direction. Let's think about it specifically. Suppose you are standing one meter away from a mirror. [...] Light from the tip of your nose reflects off the mirror, and to your eyes, it appears as if there is a virtual image of the tip of your nose one meter behind the mirror. Similarly, light from the back of your head forms a virtual image behind the mirror, even further back than the virtual image of your nose. As a result, your image in the mirror is completely flipped front-to-back compared to the real you. From the perspective of physics, a mirror ",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "mito",
+    "gancho_fala": "O espelho realmente troca a direita?",
+    "gancho_tela": "Troca os lados?",
+    "assunto_visual": "a flat mirror",
+    "gancho_imagem_prompt": "a flat mirror hanging on a clean wall",
+    "cenas": [
+      {
+        "fala": "Errado. O espelho plano não inverte a imagem no eixo horizontal nem no vertical.",
+        "tela": "Não inverte os lados",
+        "imagem_prompt": "a flat mirror hanging on a plain white wall"
+      },
+      {
+        "fala": "Ele faz o espelhamento no eixo de profundidade, trocando frente e trás.",
+        "tela": "Troca a profundidade",
+        "imagem_prompt": "a flat mirror mounted on a plain white wall showing depth"
+      },
+      {
+        "fala": "Coordenadas paralelas à superfície do espelho, como cima, baixo, esquerda e direita, não são trocadas fisicamente.",
+        "tela": "Sem troca física",
+        "imagem_prompt": "a flat mirror mounted vertically on a plain wall"
+      },
+      {
+        "fala": "A aparente inversão ocorre porque o cérebro humano mentalmente imagina uma rotação ou compara a imagem com uma pessoa virada de frente.",
+        "tela": "Truque do cérebro",
+        "imagem_prompt": "a flat mirror reflecting a plain white wall surface"
+      }
+    ],
+    "fechamento_fala": "Você já parou para pensar nisso?",
+    "fechamento_tela": "Já *pensou* nisso?",
+    "titulo": "O espelho não inverte a esquerda com a direita",
+    "descricao": "O espelho plano não inverte a imagem fisicamente no eixo horizontal ou vertical, mas sim no eixo de profundidade.",
+    "pergunta": "Você sabia que o espelho não troca os lados? 👇",
+    "hashtags": [
+      "ciencia",
+      "fisica",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "O espelho plano não inverte a imagem fisicamente no eixo horizontal ou vertical, mas sim no eixo de profundidade.\n\nFontes:\n• fermi.ai — https://fermi.ai/wiki/ndli-icse-9-physics-images-in-plane-mirrors\n• edukatesingapore.com — https://edukatesingapore.com/science-world/physical-world-science/edukate-learning-manual-mirror-left-right-reversal-reflection\n• animations.physics.unsw.edu.au — https://www.animations.physics.unsw.edu.au/jw/light/mirrors-and-images.htm\n• neoneye.github.io — https://neoneye.github.io/vibe-coding-lab/mirror\n• bingweeklyquiz.net — https://bingweeklyquiz.net/trivia-explained/why-do-mirrors-flip-left-right-a-simple-breakdown\n• note.com — https://note.com/lyco_pene/n/n457af32c14b2?hl=en\n\nFatos checados antes da publicação.\n\n#ciencia #fisica #curiosidades",
+    "serie": "Arquivo Ciência"
+  },
+  "duracao_estimada": 32,
+  "alertas": [],
+  "historico": [
+    {
+      "ts": "2027-01-02T16:10:46.738Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2027-01-02T16:18:13.417Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- revisor: c"
+    },
+    {
+      "ts": "2027-01-02T16:19:13.997Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- detalhe se"
+    },
+    {
+      "ts": "2027-01-02T16:19:27.150Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2027-01-02T16:20:58.214Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2027-01-02T16:20:58.214Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: cena 3: Substitua o termo técnico e formal 'Coordenadas paralelas à superfície do espelho' por uma linguagem mais simples e natural para o público geral."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): revisor: cena 3: Substitua o termo técnico e formal 'Coordenadas paralelas à superfície do espelho' por uma linguagem mais simples e natural para o público geral."
+    ],
+    "correcoes": 2,
+    "em": "2027-01-02T16:19:27.150Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [],
+    "barrou": [],
+    "avisos": [],
+    "em": "2027-01-02T16:19:27.150Z",
+    "vez": 1
+  },
+  "aprovada_em": "2027-01-02T16:20:58.214Z",
+  "producao_pedida": "2027-01-02T16:20:58.214Z"
+}

@@ -1,0 +1,230 @@
+{
+  "id": "S270102-2",
+  "criada_em": "2027-01-02T16:10:46.738Z",
+  "status": "aprovada",
+  "tema": "A razão por trás do layout do teclado QWERTY",
+  "categoria": "objetos do dia a dia",
+  "nota": 8.7,
+  "ideia": {
+    "tema": "A razão por trás do layout do teclado QWERTY",
+    "categoria": "objetos do dia a dia",
+    "fato": "O padrão de teclado QWERTY foi projetado em 1872 para separar pares de letras frequentemente usadas em inglês, desacelerando a digitação para evitar que as hastes mecânicas das máquinas de escrever travassem entre si.",
+    "por_que_surpreende": "O layout que usamos diariamente em smartphones modernos foi feito para dificultar a velocidade por causa de um problema mecânico de 150 anos atrás.",
+    "busca": "qwerty keyboard layout design mechanical typewriter jam original patent",
+    "nota_surpresa": 8,
+    "nota_visual": 8,
+    "nota_checavel": 10,
+    "nota": 8.7
+  },
+  "checagem": {
+    "afirmacoes": [
+      {
+        "texto": "O padrão de teclado QWERTY foi projetado por Christopher Latham Sholes para separar pares de letras frequentemente usadas, evitando que as hastes metálicas das máquinas de escrever colidissem e travassem.",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "independentes": 7,
+        "primaria": false
+      },
+      {
+        "texto": "A disposição do teclado QWERTY ficou registrada formalmente na patente concedida a Sholes em 1878 (patente US 207,559).",
+        "status": "CONFIRMADO",
+        "fontes": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "independentes": 5,
+        "primaria": false
+      },
+      {
+        "texto": "Uma das fontes aponta que a intenção não era desacelerar a digitação em si, mas sim evitar o travamento rápido das barras mecânicas sob restrições da época.",
+        "status": "FONTE ÚNICA",
+        "fontes": [
+          2
+        ],
+        "independentes": 1,
+        "primaria": false
+      }
+    ],
+    "fato_corrigido": "O padrão de teclado QWERTY foi projetado na década de 1870 por Christopher Latham Sholes para separar pares de letras frequentemente usadas, evitando que as hastes metálicas das máquinas de escrever colidissem e travassem, arranjo que apareceu formalmente em sua patente de 1878.",
+    "ressalvas": "O ano exato de projeto é frequentemente citado como 1870s (década de 1870), e a patente de registro oficial foi concedida em 1878, portanto citar caticamente apenas \"projetado em 1872\" pode carecer de confirmação exata do ano específico no texto das patentes principais (embora a patente relate melhorias da época). Uma das fontes diverge sobre o objetivo exato de \"desacelerar\" o usuário.",
+    "veredito": "PASSA",
+    "motivo": "O fato central sobre o design do QWERTY para separar pares de letras e evitar o travamento das hastes mecânicas está amplamente confirmado pelas fontes.",
+    "ajustes": []
+  },
+  "fontes": [
+    {
+      "n": 1,
+      "titulo": "Qwerty Typewriter Sholes Patent Explained — How the QWERTY Keyboard Layout Was Originally Designed (US 207559) | PatentBrief",
+      "url": "https://patentbrief.org/patent/us/207559/qwerty-typewriter-sholes",
+      "dominio": "patentbrief.org",
+      "trecho": "How the QWERTY Keyboard Layout Was Originally Designed Key facts What made this novel The innovation was not about making typing faster, but about slowing down the mechanical type bars just enough to prevent them from tangling, effectively mapping human language frequency to mechanical constraints. The Patent Drawing Representative patent drawing for Improvement in type-writing machines (US 207559) All figures on Google Patents → Schematic visualization of the patent's claim structure. Hand-drawn diagrams in progress for each landmark patent. [...] Where you've seen this Real-world examples Standard computer keyboards Laptop keyboard layouts Smartphone virtual QWERTY keyboards Why it matters The bigger picture This patent is the ancestor of virtually every text input interface in existence. It solved a critical mechanical bottleneck in early office automation, allowing the typewriter to ",
+      "completo": "How the QWERTY Keyboard Layout Was Originally Designed An 1878 patent by Christopher Latham Sholes that helped standardize the keyboard layout we still use on computers and phones today. Original patent title: “Improvement in type-writing machines” SPlain-English explanation by SahiLast reviewed · June 13, 2026 An 1878 patent by Christopher Latham Sholes that helped standardize the keyboard layout we still use on computers and phones today. Granted to Christopher Latham Sholes in 1878 with 7 forward citations. Coverage What does this patent actually cover? This patent describes mechanical improvements to early typewriters to prevent type bars from jamming. By arranging the keys in a specific layout, it separated frequently used letter pairs so that the physical metal arms would not collide during rapid typing. It established the mechanical foundation for the QWERTY arrangement, which remains the global standard for text input. The gap What does this patent NOT cover? - Does not cover electronic or virtual keyboards found on modern touchscreens. - Does not cover the specific software algorithms used for predictive text or autocorrect. - Does not cover non-mechanical input methods like voice recognition or gesture typing. These exclusions are unique to PatentBrief — derived from the actual claim language, not patent-office boilerplate. Key facts Patent number US 207559 --- --- Status Active Field Consumer Electronics Assignee Christopher Latham Sholes Granted 1878 Times cited 7 Litigation None on record What made this novel The innovation was not about making typing faster, but about slowing down the mechanical type bars just enough to prevent them from tangling, effectively mapping human language frequency to mechanical constraints. The Patent Drawing Representative patent drawing for Improvement in type-writing machines (US 207559) All figures on Google Patents → Schematic visualization of the patent's claim structure. Hand-drawn diagrams in progress for each landmark patent. Where you've seen this Real-world examples Standard computer keyboards Laptop keyboard layouts Smartphone virtual QWERTY keyboards Why it matters The bigger picture This patent is the ancestor of virtually every text input interface in existence. It solved a critical mechanical bottleneck in early office automation, allowing the typewriter to become a reliable tool for business and communication. Granted August 27, 1878 Market context Who's building on this Companies in this space Every major hardware manufacturer including Apple, Microsoft, and Logitech continues to use this layout as the default standard for human-computer interaction. Market impact The standardization of this layout created a massive 'network effect' where users learned one system, making it nearly impossible for more efficient layouts like Dvorak to gain significant market share. Claim 1 — Plain English What this patent covers This patent describes mechanical improvements to early typewriters to prevent type bars from jamming. By arranging the keys in a specific layout, it separated frequently used letter pairs so that the physical metal arms would not collide during rapid typing. It established the mechanical foundation for the QWERTY arrangement, which remains the global standard for text input. The clever bit The innovation was not about making typing faster, but about slowing down the mechanical type bars just enough to prevent them from tangling, effectively mapping human language frequency to mechanical constraints. What it does not cover - ×Does not cover electronic or virtual keyboards found on modern touchscreens. - ×Does not cover the specific software algorithms used for predictive text or autocorrect. - ×Does not cover non-mechanical input methods like voice recognition or gesture typing. Patent timeline Application published, typically 18 months after filing Patent officially issued PatentBrief Score Impact Score Limited data Citation count 18/40 Early citations Claim bre"
+    },
+    {
+      "n": 2,
+      "titulo": "1234567890qwertyuiopasdfghjklzxcvbnm | Article about 1234567890qwertyuiopasdfghjklzxcvbnm by The Free Dictionary",
+      "url": "https://encyclopedia2.thefreedictionary.com/1234567890qwertyuiopasdfghjklzxcvbnm",
+      "dominio": "encyclopedia2.thefreedictionary.com",
+      "trecho": "QWERTY QWERTY keyboard The standard typewriter keyboard layout used throughout the world. Q, W, E, R, T and Y are the letter keys starting at the top left, alphabetic row. Designed by Christopher Sholes, who invented the typewriter, the QWERTY arrangement was organized to prevent people from typing too fast and jamming the mechanical keys. The QWERTY layout was included in the drawing for Sholes' patent application in 1878. See <keyboard , AZERTY keyboard and <typewriter .",
+      "completo": "1234567890qwertyuiopasdfghjklzxcvbnm Article about 1234567890qwertyuiopasdfghjklzxcvbnm by The Free Dictionary Printer Friendly --- Dictionary, Encyclopedia and Thesaurus - The Free Dictionary 13,970,119,558 visits served Search / Page tools A A A A Language: Share on Facebook Twitter Get our app Flashcards ? My bookmarks ? + Add current page to bookmarks 9 Register Log in Sign up with one click: Facebook Twitter Google Share on Facebook Get our app Tools A A A A Language: Mobile Apps: apple android For surfers: Free toolbar & extensions Word of the Day Help For webmasters: Free content Linking Lookup box Close QWERTY (redirected from 1234567890qwertyuiopasdfghjklzxcvbnm ) Also found in: Dictionary. QWERTY (hardware) /kwer'tee/ (From the top left row of letter keys of most keyboards) Pertaining to a standard English-language typewriter keyboard (sometimes called the Sholes keyboard after its inventor), as opposed to <Dvorak or foreign-language layouts (e.g. \"keyboard AZERTY\" in french-speaking countries) or a space-cadet keyboard or APL keyboard. The QWERTY layout is a fine example of a <fossil . It is sometimes said that it was designed to slow down the typist, but this is wrong; it was designed to allow \\ faster\\ typing - under a constraint now long obsolete. In early typewriters, fast typing using nearby type-bars jammed the mechanism. So Sholes fiddled the layout to separate the letters of many common digraphs (he did a far from perfect job, though; \"th\", \"tr\", \"ed\", and \"er\", for example, each use two nearby keys). Also, putting the letters of \"typewriter\" on one line allowed it to be typed with particular speed and accuracy for demos. The jamming problem was essentially solved soon afterward by a suitable use of springs, but the keyboard layout lives on. This article is provided by FOLDOC - Free Online Dictionary of Computing ( foldoc.org ) QWERTY keyboard The standard typewriter keyboard layout used throughout the world. Q, W, E, R, T and Y are the letter keys starting at the top left, alphabetic row. Designed by Christopher Sholes, who invented the typewriter, the QWERTY arrangement was organized to prevent people from typing too fast and jamming the mechanical keys. The QWERTY layout was included in the drawing for Sholes' patent application in 1878. See <keyboard , AZERTY keyboard and <typewriter . QWERTY LAYOUT Q W E R T Y U I O P A S D F G H J K L ; ' Home Row Z X C V B N M , . / QWERTY Goes Way Back --- This Hammond Multiplex typewriter, which used a QWERTY keyboard, was offered in 1913 with two fonts that could be quickly switched. (Equipment courtesy of Dorothy Hearn.) QWERTY Goes Way Back --- This Hammond Multiplex typewriter, which used a QWERTY keyboard, was offered in 1913 with two fonts that could be quickly switched. (Equipment courtesy of Dorothy Hearn.) They Do Jam --- Even QWERTY keys could jam if the person was a careless typist. Copyright © 1981-2025 by The Computer Language Company Inc . All Rights reserved. THIS DEFINITION IS FOR PERSONAL USE ONLY. All other reproduction is strictly prohibited without permission from the publisher. Mentioned in ? <AZERTY AZERTY keyboard <bcc bit-paired keyboard BlackBerry Q10 <C.H.I.P. CHIP computer <Dvorak Dvorak keyboard <FRED gaming keyboard home row home row keys KALQ keyboard <key <keyboard <lock-in membrane keyboard <pwn Encyclopedia browser ? ▲ 1080p+ <10base2 <10base5 <10Base-F <10baseT <10Base-T 10-bit color 10-bit pixel compression <10ESF 10-foot user interface <10RU <10SF <10U <10-way 10x coder <11a <11ac <11b 11b/g <11g <11n 120 Hz 120 reset 120mm disc <1-2-3 1234567890qwertyuiopasdfghjklzxcvbnm 128 bits <1280x1024 128-bit computing 128-bit graphics accelerator 12-bit color <1--2-thiourea <12-way 13.0 temperature <1337 133MHz bus <1394 13W3 connector <14.4 <1440p <1541 1550 nm <1581 15K RPM disk 16 bit 16 bits 16:9 <16000 <16450 <16550 <16550A ▼ Full browser ? ▲ 120 120 120 120 (number)) 120 (number)) 120 AD 120 AD 120 Hz 120 Hz 120 mm disc 120 reset 120"
+    },
+    {
+      "n": 3,
+      "titulo": "Definition of QWERTY keyboard | PCMag",
+      "url": "https://www.pcmag.com/encyclopedia/term/qwerty-keyboard",
+      "dominio": "pcmag.com",
+      "trecho": "QWERTY keyboard The standard typewriter keyboard layout used throughout the world. Q, W, E, R, T and Y are the letter keys starting at the top left, alphabetic row. Designed by Christopher Sholes, who invented the typewriter, the QWERTY arrangement was organized to prevent people from typing too fast and jamming the mechanical keys. The QWERTY layout was included in the drawing for Sholes' patent application in 1878. See keyboard, AZERTY keyboard and typewriter.",
+      "completo": "QWERTY keyboard The standard typewriter keyboard layout used throughout the world. Q, W, E, R, T and Y are the letter keys starting at the top left, alphabetic row. Designed by Christopher Sholes, who invented the typewriter, the QWERTY arrangement was organized to prevent people from typing too fast and jamming the mechanical keys. The QWERTY layout was included in the drawing for Sholes' patent application in 1878. See keyboard, AZERTY keyboard and typewriter. QWERTY LAYOUT Q W E R T Y U I O P A S D F G H J K L ; ' Home Row Z X C V B N M , . / QWERTY Goes Way Back This Hammond Multiplex typewriter, which used a QWERTY keyboard, was offered in 1913 with two fonts that could be quickly switched. (Equipment courtesy of Dorothy Hearn.) They Do Jam Even QWERTY keys could jam if the person was a careless typist."
+    },
+    {
+      "n": 4,
+      "titulo": "QWERTY keyboard - CLC Definition",
+      "url": "https://www.computerlanguage.com/results.php?definition=QWERTY+keyboard",
+      "dominio": "computerlanguage.com",
+      "trecho": "The standard typewriter keyboard layout used throughout the world. Q, W, E, R, T and Y are the letter keys starting at the top left, alphabetic row. Designed by Christopher Sholes, who invented the typewriter, the QWERTY arrangement was organized to prevent people from typing too fast and jamming the mechanical keys. The QWERTY layout was included in the drawing for Sholes' patent application in 1878. See keyboard, AZERTY keyboard and typewriter. QWERTY Goes Way Back",
+      "completo": ""
+    },
+    {
+      "n": 5,
+      "titulo": "The Typewriter: Christopher Latham Sholes and the QWERTY Keyboard | Missed History",
+      "url": "https://www.missedhistory.com/article/typewriter-qwerty-sholes-remington-1874",
+      "dominio": "missedhistory.com",
+      "trecho": "The Typewriter: Christopher Latham Sholes and the QWERTY Keyboard Christopher Latham Sholes sold the patent to his typewriter to the Remington arms company in 1873 for $12,000. Within a decade, over 100,000 typewriters were in use across the United States. Sholes died in 1890 having never profited much from the invention. The keyboard layout he designed — QWERTY — is still the default arrangement on every computer, smartphone, and tablet in the English-speaking world, more than 150 years later. [...] Why QWERTY — and Why It Stuck Sholes's original keyboard used a roughly alphabetical layout. In this design, keys for commonly paired letters — like 'th', 'he', 'in' — were physically close together. When a fast typist hit two adjacent keys in quick succession, the type bars (the metal arms that struck the ribbon) would collide and jam. QWERTY was designed to separate these commonly paired c",
+      "completo": ""
+    },
+    {
+      "n": 6,
+      "titulo": "Why Is the QWERTY Keyboard Arranged That Way? — Research Tool Bench",
+      "url": "https://researchtoolbench.com/research-briefs/qwerty-keyboard-layout-origin",
+      "dominio": "researchtoolbench.com",
+      "trecho": "Why Is the QWERTY Keyboard Arranged That Way? Every laptop, phone, and desktop keyboard sold today still uses a letter arrangement designed for a specific 1870s printing mechanism that no longer exists anywhere. The explanation for why gets repeated with total confidence — usually something about jamming typebars — and it's almost always attached to the same document: Christopher Latham Sholes's 1878 patent. We went and read that patent. [...] The claim QWERTY's letters were deliberately arranged to keep common English letter-pairs apart so that mechanical typebars wouldn't clash and jam — a design choice recorded in Sholes's 1878 U.S. patent (No. 207,559), the document most retellings cite as QWERTY's origin. [...] Source trail Patent 207,559, granted to Christopher Latham Sholes on August 27, 1878, is the earliest surviving document to depict something close to the modern QWERTY layout",
+      "completo": ""
+    },
+    {
+      "n": 7,
+      "titulo": "Dvorak keyboard layout — Grokipedia",
+      "url": "https://grokipedia.com/page/Dvorak_keyboard_layout",
+      "dominio": "grokipedia.com",
+      "trecho": "University of Washington, who collaborated with his brother-in-law William Dealey, a professor of education, and others including Nellie L. Merrick and Gertrude Catherine Ford, to address the inefficiencies of QWERTY—a design from the 1870sintended to prevent mechanical typewriterjams rather than promote speed. [\\[2\\]]( ref-2) Their work culminated in U.S. Patent No. 2,040,248, granted on May 12, 1936, which described a [\\[5\\]]( ref-5)",
+      "completo": ""
+    }
+  ],
+  "roteiro": {
+    "modelo": "historinha",
+    "gancho_fala": "Você já reparou que as letras do teclado parecem aleatórias?",
+    "gancho_tela": "Letras parecem aleatórias",
+    "assunto_visual": "an old typewriter",
+    "gancho_imagem_prompt": "An old typewriter sitting on a wooden desk",
+    "cenas": [
+      {
+        "fala": "Na década de 1870, Christopher Latham Sholes projetou o padrão QWERTY.",
+        "tela": "Projetado na década de 1870",
+        "imagem_prompt": "an inventor working on a mechanical typewriter in a vintage workshop"
+      },
+      {
+        "fala": "Ele precisava separar pares de letras frequentemente usadas nas máquinas de escrever.",
+        "tela": "Separar letras usadas juntas",
+        "imagem_prompt": "metal typebars inside a vintage typewriter mechanism"
+      },
+      {
+        "fala": "Isso evitava que as hastes metálicas colidissem e travassem durante a digitação.",
+        "tela": "Evitar que as hastes travassem",
+        "imagem_prompt": "metal typebars colliding inside an old typewriter"
+      },
+      {
+        "fala": "Essa disposição ficou registrada formalmente na patente concedida a Sholes em 1878.",
+        "tela": "Patente registrada em 1878",
+        "imagem_prompt": "an old paper patent document with a vintage typewriter next to it"
+      }
+    ],
+    "fechamento_fala": "Essa patente foi concedida no ano de 1878.",
+    "fechamento_tela": "Patente de *1878*",
+    "titulo": "Por que o teclado é QWERTY?",
+    "descricao": "O padrão de teclado QWERTY foi projetado na década de 1870 por Christopher Latham Sholes para separar pares de letras e evitar que as hastes metálicas travassem.",
+    "pergunta": "Você escreve rápido no teclado QWERTY? 👇",
+    "hashtags": [
+      "teclado",
+      "historia",
+      "tecnologia",
+      "curiosidades"
+    ],
+    "produto": "",
+    "descricao_final": "O padrão de teclado QWERTY foi projetado na década de 1870 por Christopher Latham Sholes para separar pares de letras e evitar que as hastes metálicas travassem.\n\nFontes:\n• patentbrief.org — https://patentbrief.org/patent/us/207559/qwerty-typewriter-sholes\n• encyclopedia2.thefreedictionary.com — https://encyclopedia2.thefreedictionary.com/1234567890qwertyuiopasdfghjklzxcvbnm\n• pcmag.com — https://www.pcmag.com/encyclopedia/term/qwerty-keyboard\n• computerlanguage.com — https://www.computerlanguage.com/results.php?definition=QWERTY+keyboard\n• missedhistory.com — https://www.missedhistory.com/article/typewriter-qwerty-sholes-remington-1874\n• researchtoolbench.com — https://researchtoolbench.com/research-briefs/qwerty-keyboard-layout-origin\n• grokipedia.com — https://grokipedia.com/page/Dvorak_keyboard_layout\n\nFatos checados antes da publicação.\n\n#teclado #historia #tecnologia #curiosidades",
+    "serie": "Arquivo Origem"
+  },
+  "duracao_estimada": 28,
+  "alertas": [
+    "gancho longo (10 palavras; o limite é 3 s, umas 8 palavras)",
+    "número em algarismo na fala (a voz precisa de número por extenso): \"Na década de 1870, Christopher Latham Sholes projetou o padr\""
+  ],
+  "historico": [
+    {
+      "ts": "2027-01-02T16:10:46.738Z",
+      "acao": "criada"
+    },
+    {
+      "ts": "2027-01-02T16:19:43.239Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- final bati"
+    },
+    {
+      "ts": "2027-01-02T16:20:43.333Z",
+      "acao": "ajuste: O revisor do canal achou estes problemas. Corrija TODOS, mudando só o texto (o fato e as fontes não mudam):\n- revisor: g"
+    },
+    {
+      "ts": "2027-01-02T16:20:58.213Z",
+      "acao": "revisor (sozinho): aprovar"
+    },
+    {
+      "ts": "2027-01-02T16:20:58.215Z",
+      "acao": "aprovada"
+    },
+    {
+      "ts": "2027-01-02T16:20:58.215Z",
+      "acao": "aprovada pelo agente revisor"
+    }
+  ],
+  "revisor": {
+    "modo": "sozinho",
+    "problemas": [
+      "revisor: fim: A frase final repete exatamente a informação da cena 4 sem trazer nenhuma nova curiosidade ou conclusão."
+    ],
+    "decisao": "aprovar",
+    "motivos": [],
+    "avisos": [
+      "ficou assim (forma, não conteúdo): gancho longo (10 palavras; o limite é 3 s, umas 8 palavras)",
+      "ficou assim (forma, não conteúdo): número em algarismo na fala (a voz precisa de número por extenso): \"Na década de 1870, Christopher Latham Sholes projetou o padr\"",
+      "ficou assim (forma, não conteúdo): revisor: fim: A frase final repete exatamente a informação da cena 4 sem trazer nenhuma nova curiosidade ou conclusão."
+    ],
+    "correcoes": 2,
+    "em": "2027-01-02T16:20:58.213Z"
+  },
+  "versao": 3,
+  "redator": {
+    "corrigiu": [],
+    "recusou": [
+      {
+        "onde": "cenas.0.fala",
+        "trecho": "1870",
+        "certo": "oitocentos e setenta",
+        "por": "mexe em número"
+      }
+    ],
+    "barrou": [],
+    "avisos": [],
+    "em": "2027-01-02T16:20:58.213Z",
+    "vez": 1
+  },
+  "aprovada_em": "2027-01-02T16:20:58.215Z",
+  "producao_pedida": "2027-01-02T16:20:58.215Z"
+}
